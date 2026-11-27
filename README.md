@@ -8,13 +8,13 @@ A custom EmulationStation theme designed for:
 - Intended for PC systems; its visual effects may be demanding on lower-powered hardware.
 
 # Features
-- 13 system views, offering 199 possible display configurations in total:
-  - Most views: 16 combinations.
-  - Grid 15: 15 combinations, as all four elements cannot be displayed simultaneously.
-  - Horizontal (Logo + Figurine): 8 combinations. The figurine is already part of the view, so its separate display option is unavailable to avoid duplication.
+- 13 customizable system views, with 199 display configurations in total:
+  - 11 views offer 16 combinations each. The hardware image, figurine, randomly selected system video, and description can each be shown or hidden independently.
+  - Grid 15 offers 15 combinations because all four elements cannot be displayed at the same time.
+  - Horizontal (Logo + Figurine) offers 8 combinations. The figurine is already part of the view, so it cannot be enabled as a separate element without appearing twice.
 
 
-# System View
+# System Views
 ## System View : Single
 <img width="1920" height="1080" alt="SystemView_Single" src="https://github.com/user-attachments/assets/d5efed53-f48d-4e45-bba0-f3407b949795" />
 
@@ -37,7 +37,7 @@ A custom EmulationStation theme designed for:
 | <img width="1920" height="1080" alt="SystemView_Horizontal_l_h" src="https://github.com/user-attachments/assets/eb4bb3ad-7836-4e25-8e8a-7d25256a48e7" /> | <img width="1920" height="1080" alt="SystemView_Horizontal_l_c" src="https://github.com/user-attachments/assets/8b0fd2df-ff26-4368-b17c-85a51fd8f62d" /> |
 
 | (Logo + Media) | (Logo + Figurine) |
-| --- | --- |
+| :---: | :---: |
 | <img width="1920" height="1080" alt="SystemView_Horizontal_l_m" src="https://github.com/user-attachments/assets/691dca13-6caa-425e-94a3-c2afb446269f" /> | <img width="1920" height="1080" alt="SystemView_Horizontal_l_f" src="https://github.com/user-attachments/assets/83525b53-84f3-4c18-84f7-229c992d9c93" /> |
 
 ## System View : Grid 15
@@ -49,24 +49,30 @@ A custom EmulationStation theme designed for:
 | <img width="1920" height="1080" alt="Grid_12" src="https://github.com/user-attachments/assets/d736c1e3-938b-4fdd-b44c-5785274e1cf3" /> | <img width="1920" height="1080" alt="SystemView_Grid_12_R" src="https://github.com/user-attachments/assets/03b76962-e93c-4787-93d9-0252a245f8df" /> |
 
 
-# GameList View
+# GameList Views
 ## GameList View : Detailed
-<img width="1920" height="1080" alt="GameListView_Detailed" src="https://github.com/user-attachments/assets/c3936f5d-8418-484e-b5e7-89a34c7b73d3" />
+| Detailed Box | Detailed Figurine |
+| :---: | :---: |
+| <img width="1920" height="1080" alt="GameListView_Detailed" src="https://github.com/user-attachments/assets/c3936f5d-8418-484e-b5e7-89a34c7b73d3" /> | <img width="1920" height="1080" alt="GameListView_Detailed_fig" src="https://github.com/user-attachments/assets/281075c2-6428-4887-8844-92b82a60fa00" /> |
 
-## GameList View : Detailed Figurine
-<img width="1920" height="1080" alt="GameListView_Detailed_fig" src="https://github.com/user-attachments/assets/281075c2-6428-4887-8844-92b82a60fa00" />
+| Detailed Box + Figurine | Detailed Family |
+| :---: | :---: |
+| <img width="1920" height="1080" alt="GameListView_Detailed_b_f" src="https://github.com/user-attachments/assets/725eb526-cf90-4dfb-aab3-f113cbaac901" /> | <img width="1920" height="1080" alt="GameListView_Detailed_family" src="https://github.com/user-attachments/assets/68efea54-ec12-4f69-8417-92ea230e3fc8" /> |
 
-## GameList View : Detailed Box + Figurine
-<img width="1920" height="1080" alt="GameListView_Detailed_b_f" src="https://github.com/user-attachments/assets/725eb526-cf90-4dfb-aab3-f113cbaac901" />
 
-## GameList View : Detailed Family
-<img width="1920" height="1080" alt="GameListView_Detailed_family" src="https://github.com/user-attachments/assets/68efea54-ec12-4f69-8417-92ea230e3fc8" />
+
 
 ## GameList View : Grid
-<img width="1920" height="1080" alt="GameListView_Grid" src="https://github.com/user-attachments/assets/42ff84dc-9833-4262-8567-9e81399d6354" />
+| Grid | Grid Detailed |
+| :---: | :---: |
+| <img width="1920" height="1080" alt="GameListView_Grid" src="https://github.com/user-attachments/assets/1a16d3b6-d647-4e6c-8485-34f80e4b5ed2" /> | <img width="1920" height="1080" alt="GameListView_Grid_d" src="https://github.com/user-attachments/assets/4081828f-7e44-4a96-a7da-3b1b6eb3b7c5" /> |
 
-## GameList View : Grid Detailed
-<img width="1920" height="1080" alt="GameListView_Grid_d" src="https://github.com/user-attachments/assets/4081828f-7e44-4a96-a7da-3b1b6eb3b7c5" />
+
+# Themes
+| **Windows XP**<br><img width="1920" height="1080" alt="Theme_WindowsXP" src="https://github.com/user-attachments/assets/dbb45503-2627-4e82-b393-9fe9b797eba3" /> | **Blue Cardboard**<br><img width="1920" height="1080" alt="Theme_Blue_Cardboard" src="https://github.com/user-attachments/assets/31b6722a-9030-47b1-a263-b4537e0a7875" /> | **White Marble**<br><img width="1920" height="1080" alt="Theme_White_Marble" src="https://github.com/user-attachments/assets/4b0a1a4f-35b3-419b-a491-7d46758faea8" /> |
+| :---: | :---: | :---: |
+| **Gray Wood**<br><img width="1920" height="1080" alt="Theme_Gray_Wood" src="https://github.com/user-attachments/assets/afcd6b94-426a-4b75-b067-2e86c52d8afd" /> | **Green Grass**<br><img width="1920" height="1080" alt="Theme_Green_Grass" src="https://github.com/user-attachments/assets/cf51cb8e-f07e-42cf-83c7-31cb0c08f670" /> | **Carbon Fiber**<br><img width="1920" height="1080" alt="Theme_Carbon_Fiber" src="https://github.com/user-attachments/assets/65eb9226-cb1b-4725-ab94-de0d89ee9b56" /> |
+| **Blue Hexagons**<br><img width="1920" height="1080" alt="Theme_Blue_Hexagons" src="https://github.com/user-attachments/assets/064d7e29-159d-43e5-bf32-c513d7775234" /> | | |
 
 
 ## License :
