@@ -49,7 +49,24 @@ A custom EmulationStation theme designed for:
 | <img width="1920" height="1080" alt="Grid_12" src="https://github.com/user-attachments/assets/d736c1e3-938b-4fdd-b44c-5785274e1cf3" /> | <img width="1920" height="1080" alt="SystemView_Grid_12_R" src="https://github.com/user-attachments/assets/03b76962-e93c-4787-93d9-0252a245f8df" /> |
 
 
+# GameList View
+## GameList View : Detailed
+<img width="1920" height="1080" alt="GameListView_Detailed" src="https://github.com/user-attachments/assets/c3936f5d-8418-484e-b5e7-89a34c7b73d3" />
 
+## GameList View : Detailed Figurine
+<img width="1920" height="1080" alt="GameListView_Detailed_fig" src="https://github.com/user-attachments/assets/281075c2-6428-4887-8844-92b82a60fa00" />
+
+## GameList View : Detailed Box + Figurine
+<img width="1920" height="1080" alt="GameListView_Detailed_b_f" src="https://github.com/user-attachments/assets/725eb526-cf90-4dfb-aab3-f113cbaac901" />
+
+## GameList View : Detailed Family
+<img width="1920" height="1080" alt="GameListView_Detailed_family" src="https://github.com/user-attachments/assets/68efea54-ec12-4f69-8417-92ea230e3fc8" />
+
+## GameList View : Grid
+<img width="1920" height="1080" alt="GameListView_Grid" src="https://github.com/user-attachments/assets/42ff84dc-9833-4262-8567-9e81399d6354" />
+
+## GameList View : Grid Detailed
+<img width="1920" height="1080" alt="GameListView_Grid_d" src="https://github.com/user-attachments/assets/4081828f-7e44-4a96-a7da-3b1b6eb3b7c5" />
 
 
 ## License :
