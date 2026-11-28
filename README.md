@@ -41,11 +41,15 @@ A custom EmulationStation theme designed for:
 ## Hardware Representation : Device
 <table>
   <tr>
-    <td align="center">
-      <video src="https://github.com/user-attachments/assets/7ad6d4ad-9925-4443-b56b-ca8ece7c19dd" controls></video>
-    </td>
-    <td align="center"><img width="1920" height="1080" alt="Illustration2" src="https://github.com/user-attachments/assets/ed980e04-361c-404c-85f0-e87357fac13e" /></td>
-    <td align="center"><img width="1920" height="1080" alt="Illustration3" src="https://github.com/user-attachments/assets/ffd8f57d-ed6d-43c9-b9f2-8bfe6aae421e" /></td>
+    <th align="center">Museum Mode : ON</th>
+    <th align="center">Museum Mode : OFF</th>
+  </tr>
+  <tr>
+    <td align="center"><video src="https://github.com/user-attachments/assets/7ad6d4ad-9925-4443-b56b-ca8ece7c19dd" controls></video></td>
+    <td align="center"><img width="1920" height="1080" alt="DeviceLoopOff" src="https://github.com/user-attachments/assets/9bdb3a64-561a-4eb9-b46a-66fa6e31aa6f" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><em>With Device display mode selected, Museum Mode cycles through all hardware models in release-date order. When Museum Mode is off, only the first model is displayed.</em></td>
   </tr>
 </table>
 
@@ -61,6 +65,43 @@ A custom EmulationStation theme designed for:
     <td colspan="3" align="center"><em>The illustration adapts to the space available in each view, depending on whether the Description, System Video, and Figurine are displayed.</em></td>
   </tr>
 </table>
+
+
+## Figurine Type
+<table>
+  <tr>
+    <th align="center">Default</th>
+    <th align="center">Waifu</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="FigurineDefault" src="https://github.com/user-attachments/assets/5fe9ced3-c700-411e-9c69-e6220625fdc5" /></td>
+    <td align="center"><img width="1920" height="1080" alt="FigurineWaifu" src="https://github.com/user-attachments/assets/2aecb804-93ae-4e2b-aea7-2a9e334c53a8" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><em>An optional waifu-style alternative to the default figurine, adding variety to the system view.</em></td>
+  </tr>
+</table>
+
+## Gamelist View GRID & GRID Detailed Options
+<table>
+  <tr>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/e89c8cfc-830a-40c3-a592-7e56d6c21a49" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Size Box</code></td>
+    <td align="left"><em>Big/Medium/Small</em></td>
+  </tr>
+    <tr>
+    <td align="left"><code>Selector : Style</code></td>
+    <td align="left"><em>Cursor Style 1/Cursor Style 2/Finger</em></td>
+  </tr>
+    </tr>
+    <tr>
+    <td align="left"><code>Selector : Color</code></td>
+    <td align="left"><em>Default/Gold (Light)/Gold (Bright)/Blue/Red/Green/Orange</em></td>
+  </tr>
+</table>
+
 
 # Themes
 | **Windows XP**<br><img width="1920" height="1080" alt="Theme_WindowsXP" src="https://github.com/user-attachments/assets/dbb45503-2627-4e82-b393-9fe9b797eba3" /> | **Blue Cardboard**<br><img width="1920" height="1080" alt="Theme_Blue_Cardboard" src="https://github.com/user-attachments/assets/31b6722a-9030-47b1-a263-b4537e0a7875" /> | **White Marble**<br><img width="1920" height="1080" alt="Theme_White_Marble" src="https://github.com/user-attachments/assets/4b0a1a4f-35b3-419b-a491-7d46758faea8" /> |
