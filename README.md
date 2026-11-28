@@ -102,6 +102,39 @@ A custom EmulationStation theme designed for:
   </tr>
 </table>
 
+## Gamelist View Options : System Group textual information
+
+Due to a limitation in EmulationStation, system descriptions and region information are not automatically available in gamelist views, unlike in system views. This theme provides an optional workaround to display these details.
+
+This makes browsing more informative and convenient, especially in Ports, where many systems are grouped together.
+
+The system information elements remain loaded in the background, increasing memory and CPU usage. This feature is therefore best suited to PCs with plenty of RAM and a capable processor.
+
+The options below control which systems are covered; broader coverage may slow down navigation.
+
+<table>
+  <tr>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/a3f74912-c0b2-4b39-b1af-ec7f61c930a9" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Disabled</code></td>
+    <td align="left"><em>This setting should remain disabled when no systems are grouped, as the other options would consume resources unnecessarily. With this setting disabled, EmulationStation’s default system description is displayed. It should also remain disabled on devices with limited processing power or memory.</em></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Essential Systems</code></td>
+    <td align="left"><em>Displays System Group information for all systems grouped in Batocera v44. Navigation may be slightly slower.</em></td>
+  </tr>
+  <tr>
+    <td align="left"><code>All Systems</code></td>
+    <td align="left"><em>Displays information for all systems included in Batocera v44, including systems that are not grouped in that version. This allows their information to be displayed if a later Batocera release groups them—for example, if Naomi and Naomi 2 are grouped together. The theme may not yet reflect groupings introduced in newer Batocera versions. This option is very resource-intensive and can significantly slow down navigation.</em></td>
+  </tr>
+</table>
+
+
+
+
+
+
 
 # Themes
 | **Windows XP**<br><img width="1920" height="1080" alt="Theme_WindowsXP" src="https://github.com/user-attachments/assets/dbb45503-2627-4e82-b393-9fe9b797eba3" /> | **Blue Cardboard**<br><img width="1920" height="1080" alt="Theme_Blue_Cardboard" src="https://github.com/user-attachments/assets/31b6722a-9030-47b1-a263-b4537e0a7875" /> | **White Marble**<br><img width="1920" height="1080" alt="Theme_White_Marble" src="https://github.com/user-attachments/assets/4b0a1a4f-35b3-419b-a491-7d46758faea8" /> |
