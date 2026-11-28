@@ -39,12 +39,28 @@ A custom EmulationStation theme designed for:
 | <em>A photograph of the actual hardware, sourced from online references and selected for the best image quality available.</em> | <em>A front-facing or top-down illustration, sourced from specialist websites or AI-generated to provide a consistent visual style across the navigation.</em> |
 
 ## Hardware Representation : Device
-https://github.com/user-attachments/assets/7ad6d4ad-9925-4443-b56b-ca8ece7c19dd
+<table>
+  <tr>
+    <td align="center">
+      <video src="https://github.com/user-attachments/assets/7ad6d4ad-9925-4443-b56b-ca8ece7c19dd" controls></video>
+    </td>
+    <td align="center"><img width="1920" height="1080" alt="Illustration2" src="https://github.com/user-attachments/assets/ed980e04-361c-404c-85f0-e87357fac13e" /></td>
+    <td align="center"><img width="1920" height="1080" alt="Illustration3" src="https://github.com/user-attachments/assets/ffd8f57d-ed6d-43c9-b9f2-8bfe6aae421e" /></td>
+  </tr>
+</table>
+
 
 ## Hardware Representation : ILLUSTRATION
-| :---: | :---: | :---: |
-| <img width="1920" height="1080" alt="Illustration1" src="https://github.com/user-attachments/assets/e21bdace-ae61-45da-af44-cc59171f304b" /> | <img width="1920" height="1080" alt="Illustration2" src="https://github.com/user-attachments/assets/ed980e04-361c-404c-85f0-e87357fac13e" /> | <img width="1920" height="1080" alt="Illustration3" src="https://github.com/user-attachments/assets/ffd8f57d-ed6d-43c9-b9f2-8bfe6aae421e" /> |
-
+<table>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="Illustration1" src="https://github.com/user-attachments/assets/e21bdace-ae61-45da-af44-cc59171f304b" /></td>
+    <td align="center"><img width="1920" height="1080" alt="Illustration2" src="https://github.com/user-attachments/assets/ed980e04-361c-404c-85f0-e87357fac13e" /></td>
+    <td align="center"><img width="1920" height="1080" alt="Illustration3" src="https://github.com/user-attachments/assets/ffd8f57d-ed6d-43c9-b9f2-8bfe6aae421e" /></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center"><em>The illustration adapts to the space available in each view, depending on whether the Description, System Video, and Figurine are displayed.</em></td>
+  </tr>
+</table>
 
 # Themes
 | **Windows XP**<br><img width="1920" height="1080" alt="Theme_WindowsXP" src="https://github.com/user-attachments/assets/dbb45503-2627-4e82-b393-9fe9b797eba3" /> | **Blue Cardboard**<br><img width="1920" height="1080" alt="Theme_Blue_Cardboard" src="https://github.com/user-attachments/assets/31b6722a-9030-47b1-a263-b4537e0a7875" /> | **White Marble**<br><img width="1920" height="1080" alt="Theme_White_Marble" src="https://github.com/user-attachments/assets/4b0a1a4f-35b3-419b-a491-7d46758faea8" /> |
