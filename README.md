@@ -12,7 +12,7 @@ A custom EmulationStation theme designed for:
   - 11 views offer 16 combinations each. The hardware image, figurine, randomly selected system video, and description can each be shown or hidden independently.
   - Grid 15 offers 15 combinations because all four elements cannot be displayed at the same time.
   - Horizontal (Logo + Figurine) offers 8 combinations. The figurine is already part of the view, so it cannot be enabled as a separate element without appearing twice.
-
+- 6 Gamelist views.
 
 # System Views
 | **Vertical** <br> <img width="1920" height="1080" alt="SystemView_Vertical" src="https://github.com/user-attachments/assets/51af54c4-5039-490a-b4f8-d339be403ad5" /> | **Vertical (Right)**<br> <img width="1920" height="1080" alt="SystemView_Vertical_R" src="https://github.com/user-attachments/assets/1ead0cc1-3d65-4e73-b82b-aae059d3ee33" /> |
@@ -30,6 +30,20 @@ A custom EmulationStation theme designed for:
 | :---: | :---: |
 | **Detailed Box + Figurine**<br> <img width="1920" height="1080" alt="GameListView_Detailed_b_f" src="https://github.com/user-attachments/assets/725eb526-cf90-4dfb-aab3-f113cbaac901" /> | **Detailed Family**<br> <img width="1920" height="1080" alt="GameListView_Detailed_family" src="https://github.com/user-attachments/assets/68efea54-ec12-4f69-8417-92ea230e3fc8" /> |
 | **Grid**<br> <img width="1920" height="1080" alt="GameListView_Grid" src="https://github.com/user-attachments/assets/1a16d3b6-d647-4e6c-8485-34f80e4b5ed2" /> | **Grid Detailed**<br> <img width="1920" height="1080" alt="GameListView_Grid_d" src="https://github.com/user-attachments/assets/4081828f-7e44-4a96-a7da-3b1b6eb3b7c5" /> |
+
+
+# Hardware Representation
+| **DEVICE** | **ILLUSTRATION** |
+| :---: | :---: |
+| <img width="1920" height="1080" alt="HardwareDevice" src="https://github.com/user-attachments/assets/0b92d180-40cf-44e9-ad71-abf9cd0955fd" /> | <img width="1920" height="1080" alt="HardwareIllustration" src="https://github.com/user-attachments/assets/c6135654-5f8e-4bdc-ab97-1193af80732a" /> |
+| <em>A photograph of the actual hardware, sourced from online references and selected for the best image quality available.</em> | <em>A front-facing or top-down illustration, sourced from specialist websites or AI-generated to provide a consistent visual style across the navigation.</em> |
+
+## Hardware Representation : Device
+https://github.com/user-attachments/assets/7ad6d4ad-9925-4443-b56b-ca8ece7c19dd
+
+## Hardware Representation : ILLUSTRATION
+| :---: | :---: | :---: |
+| <img width="1920" height="1080" alt="Illustration1" src="https://github.com/user-attachments/assets/e21bdace-ae61-45da-af44-cc59171f304b" /> | <img width="1920" height="1080" alt="Illustration2" src="https://github.com/user-attachments/assets/ed980e04-361c-404c-85f0-e87357fac13e" /> | <img width="1920" height="1080" alt="Illustration3" src="https://github.com/user-attachments/assets/ffd8f57d-ed6d-43c9-b9f2-8bfe6aae421e" /> |
 
 
 # Themes
