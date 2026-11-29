@@ -1,5 +1,54 @@
 # Ultimate-Museum-Kollection
 
+<table>
+  <tr>
+    <td colspan="2" align="center"><video src="" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Video Effect</code></td>
+    <td align="left"><em></em></td>
+  </tr>
+  <tr>
+    <td rowspan="4" align="left"><code>Video Curvature</code></td>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/59051221-6879-45e0-bdf9-7c5575dfa693" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Auto</code></td>
+    <td align="left"><em>pppp</em></td>
+   </tr> 
+  <tr>
+    <td align="left"><code>No</code></td>
+    <td align="left"><em>pppp</em></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Yes</code></td>
+    <td align="left"><em>pppp</em></td>
+  </tr>
+  
+  <tr>
+    <td rowspan="4" align="left"><code>Video Reflection</code></td>
+    <td colspan="2" align="center"><video src="" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Auto</code></td>
+    <td align="left"><em>pppp</em></td>
+   </tr> 
+  <tr>
+    <td align="left"><code>No</code></td>
+    <td align="left"><em>pppp</em></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Yes</code></td>
+    <td align="left"><em>pppp</em></td>
+  </tr>
+</table>
+
+
+
+
+
+
+
 A custom EmulationStation theme designed for:
 - [Batocera](https://batocera.org/).
 
@@ -89,6 +138,23 @@ A custom EmulationStation theme designed for:
     <td colspan="2" align="center"><em>An optional waifu-style alternative to the default figurine, adding variety to the system view.</em></td>
   </tr>
 </table>
+
+
+
+## System View Options : Video Effect
+A substantial amount of work, spanning more than two months, went into the theme’s video processing. The visual effects are applied to videos only and do not affect the rest of the screen.
+
+The theme includes six shaders, along with curvature and reflection effects that recreate the look of period CRT displays.
+
+The shader, curvature, and reflection settings can be adjusted to suit individual preferences.
+
+When the options are set to AUTO, the theme automatically applies the predefined settings for each system. Handheld consoles use an LCD-style effect, systems from the PS2 era use an RGB CRT effect, while modern 16:9 systems such as the PS3 use neither a shader nor a curvature effect.
+
+
+
+
+
+
 
 ## Gamelist View GRID & GRID Detailed Options
 <table>
