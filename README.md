@@ -32,11 +32,19 @@ A custom EmulationStation theme designed for:
 | **Grid**<br> <img width="1920" height="1080" alt="GameListView_Grid" src="https://github.com/user-attachments/assets/1a16d3b6-d647-4e6c-8485-34f80e4b5ed2" /> | **Grid Detailed**<br> <img width="1920" height="1080" alt="GameListView_Grid_d" src="https://github.com/user-attachments/assets/4081828f-7e44-4a96-a7da-3b1b6eb3b7c5" /> |
 
 
+# Themes
+| **Windows XP**<br><img width="1920" height="1080" alt="Theme_WindowsXP" src="https://github.com/user-attachments/assets/dbb45503-2627-4e82-b393-9fe9b797eba3" /> | **Blue Cardboard**<br><img width="1920" height="1080" alt="Theme_Blue_Cardboard" src="https://github.com/user-attachments/assets/31b6722a-9030-47b1-a263-b4537e0a7875" /> | **White Marble**<br><img width="1920" height="1080" alt="Theme_White_Marble" src="https://github.com/user-attachments/assets/4b0a1a4f-35b3-419b-a491-7d46758faea8" /> |
+| :---: | :---: | :---: |
+| **Gray Wood**<br><img width="1920" height="1080" alt="Theme_Gray_Wood" src="https://github.com/user-attachments/assets/afcd6b94-426a-4b75-b067-2e86c52d8afd" /> | **Green Grass**<br><img width="1920" height="1080" alt="Theme_Green_Grass" src="https://github.com/user-attachments/assets/cf51cb8e-f07e-42cf-83c7-31cb0c08f670" /> | **Carbon Fiber**<br><img width="1920" height="1080" alt="Theme_Carbon_Fiber" src="https://github.com/user-attachments/assets/65eb9226-cb1b-4725-ab94-de0d89ee9b56" /> |
+| **Blue Hexagons**<br><img width="1920" height="1080" alt="Theme_Blue_Hexagons" src="https://github.com/user-attachments/assets/064d7e29-159d-43e5-bf32-c513d7775234" /> | | |
+
+
 # Hardware Representation
 | **DEVICE** | **ILLUSTRATION** |
 | :---: | :---: |
 | <img width="1920" height="1080" alt="HardwareDevice" src="https://github.com/user-attachments/assets/0b92d180-40cf-44e9-ad71-abf9cd0955fd" /> | <img width="1920" height="1080" alt="HardwareIllustration" src="https://github.com/user-attachments/assets/c6135654-5f8e-4bdc-ab97-1193af80732a" /> |
 | <em>A photograph of the actual hardware, sourced from online references and selected for the best image quality available.</em> | <em>A front-facing or top-down illustration, sourced from specialist websites or AI-generated to provide a consistent visual style across the navigation.</em> |
+
 
 ## Hardware Representation : Device
 <table>
@@ -102,8 +110,7 @@ A custom EmulationStation theme designed for:
   </tr>
 </table>
 
-## Gamelist View Options : System Group textual information
-
+## Gamelist View Options : Grouped Systems textual information
 Due to a limitation in EmulationStation, system descriptions and region information are not automatically available in gamelist views, unlike in system views. This theme provides an optional workaround to display these details.
 
 This makes browsing more informative and convenient, especially in Ports, where many systems are grouped together.
@@ -131,16 +138,37 @@ The options below control which systems are covered; broader coverage may slow d
 </table>
 
 
+## Gamelist View Options : Grouped Auto Collection textual information
+Due to a limitation in EmulationStation, system descriptions and region information are not automatically available in gamelist views, unlike in system views. This theme provides an optional workaround to display these details.
+
+This makes browsing more informative and convenient, especially in Ports, where many systems are grouped together.
+
+The system information elements remain loaded in the background, increasing memory and CPU usage. This feature is therefore best suited to PCs with plenty of RAM and a capable processor.
+
+The options below control which systems are covered; broader coverage may slow down navigation.
+
+<table>
+  <tr>
+    <td colspan="2" align="center"><video src="" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Disabled</code></td>
+    <td align="left"><em>This setting should remain disabled when no systems are grouped, as the other options would consume resources unnecessarily. With this setting disabled, EmulationStation’s default system description is displayed. It should also remain disabled on devices with limited processing power or memory.</em></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Essential Systems</code></td>
+    <td align="left"><em>Displays System Group information for all systems grouped in Batocera v44. Navigation may be slightly slower.</em></td>
+  </tr>
+  <tr>
+    <td align="left"><code>All Systems</code></td>
+    <td align="left"><em>Displays information for all systems included in Batocera v44, including systems that are not grouped in that version. This allows their information to be displayed if a later Batocera release groups them—for example, if Naomi and Naomi 2 are grouped together. The theme may not yet reflect groupings introduced in newer Batocera versions. This option is very resource-intensive and can significantly slow down navigation.</em></td>
+  </tr>
+</table>
 
 
 
 
 
-# Themes
-| **Windows XP**<br><img width="1920" height="1080" alt="Theme_WindowsXP" src="https://github.com/user-attachments/assets/dbb45503-2627-4e82-b393-9fe9b797eba3" /> | **Blue Cardboard**<br><img width="1920" height="1080" alt="Theme_Blue_Cardboard" src="https://github.com/user-attachments/assets/31b6722a-9030-47b1-a263-b4537e0a7875" /> | **White Marble**<br><img width="1920" height="1080" alt="Theme_White_Marble" src="https://github.com/user-attachments/assets/4b0a1a4f-35b3-419b-a491-7d46758faea8" /> |
-| :---: | :---: | :---: |
-| **Gray Wood**<br><img width="1920" height="1080" alt="Theme_Gray_Wood" src="https://github.com/user-attachments/assets/afcd6b94-426a-4b75-b067-2e86c52d8afd" /> | **Green Grass**<br><img width="1920" height="1080" alt="Theme_Green_Grass" src="https://github.com/user-attachments/assets/cf51cb8e-f07e-42cf-83c7-31cb0c08f670" /> | **Carbon Fiber**<br><img width="1920" height="1080" alt="Theme_Carbon_Fiber" src="https://github.com/user-attachments/assets/65eb9226-cb1b-4725-ab94-de0d89ee9b56" /> |
-| **Blue Hexagons**<br><img width="1920" height="1080" alt="Theme_Blue_Hexagons" src="https://github.com/user-attachments/assets/064d7e29-159d-43e5-bf32-c513d7775234" /> | | |
 
 
 ## License :
