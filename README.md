@@ -138,8 +138,8 @@ The options below control which systems are covered; broader coverage may slow d
 </table>
 
 
-## Gamelist View Options : Grouped Auto Collection textual information
-The same EmulationStation limitation described above also applies to grouped auto collections: details such as descriptions, regions, release years, collection names, and publishers are not automatically available in gamelist views.
+## Gamelist View Options : Grouped Auto Collections textual information
+The same EmulationStation limitation described above also applies to grouped auto collections: textual information such as descriptions, regions, release years, collection names, and publishers are not automatically available in gamelist views.
 
 Only some auto collections support automatic grouping; which ones are grouped depends on the distribution and its version.
 
@@ -149,11 +149,33 @@ Only some auto collections support automatic grouping; which ones are grouped de
   </tr>
   <tr>
     <td align="left"><code>Disabled</code></td>
-    <td align="left"><em>This setting should remain disabled when no Auto Collections are grouped automatically, as the other options would use resources unnecessarily. When disabled, only the collection name and description provided by EmulationStation are displayed. It is also recommended for devices with limited processing power or memory.</em></td>
+    <td align="left"><em>This setting should remain disabled when no Auto Collections are grouped, as the other options would use resources unnecessarily. When disabled, only the collection name and description provided by EmulationStation are displayed. It is also recommended for devices with limited processing power or memory.</em></td>
   </tr>
   <tr>
     <td align="left"><code>Enable</code></td>
     <td align="left"><em>Displays information for all Auto Collections grouped automatically. Navigation may be slightly slower..</em></td>
+  </tr>
+</table>
+
+
+## Gamelist View Options : Grouped Custom Collections textual information
+The same EmulationStation limitation described above also applies to grouped custom collections: textual information such as descriptions, regions, release years, collection names, and publishers are not automatically available in gamelist views.
+
+<table>
+  <tr>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/bcdf8552-a355-4e22-b6f3-e7d7b8b00a9a" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Disabled</code></td>
+    <td align="left"><em>This setting should remain disabled when no Custom Collections are grouped, as the other options would use resources unnecessarily. When disabled, only the collection name and description provided by EmulationStation are displayed. It is also recommended for devices with limited processing power or memory.</em></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Popular</code></td>
+    <td align="left"><em>Displays textuel information for approximately 200 popular Custom Collections. Navigation may be slower.</em></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Extended</code></td>
+    <td align="left"><em>Displays information for approximately 470 Custom Collections in total, including the 200 in the Popular set (about 270 additional collections). Navigation may be moderately slower.</em></td>
   </tr>
 </table>
 
