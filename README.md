@@ -111,7 +111,7 @@ A custom EmulationStation theme designed for:
 </table>
 
 ## Gamelist View Options : Grouped Systems textual information
-Due to a limitation in EmulationStation, system descriptions and region information are not automatically available in gamelist views, unlike in system views. This theme provides an optional workaround to display these details.
+Due to a limitation in EmulationStation, textual information such as descriptions descriptions and region are not automatically available in gamelist views, unlike in system views. This theme provides an optional workaround to display these details.
 
 This makes browsing more informative and convenient, especially in Ports, where many systems are grouped together.
 
@@ -139,31 +139,32 @@ The options below control which systems are covered; broader coverage may slow d
 
 
 ## Gamelist View Options : Grouped Auto Collection textual information
-Due to a limitation in EmulationStation, system descriptions and region information are not automatically available in gamelist views, unlike in system views. This theme provides an optional workaround to display these details.
+The same EmulationStation limitation described above also applies to grouped auto collections: details such as descriptions, regions, release years, collection names, and publishers are not automatically available in gamelist views.
 
-This makes browsing more informative and convenient, especially in Ports, where many systems are grouped together.
-
-The system information elements remain loaded in the background, increasing memory and CPU usage. This feature is therefore best suited to PCs with plenty of RAM and a capable processor.
-
-The options below control which systems are covered; broader coverage may slow down navigation.
+Only some auto collections support automatic grouping; which ones are grouped depends on the distribution and its version.
 
 <table>
   <tr>
-    <td colspan="2" align="center"><video src="" controls></video></td>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/c00242c1-c64a-44b9-bf55-f621a61295ce" controls></video></td>
   </tr>
   <tr>
     <td align="left"><code>Disabled</code></td>
-    <td align="left"><em>This setting should remain disabled when no systems are grouped, as the other options would consume resources unnecessarily. With this setting disabled, EmulationStation’s default system description is displayed. It should also remain disabled on devices with limited processing power or memory.</em></td>
+    <td align="left"><em>This setting should remain disabled when no Auto Collections are grouped automatically, as the other options would use resources unnecessarily. When disabled, only the collection name and description provided by EmulationStation are displayed. It is also recommended for devices with limited processing power or memory.</em></td>
   </tr>
   <tr>
-    <td align="left"><code>Essential Systems</code></td>
-    <td align="left"><em>Displays System Group information for all systems grouped in Batocera v44. Navigation may be slightly slower.</em></td>
-  </tr>
-  <tr>
-    <td align="left"><code>All Systems</code></td>
-    <td align="left"><em>Displays information for all systems included in Batocera v44, including systems that are not grouped in that version. This allows their information to be displayed if a later Batocera release groups them—for example, if Naomi and Naomi 2 are grouped together. The theme may not yet reflect groupings introduced in newer Batocera versions. This option is very resource-intensive and can significantly slow down navigation.</em></td>
+    <td align="left"><code>Enable</code></td>
+    <td align="left"><em>Displays information for all Auto Collections grouped automatically. Navigation may be slightly slower..</em></td>
   </tr>
 </table>
+
+
+
+
+
+
+
+
+
 
 
 
