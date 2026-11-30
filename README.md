@@ -20,11 +20,14 @@ A custom EmulationStation theme designed for:
 - An information-rich system panel that brings key details together at a glance: system icon and name, hardware type, publisher, release year, country of origin, total, played, and favorite game counts, last-played information, and the most-played game.
 - System descriptions available in 7 languages: English, French, German, Spanish, Italian, Portuguese, and Russian.
 - Extensive theme customization, including a choice of 13 controller button options for the footer and the colors of interface lines, the clock, system statistics icons, and game statistics icons.
-
-
+- More than 1,500 custom collections:
+  - **Collection types:** around 95% focus on a game series or franchise, such as Kirby, Mario, or Tekken. The remaining 5% focus on game publishers, such as Ubisoft or Infogrames.
+  - **Image metadata for each collection:** a logo, an illustration, an icon, and a figurine.
+  - **Text metadata for each collection:** a description, a publisher name and its country of origin, a creation year, and a correctly formatted collection name.
 
 
 <br><br>
+
 # System Views
 | **Vertical** <br> <img width="1920" height="1080" alt="SystemView_Vertical" src="https://github.com/user-attachments/assets/51af54c4-5039-490a-b4f8-d339be403ad5" /> | **Vertical (Right)**<br> <img width="1920" height="1080" alt="SystemView_Vertical_R" src="https://github.com/user-attachments/assets/1ead0cc1-3d65-4e73-b82b-aae059d3ee33" /> |
 | :---: | :---: |
@@ -35,6 +38,8 @@ A custom EmulationStation theme designed for:
 | **Grid 12**<br> <img width="1920" height="1080" alt="Grid_12" src="https://github.com/user-attachments/assets/d736c1e3-938b-4fdd-b44c-5785274e1cf3" /> | **Grid 12 (Right)**<br> <img width="1920" height="1080" alt="SystemView_Grid_12_R" src="https://github.com/user-attachments/assets/03b76962-e93c-4787-93d9-0252a245f8df" /> |
 | **Grid 15**<br><img width="1920" height="1080" alt="Grid_15" src="https://github.com/user-attachments/assets/747a9a89-1c71-4a6a-a924-b21e9f561de5" /> | |
 
+<br><br>
+
 
 # GameList Views
 | **Detailed Box**<br> <img width="1920" height="1080" alt="GameListView_Detailed" src="https://github.com/user-attachments/assets/c3936f5d-8418-484e-b5e7-89a34c7b73d3" /> | **Detailed Figurine**<br> <img width="1920" height="1080" alt="GameListView_Detailed_fig" src="https://github.com/user-attachments/assets/281075c2-6428-4887-8844-92b82a60fa00" />  |
@@ -42,6 +47,7 @@ A custom EmulationStation theme designed for:
 | **Detailed Box + Figurine**<br> <img width="1920" height="1080" alt="GameListView_Detailed_b_f" src="https://github.com/user-attachments/assets/725eb526-cf90-4dfb-aab3-f113cbaac901" /> | **Detailed Family**<br> <img width="1920" height="1080" alt="GameListView_Detailed_family" src="https://github.com/user-attachments/assets/68efea54-ec12-4f69-8417-92ea230e3fc8" /> |
 | **Grid**<br> <img width="1920" height="1080" alt="GameListView_Grid" src="https://github.com/user-attachments/assets/1a16d3b6-d647-4e6c-8485-34f80e4b5ed2" /> | **Grid Detailed**<br> <img width="1920" height="1080" alt="GameListView_Grid_d" src="https://github.com/user-attachments/assets/4081828f-7e44-4a96-a7da-3b1b6eb3b7c5" /> |
 
+<br><br>
 
 # Themes
 | **Windows XP**<br><img width="1920" height="1080" alt="Theme_WindowsXP" src="https://github.com/user-attachments/assets/dbb45503-2627-4e82-b393-9fe9b797eba3" /> | **Blue Cardboard**<br><img width="1920" height="1080" alt="Theme_Blue_Cardboard" src="https://github.com/user-attachments/assets/31b6722a-9030-47b1-a263-b4537e0a7875" /> | **White Marble**<br><img width="1920" height="1080" alt="Theme_White_Marble" src="https://github.com/user-attachments/assets/4b0a1a4f-35b3-419b-a491-7d46758faea8" /> |
@@ -49,6 +55,7 @@ A custom EmulationStation theme designed for:
 | **Gray Wood**<br><img width="1920" height="1080" alt="Theme_Gray_Wood" src="https://github.com/user-attachments/assets/afcd6b94-426a-4b75-b067-2e86c52d8afd" /> | **Green Grass**<br><img width="1920" height="1080" alt="Theme_Green_Grass" src="https://github.com/user-attachments/assets/cf51cb8e-f07e-42cf-83c7-31cb0c08f670" /> | **Carbon Fiber**<br><img width="1920" height="1080" alt="Theme_Carbon_Fiber" src="https://github.com/user-attachments/assets/65eb9226-cb1b-4725-ab94-de0d89ee9b56" /> |
 | **Blue Hexagons**<br><img width="1920" height="1080" alt="Theme_Blue_Hexagons" src="https://github.com/user-attachments/assets/064d7e29-159d-43e5-bf32-c513d7775234" /> | | |
 
+<br><br>
 
 # Hardware Representation
 | **DEVICE** | **ILLUSTRATION** |
@@ -85,6 +92,7 @@ A custom EmulationStation theme designed for:
   </tr>
 </table>
 
+<br><br>
 
 ## Figurine Type
 <table>
@@ -100,10 +108,10 @@ A custom EmulationStation theme designed for:
     <td colspan="2" align="center"><em>An optional waifu-style alternative to the default figurine, adding variety to the system view.</em></td>
   </tr>
 </table>
+<br><br>
 
 
-
-## System View Options : Video Effect
+## System View Options : Video Effect / Curvature / Reflection
 A substantial amount of work, spanning more than two months, went into the theme’s video processing. The visual effects are applied to videos only and do not affect the rest of the screen.
 
 The theme includes six shaders, along with curvature and reflection effects that recreate the look of period CRT displays.
@@ -112,7 +120,7 @@ The shader, curvature, and reflection settings can be adjusted to suit individua
 
 When the options are set to AUTO, the theme automatically applies the predefined settings for each system. Handheld consoles use an LCD-style effect, systems from the PS2 era use an RGB CRT effect, while modern 16:9 systems such as the PS3 use neither a shader nor a curvature effect.
 
-
+The video previews below may not accurately represent the actual effects, as the recording, encoding, and upload process can alter their appearance.
 
 <table>
   <tr>
@@ -195,20 +203,7 @@ The space available for the reflection varies according to the system view and t
     <td align="left"><em>The reflection effect is applied to all videos, regardless of which system or collection is displayed or which system view is in use. Depending on the system view and the elements displayed, the video may appear smaller when the reflection is enabled.</em></td>
   </tr>
 </table>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<br><br>
 
 
 ## Gamelist View GRID & GRID Detailed Options
@@ -222,14 +217,16 @@ The space available for the reflection varies according to the system view and t
   </tr>
     <tr>
     <td align="left"><code>Selector : Style</code></td>
-    <td align="left"><em>Cursor Style 1/Cursor Style 2/Finger</em></td>
+    <td align="left"><em>Cursor Style 1 / Cursor Style 2 / Finger</em></td>
   </tr>
     </tr>
     <tr>
     <td align="left"><code>Selector : Color</code></td>
-    <td align="left"><em>Default/Gold (Light)/Gold (Bright)/Blue/Red/Green/Orange</em></td>
+    <td align="left"><em>Default / Gold (Light) / Gold (Bright) / Blue / Red / Green / Orange</em></td>
   </tr>
 </table>
+<br><br>
+
 
 ## Gamelist View Options : Grouped Systems textual information
 Due to a limitation in EmulationStation, textual information such as descriptions descriptions and region are not automatically available in gamelist views, unlike in system views. This theme provides an optional workaround to display these details.
@@ -257,7 +254,7 @@ The options below control which systems are covered; broader coverage may slow d
     <td align="left"><em>Displays information for all systems included in Batocera v44, including systems that are not grouped in that version. This allows their information to be displayed if a later Batocera release groups them—for example, if Naomi and Naomi 2 are grouped together. The theme may not yet reflect groupings introduced in newer Batocera versions. This option is very resource-intensive and can significantly slow down navigation.</em></td>
   </tr>
 </table>
-
+<br><br>
 
 ## Gamelist View Options : Grouped Auto Collections textual information
 The same EmulationStation limitation described above also applies to grouped auto collections: textual information such as descriptions, regions, release years, collection names, and publishers are not automatically available in gamelist views.
@@ -277,6 +274,7 @@ Only some auto collections support automatic grouping; which ones are grouped de
     <td align="left"><em>Displays information for all Auto Collections grouped automatically. Navigation may be slightly slower..</em></td>
   </tr>
 </table>
+<br><br>
 
 
 ## Gamelist View Options : Grouped Custom Collections textual information
@@ -302,7 +300,6 @@ The same EmulationStation limitation described above also applies to grouped cus
 <br><br>
 
 
-
 ## Credits and Acknowledgements
 - [es-theme-neutral](https://github.com/Mattersons/es-theme-neutral) by [Mattersons](https://github.com/Mattersons) — provided the inspiration and foundation for this theme.
 - [LaunchBox Forums](https://forums.launchbox-app.com/) — the primary source for metadata.
@@ -311,11 +308,7 @@ The same EmulationStation limitation described above also applies to grouped cus
 - [Recalbox](https://www.recalbox.com/fr) — source for some system logos and illustrations.
 - [ckau-book](https://github.com/CkauNui/ckau-book) by [CkauNui](https://github.com/CkauNui) — the primary metadata reference for theme creators.
 - [ES-THEME-ARCADEPLANET](https://github.com/EvilDindon/ES-THEME-ARCADEPLANET) by [EvilDindon](https://github.com/EvilDindon) — for its outstanding controller illustrations.
-
-
-
-
-
+<br><br>
 
 
 ## License :
