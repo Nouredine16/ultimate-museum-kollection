@@ -8,6 +8,10 @@
 
 
 
+
+
+
+
 <table>
 	<tr>
 	  <td rowspan="16" align="left"><code>Video Effect</code></td>
@@ -19,14 +23,14 @@
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>LCD Pixel Grid/Dot-Matrix</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/0205be83-ec40-4290-9972-237bdb9a2e7d" controls></video></td>
+	  <td align="center"><video src="" controls></video></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Soft Mask)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/a91b7aa9-277b-4791-9fc3-441368bb4d1a" controls></video></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/ab09a9f6-bef8-4fa3-a0e2-995b6e77d0f9" controls></video></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
