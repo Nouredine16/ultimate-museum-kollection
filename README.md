@@ -4,12 +4,27 @@ A custom EmulationStation theme designed for:
 - [Batocera](https://batocera.org/).<br><br>
 
 
-# Technical specifications
+## Technical specifications
 - Designed specifically for a 16:9 aspect ratio (1920 × 1080); other aspect ratios are not yet supported.
-- Intended for PC systems; its visual effects may be demanding on lower-powered hardware.<br><br>
+- Intended for PC systems; its visual effects may be demanding on lower-powered hardware.
+- Current version: 1.00. Many additions are planned for the next release.
+<br><br>
+
+## EmulationStation UI Settings
+<table>
+  <tr>
+    <td><video src="https://github.com/user-attachments/assets/68e70df0-e7a0-4c1e-a552-5cdb416cbc7f" controls></video></td>
+    <td><video src="https://github.com/user-attachments/assets/95b133ac-6fee-4cf2-8bd7-1704240dd0ef" controls></video></td>
+  </tr>
+  <tr>
+    <td><code>User Interface Settings > Show Filenames Instead</code> : Enabled — displays game filenames in the gamelist views, making each game's language/region information visible.</td>
+    <td><code>User Interface Settings > List Transition</code>: Auto — keep this set to Auto so each system view can use its own transition.</td>
+  </tr>
+</table>
+<br><br>
 
 
-# Features
+## Features
 - 7 background themes: Windows XP, Blue Cardboard, White Marble, Gray Wood, Green Grass, Carbon Fiber, and Blue Hexagons.
 - 13 customizable system views, with 199 display configurations in total:
   - 11 views offer 16 combinations each. The hardware image, figurine, randomly selected system video, and description can each be shown or hidden independently.
@@ -25,10 +40,19 @@ A custom EmulationStation theme designed for:
   - **Image metadata for each collection:** a logo, an illustration, an icon, and a figurine.
   - **Text metadata for each collection:** a description, a publisher name and its country of origin, a creation year, and a correctly formatted collection name.
 
+<br><br>
+
+
+# Themes
+| **Windows XP**<br><img width="1920" height="1080" alt="Theme_WindowsXP" src="https://github.com/user-attachments/assets/dbb45503-2627-4e82-b393-9fe9b797eba3" /> | **Blue Cardboard**<br><img width="1920" height="1080" alt="Theme_Blue_Cardboard" src="https://github.com/user-attachments/assets/31b6722a-9030-47b1-a263-b4537e0a7875" /> | **White Marble**<br><img width="1920" height="1080" alt="Theme_White_Marble" src="https://github.com/user-attachments/assets/4b0a1a4f-35b3-419b-a491-7d46758faea8" /> |
+| :---: | :---: | :---: |
+| **Gray Wood**<br><img width="1920" height="1080" alt="Theme_Gray_Wood" src="https://github.com/user-attachments/assets/afcd6b94-426a-4b75-b067-2e86c52d8afd" /> | **Green Grass**<br><img width="1920" height="1080" alt="Theme_Green_Grass" src="https://github.com/user-attachments/assets/cf51cb8e-f07e-42cf-83c7-31cb0c08f670" /> | **Carbon Fiber**<br><img width="1920" height="1080" alt="Theme_Carbon_Fiber" src="https://github.com/user-attachments/assets/65eb9226-cb1b-4725-ab94-de0d89ee9b56" /> |
+| **Blue Hexagons**<br><img width="1920" height="1080" alt="Theme_Blue_Hexagons" src="https://github.com/user-attachments/assets/064d7e29-159d-43e5-bf32-c513d7775234" /> | | |
 
 <br><br>
 
-# System Views
+
+## System Views
 | **Vertical** <br> <img width="1920" height="1080" alt="SystemView_Vertical" src="https://github.com/user-attachments/assets/51af54c4-5039-490a-b4f8-d339be403ad5" /> | **Vertical (Right)**<br> <img width="1920" height="1080" alt="SystemView_Vertical_R" src="https://github.com/user-attachments/assets/1ead0cc1-3d65-4e73-b82b-aae059d3ee33" /> |
 | :---: | :---: |
 | **Carousel**<br> <img width="1920" height="1080" alt="SystemView_Carousel" src="https://github.com/user-attachments/assets/9c095ee0-2f15-4386-bb8a-483032c97736" /> | **Carousel (Right)**<br> <img width="1920" height="1080" alt="SystemView_Carousel_R" src="https://github.com/user-attachments/assets/2dab7d4a-4836-4fd1-a779-8f6948e9d975" /> |
@@ -41,7 +65,7 @@ A custom EmulationStation theme designed for:
 <br><br>
 
 
-# GameList Views
+## GameList Views
 | **Detailed Box**<br> <img width="1920" height="1080" alt="GameListView_Detailed" src="https://github.com/user-attachments/assets/c3936f5d-8418-484e-b5e7-89a34c7b73d3" /> | **Detailed Figurine**<br> <img width="1920" height="1080" alt="GameListView_Detailed_fig" src="https://github.com/user-attachments/assets/281075c2-6428-4887-8844-92b82a60fa00" />  |
 | :---: | :---: |
 | **Detailed Box + Figurine**<br> <img width="1920" height="1080" alt="GameListView_Detailed_b_f" src="https://github.com/user-attachments/assets/725eb526-cf90-4dfb-aab3-f113cbaac901" /> | **Detailed Family**<br> <img width="1920" height="1080" alt="GameListView_Detailed_family" src="https://github.com/user-attachments/assets/68efea54-ec12-4f69-8417-92ea230e3fc8" /> |
@@ -49,22 +73,16 @@ A custom EmulationStation theme designed for:
 
 <br><br>
 
-# Themes
-| **Windows XP**<br><img width="1920" height="1080" alt="Theme_WindowsXP" src="https://github.com/user-attachments/assets/dbb45503-2627-4e82-b393-9fe9b797eba3" /> | **Blue Cardboard**<br><img width="1920" height="1080" alt="Theme_Blue_Cardboard" src="https://github.com/user-attachments/assets/31b6722a-9030-47b1-a263-b4537e0a7875" /> | **White Marble**<br><img width="1920" height="1080" alt="Theme_White_Marble" src="https://github.com/user-attachments/assets/4b0a1a4f-35b3-419b-a491-7d46758faea8" /> |
-| :---: | :---: | :---: |
-| **Gray Wood**<br><img width="1920" height="1080" alt="Theme_Gray_Wood" src="https://github.com/user-attachments/assets/afcd6b94-426a-4b75-b067-2e86c52d8afd" /> | **Green Grass**<br><img width="1920" height="1080" alt="Theme_Green_Grass" src="https://github.com/user-attachments/assets/cf51cb8e-f07e-42cf-83c7-31cb0c08f670" /> | **Carbon Fiber**<br><img width="1920" height="1080" alt="Theme_Carbon_Fiber" src="https://github.com/user-attachments/assets/65eb9226-cb1b-4725-ab94-de0d89ee9b56" /> |
-| **Blue Hexagons**<br><img width="1920" height="1080" alt="Theme_Blue_Hexagons" src="https://github.com/user-attachments/assets/064d7e29-159d-43e5-bf32-c513d7775234" /> | | |
 
-<br><br>
 
-# Hardware Representation
+## Hardware Representation
 | **DEVICE** | **ILLUSTRATION** |
 | :---: | :---: |
 | <img width="1920" height="1080" alt="HardwareDevice" src="https://github.com/user-attachments/assets/0b92d180-40cf-44e9-ad71-abf9cd0955fd" /> | <img width="1920" height="1080" alt="HardwareIllustration" src="https://github.com/user-attachments/assets/c6135654-5f8e-4bdc-ab97-1193af80732a" /> |
 | <em>A photograph of the actual hardware, sourced from online references and selected for the best image quality available.</em> | <em>A front-facing or top-down illustration, sourced from specialist websites or AI-generated to provide a consistent visual style across the navigation.</em> |
 
 
-## Hardware Representation : Device
+### Hardware Representation : Device
 <table>
   <tr>
     <th align="center">Museum Mode : ON</th>
@@ -80,7 +98,7 @@ A custom EmulationStation theme designed for:
 </table>
 
 
-## Hardware Representation : ILLUSTRATION
+### Hardware Representation : ILLUSTRATION
 <table>
   <tr>
     <td align="center"><img width="1920" height="1080" alt="Illustration1" src="https://github.com/user-attachments/assets/e21bdace-ae61-45da-af44-cc59171f304b" /></td>
@@ -255,6 +273,7 @@ The options below control which systems are covered; broader coverage may slow d
   </tr>
 </table>
 <br><br>
+
 
 ## Gamelist View Options : Grouped Auto Collections textual information
 The same EmulationStation limitation described above also applies to grouped auto collections: textual information such as descriptions, regions, release years, collection names, and publishers are not automatically available in gamelist views.
