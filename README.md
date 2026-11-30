@@ -23,35 +23,35 @@
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Soft Mask)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/ab09a9f6-bef8-4fa3-a0e2-995b6e77d0f9" controls></video></td>
+	  <td align="center"><em>Video coming soon</em></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (RGB Mask)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/4a723cc2-d085-49db-9bd4-17437a8240c0" controls></video></td>
+	  <td align="center"><em>Video coming soon</em></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Scanline)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/670b8ec8-5902-40ce-a0a8-7b2f148f6f15" controls></video></td>
+	  <td align="center"><em>Video coming soon</em></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Scanline + Soft Mask)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/25dd8bba-7f0d-43b3-967a-b4c51a60d19f" controls></video></td>
+	  <td align="center"><em>Video coming soon</em></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Scanline + RGB Mask)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/e8f1826f-a944-4445-833c-f96257274bbc" controls></video></td>
+	  <td align="center"><em>Video coming soon</em></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
