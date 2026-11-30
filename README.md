@@ -5,25 +5,18 @@
 
 
 
-
-
-
-
-
-
-
 <table>
 	<tr>
 	  <td rowspan="16" align="left"><code>Video Effect</code></td>
 	  <td rowspan="2" align="left"><code>Auto</code></td>
-	  <td align="center"><video src="" controls></video></td>
+	  <td align="center"><em>Video coming soon</em></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>LCD Pixel Grid/Dot-Matrix</code></td>
-	  <td align="center"><video src="" controls></video></td>
+	  <td align="center"><em>Video coming soon</em></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
@@ -65,7 +58,7 @@
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>Off</code></td>
-	  <td align="center"><video src="" controls></video></td>
+	  <td align="center"><em>Video coming soon</em></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
