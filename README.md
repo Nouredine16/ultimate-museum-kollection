@@ -89,23 +89,9 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
   <tr>
     <td rowspan="4" align="left"><code>Video Curvature</code></td>
-    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/59051221-6879-45e0-bdf9-7c5575dfa693" controls></video></td>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/1e7519f6-2a11-4fb6-beb5-3ba9dc97c48e" controls></video></td>
   </tr>
   <tr>
     <td align="left"><code>Auto</code></td>
@@ -123,7 +109,7 @@ Curvature is not applied to collection videos in AUTO mode. Collections such as 
   
   <tr>
     <td rowspan="4" align="left"><code>Video Reflection</code></td>
-    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/efe508cf-70cc-41a1-abe9-495a807da905" controls></video></td>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/32657fa7-2b01-4ffd-8cf4-79d3afea2003" controls></video></td>
   </tr>
   <tr>
     <td align="left"><code>Auto</code></td>
@@ -139,10 +125,6 @@ The space available for the reflection varies according to the system view and t
     <td align="left"><em>The reflection effect is applied to all videos, regardless of which system or collection is displayed or which system view is in use. Depending on the system view and the elements displayed, the video may appear smaller when the reflection is enabled.</em></td>
   </tr>
 </table>
-
-
-
-
 
 
 
@@ -205,7 +187,7 @@ A custom EmulationStation theme designed for:
     <th align="center">Museum Mode : OFF</th>
   </tr>
   <tr>
-    <td align="center"><video src="https://github.com/user-attachments/assets/7ad6d4ad-9925-4443-b56b-ca8ece7c19dd" controls></video></td>
+    <td align="center"><video src="https://github.com/user-attachments/assets/01d58ac7-9a5f-4030-9072-e6d2c0460ba6" controls></video></td>
     <td align="center"><img width="1920" height="1080" alt="DeviceLoopOff" src="https://github.com/user-attachments/assets/9bdb3a64-561a-4eb9-b46a-66fa6e31aa6f" /></td>
   </tr>
   <tr>
@@ -259,10 +241,22 @@ When the options are set to AUTO, the theme automatically applies the predefined
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 ## Gamelist View GRID & GRID Detailed Options
 <table>
   <tr>
-    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/e89c8cfc-830a-40c3-a592-7e56d6c21a49" controls></video></td>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/161cec60-7a52-443b-9778-2cbc07392c7b" controls></video></td>
   </tr>
   <tr>
     <td align="left"><code>Size Box</code></td>
@@ -290,7 +284,7 @@ The options below control which systems are covered; broader coverage may slow d
 
 <table>
   <tr>
-    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/a3f74912-c0b2-4b39-b1af-ec7f61c930a9" controls></video></td>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/64e148fd-bce0-43d3-bb40-0f06178fe43f" controls></video></td>
   </tr>
   <tr>
     <td align="left"><code>Disabled</code></td>
@@ -314,7 +308,7 @@ Only some auto collections support automatic grouping; which ones are grouped de
 
 <table>
   <tr>
-    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/c00242c1-c64a-44b9-bf55-f621a61295ce" controls></video></td>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/356a3d53-6370-457c-a821-615cee713475" controls></video></td>
   </tr>
   <tr>
     <td align="left"><code>Disabled</code></td>
@@ -332,7 +326,7 @@ The same EmulationStation limitation described above also applies to grouped cus
 
 <table>
   <tr>
-    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/bcdf8552-a355-4e22-b6f3-e7d7b8b00a9a" controls></video></td>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/659606ad-3c4c-4927-bcee-7f061d343f7f" controls></video></td>
   </tr>
   <tr>
     <td align="left"><code>Disabled</code></td>
