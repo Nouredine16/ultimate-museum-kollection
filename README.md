@@ -13,6 +13,7 @@
 
 
 
+
 <table>
 	<tr>
 	  <td rowspan="16" align="left"><code>Video Effect</code></td>
@@ -24,21 +25,14 @@
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>LCD Pixel Grid/Dot-Matrix</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/56260197-5485-4848-a8bd-a93080b36f30" controls></video>
-
-
-
-
-
-
-</td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/56260197-5485-4848-a8bd-a93080b36f30" controls></video></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Soft Mask)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/740e1e6b-a720-4286-bb46-9c61acb6970d" controls></video></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/0d62735f-5c2b-456c-b5f5-7ad3b3f85ae4" controls></video></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
@@ -52,21 +46,21 @@
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Scanline)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/27a8c10f-fc29-4d15-a3a8-5c4f85b5e9cc" controls></video></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/f0527ea4-65bd-4c89-ba9a-f4f23fd3bcf3" controls></video></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Scanline + Soft Mask)</code></td>
-	  <td align="center"><em>Video coming soon</em></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/8a61c5ae-04aa-4732-9611-6b7f9060271f" controls></video></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Scanline + RGB Mask)</code></td>
-	  <td align="center"><em>Video coming soon</em></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/101f575a-a4b4-4681-9fd0-64d22dc881c0" controls></video></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
@@ -78,7 +72,6 @@
 	<tr>
 	  <td align="left"><em>Description here</em></td>
 	</tr>
-
 
 
 
