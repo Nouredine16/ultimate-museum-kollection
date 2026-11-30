@@ -4,10 +4,10 @@
 	<tr>
 	  <td rowspan="16" align="left"><code>Video Effect</code></td>
 	  <td rowspan="2" align="left"><code>Auto</code></td>
-	  <td align="center"><em>Video coming soon</em></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/2eca5584-89e1-43c3-848a-b5d04df4c72f" controls></video></td>
 	</tr>
 	<tr>
-	  <td align="left"><em>Description here</em></td>
+	  <td align="left"><em>In AUTO mode, the theme applies a predefined video effect and curvature for each system. Collections are excluded because EmulationStation does not identify which system the currently playing video belongs to.</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>LCD Pixel Grid/Dot-Matrix</code></td>
@@ -53,11 +53,15 @@
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>Off</code></td>
-	  <td align="center"><em>Video coming soon</em></td>
+	  <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/f0782cdc-fdff-4fb0-8f1d-4b15ec53ad71" controls></video></td>
 	</tr>
 	<tr>
-	  <td align="left"><em>Disables all preset video effects, curvature and reflection remain controlled by their separate options. The image retains only a very slight darkening and a very slight increase in color saturation.</em></td>
+	  <td align="left"><em>Disables the video effects and curvature. Reflection is controlled independently. The image retains only a very slight darkening and increase in color saturation.</em></td>
 	</tr>
+
+
+
+
 
 
 
