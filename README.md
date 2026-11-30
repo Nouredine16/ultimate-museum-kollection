@@ -1,47 +1,129 @@
 # Ultimate-Museum-Kollection
 
 <table>
-  <tr>
-    <td colspan="2" align="center"><video src="" controls></video></td>
-  </tr>
-  <tr>
-    <td align="left"><code>Video Effect</code></td>
-    <td align="left"><em></em></td>
-  </tr>
+	<tr>
+	  <td rowspan="16" align="left"><code>Video Effect</code></td>
+	  <td rowspan="2" align="left"><code>Auto</code></td>
+	  <td align="center"><video src="" controls></video></td>
+	</tr>
+	<tr>
+	  <td align="left"><em>Description here</em></td>
+	</tr>
+	<tr>
+	  <td rowspan="2" align="left"><code>LCD Pixel Grid/Dot-Matrix</code></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/d1b515e2-c392-4aa1-b77d-7361e2fd05c7" controls></video></td>
+	</tr>
+	<tr>
+	  <td align="left"><em>Description here</em></td>
+	</tr>
+	<tr>
+	  <td rowspan="2" align="left"><code>CRT (Soft Mask)</code></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/a85fd1c0-6f63-40ba-a7a0-4027c5ac6833" controls></video></td>
+	</tr>
+	<tr>
+	  <td align="left"><em>Description here</em></td>
+	</tr>
+	<tr>
+	  <td rowspan="2" align="left"><code>CRT (RGB Mask)</code></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/4a723cc2-d085-49db-9bd4-17437a8240c0" controls></video></td>
+	</tr>
+	<tr>
+	  <td align="left"><em>Description here</em></td>
+	</tr>
+	<tr>
+	  <td rowspan="2" align="left"><code>CRT (Scanline)</code></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/670b8ec8-5902-40ce-a0a8-7b2f148f6f15" controls></video></td>
+	</tr>
+	<tr>
+	  <td align="left"><em>Description here</em></td>
+	</tr>
+	<tr>
+	  <td rowspan="2" align="left"><code>CRT (Scanline + Soft Mask)</code></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/25dd8bba-7f0d-43b3-967a-b4c51a60d19f" controls></video></td>
+	</tr>
+	<tr>
+	  <td align="left"><em>Description here</em></td>
+	</tr>
+	<tr>
+	  <td rowspan="2" align="left"><code>CRT (Scanline + RGB Mask)</code></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/e8f1826f-a944-4445-833c-f96257274bbc" controls></video></td>
+	</tr>
+	<tr>
+	  <td align="left"><em>Description here</em></td>
+	</tr>
+	<tr>
+	  <td rowspan="2" align="left"><code>Off</code></td>
+	  <td align="center"><video src="" controls></video></td>
+	</tr>
+	<tr>
+	  <td align="left"><em>Description here</em></td>
+	</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   <tr>
     <td rowspan="4" align="left"><code>Video Curvature</code></td>
     <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/59051221-6879-45e0-bdf9-7c5575dfa693" controls></video></td>
   </tr>
   <tr>
     <td align="left"><code>Auto</code></td>
-    <td align="left"><em>pppp</em></td>
-   </tr> 
+    <td align="left"><em>In AUTO mode, the curvature effect is applied to videos from systems originally designed for CRT televisions or arcade cabinets. It is disabled for modern consoles designed for flat-screen TVs, handheld consoles, and certain virtual systems, such as Visual Pinball, which uses a 16:9 aspect ratio.<br><br>
+Curvature is not applied to collection videos in AUTO mode. Collections such as Favorites may contain games from several systems, and EmulationStation does not identify the system associated with the video currently playing. As a result, the theme cannot determine which curvature setting to apply.</em></td>
+  </tr> 
   <tr>
     <td align="left"><code>No</code></td>
-    <td align="left"><em>pppp</em></td>
+    <td align="left"><em>The curvature effect is disabled for every video, regardless of the selected system or collection.</em></td>
   </tr>
   <tr>
     <td align="left"><code>Yes</code></td>
-    <td align="left"><em>pppp</em></td>
+    <td align="left"><em>The curvature effect is applied to every video, regardless of the selected system or collection.</em></td>
   </tr>
   
   <tr>
     <td rowspan="4" align="left"><code>Video Reflection</code></td>
-    <td colspan="2" align="center"><video src="" controls></video></td>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/efe508cf-70cc-41a1-abe9-495a807da905" controls></video></td>
   </tr>
   <tr>
     <td align="left"><code>Auto</code></td>
-    <td align="left"><em>pppp</em></td>
+    <td align="left"><em>Unlike curvature, reflection does not depend on the system or collection being displayed. In AUTO mode, it depends on the space available in the view and is applied only when the video can remain large enough.<br><br>
+The space available for the reflection varies according to the system view and the elements displayed, such as the hardware image, figurine, and description. In GRID views, there is not enough room for the reflection without making the video too small.</em></td>
    </tr> 
   <tr>
     <td align="left"><code>No</code></td>
-    <td align="left"><em>pppp</em></td>
+    <td align="left"><em>The reflection effect is disabled for all videos, regardless of which system or collection is displayed or which system view is in use.</em></td>
   </tr>
   <tr>
     <td align="left"><code>Yes</code></td>
-    <td align="left"><em>pppp</em></td>
+    <td align="left"><em>The reflection effect is applied to all videos, regardless of which system or collection is displayed or which system view is in use. Depending on the system view and the elements displayed, the video may appear smaller when the reflection is enabled.</em></td>
   </tr>
 </table>
+
+
+
+
+
+
 
 
 
@@ -244,6 +326,8 @@ The same EmulationStation limitation described above also applies to grouped cus
     <td align="left"><em>Displays information for approximately 470 Custom Collections in total, including the 200 in the Popular set (about 270 additional collections). Navigation may be moderately slower.</em></td>
   </tr>
 </table>
+
+
 
 
 
