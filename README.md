@@ -1,122 +1,5 @@
 # Ultimate-Museum-Kollection
 
-<table>
-	<tr>
-	  <td rowspan="16" align="left"><code>Video Effect</code></td>
-	  <td rowspan="2" align="left"><code>Auto</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/2eca5584-89e1-43c3-848a-b5d04df4c72f" controls></video></td>
-	</tr>
-	<tr>
-	  <td align="left"><em>In AUTO mode, the theme applies a predefined video effect and curvature for each system. Collections are excluded because EmulationStation does not identify which system the currently playing video belongs to.</em></td>
-	</tr>
-	<tr>
-	  <td rowspan="2" align="left"><code>LCD Pixel Grid/Dot-Matrix</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/56260197-5485-4848-a8bd-a93080b36f30" controls></video></td>
-	</tr>
-	<tr>
-	  <td align="left"><em>Applies an LCD pixel-grid effect to selected handheld consoles, adding a square pixel pattern with subtle gaps and slightly increased color saturation. No curvature is applied in AUTO mode. The effect is less suitable for newer handheld systems such as the Nintendo 3DS, PSP, and Nintendo DS, so these systems are excluded from this preset.</em></td>
-	</tr>
-	<tr>
-	  <td rowspan="2" align="left"><code>CRT (Soft Mask)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/0d62735f-5c2b-456c-b5f5-7ad3b3f85ae4" controls></video></td>
-	</tr>
-	<tr>
-	  <td align="left"><em>Applies a soft CRT look with a fine pixel texture and slightly brighter, more saturated colors. Its video curvature is more pronounced than in the RGB Mask mode. In AUTO mode, it is used for 8-bit and 16-bit consoles, classic computers, and arcade emulators such as FinalBurn Neo and MAME.</em></td>
-	</tr>
-	<tr>
-	  <td rowspan="2" align="left"><code>CRT (RGB Mask)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/5bad8a8c-900b-4bb9-8586-c198099f9d6e" controls></video></td>
-	</tr>
-	<tr>
-	  <td align="left"><em>Applies a fine repeating pattern of red, green, and blue pixels to evoke a CRT display. The image is slightly brighter and more saturated, with less curvature than the Soft Mask effect. In AUTO mode, this effect is assigned to selected 32-bit and 64-bit consoles, later arcade hardware such as Naomi, Model 2, Model 3, and Triforce</em></td>
-	</tr>
-	<tr>
-	  <td rowspan="2" align="left"><code>CRT (Scanline)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/f0527ea4-65bd-4c89-ba9a-f4f23fd3bcf3" controls></video></td>
-	</tr>
-	<tr>
-	  <td align="left"><em>Adds horizontal scanlines with a slight color-saturation boost to recreate the look of early CRT displays. In AUTO mode, this effect is assigned mainly to 8-bit consoles and classic computers, along with selected 16-bit systems such as Amiga. It also applies a moderate curvature effect to the video.</em></td>
-	</tr>
-	<tr>
-	  <td rowspan="2" align="left"><code>CRT (Scanline + Soft Mask)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/8a61c5ae-04aa-4732-9611-6b7f9060271f" controls></video></td>
-	</tr>
-	<tr>
-	  <td align="left"><em>Combines a soft CRT pixel texture with subtle horizontal scanlines, a slight brightness and saturation boost, and moderate video curvature. In AUTO mode, it is assigned to classic computers and selected consoles spanning the 8-bit to 32-bit generations.</em></td>
-	</tr>
-	<tr>
-	  <td rowspan="2" align="left"><code>CRT (Scanline + RGB Mask)</code></td>
-	  <td align="center"><video src="https://github.com/user-attachments/assets/101f575a-a4b4-4681-9fd0-64d22dc881c0" controls></video></td>
-	</tr>
-	<tr>
-	  <td align="left"><em>Adds a fine repeating pattern of red, green, and blue pixels with subtle horizontal scanlines to evoke a CRT display. It slightly increases color saturation and applies gentle video curvature. In AUTO mode, it is used across a varied selection of computer, console, and other systems, from 8-bit platforms to later hardware such as Atari Jaguar and GameCube.</em></td>
-	</tr>
-	<tr>
-	  <td rowspan="2" align="left"><code>Off</code></td>
-	  <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/f0782cdc-fdff-4fb0-8f1d-4b15ec53ad71" controls></video></td>
-	</tr>
-	<tr>
-	  <td align="left"><em>Disables the video effects and curvature. Reflection is controlled independently. The image retains only a very slight darkening and increase in color saturation.</em></td>
-	</tr>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  <tr>
-    <td rowspan="4" align="left"><code>Video Curvature</code></td>
-    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/1e7519f6-2a11-4fb6-beb5-3ba9dc97c48e" controls></video></td>
-  </tr>
-  <tr>
-    <td align="left"><code>Auto</code></td>
-    <td align="left"><em>In AUTO mode, the curvature effect is applied to videos from systems originally designed for CRT televisions or arcade cabinets. It is disabled for modern consoles designed for flat-screen TVs, handheld consoles, and certain virtual systems, such as Visual Pinball, which uses a 16:9 aspect ratio.<br><br>
-Curvature is not applied to collection videos in AUTO mode. Collections such as Favorites may contain games from several systems, and EmulationStation does not identify the system associated with the video currently playing. As a result, the theme cannot determine which curvature setting to apply.</em></td>
-  </tr> 
-  <tr>
-    <td align="left"><code>No</code></td>
-    <td align="left"><em>The curvature effect is disabled for every video, regardless of the selected system or collection.</em></td>
-  </tr>
-  <tr>
-    <td align="left"><code>Yes</code></td>
-    <td align="left"><em>The curvature effect is applied to every video, regardless of the selected system or collection.</em></td>
-  </tr>
-  
-  <tr>
-    <td rowspan="4" align="left"><code>Video Reflection</code></td>
-    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/32657fa7-2b01-4ffd-8cf4-79d3afea2003" controls></video></td>
-  </tr>
-  <tr>
-    <td align="left"><code>Auto</code></td>
-    <td align="left"><em>Unlike curvature, reflection does not depend on the system or collection being displayed. In AUTO mode, it depends on the space available in the view and is applied only when the video can remain large enough.<br><br>
-The space available for the reflection varies according to the system view and the elements displayed, such as the hardware image, figurine, and description. In GRID views, there is not enough room for the reflection without making the video too small.</em></td>
-   </tr> 
-  <tr>
-    <td align="left"><code>No</code></td>
-    <td align="left"><em>The reflection effect is disabled for all videos, regardless of which system or collection is displayed or which system view is in use.</em></td>
-  </tr>
-  <tr>
-    <td align="left"><code>Yes</code></td>
-    <td align="left"><em>The reflection effect is applied to all videos, regardless of which system or collection is displayed or which system view is in use. Depending on the system view and the elements displayed, the video may appear smaller when the reflection is enabled.</em></td>
-  </tr>
-</table>
-
-
 
 
 
@@ -227,6 +110,87 @@ When the options are set to AUTO, the theme automatically applies the predefined
 
 
 
+<table>
+  <tr>
+    <th colspan="2" align="center">Video Effect</th>
+  </tr>
+  <tr>
+    <td align="center"><video src="https://github.com/user-attachments/assets/2eca5584-89e1-43c3-848a-b5d04df4c72f" controls></video></td>
+    <td align="center"><video src="https://github.com/user-attachments/assets/56260197-5485-4848-a8bd-a93080b36f30" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left" valign="top"><code>Auto:</code> <em>In AUTO mode, the theme applies a predefined video effect and curvature for each system. Collections are excluded because EmulationStation does not identify which system the currently playing video belongs to.</em></td>
+    <td align="left" valign="top"><code>LCD Pixel Grid/Dot-Matrix:</code> <em>Applies an LCD pixel-grid effect to selected handheld consoles, adding a square pixel pattern with subtle gaps and slightly increased color saturation. No curvature is applied in AUTO mode. The effect is less suitable for newer handheld systems such as the Nintendo 3DS, PSP, and Nintendo DS, so these systems are excluded from this preset.</em></td>
+  </tr>
+  <tr>
+    <td align="center"><video src="https://github.com/user-attachments/assets/0d62735f-5c2b-456c-b5f5-7ad3b3f85ae4" controls></video></td>
+    <td align="center"><video src="https://github.com/user-attachments/assets/5bad8a8c-900b-4bb9-8586-c198099f9d6e" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left" valign="top"><code>CRT (Soft Mask):</code> <em>Applies a soft CRT look with a fine pixel texture and slightly brighter, more saturated colors. Its video curvature is more pronounced than in the RGB Mask mode. In AUTO mode, it is used for 8-bit and 16-bit consoles, classic computers, and arcade emulators such as FinalBurn Neo and MAME.</em></td>
+    <td align="left" valign="top"><code>CRT (RGB Mask):</code> <em>Applies a fine repeating pattern of red, green, and blue pixels to evoke a CRT display. The image is slightly brighter and more saturated, with less curvature than the Soft Mask effect. In AUTO mode, this effect is assigned to selected 32-bit and 64-bit consoles, later arcade hardware such as Naomi, Model 2, Model 3, and Triforce.</em></td>
+  </tr>
+  <tr>
+    <td align="center"><video src="https://github.com/user-attachments/assets/f0527ea4-65bd-4c89-ba9a-f4f23fd3bcf3" controls></video></td>
+    <td align="center"><video src="https://github.com/user-attachments/assets/8a61c5ae-04aa-4732-9611-6b7f9060271f" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left" valign="top"><code>CRT (Scanline):</code> <em>Adds horizontal scanlines with a slight color-saturation boost to recreate the look of early CRT displays. In AUTO mode, this effect is assigned mainly to 8-bit consoles and classic computers, along with selected 16-bit systems such as Amiga. It also applies a moderate curvature effect to the video.</em></td>
+    <td align="left" valign="top"><code>CRT (Scanline + Soft Mask):</code> <em>Combines a soft CRT pixel texture with subtle horizontal scanlines, a slight brightness and saturation boost, and moderate video curvature. In AUTO mode, it is assigned to classic computers and selected consoles spanning the 8-bit to 32-bit generations.</em></td>
+  </tr>
+  <tr>
+    <td align="center"><video src="https://github.com/user-attachments/assets/101f575a-a4b4-4681-9fd0-64d22dc881c0" controls></video></td>
+    <td align="center"><video src="https://github.com/user-attachments/assets/f0782cdc-fdff-4fb0-8f1d-4b15ec53ad71" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left" valign="top"><code>CRT (Scanline + RGB Mask):</code> <em>Adds a fine repeating pattern of red, green, and blue pixels with subtle horizontal scanlines to evoke a CRT display. It slightly increases color saturation and applies gentle video curvature. In AUTO mode, it is used across a varied selection of computer, console, and other systems, from 8-bit platforms to later hardware such as Atari Jaguar and GameCube.</em></td>
+    <td align="left" valign="top"><code>Off:</code> <em>Disables the video effects and curvature. Reflection is controlled independently. The image retains only a very slight darkening and increase in color saturation.</em></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2" align="center">Video Curvature</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/1e7519f6-2a11-4fb6-beb5-3ba9dc97c48e" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Auto</code></td>
+    <td align="left"><em>In AUTO mode, the curvature effect is applied to videos from systems originally designed for CRT televisions or arcade cabinets. It is disabled for modern consoles designed for flat-screen TVs, handheld consoles, and certain virtual systems, such as Visual Pinball, which uses a 16:9 aspect ratio.<br><br>
+Curvature is not applied to collection videos in AUTO mode. Collections such as Favorites may contain games from several systems, and EmulationStation does not identify the system associated with the video currently playing. As a result, the theme cannot determine which curvature setting to apply.</em></td>
+  </tr>
+  <tr>
+    <td align="left"><code>No</code></td>
+    <td align="left"><em>The curvature effect is disabled for every video, regardless of the selected system or collection.</em></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Yes</code></td>
+    <td align="left"><em>The curvature effect is applied to every video, regardless of the selected system or collection.</em></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2" align="center">Video Reflection</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><video src="https://github.com/user-attachments/assets/32657fa7-2b01-4ffd-8cf4-79d3afea2003" controls></video></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Auto</code></td>
+    <td align="left"><em>Unlike curvature, reflection does not depend on the system or collection being displayed. In AUTO mode, it depends on the space available in the view and is applied only when the video can remain large enough.<br><br>
+The space available for the reflection varies according to the system view and the elements displayed, such as the hardware image, figurine, and description. In GRID views, there is not enough room for the reflection without making the video too small.</em></td>
+  </tr>
+  <tr>
+    <td align="left"><code>No</code></td>
+    <td align="left"><em>The reflection effect is disabled for all videos, regardless of which system or collection is displayed or which system view is in use.</em></td>
+  </tr>
+  <tr>
+    <td align="left"><code>Yes</code></td>
+    <td align="left"><em>The reflection effect is applied to all videos, regardless of which system or collection is displayed or which system view is in use. Depending on the system view and the elements displayed, the video may appear smaller when the reflection is enabled.</em></td>
+  </tr>
+</table>
 
 
 
