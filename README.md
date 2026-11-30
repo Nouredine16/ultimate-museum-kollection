@@ -1,26 +1,30 @@
 # Ultimate-Museum-Kollection
 
-
-
-
-
-
-
-
 A custom EmulationStation theme designed for:
-- [Batocera](https://batocera.org/).
+- [Batocera](https://batocera.org/).<br><br>
+
 
 # Technical specifications
 - Designed specifically for a 16:9 aspect ratio (1920 × 1080); other aspect ratios are not yet supported.
-- Intended for PC systems; its visual effects may be demanding on lower-powered hardware.
+- Intended for PC systems; its visual effects may be demanding on lower-powered hardware.<br><br>
+
 
 # Features
+- 7 background themes: Windows XP, Blue Cardboard, White Marble, Gray Wood, Green Grass, Carbon Fiber, and Blue Hexagons.
 - 13 customizable system views, with 199 display configurations in total:
   - 11 views offer 16 combinations each. The hardware image, figurine, randomly selected system video, and description can each be shown or hidden independently.
   - Grid 15 offers 15 combinations because all four elements cannot be displayed at the same time.
   - Horizontal (Logo + Figurine) offers 8 combinations. The figurine is already part of the view, so it cannot be enabled as a separate element without appearing twice.
 - 6 Gamelist views.
+- 100% metadata coverage for Batocera v44 systems and automatic collections, including hardware images, figurines, icons, media illustrations, controller images, and descriptions.
+- An information-rich system panel that brings key details together at a glance: system icon and name, hardware type, publisher, release year, country of origin, total, played, and favorite game counts, last-played information, and the most-played game.
+- System descriptions available in 7 languages: English, French, German, Spanish, Italian, Portuguese, and Russian.
 
+
+
+
+
+<br><br>
 # System Views
 | **Vertical** <br> <img width="1920" height="1080" alt="SystemView_Vertical" src="https://github.com/user-attachments/assets/51af54c4-5039-490a-b4f8-d339be403ad5" /> | **Vertical (Right)**<br> <img width="1920" height="1080" alt="SystemView_Vertical_R" src="https://github.com/user-attachments/assets/1ead0cc1-3d65-4e73-b82b-aae059d3ee33" /> |
 | :---: | :---: |
