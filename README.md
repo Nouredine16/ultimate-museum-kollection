@@ -1,19 +1,5 @@
 # Ultimate-Museum-Kollection
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table>
 	<tr>
 	  <td rowspan="16" align="left"><code>Video Effect</code></td>
@@ -28,49 +14,49 @@
 	  <td align="center"><video src="https://github.com/user-attachments/assets/56260197-5485-4848-a8bd-a93080b36f30" controls></video></td>
 	</tr>
 	<tr>
-	  <td align="left"><em>Description here</em></td>
+	  <td align="left"><em>Applies an LCD pixel-grid effect to selected handheld consoles, adding a square pixel pattern with subtle gaps and slightly increased color saturation. No curvature is applied in AUTO mode. The effect is less suitable for newer handheld systems such as the Nintendo 3DS, PSP, and Nintendo DS, so these systems are excluded from this preset.</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Soft Mask)</code></td>
 	  <td align="center"><video src="https://github.com/user-attachments/assets/0d62735f-5c2b-456c-b5f5-7ad3b3f85ae4" controls></video></td>
 	</tr>
 	<tr>
-	  <td align="left"><em>Description here</em></td>
+	  <td align="left"><em>Applies a soft CRT look with a fine pixel texture and slightly brighter, more saturated colors. Its video curvature is more pronounced than in the RGB Mask mode. In AUTO mode, it is used for 8-bit and 16-bit consoles, classic computers, and arcade emulators such as FinalBurn Neo and MAME.</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (RGB Mask)</code></td>
 	  <td align="center"><video src="https://github.com/user-attachments/assets/5bad8a8c-900b-4bb9-8586-c198099f9d6e" controls></video></td>
 	</tr>
 	<tr>
-	  <td align="left"><em>Description here</em></td>
+	  <td align="left"><em>Applies a fine repeating pattern of red, green, and blue pixels to evoke a CRT display. The image is slightly brighter and more saturated, with less curvature than the Soft Mask effect. In AUTO mode, this effect is assigned to selected 32-bit and 64-bit consoles, later arcade hardware such as Naomi, Model 2, Model 3, and Triforce</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Scanline)</code></td>
 	  <td align="center"><video src="https://github.com/user-attachments/assets/f0527ea4-65bd-4c89-ba9a-f4f23fd3bcf3" controls></video></td>
 	</tr>
 	<tr>
-	  <td align="left"><em>Description here</em></td>
+	  <td align="left"><em>Adds horizontal scanlines with a slight color-saturation boost to recreate the look of early CRT displays. In AUTO mode, this effect is assigned mainly to 8-bit consoles and classic computers, along with selected 16-bit systems such as Amiga. It also applies a moderate curvature effect to the video.</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Scanline + Soft Mask)</code></td>
 	  <td align="center"><video src="https://github.com/user-attachments/assets/8a61c5ae-04aa-4732-9611-6b7f9060271f" controls></video></td>
 	</tr>
 	<tr>
-	  <td align="left"><em>Description here</em></td>
+	  <td align="left"><em>Combines a soft CRT pixel texture with subtle horizontal scanlines, a slight brightness and saturation boost, and moderate video curvature. In AUTO mode, it is assigned to classic computers and selected consoles spanning the 8-bit to 32-bit generations.</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Scanline + RGB Mask)</code></td>
 	  <td align="center"><video src="https://github.com/user-attachments/assets/101f575a-a4b4-4681-9fd0-64d22dc881c0" controls></video></td>
 	</tr>
 	<tr>
-	  <td align="left"><em>Description here</em></td>
+	  <td align="left"><em>Adds a fine repeating pattern of red, green, and blue pixels with subtle horizontal scanlines to evoke a CRT display. It slightly increases color saturation and applies gentle video curvature. In AUTO mode, it is used across a varied selection of computer, console, and other systems, from 8-bit platforms to later hardware such as Atari Jaguar and GameCube.</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>Off</code></td>
 	  <td align="center"><em>Video coming soon</em></td>
 	</tr>
 	<tr>
-	  <td align="left"><em>Description here</em></td>
+	  <td align="left"><em>Disables all preset video effects, curvature and reflection remain controlled by their separate options. The image retains only a very slight darkening and a very slight increase in color saturation.</em></td>
 	</tr>
 
 
