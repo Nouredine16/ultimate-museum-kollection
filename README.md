@@ -5,6 +5,7 @@
 
 
 
+
 <table>
 	<tr>
 	  <td rowspan="16" align="left"><code>Video Effect</code></td>
@@ -30,7 +31,7 @@
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (RGB Mask)</code></td>
-	  <td align="center"><em>Video coming soon</em></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/a16adb14-919e-4eb0-ace3-674de7f2bfb3" controls></video></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
