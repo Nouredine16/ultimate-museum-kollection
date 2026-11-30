@@ -16,14 +16,14 @@
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>LCD Pixel Grid/Dot-Matrix</code></td>
-	  <td align="center"><em>Video coming soon</em></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/3fccb5fb-74f6-4cdf-89cf-8b66c28d50ab" controls></video></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Soft Mask)</code></td>
-	  <td align="center"><em>Video coming soon</em></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/740e1e6b-a720-4286-bb46-9c61acb6970d" controls></video></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
@@ -63,6 +63,14 @@
 	<tr>
 	  <td align="left"><em>Description here</em></td>
 	</tr>
+
+
+
+
+
+
+
+
 
 
 
