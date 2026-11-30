@@ -21,7 +21,7 @@ A custom EmulationStation theme designed for:
 - System descriptions available in 7 languages: English, French, German, Spanish, Italian, Portuguese, and Russian.
 - Extensive theme customization, including a choice of 13 controller button options for the footer and the colors of interface lines, the clock, system statistics icons, and game statistics icons.
 - More than 1,500 custom collections:
-  - **Collection types:** around 95% focus on a game series or franchise, such as Kirby, Mario, or Tekken. The remaining 5% focus on game publishers, such as Ubisoft or Infogrames.
+  - **Collection types:** around 95% focus on game series or franchises, such as Kirby, Mario, Tekken, etc. The remaining 5% focus on game publishers, such as Ubisoft, Infogrames, etc.
   - **Image metadata for each collection:** a logo, an illustration, an icon, and a figurine.
   - **Text metadata for each collection:** a description, a publisher name and its country of origin, a creation year, and a correctly formatted collection name.
 
