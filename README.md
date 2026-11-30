@@ -6,6 +6,9 @@
 
 
 
+
+
+
 <table>
 	<tr>
 	  <td rowspan="16" align="left"><code>Video Effect</code></td>
@@ -38,7 +41,7 @@
 	</tr>
 	<tr>
 	  <td rowspan="2" align="left"><code>CRT (Scanline)</code></td>
-	  <td align="center"><em>Video coming soon</em></td>
+	  <td align="center"><video src="https://github.com/user-attachments/assets/27a8c10f-fc29-4d15-a3a8-5c4f85b5e9cc" controls></video></td>
 	</tr>
 	<tr>
 	  <td align="left"><em>Description here</em></td>
