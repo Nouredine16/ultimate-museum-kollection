@@ -19,7 +19,7 @@ A custom EmulationStation theme designed for:
 - 100% metadata coverage for Batocera v44 systems and automatic collections, including hardware images, figurines, icons, media illustrations, controller images, and descriptions.
 - An information-rich system panel that brings key details together at a glance: system icon and name, hardware type, publisher, release year, country of origin, total, played, and favorite game counts, last-played information, and the most-played game.
 - System descriptions available in 7 languages: English, French, German, Spanish, Italian, Portuguese, and Russian.
-
+- Extensive theme customization, including a choice of 13 controller button options for the footer and the colors of interface lines, the clock, system statistics icons, and game statistics icons.
 
 
 
@@ -299,17 +299,18 @@ The same EmulationStation limitation described above also applies to grouped cus
     <td align="left"><em>Displays information for approximately 470 Custom Collections in total, including the 200 in the Popular set (about 270 additional collections). Navigation may be moderately slower.</em></td>
   </tr>
 </table>
+<br><br>
 
 
 
-
-
-
-
-
-
-
-
+## Credits and Acknowledgements
+- [es-theme-neutral](https://github.com/Mattersons/es-theme-neutral) by [Mattersons](https://github.com/Mattersons) — provided the inspiration and foundation for this theme.
+- [LaunchBox Forums](https://forums.launchbox-app.com/) — the primary source for metadata.
+- [DX_Theme_Figurines_Add-On](https://github.com/Snapouille/DX_Theme_Figurines_Add-On) — a community-driven figurine project. Thanks to [Snapouille](https://github.com/Snapouille) and all its contributors.
+- [ScreenScraper](https://www.screenscraper.fr/) — source for system illustrations, logos, and icons.
+- [Recalbox](https://www.recalbox.com/fr) — source for some system logos and illustrations.
+- [ckau-book](https://github.com/CkauNui/ckau-book) by [CkauNui](https://github.com/CkauNui) — the primary metadata reference for theme creators.
+- [ES-THEME-ARCADEPLANET](https://github.com/EvilDindon/ES-THEME-ARCADEPLANET) by [EvilDindon](https://github.com/EvilDindon) — for its outstanding controller illustrations.
 
 
 
