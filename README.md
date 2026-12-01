@@ -10,6 +10,25 @@ A custom EmulationStation theme designed for:
 - Current version: 1.00. Many additions are planned for the next release.
 <br><br>
 
+
+## Download
+- https://1fichier.com/?uyrh3aavjing0829ehgv
+- https://drive.google.com/file/d/1dIQBy3kcsIrzXnsDpwoQVKrXaSDO0r5o/view?usp=sharing
+- https://we.tl/t-V5OgrV55xhKckdR7
+
+<br><br>
+
+
+## Install
+- Copy <code>ultimate-museum-kollection.tar.gz</code> to <code>\\BATOCERA\share\themes</code>, then run this command from a Batocera terminal or through SSH:
+  - <code>tar -xzf /userdata/themes/ultimate-museum-kollection.tar.gz -C /userdata/themes</code>
+
+- This extracts the theme into <code>/userdata/themes/ultimate-museum-kollection</code> and preserves its symbolic links, which are at the core of the theme and are used for collections.
+
+<br><br>
+
+
+
 ## EmulationStation UI Settings
 <table>
   <tr>
