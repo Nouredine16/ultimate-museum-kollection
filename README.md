@@ -44,6 +44,7 @@ A custom EmulationStation theme designed for:
 
 
 ## Features
+- Over 2.5 GB, including 2,830 XML files and 12,259 images.
 - 7 background themes: Windows XP, Blue Cardboard, White Marble, Gray Wood, Green Grass, Carbon Fiber, and Blue Hexagons.
 - 13 customizable system views, with 199 display configurations in total:
   - 11 views offer 16 combinations each. The hardware image, figurine, randomly selected system video, and description can each be shown or hidden independently.
@@ -52,6 +53,7 @@ A custom EmulationStation theme designed for:
 - 6 Gamelist views.
 - 100% metadata coverage for Batocera v44 systems and automatic collections, including hardware images, figurines, icons, media illustrations, controller images, and descriptions.
 - An information-rich system panel that brings key details together at a glance: system icon and name, hardware type, publisher, release year, country of origin, total, played, and favorite game counts, last-played information, and the most-played game.
+- Japan, USA, and Europe variants are available for logos, icons, illustrations, controllers, and media.
 - System descriptions available in 7 languages: English, French, German, Spanish, Italian, Portuguese, and Russian.
 - Extensive theme customization, including a choice of 13 controller button options for the footer and the colors of interface lines, the clock, system statistics icons, and game statistics icons.
 - More than 1,500 custom collections:
