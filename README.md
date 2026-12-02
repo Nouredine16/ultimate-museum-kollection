@@ -66,7 +66,7 @@ A custom EmulationStation theme designed for:
 ## Themes
 <table>
   <tr>
-    <th colspan="3" align="center">Background Themes</th>
+    <th colspan="2" align="center">Background Themes</th>
   </tr>
   <tr>
     <th align="center">Windows XP</th>
@@ -106,7 +106,7 @@ A custom EmulationStation theme designed for:
 
 <table>
   <tr>
-    <th colspan="3" align="center">13 System Views</th>
+    <th colspan="2" align="center">13 System Views</th>
   </tr>
   <tr>
     <th align="center">Vertical Left</th>
