@@ -63,6 +63,7 @@ A custom EmulationStation theme designed for:
 
 <br><br>
 
+## Themes
 <table>
   <tr>
     <th align="center">Windows XP</th>
