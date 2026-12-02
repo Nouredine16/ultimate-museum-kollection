@@ -170,10 +170,36 @@ A custom EmulationStation theme designed for:
 
 
 ## GameList Views
-| **Detailed Box**<br> <img width="1920" height="1080" alt="GameListView_Detailed" src="https://github.com/user-attachments/assets/c3936f5d-8418-484e-b5e7-89a34c7b73d3" /> | **Detailed Figurine**<br> <img width="1920" height="1080" alt="GameListView_Detailed_fig" src="https://github.com/user-attachments/assets/281075c2-6428-4887-8844-92b82a60fa00" />  |
-| :---: | :---: |
-| **Detailed Box + Figurine**<br> <img width="1920" height="1080" alt="GameListView_Detailed_b_f" src="https://github.com/user-attachments/assets/725eb526-cf90-4dfb-aab3-f113cbaac901" /> | **Detailed Family**<br> <img width="1920" height="1080" alt="GameListView_Detailed_family" src="https://github.com/user-attachments/assets/68efea54-ec12-4f69-8417-92ea230e3fc8" /> |
-| **Grid**<br> <img width="1920" height="1080" alt="GameListView_Grid" src="https://github.com/user-attachments/assets/1a16d3b6-d647-4e6c-8485-34f80e4b5ed2" /> | **Grid Detailed**<br> <img width="1920" height="1080" alt="GameListView_Grid_d" src="https://github.com/user-attachments/assets/4081828f-7e44-4a96-a7da-3b1b6eb3b7c5" /> |
+
+<table>
+  <tr>
+    <th colspan="3" align="center">6 GameList Views</th>
+  </tr>
+  <tr>
+    <th align="center">Detailed (Box)</th>
+    <th align="center">Detailed (Figurine)</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="GameListView_Detailed" src="https://github.com/user-attachments/assets/c3936f5d-8418-484e-b5e7-89a34c7b73d3" /></td>
+    <td align="center"><img width="1920" height="1080" alt="GameListView_Detailed_fig" src="https://github.com/user-attachments/assets/281075c2-6428-4887-8844-92b82a60fa00" /></td>
+  </tr>
+  <tr>
+    <th align="center">Detailed (Box + Figurine)</th>
+    <th align="center">Detailed (Family)</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="GameListView_Detailed_b_f" src="https://github.com/user-attachments/assets/725eb526-cf90-4dfb-aab3-f113cbaac901" /></td>
+    <td align="center"><img width="1920" height="1080" alt="GameListView_Detailed_family" src="https://github.com/user-attachments/assets/68efea54-ec12-4f69-8417-92ea230e3fc8" /></td>
+  </tr>
+  <tr>
+    <th align="center">Grid</th>
+    <th align="center">Grid Detailed</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="GameListView_Grid" src="https://github.com/user-attachments/assets/1a16d3b6-d647-4e6c-8485-34f80e4b5ed2" /></td>
+    <td align="center"><img width="1920" height="1080" alt="GameListView_Grid_d" src="https://github.com/user-attachments/assets/4081828f-7e44-4a96-a7da-3b1b6eb3b7c5" /></td>
+  </tr>
+</table>
 
 <br><br>
 
