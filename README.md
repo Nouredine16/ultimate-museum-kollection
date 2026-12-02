@@ -63,12 +63,35 @@ A custom EmulationStation theme designed for:
 
 <br><br>
 
+<table>
+  <tr>
+    <th align="center">Windows XP</th>
+    <th align="center">Blue Cardboard</th>
+    <th align="center">White Marble</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="Theme_WindowsXP" src="https://github.com/user-attachments/assets/dbb45503-2627-4e82-b393-9fe9b797eba3" /></td>
+    <td align="center"><img width="1920" height="1080" alt="Theme_Blue_Cardboard" src="https://github.com/user-attachments/assets/31b6722a-9030-47b1-a263-b4537e0a7875" /></td>
+    <td align="center"><img width="1920" height="1080" alt="Theme_White_Marble" src="https://github.com/user-attachments/assets/4b0a1a4f-35b3-419b-a491-7d46758faea8" /></td>
+  </tr>
+  <tr>
+    <th align="center">Gray Wood</th>
+    <th align="center">Green Grass</th>
+    <th align="center">Carbon Fiber</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="Theme_Gray_Wood" src="https://github.com/user-attachments/assets/afcd6b94-426a-4b75-b067-2e86c52d8afd" /></td>
+    <td align="center"><img width="1920" height="1080" alt="Theme_Green_Grass" src="https://github.com/user-attachments/assets/cf51cb8e-f07e-42cf-83c7-31cb0c08f670" /></td>
+    <td align="center"><img width="1920" height="1080" alt="Theme_Carbon_Fiber" src="https://github.com/user-attachments/assets/65eb9226-cb1b-4725-ab94-de0d89ee9b56" /></td>
+  </tr>
+  <tr>
+    <th align="center">Blue Hexagons</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="Theme_Blue_Hexagons" src="https://github.com/user-attachments/assets/064d7e29-159d-43e5-bf32-c513d7775234" /></td>
+  </tr>
+</table>
 
-# Themes
-| **Windows XP**<br><img width="1920" height="1080" alt="Theme_WindowsXP" src="https://github.com/user-attachments/assets/dbb45503-2627-4e82-b393-9fe9b797eba3" /> | **Blue Cardboard**<br><img width="1920" height="1080" alt="Theme_Blue_Cardboard" src="https://github.com/user-attachments/assets/31b6722a-9030-47b1-a263-b4537e0a7875" /> | **White Marble**<br><img width="1920" height="1080" alt="Theme_White_Marble" src="https://github.com/user-attachments/assets/4b0a1a4f-35b3-419b-a491-7d46758faea8" /> |
-| :---: | :---: | :---: |
-| **Gray Wood**<br><img width="1920" height="1080" alt="Theme_Gray_Wood" src="https://github.com/user-attachments/assets/afcd6b94-426a-4b75-b067-2e86c52d8afd" /> | **Green Grass**<br><img width="1920" height="1080" alt="Theme_Green_Grass" src="https://github.com/user-attachments/assets/cf51cb8e-f07e-42cf-83c7-31cb0c08f670" /> | **Carbon Fiber**<br><img width="1920" height="1080" alt="Theme_Carbon_Fiber" src="https://github.com/user-attachments/assets/65eb9226-cb1b-4725-ab94-de0d89ee9b56" /> |
-| **Blue Hexagons**<br><img width="1920" height="1080" alt="Theme_Blue_Hexagons" src="https://github.com/user-attachments/assets/064d7e29-159d-43e5-bf32-c513d7775234" /> | | |
 
 <br><br>
 
