@@ -103,14 +103,68 @@ A custom EmulationStation theme designed for:
 
 
 ## System Views
-| **Vertical** <br> <img width="1920" height="1080" alt="SystemView_Vertical" src="https://github.com/user-attachments/assets/51af54c4-5039-490a-b4f8-d339be403ad5" /> | **Vertical (Right)**<br> <img width="1920" height="1080" alt="SystemView_Vertical_R" src="https://github.com/user-attachments/assets/1ead0cc1-3d65-4e73-b82b-aae059d3ee33" /> |
-| :---: | :---: |
-| **Carousel**<br> <img width="1920" height="1080" alt="SystemView_Carousel" src="https://github.com/user-attachments/assets/9c095ee0-2f15-4386-bb8a-483032c97736" /> | **Carousel (Right)**<br> <img width="1920" height="1080" alt="SystemView_Carousel_R" src="https://github.com/user-attachments/assets/2dab7d4a-4836-4fd1-a779-8f6948e9d975" /> |
-| **Single**<br> <img width="1920" height="1080" alt="SystemView_Single" src="https://github.com/user-attachments/assets/d5efed53-f48d-4e45-bba0-f3407b949795" /> | **Horizontal**<br> <img width="1920" height="1080" alt="SystemView_Horizontal" src="https://github.com/user-attachments/assets/3fdd554d-d4a4-4430-9982-f588618ef092" /> |
-| **Horizontal (Logo + hardware)** <br> <img width="1920" height="1080" alt="SystemView_Horizontal_l_h" src="https://github.com/user-attachments/assets/eb4bb3ad-7836-4e25-8e8a-7d25256a48e7" /> | **Horizontal (Logo + Controller)** <br> <img width="1920" height="1080" alt="SystemView_Horizontal_l_c" src="https://github.com/user-attachments/assets/8b0fd2df-ff26-4368-b17c-85a51fd8f62d" /> |
-| **Horizontal (Logo + Media)** <br> <img width="1920" height="1080" alt="SystemView_Horizontal_l_m" src="https://github.com/user-attachments/assets/691dca13-6caa-425e-94a3-c2afb446269f" /> | **Horizontal (Logo + Figurine)** <br> <img width="1920" height="1080" alt="SystemView_Horizontal_l_f" src="https://github.com/user-attachments/assets/83525b53-84f3-4c18-84f7-229c992d9c93" /> |
-| **Grid 12**<br> <img width="1920" height="1080" alt="Grid_12" src="https://github.com/user-attachments/assets/d736c1e3-938b-4fdd-b44c-5785274e1cf3" /> | **Grid 12 (Right)**<br> <img width="1920" height="1080" alt="SystemView_Grid_12_R" src="https://github.com/user-attachments/assets/03b76962-e93c-4787-93d9-0252a245f8df" /> |
-| **Grid 15**<br><img width="1920" height="1080" alt="Grid_15" src="https://github.com/user-attachments/assets/747a9a89-1c71-4a6a-a924-b21e9f561de5" /> | |
+
+<table>
+  <tr>
+    <th colspan="3" align="center">13 System Views</th>
+  </tr>
+  <tr>
+    <th align="center">Vertical Left</th>
+    <th align="center">Vertical Right</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="SystemView_Vertical" src="https://github.com/user-attachments/assets/51af54c4-5039-490a-b4f8-d339be403ad5" /></td>
+    <td align="center"><img width="1920" height="1080" alt="SystemView_Vertical_R" src="https://github.com/user-attachments/assets/1ead0cc1-3d65-4e73-b82b-aae059d3ee33" /></td>
+  </tr>
+  <tr>
+    <th align="center">Carousel Left</th>
+    <th align="center">Carousel Right</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="SystemView_Carousel" src="https://github.com/user-attachments/assets/9c095ee0-2f15-4386-bb8a-483032c97736" /></td>
+    <td align="center"><img width="1920" height="1080" alt="SystemView_Carousel_R" src="https://github.com/user-attachments/assets/2dab7d4a-4836-4fd1-a779-8f6948e9d975" /></td>
+  </tr>
+  <tr>
+    <th align="center">Single</th>
+    <th align="center">Horizontal (Logo)</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="SystemView_Single" src="https://github.com/user-attachments/assets/d5efed53-f48d-4e45-bba0-f3407b949795" /></td>
+    <td align="center"><img width="1920" height="1080" alt="SystemView_Horizontal" src="https://github.com/user-attachments/assets/3fdd554d-d4a4-4430-9982-f588618ef092" /></td>
+  </tr>
+  <tr>
+    <th align="center">Horizontal (Logo + Hardware)</th>
+    <th align="center">Horizontal (Logo + Controller)</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="SystemView_Horizontal_l_h" src="https://github.com/user-attachments/assets/eb4bb3ad-7836-4e25-8e8a-7d25256a48e7" /></td>
+    <td align="center"><img width="1920" height="1080" alt="SystemView_Horizontal_l_c" src="https://github.com/user-attachments/assets/8b0fd2df-ff26-4368-b17c-85a51fd8f62d" /></td>
+  </tr>
+  <tr>
+    <th align="center">Horizontal (Logo + Media)</th>
+    <th align="center">Horizontal (Logo + Figurine)</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="SystemView_Horizontal_l_m" src="https://github.com/user-attachments/assets/691dca13-6caa-425e-94a3-c2afb446269f" /></td>
+    <td align="center"><img width="1920" height="1080" alt="SystemView_Horizontal_l_f" src="https://github.com/user-attachments/assets/83525b53-84f3-4c18-84f7-229c992d9c93" /></td>
+  </tr>
+  <tr>
+    <th align="center">Grid 12 (Left)</th>
+    <th align="center">Grid 12 (Right)</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="SystemView_Grid_12_" src="https://github.com/user-attachments/assets/d736c1e3-938b-4fdd-b44c-5785274e1cf3" /></td>
+    <td align="center"><img width="1920" height="1080" alt="SystemView_Grid_12_R" src="https://github.com/user-attachments/assets/03b76962-e93c-4787-93d9-0252a245f8df" /></td>
+  </tr>
+  <tr>
+    <th align="center">Grid 15</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td align="center"><img width="1920" height="1080" alt="Grid_15" src="https://github.com/user-attachments/assets/747a9a89-1c71-4a6a-a924-b21e9f561de5" /></td>
+    <td></td>
+  </tr>
+</table>
 
 <br><br>
 
