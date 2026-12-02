@@ -1,0 +1,26 @@
+**Theme name: Ultimate Museum Kollection**
+
+**Presentation:** Ultimate Museum Kollection is a Batocera theme built around a digital museum of gaming hardware and extensive support for collections.
+
+It provides metadata coverage for **100% of Batocera v44 systems**, with illustrations, device images, icons, controller artwork, media, figurines, and descriptions.
+
+The result of two years of work, the theme contains over **2.5 GB** of content, including **12,259 PNG images**, **2,830 XML files**, and **14,046 lines of code**.
+
+Its user-friendly interface reflects a deliberate design choice: transitions and animations are kept restrained to maintain clear navigation.
+
+**Ultimate:** The theme includes **13 system views** and **6 gamelist views**. All system views provide options for displaying hardware, figurines, system videos, and descriptions, for a total of **199 possible combinations**.
+
+It also offers seven background themes and six video shaders: **LCD Pixel Grid/Dot-Matrix**, **CRT (Soft Mask)**, **CRT (RGB Mask)**, **CRT (Scanline)**, **CRT (Scanline + Soft Mask)**, and **CRT (Scanline + RGB Mask)**, along with adjustable curvature and reflection. In **Auto** mode, the predefined video effect and curvature settings are applied for each system.
+
+
+**Museum:** The theme offers two hardware display options: carefully selected high-definition device images or illustrations. Illustrations adapt to the space available in each view and the elements displayed. Regional artwork covers the three main regions: **Europe, USA, and Japan**.
+
+For each system, enabling the **Museum Mode** option displays its available hardware models in release-date order.
+
+**Kollection:** **100% of Batocera v44 Auto Collections are covered**, with metadata for each: an icon, illustration, logo, controller artwork, media, figurine, description, and formatted name.
+
+The theme also features **more than 1,500 Custom Collections**. Around 95% focus on game series and franchises, while the remaining 5% cover publishers. Each collection includes a logo, illustration, icon, figurine, description, publisher and country of origin, creation year, and formatted name.
+
+Collection support forms the theme’s third pillar. Theme options can display the metadata of grouped collections directly in gamelist views. The theme also recognizes collection aliases and capitalization variants (e.g., “King of Fighters” and “The King of Fighters”), matching them to the correct collection.
+
+**GitHub:** https://github.com/Nouredine16/ultimate-museum-kollection
