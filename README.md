@@ -66,6 +66,9 @@ A custom EmulationStation theme designed for:
 ## Themes
 <table>
   <tr>
+    <th colspan="3" align="center">Background Themes</th>
+  </tr>
+  <tr>
     <th align="center">Windows XP</th>
     <th align="center">Blue Cardboard</th>
     <th align="center">White Marble</th>
@@ -87,9 +90,11 @@ A custom EmulationStation theme designed for:
   </tr>
   <tr>
     <th align="center">Blue Hexagons</th>
+    <th colspan="2"></th>
   </tr>
   <tr>
     <td align="center"><img width="1920" height="1080" alt="Theme_Blue_Hexagons" src="https://github.com/user-attachments/assets/064d7e29-159d-43e5-bf32-c513d7775234" /></td>
+    <td colspan="2"></td>
   </tr>
 </table>
 
