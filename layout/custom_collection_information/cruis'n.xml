@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Cruis'n</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Midway</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Cruis'n is an arcade racing series launched in 1994, created by Eugene Jarvis and closely associated with fast, exaggerated driving through real-world-inspired routes. It is mainly remembered for its loud arcade style, multiplayer cabinets, and its strong link to Nintendo and Midway during the Nintendo 64 era.
+
+The series began with Cruis'n USA in arcades, then continued with Cruis'n World and Cruis'n Exotica, later reaching Nintendo 64 with the first two major home versions. Much later, Cruis'n Blast brought the name back in arcades and on Nintendo Switch, but the original arcade trilogy remains the core identity most associated with the series.</CustomColDescription>
+
+<CustomColDescription lang="pl">Cruis'n to seria arcade’owych gier wyścigowych zapoczątkowana w 1994 roku, stworzona przez Eugene’a Jarvisa i silnie kojarzona z szybką, przesadzoną jazdą po trasach inspirowanych realnymi miejscami. Jest głównie pamiętana za swój głośny styl arcade, wieloosobowe automaty i silny związek z Nintendo oraz Midway w erze Nintendo 64.
+
+Seria zaczęła się od Cruis'n USA w salonach arcade, a następnie była kontynuowana przez Cruis'n World i Cruis'n Exotica, później trafiając na Nintendo 64 w postaci dwóch pierwszych dużych wersji domowych. Znacznie później Cruis'n Blast przywróciło tę nazwę w salonach arcade i na Nintendo Switch, ale to oryginalna arcade’owa trylogia pozostaje główną tożsamością najbardziej kojarzoną z serią.</CustomColDescription>
+
+<CustomColDescription lang="ru">Cruis'n - это серия аркадных гоночных игр, начатая в 1994 году, созданная Юджином Джарвисом и тесно связанная с быстрой, преувеличенной ездой по маршрутам, вдохновлённым реальными местами. Она в основном запомнилась своим громким аркадным стилем, многопользовательскими автоматами и прочной связью с Nintendo и Midway в эпоху Nintendo 64.
+
+Серия началась с Cruis'n USA в аркадных автоматах, затем продолжилась играми Cruis'n World и Cruis'n Exotica, позже добравшись до Nintendo 64 в виде двух первых крупных домашних версий. Намного позже Cruis'n Blast вернула это имя в аркады и на Nintendo Switch, но именно оригинальная аркадная трилогия остаётся основной идентичностью, чаще всего связанной с серией.</CustomColDescription>
+
+<CustomColDescription lang="es">Cruis'n es una serie de carreras arcade lanzada en 1994, creada por Eugene Jarvis y muy asociada con una conducción rápida y exagerada a través de rutas inspiradas en lugares reales. Se recuerda sobre todo por su ruidoso estilo arcade, sus cabinas multijugador y su fuerte vínculo con Nintendo y Midway durante la era de Nintendo 64.
+
+La serie comenzó con Cruis'n USA en recreativas y continuó con Cruis'n World y Cruis'n Exotica, llegando más tarde a Nintendo 64 con las dos primeras grandes versiones domésticas. Mucho después, Cruis'n Blast recuperó el nombre en recreativas y en Nintendo Switch, pero la trilogía arcade original sigue siendo la identidad central más asociada con la serie.</CustomColDescription>
+
+<CustomColDescription lang="de">Cruis'n ist eine Arcade-Rennspielreihe, die 1994 begann, von Eugene Jarvis geschaffen wurde und eng mit schnellem, überzeichnetem Fahren auf realweltlich inspirierten Strecken verbunden ist. Sie wird vor allem für ihren lauten Arcade-Stil, Mehrspieler-Kabinen und ihre starke Verbindung zu Nintendo und Midway in der Nintendo-64-Ära in Erinnerung behalten.
+
+Die Reihe begann mit Cruis'n USA in Spielhallen und wurde dann mit Cruis'n World und Cruis'n Exotica fortgesetzt, bevor die ersten beiden großen Heimversionen später auf Nintendo 64 erschienen. Viel später brachte Cruis'n Blast den Namen in Spielhallen und auf Nintendo Switch zurück, doch die ursprüngliche Arcade-Trilogie bleibt die Kernidentität, die am stärksten mit der Reihe verbunden wird.</CustomColDescription>
+
+<CustomColDescription lang="fr">Cruis'n est une série de jeux de course arcade lancée en 1994, créée par Eugene Jarvis et étroitement associée à une conduite rapide et exagérée sur des parcours inspirés de lieux réels. Elle est surtout retenue pour son style arcade très marqué, ses bornes multijoueur et son lien fort avec Nintendo et Midway durant l’ère Nintendo 64.
+
+La série débute avec Cruis'n USA en arcade, puis continue avec Cruis'n World et Cruis'n Exotica, avant d’arriver plus tard sur Nintendo 64 avec les deux premières grandes versions domestiques. Bien plus tard, Cruis'n Blast a ramené le nom en arcade et sur Nintendo Switch, mais la trilogie arcade d’origine reste l’identité centrale la plus associée à la série.</CustomColDescription>
+
+<CustomColDescription lang="it">Cruis'n è una serie di giochi di corse arcade lanciata nel 1994, creata da Eugene Jarvis e strettamente associata a una guida veloce ed esagerata lungo percorsi ispirati a luoghi reali. È ricordata soprattutto per il suo stile arcade rumoroso, i cabinati multigiocatore e il forte legame con Nintendo e Midway durante l’era Nintendo 64.
+
+La serie iniziò con Cruis'n USA nelle sale giochi, poi continuò con Cruis'n World e Cruis'n Exotica, arrivando più tardi su Nintendo 64 con le prime due grandi versioni domestiche. Molto più tardi, Cruis'n Blast riportò il nome nelle sale giochi e su Nintendo Switch, ma la trilogia arcade originale resta l’identità centrale più associata alla serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Cruis'n é uma série de corridas arcade lançada em 1994, criada por Eugene Jarvis e fortemente associada a uma condução rápida e exagerada por percursos inspirados em locais reais. É sobretudo lembrada pelo seu estilo arcade ruidoso, pelos cabinets multijogador e pela forte ligação à Nintendo e à Midway durante a era da Nintendo 64.
+
+A série começou com Cruis'n USA nos arcades, depois continuou com Cruis'n World e Cruis'n Exotica, chegando mais tarde à Nintendo 64 com as duas primeiras grandes versões domésticas. Muito mais tarde, Cruis'n Blast trouxe o nome de volta aos arcades e à Nintendo Switch, mas a trilogia arcade original continua a ser a identidade central mais associada à série.</CustomColDescription>
+
+<CustomColDescription lang="nl">Cruis'n is een arcade-racegamereeks die in 1994 begon, werd gecreëerd door Eugene Jarvis en sterk verbonden is met snel, overdreven rijden over routes die op echte locaties zijn geïnspireerd. De reeks wordt vooral herinnerd om haar luidruchtige arcadestijl, multiplayerkasten en sterke band met Nintendo en Midway tijdens het Nintendo 64-tijdperk.
+
+De reeks begon met Cruis'n USA in de arcadehallen en ging daarna verder met Cruis'n World en Cruis'n Exotica, waarna de eerste twee grote thuisversies later op Nintendo 64 verschenen. Veel later bracht Cruis'n Blast de naam terug naar de arcadehallen en Nintendo Switch, maar de oorspronkelijke arcade-trilogie blijft de kernidentiteit die het sterkst met de reeks wordt geassocieerd.</CustomColDescription>
+
+<CustomColDescription lang="ja">Cruis'nは、1994年に始まったアーケードレースゲームシリーズで、Eugene Jarvisが手がけ、実在の場所を思わせるルートを高速かつ誇張気味に走る作風で強く知られています。派手なアーケードスタイル、マルチプレイ筐体、そしてNintendo 64時代におけるNintendoとMidwayとの強い結び付きによって主に記憶されています。
+
+シリーズはアーケードのCruis'n USAから始まり、その後Cruis'n World、Cruis'n Exoticaへと続きました。さらに最初の2作品は後にNintendo 64へも移植されました。かなり後になってCruis'n BlastがアーケードとNintendo Switchでシリーズ名を復活させましたが、今なおシリーズの中心的なイメージはオリジナルのアーケード三部作にあります。</CustomColDescription>
+
+</variables>
+</theme>

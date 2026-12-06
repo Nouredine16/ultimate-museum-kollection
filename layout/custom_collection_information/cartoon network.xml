@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Cartoon Network</CustomColName>
+
+<CustomColReleaseDate>2003</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Cartoon Network is a crossover game family based on the channel’s characters and shows. it mainly brings together racing, fighting, and party play rather than focusing on one single genre.
+
+key titles include Cartoon Network Speedway on Game Boy Advance, Cartoon Network Racing on PlayStation 2 and Nintendo DS, Cartoon Network: Punch Time Explosion on Nintendo 3DS with Punch Time Explosion XL on Wii, PlayStation 3, and Xbox 360, and Cartoon Network: Battle Crashers on PlayStation 4, Xbox One, Switch, and Nintendo 3DS. among them, Punch Time Explosion became the best-known crossover entry.</CustomColDescription>
+
+<CustomColDescription lang="pl">Cartoon Network to rodzina gier crossover oparta na postaciach i serialach stacji. Skupia się głównie na wyścigach, walkach i imprezowej rozgrywce, zamiast na jednym konkretnym gatunku.
+
+Do ważniejszych tytułów należą Cartoon Network Speedway na Game Boy Advance, Cartoon Network Racing na PlayStation 2 i Nintendo DS, Cartoon Network: Punch Time Explosion na Nintendo 3DS z wersją Punch Time Explosion XL na Wii, PlayStation 3 i Xbox 360, a także Cartoon Network: Battle Crashers na PlayStation 4, Xbox One, Switch i Nintendo 3DS. Spośród nich to właśnie Punch Time Explosion stało się najbardziej znaną crossoverową odsłoną.</CustomColDescription>
+
+<CustomColDescription lang="ru">Cartoon Network - это семейство кроссоверных игр, основанное на персонажах и мультсериалах канала. Оно в основном объединяет гонки, файтинги и party-геймплей, а не сосредотачивается на одном жанре.
+
+К ключевым играм относятся Cartoon Network Speedway на Game Boy Advance, Cartoon Network Racing на PlayStation 2 и Nintendo DS, Cartoon Network: Punch Time Explosion на Nintendo 3DS с версией Punch Time Explosion XL на Wii, PlayStation 3 и Xbox 360, а также Cartoon Network: Battle Crashers на PlayStation 4, Xbox One, Switch и Nintendo 3DS. Среди них именно Punch Time Explosion стала самой известной кроссоверной игрой этой линии.</CustomColDescription>
+
+<CustomColDescription lang="es">Cartoon Network es una familia de juegos crossover basada en los personajes y series del canal. Reúne sobre todo carreras, lucha y juego festivo, en lugar de centrarse en un solo género.
+
+Entre los títulos clave están Cartoon Network Speedway en Game Boy Advance, Cartoon Network Racing en PlayStation 2 y Nintendo DS, Cartoon Network: Punch Time Explosion en Nintendo 3DS con Punch Time Explosion XL en Wii, PlayStation 3 y Xbox 360, y Cartoon Network: Battle Crashers en PlayStation 4, Xbox One, Switch y Nintendo 3DS. Entre ellos, Punch Time Explosion se convirtió en la entrega crossover más conocida.</CustomColDescription>
+
+<CustomColDescription lang="de">Cartoon Network ist eine Crossover-Spielreihe auf Basis der Figuren und Serien des Senders. Sie vereint vor allem Renn-, Kampf- und Partyspiel-Elemente, statt sich auf ein einziges Genre zu konzentrieren.
+
+Zu den wichtigsten Titeln gehören Cartoon Network Speedway für Game Boy Advance, Cartoon Network Racing für PlayStation 2 und Nintendo DS, Cartoon Network: Punch Time Explosion für Nintendo 3DS mit Punch Time Explosion XL für Wii, PlayStation 3 und Xbox 360 sowie Cartoon Network: Battle Crashers für PlayStation 4, Xbox One, Switch und Nintendo 3DS. Unter ihnen wurde Punch Time Explosion zum bekanntesten Crossover-Titel der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="fr">Cartoon Network est une famille de jeux crossover basée sur les personnages et les séries de la chaîne. Elle réunit surtout de la course, du combat et du party game plutôt que de se concentrer sur un seul genre.
+
+Parmi les titres marquants figurent Cartoon Network Speedway sur Game Boy Advance, Cartoon Network Racing sur PlayStation 2 et Nintendo DS, Cartoon Network: Punch Time Explosion sur Nintendo 3DS avec Punch Time Explosion XL sur Wii, PlayStation 3 et Xbox 360, ainsi que Cartoon Network: Battle Crashers sur PlayStation 4, Xbox One, Switch et Nintendo 3DS. Parmi eux, Punch Time Explosion est devenu l’épisode crossover le plus connu.</CustomColDescription>
+
+<CustomColDescription lang="it">Cartoon Network è una famiglia di giochi crossover basata sui personaggi e sulle serie del canale. Riunisce soprattutto corse, combattimenti e party game, invece di concentrarsi su un solo genere.
+
+Tra i titoli principali ci sono Cartoon Network Speedway su Game Boy Advance, Cartoon Network Racing su PlayStation 2 e Nintendo DS, Cartoon Network: Punch Time Explosion su Nintendo 3DS con Punch Time Explosion XL su Wii, PlayStation 3 e Xbox 360, e Cartoon Network: Battle Crashers su PlayStation 4, Xbox One, Switch e Nintendo 3DS. Tra questi, Punch Time Explosion è diventato l’episodio crossover più noto.</CustomColDescription>
+
+<CustomColDescription lang="pt">Cartoon Network é uma família de jogos crossover baseada nas personagens e séries do canal. Reúne sobretudo corridas, luta e party games, em vez de se concentrar num único género.
+
+Entre os títulos principais estão Cartoon Network Speedway na Game Boy Advance, Cartoon Network Racing na PlayStation 2 e Nintendo DS, Cartoon Network: Punch Time Explosion na Nintendo 3DS com Punch Time Explosion XL na Wii, PlayStation 3 e Xbox 360, e Cartoon Network: Battle Crashers na PlayStation 4, Xbox One, Switch e Nintendo 3DS. Entre eles, Punch Time Explosion tornou-se a entrada crossover mais conhecida.</CustomColDescription>
+
+<CustomColDescription lang="nl">Cartoon Network is een crossovergamereeks gebaseerd op de personages en series van de zender. De reeks brengt vooral races, vechtspellen en partygame-elementen samen, in plaats van zich op één genre te richten.
+
+Belangrijke titels zijn Cartoon Network Speedway op Game Boy Advance, Cartoon Network Racing op PlayStation 2 en Nintendo DS, Cartoon Network: Punch Time Explosion op Nintendo 3DS met Punch Time Explosion XL op Wii, PlayStation 3 en Xbox 360, en Cartoon Network: Battle Crashers op PlayStation 4, Xbox One, Switch en Nintendo 3DS. Daarvan werd Punch Time Explosion de bekendste crossover-titel.</CustomColDescription>
+
+<CustomColDescription lang="ja">Cartoon Networkは、このチャンネルのキャラクターや番組を題材にしたクロスオーバーゲームシリーズです。ひとつのジャンルに絞るのではなく、レース、対戦、パーティーゲーム要素を中心にまとめています。
+
+代表的な作品には、Game Boy AdvanceのCartoon Network Speedway、PlayStation 2とNintendo DSのCartoon Network Racing、Nintendo 3DSのCartoon Network: Punch Time Explosionと、その拡張版であるWii・PlayStation 3・Xbox 360のPunch Time Explosion XL、さらにPlayStation 4・Xbox One・Switch・Nintendo 3DSのCartoon Network: Battle Crashersがあります。その中でもPunch Time Explosionがもっともよく知られたクロスオーバー作品になりました。</CustomColDescription>
+
+</variables>
+</theme>

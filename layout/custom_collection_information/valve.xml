@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Valve</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>Valve</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Valve was founded in 1996 by former Microsoft employees Gabe Newell and Mike Harrington, then became a major PC developer with Half-Life (1998, Windows), Counter-Strike (2000, Windows), Half-Life 2 (2004, Windows, Xbox) and Portal (2007, Windows, Xbox 360, PS3).
+
+The company reshaped digital distribution with Steam in 2003, later expanding through Team Fortress 2 (2007, Windows, Xbox 360, PS3), Left 4 Dead (2008, Windows, Xbox 360), Dota 2 (2013, Windows) and Counter-Strike: Global Offensive (2012, Windows, Xbox 360, PS3).
+
+Valve also moved into hardware and platform services with Steam Machines, SteamVR, Index and Steam Deck, while keeping a selective game output through titles such as Half-Life: Alyx (2020, Windows VR) and Counter-Strike 2 (2023, Windows).</CustomColDescription>
+
+<CustomColDescription lang="fr">Valve a été fondé en 1996 par les anciens employés de Microsoft Gabe Newell et Mike Harrington, puis est devenu un grand développeur PC avec Half-Life (1998, Windows), Counter-Strike (2000, Windows), Half-Life 2 (2004, Windows, Xbox) et Portal (2007, Windows, Xbox 360, PS3).
+
+La société a transformé la distribution numérique avec Steam en 2003, avant de s'étendre avec Team Fortress 2 (2007, Windows, Xbox 360, PS3), Left 4 Dead (2008, Windows, Xbox 360), Dota 2 (2013, Windows) et Counter-Strike: Global Offensive (2012, Windows, Xbox 360, PS3).
+
+Valve s'est aussi tourné vers le matériel et les services de plateforme avec Steam Machines, SteamVR, Index et Steam Deck, tout en gardant une production de jeux sélective avec des titres comme Half-Life: Alyx (2020, Windows VR) et Counter-Strike 2 (2023, Windows).</CustomColDescription>
+
+<CustomColDescription lang="es">Valve fue fundada en 1996 por los antiguos empleados de Microsoft Gabe Newell y Mike Harrington, y luego se convirtió en un gran desarrollador de PC con Half-Life (1998, Windows), Counter-Strike (2000, Windows), Half-Life 2 (2004, Windows, Xbox) y Portal (2007, Windows, Xbox 360, PS3).
+
+La compañía transformó la distribución digital con Steam en 2003, antes de expandirse con Team Fortress 2 (2007, Windows, Xbox 360, PS3), Left 4 Dead (2008, Windows, Xbox 360), Dota 2 (2013, Windows) y Counter-Strike: Global Offensive (2012, Windows, Xbox 360, PS3).
+
+Valve también se adentró en el hardware y los servicios de plataforma con Steam Machines, SteamVR, Index y Steam Deck, mientras mantenía una producción selectiva de juegos con títulos como Half-Life: Alyx (2020, Windows VR) y Counter-Strike 2 (2023, Windows).</CustomColDescription>
+
+<CustomColDescription lang="it">Valve fu fondata nel 1996 dagli ex dipendenti Microsoft Gabe Newell e Mike Harrington, poi divenne un importante sviluppatore PC con Half-Life (1998, Windows), Counter-Strike (2000, Windows), Half-Life 2 (2004, Windows, Xbox) e Portal (2007, Windows, Xbox 360, PS3).
+
+La compagnia trasformò la distribuzione digitale con Steam nel 2003, espandendosi poi con Team Fortress 2 (2007, Windows, Xbox 360, PS3), Left 4 Dead (2008, Windows, Xbox 360), Dota 2 (2013, Windows) e Counter-Strike: Global Offensive (2012, Windows, Xbox 360, PS3).
+
+Valve entrò anche nell'hardware e nei servizi di piattaforma con Steam Machines, SteamVR, Index e Steam Deck, mantenendo una produzione di giochi selettiva con titoli come Half-Life: Alyx (2020, Windows VR) e Counter-Strike 2 (2023, Windows).</CustomColDescription>
+
+<CustomColDescription lang="pt">A Valve foi fundada em 1996 pelos antigos funcionários da Microsoft Gabe Newell e Mike Harrington, e depois tornou-se uma grande produtora de PC com Half-Life (1998, Windows), Counter-Strike (2000, Windows), Half-Life 2 (2004, Windows, Xbox) e Portal (2007, Windows, Xbox 360, PS3).
+
+A empresa transformou a distribuição digital com o Steam em 2003, expandindo-se depois com Team Fortress 2 (2007, Windows, Xbox 360, PS3), Left 4 Dead (2008, Windows, Xbox 360), Dota 2 (2013, Windows) e Counter-Strike: Global Offensive (2012, Windows, Xbox 360, PS3).
+
+A Valve também entrou no hardware e nos serviços de plataforma com Steam Machines, SteamVR, Index e Steam Deck, mantendo uma produção seletiva de jogos com títulos como Half-Life: Alyx (2020, Windows VR) e Counter-Strike 2 (2023, Windows).</CustomColDescription>
+
+<CustomColDescription lang="de">Valve wurde 1996 von den ehemaligen Microsoft-Mitarbeitern Gabe Newell und Mike Harrington gegründet und wurde danach mit Half-Life (1998, Windows), Counter-Strike (2000, Windows), Half-Life 2 (2004, Windows, Xbox) und Portal (2007, Windows, Xbox 360, PS3) zu einem wichtigen PC-Entwickler.
+
+Das Unternehmen veränderte 2003 mit Steam den digitalen Vertrieb und expandierte später mit Team Fortress 2 (2007, Windows, Xbox 360, PS3), Left 4 Dead (2008, Windows, Xbox 360), Dota 2 (2013, Windows) und Counter-Strike: Global Offensive (2012, Windows, Xbox 360, PS3).
+
+Valve wandte sich auch Hardware und Plattformdiensten zu, mit Steam Machines, SteamVR, Index und Steam Deck, während die Spieleproduktion selektiv blieb, mit Titeln wie Half-Life: Alyx (2020, Windows VR) und Counter-Strike 2 (2023, Windows).</CustomColDescription>
+
+<CustomColDescription lang="ru">Valve была основана в 1996 году бывшими сотрудниками Microsoft Гейбом Ньюэллом и Майком Харрингтоном, а затем стала крупным PC-разработчиком с Half-Life (1998, Windows), Counter-Strike (2000, Windows), Half-Life 2 (2004, Windows, Xbox) и Portal (2007, Windows, Xbox 360, PS3).
+
+Компания изменила цифровую дистрибуцию с запуском Steam в 2003 году, позже расширившись через Team Fortress 2 (2007, Windows, Xbox 360, PS3), Left 4 Dead (2008, Windows, Xbox 360), Dota 2 (2013, Windows) и Counter-Strike: Global Offensive (2012, Windows, Xbox 360, PS3).
+
+Valve также занялась оборудованием и платформенными сервисами через Steam Machines, SteamVR, Index и Steam Deck, сохраняя выборочный выпуск игр с такими проектами, как Half-Life: Alyx (2020, Windows VR) и Counter-Strike 2 (2023, Windows).</CustomColDescription>
+
+<CustomColDescription lang="pl">Valve zostało założone w 1996 roku przez byłych pracowników Microsoftu, Gabe'a Newella i Mike'a Harringtona, a następnie stało się ważnym deweloperem PC dzięki Half-Life (1998, Windows), Counter-Strike (2000, Windows), Half-Life 2 (2004, Windows, Xbox) i Portal (2007, Windows, Xbox 360, PS3).
+
+Firma przekształciła dystrybucję cyfrową dzięki Steam w 2003 roku, później rozwijając się przez Team Fortress 2 (2007, Windows, Xbox 360, PS3), Left 4 Dead (2008, Windows, Xbox 360), Dota 2 (2013, Windows) i Counter-Strike: Global Offensive (2012, Windows, Xbox 360, PS3).
+
+Valve weszło też w sprzęt i usługi platformowe dzięki Steam Machines, SteamVR, Index i Steam Deck, zachowując selektywną produkcję gier z takimi tytułami jak Half-Life: Alyx (2020, Windows VR) i Counter-Strike 2 (2023, Windows).</CustomColDescription>
+
+<CustomColDescription lang="ja">Valveは1996年に元Microsoft社員のGabe NewellとMike Harringtonによって設立され、その後 Half-Life (1998, Windows)、Counter-Strike (2000, Windows)、Half-Life 2 (2004, Windows, Xbox)、Portal (2007, Windows, Xbox 360, PS3) で主要なPC開発会社となった。
+
+同社は2003年にSteamでデジタル配信を変え、その後 Team Fortress 2 (2007, Windows, Xbox 360, PS3)、Left 4 Dead (2008, Windows, Xbox 360)、Dota 2 (2013, Windows)、Counter-Strike: Global Offensive (2012, Windows, Xbox 360, PS3) へ広がった。
+
+ValveはSteam Machines、SteamVR、Index、Steam Deckでハードウェアとプラットフォームサービスにも進出し、Half-Life: Alyx (2020, Windows VR) や Counter-Strike 2 (2023, Windows) のようなタイトルで選択的なゲーム制作を続けた。</CustomColDescription>
+
+</variables>
+</theme>

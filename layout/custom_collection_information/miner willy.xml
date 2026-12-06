@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Miner Willy</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Software Projects</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Miner Willy is a British platform game series built around single-screen challenges, precise jumping, surreal hazards, and early home-computer design. Created by Matthew Smith, it became one of the most iconic microcomputer platform lines of the 1980s through its punishing difficulty, offbeat humor, and strong link to the ZX Spectrum scene.
+
+Key titles include Manic Miner (1983, ZX Spectrum), Jet Set Willy (1984, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX), and Jet Set Willy II (1985, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX). The series is especially associated with the shift from the tighter room-by-room structure of Manic Miner to the more open mansion exploration of Jet Set Willy, which helped make Miner Willy one of the best-known names of the British platform scene.</CustomColDescription>
+
+<CustomColDescription lang="fr">Miner Willy est une série britannique de jeux de plateforme fondée sur des défis en écran fixe, des sauts précis, des pièges surréalistes et le design des premiers micro-ordinateurs. Créée par Matthew Smith, elle est devenue l'une des lignées de platformers micro les plus emblématiques des années 1980 grâce à sa difficulté exigeante, son humour décalé et son lien fort avec la scène ZX Spectrum.
+
+Parmi les titres marquants figurent Manic Miner (1983, ZX Spectrum), Jet Set Willy (1984, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX), et Jet Set Willy II (1985, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX). La série reste particulièrement associée au passage de la structure plus resserrée, salle par salle, de Manic Miner à l'exploration plus ouverte du manoir dans Jet Set Willy, ce qui a contribué à faire de Miner Willy l'un des noms les plus connus de la scène platform britannique.</CustomColDescription>
+
+<CustomColDescription lang="es">Miner Willy es una serie británica de juegos de plataformas construida alrededor de desafíos en pantalla fija, saltos precisos, peligros surrealistas y diseño de los primeros ordenadores domésticos. Creada por Matthew Smith, se convirtió en una de las líneas de plataformas microinformáticas más icónicas de los años 1980 gracias a su dificultad exigente, su humor excéntrico y su fuerte vínculo con la escena ZX Spectrum.
+
+Entre los títulos clave están Manic Miner (1983, ZX Spectrum), Jet Set Willy (1984, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX), y Jet Set Willy II (1985, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX). La serie está especialmente asociada al paso de la estructura más cerrada y sala por sala de Manic Miner a la exploración más abierta de la mansión en Jet Set Willy, lo que ayudó a convertir a Miner Willy en uno de los nombres más conocidos de la escena británica de los plataformas.</CustomColDescription>
+
+<CustomColDescription lang="it">Miner Willy è una serie britannica di giochi platform costruita attorno a sfide a schermata fissa, salti precisi, pericoli surreali e design dei primi home computer. Creata da Matthew Smith, divenne una delle linee platform microcomputer più iconiche degli anni 1980 grazie alla sua difficoltà severa, al suo umorismo eccentrico e al forte legame con la scena ZX Spectrum.
+
+Tra i titoli principali ci sono Manic Miner (1983, ZX Spectrum), Jet Set Willy (1984, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX), e Jet Set Willy II (1985, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX). La serie è particolarmente associata al passaggio dalla struttura più rigida stanza per stanza di Manic Miner all'esplorazione più aperta della villa in Jet Set Willy, un cambiamento che ha contribuito a rendere Miner Willy uno dei nomi più noti della scena platform britannica.</CustomColDescription>
+
+<CustomColDescription lang="pt">Miner Willy é uma série britânica de jogos de plataformas construída em torno de desafios de ecrã único, saltos precisos, perigos surrealistas e design dos primeiros computadores domésticos. Criada por Matthew Smith, tornou-se uma das linhas de plataformas microinformáticas mais icónicas dos anos 1980 graças à sua dificuldade elevada, ao humor excêntrico e à forte ligação à cena ZX Spectrum.
+
+Os títulos principais incluem Manic Miner (1983, ZX Spectrum), Jet Set Willy (1984, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX), e Jet Set Willy II (1985, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX). A série está especialmente associada à transição da estrutura mais apertada e sala a sala de Manic Miner para a exploração mais aberta da mansão em Jet Set Willy, o que ajudou a tornar Miner Willy um dos nomes mais conhecidos da cena britânica dos jogos de plataformas.</CustomColDescription>
+
+<CustomColDescription lang="de">Miner Willy ist eine britische Platform-Spielreihe, die auf Einzelbildschirm-Herausforderungen, präzise Sprünge, surreale Gefahren und frühes Heimcomputer-Design setzt. Erschaffen von Matthew Smith, wurde sie durch ihren hohen Schwierigkeitsgrad, ihren schrägen Humor und ihre enge Verbindung zur ZX-Spectrum-Szene zu einer der ikonischsten Microcomputer-Platform-Reihen der 1980er Jahre.
+
+Zu den wichtigsten Titeln zählen Manic Miner (1983, ZX Spectrum), Jet Set Willy (1984, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX) und Jet Set Willy II (1985, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX). Die Reihe wird besonders mit dem Wandel von der engeren Raum-für-Raum-Struktur von Manic Miner hin zur offeneren Villenerkundung in Jet Set Willy verbunden, was Miner Willy zu einem der bekanntesten Namen der britischen Platform-Szene machte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Miner Willy - это британская серия platform-игр, построенная вокруг одноэкранных испытаний, точных прыжков, сюрреалистических опасностей и дизайна ранних домашних компьютеров. Созданная Matthew Smith, она стала одной из самых знаковых microcomputer platform-линеек 1980-х благодаря высокой сложности, необычному юмору и прочной связи со сценой ZX Spectrum.
+
+К ключевым играм относятся Manic Miner (1983, ZX Spectrum), Jet Set Willy (1984, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX), и Jet Set Willy II (1985, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX). Серия особенно известна переходом от более жёсткой покомнатной структуры Manic Miner к более открытому исследованию особняка в Jet Set Willy, что помогло сделать Miner Willy одним из самых известных названий британской platform-сцены.</CustomColDescription>
+
+<CustomColDescription lang="pl">Miner Willy to brytyjska seria gier platformowych oparta na jednoekranowych wyzwaniach, precyzyjnych skokach, surrealistycznych zagrożeniach i projektowaniu typowym dla wczesnych komputerów domowych. Stworzona przez Matthewa Smitha, stała się jedną z najbardziej ikonicznych linii platformowych ery mikrokomputerów lat 1980 dzięki wysokiemu poziomowi trudności, specyficznemu humorowi i silnemu związkowi ze sceną ZX Spectrum.
+
+Do kluczowych tytułów należą Manic Miner (1983, ZX Spectrum), Jet Set Willy (1984, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX), oraz Jet Set Willy II (1985, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX). Seria jest szczególnie kojarzona z przejściem od ciaśniejszej, pokojowej struktury Manic Miner do bardziej otwartej eksploracji posiadłości w Jet Set Willy, co pomogło uczynić Miner Willy jednym z najbardziej znanych nazwisk brytyjskiej sceny platformowej.</CustomColDescription>
+
+<CustomColDescription lang="ja">Miner Willyは、固定画面のチャレンジ、正確なジャンプ、シュールな危険物、そして初期ホームコンピュータらしい設計を軸にした、イギリスのプラットフォームゲームシリーズです。Matthew Smithによって生み出され、その高い難度、独特なユーモア、そしてZX Spectrumシーンとの強い結びつきによって、1980年代を代表するマイクロコンピュータ系プラットフォーム作品群のひとつになりました。
+
+主な作品には、Manic Miner (1983, ZX Spectrum)、Jet Set Willy (1984, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX)、そしてJet Set Willy II (1985, ZX Spectrum / Commodore 64 / Amstrad CPC / MSX) があります。シリーズは特に、Manic Minerのより引き締まった部屋単位の構成から、Jet Set Willyのより自由な館探索への移行で知られており、それによってMiner Willyはイギリスのプラットフォームゲーム界でもっとも有名な名前のひとつになりました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Adventure Time</CustomColName>
+
+<CustomColReleaseDate>2012</CustomColReleaseDate>
+
+<CustomColManufacturer>Cartoon Network</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Adventure Time is a video game series based on the animated television show produced by Cartoon Network, with multiple titles released across the 2010s on various home consoles and handheld systems.
+
+Notable entries include Adventure Time: Hey Ice King! Why’d You Steal Our Garbage?! (2012) on Nintendo DS and Nintendo 3DS, Adventure Time: Explore the Dungeon Because I Don’t Know! (2013) on PlayStation 3, Xbox 360, Wii U, and PC, and Adventure Time: Pirates of the Enchiridion (2018) on PlayStation 4, Xbox One, Nintendo Switch, and PC.
+
+The series spans multiple genres and platforms, reflecting different interpretations of the license across several console generations.</CustomColDescription>
+
+<CustomColDescription lang="pl">Adventure Time to seria gier wideo oparta na animowanym serialu telewizyjnym produkowanym przez Cartoon Network, z wieloma tytułami wydanymi w latach 2010 na różnych konsolach i urządzeniach przenośnych.
+
+Do najważniejszych należą Adventure Time: Hey Ice King! Why’d You Steal Our Garbage?! (2012) na Nintendo DS i Nintendo 3DS, Adventure Time: Explore the Dungeon Because I Don’t Know! (2013) na PlayStation 3, Xbox 360, Wii U i PC oraz Adventure Time: Pirates of the Enchiridion (2018) na PlayStation 4, Xbox One, Nintendo Switch i PC.
+
+Seria obejmuje różne gatunki i platformy, odzwierciedlając różne podejścia do tej licencji na przestrzeni kilku generacji konsol.</CustomColDescription>
+
+<CustomColDescription lang="ru">Adventure Time — это серия видеоигр, основанная на анимационном телесериале, созданном Cartoon Network, с множеством игр, выпущенных в 2010-х годах на различных домашних и портативных платформах.
+
+Среди наиболее известных — Adventure Time: Hey Ice King! Why’d You Steal Our Garbage?! (2012) для Nintendo DS и Nintendo 3DS, Adventure Time: Explore the Dungeon Because I Don’t Know! (2013) для PlayStation 3, Xbox 360, Wii U и PC, а также Adventure Time: Pirates of the Enchiridion (2018) для PlayStation 4, Xbox One, Nintendo Switch и PC.
+
+Серия охватывает различные жанры и платформы, отражая разные подходы к адаптации лицензии на протяжении нескольких поколений консолей.</CustomColDescription>
+
+<CustomColDescription lang="es">Adventure Time es una serie de videojuegos basada en la serie animada producida por Cartoon Network, con múltiples títulos publicados durante la década de 2010 en distintas consolas y sistemas portátiles.
+
+Entre los más destacados se encuentran Adventure Time: Hey Ice King! Why’d You Steal Our Garbage?! (2012) en Nintendo DS y Nintendo 3DS, Adventure Time: Explore the Dungeon Because I Don’t Know! (2013) en PlayStation 3, Xbox 360, Wii U y PC, y Adventure Time: Pirates of the Enchiridion (2018) en PlayStation 4, Xbox One, Nintendo Switch y PC.
+
+La serie abarca varios géneros y plataformas, reflejando diferentes interpretaciones de la licencia a lo largo de varias generaciones de consolas.</CustomColDescription>
+
+<CustomColDescription lang="de">Adventure Time ist eine Videospielreihe, die auf der Zeichentrickserie von Cartoon Network basiert und in den 2010er Jahren auf verschiedenen Heimkonsolen und Handhelds erschien.
+
+Zu den bekanntesten Titeln zählen Adventure Time: Hey Ice King! Why’d You Steal Our Garbage?! (2012) für Nintendo DS und Nintendo 3DS, Adventure Time: Explore the Dungeon Because I Don’t Know! (2013) für PlayStation 3, Xbox 360, Wii U und PC sowie Adventure Time: Pirates of the Enchiridion (2018) für PlayStation 4, Xbox One, Nintendo Switch und PC.
+
+Die Reihe umfasst mehrere Genres und Plattformen und zeigt unterschiedliche Umsetzungen der Lizenz über verschiedene Konsolengenerationen hinweg.</CustomColDescription>
+
+<CustomColDescription lang="fr">Adventure Time est une série de jeux vidéo basée sur le dessin animé produit par Cartoon Network, avec plusieurs titres sortis dans les années 2010 sur différentes consoles de salon et portables.
+
+Parmi les plus connus figurent Adventure Time: Hey Ice King! Why’d You Steal Our Garbage?! (2012) sur Nintendo DS et Nintendo 3DS, Adventure Time: Explore the Dungeon Because I Don’t Know! (2013) sur PlayStation 3, Xbox 360, Wii U et PC, ainsi que Adventure Time: Pirates of the Enchiridion (2018) sur PlayStation 4, Xbox One, Nintendo Switch et PC.
+
+La série couvre plusieurs genres et plateformes, reflétant différentes interprétations de la licence au fil des générations de consoles.</CustomColDescription>
+
+<CustomColDescription lang="it">Adventure Time è una serie di videogiochi basata sulla serie animata prodotta da Cartoon Network, con diversi titoli pubblicati negli anni 2010 su varie console domestiche e portatili.
+
+Tra i più importanti figurano Adventure Time: Hey Ice King! Why’d You Steal Our Garbage?! (2012) su Nintendo DS e Nintendo 3DS, Adventure Time: Explore the Dungeon Because I Don’t Know! (2013) su PlayStation 3, Xbox 360, Wii U e PC, e Adventure Time: Pirates of the Enchiridion (2018) su PlayStation 4, Xbox One, Nintendo Switch e PC.
+
+La serie comprende vari generi e piattaforme, riflettendo diverse interpretazioni della licenza nel corso delle generazioni.</CustomColDescription>
+
+<CustomColDescription lang="pt">Adventure Time é uma série de videojogos baseada na série animada produzida pela Cartoon Network, com vários títulos lançados durante a década de 2010 em diferentes consolas e sistemas portáteis.
+
+Entre os mais conhecidos estão Adventure Time: Hey Ice King! Why’d You Steal Our Garbage?! (2012) para Nintendo DS e Nintendo 3DS, Adventure Time: Explore the Dungeon Because I Don’t Know! (2013) para PlayStation 3, Xbox 360, Wii U e PC, e Adventure Time: Pirates of the Enchiridion (2018) para PlayStation 4, Xbox One, Nintendo Switch e PC.
+
+A série abrange vários géneros e plataformas, refletindo diferentes interpretações da licença ao longo das gerações de consolas.</CustomColDescription>
+
+<CustomColDescription lang="nl">Adventure Time is een videogamereeks gebaseerd op de animatieserie van Cartoon Network, met meerdere titels die in de jaren 2010 verschenen op verschillende consoles en handhelds.
+
+Bekende titels zijn Adventure Time: Hey Ice King! Why’d You Steal Our Garbage?! (2012) voor Nintendo DS en Nintendo 3DS, Adventure Time: Explore the Dungeon Because I Don’t Know! (2013) voor PlayStation 3, Xbox 360, Wii U en PC, en Adventure Time: Pirates of the Enchiridion (2018) voor PlayStation 4, Xbox One, Nintendo Switch en PC.
+
+De serie omvat verschillende genres en platforms en weerspiegelt uiteenlopende interpretaties van de licentie door de jaren heen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Adventure Timeは、Cartoon Networkによるアニメシリーズを原作としたビデオゲームシリーズで、2010年代にさまざまな家庭用ゲーム機や携帯機向けに複数の作品が発売されました。
+
+代表作には、Nintendo DSとNintendo 3DS向けのAdventure Time: Hey Ice King! Why’d You Steal Our Garbage?!（2012年）、PlayStation 3、Xbox 360、Wii U、PC向けのAdventure Time: Explore the Dungeon Because I Don’t Know!（2013年）、そしてPlayStation 4、Xbox One、Nintendo Switch、PC向けのAdventure Time: Pirates of the Enchiridion（2018年）があります。
+
+シリーズは複数のジャンルとプラットフォームにまたがり、世代ごとに異なる形で展開されています。</CustomColDescription>
+
+</variables>
+</theme>

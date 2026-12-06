@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Wave Race</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Wave Race is a Nintendo water racing series built around jet ski handling, buoy courses and wave physics. It began with Wave Race (1992, Game Boy), then became better known through Wave Race 64 (1996, Nintendo 64), which used changing water surfaces as a key part of racing.
+
+The series continued with Wave Race: Blue Storm (2001, GameCube), adding weather effects, sharper course design and stronger arcade-style competition. Its identity remains tied to precise cornering, water movement and Nintendo's compact approach to racing games.</CustomColDescription>
+
+<CustomColDescription lang="fr">Wave Race est une série de course nautique de Nintendo construite autour de la conduite de jet-ski, des parcours à bouées et de la physique des vagues. Elle débute avec Wave Race (1992, Game Boy), puis devient plus connue avec Wave Race 64 (1996, Nintendo 64), qui utilise les surfaces d'eau changeantes comme élément central de la course.
+
+La série continue avec Wave Race: Blue Storm (2001, GameCube), ajoutant des effets météo, des circuits plus précis et une compétition plus arcade. Son identité reste liée aux virages précis, au mouvement de l'eau et à l'approche compacte de Nintendo pour les jeux de course.</CustomColDescription>
+
+<CustomColDescription lang="es">Wave Race es una serie de carreras acuáticas de Nintendo construida alrededor del manejo de motos de agua, circuitos con boyas y física de olas. Comenzó con Wave Race (1992, Game Boy), y luego se hizo más conocida con Wave Race 64 (1996, Nintendo 64), que usaba las superficies de agua cambiantes como parte clave de la carrera.
+
+La serie continuó con Wave Race: Blue Storm (2001, GameCube), añadiendo efectos climáticos, diseño de circuitos más preciso y competición de estilo arcade más fuerte. Su identidad sigue ligada a los giros precisos, el movimiento del agua y el enfoque compacto de Nintendo para los juegos de carreras.</CustomColDescription>
+
+<CustomColDescription lang="it">Wave Race è una serie di corse acquatiche Nintendo costruita sulla guida di moto d'acqua, percorsi con boe e fisica delle onde. Inizia con Wave Race (1992, Game Boy), poi diventa più conosciuta con Wave Race 64 (1996, Nintendo 64), che usa le superfici d'acqua mutevoli come parte centrale della gara.
+
+La serie continua con Wave Race: Blue Storm (2001, GameCube), aggiungendo effetti meteo, percorsi più precisi e competizione più arcade. La sua identità resta legata alle curve precise, al movimento dell'acqua e all'approccio compatto di Nintendo ai giochi di corse.</CustomColDescription>
+
+<CustomColDescription lang="pt">Wave Race é uma série de corridas aquáticas da Nintendo construída em torno da condução de motas de água, percursos com boias e física das ondas. Começou com Wave Race (1992, Game Boy), tornando-se depois mais conhecida com Wave Race 64 (1996, Nintendo 64), que usava superfícies de água variáveis como parte central da corrida.
+
+A série continuou com Wave Race: Blue Storm (2001, GameCube), adicionando efeitos meteorológicos, circuitos mais precisos e competição mais arcade. A sua identidade permanece ligada às curvas precisas, ao movimento da água e à abordagem compacta da Nintendo aos jogos de corrida.</CustomColDescription>
+
+<CustomColDescription lang="de">Wave Race ist eine Wasserrennspielserie von Nintendo, aufgebaut auf Jetski-Handling, Bojenkursen und Wellenphysik. Sie begann mit Wave Race (1992, Game Boy) und wurde später durch Wave Race 64 (1996, Nintendo 64) bekannter, das wechselnde Wasseroberflächen als zentralen Teil des Rennens nutzte.
+
+Die Serie wurde mit Wave Race: Blue Storm (2001, GameCube) fortgesetzt, mit Wettereffekten, präziserem Streckendesign und stärkerem Arcade-Wettbewerb. Ihre Identität bleibt mit präzisem Kurvenfahren, Wasserbewegung und Nintendos kompakter Herangehensweise an Rennspiele verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Wave Race - это серия водных гонок Nintendo, построенная вокруг управления гидроциклами, трасс с буями и физики волн. Она началась с Wave Race (1992, Game Boy), а затем стала более известной благодаря Wave Race 64 (1996, Nintendo 64), где изменяющаяся водная поверхность стала ключевой частью гонки.
+
+Серия продолжилась Wave Race: Blue Storm (2001, GameCube), добавив погодные эффекты, более точный дизайн трасс и более выраженное аркадное соревнование. Ее идентичность остается связанной с точным прохождением поворотов, движением воды и компактным подходом Nintendo к гоночным играм.</CustomColDescription>
+
+<CustomColDescription lang="pl">Wave Race to seria wodnych wyścigów od Nintendo, oparta na prowadzeniu skuterów wodnych, trasach z bojami i fizyce fal. Rozpoczęła się od Wave Race (1992, Game Boy), a później stała się bardziej znana dzięki Wave Race 64 (1996, Nintendo 64), które używało zmiennych powierzchni wody jako kluczowej części wyścigu.
+
+Seria była kontynuowana przez Wave Race: Blue Storm (2001, GameCube), dodając efekty pogodowe, dokładniejsze projekty tras i mocniejszą rywalizację arcade. Jej tożsamość pozostaje związana z precyzyjnym pokonywaniem zakrętów, ruchem wody i zwartym podejściem Nintendo do gier wyścigowych.</CustomColDescription>
+
+<CustomColDescription lang="ja">Wave Raceは、Nintendoによる水上レースシリーズで、ジェットスキー操作、ブイのあるコース、波の物理表現を軸にしている。Wave Race (1992, Game Boy)から始まり、その後Wave Race 64 (1996, Nintendo 64)で、水面の変化をレースの重要な要素として使い、より広く知られるようになった。
+
+シリーズはWave Race: Blue Storm (2001, GameCube)へ続き、天候効果、より鋭いコース設計、強いアーケード型の競争を加えた。その個性は、正確なコーナリング、水の動き、Nintendoらしいコンパクトなレースゲーム設計に結びついている。</CustomColDescription>
+
+</variables>
+</theme>

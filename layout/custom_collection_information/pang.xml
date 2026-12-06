@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pang / Buster Bros. / Pomping World</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Mitchell</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Pang is an arcade action line built around bouncing-ball stages, harpoon shooting, and fast score-driven reflex play rather than shooting in open spaces or traditional platforming. Created by Mitchell and closely tied to Capcom through its arcade release, it became one of the most recognizable single-screen arcade series of the late 1980s and early 1990s, especially under the names Pang, Buster Bros., and Pomping World.
+
+Its major entries include Pang / Buster Bros. / Pomping World (1989, Arcade), Super Pang / Super Buster Bros. (1990, Arcade), Pang 3 / Buster Buddies (1995, Arcade), Mighty! Pang (2000, Arcade), and Pang Adventures (2016, PS4 / Xbox One / Windows / Switch). The original game remains the clear landmark of the series, while Super Pang is the other main classic pillar of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pang est une série d’action arcade construite autour d’écrans à boules rebondissantes, du tir au harpon, et d’un jeu de réflexes rapide orienté score plutôt que d’un tir en espaces ouverts ou d’un platforming classique. Créée par Mitchell et étroitement liée à Capcom à travers sa sortie en arcade, elle est devenue l’une des séries d’arcade sur écran fixe les plus reconnaissables de la fin des années 1980 et du début des années 1990, surtout sous les noms Pang, Buster Bros., et Pomping World.
+
+Ses épisodes majeurs incluent Pang / Buster Bros. / Pomping World (1989, Arcade), Super Pang / Super Buster Bros. (1990, Arcade), Pang 3 / Buster Buddies (1995, Arcade), Mighty! Pang (2000, Arcade), et Pang Adventures (2016, PS4 / Xbox One / Windows / Switch). Le jeu original reste le grand repère central de la série, tandis que Super Pang constitue l’autre grand pilier classique de la licence.</CustomColDescription>
+
+<CustomColDescription lang="es">Pang es una serie de acción arcade construida en torno a pantallas con bolas rebotando, disparos con arpón y un juego de reflejos rápido orientado a la puntuación, más que a disparos en espacios abiertos o a un plataformas tradicional. Creada por Mitchell y estrechamente ligada a Capcom a través de su lanzamiento arcade, se convirtió en una de las series arcade de una sola pantalla más reconocibles de finales de los años 1980 y comienzos de los años 1990, especialmente bajo los nombres Pang, Buster Bros. y Pomping World.
+
+Sus entregas principales incluyen Pang / Buster Bros. / Pomping World (1989, Arcade), Super Pang / Super Buster Bros. (1990, Arcade), Pang 3 / Buster Buddies (1995, Arcade), Mighty! Pang (2000, Arcade), y Pang Adventures (2016, PS4 / Xbox One / Windows / Switch). El juego original sigue siendo el gran punto de referencia de la serie, mientras que Super Pang representa el otro gran pilar clásico de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">Pang è una serie action arcade costruita attorno a schermate con sfere rimbalzanti, al tiro con l’arpione e a un gioco di riflessi rapido orientato al punteggio più che a sparatorie in spazi aperti o a un platform tradizionale. Creata da Mitchell e strettamente legata a Capcom attraverso la sua uscita arcade, è diventata una delle serie arcade a schermata singola più riconoscibili della fine degli anni 1980 e dell’inizio degli anni 1990, soprattutto sotto i nomi Pang, Buster Bros. e Pomping World.
+
+I suoi capitoli principali includono Pang / Buster Bros. / Pomping World (1989, Arcade), Super Pang / Super Buster Bros. (1990, Arcade), Pang 3 / Buster Buddies (1995, Arcade), Mighty! Pang (2000, Arcade), e Pang Adventures (2016, PS4 / Xbox One / Windows / Switch). Il gioco originale resta il grande punto di riferimento della serie, mentre Super Pang rappresenta l’altro grande pilastro classico della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pang é uma série de ação arcade construída em torno de ecrãs com bolas saltitantes, disparos com arpão e uma jogabilidade rápida de reflexos orientada para a pontuação, mais do que para tiros em espaços abertos ou plataformas tradicionais. Criada pela Mitchell e estreitamente ligada à Capcom através do seu lançamento arcade, tornou-se uma das séries arcade de ecrã único mais reconhecíveis do final dos anos 1980 e início dos anos 1990, especialmente sob os nomes Pang, Buster Bros. e Pomping World.
+
+As suas entradas principais incluem Pang / Buster Bros. / Pomping World (1989, Arcade), Super Pang / Super Buster Bros. (1990, Arcade), Pang 3 / Buster Buddies (1995, Arcade), Mighty! Pang (2000, Arcade), e Pang Adventures (2016, PS4 / Xbox One / Windows / Switch). O jogo original continua a ser o grande marco da série, enquanto Super Pang representa o outro grande pilar clássico da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Pang ist eine Arcade-Actionreihe, die auf Stages mit springenden Kugeln, Harpunenschüssen und schnellem, punktorientiertem Reaktionsspiel statt auf Schießen in offenen Räumen oder klassischem Platforming setzt. Entwickelt von Mitchell und durch die Arcade-Veröffentlichung eng mit Capcom verbunden, wurde sie zu einer der bekanntesten Einzelbildschirm-Arcade-Reihen der späten 1980er- und frühen 1990er-Jahre, besonders unter den Namen Pang, Buster Bros. und Pomping World.
+
+Zu den wichtigsten Teilen gehören Pang / Buster Bros. / Pomping World (1989, Arcade), Super Pang / Super Buster Bros. (1990, Arcade), Pang 3 / Buster Buddies (1995, Arcade), Mighty! Pang (2000, Arcade) und Pang Adventures (2016, PS4 / Xbox One / Windows / Switch). Das Originalspiel bleibt der klare Meilenstein der Reihe, während Super Pang die andere große klassische Säule der Linie darstellt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pang - это аркадная серия экшенов, построенная вокруг экранов с прыгающими шарами, стрельбы гарпуном и быстрого рефлекторного геймплея, ориентированного на очки, а не на стрельбу в открытых пространствах или традиционный платформинг. Созданная Mitchell и тесно связанная с Capcom через аркадный релиз, она стала одной из самых узнаваемых одноэкранных аркадных серий конца 1980-х и начала 1990-х, особенно под названиями Pang, Buster Bros. и Pomping World.
+
+К её главным играм относятся Pang / Buster Bros. / Pomping World (1989, Arcade), Super Pang / Super Buster Bros. (1990, Arcade), Pang 3 / Buster Buddies (1995, Arcade), Mighty! Pang (2000, Arcade) и Pang Adventures (2016, PS4 / Xbox One / Windows / Switch). Оригинальная игра остаётся главным ориентиром серии, тогда как Super Pang представляет её другой большой классический столп.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pang to arcade’owa seria gier akcji oparta na planszach z odbijającymi się kulami, strzelaniu harpunem i szybkiej, punktowej rozgrywce refleksowej zamiast strzelania w otwartych przestrzeniach czy tradycyjnego platformingu. Stworzona przez Mitchell i ściśle związana z Capcom dzięki premierze arcade, stała się jedną z najbardziej rozpoznawalnych jednoekranowych serii arcade końca lat 1980. i początku lat 1990., szczególnie pod nazwami Pang, Buster Bros. i Pomping World.
+
+Do jej najważniejszych odsłon należą Pang / Buster Bros. / Pomping World (1989, Arcade), Super Pang / Super Buster Bros. (1990, Arcade), Pang 3 / Buster Buddies (1995, Arcade), Mighty! Pang (2000, Arcade) oraz Pang Adventures (2016, PS4 / Xbox One / Windows / Switch). Oryginalna gra pozostaje głównym punktem odniesienia dla serii, podczas gdy Super Pang reprezentuje jej drugi wielki klasyczny filar.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pangは、広い空間でのシューティングや伝統的なプラットフォーム作品ではなく、跳ね回るボールのステージ、ハープーン射撃、そしてスコア重視の素早い反射ゲーム性を軸にしたアーケードアクションシリーズです。Mitchellによって生み出され、アーケード展開ではCapcomとも強く結び付いており、1980年代後半から1990年代前半を代表する単画面アーケードシリーズのひとつとなりました。とくに Pang、Buster Bros.、Pomping World の各名義でよく知られています。
+
+主な作品には、Pang / Buster Bros. / Pomping World (1989, Arcade)、Super Pang / Super Buster Bros. (1990, Arcade)、Pang 3 / Buster Buddies (1995, Arcade)、Mighty! Pang (2000, Arcade)、そして Pang Adventures (2016, PS4 / Xbox One / Windows / Switch) があります。初代作がシリーズのもっとも明確な代表作であり、Super Pang はもうひとつの大きなクラシック作品として位置付けられます。</CustomColDescription>
+
+</variables>
+</theme>

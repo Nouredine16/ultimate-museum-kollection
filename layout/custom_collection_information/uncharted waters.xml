@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Uncharted Waters / Daikoukai Jidai</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>KOEI</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Uncharted Waters is a historical sailing and trading simulation series by KOEI, built around exploration, navigation, commerce, naval battles and life at sea during the Age of Discovery. Uncharted Waters / Daikoukai Jidai (1990, PC-88, PC-98, MSX, NES, SNES) introduced open-ended voyages, port trading and ship management.
+
+The series expanded with Uncharted Waters: New Horizons / Daikoukai Jidai II (1994, PC-98, SNES, Mega Drive, PC), adding multiple protagonists, stronger role-playing elements and a broader world map. Later entries include Uncharted Waters Online (2005, PC), which turned the formula into a persistent online maritime RPG.</CustomColDescription>
+
+<CustomColDescription lang="fr">Uncharted Waters est une série de simulation historique de navigation et de commerce de KOEI, construite autour de l'exploration, de la navigation, du commerce, des batailles navales et de la vie en mer pendant l'Âge des découvertes. Uncharted Waters / Daikoukai Jidai (1990, PC-88, PC-98, MSX, NES, SNES) a introduit voyages ouverts, commerce portuaire et gestion de navires.
+
+La série s'est développée avec Uncharted Waters: New Horizons / Daikoukai Jidai II (1994, PC-98, SNES, Mega Drive, PC), ajoutant plusieurs protagonistes, des éléments RPG plus marqués et une carte du monde plus large. Les épisodes suivants incluent Uncharted Waters Online (2005, PC), qui a transformé la formule en RPG maritime en ligne persistant.</CustomColDescription>
+
+<CustomColDescription lang="es">Uncharted Waters es una serie de simulación histórica de navegación y comercio de KOEI, construida alrededor de exploración, navegación, comercio, batallas navales y vida en el mar durante la Era de los Descubrimientos. Uncharted Waters / Daikoukai Jidai (1990, PC-88, PC-98, MSX, NES, SNES) introdujo viajes abiertos, comercio portuario y gestión de barcos.
+
+La serie se expandió con Uncharted Waters: New Horizons / Daikoukai Jidai II (1994, PC-98, SNES, Mega Drive, PC), añadiendo varios protagonistas, elementos RPG más fuertes y un mapa mundial más amplio. Las entregas posteriores incluyen Uncharted Waters Online (2005, PC), que convirtió la fórmula en un RPG marítimo online persistente.</CustomColDescription>
+
+<CustomColDescription lang="it">Uncharted Waters è una serie di simulazione storica di navigazione e commercio di KOEI, costruita attorno a esplorazione, navigazione, commercio, battaglie navali e vita in mare durante l'Età delle scoperte. Uncharted Waters / Daikoukai Jidai (1990, PC-88, PC-98, MSX, NES, SNES) introdusse viaggi aperti, commercio nei porti e gestione delle navi.
+
+La serie si espanse con Uncharted Waters: New Horizons / Daikoukai Jidai II (1994, PC-98, SNES, Mega Drive, PC), aggiungendo più protagonisti, elementi RPG più forti e una mappa mondiale più ampia. Gli episodi successivi includono Uncharted Waters Online (2005, PC), che trasformò la formula in un RPG marittimo online persistente.</CustomColDescription>
+
+<CustomColDescription lang="pt">Uncharted Waters é uma série de simulação histórica de navegação e comércio da KOEI, construída em torno de exploração, navegação, comércio, batalhas navais e vida no mar durante a Era dos Descobrimentos. Uncharted Waters / Daikoukai Jidai (1990, PC-88, PC-98, MSX, NES, SNES) introduziu viagens abertas, comércio portuário e gestão de navios.
+
+A série expandiu-se com Uncharted Waters: New Horizons / Daikoukai Jidai II (1994, PC-98, SNES, Mega Drive, PC), adicionando vários protagonistas, elementos RPG mais fortes e um mapa mundial mais amplo. As entradas posteriores incluem Uncharted Waters Online (2005, PC), que transformou a fórmula num RPG marítimo online persistente.</CustomColDescription>
+
+<CustomColDescription lang="de">Uncharted Waters ist eine historische Segel- und Handelssimulationsserie von KOEI, aufgebaut rund um Erkundung, Navigation, Handel, Seeschlachten und das Leben auf See im Zeitalter der Entdeckungen. Uncharted Waters / Daikoukai Jidai (1990, PC-88, PC-98, MSX, NES, SNES) führte offene Reisen, Hafenhandel und Schiffsverwaltung ein.
+
+Die Serie wurde mit Uncharted Waters: New Horizons / Daikoukai Jidai II (1994, PC-98, SNES, Mega Drive, PC) erweitert und fügte mehrere Hauptfiguren, stärkere Rollenspielelemente und eine größere Weltkarte hinzu. Spätere Einträge umfassen Uncharted Waters Online (2005, PC), das die Formel in ein persistentes Online-Maritime-RPG verwandelte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Uncharted Waters - историческая sailing and trading simulation series от KOEI, построенная вокруг exploration, navigation, commerce, naval battles и жизни в море в эпоху Age of Discovery. Uncharted Waters / Daikoukai Jidai (1990, PC-88, PC-98, MSX, NES, SNES) ввела open-ended voyages, port trading и ship management.
+
+Серия расширилась с Uncharted Waters: New Horizons / Daikoukai Jidai II (1994, PC-98, SNES, Mega Drive, PC), добавив нескольких protagonists, более сильные role-playing elements и более широкую world map. Более поздние игры включают Uncharted Waters Online (2005, PC), которая превратила формулу в persistent online maritime RPG.</CustomColDescription>
+
+<CustomColDescription lang="pl">Uncharted Waters to historyczna sailing and trading simulation series od KOEI, zbudowana wokół exploration, navigation, commerce, naval battles i życia na morzu w epoce Age of Discovery. Uncharted Waters / Daikoukai Jidai (1990, PC-88, PC-98, MSX, NES, SNES) wprowadziło open-ended voyages, port trading i ship management.
+
+Seria rozwinęła się przez Uncharted Waters: New Horizons / Daikoukai Jidai II (1994, PC-98, SNES, Mega Drive, PC), dodając wielu protagonists, mocniejsze role-playing elements i szerszą world map. Późniejsze odsłony obejmują Uncharted Waters Online (2005, PC), które przekształciło formułę w persistent online maritime RPG.</CustomColDescription>
+
+<CustomColDescription lang="ja">Uncharted WatersはKOEIによる歴史的sailing and trading simulation seriesで、Age of Discoveryのexploration、navigation、commerce、naval battles、海での生活を中心にしている。Uncharted Waters / Daikoukai Jidai (1990, PC-88, PC-98, MSX, NES, SNES)は、open-ended voyages、port trading、ship managementを導入した。
+
+シリーズはUncharted Waters: New Horizons / Daikoukai Jidai II (1994, PC-98, SNES, Mega Drive, PC)で広がり、複数のprotagonists、より強いrole-playing elements、より広いworld mapを追加した。後の作品にはUncharted Waters Online (2005, PC)があり、形式をpersistent online maritime RPGへ変えた。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Casper</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Casper is a small game family based on the friendly ghost, launched in the mid-1990s around the live-action film era. It mixes light platforming, puzzle-solving, and child-friendly action rather than sticking to one single genre.
+
+The best-known starting point is Casper, released on systems such as Super Nintendo, Sega Saturn, PlayStation, 3DO, and later Game Boy Color, followed by Casper: Friends Around the World on PlayStation and Casper: Spirit Dimensions on PlayStation 2 and GameCube. The film-era original remains the main reference point for the series.</CustomColDescription>
+
+<CustomColDescription lang="pl">Casper to niewielka rodzina gier oparta na przyjaznym duchu, zapoczątkowana w połowie lat 90. w okresie filmu aktorskiego. Łączy lekką platformówkę, rozwiązywanie zagadek i przyjazną dla młodszych graczy akcję, zamiast trzymać się jednego konkretnego gatunku.
+
+Najbardziej znanym początkiem serii jest Casper, wydany na takich systemach jak Super Nintendo, Sega Saturn, PlayStation, 3DO, a później także Game Boy Color, następnie pojawiły się Casper: Friends Around the World na PlayStation i Casper: Spirit Dimensions na PlayStation 2 oraz GameCube. Oryginał z okresu filmowego pozostaje głównym punktem odniesienia dla całej serii.</CustomColDescription>
+
+<CustomColDescription lang="ru">Casper - это небольшое семейство игр по мотивам дружелюбного привидения, начавшееся в середине 1990-х, во времена игрового фильма. Серия сочетает лёгкий платформинг, решение головоломок и дружелюбный к детям экшен, не ограничиваясь одним конкретным жанром.
+
+Самой известной отправной точкой остаётся Casper, вышедшая на таких системах, как Super Nintendo, Sega Saturn, PlayStation, 3DO, а позднее и Game Boy Color, после чего появились Casper: Friends Around the World на PlayStation и Casper: Spirit Dimensions на PlayStation 2 и GameCube. Оригинальная игра эпохи фильма остаётся главным ориентиром для всей серии.</CustomColDescription>
+
+<CustomColDescription lang="es">Casper es una pequeña familia de juegos basada en el fantasma amistoso, lanzada a mediados de los años 90 durante la etapa de la película de imagen real. Mezcla plataformas ligeras, resolución de puzles y acción apta para niños, en lugar de limitarse a un solo género.
+
+El punto de partida más conocido es Casper, lanzado en sistemas como Super Nintendo, Sega Saturn, PlayStation, 3DO y más tarde Game Boy Color, seguido por Casper: Friends Around the World en PlayStation y Casper: Spirit Dimensions en PlayStation 2 y GameCube. El original de la era de la película sigue siendo la principal referencia de la serie.</CustomColDescription>
+
+<CustomColDescription lang="de">Casper ist eine kleine Spielereihe rund um den freundlichen Geist, die Mitte der 1990er Jahre in der Zeit des Realfilms begann. Sie verbindet leichtes Jump-’n’-Run, Rätsel und kinderfreundliche Action, anstatt sich auf nur ein einziges Genre festzulegen.
+
+Der bekannteste Ausgangspunkt ist Casper, erschienen für Systeme wie Super Nintendo, Sega Saturn, PlayStation, 3DO und später auch Game Boy Color, gefolgt von Casper: Friends Around the World für PlayStation und Casper: Spirit Dimensions für PlayStation 2 und GameCube. Das Original aus der Filmzeit bleibt der wichtigste Bezugspunkt der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="fr">Casper est une petite famille de jeux basée sur le gentil fantôme, lancée au milieu des années 1990 pendant la période du film en prises de vues réelles. Elle mélange plateforme légère, énigmes et action accessible aux plus jeunes plutôt que de suivre un seul genre.
+
+Le point de départ le plus connu est Casper, sorti sur des systèmes comme la Super Nintendo, la Sega Saturn, la PlayStation, la 3DO, puis plus tard sur Game Boy Color, suivi de Casper: Friends Around the World sur PlayStation et de Casper: Spirit Dimensions sur PlayStation 2 et GameCube. L’original de l’ère du film reste la principale référence de la série.</CustomColDescription>
+
+<CustomColDescription lang="it">Casper è una piccola famiglia di giochi basata sul fantasmino amichevole, avviata a metà degli anni 90 durante il periodo del film live action. Unisce platform leggero, enigmi e azione adatta ai più giovani, invece di restare legata a un solo genere.
+
+Il punto di partenza più noto è Casper, uscito su sistemi come Super Nintendo, Sega Saturn, PlayStation, 3DO e più tardi anche Game Boy Color, seguito da Casper: Friends Around the World su PlayStation e Casper: Spirit Dimensions su PlayStation 2 e GameCube. L’originale dell’epoca del film resta il principale punto di riferimento della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Casper é uma pequena família de jogos baseada no fantasma amigável, lançada em meados dos anos 90 durante a fase do filme live-action. Mistura plataformas leves, resolução de puzzles e ação para um público mais jovem, em vez de se prender a um único género.
+
+O ponto de partida mais conhecido é Casper, lançado em sistemas como Super Nintendo, Sega Saturn, PlayStation, 3DO e mais tarde Game Boy Color, seguido por Casper: Friends Around the World na PlayStation e Casper: Spirit Dimensions na PlayStation 2 e GameCube. O original da era do filme continua a ser a principal referência da série.</CustomColDescription>
+
+<CustomColDescription lang="nl">Casper is een kleine gamereeks gebaseerd op het vriendelijke spook, gestart midden jaren 90 tijdens het tijdperk van de liveactionfilm. De reeks combineert lichte platformactie, puzzels en kindvriendelijke actie, in plaats van zich tot één enkel genre te beperken.
+
+Het bekendste vertrekpunt is Casper, uitgebracht op systemen zoals Super Nintendo, Sega Saturn, PlayStation, 3DO en later ook Game Boy Color, gevolgd door Casper: Friends Around the World op PlayStation en Casper: Spirit Dimensions op PlayStation 2 en GameCube. Het origineel uit het filmtijdperk blijft het belangrijkste referentiepunt van de reeks.</CustomColDescription>
+
+<CustomColDescription lang="ja">Casperは、親しみやすいおばけを題材にした小規模なゲームシリーズで、実写映画の時代にあたる1990年代半ばに始まりました。ひとつのジャンルに固定されるのではなく、軽いプラットフォーム要素、パズル要素、そして子ども向けのアクションを組み合わせています。
+
+もっともよく知られた出発点はCasperで、Super Nintendo、Sega Saturn、PlayStation、3DO、さらに後にはGame Boy Colorでも発売されました。その後、PlayStationのCasper: Friends Around the World、PlayStation 2とGameCubeのCasper: Spirit Dimensionsが続きました。映画時代のオリジナル作品が、今もシリーズの中心的な基準作となっています。</CustomColDescription>
+
+</variables>
+</theme>

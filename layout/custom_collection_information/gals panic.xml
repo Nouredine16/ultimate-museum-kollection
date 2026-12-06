@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gals Panic</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Kaneko</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Gals Panic is Kaneko's arcade puzzle-action series built on the Qix formula, where players carve away playfields to reveal hidden images. It began with Gals Panic (1990), then continued with major arcade sequels like Gals Panic II (1993), Gals Panic 3 (1995), Gals Panic 4 (1996), Gals Panic S Extra Edition (1997) and Gals Panic S2 (1999).
+
+Small but long-running in arcades, the series became one of Kaneko's best-known lines and shifted over time from photo-based imagery to more anime-style presentation. It remained mostly tied to Japanese arcades, with home versions staying limited.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gals Panic est la série arcade de puzzle-action de Kaneko, construite sur la formule de Qix, où le joueur découpe l'aire de jeu pour révéler des images cachées. Elle débute avec Gals Panic (1990), puis continue avec des suites arcade majeures comme Gals Panic II (1993), Gals Panic 3 (1995), Gals Panic 4 (1996), Gals Panic S Extra Edition (1997) et Gals Panic S2 (1999).
+
+Petite mais durable en arcade, la série est devenue l'une des licences les plus connues de Kaneko et a progressivement glissé d'images de type photo vers une présentation plus orientée anime. Elle est restée surtout liée aux salles japonaises, avec peu de versions domestiques.</CustomColDescription>
+
+<CustomColDescription lang="es">Gals Panic es la serie arcade de puzzle y acción de Kaneko, construida sobre la fórmula de Qix, en la que el jugador recorta partes del campo para revelar imágenes ocultas. Comenzó con Gals Panic (1990), y luego continuó con secuelas arcade importantes como Gals Panic II (1993), Gals Panic 3 (1995), Gals Panic 4 (1996), Gals Panic S Extra Edition (1997) y Gals Panic S2 (1999).
+
+Pequeña pero duradera en los arcades, la serie se convirtió en una de las líneas más conocidas de Kaneko y fue pasando con el tiempo de imágenes de estilo fotográfico a una presentación más inspirada en el anime. Siguió estando sobre todo ligada a los arcades japoneses, con versiones domésticas limitadas.</CustomColDescription>
+
+<CustomColDescription lang="it">Gals Panic è la serie arcade di puzzle-action di Kaneko, costruita sulla formula di Qix, in cui il giocatore ritaglia parti dell'area di gioco per rivelare immagini nascoste. Iniziò con Gals Panic (1990), poi continuò con importanti seguiti arcade come Gals Panic II (1993), Gals Panic 3 (1995), Gals Panic 4 (1996), Gals Panic S Extra Edition (1997) e Gals Panic S2 (1999).
+
+Piccola ma longeva nelle sale giochi, la serie divenne una delle linee più note di Kaneko e passò col tempo da immagini di tipo fotografico a una presentazione più in stile anime. Rimase soprattutto legata alle sale giapponesi, con versioni domestiche limitate.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gals Panic é a série arcade de puzzle-action da Kaneko, construída sobre a fórmula de Qix, em que o jogador recorta partes do campo para revelar imagens escondidas. Começou com Gals Panic (1990), e depois continuou com sequelas arcade importantes como Gals Panic II (1993), Gals Panic 3 (1995), Gals Panic 4 (1996), Gals Panic S Extra Edition (1997) e Gals Panic S2 (1999).
+
+Pequena mas duradoura nos arcades, a série tornou-se uma das linhas mais conhecidas da Kaneko e foi mudando com o tempo de imagens de estilo fotográfico para uma apresentação mais voltada para o anime. Manteve-se sobretudo ligada aos arcades japoneses, com versões domésticas limitadas.</CustomColDescription>
+
+<CustomColDescription lang="de">Gals Panic ist Kanekos Arcade-Puzzle-Action-Reihe, die auf der Qix-Formel aufbaut, bei der Spieler Teile des Spielfelds freischneiden, um verborgene Bilder aufzudecken. Sie begann mit Gals Panic (1990) und wurde dann mit wichtigen Arcade-Fortsetzungen wie Gals Panic II (1993), Gals Panic 3 (1995), Gals Panic 4 (1996), Gals Panic S Extra Edition (1997) und Gals Panic S2 (1999) fortgesetzt.
+
+Klein, aber langlebig in den Spielhallen, wurde die Reihe zu einer der bekanntesten Marken von Kaneko und verlagerte sich im Lauf der Zeit von fotobasierten Motiven zu einer stärker anime-orientierten Präsentation. Sie blieb vor allem mit japanischen Arcades verbunden, während Heimversionen begrenzt blieben.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gals Panic - это аркадная серия puzzle-action от Kaneko, построенная на формуле Qix, где игрок вырезает части игрового поля, чтобы открывать скрытые изображения. Она началась с Gals Panic (1990), а затем продолжилась важными аркадными сиквелами, такими как Gals Panic II (1993), Gals Panic 3 (1995), Gals Panic 4 (1996), Gals Panic S Extra Edition (1997) и Gals Panic S2 (1999).
+
+Небольшая, но долгоиграющая в аркадах, серия стала одной из самых известных линеек Kaneko и со временем сместилась от изображений фототипа к более anime-ориентированной подаче. Она осталась в основном связанной с японскими аркадами, а домашние версии были ограниченными.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gals Panic to arcade'owa seria puzzle-action od Kaneko, oparta na formule Qix, w której gracz wycina fragmenty planszy, aby odsłaniać ukryte obrazy. Zaczęła się od Gals Panic (1990), a następnie była kontynuowana przez ważne arcade'owe sequele, takie jak Gals Panic II (1993), Gals Panic 3 (1995), Gals Panic 4 (1996), Gals Panic S Extra Edition (1997) i Gals Panic S2 (1999).
+
+Niewielka, ale długowieczna w salonach arcade, seria stała się jedną z najbardziej znanych linii Kaneko i z czasem przeszła od obrazów o fotograficznym charakterze do bardziej anime'owej oprawy. Pozostała głównie związana z japońskimi automatami, a wersje domowe były ograniczone.</CustomColDescription>
+
+<CustomColDescription lang="nl">Gals Panic is Kaneko's arcade puzzle-actionreeks, gebouwd op de Qix-formule, waarbij spelers delen van het speelveld wegsnijden om verborgen afbeeldingen te onthullen. De reeks begon met Gals Panic (1990) en ging daarna verder met belangrijke arcadevervolgen zoals Gals Panic II (1993), Gals Panic 3 (1995), Gals Panic 4 (1996), Gals Panic S Extra Edition (1997) en Gals Panic S2 (1999).
+
+Klein maar langlopend in de arcades werd de serie een van Kaneko's bekendste lijnen en verschoof ze in de loop der tijd van fotogebaseerde beelden naar een meer animegerichte presentatie. Ze bleef vooral verbonden met Japanse arcades, terwijl thuisversies beperkt bleven.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gals Panicは、Qixの方式をもとに、プレイヤーが画面の領域を切り取って隠された画像を明らかにしていくKanekoのアーケードpuzzle-actionシリーズです。1990年のGals Panicから始まり、その後はGals Panic II (1993)、Gals Panic 3 (1995)、Gals Panic 4 (1996)、Gals Panic S Extra Edition (1997)、Gals Panic S2 (1999) といった主要なアーケード続編へとつながりました。
+
+規模は小さいもののアーケードでは長く続いたシリーズで、Kanekoの代表的なラインのひとつとなり、時代とともに写真ベースの絵柄からよりanime寄りの演出へと移っていきました。展開は主に日本のアーケードに結びついており、家庭用移植は限られていました。</CustomColDescription>
+
+</variables>
+</theme>

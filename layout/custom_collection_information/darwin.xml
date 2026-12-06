@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Darwin</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Data East</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Darwin is a small shoot ’em up family launched by Data East in 1986. It is mainly remembered for its evolution-based power-up system, where the player’s ship changes form as it becomes stronger, giving the series a distinctive science-fiction identity among arcade shooters.
+
+The series began with Darwin 4078 in arcades, later also adapted to MSX, then continued with SRD: Super Real Darwin in arcades and later Mega Drive as Darwin 4081. The original remains the key entry, while Super Real Darwin is the main follow-up most closely associated with the name.</CustomColDescription>
+
+<CustomColDescription lang="pl">Darwin to niewielka rodzina gier shoot ’em up zapoczątkowana przez Data East w 1986 roku. Jest głównie pamiętana za system ulepszeń oparty na ewolucji, w którym statek gracza zmienia formę wraz ze wzrostem swojej siły, co nadało serii wyraźną tożsamość science-fiction wśród arcade’owych shooterów.
+
+Seria zaczęła się od Darwin 4078 w salonach arcade, później doczekała się także wersji na MSX, a następnie była kontynuowana przez SRD: Super Real Darwin w arcade i później na Mega Drive jako Darwin 4081. Oryginał pozostaje najważniejszą odsłoną, podczas gdy Super Real Darwin jest główną kontynuacją najmocniej kojarzoną z tą nazwą.</CustomColDescription>
+
+<CustomColDescription lang="ru">Darwin - это небольшое семейство shoot ’em up, начатое Data East в 1986 году. Оно в основном запомнилось системой усилений, основанной на эволюции, где корабль игрока меняет форму по мере усиления, что придало серии заметную научно-фантастическую индивидуальность среди аркадных шутеров.
+
+Серия началась с Darwin 4078 в аркадных автоматах, позже также появилась на MSX, а затем продолжилась SRD: Super Real Darwin в аркадах и позже на Mega Drive под названием Darwin 4081. Оригинальная игра остаётся ключевой частью серии, тогда как Super Real Darwin является главным продолжением, наиболее тесно связанным с этим именем.</CustomColDescription>
+
+<CustomColDescription lang="es">Darwin es una pequeña familia de juegos shoot ’em up lanzada por Data East en 1986. Se recuerda sobre todo por su sistema de potenciadores basado en la evolución, en el que la nave del jugador cambia de forma a medida que se vuelve más poderosa, dando a la serie una identidad de ciencia ficción muy marcada entre los shooters arcade.
+
+La serie comenzó con Darwin 4078 en recreativas, más tarde también adaptado a MSX, y luego continuó con SRD: Super Real Darwin en recreativas y posteriormente en Mega Drive como Darwin 4081. El original sigue siendo la entrega clave, mientras que Super Real Darwin es la continuación principal más estrechamente asociada con el nombre.</CustomColDescription>
+
+<CustomColDescription lang="de">Darwin ist eine kleine Shoot-’em-up-Reihe, die 1986 von Data East gestartet wurde. Sie ist vor allem für ihr auf Evolution basierendes Power-up-System bekannt, bei dem sich das Schiff des Spielers mit wachsender Stärke verändert, was der Reihe eine eigenständige Science-Fiction-Identität unter Arcade-Shootern verlieh.
+
+Die Reihe begann mit Darwin 4078 in Spielhallen, erhielt später auch eine Umsetzung für MSX und wurde dann mit SRD: Super Real Darwin in Spielhallen und später auf Mega Drive als Darwin 4081 fortgesetzt. Das Original bleibt der wichtigste Teil, während Super Real Darwin die Hauptfortsetzung ist, die am stärksten mit dem Namen verbunden wird.</CustomColDescription>
+
+<CustomColDescription lang="fr">Darwin est une petite famille de jeux shoot ’em up lancée par Data East en 1986. Elle est surtout retenue pour son système de power-up fondé sur l’évolution, où le vaisseau du joueur change de forme à mesure qu’il gagne en puissance, ce qui donne à la série une identité science-fiction marquée parmi les shooters arcade.
+
+La série débute avec Darwin 4078 en arcade, plus tard aussi adapté sur MSX, puis continue avec SRD: Super Real Darwin en arcade et plus tard sur Mega Drive sous le nom Darwin 4081. L’original reste l’épisode clé, tandis que Super Real Darwin est la suite principale la plus étroitement associée à ce nom.</CustomColDescription>
+
+<CustomColDescription lang="it">Darwin è una piccola famiglia di giochi shoot ’em up lanciata da Data East nel 1986. È ricordata soprattutto per il suo sistema di potenziamento basato sull’evoluzione, in cui la nave del giocatore cambia forma man mano che diventa più potente, dando alla serie una distinta identità fantascientifica tra gli shooter arcade.
+
+La serie iniziò con Darwin 4078 nelle sale giochi, poi arrivò anche su MSX, e continuò con SRD: Super Real Darwin nelle sale giochi e successivamente su Mega Drive come Darwin 4081. L’originale resta il capitolo chiave, mentre Super Real Darwin è il seguito principale più strettamente associato al nome.</CustomColDescription>
+
+<CustomColDescription lang="pt">Darwin é uma pequena família de jogos shoot ’em up lançada pela Data East em 1986. É sobretudo lembrada pelo seu sistema de power-up baseado na evolução, em que a nave do jogador muda de forma à medida que se torna mais poderosa, dando à série uma identidade de ficção científica distinta entre os shooters arcade.
+
+A série começou com Darwin 4078 nos arcades, mais tarde também adaptado para MSX, e depois continuou com SRD: Super Real Darwin nos arcades e mais tarde na Mega Drive como Darwin 4081. O original continua a ser a entrada-chave, enquanto Super Real Darwin é a principal continuação mais fortemente associada ao nome.</CustomColDescription>
+
+<CustomColDescription lang="nl">Darwin is een kleine shoot ’em up-reeks die in 1986 door Data East werd gelanceerd. De reeks wordt vooral herinnerd om haar op evolutie gebaseerde power-up-systeem, waarbij het schip van de speler van vorm verandert naarmate het sterker wordt, wat de reeks een duidelijke sciencefiction-identiteit gaf onder arcade-shooters.
+
+De reeks begon met Darwin 4078 in de arcadehallen, kreeg later ook een versie op MSX en ging daarna verder met SRD: Super Real Darwin in de arcadehallen en later op Mega Drive als Darwin 4081. Het origineel blijft de belangrijkste titel, terwijl Super Real Darwin de hoofdvervolggame is die het sterkst met de naam wordt geassocieerd.</CustomColDescription>
+
+<CustomColDescription lang="ja">Darwinは、1986年にData Eastが始めた小規模なshoot ’em upシリーズです。進化を軸にしたパワーアップシステムで主に知られており、強くなるにつれて自機の姿が変化していくことで、アーケードシューティングの中でも独特なSF色を持つシリーズになりました。
+
+シリーズはアーケードのDarwin 4078から始まり、その後MSX版も登場し、さらにSRD: Super Real Darwinへと続きました。この続編はのちにMega DriveでDarwin 4081としても展開されています。初代作品はいまもシリーズの中心作であり、Super Real Darwinはこの名前ともっとも強く結び付く主要な続編です。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Capcom World</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Capcom World is a quiz game family launched by Capcom in 1989. It blends arcade trivia with a light cartoon style and references to Capcom characters and settings.
+
+The series began with Adventure Quiz: Capcom World in arcades, later adapted to PC Engine Super CD-ROM², followed by Adventure Quiz 2: Hatena? no Daibouken in 1990 and Adventure Quiz: Capcom World 2 in 1992. Released during the boom of Japanese arcade quiz games, it remained a small and mostly Japan-focused branch of Capcom’s catalog.</CustomColDescription>
+
+<CustomColDescription lang="pl">Capcom World to rodzina gier quizowych zapoczątkowana przez Capcom w 1989 roku. Łączy zręcznościowe quizy z lekką, kreskówkową oprawą oraz odniesieniami do postaci i uniwersów Capcomu.
+
+Seria rozpoczęła się od Adventure Quiz: Capcom World w salonach arcade, później przeniesionego na PC Engine Super CD-ROM², a następnie doczekała się Adventure Quiz 2: Hatena? no Daibouken w 1990 roku i Adventure Quiz: Capcom World 2 w 1992 roku. Wydana w okresie popularności japońskich quizów arcade, pozostała niewielką i głównie japońską gałęzią katalogu Capcomu.</CustomColDescription>
+
+<CustomColDescription lang="ru">Capcom World - это семейство викторинных игр, запущенное Capcom в 1989 году. Оно сочетает аркадные викторины с лёгким мультяшным стилем и отсылками к персонажам и мирам Capcom.
+
+Серия началась с Adventure Quiz: Capcom World в аркадах, позже адаптированной для PC Engine Super CD-ROM², затем продолжилась Adventure Quiz 2: Hatena? no Daibouken в 1990 году и Adventure Quiz: Capcom World 2 в 1992 году. Вышедшая в период расцвета японских аркадных викторин, она осталась небольшой и в основном ориентированной на Японию ветвью каталога Capcom.</CustomColDescription>
+
+<CustomColDescription lang="es">Capcom World es una familia de juegos de preguntas lanzada por Capcom en 1989. Combina la trivia arcade con un estilo ligero y caricaturesco, además de referencias a personajes y escenarios de Capcom.
+
+La serie comenzó con Adventure Quiz: Capcom World en recreativas, adaptado más tarde a PC Engine Super CD-ROM², seguido por Adventure Quiz 2: Hatena? no Daibouken en 1990 y Adventure Quiz: Capcom World 2 en 1992. Publicada durante el auge de los juegos de preguntas arcade en Japón, siguió siendo una rama pequeña y centrada sobre todo en Japón dentro del catálogo de Capcom.</CustomColDescription>
+
+<CustomColDescription lang="de">Capcom World ist eine Quizspiel-Reihe, die 1989 von Capcom gestartet wurde. Sie verbindet Arcade-Trivia mit einem leichten Cartoon-Stil und Verweisen auf Capcom-Charaktere und Spielwelten.
+
+Die Reihe begann mit Adventure Quiz: Capcom World in Spielhallen, das später für PC Engine Super CD-ROM² umgesetzt wurde, gefolgt von Adventure Quiz 2: Hatena? no Daibouken im Jahr 1990 und Adventure Quiz: Capcom World 2 im Jahr 1992. Veröffentlicht während des Booms japanischer Arcade-Quizspiele, blieb sie ein kleiner und überwiegend auf Japan ausgerichteter Teil von Capcoms Katalog.</CustomColDescription>
+
+<CustomColDescription lang="fr">Capcom World est une famille de jeux de quiz lancée par Capcom en 1989. Elle mêle des questions-réponses arcade à un style léger et cartoonesque, avec des références aux personnages et aux univers de Capcom.
+
+La série débute avec Adventure Quiz: Capcom World en arcade, puis une adaptation sur PC Engine Super CD-ROM², avant Adventure Quiz 2: Hatena? no Daibouken en 1990 et Adventure Quiz: Capcom World 2 en 1992. Sortie pendant l’essor des quiz arcade japonais, elle est restée une branche modeste et surtout centrée sur le Japon dans le catalogue de Capcom.</CustomColDescription>
+
+<CustomColDescription lang="it">Capcom World è una famiglia di giochi a quiz lanciata da Capcom nel 1989. Unisce i quiz arcade a uno stile leggero e cartoonesco, con riferimenti ai personaggi e agli universi di Capcom.
+
+La serie iniziò con Adventure Quiz: Capcom World nelle sale giochi, poi adattato per PC Engine Super CD-ROM², seguito da Adventure Quiz 2: Hatena? no Daibouken nel 1990 e Adventure Quiz: Capcom World 2 nel 1992. Pubblicata durante il boom dei quiz arcade giapponesi, rimase una piccola ramificazione del catalogo Capcom, rivolta soprattutto al Giappone.</CustomColDescription>
+
+<CustomColDescription lang="pt">Capcom World é uma família de jogos de quiz lançada pela Capcom em 1989. Mistura trivia arcade com um estilo leve e cartunesco, além de referências a personagens e cenários da Capcom.
+
+A série começou com Adventure Quiz: Capcom World nos arcades, mais tarde adaptado para PC Engine Super CD-ROM², seguido por Adventure Quiz 2: Hatena? no Daibouken em 1990 e Adventure Quiz: Capcom World 2 em 1992. Lançada durante o boom dos jogos de quiz arcade no Japão, permaneceu como uma ramificação pequena e maioritariamente focada no Japão dentro do catálogo da Capcom.</CustomColDescription>
+
+<CustomColDescription lang="nl">Capcom World is een quizspelreeks die in 1989 door Capcom werd gelanceerd. De serie combineert arcade-trivia met een lichte, cartooneske stijl en verwijzingen naar Capcom-personages en -werelden.
+
+De reeks begon met Adventure Quiz: Capcom World in de arcadehallen, later aangepast voor PC Engine Super CD-ROM², gevolgd door Adventure Quiz 2: Hatena? no Daibouken in 1990 en Adventure Quiz: Capcom World 2 in 1992. Uitgebracht tijdens de bloeiperiode van Japanse arcadequizspellen, bleef het een kleine en vooral op Japan gerichte tak van Capcoms catalogus.</CustomColDescription>
+
+<CustomColDescription lang="ja">Capcom Worldは、1989年にCapcomが始めたクイズゲームシリーズです。アーケード型のクイズに、軽快でコミカルな雰囲気とCapcomのキャラクターや世界観への言及を組み合わせています。
+
+シリーズはアーケードのAdventure Quiz: Capcom Worldから始まり、その後PC Engine Super CD-ROM²版が登場し、1990年にAdventure Quiz 2: Hatena? no Daibouken、1992年にAdventure Quiz: Capcom World 2が続きました。日本のアーケードクイズブームの時期に登場したものの、Capcomの作品群の中では小規模で主に日本向けのシリーズにとどまりました。</CustomColDescription>
+
+</variables>
+</theme>

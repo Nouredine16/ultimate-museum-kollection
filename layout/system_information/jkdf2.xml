@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>wr</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>OpenJKDF2 is an open-source reimplementation of the Jedi Engine used by Star Wars Jedi Knight: Dark Forces II (1997) and its expansion Mysteries of the Sith (1998) by LucasArts. It adds modern features like higher resolutions, widescreen support, bloom, SSAO, HD rendering and extensive gamepad mapping while preserving the original gameplay. This system scrapes metadata for the “ports” group(s) and loads the jkdf2 set from the currently selected theme, if available. Grouped with the “ports” group of systems.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">OpenJKDF2 est une réimplémentation open-source du moteur Jedi utilisé par Star Wars Jedi Knight: Dark Forces II (1997) et son extension Mysteries of the Sith (1998) de LucasArts. Il ajoute des fonctionnalités modernes comme des résolutions plus élevées, la prise en charge du format écran large, le bloom, le SSAO, le rendu HD et un mappage avancé des manettes, tout en préservant le gameplay original. Ce système récupère les métadonnées du groupe « ports » et charge le set jkdf2 à partir du thème actuellement sélectionné, si disponible. Regroupé dans la catégorie des systèmes « ports ».</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">OpenJKDF2 es una reimplementación de código abierto del motor Jedi utilizado por Star Wars Jedi Knight: Dark Forces II (1997) y su expansión Mysteries of the Sith (1998) de LucasArts. Añade funciones modernas como resoluciones más altas, soporte de pantalla panorámica, bloom, SSAO, renderizado en HD y una amplia configuración de mandos, manteniendo el gameplay original. Este sistema obtiene metadatos del grupo “ports” y carga el conjunto jkdf2 del tema actualmente seleccionado, si está disponible. Agrupado dentro de los sistemas “ports”.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">OpenJKDF2 ist eine Open-Source-Neuimplementierung der Jedi-Engine, die in Star Wars Jedi Knight: Dark Forces II (1997) und der Erweiterung Mysteries of the Sith (1998) von LucasArts verwendet wurde. Es fügt moderne Funktionen wie höhere Auflösungen, Breitbild-Unterstützung, Bloom, SSAO, HD-Rendering und umfangreiches Gamepad-Mapping hinzu, während das ursprüngliche Gameplay erhalten bleibt. Dieses System ruft Metadaten der „ports“-Gruppe ab und lädt das jkdf2-Set aus dem aktuell ausgewählten Theme, sofern verfügbar. Zugeordnet zur „ports“-Systemgruppe.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">OpenJKDF2 è una reimplementazione open-source del motore Jedi utilizzato da Star Wars Jedi Knight: Dark Forces II (1997) e dalla sua espansione Mysteries of the Sith (1998) di LucasArts. Aggiunge funzionalità moderne come risoluzioni più elevate, supporto widescreen, bloom, SSAO, rendering in HD e una mappatura avanzata dei gamepad, preservando al contempo il gameplay originale. Questo sistema recupera i metadati del gruppo “ports” e carica il set jkdf2 dal tema attualmente selezionato, se disponibile. Raggruppato nella categoria sistemi “ports”.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">OpenJKDF2 é uma reimplementação open-source do motor Jedi usado em Star Wars Jedi Knight: Dark Forces II (1997) e sua expansão Mysteries of the Sith (1998) da LucasArts. Ele adiciona recursos modernos como resoluções mais altas, suporte a widescreen, bloom, SSAO, renderização em HD e mapeamento avançado de controles, preservando o gameplay original. Este sistema obtém metadados do grupo “ports” e carrega o conjunto jkdf2 do tema atualmente selecionado, se disponível. Agrupado no grupo de sistemas “ports”.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">OpenJKDF2 — это open-source реализация движка Jedi, используемого в Star Wars Jedi Knight: Dark Forces II (1997) и дополнении Mysteries of the Sith (1998) от LucasArts. Он добавляет современные функции, такие как более высокие разрешения, поддержку widescreen, bloom, SSAO, HD-рендеринг и расширенную настройку геймпадов, сохраняя оригинальный геймплей. Эта система получает метаданные для группы “ports” и загружает набор jkdf2 из текущей выбранной темы, если он доступен. Отнесено к группе систем “ports”.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">OpenJKDF2 to otwartoźródłowa reimplementacja silnika Jedi używanego w Star Wars Jedi Knight: Dark Forces II (1997) oraz dodatku Mysteries of the Sith (1998) firmy LucasArts. Dodaje nowoczesne funkcje, takie jak wyższe rozdzielczości, obsługa widescreen, bloom, SSAO, rendering HD oraz rozbudowane mapowanie kontrolerów, zachowując oryginalny gameplay. Ten system pobiera metadane dla grupy “ports” i ładuje zestaw jkdf2 z aktualnie wybranego motywu, jeśli jest dostępny. Przypisany do grupy systemów “ports”.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">OpenJKDF2 is een open-source herimplementatie van de Jedi-engine die wordt gebruikt in Star Wars Jedi Knight: Dark Forces II (1997) en de uitbreiding Mysteries of the Sith (1998) van LucasArts. Het voegt moderne functies toe zoals hogere resoluties, widescreen-ondersteuning, bloom, SSAO, HD-rendering en uitgebreide gamepad-mapping, terwijl de originele gameplay behouden blijft. Dit systeem haalt metadata op voor de “ports”-groep en laadt de jkdf2-set uit het momenteel geselecteerde thema, indien beschikbaar. Gegroepeerd onder de “ports”-systemen.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">OpenJKDF2は、LucasArtsのStar Wars Jedi Knight: Dark Forces II（1997年）および拡張版Mysteries of the Sith（1998年）で使用されたJediエンジンのオープンソース再実装です。高解像度対応、ワイドスクリーン対応、ブルーム、SSAO、HDレンダリング、拡張されたゲームパッドマッピングなどの最新機能を追加しつつ、オリジナルのゲームプレイを維持しています。このシステムは「ports」グループのメタデータを取得し、現在選択されているテーマからjkdf2セットを読み込みます（利用可能な場合）。「ports」システムグループに分類されます。</SystemDescription>
+
+</variables>
+</theme>

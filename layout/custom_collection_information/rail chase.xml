@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>R.B.I. Baseball</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>R.B.I. Baseball is Namco’s baseball series, later linked to Tengen and then to MLB-licensed revivals, built around accessible controls and fast arcade-style play. Launched in 1987, it became one of the best-known baseball names of the NES era.
+
+Its main entries include R.B.I. Baseball (1987, NES), R.B.I. Baseball 2 (1990, NES), R.B.I. Baseball 3 (1991, NES), R.B.I. Baseball 4 (1992, NES), R.B.I. Baseball ’93 (1993, Mega Drive, SNES), R.B.I. Baseball ’94 (1994, Mega Drive, SNES) and the reboot line from R.B.I. Baseball 14 to R.B.I. Baseball 21 (2014-2021, mobile, PS4, Xbox One, Switch, PC). The original NES game remains the classic reference point of the collection.</CustomColDescription>
+
+<CustomColDescription lang="fr">R.B.I. Baseball est la série de baseball de Namco, ensuite liée à Tengen puis à des relances sous licence MLB, construite autour de commandes accessibles et d’un rythme rapide de style arcade. Lancée en 1987, elle est devenue l’un des noms les plus connus du baseball à l’époque de la NES.
+
+Ses principaux épisodes incluent R.B.I. Baseball (1987, NES), R.B.I. Baseball 2 (1990, NES), R.B.I. Baseball 3 (1991, NES), R.B.I. Baseball 4 (1992, NES), R.B.I. Baseball ’93 (1993, Mega Drive, SNES), R.B.I. Baseball ’94 (1994, Mega Drive, SNES) ainsi que la ligne reboot allant de R.B.I. Baseball 14 à R.B.I. Baseball 21 (2014-2021, mobile, PS4, Xbox One, Switch, PC). Le jeu original sur NES reste la référence classique de la collection.</CustomColDescription>
+
+<CustomColDescription lang="es">R.B.I. Baseball es la serie de béisbol de Namco, más tarde vinculada a Tengen y después a relanzamientos con licencia MLB, construida en torno a controles accesibles y un ritmo rápido de estilo arcade. Lanzada en 1987, se convirtió en uno de los nombres de béisbol más conocidos de la era NES.
+
+Sus principales entregas incluyen R.B.I. Baseball (1987, NES), R.B.I. Baseball 2 (1990, NES), R.B.I. Baseball 3 (1991, NES), R.B.I. Baseball 4 (1992, NES), R.B.I. Baseball ’93 (1993, Mega Drive, SNES), R.B.I. Baseball ’94 (1994, Mega Drive, SNES) y la línea reboot desde R.B.I. Baseball 14 hasta R.B.I. Baseball 21 (2014-2021, mobile, PS4, Xbox One, Switch, PC). El juego original de NES sigue siendo el punto de referencia clásico de la colección.</CustomColDescription>
+
+<CustomColDescription lang="it">R.B.I. Baseball è la serie di baseball di Namco, in seguito legata a Tengen e poi a rilanci con licenza MLB, costruita attorno a comandi accessibili e a un ritmo rapido in stile arcade. Lanciata nel 1987, è diventata uno dei nomi del baseball più noti dell’era NES.
+
+Le sue uscite principali includono R.B.I. Baseball (1987, NES), R.B.I. Baseball 2 (1990, NES), R.B.I. Baseball 3 (1991, NES), R.B.I. Baseball 4 (1992, NES), R.B.I. Baseball ’93 (1993, Mega Drive, SNES), R.B.I. Baseball ’94 (1994, Mega Drive, SNES) e la linea reboot da R.B.I. Baseball 14 a R.B.I. Baseball 21 (2014-2021, mobile, PS4, Xbox One, Switch, PC). Il gioco originale per NES resta il classico punto di riferimento della collection.</CustomColDescription>
+
+<CustomColDescription lang="pt">R.B.I. Baseball é a série de basebol da Namco, mais tarde ligada à Tengen e depois a relançamentos com licença MLB, construída em torno de controlos acessíveis e de um ritmo rápido em estilo arcade. Lançada em 1987, tornou-se um dos nomes de basebol mais conhecidos da era NES.
+
+As suas principais entradas incluem R.B.I. Baseball (1987, NES), R.B.I. Baseball 2 (1990, NES), R.B.I. Baseball 3 (1991, NES), R.B.I. Baseball 4 (1992, NES), R.B.I. Baseball ’93 (1993, Mega Drive, SNES), R.B.I. Baseball ’94 (1994, Mega Drive, SNES) e a linha reboot de R.B.I. Baseball 14 até R.B.I. Baseball 21 (2014-2021, mobile, PS4, Xbox One, Switch, PC). O jogo original da NES continua a ser o ponto de referência clássico da coleção.</CustomColDescription>
+
+<CustomColDescription lang="de">R.B.I. Baseball ist Namcos Baseball-Reihe, die später mit Tengen und danach mit MLB-lizenzierten Neuauflagen verbunden war und auf zugängliche Steuerung sowie schnelles Arcade-Spiel setzt. Seit ihrem Start 1987 wurde sie zu einem der bekanntesten Baseball-Namen der NES-Ära.
+
+Zu den wichtigsten Teilen gehören R.B.I. Baseball (1987, NES), R.B.I. Baseball 2 (1990, NES), R.B.I. Baseball 3 (1991, NES), R.B.I. Baseball 4 (1992, NES), R.B.I. Baseball ’93 (1993, Mega Drive, SNES), R.B.I. Baseball ’94 (1994, Mega Drive, SNES) sowie die Neustart-Reihe von R.B.I. Baseball 14 bis R.B.I. Baseball 21 (2014-2021, mobile, PS4, Xbox One, Switch, PC). Das ursprüngliche NES-Spiel bleibt der klassische Bezugspunkt der Sammlung.</CustomColDescription>
+
+<CustomColDescription lang="ru">R.B.I. Baseball - это серия бейсбольных игр Namco, позднее связанная с Tengen, а затем с перезапусками по лицензии MLB, построенная вокруг доступного управления и быстрого аркадного темпа. Запущенная в 1987 году, она стала одним из самых известных бейсбольных названий эпохи NES.
+
+К её основным частям относятся R.B.I. Baseball (1987, NES), R.B.I. Baseball 2 (1990, NES), R.B.I. Baseball 3 (1991, NES), R.B.I. Baseball 4 (1992, NES), R.B.I. Baseball ’93 (1993, Mega Drive, SNES), R.B.I. Baseball ’94 (1994, Mega Drive, SNES), а также линия перезапуска от R.B.I. Baseball 14 до R.B.I. Baseball 21 (2014-2021, mobile, PS4, Xbox One, Switch, PC). Оригинальная игра для NES остаётся классической точкой отсчёта для этой коллекции.</CustomColDescription>
+
+<CustomColDescription lang="pl">R.B.I. Baseball to seria baseballowa Namco, później powiązana z Tengen, a następnie z wznowieniami na licencji MLB, zbudowana wokół przystępnego sterowania i szybkiego rytmu w stylu arcade. Uruchomiona w 1987 roku, stała się jedną z najbardziej znanych baseballowych nazw epoki NES.
+
+Jej główne odsłony to R.B.I. Baseball (1987, NES), R.B.I. Baseball 2 (1990, NES), R.B.I. Baseball 3 (1991, NES), R.B.I. Baseball 4 (1992, NES), R.B.I. Baseball ’93 (1993, Mega Drive, SNES), R.B.I. Baseball ’94 (1994, Mega Drive, SNES) oraz linia reboot od R.B.I. Baseball 14 do R.B.I. Baseball 21 (2014-2021, mobile, PS4, Xbox One, Switch, PC). Oryginalna gra na NES pozostaje klasycznym punktem odniesienia tej kolekcji.</CustomColDescription>
+
+<CustomColDescription lang="ja">R.B.I. Baseballは、のちにTengen、さらにMLBライセンスのリバイバル作品へとつながっていくNamcoの野球シリーズで、遊びやすい操作とテンポの速いarcade風のプレイを軸にしています。1987年に始まり、NES時代を代表する野球ゲーム名のひとつになりました。
+
+主な作品には、R.B.I. Baseball (1987, NES)、R.B.I. Baseball 2 (1990, NES)、R.B.I. Baseball 3 (1991, NES)、R.B.I. Baseball 4 (1992, NES)、R.B.I. Baseball ’93 (1993, Mega Drive, SNES)、R.B.I. Baseball ’94 (1994, Mega Drive, SNES)、そして R.B.I. Baseball 14 から R.B.I. Baseball 21 までのリブート作品群 (2014-2021, mobile, PS4, Xbox One, Switch, PC) があります。オリジナルのNES版はいまもこのコレクションの古典的な基準作です。</CustomColDescription>
+
+</variables>
+</theme>

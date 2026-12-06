@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Front Mission</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Square</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Front Mission is a tactical RPG series about customizable mecha called Wanzers, set in a more serious military sci-fi world than most games of the genre. It began with Front Mission on Super Famicom in 1995, then continued with major entries like Front Mission 2 (1997) and Front Mission 3 (1999) on PlayStation, Front Mission 4 (2003) on PS2, and Front Mission 5: Scars of the War (2005) on PS2.
+
+The series also had a few notable spin-offs, including Front Mission: Gun Hazard (1996) on Super Famicom and Front Mission Alternative (1997) on PlayStation. Several early games remained Japan-only for a long time, which helped give the series a cult status outside Japan.</CustomColDescription>
+
+<CustomColDescription lang="fr">Front Mission est une série de tactical RPG centrée sur des mecha personnalisables appelés Wanzers, dans un univers de science-fiction militaire plus sérieux que la plupart des jeux du genre. Elle débute avec Front Mission sur Super Famicom en 1995, puis se poursuit avec des épisodes majeurs comme Front Mission 2 (1997) et Front Mission 3 (1999) sur PlayStation, Front Mission 4 (2003) sur PS2, et Front Mission 5: Scars of the War (2005) sur PS2.
+
+La série a aussi eu quelques spin-offs notables, dont Front Mission: Gun Hazard (1996) sur Super Famicom et Front Mission Alternative (1997) sur PlayStation. Plusieurs premiers jeux sont restés exclusifs au Japon pendant longtemps, ce qui a contribué à donner à la série un statut culte hors du Japon.</CustomColDescription>
+
+<CustomColDescription lang="es">Front Mission es una serie de RPG tácticos sobre mechas personalizables llamados Wanzers, ambientada en un universo de ciencia ficción militar más serio que la mayoría de los juegos del género. Comenzó con Front Mission en Super Famicom en 1995, y continuó con entregas importantes como Front Mission 2 (1997) y Front Mission 3 (1999) en PlayStation, Front Mission 4 (2003) en PS2, y Front Mission 5: Scars of the War (2005) en PS2.
+
+La serie también tuvo algunos spin-offs destacados, como Front Mission: Gun Hazard (1996) en Super Famicom y Front Mission Alternative (1997) en PlayStation. Varios de los primeros juegos permanecieron exclusivos de Japón durante mucho tiempo, lo que ayudó a dar a la serie un estatus de culto fuera de Japón.</CustomColDescription>
+
+<CustomColDescription lang="it">Front Mission è una serie di RPG tattici sui mecha personalizzabili chiamati Wanzers, ambientata in un universo fantascientifico militare più serio rispetto alla maggior parte dei giochi del genere. Iniziò con Front Mission su Super Famicom nel 1995, poi continuò con capitoli principali come Front Mission 2 (1997) e Front Mission 3 (1999) su PlayStation, Front Mission 4 (2003) su PS2, e Front Mission 5: Scars of the War (2005) su PS2.
+
+La serie ebbe anche alcuni spin-off notevoli, tra cui Front Mission: Gun Hazard (1996) su Super Famicom e Front Mission Alternative (1997) su PlayStation. Diversi primi giochi rimasero esclusivi del Giappone per molto tempo, contribuendo a dare alla serie uno status di culto fuori dal Giappone.</CustomColDescription>
+
+<CustomColDescription lang="pt">Front Mission é uma série de RPG táticos sobre mechas personalizáveis chamados Wanzers, ambientada num universo de ficção científica militar mais sério do que a maioria dos jogos do género. Começou com Front Mission na Super Famicom em 1995, e continuou com entradas principais como Front Mission 2 (1997) e Front Mission 3 (1999) na PlayStation, Front Mission 4 (2003) na PS2, e Front Mission 5: Scars of the War (2005) na PS2.
+
+A série também teve alguns spin-offs notáveis, incluindo Front Mission: Gun Hazard (1996) na Super Famicom e Front Mission Alternative (1997) na PlayStation. Vários dos primeiros jogos ficaram exclusivos do Japão durante muito tempo, o que ajudou a dar à série um estatuto de culto fora do Japão.</CustomColDescription>
+
+<CustomColDescription lang="de">Front Mission ist eine Tactical-RPG-Reihe über anpassbare Mechas namens Wanzers, angesiedelt in einer ernsteren militärischen Sci-Fi-Welt als die meisten Spiele des Genres. Sie begann 1995 mit Front Mission auf dem Super Famicom und wurde mit wichtigen Hauptteilen wie Front Mission 2 (1997) und Front Mission 3 (1999) auf PlayStation, Front Mission 4 (2003) auf PS2 und Front Mission 5: Scars of the War (2005) auf PS2 fortgesetzt.
+
+Die Reihe bekam auch einige bemerkenswerte Spin-offs, darunter Front Mission: Gun Hazard (1996) auf Super Famicom und Front Mission Alternative (1997) auf PlayStation. Mehrere frühe Spiele blieben lange Zeit Japan-exklusiv, was der Reihe außerhalb Japans einen Kultstatus verlieh.</CustomColDescription>
+
+<CustomColDescription lang="ru">Front Mission - это серия тактических RPG о настраиваемых меха под названием Wanzers, действие которой разворачивается в более серьёзном военно-фантастическом мире, чем у большинства игр жанра. Она началась с Front Mission на Super Famicom в 1995 году, а затем продолжилась крупными частями, такими как Front Mission 2 (1997) и Front Mission 3 (1999) на PlayStation, Front Mission 4 (2003) на PS2 и Front Mission 5: Scars of the War (2005) на PS2.
+
+У серии также было несколько заметных ответвлений, включая Front Mission: Gun Hazard (1996) на Super Famicom и Front Mission Alternative (1997) на PlayStation. Несколько ранних игр долгое время оставались эксклюзивами Японии, что помогло серии получить культовый статус за её пределами.</CustomColDescription>
+
+<CustomColDescription lang="pl">Front Mission to seria tactical RPG o konfigurowalnych mechach zwanych Wanzerami, osadzona w poważniejszym wojskowym świecie science fiction niż większość gier tego gatunku. Rozpoczęła się wraz z Front Mission na Super Famicom w 1995 roku, a później była kontynuowana przez ważne odsłony, takie jak Front Mission 2 (1997) i Front Mission 3 (1999) na PlayStation, Front Mission 4 (2003) na PS2 oraz Front Mission 5: Scars of the War (2005) na PS2.
+
+Seria doczekała się też kilku istotnych spin-offów, w tym Front Mission: Gun Hazard (1996) na Super Famicom i Front Mission Alternative (1997) na PlayStation. Kilka wczesnych gier przez długi czas pozostawało dostępnych tylko w Japonii, co pomogło nadać serii status kultowej poza Japonią.</CustomColDescription>
+
+<CustomColDescription lang="nl">Front Mission is een tactical RPG-serie over aanpasbare mecha genaamd Wanzers, in een serieuzere militaire sci-fi-wereld dan de meeste games uit het genre. De reeks begon met Front Mission op Super Famicom in 1995 en ging verder met belangrijke delen als Front Mission 2 (1997) en Front Mission 3 (1999) op PlayStation, Front Mission 4 (2003) op PS2, en Front Mission 5: Scars of the War (2005) op PS2.
+
+De serie kreeg ook een paar noemenswaardige spin-offs, waaronder Front Mission: Gun Hazard (1996) op Super Famicom en Front Mission Alternative (1997) op PlayStation. Verschillende vroege games bleven lange tijd alleen in Japan verkrijgbaar, wat de serie buiten Japan een cultstatus gaf.</CustomColDescription>
+
+<CustomColDescription lang="ja">Front Missionは、Wanzerと呼ばれるカスタマイズ可能なメカを中心にしたタクティカルRPGシリーズで、同ジャンルの多くの作品よりもシリアスなミリタリーSF世界を描いています。1995年にSuper FamicomのFront Missionで始まり、その後はPlayStationのFront Mission 2 (1997) とFront Mission 3 (1999)、PS2のFront Mission 4 (2003) とFront Mission 5: Scars of the War (2005) などの主要作へと続きました。
+
+シリーズには、Super FamicomのFront Mission: Gun Hazard (1996) やPlayStationのFront Mission Alternative (1997) など、注目すべきスピンオフもありました。初期作品のいくつかは長いあいだ日本国内のみの発売だったため、海外ではシリーズにカルト的な人気が生まれました。</CustomColDescription>
+
+</variables>
+</theme>

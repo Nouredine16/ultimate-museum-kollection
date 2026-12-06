@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>B-Daman</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Takara</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>B-Daman is a video game series based on Takara’s marble-shooting toy franchise, which originated in Japan in 1993. Early games used the Bomberman-inspired designs of the original toys, beginning with Bomberman B-Daman (1996, Super Famicom), developed by AI and published by Hudson.
+
+Super B-Daman (1997, Game Boy) and Bakukyuu Renpatsu!! Super B-Daman (1997, Super Famicom), both published by Hudson, shifted the focus toward competitive B-Daman battles. Super B-Daman Battle Phoenix 64 (1998, Nintendo 64) expanded the concept with multiplayer shooting events and support for up to four players.
+
+The franchise continued on Game Boy Color with B-Daman Bakugaiden: Victory e no Michi (1999), published by Media Factory, followed by B-Daman Bakugaiden V: Final Mega Tune and Bakukyuu Renpatsu!! Super B-Daman Gekitan! Rising Valkyrie! (2000, Game Boy Color).</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">B-Daman est une série de jeux vidéo basée sur la gamme de jouets lance-billes de Takara, apparue au Japon en 1993. Les premiers jeux reprennent les designs inspirés de Bomberman des jouets originaux, à commencer par Bomberman B-Daman (1996, Super Famicom), développé par AI et édité par Hudson.
+
+Super B-Daman (1997, Game Boy) et Bakukyuu Renpatsu!! Super B-Daman (1997, Super Famicom), tous deux édités par Hudson, mettent davantage l’accent sur les combats compétitifs de B-Daman. Super B-Daman Battle Phoenix 64 (1998, Nintendo 64) développe le concept avec des épreuves de tir multijoueur et jusqu’à quatre joueurs.
+
+La franchise se poursuit sur Game Boy Color avec B-Daman Bakugaiden: Victory e no Michi (1999), édité par Media Factory, suivi de B-Daman Bakugaiden V: Final Mega Tune et Bakukyuu Renpatsu!! Super B-Daman Gekitan! Rising Valkyrie! (2000, Game Boy Color).</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">B-Daman es una serie de videojuegos basada en la franquicia de juguetes lanzacanicas de Takara, originada en Japón en 1993. Los primeros juegos utilizaron los diseños inspirados en Bomberman de los juguetes originales, comenzando con Bomberman B-Daman (1996, Super Famicom), desarrollado por AI y publicado por Hudson.
+
+Super B-Daman (1997, Game Boy) y Bakukyuu Renpatsu!! Super B-Daman (1997, Super Famicom), ambos publicados por Hudson, dieron mayor protagonismo a los combates competitivos de B-Daman. Super B-Daman Battle Phoenix 64 (1998, Nintendo 64) amplió el concepto con pruebas de tiro multijugador y soporte para hasta cuatro jugadores.
+
+La franquicia continuó en Game Boy Color con B-Daman Bakugaiden: Victory e no Michi (1999), publicado por Media Factory, seguido de B-Daman Bakugaiden V: Final Mega Tune y Bakukyuu Renpatsu!! Super B-Daman Gekitan! Rising Valkyrie! (2000, Game Boy Color).</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">B-Daman è una serie di videogiochi basata sulla linea di giocattoli spara-biglie di Takara, nata in Giappone nel 1993. I primi giochi utilizzavano i design ispirati a Bomberman dei giocattoli originali, a partire da Bomberman B-Daman (1996, Super Famicom), sviluppato da AI e pubblicato da Hudson.
+
+Super B-Daman (1997, Game Boy) e Bakukyuu Renpatsu!! Super B-Daman (1997, Super Famicom), entrambi pubblicati da Hudson, spostarono maggiormente l’attenzione sulle battaglie competitive B-Daman. Super B-Daman Battle Phoenix 64 (1998, Nintendo 64) ampliò il concetto con prove di tiro multigiocatore e supporto fino a quattro giocatori.
+
+La serie proseguì su Game Boy Color con B-Daman Bakugaiden: Victory e no Michi (1999), pubblicato da Media Factory, seguito da B-Daman Bakugaiden V: Final Mega Tune e Bakukyuu Renpatsu!! Super B-Daman Gekitan! Rising Valkyrie! (2000, Game Boy Color).</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">B-Daman é uma série de videojogos baseada na linha de brinquedos lançadores de berlindes da Takara, originada no Japão em 1993. Os primeiros jogos utilizaram os designs inspirados em Bomberman dos brinquedos originais, começando por Bomberman B-Daman (1996, Super Famicom), desenvolvido pela AI e publicado pela Hudson.
+
+Super B-Daman (1997, Game Boy) e Bakukyuu Renpatsu!! Super B-Daman (1997, Super Famicom), ambos publicados pela Hudson, deram maior destaque às batalhas competitivas de B-Daman. Super B-Daman Battle Phoenix 64 (1998, Nintendo 64) expandiu o conceito com provas de tiro multijogador e suporte para até quatro jogadores.
+
+A franquia continuou na Game Boy Color com B-Daman Bakugaiden: Victory e no Michi (1999), publicado pela Media Factory, seguido por B-Daman Bakugaiden V: Final Mega Tune e Bakukyuu Renpatsu!! Super B-Daman Gekitan! Rising Valkyrie! (2000, Game Boy Color).</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">B-Daman ist eine Videospielreihe, die auf Takaras Murmelschuss-Spielzeugfranchise basiert, das 1993 in Japan entstand. Die frühen Spiele verwendeten die von Bomberman inspirierten Designs der ursprünglichen Spielzeuge, beginnend mit Bomberman B-Daman (1996, Super Famicom), entwickelt von AI und veröffentlicht von Hudson.
+
+Super B-Daman (1997, Game Boy) und Bakukyuu Renpatsu!! Super B-Daman (1997, Super Famicom), beide von Hudson veröffentlicht, legten einen stärkeren Schwerpunkt auf wettbewerbsorientierte B-Daman-Kämpfe. Super B-Daman Battle Phoenix 64 (1998, Nintendo 64) erweiterte das Konzept um Mehrspieler-Schießwettbewerbe für bis zu vier Spieler.
+
+Die Reihe wurde auf dem Game Boy Color mit B-Daman Bakugaiden: Victory e no Michi (1999), veröffentlicht von Media Factory, fortgesetzt, gefolgt von B-Daman Bakugaiden V: Final Mega Tune und Bakukyuu Renpatsu!! Super B-Daman Gekitan! Rising Valkyrie! (2000, Game Boy Color).</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">B-Daman — серия видеоигр, основанная на созданной Takara линейке игрушек, стреляющих шариками, которая появилась в Японии в 1993 году. Ранние игры использовали вдохновлённый Bomberman дизайн оригинальных игрушек, начиная с Bomberman B-Daman (1996, Super Famicom), разработанной AI и изданной Hudson.
+
+Super B-Daman (1997, Game Boy) и Bakukyuu Renpatsu!! Super B-Daman (1997, Super Famicom), обе изданные Hudson, сделали больший акцент на соревновательных сражениях B-Daman. Super B-Daman Battle Phoenix 64 (1998, Nintendo 64) расширила концепцию многопользовательскими соревнованиями по стрельбе с поддержкой до четырёх игроков.
+
+Франшиза продолжилась на Game Boy Color игрой B-Daman Bakugaiden: Victory e no Michi (1999), изданной Media Factory, за которой последовали B-Daman Bakugaiden V: Final Mega Tune и Bakukyuu Renpatsu!! Super B-Daman Gekitan! Rising Valkyrie! (2000, Game Boy Color).</CustomColDescription>
+
+
+</variables>
+</theme>

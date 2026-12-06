@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Daisenryaku</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>SystemSoft</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Daisenryaku is a long-running military strategy game series launched by SystemSoft in 1985. It is mainly known for turn-based modern warfare, hex-based maps, and its large focus on real-world-style tanks, aircraft, and naval units rather than fantasy or science-fiction themes.
+
+The series began on NEC PC-98, then expanded across many Japanese computers and consoles including PC-88, MSX, Famicom, Mega Drive, Super Famicom, Sega Saturn, Dreamcast, PlayStation systems, Nintendo DS, and Windows. The original 1985 game remains the foundation of the line, while later entries and variants like Super Daisenryaku helped make it one of Japan’s most extensive strategy franchises.</CustomColDescription>
+
+<CustomColDescription lang="pl">Daisenryaku to długowieczna seria wojskowych gier strategicznych zapoczątkowana przez SystemSoft w 1985 roku. Jest głównie znana z turowej nowoczesnej wojny, map opartych na heksach oraz silnego nacisku na czołgi, samoloty i jednostki morskie w stylu rzeczywistym, zamiast na motywy fantasy lub science-fiction.
+
+Seria zaczęła się na NEC PC-98, a następnie rozszerzyła się na wiele japońskich komputerów i konsol, w tym PC-88, MSX, Famicom, Mega Drive, Super Famicom, Sega Saturn, Dreamcast, systemy PlayStation, Nintendo DS i Windows. Oryginalna gra z 1985 roku pozostaje fundamentem całej linii, podczas gdy późniejsze odsłony i warianty, takie jak Super Daisenryaku, pomogły uczynić ją jedną z najbardziej rozbudowanych japońskich serii strategicznych.</CustomColDescription>
+
+<CustomColDescription lang="ru">Daisenryaku - это долгоживущая серия военных стратегических игр, начатая SystemSoft в 1985 году. Она в основном известна пошаговой современной войной, картами на основе гексов и большим акцентом на технику в реалистичном стиле, такую как танки, самолёты и морские подразделения, а не на темы фэнтези или научной фантастики.
+
+Серия началась на NEC PC-98, а затем распространилась на множество японских компьютеров и консолей, включая PC-88, MSX, Famicom, Mega Drive, Super Famicom, Sega Saturn, Dreamcast, системы PlayStation, Nintendo DS и Windows. Оригинальная игра 1985 года остаётся основой всей линии, тогда как более поздние части и варианты вроде Super Daisenryaku помогли сделать её одной из самых обширных стратегических франшиз Японии.</CustomColDescription>
+
+<CustomColDescription lang="es">Daisenryaku es una serie de estrategia militar de larga duración lanzada por SystemSoft en 1985. Se conoce sobre todo por su guerra moderna por turnos, sus mapas basados en hexágonos y su gran atención a tanques, aviones y unidades navales de estilo realista en lugar de temas de fantasía o ciencia ficción.
+
+La serie comenzó en NEC PC-98 y después se expandió a muchos ordenadores y consolas japoneses, incluyendo PC-88, MSX, Famicom, Mega Drive, Super Famicom, Sega Saturn, Dreamcast, sistemas PlayStation, Nintendo DS y Windows. El juego original de 1985 sigue siendo la base de la línea, mientras que entregas y variantes posteriores como Super Daisenryaku ayudaron a convertirla en una de las franquicias estratégicas más extensas de Japón.</CustomColDescription>
+
+<CustomColDescription lang="de">Daisenryaku ist eine langlebige Militärstrategiespiel-Reihe, die 1985 von SystemSoft gestartet wurde. Sie ist vor allem für rundenbasierte moderne Kriegsführung, hexbasierte Karten und ihren starken Fokus auf realitätsnahe Panzer, Flugzeuge und Marineeinheiten statt auf Fantasy- oder Science-Fiction-Themen bekannt.
+
+Die Reihe begann auf NEC PC-98 und wurde dann auf viele japanische Computer und Konsolen ausgeweitet, darunter PC-88, MSX, Famicom, Mega Drive, Super Famicom, Sega Saturn, Dreamcast, PlayStation-Systeme, Nintendo DS und Windows. Das Originalspiel von 1985 bleibt das Fundament der Reihe, während spätere Teile und Varianten wie Super Daisenryaku dazu beitrugen, sie zu einer der umfangreichsten Strategie-Franchises Japans zu machen.</CustomColDescription>
+
+<CustomColDescription lang="fr">Daisenryaku est une série de jeux de stratégie militaire de longue durée lancée par SystemSoft en 1985. Elle est surtout connue pour sa guerre moderne au tour par tour, ses cartes à hexagones et son fort accent sur les chars, avions et unités navales de style réaliste plutôt que sur des thèmes de fantasy ou de science-fiction.
+
+La série débute sur NEC PC-98, puis s’étend à de nombreux ordinateurs et consoles japonais, dont PC-88, MSX, Famicom, Mega Drive, Super Famicom, Sega Saturn, Dreamcast, les systèmes PlayStation, Nintendo DS et Windows. Le jeu original de 1985 reste la base de la lignée, tandis que des épisodes et variantes plus tardifs comme Super Daisenryaku ont contribué à en faire l’une des franchises de stratégie les plus vastes du Japon.</CustomColDescription>
+
+<CustomColDescription lang="it">Daisenryaku è una serie di giochi di strategia militare di lunga durata lanciata da SystemSoft nel 1985. È nota soprattutto per la guerra moderna a turni, per le mappe basate su esagoni e per il forte focus su carri armati, aerei e unità navali in stile realistico invece che su temi fantasy o fantascientifici.
+
+La serie iniziò su NEC PC-98, per poi espandersi su molti computer e console giapponesi, tra cui PC-88, MSX, Famicom, Mega Drive, Super Famicom, Sega Saturn, Dreamcast, sistemi PlayStation, Nintendo DS e Windows. Il gioco originale del 1985 resta il fondamento della linea, mentre episodi e varianti successivi come Super Daisenryaku hanno contribuito a renderla una delle più ampie franchise strategiche del Giappone.</CustomColDescription>
+
+<CustomColDescription lang="pt">Daisenryaku é uma série de jogos de estratégia militar de longa duração lançada pela SystemSoft em 1985. É sobretudo conhecida pela guerra moderna por turnos, pelos mapas baseados em hexágonos e pelo seu grande foco em tanques, aviões e unidades navais de estilo realista, em vez de temas de fantasia ou ficção científica.
+
+A série começou no NEC PC-98 e depois expandiu-se por muitos computadores e consolas japoneses, incluindo PC-88, MSX, Famicom, Mega Drive, Super Famicom, Sega Saturn, Dreamcast, sistemas PlayStation, Nintendo DS e Windows. O jogo original de 1985 continua a ser a base da linha, enquanto entradas e variantes posteriores como Super Daisenryaku ajudaram a torná-la uma das franquias de estratégia mais extensas do Japão.</CustomColDescription>
+
+<CustomColDescription lang="nl">Daisenryaku is een langlopende militaire strategiegamereeks die in 1985 door SystemSoft werd gelanceerd. De reeks staat vooral bekend om moderne turn-based oorlogsvoering, hex-gebaseerde kaarten en haar sterke focus op realistisch ogende tanks, vliegtuigen en marine-eenheden in plaats van fantasy- of sciencefictionthema’s.
+
+De reeks begon op NEC PC-98 en breidde zich daarna uit over veel Japanse computers en consoles, waaronder PC-88, MSX, Famicom, Mega Drive, Super Famicom, Sega Saturn, Dreamcast, PlayStation-systemen, Nintendo DS en Windows. Het oorspronkelijke spel uit 1985 blijft de basis van de lijn, terwijl latere delen en varianten zoals Super Daisenryaku hielpen om er een van de meest uitgebreide strategische franchises van Japan van te maken.</CustomColDescription>
+
+<CustomColDescription lang="ja">Daisenryakuは、1985年にSystemSoftが始めた長寿の軍事ストラテジーゲームシリーズです。ターン制の現代戦、ヘックス制マップ、そしてファンタジーやsfではなく、現実的な戦車、航空機、艦艇ユニットを重視した作風で主に知られています。
+
+シリーズはNEC PC-98で始まり、その後PC-88、MSX、Famicom、Mega Drive、Super Famicom、Sega Saturn、Dreamcast、PlayStation系ハード、Nintendo DS、Windowsなど多くの日本のコンピュータや家庭用機へ広がっていきました。1985年の初代作品はいまもシリーズ全体の土台であり、Super Daisenryakuのような後続作や派生作によって、日本でも屈指の規模を持つ戦略シリーズのひとつになりました。</CustomColDescription>
+
+</variables>
+</theme>

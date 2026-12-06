@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Red Faction</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Volition</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Red Faction is Volition’s Mars-based shooter series, launched with Red Faction (2001, PS2, Windows) and originally defined by its Geo-Mod destruction technology, which let players blast tunnels through walls and terrain in a way that stood out at the time. The series built its identity around rebellion, industrial sci-fi and large-scale environmental damage on Mars.
+
+The main entries are Red Faction II (2002, PS2, GameCube, Xbox, Windows), Red Faction: Guerrilla (2009, PS3, Xbox 360, Windows) and Red Faction: Armageddon (2011, PS3, Xbox 360, Windows). Guerrilla is especially remembered for shifting the series into third-person open-world demolition, making destruction its main signature rather than just a technical feature.</CustomColDescription>
+
+<CustomColDescription lang="fr">Red Faction est la série de shooters martiens de Volition, lancée avec Red Faction (2001, PS2, Windows) et d’abord définie par sa technologie de destruction Geo-Mod, qui permettait de creuser des tunnels dans les murs et le terrain d’une manière marquante pour l’époque. La série a construit son identité autour de la rébellion, de la science-fiction industrielle et de la destruction massive sur Mars.
+
+Les principaux épisodes sont Red Faction II (2002, PS2, GameCube, Xbox, Windows), Red Faction: Guerrilla (2009, PS3, Xbox 360, Windows) et Red Faction: Armageddon (2011, PS3, Xbox 360, Windows). Guerrilla reste surtout connu pour avoir fait évoluer la série vers une destruction en monde ouvert à la troisième personne, en faisant de la démolition sa véritable signature plutôt qu’un simple atout technique.</CustomColDescription>
+
+<CustomColDescription lang="es">Red Faction es la serie de shooters marcianos de Volition, iniciada con Red Faction (2001, PS2, Windows) y definida en un primer momento por su tecnología de destrucción Geo-Mod, que permitía abrir túneles en paredes y terreno de una forma muy llamativa para la época. La serie construyó su identidad alrededor de la rebelión, la ciencia ficción industrial y la destrucción a gran escala en Marte.
+
+Las principales entregas son Red Faction II (2002, PS2, GameCube, Xbox, Windows), Red Faction: Guerrilla (2009, PS3, Xbox 360, Windows) y Red Faction: Armageddon (2011, PS3, Xbox 360, Windows). Guerrilla es especialmente recordado por llevar la serie hacia una demolición en mundo abierto en tercera persona, convirtiendo la destrucción en su firma principal y no solo en una característica técnica.</CustomColDescription>
+
+<CustomColDescription lang="it">Red Faction è la serie di shooter marziani di Volition, lanciata con Red Faction (2001, PS2, Windows) e inizialmente definita dalla sua tecnologia di distruzione Geo-Mod, che permetteva di scavare tunnel attraverso muri e terreno in un modo notevole per l’epoca. La serie ha costruito la propria identità attorno alla ribellione, alla fantascienza industriale e alla distruzione su larga scala su Marte.
+
+I capitoli principali sono Red Faction II (2002, PS2, GameCube, Xbox, Windows), Red Faction: Guerrilla (2009, PS3, Xbox 360, Windows) e Red Faction: Armageddon (2011, PS3, Xbox 360, Windows). Guerrilla è ricordato soprattutto per aver spostato la serie verso una demolizione open world in terza persona, rendendo la distruzione la sua vera firma invece di un semplice elemento tecnico.</CustomColDescription>
+
+<CustomColDescription lang="pt">Red Faction é a série de shooters marcianos da Volition, lançada com Red Faction (2001, PS2, Windows) e inicialmente definida pela sua tecnologia de destruição Geo-Mod, que permitia abrir túneis em paredes e terreno de uma forma marcante para a época. A série construiu a sua identidade em torno da rebelião, da ficção científica industrial e da destruição em grande escala em Marte.
+
+As principais entradas são Red Faction II (2002, PS2, GameCube, Xbox, Windows), Red Faction: Guerrilla (2009, PS3, Xbox 360, Windows) e Red Faction: Armageddon (2011, PS3, Xbox 360, Windows). Guerrilla é especialmente lembrado por ter levado a série para uma demolição em mundo aberto na terceira pessoa, tornando a destruição a sua principal assinatura em vez de apenas uma característica técnica.</CustomColDescription>
+
+<CustomColDescription lang="de">Red Faction ist Volitions Mars-Shooter-Reihe, gestartet mit Red Faction (2001, PS2, Windows) und zunächst geprägt durch ihre Geo-Mod-Zerstörungstechnologie, mit der Spieler Tunnel durch Wände und Gelände sprengen konnten, was damals besonders auffiel. Die Reihe baute ihre Identität um Rebellion, industrielle Science-Fiction und großflächige Zerstörung auf dem Mars auf.
+
+Die wichtigsten Teile sind Red Faction II (2002, PS2, GameCube, Xbox, Windows), Red Faction: Guerrilla (2009, PS3, Xbox 360, Windows) und Red Faction: Armageddon (2011, PS3, Xbox 360, Windows). Guerrilla ist besonders dafür bekannt, die Reihe zu offener Third-Person-Demolition weiterentwickelt zu haben, wodurch Zerstörung zu ihrem eigentlichen Markenzeichen wurde statt nur zu einer technischen Besonderheit.</CustomColDescription>
+
+<CustomColDescription lang="ru">Red Faction - это марсианская shooter-серия Volition, начавшаяся с Red Faction (2001, PS2, Windows) и изначально определявшаяся технологией разрушения Geo-Mod, позволявшей пробивать туннели в стенах и грунте так, как это заметно выделялось для своего времени. Серия выстроила свою идентичность вокруг восстания, индустриальной научной фантастики и масштабных разрушений на Марсе.
+
+Ключевые части серии - Red Faction II (2002, PS2, GameCube, Xbox, Windows), Red Faction: Guerrilla (2009, PS3, Xbox 360, Windows) и Red Faction: Armageddon (2011, PS3, Xbox 360, Windows). Guerrilla особенно запомнилась тем, что перевела серию в формат open-world-разрушения от третьего лица, сделав разрушение её главным отличительным признаком, а не просто технической особенностью.</CustomColDescription>
+
+<CustomColDescription lang="pl">Red Faction to marsjańska seria shooterów Volition, zapoczątkowana przez Red Faction (2001, PS2, Windows) i początkowo definiowana przez technologię zniszczeń Geo-Mod, która pozwalała przebijać tunele przez ściany i teren w sposób wyjątkowo efektowny jak na swoje czasy. Seria zbudowała swoją tożsamość wokół buntu, industrialnego science fiction i wielkoskalowej destrukcji na Marsie.
+
+Najważniejsze odsłony to Red Faction II (2002, PS2, GameCube, Xbox, Windows), Red Faction: Guerrilla (2009, PS3, Xbox 360, Windows) oraz Red Faction: Armageddon (2011, PS3, Xbox 360, Windows). Guerrilla jest szczególnie pamiętane za przekształcenie serii w trzecioosobową otwartoświatową demolkę, czyniąc z destrukcji jej główny znak rozpoznawczy, a nie tylko techniczną ciekawostkę.</CustomColDescription>
+
+<CustomColDescription lang="ja">Red Factionは、Volitionによる火星を舞台にしたshooterシリーズで、Red Faction (2001, PS2, Windows) から始まった。初期の最大の特徴はGeo-Modによる破壊表現で、壁や地形にトンネルを開けられる点が当時としては非常に印象的だった。シリーズは、反乱、工業的sf、そして火星での大規模破壊を軸に独自の個性を築いた。
+
+主な作品は、Red Faction II (2002, PS2, GameCube, Xbox, Windows)、Red Faction: Guerrilla (2009, PS3, Xbox 360, Windows)、Red Faction: Armageddon (2011, PS3, Xbox 360, Windows) である。特にGuerrillaは、シリーズを三人称視点のオープンワールド破壊型へと発展させ、破壊そのものを単なる技術的要素ではなくシリーズの最大の特徴にした作品として知られている。</CustomColDescription>
+
+</variables>
+</theme>

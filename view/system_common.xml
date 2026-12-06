@@ -1,0 +1,2931 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+	<customView name="system">
+
+		<!-- ================== -->
+		<!-- System Stats Panel -->
+		<!-- ================== -->
+		<container name="Container_SystemStatsPanel">
+			<size>0.290104 0.170370</size>
+			<zIndex>3</zIndex>
+			
+			<image name="BgSystemStatsPanel">
+				<path>${themePath}/art/ui/element/black.png</path>
+				<pos>0 0</pos>
+				<size>1 1</size>
+				<opacity>0.5</opacity>
+				<zIndex>1</zIndex>
+			</image>
+
+			<screenshader name="SystemStatsPanelBlur">
+				<path>${themePath}/art/ui/shader/blurcrt.glsl</path>
+				<pos>0 0</pos>
+				<size>1 1</size>
+				<blur>15</blur>
+				<zIndex>2</zIndex>
+			</screenshader>
+
+			<rectangle name="Statistical_Panel_Border">
+				<pos>0 0</pos>
+				<size>1 1</size>
+				<color>00000000</color>
+				<borderColor>${var_InterfaceLineColor}</borderColor>
+				<borderSize>5</borderSize>
+				<zIndex>3</zIndex>
+			</rectangle>
+
+			<!-- border-info-middle : 1 px, margin 17 px -->
+			<image name="border-info-middle_SysIcon">
+				<path>${themePath}/art/ui/element/space.png</path>
+				<origin>0.5 0.5</origin>
+				<color>5B9CEA</color>
+				<pos>0.053125 0.260870</pos>
+				<size>0.063021 0.005435</size>
+				<zIndex>3</zIndex>
+			</image>
+
+			<!-- border-info-middle : 1 px, margin 17 px -->
+			<image name="border-info-middle_name">
+				<path>${themePath}/art/ui/element/space.png</path>
+				<color>5B9CEA</color>
+				<origin>0.5 0.5</origin>
+				<pos>0.536804 0.260870</pos>
+				<size>0.870736 0.005435</size>
+				<zIndex>3</zIndex>
+			</image>
+
+
+	
+			<!-- System Name -->
+			<text name="SystemFullName" if="${system.manufacturer} != 'Collections'">
+				<origin>0.5 0.5</origin>
+				<pos>0.536804 0.135870</pos>
+				<size>0.863555 0.228261</size>
+				<text>{system:fullName}</text>
+				<alignment>center</alignment>
+				<color>F9E24D</color>
+				<fontPath>${themePath}/font/Gilroy-Bold.ttf</fontPath>
+				<fontSize>0.032</fontSize>
+				<autoScroll>horizontal</autoScroll>
+				<autoScrollSpeed>50</autoScrollSpeed>
+				<autoScrollDelay>1000</autoScrollDelay>
+				<singleLineScroll>true</singleLineScroll>
+				<zIndex>5</zIndex>
+			</text>
+
+			<text name="AutoCollectionFullName" if="${system.hardwareType} == 'auto collection'">
+				<fontPath>${themePath}/font/Gilroy-Bold.ttf</fontPath>
+				<text>exists("${themePath}/layout/auto_collection_information/" + {system:theme} + ".xml") ? "${AutoColName}" : {system:fullName}.proper()</text>
+				<origin>0.5 0.5</origin>
+				<pos>0.536804 0.135870</pos>
+				<size>0.863555 0.228261</size>
+				<alignment>center</alignment>
+				<color>F9E24D</color>
+				<fontSize>0.032</fontSize>
+				<autoScroll>horizontal</autoScroll>
+				<autoScrollSpeed>50</autoScrollSpeed>
+				<autoScrollDelay>1000</autoScrollDelay>
+				<singleLineScroll>true</singleLineScroll>
+				<zIndex>5</zIndex>
+			</text>
+
+			<text name="CustomCollectionFullName" if="${system.hardwareType} == 'custom collection'">
+				<fontPath>${themePath}/font/Gilroy-Bold.ttf</fontPath>
+				<text>exists("${themePath}/layout/custom_collection_information/" + ({system:theme}).lower() + ".xml") ? "${CustomColName}" : {system:fullName}.proper()</text>
+				<origin>0.5 0.5</origin>
+				<pos>0.536804 0.135870</pos>
+				<size>0.863555 0.228261</size>
+				<alignment>center</alignment>
+				<color>F9E24D</color>
+				<fontSize>0.032</fontSize>
+				<autoScroll>horizontal</autoScroll>
+				<autoScrollSpeed>50</autoScrollSpeed>
+				<autoScrollDelay>1000</autoScrollDelay>
+				<singleLineScroll>true</singleLineScroll>
+				<zIndex>5</zIndex>
+			</text>	
+
+
+
+			<!-- ----------- -->
+			<!-- System Icon -->
+			<!-- ----------- -->
+			<image name="SystemIcon" if="{system.manufacturer} != 'Collections'">
+				<origin>0.5 0.5</origin>
+				<pos>0.053125 0.141</pos>
+				<maxSize>0.062837 0.183</maxSize>
+				<path>${themePath}/art/system/icon/default.png</path>
+				<path>${themePath}/art/system/icon/${system.theme}.png</path>
+				<path>${themePath}/art/system/icon/${system.theme}-${region}.png</path>
+				<path if="${system.theme}=='neogeo'" ifSubset="neogeostyle:mvs">${themePath}/art/system/icon/neogeo-mvs.png</path>
+				<zIndex>5</zIndex>
+			</image>
+	
+			<image name="AutoCollectionIcon" if="{system.hardwareType} == 'auto collection'">
+				<origin>0.5 0.5</origin>
+				<pos>0.053125 0.141</pos>
+				<maxSize>0.062837 0.183</maxSize>
+				<path>${themePath}/art/auto-collection/icon/default.png</path>
+				<path>${themePath}/art/auto-collection/icon/${system.theme}.png</path>
+			</image>
+		
+			<image name="CustomCollectionIcon" if="{system.hardwareType} == 'custom collection'">
+				<origin>0.5 0.5</origin>
+				<pos>0.053125 0.141</pos>
+				<maxSize>0.062837 0.183</maxSize>
+				<path>${themePath}/art/custom-collection/icon/default.png</path>
+				<path>${themePath}/art/custom-collection/icon/${SystemThemeLower}.png</path>
+			</image>
+
+
+
+			<!-- ---------------- -->
+			<!-- System Stat Icon -->
+			<!-- ---------------- -->
+			
+			<!-- Hardware Type -->
+			<image name="HardwareTypeIcon">
+				<path>${themePath}/art/ui/element/system_info_hardwaretype.svg</path>
+				<origin>0.5 0.5</origin>
+				<pos>0.053125 0.391304</pos>
+				<maxSize>1 0.17</maxSize>
+				<color>${var_SystemStatColor}</color>
+				<zIndex>5</zIndex>			
+			</image>
+
+			<text name="HardwareType">
+				<text>{system:hardwareType}.proper()</text>
+				<text if="${system.hardwareType} == 'auto collection'">Auto Collection</text>
+				<text if="${system.hardwareType} == 'custom collection'">Custom Collection</text>
+				<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+				<pos>0.096 0.305</pos>
+				<size>0.319 0.160</size>
+				<color>FFFFFF</color>
+				<lineSpacing>1</lineSpacing>
+				<fontSize>0.021</fontSize>
+				<alignment>left</alignment>
+				<horizontalAlignment>top</horizontalAlignment>
+				<autoScroll>horizontal</autoScroll>
+				<autoScrollSpeed>50</autoScrollSpeed>
+				<autoScrollDelay>1000</autoScrollDelay>
+				<singleLineScroll>true</singleLineScroll>
+				<zIndex>5</zIndex>
+			</text>
+	
+	
+			<!-- Manufacturer -->
+			<image name="SystemManufacturerIcon">
+				<path>${themePath}/art/ui/element/system_info_manufacturer.svg</path>
+				<origin>0 0</origin>
+				<pos>0.428 0.295</pos>
+				<maxSize>1 0.17</maxSize>
+				<color>${var_SystemStatColor}</color>
+				<zIndex>5</zIndex>	
+			</image>
+
+			<text name="SystemManufacturer">
+				<text>{system:manufacturer}</text>
+				<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+				<color>FFFFFF</color>
+				<lineSpacing>1</lineSpacing>
+				<pos>0.500 0.305</pos>
+				<size>0.305 0.160</size>
+				<fontSize>0.021</fontSize>
+				<alignment>left</alignment>
+				<autoScroll>horizontal</autoScroll>
+				<autoScrollSpeed>50</autoScrollSpeed>
+				<autoScrollDelay>1000</autoScrollDelay>
+				<singleLineScroll>true</singleLineScroll>
+				<zIndex>5</zIndex>
+				<visible>!{system:collection}</visible>
+			</text>
+
+			<text name="AutoColManufacturer">
+				<text>${AutoColManufacturer}</text>
+				<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+				<color>FFFFFF</color>
+				<lineSpacing>1</lineSpacing>
+				<pos>0.500 0.305</pos>
+				<size>0.305 0.160</size>
+				<fontSize>0.021</fontSize>
+				<alignment>left</alignment>
+				<autoScroll>horizontal</autoScroll>
+				<autoScrollSpeed>50</autoScrollSpeed>
+				<autoScrollDelay>1000</autoScrollDelay>
+				<singleLineScroll>true</singleLineScroll>
+				<zIndex>5</zIndex>
+				<visible>
+						 contains({system:hardwareType},"auto collection") ||
+						(contains({system:hardwareType},"custom collection") &amp;&amp; !exists("${themePath}/layout/custom_collection_information/" + ({system:theme}).lower() + ".xml"))
+				</visible>
+			</text>
+
+			<text name="CustomColManufacturer">
+				<text>${CustomColManufacturer}</text>
+				<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+				<color>FFFFFF</color>
+				<lineSpacing>1</lineSpacing>
+				<pos>0.500 0.305</pos>
+				<size>0.305 0.160</size>
+				<fontSize>0.021</fontSize>
+				<alignment>left</alignment>
+				<autoScroll>horizontal</autoScroll>
+				<autoScrollSpeed>50</autoScrollSpeed>
+				<autoScrollDelay>1000</autoScrollDelay>
+				<singleLineScroll>true</singleLineScroll>
+				<zIndex>5</zIndex>
+				<visible>
+						 contains({system:hardwareType},"custom collection") ||
+						(contains({system:hardwareType},"auto collection") &amp;&amp; !exists("${themePath}/layout/auto_collection_information/" + {system:theme} + ".xml"))											   
+				</visible>
+			</text>
+
+
+
+			<!-- Release Date -->
+			<image name="SystemReleaseDateIcon">
+				<path>${themePath}/art/ui/element/game_info_releasedate.png</path>
+				<origin>0 0</origin>
+				<pos>0.830 0.310</pos>
+				<maxSize>1 0.14</maxSize>
+				<color>${var_SystemStatColor}</color>
+				<zIndex>5</zIndex>	
+			</image>
+	
+			<text name="SystemReleaseDate" if="${system.manufacturer} != 'Collections'">
+				<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+				<text>{system:releaseYear}</text>
+				<origin>0 0</origin>
+				<pos>0.893 0.305</pos>
+				<size>0.095 0.160</size>
+				<fontSize>0.021</fontSize>
+				<color>FFFFFF</color>
+				<alignment>left</alignment>
+				<zIndex>5</zIndex>
+				<visible>{system:releaseYear} &gt; 0 ? 1 : 0</visible>
+			</text>
+
+			<text name="AutoColReleaseDate">
+				<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+				<text>${AutoColReleaseDate}</text>
+				<origin>0 0</origin>
+				<pos>0.893 0.305</pos>
+				<size>0.095 0.160</size>
+				<fontSize>0.021</fontSize>
+				<color>FFFFFF</color>
+				<alignment>left</alignment>
+				<zIndex>5</zIndex>
+				<visible>
+						 contains({system:hardwareType},"auto collection") ||
+						(contains({system:hardwareType},"custom collection") &amp;&amp; !exists("${themePath}/layout/custom_collection_information/" + ({system:theme}).lower() + ".xml"))
+				</visible>
+			</text>
+
+			<text name="CustomColReleaseDate">
+				<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+				<text>${CustomColReleaseDate}</text>
+				<origin>0 0</origin>
+				<pos>0.893 0.305</pos>
+				<size>0.095 0.160</size>
+				<fontSize>0.021</fontSize>
+				<color>FFFFFF</color>
+				<alignment>left</alignment>
+				<zIndex>5</zIndex>
+				<visible>
+						 contains({system:hardwareType},"custom collection") ||
+						(contains({system:hardwareType},"auto collection") &amp;&amp; !exists("${themePath}/layout/auto_collection_information/" + {system:theme} + ".xml"))											   
+				</visible>
+			</text>
+
+
+			<!-- Total -->
+			<image name="SystemTotalIcon">
+				<path>${themePath}/art/ui/element/system_info_total.svg</path>
+				<origin>0.5 0.5</origin>
+				<pos>0.053125 0.620</pos>
+				<maxSize>1 0.16</maxSize>
+				<color>${var_SystemStatColor}</color>
+				<zIndex>5</zIndex>	
+			</image>
+	
+			<text name="SystemTotal">
+				<text>{system:total}</text>
+				<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+				<origin>0 0</origin>
+				<color>FFFFFF</color>
+				<lineSpacing>1</lineSpacing>
+				<pos>0.096 0.550</pos>
+				<size>0.319 0.160</size>
+				<fontSize>0.020</fontSize>
+				<alignment>left</alignment>
+				<autoScroll>horizontal</autoScroll>
+				<autoScrollSpeed>50</autoScrollSpeed>
+				<autoScrollDelay>1000</autoScrollDelay>
+				<singleLineScroll>true</singleLineScroll>
+				<zIndex>5</zIndex>
+			</text>
+	
+	
+			<!-- Games Played -->
+			<image name="SystemGamesPlayedIcon">
+				<path>${themePath}/art/ui/element/game_info_playcount.svg</path>
+				<origin>0 0</origin>
+				<pos>0.428 0.560</pos>
+				<maxSize>1 0.15</maxSize>
+				<color>${var_SystemStatColor}</color>
+				<zIndex>5</zIndex>	
+			</image>
+	
+			<text name="SystemGamesPlayed">
+				<text>{system:gamesPlayed}.tointeger()</text>
+				<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+				<origin>0 0</origin>
+				<color>FFFFFF</color>
+				<lineSpacing>1</lineSpacing>
+				<pos>0.500 0.550</pos>
+				<size>0.305 0.160</size>
+				<fontSize>0.020</fontSize>
+				<alignment>left</alignment>
+				<autoScroll>horizontal</autoScroll>
+				<autoScrollSpeed>50</autoScrollSpeed>
+				<autoScrollDelay>1000</autoScrollDelay>
+				<singleLineScroll>true</singleLineScroll>
+				<zIndex>5</zIndex>
+			</text>
+	
+	
+			<!-- Game Favorites -->
+			<image name="FavoritesIcon">
+				<path>${themePath}/art/ui/element/system_info_favorites.svg</path>
+				<origin>0 0</origin>
+				<pos>0.822 0.550</pos>
+				<maxSize>1 0.16</maxSize>
+				<color>F54927</color>
+				<zIndex>5</zIndex>	
+			</image>
+	
+			<text name="Favorites">
+				<text>{system:favorites}.tointeger()</text>
+				<origin>0 0</origin>
+				<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+				<color>FFFFFF</color>
+				<lineSpacing>1</lineSpacing>
+				<pos>0.892 0.550</pos>
+				<size>0.095 0.160</size>
+				<fontSize>0.021</fontSize>
+				<alignment>left</alignment>
+				<autoScroll>horizontal</autoScroll>
+				<autoScrollSpeed>50</autoScrollSpeed>
+				<autoScrollDelay>1000</autoScrollDelay>
+				<singleLineScroll>true</singleLineScroll>
+				<zIndex>5</zIndex>
+			</text>
+	
+	
+			<!-- Last Played Date -->
+			<image name="lastPlayedDateIcon">
+				<path>${themePath}/art/ui/element/game_info_lastplayed.png</path>
+				<origin>0.5 0.5</origin>
+				<pos>0.053125 0.869565</pos>
+				<maxSize>1 0.14</maxSize>
+				<color>${var_SystemStatColor}</color>
+				<zIndex>5</zIndex>	
+			</image>
+
+			<text name="LastPlayedDate">
+				<text>{system:lastPlayedDate}</text>
+				<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+				<origin>0 0</origin>
+				<color>FFFFFF</color>
+				<lineSpacing>1</lineSpacing>
+				<pos>0.096 0.788</pos>
+				<size>0.319 0.160</size>
+				<fontSize>0.019</fontSize>
+				<alignment>left</alignment>
+				<autoScroll>horizontal</autoScroll>
+				<autoScrollSpeed>50</autoScrollSpeed>
+				<autoScrollDelay>1000</autoScrollDelay>
+				<singleLineScroll>true</singleLineScroll>
+				<zIndex>5</zIndex>
+				<visible>{system:gamesPlayed}.tointeger() &gt; 0 ? 1 : 0</visible>
+			</text>
+	
+	
+			<!-- Most Played Game -->
+			<image name="MostPlayedIcon">
+				<path>${themePath}/art/ui/element/system_info_mostplayed.svg</path>
+				<origin>0 0</origin>
+				<pos>0.428 0.780</pos>
+				<maxSize>1 0.18</maxSize>
+				<color>E5D463</color>
+				<zIndex>5</zIndex>
+			</image>
+		
+			<text name="MostPlayed">
+				<text>{system:mostPlayed}</text>
+				<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+				<origin>0 0</origin>
+				<color>FFFFFF</color>
+				<lineSpacing>1</lineSpacing>
+				<pos>0.500 0.788</pos>
+				<size>0.305 0.160</size>
+				<fontSize>0.020</fontSize>
+				<alignment>left</alignment>
+				<autoScroll>horizontal</autoScroll>
+				<autoScrollSpeed>50</autoScrollSpeed>
+				<autoScrollDelay>1000</autoScrollDelay>
+				<singleLineScroll>true</singleLineScroll>
+				<zIndex>5</zIndex>
+				<visible>{system:gamesPlayed}.tointeger() &gt; 0 ? 1 : 0</visible>
+			</text>
+			
+			
+			<!-- System Region -->
+			<image name="SystemRegionIcon">
+				<path>${themePath}/art/ui/element/system_info_region.svg</path>
+				<origin>0 0</origin>
+				<pos>0.822 0.790</pos>
+				<maxSize>1 0.16</maxSize>
+				<color>${var_SystemStatColor}</color>
+				<zIndex>5</zIndex>
+			</image>
+
+			<image name="SystemRegion">
+				<origin>0.5 0.5</origin>
+				<pos>0.925 0.868</pos>
+				<maxSize>0.060 1</maxSize>
+				<zIndex>5</zIndex>
+				<path>${themePath}/art/ui/flag/${SystemRegion}.png</path>
+				<visible>
+						!{system:collection} ||
+						(contains({system:hardwareType},"auto collection")   &amp;&amp; !exists("${themePath}/layout/auto_collection_information/"   + {system:theme}           + ".xml")) ||
+						(contains({system:hardwareType},"custom collection") &amp;&amp; !exists("${themePath}/layout/custom_collection_information/" + ({system:theme}).lower() + ".xml"))
+				</visible>
+			</image>
+
+			<image name="AutoColRegion">
+				<origin>0.5 0.5</origin>
+				<pos>0.925 0.868</pos>
+				<maxSize>0.060 1</maxSize>
+				<zIndex>5</zIndex>
+				<path>${themePath}/art/ui/flag/${AutoColRegion}.png</path>
+				<visible>
+						contains({system:hardwareType},"auto collection") ||
+						(!{system:collection} &amp;&amp; !exists("${themePath}/layout/system_information/" + {system:theme} + ".xml") &amp;&amp; !exists("${themePath}/layout/custom_collection_information/" + ({system:theme}).lower() + ".xml")) ||
+						(contains({system:hardwareType},"custom collection") &amp;&amp; !exists("${themePath}/layout/custom_collection_information/" + ({system:theme}).lower() + ".xml") &amp;&amp; !exists("${themePath}/layout/system_information/" + ({system:theme}).lower() + ".xml"))
+				</visible>
+			</image>
+
+			<image name="CustomColRegion">
+				<origin>0.5 0.5</origin>
+				<pos>0.925 0.868</pos>
+				<maxSize>0.060 1</maxSize>
+				<zIndex>5</zIndex>
+				<path>${themePath}/art/ui/flag/${CustomColRegion}.png</path>
+				<visible>
+						contains({system:hardwareType},"custom collection") ||
+						(!{system:collection} &amp;&amp; !exists("${themePath}/layout/system_information/" + {system:theme} + ".xml")) ||
+						(contains({system:hardwareType},"auto collection") &amp;&amp; !exists("${themePath}/layout/auto_collection_information/" + {system:theme} + ".xml") &amp;&amp; !exists("${themePath}/layout/system_information/" + {system:theme} + ".xml"))
+				</visible>
+			</image>
+		</container>
+
+
+
+		<!-- ------------ -->
+		<!-- System Image -->
+		<!-- ------------ -->
+		<image name="SysImage, SysImageExtended1, SysImageExtended2, SysImageAutoCollection, SysImageCustomCollection">
+			<zIndex>3</zIndex>
+		</image>
+
+		<image name="SysImage" ifSubset="DisplayHardware:yes,sysimage:device" if="{system.manufacturer} != 'Collections'">
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-${region}.svg</path>
+
+			<path>${themePath}/art/system/device/${system.theme}.png</path>
+			<path>${themePath}/art/system/device/${system.theme}.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}.svg</path>
+
+			<path if="${system.theme}=='neogeo'" ifSubset="neogeostyle:mvs">${themePath}/art/system/device/neogeo-mvs.png</path>
+
+		</image>
+
+
+		<image name="SysImage" ifSubset="DisplayHardware:yes,sysimage:illustration" if="{system.manufacturer} != 'Collections'">
+			<path>${themePath}/art/system/device/${system.theme}.png</path>
+			<path>${themePath}/art/system/device/${system.theme}.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-${region}.svg</path>
+
+			<path if="${system.theme}=='neogeo'" ifSubset="neogeostyle:mvs">${themePath}/art/system/illustration/neogeo-mvs.png</path>
+		</image>
+
+
+		<image name="SysImageExtended1" ifSubset="DisplayHardware:yes,sysimage:device" if="{system.manufacturer} != 'Collections'">
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1-${region}.svg</path>
+
+			<path>${themePath}/art/system/device/${system.theme}.png</path>
+			<path>${themePath}/art/system/device/${system.theme}.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}.svg</path>
+
+			<path if="${system.theme}=='neogeo'" ifSubset="neogeostyle:mvs">${themePath}/art/system/device/neogeo-mvs.png</path>
+		</image>
+
+
+		<image name="SysImageExtended1" ifSubset="DisplayHardware:yes,sysimage:illustration" if="{system.manufacturer} != 'Collections'">
+			<path>${themePath}/art/system/device/${system.theme}.png</path>
+			<path>${themePath}/art/system/device/${system.theme}.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1-${region}.svg</path>
+
+			<path if="${system.theme}=='neogeo'" ifSubset="neogeostyle:mvs">${themePath}/art/system/illustration/neogeo-mvs-extended1.png</path>
+		</image>
+
+
+		<image name="SysImageExtended2" ifSubset="DisplayHardware:yes,sysimage:device" if="{system.manufacturer} != 'Collections'">
+			<path>${themePath}/art/system/illustration/${system.theme}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2-${region}.svg</path>
+
+			<path>${themePath}/art/system/device/${system.theme}.png</path>
+			<path>${themePath}/art/system/device/${system.theme}.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}.svg</path>
+
+			<path if="${system.theme}=='neogeo'" ifSubset="neogeostyle:mvs">${themePath}/art/system/device/neogeo-mvs.png</path>
+		</image>
+
+
+		<image name="SysImageExtended2" ifSubset="DisplayHardware:yes,sysimage:illustration" if="{system.manufacturer} != 'Collections'">
+			<path>${themePath}/art/system/device/${system.theme}.png</path>
+			<path>${themePath}/art/system/device/${system.theme}.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended1-${region}.svg</path>
+
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2.svg</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2-${region}.png</path>
+			<path>${themePath}/art/system/illustration/${system.theme}-extended2-${region}.svg</path>
+
+			<path if="${system.theme}=='neogeo'" ifSubset="neogeostyle:mvs">${themePath}/art/system/illustration/neogeo-mvs-extended2.png</path>
+		</image>
+
+
+		<image name="SysDevice2ImagesImage2,
+		             SysDevice3ImagesImage2, SysDevice3ImagesImage3,
+					 SysDevice4ImagesImage2, SysDevice4ImagesImage3, SysDevice4ImagesImage4,
+		             SysDevice5ImagesImage2, SysDevice5ImagesImage3, SysDevice5ImagesImage4, SysDevice5ImagesImage5,
+					 SysDevice6ImagesImage2, SysDevice6ImagesImage3, SysDevice6ImagesImage4, SysDevice6ImagesImage5, SysDevice6ImagesImage6">
+			<opacity>0</opacity>
+			<scale>0.01</scale>
+			<zIndex>3</zIndex>
+			<visible>!{system:collection}</visible>
+		</image>
+
+
+		<!---------------------------------------------- loop 2 images ---------------------------------------------->
+		<image name="SysImage, SysImageExtended1, SysImageExtended2"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='arduboy' || ${system.theme}=='atari5200' || ${system.theme}=='atarilynx' || ${system.theme}=='bbcmicro' || ${system.theme}=='c128' ||
+				     ${system.theme}=='cassettevision' || ${system.theme}=='cave3rd' || ${system.theme}=='channelf' || ${system.theme}=='chihiro' || ${system.theme}=='coco' || ${system.theme}=='enterprise' ||
+					 ${system.theme}=='fm7' || ${system.theme}=='fmtowns' || ${system.theme}=='gamecom' || ${system.theme}=='mc10' || (${system.theme}=='megadrive' &amp;&amp; ${region}=='eu') || ${system.theme}=='msxturbor' ||
+					 ${system.theme}=='mz2000' || (${system.theme}=='neogeo' &amp;&amp; ${NeoGeoMVS}=='aes') || (${system.theme}=='nes' &amp;&amp; ${region}!='eu') || (${system.theme}=='neogeocd' &amp;&amp; ${region}!='jp') ||
+					 ${system.theme}=='ngage' || ${system.theme}=='oric' || (${system.theme}=='pcengine' &amp;&amp; ${region}=='us') || (${system.theme}=='pce-cd' &amp;&amp; ${region}=='us') || ${system.theme}=='psx' ||
+					 ${system.theme}=='saturn' || ${system.theme}=='sc-3000' || (${system.theme}=='snes' &amp;&amp; ${region}!='eu') || ${system.theme}=='spectravideo' || ${system.theme}=='supervision'">
+			<storyboard repeat="forever">
+				<animation property="scale"    to="0.01"  begin="8000"   duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="8000"   duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="16000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="1"     begin="16000"  duration="1000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+		<image name="SysDevice2ImagesImage2"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='arduboy' || ${system.theme}=='atari5200' || ${system.theme}=='atarilynx' || ${system.theme}=='bbcmicro' || ${system.theme}=='c128' ||
+				     ${system.theme}=='cassettevision' || ${system.theme}=='cave3rd' || ${system.theme}=='channelf' || ${system.theme}=='chihiro' || ${system.theme}=='coco' || ${system.theme}=='enterprise' ||
+					 ${system.theme}=='fm7' || ${system.theme}=='fmtowns' || ${system.theme}=='gamecom' || ${system.theme}=='mc10' || (${system.theme}=='megadrive' &amp;&amp; ${region}=='eu') || ${system.theme}=='msxturbor' ||
+					 ${system.theme}=='mz2000' || (${system.theme}=='neogeo' &amp;&amp; ${NeoGeoMVS}=='aes') || (${system.theme}=='nes' &amp;&amp; ${region}!='eu') || (${system.theme}=='neogeocd' &amp;&amp; ${region}!='jp') ||
+					 ${system.theme}=='ngage' || ${system.theme}=='oric' || (${system.theme}=='pcengine' &amp;&amp; ${region}=='us') || (${system.theme}=='pce-cd' &amp;&amp; ${region}=='us') || ${system.theme}=='psx' ||
+					 ${system.theme}=='saturn' || ${system.theme}=='sc-3000' || (${system.theme}=='snes' &amp;&amp; ${region}!='eu') || ${system.theme}=='spectravideo' || ${system.theme}=='supervision'">
+
+			<path>${themePath}/art/system/device/${system.theme}-2.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-2.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-2.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-2.svg</path>
+			
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="8000"   duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="8000"   duration="1000"  mode="EaseInOut"/>
+				<animation property="scale"    to="0.01"  begin="16000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="16000"  duration="1000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+
+		<!-- -------------------------------------------- loop 3 images -------------------------------------------- -->
+		<image name="SysImage, SysImageExtended1, SysImageExtended2"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='apple2' || ${system.theme}=='atari2600' || ${system.theme}=='c64' || ${system.theme}=='cdi' ||
+					 ${system.theme}=='cplus4' || ${system.theme}=='gb' || ${system.theme}=='gba' || ${system.theme}=='intellivision' || ${system.theme}=='mastersystem' || ${system.theme}=='megacd' ||
+					(${system.theme}=='megadrive' &amp;&amp; ${region}!='eu') || ${system.theme}=='msx1' || ${system.theme}=='msx2' || ${system.theme}=='msx2+' || ${system.theme}=='mz700' || ${system.theme}=='mz800' ||
+					 ${system.theme}=='namco3xx' || (${system.theme}=='neogeocd' &amp;&amp; ${region}=='jp') ||	(${system.theme}=='pc60' &amp;&amp; ${region}!='us') || (${system.theme}=='pc80' &amp;&amp; ${region}!='us') ||
+					 ${system.theme}=='pcw' || ${system.theme}=='ps2' || ${system.theme}=='ps3' || ${system.theme}=='ps4' || ${system.theme}=='psvita' || ${system.theme}=='steam' || ${system.theme}=='switch' ||
+					 ${system.theme}=='ti99' || ${system.theme}=='triforce' || ${system.theme}=='tvc' || ${system.theme}=='wii' || ${system.theme}=='xbox360' || ${system.theme}=='zx81'">
+			<storyboard repeat="forever">
+				<animation property="scale"    to="0.01"  begin="8000"   duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="8000"   duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="24000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="1"     begin="24000"  duration="1000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+		<image name="SysDevice3ImagesImage2"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='apple2' || ${system.theme}=='atari2600' || ${system.theme}=='c64' || ${system.theme}=='cdi' ||
+					 ${system.theme}=='cplus4' || ${system.theme}=='gb' || ${system.theme}=='gba' || ${system.theme}=='intellivision' || ${system.theme}=='mastersystem' || ${system.theme}=='megacd' ||
+					(${system.theme}=='megadrive' &amp;&amp; ${region}!='eu') || ${system.theme}=='msx1' || ${system.theme}=='msx2' || ${system.theme}=='msx2+' || ${system.theme}=='mz700' || ${system.theme}=='mz800' ||
+					 ${system.theme}=='namco3xx' || (${system.theme}=='neogeocd' &amp;&amp; ${region}=='jp') ||	(${system.theme}=='pc60' &amp;&amp; ${region}!='us') || (${system.theme}=='pc80' &amp;&amp; ${region}!='us') ||
+					 ${system.theme}=='pcw' || ${system.theme}=='ps2' || ${system.theme}=='ps3' || ${system.theme}=='ps4' || ${system.theme}=='psvita' || ${system.theme}=='steam' || ${system.theme}=='switch' ||
+					 ${system.theme}=='ti99' || ${system.theme}=='triforce' || ${system.theme}=='tvc' || ${system.theme}=='wii' || ${system.theme}=='xbox360' || ${system.theme}=='zx81'">
+
+			<path>${themePath}/art/system/device/${system.theme}-2.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-2.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-2.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-2.svg</path>
+			
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="8000"   duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="8000"   duration="1000"  mode="EaseInOut"/>
+				<animation property="scale"    to="0.01"  begin="16000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="16000"  duration="1000"  mode="Linear"/>
+				
+				<animation property="opacity"  to="0"     begin="17000"  duration="8000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+		<image name="SysDevice3ImagesImage3"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='apple2' || ${system.theme}=='atari2600' || ${system.theme}=='c64' || ${system.theme}=='cdi' ||
+					 ${system.theme}=='cplus4' || ${system.theme}=='gb' || ${system.theme}=='gba' || ${system.theme}=='intellivision' || ${system.theme}=='mastersystem' || ${system.theme}=='megacd' ||
+					(${system.theme}=='megadrive' &amp;&amp; ${region}!='eu') || ${system.theme}=='msx1' || ${system.theme}=='msx2' || ${system.theme}=='msx2+' || ${system.theme}=='mz700' || ${system.theme}=='mz800' ||
+					 ${system.theme}=='namco3xx' || (${system.theme}=='neogeocd' &amp;&amp; ${region}=='jp') ||	(${system.theme}=='pc60' &amp;&amp; ${region}!='us') || (${system.theme}=='pc80' &amp;&amp; ${region}!='us') ||
+					 ${system.theme}=='pcw' || ${system.theme}=='ps2' || ${system.theme}=='ps3' || ${system.theme}=='ps4' || ${system.theme}=='psvita' || ${system.theme}=='steam' || ${system.theme}=='switch' ||
+					 ${system.theme}=='ti99' || ${system.theme}=='triforce' || ${system.theme}=='tvc' || ${system.theme}=='wii' || ${system.theme}=='xbox360' || ${system.theme}=='zx81'">
+
+			<path>${themePath}/art/system/device/${system.theme}-3.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-3.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-3.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-3.svg</path>
+			
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="16000"   duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="16000"   duration="1000"  mode="EaseInOut"/>
+				<animation property="scale"    to="0.01"  begin="24000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="24000"  duration="1000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+
+		<!-- -------------------------------------------- loop 4 images -------------------------------------------- -->
+		<image name="SysImage, SysImageExtended1, SysImageExtended2"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='archimedes' || ${system.theme}=='atarist' || ${system.theme}=='bk' || (${system.theme}=='dragon64' &amp;&amp; ${region}=='eu') ||
+					 ${system.theme}=='gameandwatch' || ${system.theme}=='nds' || (${system.theme}=='pcengine' &amp;&amp; ${region}=='eu') || (${system.theme}=='pce-cd' &amp;&amp; ${region}=='eu') ||
+					 ${system.theme}=='sg-1000' || ${system.theme}=='trs80'">
+			<storyboard repeat="forever">
+				<animation property="scale"    to="0.01"  begin="8000"   duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="8000"   duration="1000"  mode="Linear"/>
+
+				<animation property="scale"    to="1"     begin="32000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="1"     begin="32000"  duration="1000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+		<image name="SysDevice4ImagesImage2"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='archimedes' || ${system.theme}=='atarist' || ${system.theme}=='bk' || (${system.theme}=='dragon64' &amp;&amp; ${region}=='eu') ||
+					 ${system.theme}=='gameandwatch' || ${system.theme}=='nds' || (${system.theme}=='pcengine' &amp;&amp; ${region}=='eu') || (${system.theme}=='pce-cd' &amp;&amp; ${region}=='eu') ||
+					 ${system.theme}=='sg-1000' || ${system.theme}=='trs80'">
+
+			<path>${themePath}/art/system/device/${system.theme}-2.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-2.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-2.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-2.svg</path>
+
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="8000"   duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="8000"   duration="1000"  mode="EaseInOut"/>
+
+				<animation property="scale"    to="0.01"  begin="16000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="16000"  duration="1000"  mode="Linear"/>
+
+				<animation property="opacity"  to="0"     begin="17000"  duration="16000" mode="Linear"/>
+			</storyboard>
+		</image>
+
+		<image name="SysDevice4ImagesImage3"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='archimedes' || ${system.theme}=='atarist' || ${system.theme}=='bk' || (${system.theme}=='dragon64' &amp;&amp; ${region}=='eu') ||
+					 ${system.theme}=='gameandwatch' || ${system.theme}=='nds' || (${system.theme}=='pcengine' &amp;&amp; ${region}=='eu') || (${system.theme}=='pce-cd' &amp;&amp; ${region}=='eu') ||
+					 ${system.theme}=='sg-1000' || ${system.theme}=='trs80'">
+
+			<path>${themePath}/art/system/device/${system.theme}-3.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-3.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-3.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-3.svg</path>
+
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="16000"  duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="16000"  duration="1000"  mode="EaseInOut"/>
+
+				<animation property="scale"    to="0.01"  begin="24000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="24000"  duration="1000"  mode="Linear"/>
+
+				<animation property="opacity"  to="0"     begin="25000"  duration="8000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+		<image name="SysDevice4ImagesImage4"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='archimedes' || ${system.theme}=='atarist' || ${system.theme}=='bk' || (${system.theme}=='dragon64' &amp;&amp; ${region}=='eu') ||
+					 ${system.theme}=='gameandwatch' || ${system.theme}=='nds' || (${system.theme}=='pcengine' &amp;&amp; ${region}=='eu') || (${system.theme}=='pce-cd' &amp;&amp; ${region}=='eu') ||
+					 ${system.theme}=='sg-1000' || ${system.theme}=='trs80'">
+
+			<path>${themePath}/art/system/device/${system.theme}-4.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-4.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-4.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-4.svg</path>
+
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="24000"  duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="24000"  duration="1000"  mode="EaseInOut"/>
+
+				<animation property="scale"    to="0.01"  begin="32000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="32000"  duration="1000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+
+		<!-- -------------------------------------------- loop 5 images -------------------------------------------- -->
+		<image name="SysImage, SysImageExtended1, SysImageExtended2"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='3do' || (${system.theme}=='pce-cd' &amp;&amp; ${region}=='jp') || ${system.theme}=='ps5' || ${system.theme}=='psp' || ${system.theme}=='x1' || ${system.theme}=='zxspectrum'">
+			<storyboard repeat="forever">
+				<animation property="scale"    to="0.01"  begin="8000"   duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="8000"   duration="1000"  mode="Linear"/>
+
+				<animation property="scale"    to="1"     begin="40000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="1"     begin="40000"  duration="1000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+
+
+		<image name="SysDevice5ImagesImage2"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='3do' || (${system.theme}=='pce-cd' &amp;&amp; ${region}=='jp') || ${system.theme}=='ps5' || ${system.theme}=='psp' || ${system.theme}=='x1' || ${system.theme}=='zxspectrum'">
+
+			<path>${themePath}/art/system/device/${system.theme}-2.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-2.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-2.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-2.svg</path>
+
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="8000"   duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="8000"   duration="1000"  mode="EaseInOut"/>
+
+				<animation property="scale"    to="0.01"  begin="16000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="16000"  duration="1000"  mode="Linear"/>
+
+				<animation property="opacity"  to="0"     begin="17000"  duration="24000" mode="Linear"/>
+			</storyboard>
+		</image>
+
+		<image name="SysDevice5ImagesImage3"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='3do' || (${system.theme}=='pce-cd' &amp;&amp; ${region}=='jp') || ${system.theme}=='ps5' || ${system.theme}=='psp' || ${system.theme}=='x1' || ${system.theme}=='zxspectrum'">
+
+			<path>${themePath}/art/system/device/${system.theme}-3.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-3.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-3.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-3.svg</path>
+
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="16000"  duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="16000"  duration="1000"  mode="EaseInOut"/>
+
+				<animation property="scale"    to="0.01"  begin="24000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="24000"  duration="1000"  mode="Linear"/>
+
+				<animation property="opacity"  to="0"     begin="25000"  duration="16000" mode="Linear"/>
+			</storyboard>
+		</image>
+
+		<image name="SysDevice5ImagesImage4"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='3do' || (${system.theme}=='pce-cd' &amp;&amp; ${region}=='jp') || ${system.theme}=='ps5' || ${system.theme}=='psp' || ${system.theme}=='x1' || ${system.theme}=='zxspectrum'">
+
+			<path>${themePath}/art/system/device/${system.theme}-4.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-4.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-4.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-4.svg</path>
+
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="24000"  duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="24000"  duration="1000"  mode="EaseInOut"/>
+
+				<animation property="scale"    to="0.01"  begin="32000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="32000"  duration="1000"  mode="Linear"/>
+
+				<animation property="opacity"  to="0"     begin="33000"  duration="8000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+		<image name="SysDevice5ImagesImage5"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='3do' || (${system.theme}=='pce-cd' &amp;&amp; ${region}=='jp') || ${system.theme}=='ps5' || ${system.theme}=='psp' || ${system.theme}=='x1' || ${system.theme}=='zxspectrum'">
+
+			<path>${themePath}/art/system/device/${system.theme}-5.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-5.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-5.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-5.svg</path>
+
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="32000"  duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="32000"  duration="1000"  mode="EaseInOut"/>
+
+				<animation property="scale"    to="0.01"  begin="40000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="40000"  duration="1000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+
+		<!-- -------------------------------------------- loop 6 images -------------------------------------------- -->
+		<image name="SysImage, SysImageExtended1, SysImageExtended2"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='3ds' || ${system.theme}=='amiga500' || ${system.theme}=='amiga1200' || ${system.theme}=='atari800' ||
+						 ${system.theme}=='mz80k' || (${system.theme}=='pcengine' &amp;&amp; ${region}=='jp') || ${system.theme}=='thomson' || ${system.theme}=='x68000'">
+			<storyboard repeat="forever">
+				<animation property="scale"    to="0.01"  begin="8000"   duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="8000"   duration="1000"  mode="Linear"/>
+
+				<animation property="scale"    to="1"     begin="48000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="1"     begin="48000"  duration="1000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+
+		<image name="SysDevice6ImagesImage2"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='3ds' || ${system.theme}=='amiga500' || ${system.theme}=='amiga1200' || ${system.theme}=='atari800' ||
+						 ${system.theme}=='mz80k' || (${system.theme}=='pcengine' &amp;&amp; ${region}=='jp') || ${system.theme}=='thomson' || ${system.theme}=='x68000'">
+
+			<path>${themePath}/art/system/device/${system.theme}-2.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-2.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-2.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-2.svg</path>
+
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="8000"   duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="8000"   duration="1000"  mode="EaseInOut"/>
+
+				<animation property="scale"    to="0.01"  begin="16000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="16000"  duration="1000"  mode="Linear"/>
+
+				<animation property="opacity"  to="0"     begin="17000"  duration="32000" mode="Linear"/>
+			</storyboard>
+		</image>
+
+
+		<image name="SysDevice6ImagesImage3"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='3ds' || ${system.theme}=='amiga500' || ${system.theme}=='amiga1200' || ${system.theme}=='atari800' ||
+						 ${system.theme}=='mz80k' || (${system.theme}=='pcengine' &amp;&amp; ${region}=='jp') || ${system.theme}=='thomson' || ${system.theme}=='x68000'">
+
+			<path>${themePath}/art/system/device/${system.theme}-3.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-3.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-3.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-3.svg</path>
+
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="16000"  duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="16000"  duration="1000"  mode="EaseInOut"/>
+
+				<animation property="scale"    to="0.01"  begin="24000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="24000"  duration="1000"  mode="Linear"/>
+
+				<animation property="opacity"  to="0"     begin="25000"  duration="24000" mode="Linear"/>
+			</storyboard>
+		</image>
+
+
+		<image name="SysDevice6ImagesImage4"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='3ds' || ${system.theme}=='amiga500' || ${system.theme}=='amiga1200' || ${system.theme}=='atari800' ||
+						 ${system.theme}=='mz80k' || (${system.theme}=='pcengine' &amp;&amp; ${region}=='jp') || ${system.theme}=='thomson' || ${system.theme}=='x68000'">
+
+			<path>${themePath}/art/system/device/${system.theme}-4.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-4.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-4.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-4.svg</path>
+
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="24000"  duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="24000"  duration="1000"  mode="EaseInOut"/>
+
+				<animation property="scale"    to="0.01"  begin="32000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="32000"  duration="1000"  mode="Linear"/>
+
+				<animation property="opacity"  to="0"     begin="33000"  duration="16000" mode="Linear"/>
+			</storyboard>
+		</image>
+
+
+		<image name="SysDevice6ImagesImage5"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='3ds' || ${system.theme}=='amiga500' || ${system.theme}=='amiga1200' || ${system.theme}=='atari800' ||
+						 ${system.theme}=='mz80k' || (${system.theme}=='pcengine' &amp;&amp; ${region}=='jp') || ${system.theme}=='thomson' || ${system.theme}=='x68000'">
+
+			<path>${themePath}/art/system/device/${system.theme}-5.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-5.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-5.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-5.svg</path>
+
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="32000"  duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="32000"  duration="1000"  mode="EaseInOut"/>
+
+				<animation property="scale"    to="0.01"  begin="40000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="40000"  duration="1000"  mode="Linear"/>
+
+				<animation property="opacity"  to="0"     begin="41000"  duration="8000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+
+		<image name="SysDevice6ImagesImage6"
+					 ifSubset="DisplayHardware:yes,sysimage:device,museum:yes"
+					 if="${system.theme}=='3ds' || ${system.theme}=='amiga500' || ${system.theme}=='amiga1200' || ${system.theme}=='atari800' ||
+						 ${system.theme}=='mz80k' || (${system.theme}=='pcengine' &amp;&amp; ${region}=='jp') || ${system.theme}=='thomson' || ${system.theme}=='x68000'">
+
+			<path>${themePath}/art/system/device/${system.theme}-6.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-6.svg</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-6.png</path>
+			<path>${themePath}/art/system/device/${system.theme}-${region}-6.svg</path>
+
+			<storyboard repeat="forever">
+				<animation property="opacity"  to="1"     begin="40000"  duration="1000"  mode="Linear"/>
+				<animation property="scale"    to="1"     begin="40000"  duration="1000"  mode="EaseInOut"/>
+
+				<animation property="scale"    to="0.01"  begin="48000"  duration="1000"  mode="EaseInOut"/>
+				<animation property="opacity"  to="0"     begin="48000"  duration="1000"  mode="Linear"/>
+			</storyboard>
+		</image>
+
+
+
+		<image name="SysImageAutoCollection" ifSubset="DisplayHardware:yes" if="{system.hardwareType} == 'auto collection'">
+			<path>firstfile(
+								"${themePath}/art/auto-collection/illustration/" + {system:theme} + ".svg",
+								"${themePath}/art/auto-collection/illustration/" + {system:theme} + ".png"
+						)
+			</path>
+		</image>
+
+		<image name="SysImageCustomCollection" ifSubset="DisplayHardware:yes" if="{system.hardwareType} == 'custom collection'">
+			<path>firstfile(
+								"${themePath}/art/custom-collection/illustration/" + ({system:theme}).lower() + ".svg",
+								"${themePath}/art/custom-collection/illustration/" + ({system:theme}).lower() + ".png"
+						)
+			</path>
+		</image>
+
+
+
+		<!-- ------------ -->
+		<!--   FIGURINE   -->
+		<!-- ------------ -->
+		<image name="FigSystemOrientationR, FigSystemOrientationRFlipX, FigSystemWaifuOrientationR, FigSystemWaifuOrientationRFlipX,
+					 FigSystemOrientationL, FigSystemOrientationLFlipX, FigSystemWaifuOrientationL, FigSystemWaifuOrientationLFlipX,
+					 FigAutoColOrientationR, FigAutoColOrientationRFlipX,
+					 FigAutoColOrientationL, FigAutoColOrientationLFlipX,
+					 FigCustomColOrientationR, FigCustomColOrientationRFlipX,
+					 FigCustomColOrientationL, FigCustomColOrientationLFlipX,
+					 FigSystemDefaultOrientationR, FigSystemDefaultOrientationRFlipX">
+			<origin>0.5 1</origin>
+			<zIndex>3</zIndex>
+			<linearSmooth>true</linearSmooth>
+		</image>
+
+
+		<!-- SYSTEM ORIENTATION RIGHT -->
+		<!-- First WAIFU, then default -->
+		<image name="FigSystemOrientationR" ifSubset="DisplayFigurine:yes">
+			<path>${themePath}/art/system/figurine/right/${SystemThemeLower}.png</path>
+			<path>${themePath}/art/system/figurine/center/${SystemThemeLower}.png</path>
+		</image>
+
+		<image name="FigSystemOrientationLFlipX" ifSubset="DisplayFigurine:yes">
+			<flipX>1</flipX>
+			<path>${themePath}/art/system/figurine/left/${SystemThemeLower}.png</path>
+		</image>
+
+
+		<image name="FigSystemWaifuOrientationR" if="${system.manufacturer} != 'Collections'" ifSubset="DisplayFigurine:yes,figurine:waifu">
+			<path>${themePath}/art/system/figurine/right/${SystemThemeLower}-waifu.png</path>
+			<path>${themePath}/art/system/figurine/center/${SystemThemeLower}-waifu.png</path>
+		</image>
+
+		<image name="FigSystemWaifuOrientationLFlipX" if="${system.manufacturer} != 'Collections'" ifSubset="DisplayFigurine:yes,figurine:waifu">
+			<flipX>1</flipX>
+			<path ifSubset="figurine:waifu">${themePath}/art/system/figurine/left/${SystemThemeLower}-waifu.png</path>
+		</image>
+
+
+		<!-- SYSTEM ORIENTATION LEFT -->
+		<!-- First WAIFU, then default -->
+		<image name="FigSystemOrientationL" ifSubset="DisplayFigurine:yes">
+			<path>${themePath}/art/system/figurine/left/${SystemThemeLower}.png</path>
+			<path>${themePath}/art/system/figurine/center/${SystemThemeLower}.png</path>
+		</image>
+
+		<image name="FigSystemOrientationRFlipX" ifSubset="DisplayFigurine:yes">
+			<flipX>1</flipX>
+			<path>${themePath}/art/system/figurine/right/${SystemThemeLower}.png</path>
+		</image>
+
+
+		<image name="FigSystemWaifuOrientationL" if="{system.manufacturer} != 'Collections'" ifSubset="DisplayFigurine:yes,figurine:waifu">
+			<path>${themePath}/art/system/figurine/left/${system.theme}-waifu.png</path>
+			<path>${themePath}/art/system/figurine/center/${system.theme}-waifu.png</path>
+		</image>
+
+		<image name="FigSystemWaifuOrientationRFlipX" if="{system.manufacturer} != 'Collections'" ifSubset="DisplayFigurine:yes,figurine:waifu">
+			<flipX>1</flipX>
+			<path>${themePath}/art/system/figurine/right/${system.theme}-waifu.png</path>
+		</image>
+
+
+		<!-- VISIBILITY : First System (Waifu), then System (Default), then Custom, then Auto -->
+		<image name="FigSystemOrientationR, FigSystemOrientationRFlipX, FigSystemOrientationL, FigSystemOrientationLFlipX">
+			<visible ifSubset="figurine:default">
+					!{system:collection}
+					||  
+					(
+						contains({system:hardwareType},"auto collection")                                        &amp;&amp;
+						!exists("${themePath}/art/auto-collection/figurine/center/"   + {system:theme} + ".png") &amp;&amp;
+						!exists("${themePath}/art/auto-collection/figurine/left/"     + {system:theme} + ".png") &amp;&amp;
+						!exists("${themePath}/art/auto-collection/figurine/right/"    + {system:theme} + ".png")
+					)
+					||
+					(
+						contains({system:hardwareType},"custom collection")                                                &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/center/" + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/left/"   + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/right/"  + ({system:theme}).lower() + ".png")
+					)
+			</visible>
+			<visible ifSubset="figurine:waifu">
+					(
+						!{system:collection}                                                                &amp;&amp;
+						!exists("${themePath}/art/system/figurine/center/" + {system:theme} + "-waifu.png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/left/"   + {system:theme} + "-waifu.png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/right/"  + {system:theme} + "-waifu.png")
+					)
+					|| 
+					(
+						contains({system:hardwareType},"auto collection")                                      &amp;&amp;
+						!exists("${themePath}/art/auto-collection/figurine/center/" + {system:theme} + ".png") &amp;&amp;
+						!exists("${themePath}/art/auto-collection/figurine/left/"   + {system:theme} + ".png") &amp;&amp;
+						!exists("${themePath}/art/auto-collection/figurine/right/"  + {system:theme} + ".png")
+					)
+					||
+					(
+						contains({system:hardwareType},"custom collection")                                                &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/center/" + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/left/"   + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/right/"  + ({system:theme}).lower() + ".png")
+					)						
+			</visible>
+		</image>
+
+
+		<!-- AUTO COLLECTION ORIENTATION RIGHT -->
+		<image name="FigAutoColOrientationR" ifSubset="DisplayFigurine:yes">
+			<path>${themePath}/art/auto-collection/figurine/right/${SystemThemeLower}.png</path>
+			<path>${themePath}/art/auto-collection/figurine/center/${SystemThemeLower}.png</path>
+		</image>
+
+		<image name="FigAutoColOrientationLFlipX" ifSubset="DisplayFigurine:yes">
+			<flipX>1</flipX>
+			<path>${themePath}/art/auto-collection/figurine/left/${SystemThemeLower}.png</path>
+		</image>
+
+		<!-- AUTO COLLECTION ORIENTATION LEFT -->
+		<image name="FigAutoColOrientationL" ifSubset="DisplayFigurine:yes">
+			<path>${themePath}/art/auto-collection/figurine/left/${SystemThemeLower}.png</path>
+			<path>${themePath}/art/auto-collection/figurine/center/${SystemThemeLower}.png</path>
+		</image>
+
+		<image name="FigAutoColOrientationRFlipX" ifSubset="DisplayFigurine:yes">
+			<flipX>1</flipX>
+			<path>${themePath}/art/auto-collection/figurine/right/${SystemThemeLower}.png</path>
+		</image>
+
+
+		<!-- VISIBILITY : First Auto, then System, then Custom -->
+		<image name="FigAutoColOrientationR, FigAutoColOrientationRFlipX, FigAutoColOrientationL, FigAutoColOrientationLFlipX">
+			<visible>
+					contains({system:hardwareType},"auto collection")
+					||
+					(
+						!{system:collection}                                                                               &amp;&amp;
+						!exists("${themePath}/art/system/figurine/center/"            + {system:theme}           + ".png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/left/"              + {system:theme}           + ".png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/right/"             + {system:theme}           + ".png") &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/center/" + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/left/"   + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/right/"  + ({system:theme}).lower() + ".png")
+					)
+					||
+					(
+						contains({system:hardwareType},"custom collection")                                                &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/center/" + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/left/"   + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/right/"  + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/center/"            + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/left/"              + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/right/"             + ({system:theme}).lower() + ".png")
+					)
+			</visible>
+		</image>
+
+
+
+		<!-- CUSTOM COLLECTION ORIENTATION RIGHT -->
+		<image name="FigCustomColOrientationR" ifSubset="DisplayFigurine:yes">
+			<path>${themePath}/art/custom-collection/figurine/center/${SystemThemeLower}.png</path>
+			<path>${themePath}/art/custom-collection/figurine/right/${SystemThemeLower}.png</path>
+		</image>
+
+		<image name="FigCustomColOrientationLFlipX" ifSubset="DisplayFigurine:yes">
+			<flipX>1</flipX>
+			<path>${themePath}/art/custom-collection/figurine/left/${SystemThemeLower}.png</path>
+		</image>
+
+		<!-- CUSTOM COLLECTION ORIENTATION LEFT -->
+		<image name="FigCustomColOrientationL" ifSubset="DisplayFigurine:yes">
+			<path>firstfile(
+								"${themePath}/art/custom-collection/figurine/center/" + ({system:theme}).lower() + ".png",
+								"${themePath}/art/custom-collection/figurine/left/"   + ({system:theme}).lower() + ".png"
+						   )
+			</path>
+		</image>
+
+		<image name="FigCustomColOrientationRFlipX" ifSubset="DisplayFigurine:yes">
+			<flipX>1</flipX>
+			<path>firstfile("${themePath}/art/custom-collection/figurine/right/" + ({system:theme}).lower() + ".png")</path>
+		</image>
+
+		<!-- VISIBILITY : First Custom, then System, then Auto -->
+		<image name="FigCustomColOrientationR, FigCustomColOrientationRFlipX, FigCustomColOrientationL, FigCustomColOrientationLFlipX">
+			<visible>
+					contains({system:hardwareType},"custom collection")
+					||
+					(
+						!{system:collection}                                                          &amp;&amp;
+						!exists("${themePath}/art/system/figurine/center/" + {system:theme} + ".png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/left/"   + {system:theme} + ".png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/right/"  + {system:theme} + ".png")
+					)
+					||
+					(
+						contains({system:hardwareType},"auto collection")                                      &amp;&amp;
+						!exists("${themePath}/art/auto-collection/figurine/center/" + {system:theme} + ".png") &amp;&amp;
+						!exists("${themePath}/art/auto-collection/figurine/left/"   + {system:theme} + ".png") &amp;&amp;
+						!exists("${themePath}/art/auto-collection/figurine/right/"  + {system:theme} + ".png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/center/"          + {system:theme} + ".png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/left/"            + {system:theme} + ".png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/right/"           + {system:theme} + ".png")
+					)
+			</visible>
+		</image>
+
+
+		<!-- DEFAULT FIGURINE-->
+		<image name="FigSystemDefaultOrientationR, FigSystemDefaultOrientationRFlipX" ifSubset="DisplayFigurine:yes">
+			<default>${themePath}/art/system/figurine/right/default.png</default>
+			<visible>
+						!exists("${themePath}/art/system/figurine/center/"            + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/left/"              + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/system/figurine/right/"             + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/auto-collection/figurine/center/"   + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/auto-collection/figurine/left/"     + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/auto-collection/figurine/right/"    + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/center/" + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/left/"   + ({system:theme}).lower() + ".png") &amp;&amp;
+						!exists("${themePath}/art/custom-collection/figurine/right/"  + ({system:theme}).lower() + ".png")
+			</visible>
+		</image>
+
+		<image name="FigSystemDefaultOrientationRFlipX">
+			<flipX>1</flipX>
+		</image>
+
+
+
+
+
+		<!-- ============ -->
+		<!-- RANDOM VIDEO -->
+		<!-- ============ -->
+		<!-- Can't put Path, ifSubset inside -->
+		<video name="RandomVideo">
+			<delay>0.3</delay>
+			<delay ifSubset="systemview:system_single_h|system_single_v">0.25</delay>
+			<effect>none</effect>
+			<zIndex>4</zIndex>
+
+
+			<!-- ================================================================ -->
+			<!--                              OFF                                 -->
+			<!-- ================================================================ -->
+			<shader ifSubset="VideoShader:off">
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>1.1</gamma>
+				<shaderSaturation>1.1</shaderSaturation>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+
+				<reflectionBorderSize>0.006</reflectionBorderSize>
+				<reflectionBorderColor>000000</reflectionBorderColor>
+				<reflectionCornerRadius>0</reflectionCornerRadius>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtEnabled>true</crtEnabled>
+				<crtCurvature       ifSubset="VideoCurvature:yes">0.05</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:yes">0.25</crtCurvatureCorner>
+
+				<crtCurvature       ifSubset="VideoCurvature:no|auto">0</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:no|auto">0</crtCurvatureCorner>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<innerShadowSize if="!${var_SysViewReflEnabled}">0.015</innerShadowSize>
+				<innerShadowSize if="${var_SysViewReflEnabled}">0.020</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+
+				<outerShadowSize>0.01</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+				<borderSize if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no|auto">0.003</borderSize>
+				<borderColor>000000</borderColor>
+
+				<!-- ------------------------ CORNER RADIUS ------------------------- -->
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no|auto">0.03</cornerRadius>
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:yes">0</cornerRadius>
+				<cornerRadius if="!${var_SysViewReflEnabled}">0</cornerRadius>
+
+
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="!${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+
+			<!-- ================================================================ -->
+			<!--                        LCD PIXEL GRID                            -->
+			<!-- ================================================================ -->
+			<shader ifSubset="VideoShader:dot">
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>1.10</gamma>
+				<shaderSaturation>1.2</shaderSaturation>
+
+				<!-- LCD GRID / DOT MATRIX  -->
+				<dotEnabled>true</dotEnabled>
+				<dotSize>4</dotSize>
+				<dotGap>0.25</dotGap>
+				<dotStrength>0.32</dotStrength>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+				<reflectionInnerShadowSize>0.01</reflectionInnerShadowSize>
+				<reflectionInnerShadowColor>000000</reflectionInnerShadowColor>
+				<reflectionOuterShadowSize>0.01</reflectionOuterShadowSize>
+				<reflectionOuterShadowColor>000000</reflectionOuterShadowColor>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtEnabled>true</crtEnabled>
+				<crtCurvature>0</crtCurvature>
+				<crtCurvature ifSubset="VideoCurvature:yes">0.03</crtCurvature>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<borderSize>0.008</borderSize>
+				<borderSize ifSubset="VideoCurvature:yes">0.004</borderSize>
+				<borderColor>000000</borderColor>
+
+				<innerShadowSize ifSubset="VideoCurvature:yes">0.01</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+
+				<outerShadowSize ifSubset="VideoCurvature:yes">0.005</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+	
+	
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="${var_SysViewReflEnabled}">0.987</videoScale>
+				<videoScale if="!${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+
+
+			<!-- ================================================================ -->
+			<!--                       CRT : SOFT MASK                            -->
+			<!-- ================================================================ -->
+			<shader ifSubset="VideoShader:crt_soft">
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>0.9</gamma>
+				<shaderSaturation>1.2</shaderSaturation>
+
+
+				<!-- Alternating soft CRT mask -->
+				<crtEnabled>true</crtEnabled>
+
+				<crtMaskType>0</crtMaskType>
+				<crtMaskSize>2</crtMaskSize>
+				<crtMaskStrength>0.40</crtMaskStrength>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+
+				<reflectionBorderSize>0.006</reflectionBorderSize>
+				<reflectionBorderColor>000000</reflectionBorderColor>
+				<reflectionCornerRadius>0</reflectionCornerRadius>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtCurvature       ifSubset="VideoCurvature:yes|auto">0.05</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:yes|auto">0.25</crtCurvatureCorner>
+
+				<crtCurvature       ifSubset="VideoCurvature:no">0</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:no">0</crtCurvatureCorner>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<innerShadowSize if="!${var_SysViewReflEnabled}">0.015</innerShadowSize>
+				<innerShadowSize if="${var_SysViewReflEnabled}">0.020</innerShadowSize>
+
+				<innerShadowColor>000000</innerShadowColor>
+
+				<outerShadowSize>0.02</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+
+				<!-- ------------------------ CORNER RADIUS ------------------------- -->
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no">0.03</cornerRadius>
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:yes|auto">0</cornerRadius>
+				<cornerRadius if="!${var_SysViewReflEnabled}">0</cornerRadius>
+
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="!${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+		
+		
+
+			<!-- ================================================================ -->
+			<!--                        CRT : RGB MASK                            -->
+			<!-- ================================================================ -->
+			<shader ifSubset="VideoShader:crt_rgb">
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>0.9</gamma>
+				<shaderSaturation>1.2</shaderSaturation>
+
+
+				<!-- RGB triad CRT mask -->
+				<crtEnabled>true</crtEnabled>
+
+				<crtMaskType>1</crtMaskType>
+				<crtMaskSize>1</crtMaskSize>
+				<crtMaskStrength>0.40</crtMaskStrength>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+
+				<reflectionBorderSize>0.006</reflectionBorderSize>
+				<reflectionBorderColor>000000</reflectionBorderColor>
+				<reflectionCornerRadius>0</reflectionCornerRadius>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtCurvature       ifSubset="VideoCurvature:yes|auto">0.04</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:yes|auto">0.25</crtCurvatureCorner>
+
+				<crtCurvature       ifSubset="VideoCurvature:no">0</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:no">0</crtCurvatureCorner>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<innerShadowSize if="!${var_SysViewReflEnabled}">0.015</innerShadowSize>
+				<innerShadowSize if="${var_SysViewReflEnabled}">0.020</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+			
+				<outerShadowSize>0.02</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+
+				<!-- ------------------------ CORNER RADIUS ------------------------- -->
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no">0.03</cornerRadius>
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:yes|auto">0</cornerRadius>
+				<cornerRadius if="!${var_SysViewReflEnabled}">0</cornerRadius>
+
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="!${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+		
+			<!-- ================================================================ -->
+			<!--                        CRT : SCANLINE                            -->
+			<!-- ================================================================ -->
+			<shader ifSubset="VideoShader:crt_Scanline">
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>1</gamma>
+				<shaderSaturation>1.1</shaderSaturation>
+
+
+				<!-- CRT scanlines -->
+				<crtEnabled>true</crtEnabled>
+
+				<crtScanlineThickness>2</crtScanlineThickness>
+				<crtScanlineIntensity>0.2</crtScanlineIntensity>
+				<crtScanlineBrightnessBoost>0.2</crtScanlineBrightnessBoost>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+
+				<reflectionBorderSize>0.006</reflectionBorderSize>
+				<reflectionBorderColor>000000</reflectionBorderColor>
+				<reflectionCornerRadius>0</reflectionCornerRadius>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtCurvature       ifSubset="VideoCurvature:yes|auto">0.05</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:yes|auto">0.25</crtCurvatureCorner>
+
+				<crtCurvature       ifSubset="VideoCurvature:no">0</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:no">0</crtCurvatureCorner>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<innerShadowSize if="!${var_SysViewReflEnabled}">0.015</innerShadowSize>
+				<innerShadowSize if="${var_SysViewReflEnabled}">0.020</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+			
+				<outerShadowSize>0.02</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+
+				<!-- ------------------------ CORNER RADIUS ------------------------- -->
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no">0.03</cornerRadius>
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:yes|auto">0</cornerRadius>
+				<cornerRadius if="!${var_SysViewReflEnabled}">0</cornerRadius>
+
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="!${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+
+			<!-- ================================================================ -->
+			<!--                  CRT : SOFT MASK + SCANLINE                      -->
+			<!-- ================================================================ -->
+			<shader ifSubset="VideoShader:crt_soft_s">
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>0.95</gamma>
+				<shaderSaturation>1.05</shaderSaturation>
+
+
+				<!-- CRT Soft Mask + scanlines -->
+				<crtEnabled>true</crtEnabled>
+
+				<!-- Soft Mask -->
+				<crtMaskType>0</crtMaskType>
+				<crtMaskSize>2</crtMaskSize>
+				<crtMaskStrength>0.26</crtMaskStrength>
+
+				<!-- Scanlines -->
+				<crtScanlineThickness>2</crtScanlineThickness>
+				<crtScanlineIntensity>0.14</crtScanlineIntensity>
+				<crtScanlineBrightnessBoost>0.14</crtScanlineBrightnessBoost>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+
+				<reflectionBorderSize>0.006</reflectionBorderSize>
+				<reflectionBorderColor>000000</reflectionBorderColor>
+				<reflectionCornerRadius>0</reflectionCornerRadius>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtCurvature       ifSubset="VideoCurvature:yes|auto">0.05</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:yes|auto">0.25</crtCurvatureCorner>
+
+				<crtCurvature       ifSubset="VideoCurvature:no">0</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:no">0</crtCurvatureCorner>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<innerShadowSize if="!${var_SysViewReflEnabled}">0.015</innerShadowSize>
+				<innerShadowSize if="${var_SysViewReflEnabled}">0.020</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+			
+				<outerShadowSize>0.02</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+
+				<!-- ------------------------ CORNER RADIUS ------------------------- -->
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no">0.03</cornerRadius>
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:yes|auto">0</cornerRadius>
+				<cornerRadius if="!${var_SysViewReflEnabled}">0</cornerRadius>
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="!${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+
+			<!-- ================================================================ -->
+			<!--                   CRT : RGB MASK + SCANLINE                      -->
+			<!-- ================================================================ -->
+			<shader ifSubset="VideoShader:crt_rgb_s">
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>1</gamma>
+				<shaderSaturation>1.1</shaderSaturation>
+
+
+				<!-- CRT RGB Mask + scanlines -->
+				<crtEnabled>true</crtEnabled>
+
+				<!-- RGB Mask -->
+				<crtMaskType>1</crtMaskType>
+				<crtMaskSize>1</crtMaskSize>
+				<crtMaskStrength>0.3</crtMaskStrength>
+
+				<!-- Scanlines -->
+				<crtScanlineThickness>2</crtScanlineThickness>
+				<crtScanlineIntensity>0.12</crtScanlineIntensity>
+				<crtScanlineBrightnessBoost>0.12</crtScanlineBrightnessBoost>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+				
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+
+				<reflectionBorderSize>0.006</reflectionBorderSize>
+				<reflectionBorderColor>000000</reflectionBorderColor>
+				<reflectionCornerRadius>0</reflectionCornerRadius>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtCurvature       ifSubset="VideoCurvature:yes|auto">0.04</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:yes|auto">0.25</crtCurvatureCorner>
+
+				<crtCurvature       ifSubset="VideoCurvature:no">0</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:no">0</crtCurvatureCorner>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<innerShadowSize if="!${var_SysViewReflEnabled}">0.015</innerShadowSize>
+				<innerShadowSize if="${var_SysViewReflEnabled}">0.020</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+			
+				<outerShadowSize>0.020</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+
+				<!-- ------------------------ CORNER RADIUS ------------------------- -->
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no">0.03</cornerRadius>
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:yes|auto">0</cornerRadius>
+				<cornerRadius if="!${var_SysViewReflEnabled}">0</cornerRadius>
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="!${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+
+
+			<!-- AUTO -->
+			<!-- DEFAULT -00 -->
+			<shader
+				ifSubset="VideoShader:auto"
+				if="${system.theme}!='3do' &amp;&amp; ${system.theme}!='3ds' &amp;&amp; ${system.theme}!='3dsen' &amp;&amp; ${system.theme}!='adam' &amp;&amp; ${system.theme}!='advision' &amp;&amp;  ${system.theme}!='amiga' &amp;&amp;
+					${system.theme}!='amiga500' &amp;&amp; ${system.theme}!='amiga1200' &amp;&amp; ${system.theme}!='amigacd32' &amp;&amp; ${system.theme}!='amigacdtv' &amp;&amp; ${system.theme}!='apfm1000' &amp;&amp;
+					${system.theme}!='amstradcpc' &amp;&amp; ${system.theme}!='apple2' &amp;&amp; ${system.theme}!='amigacd32' &amp;&amp; ${system.theme}!='apple2gs' &amp;&amp; ${system.theme}!='archimedes' &amp;&amp;
+					${system.theme}!='arduboy' &amp;&amp; ${system.theme}!='astrocade' &amp;&amp; ${system.theme}!='atari8bit' &amp;&amp; ${system.theme}!='atari2600' &amp;&amp; ${system.theme}!='atari5200' &amp;&amp; ${system.theme}!='atari7800' &amp;&amp;
+					${system.theme}!='atari800' &amp;&amp; ${system.theme}!='atarilynx' &amp;&amp; ${system.theme}!='atarist' &amp;&amp; ${system.theme}!='atom' &amp;&amp; ${system.theme}!='atomiswave' &amp;&amp;
+					${system.theme}!='bbcmicro' &amp;&amp; ${system.theme}!='beena' &amp;&amp;	${system.theme}!='bennugd' &amp;&amp; ${system.theme}!='bk' &amp;&amp; ${system.theme}!='c128' &amp;&amp;
+					${system.theme}!='c20' &amp;&amp; ${system.theme}!='c64' &amp;&amp; ${system.theme}!='camplynx' &amp;&amp; ${system.theme}!='cassettevision' &amp;&amp; ${system.theme}!='cave3rd' &amp;&amp;
+					${system.theme}!='cdi' &amp;&amp; ${system.theme}!='cgenie' &amp;&amp; ${system.theme}!='channelf' &amp;&amp; ${system.theme}!='chihiro' &amp;&amp; ${system.theme}!='coco' &amp;&amp;
+					${system.theme}!='colecovision' &amp;&amp; ${system.theme}!='commanderx16' &amp;&amp; ${system.theme}!='cplus4' &amp;&amp; ${system.theme}!='crvision' &amp;&amp; ${system.theme}!='ctvboy'	&amp;&amp;
+					${system.theme}!='daphne' &amp;&amp; ${system.theme}!='dice' &amp;&amp; ${system.theme}!='pc' &amp;&amp; ${system.theme}!='dragon64' &amp;&amp; ${system.theme}!='dreamcast' &amp;&amp;
+					${system.theme}!='electron' &amp;&amp; ${system.theme}!='enterprise' &amp;&amp; ${system.theme}!='fbneo' &amp;&amp; ${system.theme}!='fds' &amp;&amp; ${system.theme}!='flash' &amp;&amp;
+					${system.theme}!='fm7' &amp;&amp; ${system.theme}!='fmtowns' &amp;&amp; ${system.theme}!='gaelco' &amp;&amp; ${system.theme}!='gamate' &amp;&amp; ${system.theme}!='gameandwatch' &amp;&amp;
+					${system.theme}!='gamecom' &amp;&amp; ${system.theme}!='gc' &amp;&amp; ${system.theme}!='gamegear' &amp;&amp; ${system.theme}!='gamepock' &amp;&amp; ${system.theme}!='gb' &amp;&amp;
+					${system.theme}!='gb2players' &amp;&amp; ${system.theme}!='gba' &amp;&amp; ${system.theme}!='gbc2players' &amp;&amp; ${system.theme}!='gbc' &amp;&amp; ${system.theme}!='gmaster' &amp;&amp;
+					${system.theme}!='gp32' &amp;&amp; ${system.theme}!='gx4000' &amp;&amp; ${system.theme}!='hikaru' &amp;&amp; ${system.theme}!='ikemen' &amp;&amp; ${system.theme}!='intellivision' &amp;&amp;
+					${system.theme}!='atarijaguar' &amp;&amp; ${system.theme}!='atarijaguarcd' &amp;&amp; ${system.theme}!='laser310' &amp;&amp; ${system.theme}!='lcdgames' &amp;&amp; ${system.theme}!='lindbergh' &amp;&amp;
+					${system.theme}!='loopy' &amp;&amp;	${system.theme}!='lowresnx' &amp;&amp; ${system.theme}!='macintosh' &amp;&amp; ${system.theme}!='mame' &amp;&amp; ${system.theme}!='mastersystem' &amp;&amp;
+					${system.theme}!='mc10' &amp;&amp; ${system.theme}!='megacd' &amp;&amp; ${system.theme}!='megadrive' &amp;&amp; ${system.theme}!='megadrive-msu' &amp;&amp; ${system.theme}!='megaduck' &amp;&amp;
+					${system.theme}!='model2' &amp;&amp; ${system.theme}!='model3' &amp;&amp; ${system.theme}!='msx1' &amp;&amp; ${system.theme}!='msx2' &amp;&amp; ${system.theme}!='msx2+' &amp;&amp;
+					${system.theme}!='msxturbor' &amp;&amp;	${system.theme}!='mugen' &amp;&amp; ${system.theme}!='multivision' &amp;&amp; ${system.theme}!='mz80k' &amp;&amp; ${system.theme}!='mz700' &amp;&amp;
+					${system.theme}!='mz800' &amp;&amp;	${system.theme}!='mz2000' &amp;&amp; ${system.theme}!='mz2500' &amp;&amp; ${system.theme}!='n64' &amp;&amp; ${system.theme}!='n64dd' &amp;&amp;
+					${system.theme}!='namco2x6' &amp;&amp; ${system.theme}!='namco22' &amp;&amp; ${system.theme}!='naomi' &amp;&amp; ${system.theme}!='naomi2' &amp;&amp; ${system.theme}!='nds' &amp;&amp;
+					${system.theme}!='neogeo' &amp;&amp; ${system.theme}!='neogeocd' &amp;&amp; ${system.theme}!='nes' &amp;&amp; ${system.theme}!='nes3d' &amp;&amp; ${system.theme}!='ngp' &amp;&amp;
+					${system.theme}!='ngpc' &amp;&amp; ${system.theme}!='odyssey2' &amp;&amp; ${system.theme}!='openbor' &amp;&amp; ${system.theme}!='oricatmos' &amp;&amp; ${system.theme}!='pc60' &amp;&amp;
+					${system.theme}!='pc80' &amp;&amp; ${system.theme}!='pc88' &amp;&amp; ${system.theme}!='pc98' &amp;&amp; ${system.theme}!='pcengine' &amp;&amp; ${system.theme}!='pce-cd' &amp;&amp;
+					${system.theme}!='pcfx' &amp;&amp; ${system.theme}!='pcw' &amp;&amp; ${system.theme}!='pdp1' &amp;&amp; ${system.theme}!='pet' &amp;&amp; ${system.theme}!='pico' &amp;&amp;
+					${system.theme}!='pico8'&amp;&amp; ${system.theme}!='pokemini' &amp;&amp; ${system.theme}!='ps2' &amp;&amp; ${system.theme}!='ps3'&amp;&amp; ${system.theme}!='ps4' &amp;&amp;
+					${system.theme}!='psp' &amp;&amp; ${system.theme}!='psvita' &amp;&amp; ${system.theme}!='psx' &amp;&amp; ${system.theme}!='pv1000' &amp;&amp; ${system.theme}!='pv2000' &amp;&amp;
+					${system.theme}!='pygame' &amp;&amp; ${system.theme}!='pyxel' &amp;&amp; ${system.theme}!='recordings' &amp;&amp; ${system.theme}!='rx78' &amp;&amp; ${system.theme}!='samcoupe' &amp;&amp;
+					${system.theme}!='satellaview' &amp;&amp; ${system.theme}!='saturn' &amp;&amp; ${system.theme}!='sc3000' &amp;&amp; ${system.theme}!='scummvm' &amp;&amp; ${system.theme}!='sega32x' &amp;&amp;
+					${system.theme}!='segaai' &amp;&amp; ${system.theme}!='sg-1000' &amp;&amp; ${system.theme}!='sgb' &amp;&amp; ${system.theme}!='sgb-msu1' &amp;&amp; ${system.theme}!='singe' &amp;&amp;
+					${system.theme}!='snes' &amp;&amp; ${system.theme}!='snes-msu1' &amp;&amp; ${system.theme}!='socrates' &amp;&amp; ${system.theme}!='spectravideo' &amp;&amp; ${system.theme}!='steam' &amp;&amp;
+					${system.theme}!='supergrafx' &amp;&amp; ${system.theme}!='supervision' &amp;&amp; ${system.theme}!='sv8000' &amp;&amp; ${system.theme}!='switch' &amp;&amp; ${system.theme}!='systemsp' &amp;&amp;
+					${system.theme}!='thomson' &amp;&amp; ${system.theme}!='ti99' &amp;&amp; ${system.theme}!='tic80' &amp;&amp; ${system.theme}!='triforce' &amp;&amp; ${system.theme}!='trs80' &amp;&amp;
+					${system.theme}!='tutor' &amp;&amp; ${system.theme}!='tvgames' &amp;&amp; ${system.theme}!='uzebox' &amp;&amp; ${system.theme}!='vc4000' &amp;&amp; ${system.theme}!='vectrex' &amp;&amp;
+					${system.theme}!='videopacplus' &amp;&amp; ${system.theme}!='vircon32' &amp;&amp; ${system.theme}!='virtualboy' &amp;&amp; ${system.theme}!='vis' &amp;&amp; ${system.theme}!='vpinball' &amp;&amp;
+					${system.theme}!='vsmile' &amp;&amp; ${system.theme}!='wasm4' &amp;&amp; ${system.theme}!='wii' &amp;&amp; ${system.theme}!='wiiu' &amp;&amp; ${system.theme}!='windows' &amp;&amp;
+					${system.theme}!='wonderswan' &amp;&amp; ${system.theme}!='wonderswancolor' &amp;&amp; ${system.theme}!='x1' &amp;&amp; ${system.theme}!='x68000' &amp;&amp; ${system.theme}!='xbox' &amp;&amp;
+					${system.theme}!='xbox360' &amp;&amp; ${system.theme}!='xegs' &amp;&amp; ${system.theme}!='zx81' &amp;&amp; ${system.theme}!='zxspectrum'">
+
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>1.1</gamma>
+				<shaderSaturation>1.1</shaderSaturation>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+
+				<reflectionBorderSize>0.006</reflectionBorderSize>
+				<reflectionBorderColor>000000</reflectionBorderColor>
+				<reflectionCornerRadius>0</reflectionCornerRadius>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtEnabled>true</crtEnabled>
+				<crtCurvature       ifSubset="VideoCurvature:yes">0.05</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:yes">0.25</crtCurvatureCorner>
+
+				<crtCurvature       ifSubset="VideoCurvature:no|auto">0</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:no|auto">0</crtCurvatureCorner>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<innerShadowSize if="!${var_SysViewReflEnabled}">0.015</innerShadowSize>
+				<innerShadowSize if="${var_SysViewReflEnabled}">0.020</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+
+				<outerShadowSize>0.01</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+				<borderSize if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no|auto">0.003</borderSize>
+				<borderColor>000000</borderColor>
+
+				<!-- ------------------------ CORNER RADIUS ------------------------- -->
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no|auto">0.03</cornerRadius>
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:yes">0</cornerRadius>
+				<cornerRadius if="!${var_SysViewReflEnabled}">0</cornerRadius>
+
+
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="!${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+
+			<!-- LCD PIXEL GRID / DOT MATRIX -->
+			<shader 
+				ifSubset="VideoShader:auto"
+				if="${system.theme}=='advision' || ${system.theme}=='arduboy' || ${system.theme}=='gamate' || ${system.theme}=='gameandwatch' || ${system.theme}=='gamecom' || ${system.theme}=='gamegear' ||
+					${system.theme}=='gamepock' || ${system.theme}=='gb' || ${system.theme}=='gb2players' || ${system.theme}=='gba' || ${system.theme}=='gbc' || ${system.theme}=='gbc2players' || ${system.theme}=='gmaster' ||
+					${system.theme}=='gp32' || ${system.theme}=='lcdgames' || ${system.theme}=='lowresnx' || ${system.theme}=='atarilynx' || ${system.theme}=='megaduck' || ${system.theme}=='ngp' || ${system.theme}=='ngpc' ||
+					${system.theme}=='pico8' || ${system.theme}=='pokemini' || ${system.theme}=='sgb' || ${system.theme}=='sgb-msu1' || ${system.theme}=='supervision' || ${system.theme}=='wasm4' ||
+					${system.theme}=='wonderswan' || ${system.theme}=='wonderswancolor'">
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>1.10</gamma>
+				<shaderSaturation>1.2</shaderSaturation>
+
+
+				<!-- LCD GRID / DOT MATRIX  -->
+				<dotEnabled>true</dotEnabled>
+				<dotSize>4</dotSize>
+				<dotGap>0.25</dotGap>
+				<dotStrength>0.32</dotStrength>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+				<reflectionInnerShadowSize>0.01</reflectionInnerShadowSize>
+				<reflectionInnerShadowColor>000000</reflectionInnerShadowColor>
+				<reflectionOuterShadowSize>0.01</reflectionOuterShadowSize>
+				<reflectionOuterShadowColor>000000</reflectionOuterShadowColor>
+				<reflectionBorderSize>0</reflectionBorderSize>
+
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtEnabled>true</crtEnabled>
+				<crtCurvature>0</crtCurvature>
+				<crtCurvature ifSubset="VideoCurvature:yes">0.03</crtCurvature>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<borderSize>0.008</borderSize>
+				<borderSize ifSubset="VideoCurvature:yes">0.004</borderSize>
+				<borderColor>000000</borderColor>
+
+				<innerShadowSize ifSubset="VideoCurvature:yes">0.01</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+
+				<outerShadowSize ifSubset="VideoCurvature:yes">0.005</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+	
+	
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="${var_SysViewReflEnabled}">0.987</videoScale>
+				<videoScale if="!${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+
+			<!-- CRT : SOFT MASK -->
+			<shader
+				ifSubset="VideoShader:auto"
+				if="${system.theme}=='amigacd32' || ${system.theme}=='atari5200' || ${system.theme}=='atari7800' || ${system.theme}=='atari8bit' || ${system.theme}=='atari800' || ${system.theme}=='beena' || ${system.theme}=='cplus4' ||
+					${system.theme}=='fbneo' || ${system.theme}=='fm7' || ${system.theme}=='ikemen' || ${system.theme}=='mame' || ${system.theme}=='mastersystem' || ${system.theme}=='megadrive' ||
+					${system.theme}=='megadrive-msu' || ${system.theme}=='neogeo' || ${system.theme}=='neogeocd' || ${system.theme}=='nes' || ${system.theme}=='pc98' || ${system.theme}=='pcengine' ||
+					${system.theme}=='pce-cd' || ${system.theme}=='pico' || ${system.theme}=='satellaview' || ${system.theme}=='scv' || ${system.theme}=='segaai' || ${system.theme}=='snes' ||
+					${system.theme}=='snes-msu1' || ${system.theme}=='sufami' || ${system.theme}=='supergrafx' || ${system.theme}=='tutor' || ${system.theme}=='x68000' || ${system.theme}=='xegs' ||
+					${system.theme}=='zxspectrum'">
+
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>0.9</gamma>
+				<shaderSaturation>1.2</shaderSaturation>
+
+				<!-- SOFT Mask -->
+				<crtEnabled>true</crtEnabled>
+
+				<crtMaskType>0</crtMaskType>
+				<crtMaskSize>2</crtMaskSize>
+				<crtMaskStrength>0.40</crtMaskStrength>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+
+				<reflectionBorderSize>0.006</reflectionBorderSize>
+				<reflectionBorderColor>000000</reflectionBorderColor>
+				<reflectionCornerRadius>0</reflectionCornerRadius>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtCurvature       ifSubset="VideoCurvature:yes|auto">0.05</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:yes|auto">0.25</crtCurvatureCorner>
+
+				<crtCurvature       ifSubset="VideoCurvature:no">0</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:no">0</crtCurvatureCorner>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->			
+				<innerShadowSize if="!${var_SysViewReflEnabled}">0.015</innerShadowSize>
+				<innerShadowSize if="${var_SysViewReflEnabled}">0.020</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+
+				<outerShadowSize>0.02</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+
+				<!-- ------------------------ CORNER RADIUS ------------------------- -->
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no">0.03</cornerRadius>
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:yes|auto">0</cornerRadius>
+				<cornerRadius if="!${var_SysViewReflEnabled}">0</cornerRadius>
+
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="!${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+ 
+			<!-- CRT : RGB MASK -->
+			<shader
+				ifSubset="VideoShader:auto"
+				if="${system.theme}=='3do' || ${system.theme}=='amigacdtv' || ${system.theme}=='atarist' || ${system.theme}=='atomiswave' || ${system.theme}=='bbcmicro' || ${system.theme}=='c20' || ${system.theme}=='cdi' ||
+					${system.theme}=='chihiro' || ${system.theme}=='dreamcast' || ${system.theme}=='fds' || ${system.theme}=='gaelco' || ${system.theme}=='hikaru' || ${system.theme}=='lindbergh' ||
+					${system.theme}=='megacd' || ${system.theme}=='model2' || ${system.theme}=='model3' || ${system.theme}=='n64' || ${system.theme}=='n64dd' || ${system.theme}=='namco2x6' || ${system.theme}=='namco22' ||
+					${system.theme}=='naomi' || ${system.theme}=='naomi2' || ${system.theme}=='odyssey2' || ${system.theme}=='ps2' || ${system.theme}=='psx' || ${system.theme}=='saturn' || ${system.theme}=='triforce' ||
+					${system.theme}=='vis' || ${system.theme}=='xbox'">
+
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>0.9</gamma>
+				<shaderSaturation>1.2</shaderSaturation>
+
+
+				<!-- CRT RGB Mask + scanlines -->
+				<crtEnabled>true</crtEnabled>
+
+				<!-- RGB Mask -->
+				<crtMaskType>1</crtMaskType>
+				<crtMaskSize>1</crtMaskSize>
+				<crtMaskStrength>0.4</crtMaskStrength>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+
+				<reflectionBorderSize>0.006</reflectionBorderSize>
+				<reflectionBorderColor>000000</reflectionBorderColor>
+				<reflectionCornerRadius>0</reflectionCornerRadius>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtCurvature       ifSubset="VideoCurvature:yes|auto">0.04</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:yes|auto">0.25</crtCurvatureCorner>
+
+				<crtCurvature       ifSubset="VideoCurvature:no">0</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:no">0</crtCurvatureCorner>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<innerShadowSize if="!${var_SysViewReflEnabled}">0.015</innerShadowSize>
+				<innerShadowSize if="${var_SysViewReflEnabled}">0.020</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+			
+				<outerShadowSize>0.02</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+
+				<!-- ------------------------ CORNER RADIUS ------------------------- -->
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no">0.03</cornerRadius>
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:yes|auto">0</cornerRadius>
+				<cornerRadius if="!${var_SysViewReflEnabled}">0</cornerRadius>
+
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="!${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+
+			<!-- CRT : SCANLINE -->
+			<shader
+				ifSubset="VideoShader:auto"
+				if="${system.theme}=='amiga' || ${system.theme}=='amiga500' || ${system.theme}=='amiga1200' || ${system.theme}=='apfm1000' || ${system.theme}=='amstradcpc' || ${system.theme}=='arcadia' || ${system.theme}=='astrocade' || 
+				${system.theme}=='atari2600' || ${system.theme}=='atom' || ${system.theme}=='bk' || ${system.theme}=='c128' || ${system.theme}=='camplynx' || ${system.theme}=='cassettevision' || ${system.theme}=='cgenie' ||
+				${system.theme}=='channelf' || ${system.theme}=='colecovision' || ${system.theme}=='ctvboy' || ${system.theme}=='dice' || ${system.theme}=='dragon64' || ${system.theme}=='electron' ||
+				${system.theme}=='enterprise' || ${system.theme}=='laser310' || ${system.theme}=='mc10' || ${system.theme}=='oricatmos' || ${system.theme}=='pc60' || ${system.theme}=='pc80' || ${system.theme}=='pc88' ||
+				${system.theme}=='pdp1' || ${system.theme}=='pet' || ${system.theme}=='pv2000' || ${system.theme}=='sc3000' || ${system.theme}=='sv8000' || ${system.theme}=='ti99' || ${system.theme}=='trs80' ||
+				${system.theme}=='tvc' || ${system.theme}=='vc4000' || ${system.theme}=='videopacplus' || ${system.theme}=='x1' || ${system.theme}=='zx81'">
+
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>1</gamma>
+				<shaderSaturation>1.1</shaderSaturation>
+
+
+				<!-- Scanline -->
+				<crtEnabled>true</crtEnabled>
+
+				<crtScanlineThickness>2</crtScanlineThickness>
+				<crtScanlineIntensity>0.2</crtScanlineIntensity>
+				<crtScanlineBrightnessBoost>0.2</crtScanlineBrightnessBoost>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+
+				<reflectionBorderSize>0.006</reflectionBorderSize>
+				<reflectionBorderColor>000000</reflectionBorderColor>
+				<reflectionCornerRadius>0</reflectionCornerRadius>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtCurvature       ifSubset="VideoCurvature:yes|auto">0.05</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:yes|auto">0.25</crtCurvatureCorner>
+
+				<crtCurvature       ifSubset="VideoCurvature:no">0</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:no">0</crtCurvatureCorner>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<innerShadowSize if="!${var_SysViewReflEnabled}">0.015</innerShadowSize>
+				<innerShadowSize if="${var_SysViewReflEnabled}">0.020</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+			
+				<outerShadowSize>0.02</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+
+				<!-- ------------------------ CORNER RADIUS ------------------------- -->
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no">0.03</cornerRadius>
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:yes|auto">0</cornerRadius>
+				<cornerRadius if="!${var_SysViewReflEnabled}">0</cornerRadius>
+
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="!${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+
+			<!-- CRT : SOFT MASK + SCANLINE -->
+			<shader
+				ifSubset="VideoShader:auto"
+				if="${system.theme}=='apple2' || ${system.theme}=='apple2gs' || ${system.theme}=='pc' || ${system.theme}=='gx4000' || ${system.theme}=='intellivision' || ${system.theme}=='loopy' ||
+					${system.theme}=='macintosh' || ${system.theme}=='msx1' || ${system.theme}=='msx2' || ${system.theme}=='msx2+' || ${system.theme}=='mz80k' || ${system.theme}=='mz700' || ${system.theme}=='mz800' ||
+					${system.theme}=='mz2000' || ${system.theme}=='mz2500' || ${system.theme}=='pcw' || ${system.theme}=='rx78' || ${system.theme}=='samcoupe' || ${system.theme}=='sega32x' || ${system.theme}=='supracan'">
+
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>0.95</gamma>
+				<shaderSaturation>1.05</shaderSaturation>
+
+
+				<!-- CRT SOFT Mask + scanlines -->
+				<crtEnabled>true</crtEnabled>
+
+				<!-- SOFT Mask -->
+				<crtMaskType>0</crtMaskType>
+				<crtMaskSize>2</crtMaskSize>
+				<crtMaskStrength>0.26</crtMaskStrength>
+
+				<!-- Scanlines -->
+				<crtScanlineThickness>2</crtScanlineThickness>
+				<crtScanlineIntensity>0.14</crtScanlineIntensity>
+				<crtScanlineBrightnessBoost>0.14</crtScanlineBrightnessBoost>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+
+				<reflectionBorderSize>0.006</reflectionBorderSize>
+				<reflectionBorderColor>000000</reflectionBorderColor>
+				<reflectionCornerRadius>0</reflectionCornerRadius>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtCurvature       ifSubset="VideoCurvature:yes|auto">0.05</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:yes|auto">0.25</crtCurvatureCorner>
+
+				<crtCurvature       ifSubset="VideoCurvature:no">0</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:no">0</crtCurvatureCorner>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<innerShadowSize if="!${var_SysViewReflEnabled}">0.015</innerShadowSize>
+				<innerShadowSize if="${var_SysViewReflEnabled}">0.020</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+			
+				<outerShadowSize>0.02</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+
+				<!-- ------------------------ CORNER RADIUS ------------------------- -->
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no">0.03</cornerRadius>
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:yes|auto">0</cornerRadius>
+				<cornerRadius if="!${var_SysViewReflEnabled}">0</cornerRadius>
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="!${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+
+			<!-- CRT : RGB MASK + SCANLINE -->
+			<shader
+				ifSubset="VideoShader:auto"
+				if="${system.theme}=='adam' || ${system.theme}=='archimedes' || ${system.theme}=='c64' || ${system.theme}=='cave3rd' || ${system.theme}=='coco' || ${system.theme}=='commanderx16' ||
+				${system.theme}=='crvision' || ${system.theme}=='daphne' || ${system.theme}=='fmtowns' || ${system.theme}=='gc' || ${system.theme}=='atarijaguar' || ${system.theme}=='atarijaguarcd' ||
+				${system.theme}=='msx2' || ${system.theme}=='msxturbor' || ${system.theme}=='multivision' || ${system.theme}=='pcfx' || ${system.theme}=='pv1000' || ${system.theme}=='scummvm' || ${system.theme}=='sg-1000' ||
+				${system.theme}=='spectravideo' || ${system.theme}=='thomson' || ${system.theme}=='vectrex' || ${system.theme}=='vsmile'">
+
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>1</gamma>
+				<shaderSaturation>1.1</shaderSaturation>
+
+
+				<!-- CRT RGB Mask + scanlines -->
+				<crtEnabled>true</crtEnabled>
+
+				<!-- RGB Mask -->
+				<crtMaskType>1</crtMaskType>
+				<crtMaskSize>1</crtMaskSize>
+				<crtMaskStrength>0.3</crtMaskStrength>
+
+				<!-- Scanlines -->
+				<crtScanlineThickness>2</crtScanlineThickness>
+				<crtScanlineIntensity>0.12</crtScanlineIntensity>
+				<crtScanlineBrightnessBoost>0.12</crtScanlineBrightnessBoost>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+				
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+
+				<reflectionBorderSize>0.006</reflectionBorderSize>
+				<reflectionBorderColor>000000</reflectionBorderColor>
+				<reflectionCornerRadius>0</reflectionCornerRadius>
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtCurvature       ifSubset="VideoCurvature:yes|auto">0.04</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:yes|auto">0.25</crtCurvatureCorner>
+
+				<crtCurvature       ifSubset="VideoCurvature:no">0</crtCurvature>
+				<crtCurvatureCorner ifSubset="VideoCurvature:no">0</crtCurvatureCorner>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<innerShadowSize if="!${var_SysViewReflEnabled}">0.015</innerShadowSize>
+				<innerShadowSize if="${var_SysViewReflEnabled}">0.020</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+			
+				<outerShadowSize>0.020</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+
+				<!-- ------------------------ CORNER RADIUS ------------------------- -->
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:no">0.03</cornerRadius>
+				<cornerRadius if="${var_SysViewReflEnabled}" ifSubset="VideoCurvature:yes|auto">0</cornerRadius>
+				<cornerRadius if="!${var_SysViewReflEnabled}">0</cornerRadius>
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="!${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+
+
+
+			<!-- Recent hardware with a 16:9 aspect ratio: no effect -->
+			<shader
+				ifSubset="VideoShader:auto"
+				if="${system.theme}=='3ds' || ${system.theme}=='3dsen' || ${system.theme}=='bennugd' || ${system.theme}=='flash' || ${system.theme}=='screenshots' || ${system.theme}=='mugen' || ${system.theme}=='nds' ||
+					${system.theme}=='nes3d' ||	${system.theme}=='openbor' || ${system.theme}=='ps3' || ${system.theme}=='ps4' || ${system.theme}=='psp' || ${system.theme}=='psvita' || ${system.theme}=='pygame' ||
+					${system.theme}=='pyxel' ||	${system.theme}=='recordings' || ${system.theme}=='singe' || ${system.theme}=='socrates' || ${system.theme}=='steam' || ${system.theme}=='switch' ||
+					${system.theme}=='systemsp' || ${system.theme}=='tic80' || ${system.theme}=='tvgames' || ${system.theme}=='uzebox' || ${system.theme}=='vircon32' || ${system.theme}=='virtualboy' ||
+					${system.theme}=='vpinball' || ${system.theme}=='wii' || ${system.theme}=='wiiu' || ${system.theme}=='windows' || ${system.theme}=='xbox360'">
+
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+
+				<!-- Main video -->
+				<gamma>1.1</gamma>
+				<shaderSaturation>1.1</shaderSaturation>
+
+
+				<!-- -------------------------- REFLECTION ------------------------- -->
+				<reflectionEnabled>${var_SysViewReflEnabled}</reflectionEnabled>
+
+				<reflectionBlur>50</reflectionBlur>
+				<reflectionDarkenStrength>0.45</reflectionDarkenStrength>
+				<reflectionInnerShadowSize>0.01</reflectionInnerShadowSize>
+				<reflectionInnerShadowColor>000000</reflectionInnerShadowColor>
+				<reflectionOuterShadowSize>0.01</reflectionOuterShadowSize>
+				<reflectionOuterShadowColor>000000</reflectionOuterShadowColor>
+				<reflectionBorderSize>0</reflectionBorderSize>
+
+
+				<!-- Main video placement inside the reflection area -->
+				<reflectionVerticalStrength>0.97</reflectionVerticalStrength>
+				<reflectionHorizontalStrength>0.8</reflectionHorizontalStrength>
+
+				<reflectionMainPaddingTop>0.06</reflectionMainPaddingTop>
+				<reflectionMainPaddingBottom>0.06</reflectionMainPaddingBottom>
+				<reflectionMainPaddingLeft>0.08</reflectionMainPaddingLeft>
+				<reflectionMainPaddingRight>0.08</reflectionMainPaddingRight>
+
+
+
+				<!-- ----------------------- VIDEO CURVATURE ----------------------- -->
+				<crtEnabled>true</crtEnabled>
+				<crtCurvature>0</crtCurvature>
+				<crtCurvature ifSubset="VideoCurvature:yes">0.03</crtCurvature>
+
+
+				<!-- ----------------------- SHADOWS/BORDER ------------------------ -->
+				<borderSize>0.008</borderSize>
+				<borderSize ifSubset="VideoCurvature:yes">0</borderSize>
+				<borderColor>000000</borderColor>
+
+				<innerShadowSize ifSubset="VideoCurvature:yes">0.01</innerShadowSize>
+				<innerShadowColor>000000</innerShadowColor>
+
+				<outerShadowSize ifSubset="VideoCurvature:yes">0.01</outerShadowSize>
+				<outerShadowColor>000000</outerShadowColor>
+
+
+				<!-- --------------------- GLOBAL VIDEO SCALE ---------------------- -->
+				<videoScale if="${var_SysViewReflEnabled}">0.982</videoScale>
+				<videoScale if="!${var_SysViewReflEnabled}">1</videoScale>
+			</shader>
+		</video>
+
+
+
+		<!-- ================== -->
+		<!-- System Description -->
+		<!-- ================== -->
+		<container name="Container_BgSystemDescription" extra="false" ifSubset="displaydescription:yes">
+			<zIndex>3</zIndex>
+
+			<image name="BgSystemDescription">
+				<path>${themePath}/art/ui/element/black.png</path>
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.5</pos>
+				<padding>0.015 0.03 0.015 0.03</padding>
+				<size>1 1</size>
+				<roundCorners>0.025</roundCorners>
+				<opacity>0.5</opacity>
+				<opacity ifSubset="background:whitemarble">0.5</opacity>
+				<opacity ifSubset="background:bluecardboard">0.2</opacity>
+				<opacity ifSubset="background:greengrass">0.5</opacity>
+				<opacity ifSubset="background:graywood">0.4</opacity>
+				<opacity ifSubset="background:carbonfiber">0.3</opacity>
+				<opacity ifSubset="background:bluehexagons">0.3</opacity>
+				<opacity ifSubset="background:windowsxp">0.6</opacity>
+				<zIndex>1</zIndex>
+			</image>
+
+			<ninepatch name="Frame">
+				<origin>0 0</origin>
+				<pos>0 0</pos>
+				<size>1 1</size>
+				<linearSmooth>true</linearSmooth>
+				<zIndex>2</zIndex>
+				<path>${var_Frame}</path>
+				<path ifSubset="systemview:system_vertical      ,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >${var_FrameV}</path>
+				<path ifSubset="systemview:system_vertical_r    ,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >${var_FrameV}</path>
+				<path ifSubset="systemview:system_carousel      ,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >${var_FrameV}</path>
+				<path ifSubset="systemview:system_carousel_r    ,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >${var_FrameV}</path>
+				<path ifSubset="systemview:system_horizontal_d_f,DisplayHardware:yes,                    systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_horizontal    ,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_grid_12       ,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_grid_12       ,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >${var_FrameV}</path>
+				<path ifSubset="systemview:system_grid_12       ,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_grid_12       ,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_grid_12_r     ,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_grid_12_r     ,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >${var_FrameV}</path>
+				<path ifSubset="systemview:system_grid_12_r     ,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_grid_12_r     ,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_single_h      ,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">${var_FrameV}</path>
+				<path ifSubset="systemview:system_single_v      ,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">${var_FrameV}</path>
+			</ninepatch>
+
+			<text name="SystemDescription">
+				<text>${SystemDescription}</text>
+				<fontPath>${themePath}/font/TitilliumWeb-Regular.ttf</fontPath>
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.494</pos>
+				<alignment>top</alignment>
+				<verticalAlignment>top</verticalAlignment>
+				<lineSpacing>1.34</lineSpacing>
+				<fontSize>0.023</fontSize>
+				<color>C0C0C0</color>
+				<autoScroll>vertical</autoScroll>
+				<autoScrollSpeed>100</autoScrollSpeed>
+				<autoScrollDelay>10000</autoScrollDelay>
+				<zIndex>3</zIndex>
+
+				<size ifSubset="systemview:system_vertical,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.916146 0.873148</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.916146 0.873148</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.873148</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.913021 0.860185</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.909896 0.879630</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909896 0.920370</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.926042 0.879630</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.916146 0.873148</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.916146 0.873148</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.873148</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.913021 0.860185</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.909896 0.879630</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909896 0.920370</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.926042 0.879630</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<size ifSubset="systemview:system_carousel,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.916146 0.873148</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.916146 0.873148</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.873148</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.913021 0.860185</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.909896 0.879630</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909896 0.920370</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.926042 0.879630</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.916146 0.873148</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.916146 0.873148</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.873148</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.913021 0.860185</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.909896 0.879630</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909896 0.920370</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.926042 0.879630</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+				
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.906771 0.846296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.835185</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.906771 0.846296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.906771 0.871296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894792 0.920370</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.914063 0.871296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.913021 0.871296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.915625 0.887963</size>
+				
+				<size ifSubset="systemview:system_horizontal_d_f,DisplayHardware:yes,systemvideo:yes">0.903646 0.890741</size>
+				<size ifSubset="systemview:system_horizontal_d_f,DisplayHardware:yes,systemvideo:no" >0.909375 0.820370</size>
+				<size ifSubset="systemview:system_horizontal_d_f,DisplayHardware:no ,systemvideo:yes">0.909375 0.820370</size>
+				<size ifSubset="systemview:system_horizontal_d_f,DisplayHardware:no ,systemvideo:no" >0.920833 0.881481</size>
+
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.881771 0.887037</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.894271 0.887963</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.920833 0.887037</size>
+
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.881771 0.887037</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.894271 0.887963</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.920833 0.887037</size>
+
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.881771 0.887037</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.894271 0.887963</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.920833 0.887037</size>
+
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.889583 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.889583 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.898438 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.891146 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.904167 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.898438 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.904167 0.820370</size>
+				
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.876042 0.881481</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.876042 0.900000</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.876042 0.881481</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.876042 0.900000</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.903646 0.820370</size>
+
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.876042 0.881481</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.876042 0.900000</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.876042 0.881481</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.876042 0.900000</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.903646 0.820370</size>
+				
+				<size ifSubset="systemview:system_single_v,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.901563 0.841667</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.903125 0.846296</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.903125 0.846296</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.906771 0.871296</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894792 0.920370</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.914063 0.862037</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.913021 0.885185</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<size ifSubset="systemview:system_single_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.901563 0.841667</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.903125 0.846296</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.903125 0.846296</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.906771 0.871296</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894792 0.920370</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.914063 0.862037</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.913021 0.885185</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<visible>
+						!{system:collection} ||
+						(contains({system:hardwareType},"auto collection")   &amp;&amp; !exists("${themePath}/layout/auto_collection_information/"   + {system:theme}           + ".xml")) ||
+						(contains({system:hardwareType},"custom collection") &amp;&amp; !exists("${themePath}/layout/custom_collection_information/" + ({system:theme}).lower() + ".xml"))
+				</visible>
+			</text>
+
+			<text name="AutoColDescription">
+				<text>${AutoColDescription}</text>
+				<fontPath>${themePath}/font/TitilliumWeb-Regular.ttf</fontPath>
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.494</pos>
+				<alignment>top</alignment>
+				<verticalAlignment>top</verticalAlignment>
+				<lineSpacing>1.34</lineSpacing>
+				<fontSize>0.023</fontSize>
+				<color>C0C0C0</color>
+				<autoScroll>vertical</autoScroll>
+				<autoScrollSpeed>100</autoScrollSpeed>
+				<autoScrollDelay>10000</autoScrollDelay>
+				<zIndex>3</zIndex>
+
+				<size ifSubset="systemview:system_vertical,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.916146 0.873148</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.916146 0.873148</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.873148</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.913021 0.860185</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.909896 0.879630</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909896 0.920370</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.926042 0.879630</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.916146 0.873148</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.916146 0.873148</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.873148</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.913021 0.860185</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.909896 0.879630</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909896 0.920370</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.926042 0.879630</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<size ifSubset="systemview:system_carousel,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.916146 0.873148</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.916146 0.873148</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.873148</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.913021 0.860185</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.909896 0.879630</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909896 0.920370</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.926042 0.879630</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.916146 0.873148</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.916146 0.873148</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.873148</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.913021 0.860185</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.909896 0.879630</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909896 0.920370</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.926042 0.879630</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+				
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.906771 0.846296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.835185</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.906771 0.846296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.906771 0.871296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894792 0.920370</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.914063 0.871296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.913021 0.871296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.915625 0.887963</size>
+				
+				<size ifSubset="systemview:system_horizontal_d_f,DisplayHardware:yes,systemvideo:yes">0.903646 0.890741</size>
+				<size ifSubset="systemview:system_horizontal_d_f,DisplayHardware:yes,systemvideo:no" >0.909375 0.820370</size>
+				<size ifSubset="systemview:system_horizontal_d_f,DisplayHardware:no ,systemvideo:yes">0.909375 0.820370</size>
+				<size ifSubset="systemview:system_horizontal_d_f,DisplayHardware:no ,systemvideo:no" >0.920833 0.881481</size>
+
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.881771 0.887037</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.894271 0.887963</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.920833 0.887037</size>
+
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.881771 0.887037</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.894271 0.887963</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.920833 0.887037</size>
+
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.881771 0.887037</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.894271 0.887963</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.920833 0.887037</size>
+
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.889583 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.889583 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.898438 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.891146 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.904167 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.898438 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.904167 0.820370</size>
+				
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.876042 0.881481</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.876042 0.900000</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.876042 0.881481</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.876042 0.900000</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.903646 0.820370</size>
+
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.876042 0.881481</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.876042 0.900000</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.876042 0.881481</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.876042 0.900000</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.903646 0.820370</size>
+				
+				<size ifSubset="systemview:system_single_v,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.901563 0.841667</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.903125 0.846296</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.903125 0.846296</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.906771 0.871296</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894792 0.920370</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.914063 0.862037</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.913021 0.885185</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<size ifSubset="systemview:system_single_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.901563 0.841667</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.903125 0.846296</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.903125 0.846296</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.906771 0.871296</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894792 0.920370</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.914063 0.862037</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.913021 0.885185</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<visible>
+						contains({system:hardwareType},"auto collection") ||
+						(!{system:collection} &amp;&amp; !exists("${themePath}/layout/system_information/" + {system:theme} + ".xml") &amp;&amp; !exists("${themePath}/layout/custom_collection_information/" + ({system:theme}).lower() + ".xml")) ||
+						(contains({system:hardwareType},"custom collection") &amp;&amp; !exists("${themePath}/layout/custom_collection_information/" + ({system:theme}).lower() + ".xml") &amp;&amp; !exists("${themePath}/layout/system_information/" + ({system:theme}).lower() + ".xml"))
+				</visible>
+			</text>
+
+			<text name="CustomColDescription">
+				<text>${CustomColDescription}</text>
+				<fontPath>${themePath}/font/TitilliumWeb-Regular.ttf</fontPath>
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.494</pos>
+				<size>0.900 0.839</size>
+				<alignment>top</alignment>
+				<verticalAlignment>top</verticalAlignment>
+				<lineSpacing>1.34</lineSpacing>
+				<fontSize>0.023</fontSize>
+				<color>C0C0C0</color>
+				<autoScroll>vertical</autoScroll>
+				<autoScrollSpeed>100</autoScrollSpeed>
+				<autoScrollDelay>10000</autoScrollDelay>
+				<zIndex>3</zIndex>
+
+				<size ifSubset="systemview:system_vertical,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.916146 0.873148</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.916146 0.873148</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.873148</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.913021 0.860185</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.909896 0.879630</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909896 0.920370</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.926042 0.879630</size>
+				<size ifSubset="systemview:system_vertical,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.916146 0.873148</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.916146 0.873148</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.873148</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.913021 0.860185</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.909896 0.879630</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909896 0.920370</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.926042 0.879630</size>
+				<size ifSubset="systemview:system_vertical_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<size ifSubset="systemview:system_carousel,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.916146 0.873148</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.916146 0.873148</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.873148</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.913021 0.860185</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.909896 0.879630</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909896 0.920370</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.926042 0.879630</size>
+				<size ifSubset="systemview:system_carousel,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.916146 0.873148</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.916146 0.873148</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.873148</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.913021 0.860185</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.909896 0.879630</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909896 0.920370</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.926042 0.879630</size>
+				<size ifSubset="systemview:system_carousel_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+				
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.906771 0.846296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.906771 0.835185</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.906771 0.846296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.906771 0.871296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894792 0.920370</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.914063 0.871296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.913021 0.871296</size>
+				<size ifSubset="systemview:system_horizontal,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.915625 0.887963</size>
+				
+				<size ifSubset="systemview:system_horizontal_d_f,DisplayHardware:yes,systemvideo:yes">0.903646 0.890741</size>
+				<size ifSubset="systemview:system_horizontal_d_f,DisplayHardware:yes,systemvideo:no" >0.909375 0.820370</size>
+				<size ifSubset="systemview:system_horizontal_d_f,DisplayHardware:no ,systemvideo:yes">0.909375 0.820370</size>
+				<size ifSubset="systemview:system_horizontal_d_f,DisplayHardware:no ,systemvideo:no" >0.920833 0.881481</size>
+
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.881771 0.887037</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.894271 0.887963</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_h,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.920833 0.887037</size>
+
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.881771 0.887037</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.894271 0.887963</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_c,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.920833 0.887037</size>
+
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.881771 0.887037</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.894271 0.887963</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894063 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.909375 0.851852</size>
+				<size ifSubset="systemview:system_horizontal_d_m,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.920833 0.887037</size>
+
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.889583 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.889583 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.898438 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.891146 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.904167 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.898438 0.820370</size>
+				<size ifSubset="systemview:system_grid_15,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.904167 0.820370</size>
+				
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.876042 0.881481</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.876042 0.900000</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.876042 0.881481</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.876042 0.900000</size>
+				<size ifSubset="systemview:system_grid_12,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.903646 0.820370</size>
+
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.876042 0.881481</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.876042 0.900000</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.876042 0.881481</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.903646 0.820370</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.876042 0.900000</size>
+				<size ifSubset="systemview:system_grid_12_r,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.903646 0.820370</size>
+				
+				<size ifSubset="systemview:system_single_v,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.901563 0.841667</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.903125 0.846296</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.903125 0.846296</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.906771 0.871296</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894792 0.920370</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.914063 0.862037</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.913021 0.885185</size>
+				<size ifSubset="systemview:system_single_v,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<size ifSubset="systemview:system_single_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.901563 0.841667</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.903125 0.846296</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.903125 0.846296</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.906771 0.871296</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.894792 0.920370</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.914063 0.862037</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.913021 0.885185</size>
+				<size ifSubset="systemview:system_single_h,DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.926042 0.896296</size>
+
+				<visible>
+						contains({system:hardwareType},"custom collection") ||
+						(!{system:collection} &amp;&amp; !exists("${themePath}/layout/system_information/" + {system:theme} + ".xml")) ||
+						(contains({system:hardwareType},"auto collection") &amp;&amp; !exists("${themePath}/layout/auto_collection_information/" + {system:theme} + ".xml")
+																		   &amp;&amp; !exists("${themePath}/layout/system_information/" + {system:theme} + ".xml"))
+				</visible>
+			</text>
+		</container>
+
+
+
+		<!-- Disable default system info bar -->
+		<text name="systemInfo">
+			<visible>0</visible>
+		</text>
+	</customView>
+</theme>

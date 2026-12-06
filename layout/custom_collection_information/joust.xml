@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Joust</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>Williams Electronics</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Joust began in arcades with Joust (1982) by Williams Electronics, a classic aerial action game on Williams arcade hardware, then continued with Joust 2: Survival of the Fittest (1986) on Williams Rev. 2 hardware. The series is known for its bird-mounted combat, lava-filled arenas and unusual mix of co-op and versus play, then later spread through ports on Atari 2600, Atari 5200, Atari 8-bit, NES, Game Boy and other home systems.</CustomColDescription>
+
+<CustomColDescription lang="fr">Joust débute en arcade avec Joust (1982) de Williams Electronics, un classique de l’action aérienne sur hardware arcade Williams, puis continue avec Joust 2: Survival of the Fittest (1986) sur hardware Williams Rev. 2. La série est connue pour ses combats à dos d’oiseau, ses arènes remplies de lave et son mélange inhabituel de coopération et d’affrontement, avant de s’étendre ensuite par des portages sur Atari 2600, Atari 5200, Atari 8-bit, NES, Game Boy et d’autres systèmes domestiques.</CustomColDescription>
+
+<CustomColDescription lang="es">Joust comenzó en arcades con Joust (1982) de Williams Electronics, un clásico juego de acción aérea sobre hardware arcade Williams, y continuó con Joust 2: Survival of the Fittest (1986) en hardware Williams Rev. 2. La serie es conocida por su combate montado sobre aves, sus arenas llenas de lava y su mezcla poco habitual de cooperativo y enfrentamiento, para después extenderse mediante conversiones a Atari 2600, Atari 5200, Atari 8-bit, NES, Game Boy y otros sistemas domésticos.</CustomColDescription>
+
+<CustomColDescription lang="it">Joust iniziò nelle sale giochi con Joust (1982) di Williams Electronics, un classico gioco d’azione aerea su hardware arcade Williams, per poi continuare con Joust 2: Survival of the Fittest (1986) su hardware Williams Rev. 2. La serie è nota per i combattimenti in groppa a uccelli, le arene piene di lava e l’insolita combinazione di cooperativa e versus, espandendosi poi attraverso conversioni su Atari 2600, Atari 5200, Atari 8-bit, NES, Game Boy e altri sistemi domestici.</CustomColDescription>
+
+<CustomColDescription lang="pt">Joust começou nos arcades com Joust (1982), da Williams Electronics, um clássico jogo de ação aérea em hardware arcade Williams, e continuou com Joust 2: Survival of the Fittest (1986) em hardware Williams Rev. 2. A série é conhecida pelo combate montado em aves, pelas arenas cheias de lava e pela mistura incomum de cooperativo e versus, depois se espalhando por ports para Atari 2600, Atari 5200, Atari 8-bit, NES, Game Boy e outros sistemas domésticos.</CustomColDescription>
+
+<CustomColDescription lang="de">Joust begann in der Spielhalle mit Joust (1982) von Williams Electronics, einem klassischen Luft-Actionspiel auf Williams-Arcade-Hardware, und wurde mit Joust 2: Survival of the Fittest (1986) auf Williams-Rev.-2-Hardware fortgesetzt. Die Reihe ist bekannt für Kämpfe auf riesigen Vögeln, lavagefüllte Arenen und die ungewöhnliche Mischung aus Koop- und Versus-Spiel, bevor sie später durch Umsetzungen für Atari 2600, Atari 5200, Atari 8-bit, NES, Game Boy und andere Heimsysteme verbreitet wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Joust началась в аркадах с Joust (1982) от Williams Electronics, классической игры воздушного экшена на аркадном железе Williams, а затем получила продолжение Joust 2: Survival of the Fittest (1986) на железе Williams Rev. 2. Серия известна боями верхом на птицах, аренами, заполненными лавой, и необычным сочетанием кооператива и соревновательной игры, а позже распространилась через порты на Atari 2600, Atari 5200, Atari 8-bit, NES, Game Boy и другие домашние системы.</CustomColDescription>
+
+<CustomColDescription lang="pl">Joust zaczęło się w salonach arcade od Joust (1982) studia Williams Electronics, klasycznej gry akcji powietrznej na sprzęcie arcade Williams, a następnie było kontynuowane przez Joust 2: Survival of the Fittest (1986) na sprzęcie Williams Rev. 2. Seria jest znana z walki na grzbietach ptaków, aren wypełnionych lawą i nietypowego połączenia trybu kooperacji oraz versus, a później trafiła także na Atari 2600, Atari 5200, Atari 8-bit, NES, Game Boya i inne systemy domowe.</CustomColDescription>
+
+<CustomColDescription lang="ja">Joust は、Williams Electronics によるアーケード作品 Joust (1982) から始まり、Williams のアーケードハードウェアで展開された後、Williams Rev. 2 ハードウェアの Joust 2: Survival of the Fittest (1986) へと続きました。シリーズは、鳥に乗った戦闘、溶岩で満たされたアリーナ、そして協力プレイと対戦プレイが混在する独特の作りで知られ、その後は Atari 2600、Atari 5200、Atari 8-bit、NES、Game Boy などの家庭用機にも移植されました。</CustomColDescription>
+
+</variables>
+</theme>

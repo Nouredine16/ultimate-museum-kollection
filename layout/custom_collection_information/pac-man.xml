@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pac-Man</CustomColName>
+
+<CustomColReleaseDate>1980</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Pac-Man is an arcade action line built around maze play, ghost evasion, and instantly readable score-driven design rather than complex mechanics. Created by Namco, it became one of the most recognizable video game series in history through its 1980 arcade breakthrough, then expanded far beyond the original maze formula into sequels, platform games, puzzle spin-offs, and modern revivals.
+
+Its major entries include Pac-Man (1980, Arcade), Ms. Pac-Man (1982, Arcade), Super Pac-Man (1982, Arcade), Pac-Land (1984, Arcade), Pac-Mania (1987, Arcade), Pac-Man World (1999, PlayStation), Pac-Man World 2 (2002, PS2 / GameCube / Xbox / Windows), Pac'n Roll (2005, DS), Pac-Man Championship Edition (2007, Xbox 360), and Pac-Man World Re-PAC (2022, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). The original game remains the clear landmark of the series, while Pac-Man World and Championship Edition represent its two biggest later branches outside the classic maze era.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pac-Man est une série d’action arcade construite autour du jeu en labyrinthe, de l’évitement des fantômes, et d’un design lisible et orienté score plutôt que de mécaniques complexes. Créée par Namco, elle est devenue l’une des séries vidéoludiques les plus reconnaissables de l’histoire grâce à sa percée arcade de 1980, avant de s’étendre bien au-delà de la formule d’origine avec des suites, des jeux de plateforme, des spin-offs de puzzle, et des relances modernes.
+
+Ses épisodes majeurs incluent Pac-Man (1980, Arcade), Ms. Pac-Man (1982, Arcade), Super Pac-Man (1982, Arcade), Pac-Land (1984, Arcade), Pac-Mania (1987, Arcade), Pac-Man World (1999, PlayStation), Pac-Man World 2 (2002, PS2 / GameCube / Xbox / Windows), Pac'n Roll (2005, DS), Pac-Man Championship Edition (2007, Xbox 360), et Pac-Man World Re-PAC (2022, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). Le jeu original reste le grand repère central de la série, tandis que Pac-Man World et Championship Edition représentent ses deux plus grandes branches ultérieures hors de l’ère classique du labyrinthe.</CustomColDescription>
+
+<CustomColDescription lang="es">Pac-Man es una serie de acción arcade construida en torno al juego de laberinto, la evasión de fantasmas y un diseño orientado al marcador e inmediatamente legible, más que a mecánicas complejas. Creada por Namco, se convirtió en una de las series de videojuegos más reconocibles de la historia gracias a su gran irrupción arcade de 1980, y después se expandió mucho más allá de la fórmula original con secuelas, juegos de plataformas, spin-offs de puzle y revivals modernos.
+
+Sus entregas principales incluyen Pac-Man (1980, Arcade), Ms. Pac-Man (1982, Arcade), Super Pac-Man (1982, Arcade), Pac-Land (1984, Arcade), Pac-Mania (1987, Arcade), Pac-Man World (1999, PlayStation), Pac-Man World 2 (2002, PS2 / GameCube / Xbox / Windows), Pac'n Roll (2005, DS), Pac-Man Championship Edition (2007, Xbox 360), y Pac-Man World Re-PAC (2022, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). El juego original sigue siendo el gran punto de referencia de la serie, mientras que Pac-Man World y Championship Edition representan sus dos ramas posteriores más importantes fuera de la era clásica del laberinto.</CustomColDescription>
+
+<CustomColDescription lang="it">Pac-Man è una serie action arcade costruita attorno al gioco nei labirinti, all’evasione dei fantasmi e a un design orientato al punteggio e subito leggibile più che a meccaniche complesse. Creata da Namco, è diventata una delle serie videoludiche più riconoscibili della storia grazie al suo grande successo arcade del 1980, espandendosi poi ben oltre la formula originale con seguiti, platform, spin-off puzzle e revival moderni.
+
+I suoi capitoli principali includono Pac-Man (1980, Arcade), Ms. Pac-Man (1982, Arcade), Super Pac-Man (1982, Arcade), Pac-Land (1984, Arcade), Pac-Mania (1987, Arcade), Pac-Man World (1999, PlayStation), Pac-Man World 2 (2002, PS2 / GameCube / Xbox / Windows), Pac'n Roll (2005, DS), Pac-Man Championship Edition (2007, Xbox 360), e Pac-Man World Re-PAC (2022, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). Il gioco originale resta il principale punto di riferimento della serie, mentre Pac-Man World e Championship Edition rappresentano i suoi due rami successivi più importanti al di fuori dell’era classica dei labirinti.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pac-Man é uma série de ação arcade construída em torno de labirintos, evasão de fantasmas e um design orientado para a pontuação e imediatamente legível, mais do que para mecânicas complexas. Criada pela Namco, tornou-se uma das séries de videojogos mais reconhecíveis da história graças ao seu grande sucesso arcade de 1980, expandindo-se depois muito para além da fórmula original com sequelas, jogos de plataformas, spin-offs de puzzle e revivals modernos.
+
+As suas entradas principais incluem Pac-Man (1980, Arcade), Ms. Pac-Man (1982, Arcade), Super Pac-Man (1982, Arcade), Pac-Land (1984, Arcade), Pac-Mania (1987, Arcade), Pac-Man World (1999, PlayStation), Pac-Man World 2 (2002, PS2 / GameCube / Xbox / Windows), Pac'n Roll (2005, DS), Pac-Man Championship Edition (2007, Xbox 360), e Pac-Man World Re-PAC (2022, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). O jogo original continua a ser o grande marco da série, enquanto Pac-Man World e Championship Edition representam os seus dois maiores ramos posteriores fora da era clássica dos labirintos.</CustomColDescription>
+
+<CustomColDescription lang="de">Pac-Man ist eine Arcade-Actionreihe, die auf Labyrinthspiel, Geisterausweichen und ein sofort lesbares, punktorientiertes Design statt auf komplexe Mechaniken setzt. Entwickelt von Namco, wurde sie durch ihren Arcade-Durchbruch von 1980 zu einer der bekanntesten Videospielreihen der Geschichte und weitete sich später deutlich über die ursprüngliche Labyrinthformel hinaus auf Fortsetzungen, Jump-’n’-Runs, Puzzle-Spin-offs und moderne Wiederbelebungen aus.
+
+Zu den wichtigsten Teilen gehören Pac-Man (1980, Arcade), Ms. Pac-Man (1982, Arcade), Super Pac-Man (1982, Arcade), Pac-Land (1984, Arcade), Pac-Mania (1987, Arcade), Pac-Man World (1999, PlayStation), Pac-Man World 2 (2002, PS2 / GameCube / Xbox / Windows), Pac'n Roll (2005, DS), Pac-Man Championship Edition (2007, Xbox 360) und Pac-Man World Re-PAC (2022, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). Das Originalspiel bleibt der klare Meilenstein der Reihe, während Pac-Man World und Championship Edition ihre beiden wichtigsten späteren Zweige außerhalb der klassischen Labyrinth-Ära darstellen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pac-Man - это аркадная серия экшенов, построенная вокруг лабиринтов, уклонения от призраков и сразу понятного дизайна, ориентированного на очки, а не на сложные механики. Созданная Namco, она стала одной из самых узнаваемых серий в истории видеоигр благодаря своему аркадному прорыву 1980 года, а затем вышла далеко за пределы исходной формулы лабиринта, охватив продолжения, платформеры, пазл-спин-оффы и современные возрождения.
+
+К её главным играм относятся Pac-Man (1980, Arcade), Ms. Pac-Man (1982, Arcade), Super Pac-Man (1982, Arcade), Pac-Land (1984, Arcade), Pac-Mania (1987, Arcade), Pac-Man World (1999, PlayStation), Pac-Man World 2 (2002, PS2 / GameCube / Xbox / Windows), Pac'n Roll (2005, DS), Pac-Man Championship Edition (2007, Xbox 360) и Pac-Man World Re-PAC (2022, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). Оригинальная игра остаётся главным ориентиром серии, тогда как Pac-Man World и Championship Edition представляют две её крупнейшие поздние ветви за пределами классической эпохи лабиринтов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pac-Man to arcade’owa seria gier akcji oparta na rozgrywce w labiryncie, unikaniu duchów i natychmiast czytelnym, punktowym projekcie zamiast na złożonych mechanikach. Stworzona przez Namco, stała się jedną z najbardziej rozpoznawalnych serii w historii gier wideo dzięki swojemu przełomowi arcade z 1980 roku, a później znacznie wykraczała poza pierwotną formułę labiryntu, obejmując kontynuacje, platformówki, spin-offy logiczne i nowoczesne odrodzenia.
+
+Do jej najważniejszych odsłon należą Pac-Man (1980, Arcade), Ms. Pac-Man (1982, Arcade), Super Pac-Man (1982, Arcade), Pac-Land (1984, Arcade), Pac-Mania (1987, Arcade), Pac-Man World (1999, PlayStation), Pac-Man World 2 (2002, PS2 / GameCube / Xbox / Windows), Pac'n Roll (2005, DS), Pac-Man Championship Edition (2007, Xbox 360) oraz Pac-Man World Re-PAC (2022, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). Oryginalna gra pozostaje głównym punktem odniesienia dla serii, podczas gdy Pac-Man World i Championship Edition reprezentują jej dwa najważniejsze późniejsze nurty poza klasyczną erą labiryntów.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pac-Manは、複雑な仕組みではなく、迷路型のゲームプレイ、ゴースト回避、そして即座に理解できるスコア重視の設計を軸にしたアーケードアクションシリーズです。Namcoによって生み出され、1980年のアーケード版によってゲーム史を代表する知名度を獲得し、その後は元の迷路型作品だけに留まらず、続編、プラットフォーム作品、パズル系スピンオフ、そして現代的な復活作へと大きく広がっていきました。
+
+主な作品には、Pac-Man (1980, Arcade)、Ms. Pac-Man (1982, Arcade)、Super Pac-Man (1982, Arcade)、Pac-Land (1984, Arcade)、Pac-Mania (1987, Arcade)、Pac-Man World (1999, PlayStation)、Pac-Man World 2 (2002, PS2 / GameCube / Xbox / Windows)、Pac'n Roll (2005, DS)、Pac-Man Championship Edition (2007, Xbox 360)、そして Pac-Man World Re-PAC (2022, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows) があります。初代作がシリーズの決定的な代表作であり、Pac-Man World と Championship Edition はクラシックな迷路時代以後の二大系統として位置付けられます。</CustomColDescription>
+
+</variables>
+</theme>

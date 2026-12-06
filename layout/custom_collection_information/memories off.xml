@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Memories Off</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>KID</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Memories Off is a romance visual novel series centered on emotional relationships, everyday drama, and branching character routes, with a tone that mixes school-life storytelling, loss, and sentimental themes. It became one of the better-known entries in its genre, with each main game introducing a new cast and setting while keeping the same melancholic style.
+
+Key titles include Memories Off (1999, PlayStation), Memories Off 2nd (2001, PlayStation), Memories Off: Sorekara (2004, PS2), Memories Off #5 Togireta Film (2005, PS2), Memories Off 6: T-wave (2008, Xbox 360), Memories Off: Yubikiri no Kioku (2010, Xbox 360), and Memories Off -Innocent Fille- (2018, PS4 / PS Vita / PC).</CustomColDescription>
+
+<CustomColDescription lang="fr">Memories Off est une série de visual novels romantiques centrée sur les relations émotionnelles, le drame du quotidien et les routes de personnages à embranchements, avec un ton mêlant vie scolaire, perte et thèmes sentimentaux. Elle est devenue l'une des séries les plus connues du genre, chaque épisode principal introduisant une nouvelle distribution et un nouveau cadre tout en conservant le même style mélancolique.
+
+Parmi les titres marquants figurent Memories Off (1999, PlayStation), Memories Off 2nd (2001, PlayStation), Memories Off: Sorekara (2004, PS2), Memories Off #5 Togireta Film (2005, PS2), Memories Off 6: T-wave (2008, Xbox 360), Memories Off: Yubikiri no Kioku (2010, Xbox 360), et Memories Off -Innocent Fille- (2018, PS4 / PS Vita / PC).</CustomColDescription>
+
+<CustomColDescription lang="es">Memories Off es una serie de novelas visuales románticas centrada en las relaciones emocionales, el drama cotidiano y las rutas de personajes con elecciones, con un tono que mezcla historias de vida escolar, pérdida y temas sentimentales. Se convirtió en una de las series más conocidas de su género, con cada juego principal presentando un nuevo reparto y escenario mientras mantenía el mismo estilo melancólico.
+
+Entre los títulos clave están Memories Off (1999, PlayStation), Memories Off 2nd (2001, PlayStation), Memories Off: Sorekara (2004, PS2), Memories Off #5 Togireta Film (2005, PS2), Memories Off 6: T-wave (2008, Xbox 360), Memories Off: Yubikiri no Kioku (2010, Xbox 360), y Memories Off -Innocent Fille- (2018, PS4 / PS Vita / PC).</CustomColDescription>
+
+<CustomColDescription lang="it">Memories Off è una serie di visual novel romantiche incentrata su relazioni emotive, drammi quotidiani e percorsi narrativi ramificati dei personaggi, con un tono che mescola vita scolastica, perdita e temi sentimentali. È diventata una delle serie più note del suo genere, con ogni capitolo principale che introduce un nuovo cast e una nuova ambientazione mantenendo però lo stesso stile malinconico.
+
+Tra i titoli principali ci sono Memories Off (1999, PlayStation), Memories Off 2nd (2001, PlayStation), Memories Off: Sorekara (2004, PS2), Memories Off #5 Togireta Film (2005, PS2), Memories Off 6: T-wave (2008, Xbox 360), Memories Off: Yubikiri no Kioku (2010, Xbox 360), e Memories Off -Innocent Fille- (2018, PS4 / PS Vita / PC).</CustomColDescription>
+
+<CustomColDescription lang="pt">Memories Off é uma série de visual novels românticas centrada em relações emocionais, drama do quotidiano e rotas de personagens com ramificações, com um tom que mistura histórias de vida escolar, perda e temas sentimentais. Tornou-se uma das séries mais conhecidas do género, com cada jogo principal a apresentar um novo elenco e cenário, mantendo ao mesmo tempo o mesmo estilo melancólico.
+
+Entre os títulos principais estão Memories Off (1999, PlayStation), Memories Off 2nd (2001, PlayStation), Memories Off: Sorekara (2004, PS2), Memories Off #5 Togireta Film (2005, PS2), Memories Off 6: T-wave (2008, Xbox 360), Memories Off: Yubikiri no Kioku (2010, Xbox 360), e Memories Off -Innocent Fille- (2018, PS4 / PS Vita / PC).</CustomColDescription>
+
+<CustomColDescription lang="de">Memories Off ist eine Romance-Visual-Novel-Reihe, die sich auf emotionale Beziehungen, Alltagsdrama und verzweigte Charakterrouten konzentriert und dabei Schulalltag, Verlust und gefühlvolle Themen miteinander verbindet. Sie wurde zu einer der bekannteren Reihen ihres Genres, wobei jedes Hauptspiel neue Figuren und ein neues Umfeld einführt und dennoch denselben melancholischen Stil beibehält.
+
+Zu den wichtigsten Titeln zählen Memories Off (1999, PlayStation), Memories Off 2nd (2001, PlayStation), Memories Off: Sorekara (2004, PS2), Memories Off #5 Togireta Film (2005, PS2), Memories Off 6: T-wave (2008, Xbox 360), Memories Off: Yubikiri no Kioku (2010, Xbox 360) und Memories Off -Innocent Fille- (2018, PS4 / PS Vita / PC).</CustomColDescription>
+
+<CustomColDescription lang="ru">Memories Off - это серия романтических visual novel, сосредоточенная на эмоциональных отношениях, повседневной драме и разветвлённых маршрутах персонажей, с тоном, сочетающим школьные истории, утрату и сентиментальные темы. Она стала одной из наиболее известных серий своего жанра, и каждая основная игра представляет новый состав героев и новое место действия, сохраняя при этом тот же меланхоличный стиль.
+
+К ключевым играм относятся Memories Off (1999, PlayStation), Memories Off 2nd (2001, PlayStation), Memories Off: Sorekara (2004, PS2), Memories Off #5 Togireta Film (2005, PS2), Memories Off 6: T-wave (2008, Xbox 360), Memories Off: Yubikiri no Kioku (2010, Xbox 360), и Memories Off -Innocent Fille- (2018, PS4 / PS Vita / PC).</CustomColDescription>
+
+<CustomColDescription lang="pl">Memories Off to seria romantycznych visual novel skupiona na emocjonalnych relacjach, codziennym dramacie i rozgałęzionych ścieżkach postaci, z tonem łączącym szkolne historie, stratę i sentymentalne motywy. Stała się jedną z bardziej znanych serii w swoim gatunku, a każda główna odsłona wprowadza nową obsadę i nowe otoczenie, zachowując jednocześnie ten sam melancholijny styl.
+
+Do kluczowych tytułów należą Memories Off (1999, PlayStation), Memories Off 2nd (2001, PlayStation), Memories Off: Sorekara (2004, PS2), Memories Off #5 Togireta Film (2005, PS2), Memories Off 6: T-wave (2008, Xbox 360), Memories Off: Yubikiri no Kioku (2010, Xbox 360), oraz Memories Off -Innocent Fille- (2018, PS4 / PS Vita / PC).</CustomColDescription>
+
+<CustomColDescription lang="ja">Memories Offは、感情的な人間関係、日常のドラマ、分岐するキャラクタールートを軸にした恋愛ビジュアルノベルシリーズで、学園もの、喪失感、そして感傷的なテーマをあわせ持つ作風が特徴です。ジャンルを代表する知名度の高いシリーズのひとつとなり、各メイン作品ごとに新しい登場人物と舞台を用意しながら、同じメランコリックな雰囲気を保っています。
+
+主な作品には、Memories Off (1999, PlayStation)、Memories Off 2nd (2001, PlayStation)、Memories Off: Sorekara (2004, PS2)、Memories Off #5 Togireta Film (2005, PS2)、Memories Off 6: T-wave (2008, Xbox 360)、Memories Off: Yubikiri no Kioku (2010, Xbox 360)、そしてMemories Off -Innocent Fille- (2018, PS4 / PS Vita / PC) があります。</CustomColDescription>
+
+</variables>
+</theme>

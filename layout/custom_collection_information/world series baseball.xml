@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>World Series Baseball</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>World Series Baseball is a SEGA baseball series built around Major League-style presentation, season play and console sports simulation. It began with World Series Baseball (1994, Mega Drive), followed by World Series Baseball '95 (1995, Mega Drive) and World Series Baseball '96 (1996, Saturn).
+
+The series continued with World Series Baseball II (1996, Saturn), World Series Baseball 98 (1997, Saturn) and later Xbox entries such as World Series Baseball (2002, Xbox) and World Series Baseball 2K3 (2003, Xbox, PS2). Its identity stayed close to licensed-style baseball, full teams, statistics and broadcast-inspired play.</CustomColDescription>
+
+<CustomColDescription lang="fr">World Series Baseball est une série de baseball de SEGA construite autour d'une présentation de style Major League, du jeu en saison et de la simulation sportive sur console. Elle débute avec World Series Baseball (1994, Mega Drive), suivi de World Series Baseball '95 (1995, Mega Drive) et World Series Baseball '96 (1996, Saturn).
+
+La série continue avec World Series Baseball II (1996, Saturn), World Series Baseball 98 (1997, Saturn) puis des épisodes Xbox comme World Series Baseball (2002, Xbox) et World Series Baseball 2K3 (2003, Xbox, PS2). Son identité reste proche du baseball sous licence, avec équipes complètes, statistiques et présentation inspirée de la télévision.</CustomColDescription>
+
+<CustomColDescription lang="es">World Series Baseball es una serie de béisbol de SEGA construida alrededor de una presentación de estilo Major League, juego de temporada y simulación deportiva en consola. Comenzó con World Series Baseball (1994, Mega Drive), seguido de World Series Baseball '95 (1995, Mega Drive) y World Series Baseball '96 (1996, Saturn).
+
+La serie continuó con World Series Baseball II (1996, Saturn), World Series Baseball 98 (1997, Saturn) y más tarde entregas para Xbox como World Series Baseball (2002, Xbox) y World Series Baseball 2K3 (2003, Xbox, PS2). Su identidad se mantuvo cercana al béisbol con estilo licenciado, equipos completos, estadísticas y presentación inspirada en la televisión.</CustomColDescription>
+
+<CustomColDescription lang="it">World Series Baseball è una serie di baseball di SEGA costruita su presentazione in stile Major League, gioco stagionale e simulazione sportiva su console. Inizia con World Series Baseball (1994, Mega Drive), seguito da World Series Baseball '95 (1995, Mega Drive) e World Series Baseball '96 (1996, Saturn).
+
+La serie continua con World Series Baseball II (1996, Saturn), World Series Baseball 98 (1997, Saturn) e più tardi episodi Xbox come World Series Baseball (2002, Xbox) e World Series Baseball 2K3 (2003, Xbox, PS2). La sua identità resta vicina al baseball in stile licenziato, con squadre complete, statistiche e presentazione ispirata alle trasmissioni televisive.</CustomColDescription>
+
+<CustomColDescription lang="pt">World Series Baseball é uma série de baseball da SEGA construída em torno de apresentação ao estilo Major League, jogo de época e simulação desportiva em consola. Começou com World Series Baseball (1994, Mega Drive), seguido por World Series Baseball '95 (1995, Mega Drive) e World Series Baseball '96 (1996, Saturn).
+
+A série continuou com World Series Baseball II (1996, Saturn), World Series Baseball 98 (1997, Saturn) e depois entradas Xbox como World Series Baseball (2002, Xbox) e World Series Baseball 2K3 (2003, Xbox, PS2). A sua identidade manteve-se próxima do baseball em estilo licenciado, com equipas completas, estatísticas e apresentação inspirada em transmissões televisivas.</CustomColDescription>
+
+<CustomColDescription lang="de">World Series Baseball ist eine Baseballserie von SEGA, aufgebaut auf Major-League-artiger Präsentation, Saisonspiel und Konsolen-Sportsimulation. Sie begann mit World Series Baseball (1994, Mega Drive), gefolgt von World Series Baseball '95 (1995, Mega Drive) und World Series Baseball '96 (1996, Saturn).
+
+Die Serie wurde mit World Series Baseball II (1996, Saturn), World Series Baseball 98 (1997, Saturn) und späteren Xbox-Einträgen wie World Series Baseball (2002, Xbox) und World Series Baseball 2K3 (2003, Xbox, PS2) fortgesetzt. Ihre Identität blieb nah an lizenziert wirkendem Baseball, vollständigen Teams, Statistiken und übertragungsinspirierter Präsentation.</CustomColDescription>
+
+<CustomColDescription lang="ru">World Series Baseball - это бейсбольная серия SEGA, построенная вокруг презентации в стиле Major League, сезонной игры и консольной спортивной simulation. Она началась с World Series Baseball (1994, Mega Drive), за которой последовали World Series Baseball '95 (1995, Mega Drive) и World Series Baseball '96 (1996, Saturn).
+
+Серия продолжилась World Series Baseball II (1996, Saturn), World Series Baseball 98 (1997, Saturn) и более поздними выпусками для Xbox, такими как World Series Baseball (2002, Xbox) и World Series Baseball 2K3 (2003, Xbox, PS2). Ее идентичность оставалась близкой к licensed-style baseball, полным командам, статистике и presentation, вдохновленной телетрансляциями.</CustomColDescription>
+
+<CustomColDescription lang="pl">World Series Baseball to seria baseballowa od SEGA, zbudowana wokół prezentacji w stylu Major League, gry sezonowej i konsolowej symulacji sportowej. Rozpoczęła się od World Series Baseball (1994, Mega Drive), po którym ukazały się World Series Baseball '95 (1995, Mega Drive) i World Series Baseball '96 (1996, Saturn).
+
+Seria była kontynuowana przez World Series Baseball II (1996, Saturn), World Series Baseball 98 (1997, Saturn) oraz późniejsze odsłony Xbox, takie jak World Series Baseball (2002, Xbox) i World Series Baseball 2K3 (2003, Xbox, PS2). Jej tożsamość pozostała bliska licensed-style baseball, pełnym drużynom, statystykom i prezentacji inspirowanej transmisjami.</CustomColDescription>
+
+<CustomColDescription lang="ja">World Series Baseballは、SEGAによる野球シリーズで、Major League風の演出、シーズンプレイ、コンソール向けスポーツsimulationを軸にしている。World Series Baseball (1994, Mega Drive)から始まり、World Series Baseball '95 (1995, Mega Drive)、World Series Baseball '96 (1996, Saturn)へ続いた。
+
+シリーズはWorld Series Baseball II (1996, Saturn)、World Series Baseball 98 (1997, Saturn)、さらにWorld Series Baseball (2002, Xbox)やWorld Series Baseball 2K3 (2003, Xbox, PS2)などのXbox作品へ続いた。その個性は、licensed-style baseball、フルチーム、統計、テレビ中継風のプレイに近いものだった。</CustomColDescription>
+
+</variables>
+</theme>

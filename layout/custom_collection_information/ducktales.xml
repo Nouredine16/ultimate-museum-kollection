@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>DuckTales</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>The Walt Disney Company</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>DuckTales is a Disney platform name built around Scrooge McDuck, cane-pogo movement, treasure hunting, and globe-trotting stages. It is mainly known for DuckTales (1989) on NES and later GB, DuckTales 2 (1993) on NES and GB, and DuckTales: Remastered (2013) on PS3, Wii U, Windows, and Xbox 360, later also on iOS and Android.
+
+The name stays especially tied to Capcom’s 8-bit Disney work, with the original game remaining the key reference point and Remastered reworking it with updated visuals, expanded content, and voice work from the animated series.</CustomColDescription>
+
+<CustomColDescription lang="pl">DuckTales to nazwa Disney platform oparta na Sknerusie McKwaczu, ruchu cane-pogo, poszukiwaniu skarbów i etapach rozgrywających się w różnych częściach świata. Najbardziej znana jest z DuckTales (1989) na NES i później GB, DuckTales 2 (1993) na NES i GB oraz DuckTales: Remastered (2013) na PS3, Wii U, Windows i Xbox 360, a później także na iOS i Androidzie.
+
+Nazwa pozostaje szczególnie związana z 8-bitową twórczością Disneya od Capcomu, gdzie oryginalna gra nadal pozostaje głównym punktem odniesienia, a Remastered odświeżyło ją dzięki nowej oprawie, rozszerzonej zawartości i dubbingowi z serialu animowanego.</CustomColDescription>
+
+<CustomColDescription lang="ru">DuckTales - это название Disney platform, построенное вокруг Скруджа МакДака, cane-pogo-передвижения, охоты за сокровищами и этапов в разных уголках мира. Оно прежде всего известно по DuckTales (1989) на NES и позже GB, DuckTales 2 (1993) на NES и GB, а также DuckTales: Remastered (2013) на PS3, Wii U, Windows и Xbox 360, позже также на iOS и Android.
+
+Это имя особенно тесно связано с 8-битными Disney-работами Capcom, где оригинальная игра остаётся главным ориентиром, а Remastered переработала её с обновлённой графикой, расширенным содержанием и озвучкой из анимационного сериала.</CustomColDescription>
+
+<CustomColDescription lang="es">DuckTales es un nombre de Disney platform construido alrededor de Scrooge McDuck, el movimiento con bastón tipo pogo, la búsqueda de tesoros y fases ambientadas por todo el mundo. Es conocido sobre todo por DuckTales (1989) en NES y más tarde GB, DuckTales 2 (1993) en NES y GB, y DuckTales: Remastered (2013) en PS3, Wii U, Windows y Xbox 360, más tarde también en iOS y Android.
+
+El nombre sigue especialmente ligado al trabajo de Disney en 8 bits de Capcom, con el juego original como principal punto de referencia y Remastered rehaciéndolo con visuales renovados, contenido ampliado y voces procedentes de la serie animada.</CustomColDescription>
+
+<CustomColDescription lang="de">DuckTales ist ein Disney-Platform-Name, der auf Scrooge McDuck, Cane-Pogo-Bewegung, Schatzsuche und globetrottenden Levels aufbaut. Bekannt ist er vor allem durch DuckTales (1989) für NES und später GB, DuckTales 2 (1993) für NES und GB sowie DuckTales: Remastered (2013) für PS3, Wii U, Windows und Xbox 360, später auch für iOS und Android.
+
+Der Name bleibt besonders eng mit Capcoms 8-Bit-Disney-Arbeiten verbunden, wobei das Originalspiel der wichtigste Bezugspunkt bleibt und Remastered es mit neuer Grafik, erweitertem Inhalt und Sprechern aus der Zeichentrickserie neu auflegte.</CustomColDescription>
+
+<CustomColDescription lang="fr">DuckTales est un nom de Disney platform fondé sur Balthazar Picsou, le mouvement au pogo avec la canne, la chasse au trésor et des niveaux menant aux quatre coins du monde. Il est surtout connu pour DuckTales (1989) sur NES puis GB, DuckTales 2 (1993) sur NES et GB, et DuckTales: Remastered (2013) sur PS3, Wii U, Windows et Xbox 360, puis aussi sur iOS et Android.
+
+Le nom reste particulièrement lié au travail 8 bits de Capcom pour Disney, le jeu original demeurant la référence principale, tandis que Remastered l’a retravaillé avec des visuels modernisés, du contenu étendu et des voix issues de la série animée.</CustomColDescription>
+
+<CustomColDescription lang="it">DuckTales è un nome Disney platform costruito attorno a Scrooge McDuck, al movimento cane-pogo, alla caccia al tesoro e a livelli ambientati in giro per il mondo. È conosciuto soprattutto per DuckTales (1989) su NES e poi GB, DuckTales 2 (1993) su NES e GB, e DuckTales: Remastered (2013) su PS3, Wii U, Windows e Xbox 360, poi anche su iOS e Android.
+
+Il nome resta particolarmente legato al lavoro Disney a 8 bit di Capcom, con il gioco originale che rimane il riferimento principale e Remastered che lo ha rielaborato con grafica aggiornata, contenuti ampliati e doppiaggio tratto dalla serie animata.</CustomColDescription>
+
+<CustomColDescription lang="pt">DuckTales é um nome de Disney platform construído em torno de Scrooge McDuck, movimento cane-pogo, caça ao tesouro e fases espalhadas pelo mundo. É principalmente conhecido por DuckTales (1989) na NES e mais tarde GB, DuckTales 2 (1993) na NES e GB, e DuckTales: Remastered (2013) na PS3, Wii U, Windows e Xbox 360, mais tarde também em iOS e Android.
+
+O nome mantém-se especialmente ligado ao trabalho Disney em 8 bits da Capcom, com o jogo original a continuar como principal referência e Remastered a refazê-lo com visuais atualizados, conteúdo expandido e vozes da série animada.</CustomColDescription>
+
+<CustomColDescription lang="nl">DuckTales is een Disney platform-naam die draait om Scrooge McDuck, cane-pogo-beweging, schattenjacht en levels die over de hele wereld zijn verspreid. De naam is vooral bekend van DuckTales (1989) op NES en later GB, DuckTales 2 (1993) op NES en GB, en DuckTales: Remastered (2013) op PS3, Wii U, Windows en Xbox 360, later ook op iOS en Android.
+
+De naam blijft vooral verbonden met Capcoms 8-bit Disney-werk, waarbij de originele game het belangrijkste referentiepunt blijft en Remastered die herwerkte met vernieuwde beelden, uitgebreide content en stemwerk uit de animatieserie.</CustomColDescription>
+
+<CustomColDescription lang="ja">DuckTalesは、Scrooge McDuck、杖を使ったcane-pogo移動、財宝探し、そして世界を巡るステージ構成を軸にしたDisney platform名義です。代表作はNESと後のGBのDuckTales (1989)、NESとGBのDuckTales 2 (1993)、そしてPS3、Wii U、Windows、Xbox 360、さらに後にiOSとAndroidでも展開されたDuckTales: Remastered (2013)です.
+
+この名前は特にCapcomによる8ビット時代のDisney作品と強く結びついており、初代作品が今でも中心的な存在で、Remasteredではビジュアル刷新、追加要素、アニメ版キャストの音声によって再構成されました.</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Silent Service</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>MicroProse</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Silent Service is a World War II submarine simulation line created at MicroProse, built around patrol planning, periscope attacks, and a measured naval sim style. It began with Silent Service (1985, Apple II, Commodore 64, Atari 8-bit, DOS), then expanded to Amiga, Atari ST, NES, ZX Spectrum, Amstrad CPC, and other computer formats.
+
+The series is mainly defined by Silent Service and Silent Service II (1990, DOS, Amiga, Atari ST), which kept the Pacific theatre setting while pushing the formula further on 16-bit computers. Rather than a long franchise, it is best remembered as one of MicroProse’s early military sim properties, closely associated with Sid Meier and submarine command during World War II.</CustomColDescription>
+
+<CustomColDescription lang="fr">Silent Service est une gamme de simulations de sous-marins sur la Seconde Guerre mondiale créée chez MicroProse, construite autour de la planification des patrouilles, des attaques au périscope et d’un style de simulation navale mesuré. Elle débute avec Silent Service (1985, Apple II, Commodore 64, Atari 8-bit, DOS), puis arrive sur Amiga, Atari ST, NES, ZX Spectrum, Amstrad CPC et d’autres formats micro.
+
+La série est surtout définie par Silent Service et Silent Service II (1990, DOS, Amiga, Atari ST), qui conservent le théâtre du Pacifique tout en faisant évoluer la formule sur les micro-ordinateurs 16-bit. Plutôt qu’une longue franchise, elle reste surtout connue comme l’une des premières licences de simulation militaire de MicroProse, étroitement liée à Sid Meier et au commandement sous-marin durant la Seconde Guerre mondiale.</CustomColDescription>
+
+<CustomColDescription lang="es">Silent Service es una línea de simulación de submarinos ambientada en la Segunda Guerra Mundial creada en MicroProse, construida en torno a la planificación de patrullas, los ataques con periscopio y un estilo de simulación naval más pausado. Comenzó con Silent Service (1985, Apple II, Commodore 64, Atari 8-bit, DOS), y después se expandió a Amiga, Atari ST, NES, ZX Spectrum, Amstrad CPC y otros formatos de ordenador.
+
+La serie está definida sobre todo por Silent Service y Silent Service II (1990, DOS, Amiga, Atari ST), que mantuvieron el escenario del Pacífico mientras desarrollaban más la fórmula en ordenadores de 16-bit. Más que una franquicia larga, se recuerda como una de las primeras propiedades de simulación militar de MicroProse, estrechamente asociada con Sid Meier y el mando de submarinos durante la Segunda Guerra Mundial.</CustomColDescription>
+
+<CustomColDescription lang="it">Silent Service è una linea di simulazione di sottomarini ambientata nella Seconda Guerra mondiale creata in MicroProse, costruita attorno alla pianificazione delle pattuglie, agli attacchi al periscopio e a uno stile di simulazione navale misurato. Iniziò con Silent Service (1985, Apple II, Commodore 64, Atari 8-bit, DOS), poi si espanse su Amiga, Atari ST, NES, ZX Spectrum, Amstrad CPC e altri formati computer.
+
+La serie è definita soprattutto da Silent Service e Silent Service II (1990, DOS, Amiga, Atari ST), che mantennero l’ambientazione del teatro del Pacifico sviluppando ulteriormente la formula sui computer a 16-bit. Più che una lunga franchise, è ricordata come una delle prime proprietà di simulazione militare di MicroProse, strettamente associata a Sid Meier e al comando sottomarino durante la Seconda Guerra mondiale.</CustomColDescription>
+
+<CustomColDescription lang="pt">Silent Service é uma linha de simulação de submarinos da Segunda Guerra Mundial criada na MicroProse, construída em torno do planeamento de patrulhas, dos ataques com periscópio e de um estilo de simulação naval mais contido. Começou com Silent Service (1985, Apple II, Commodore 64, Atari 8-bit, DOS), depois expandido para Amiga, Atari ST, NES, ZX Spectrum, Amstrad CPC e outros formatos de computador.
+
+A série é definida sobretudo por Silent Service e Silent Service II (1990, DOS, Amiga, Atari ST), que mantiveram o cenário do teatro do Pacífico enquanto aprofundavam a fórmula nos computadores de 16-bit. Mais do que uma longa franquia, é lembrada como uma das primeiras propriedades de simulação militar da MicroProse, estreitamente associada a Sid Meier e ao comando de submarinos durante a Segunda Guerra Mundial.</CustomColDescription>
+
+<CustomColDescription lang="de">Silent Service ist eine U-Boot-Simulationsreihe zum Zweiten Weltkrieg von MicroProse, aufgebaut um Patrouillenplanung, Periskopangriffe und einen ruhigeren Marine-Sim-Stil. Sie begann mit Silent Service (1985, Apple II, Commodore 64, Atari 8-bit, DOS) und wurde später auf Amiga, Atari ST, NES, ZX Spectrum, Amstrad CPC und weitere Computerformate erweitert.
+
+Die Reihe wird vor allem durch Silent Service und Silent Service II (1990, DOS, Amiga, Atari ST) geprägt, die das Pazifik-Kriegsschauplatz-Setting beibehielten und die Formel auf 16-Bit-Computern weiter ausbauten. Statt einer langen Franchise ist sie vor allem als eine von MicroProses frühen Militärsimulationsreihen in Erinnerung geblieben, eng verbunden mit Sid Meier und dem U-Boot-Kommando im Zweiten Weltkrieg.</CustomColDescription>
+
+<CustomColDescription lang="ru">Silent Service - это линейка симуляторов подводных лодок времён Второй мировой войны, созданная в MicroProse и построенная вокруг планирования патрулей, атак через перископ и более размеренного морского симулятора. Она началась с Silent Service (1985, Apple II, Commodore 64, Atari 8-bit, DOS), а затем вышла на Amiga, Atari ST, NES, ZX Spectrum, Amstrad CPC и другие компьютерные платформы.
+
+Серия в основном определяется играми Silent Service и Silent Service II (1990, DOS, Amiga, Atari ST), которые сохранили тихоокеанский театр боевых действий, одновременно развивая формулу на 16-bit компьютерах. Это не столько длинная франшиза, сколько одна из ранних военных симуляторных серий MicroProse, тесно связанная с Sid Meier и командованием подводной лодкой во время Второй мировой войны.</CustomColDescription>
+
+<CustomColDescription lang="pl">Silent Service to linia symulatorów okrętów podwodnych osadzona w realiach II wojny światowej, stworzona w MicroProse i oparta na planowaniu patroli, atakach przez peryskop oraz bardziej wyważonym stylu symulacji morskiej. Zaczęła się od Silent Service (1985, Apple II, Commodore 64, Atari 8-bit, DOS), a następnie trafiła na Amigę, Atari ST, NES, ZX Spectrum, Amstrad CPC i inne formaty komputerowe.
+
+Serię definiują przede wszystkim Silent Service i Silent Service II (1990, DOS, Amiga, Atari ST), które zachowały realia teatru działań na Pacyfiku, jednocześnie rozwijając formułę na komputerach 16-bit. Zamiast długiej franczyzy, jest ona pamiętana jako jedna z wczesnych militarnych marek symulacyjnych MicroProse, silnie kojarzona z Sidem Meierem i dowodzeniem okrętem podwodnym podczas II wojny światowej.</CustomColDescription>
+
+<CustomColDescription lang="ja">Silent Serviceは、MicroProseで生まれた第二次世界大戦の潜水艦シミュレーション作品群で、哨戒計画、潜望鏡による攻撃、そして落ち着いた海戦シミュレーション性を軸としている。始まりはSilent Service (1985, Apple II, Commodore 64, Atari 8-bit, DOS)で、その後Amiga、Atari ST、NES、ZX Spectrum、Amstrad CPCなど各種コンピュータへ展開された。
+
+このシリーズを主に形作るのはSilent ServiceとSilent Service II (1990, DOS, Amiga, Atari ST)で、太平洋戦線を維持しながら16-bitコンピュータ上でその方式をさらに発展させた。長期シリーズというより、MicroProse初期の軍事シミュレーション作品のひとつとして記憶されており、Sid Meierと第二次世界大戦の潜水艦指揮のイメージと強く結びついている。</CustomColDescription>
+
+</variables>
+</theme>

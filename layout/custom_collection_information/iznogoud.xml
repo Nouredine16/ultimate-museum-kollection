@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Iznogoud</CustomColName>
+
+<CustomColReleaseDate>1962</CustomColReleaseDate>
+
+<CustomColManufacturer>Dargaud</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Iznogoud adapts the French comic antihero through side-scrolling action, obstacle-heavy platforming, and slapstick oriental fantasy across Amstrad CPC, Atari ST, Commodore 64, DOS, and other European home computers. The main title is Iznogoud (1987) by Infogrames, built around the grand vizier's schemes to become caliph instead of the caliph.
+
+Comic-book presentation, Baghdad-inspired settings, and a distinctly Franco-European late-1980s computer style define the line more than a large multi-game franchise. The 1987 game is the core entry.</CustomColDescription>
+
+<CustomColDescription lang="fr">Iznogoud adapte l'anti-héros de bande dessinée français à travers une action à défilement horizontal, une plateforme chargée en obstacles, et une fantasy orientale en mode slapstick sur Amstrad CPC, Atari ST, Commodore 64, DOS, et d'autres micro-ordinateurs européens. Le titre principal est Iznogoud (1987) par Infogrames, construit autour des plans du grand vizir pour devenir calife à la place du calife.
+
+Une présentation de bande dessinée, des décors inspirés de Bagdad, et un style informatique franco-européen très marqué de la fin des années 1980 définissent la ligne plus qu'une grande franchise à nombreux épisodes. Le jeu de 1987 en reste l'entrée centrale.</CustomColDescription>
+
+<CustomColDescription lang="es">Iznogoud adapta al antihéroe del cómic francés mediante acción de desplazamiento lateral, plataformas cargadas de obstáculos y fantasía oriental en clave slapstick en Amstrad CPC, Atari ST, Commodore 64, DOS y otros ordenadores domésticos europeos. El título principal es Iznogoud (1987) de Infogrames, construido alrededor de los planes del gran visir para convertirse en califa en lugar del califa.
+
+La presentación de cómic, los escenarios inspirados en Bagdad y un estilo informático franco-europeo muy marcado de finales de los años 1980 definen la línea más que una gran franquicia de muchos juegos. El juego de 1987 sigue siendo la entrada central.</CustomColDescription>
+
+<CustomColDescription lang="it">Iznogoud adatta l'antieroe del fumetto francese attraverso azione a scorrimento laterale, platform ricco di ostacoli e fantasy orientale in chiave slapstick su Amstrad CPC, Atari ST, Commodore 64, DOS e altri home computer europei. Il titolo principale è Iznogoud (1987) di Infogrames, costruito attorno ai piani del gran visir per diventare califfo al posto del califfo.
+
+Presentazione da fumetto, ambientazioni ispirate a Baghdad e uno stile informatico franco-europeo molto marcato della fine degli anni 1980 definiscono la linea più di una grande franchise con molti episodi. Il gioco del 1987 resta l'entrata centrale.</CustomColDescription>
+
+<CustomColDescription lang="pt">Iznogoud adapta o anti-herói dos quadrinhos franceses por meio de ação de rolagem lateral, plataforma cheia de obstáculos e fantasia oriental em tom slapstick no Amstrad CPC, Atari ST, Commodore 64, DOS e outros computadores domésticos europeus. O título principal é Iznogoud (1987), da Infogrames, construído em torno dos planos do grão-vizir para se tornar califa no lugar do califa.
+
+Apresentação de quadrinhos, cenários inspirados em Bagdá e um estilo franco-europeu muito marcado de computadores do fim dos anos 1980 definem a linha mais do que uma grande franquia com muitos jogos. O jogo de 1987 continua sendo a entrada central.</CustomColDescription>
+
+<CustomColDescription lang="de">Iznogoud adaptiert den französischen Comic-Antihelden als Side-Scrolling-Action, hindernislastiges Plattformspiel und slapstickhafte orientalische Fantasy auf Amstrad CPC, Atari ST, Commodore 64, DOS und anderen europäischen Heimcomputern. Der Haupttitel ist Iznogoud (1987) von Infogrames, aufgebaut um die Pläne des Großwesirs, anstelle des Kalifen selbst Kalif zu werden.
+
+Comic-Präsentation, von Bagdad inspirierte Schauplätze und ein deutlich franco-europäischer Computerstil der späten 1980er prägen die Reihe stärker als eine große langlebige Franchise. Das Spiel von 1987 bleibt der zentrale Eintrag.</CustomColDescription>
+
+<CustomColDescription lang="ru">Iznogoud переносит французского антигероя комиксов в формат сайд-скроллингового экшена, платформера с множеством препятствий и восточной slapstick-фэнтези на Amstrad CPC, Atari ST, Commodore 64, DOS и других европейских домашних компьютерах. Главная игра - Iznogoud (1987) от Infogrames, построенная вокруг планов великого визиря стать халифом вместо самого халифа.
+
+Комиксная подача, декорации с вдохновением от Багдада и ярко выраженный франко-европейский компьютерный стиль конца 1980-х определяют эту линию сильнее, чем образ большой многосерийной франшизы. Игра 1987 года остается центральным выпуском.</CustomColDescription>
+
+<CustomColDescription lang="pl">Iznogoud przenosi francuskiego antybohatera komiksowego do formy side-scrollowanej akcji, platformówki pełnej przeszkód i orientalnej fantasy w stylu slapstick na Amstrad CPC, Atari ST, Commodore 64, DOS i innych europejskich komputerach domowych. Głównym tytułem jest Iznogoud (1987) od Infogrames, zbudowany wokół planów wielkiego wezyra, by zostać kalifem zamiast kalifa.
+
+Komiksowa oprawa, scenerie inspirowane Bagdadem i wyraźnie franko-europejski styl komputerowy końca lat 1980 definiują tę linię bardziej niż duża wieloczęściowa franczyza. Gra z 1987 roku pozostaje centralną odsłoną.</CustomColDescription>
+
+<CustomColDescription lang="ja">Iznogoud は、フランスの Comic Antihero をもとに、Side-Scrolling Action、Obstacle-Heavy Platforming、そして Slapstick な Oriental Fantasy として Amstrad CPC、Atari ST、Commodore 64、DOS、その他の European Home Computer で展開している。中心となる作品は Infogrames の Iznogoud (1987) で、Caliph に代わって自ら Caliph になろうとする Grand Vizier の策略を軸にしている。
+
+Comic-Book Presentation、Baghdad 風の Setting、そして 1980年代後半らしい Franco-European Computer Style が、このラインを大きな Multi-Game Franchise 以上に特徴づけている。中核となるのは 1987 年の作品である。</CustomColDescription>
+
+</variables>
+</theme>

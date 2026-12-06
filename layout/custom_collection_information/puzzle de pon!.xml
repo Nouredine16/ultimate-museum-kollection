@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Puzzle de Pon!</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Visco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Puzzle de Pon is SNK’s small Neo-Geo puzzle line, developed by Visco under licence from Taito and built around bubble-shooting mechanics, fixed target shapes and quick arcade play. Launched in 1995, it stood out by reworking the Puzzle Bobble formula so that the goal was not simply to clear the screen, but to free the central shape trapped inside the bubbles.
+
+Across the collection, the key entries are Puzzle de Pon! (1995, Arcade - Neo-Geo) and Puzzle de Pon! R! (1997, Arcade - Neo-Geo). The first game remains the defining title, while the series is especially remembered as a close but distinctive cousin to Puzzle Bobble rather than as a large standalone franchise.</CustomColDescription>
+
+<CustomColDescription lang="fr">Puzzle de Pon est la petite gamme de puzzle Neo-Geo liée à SNK, développée par Visco sous licence de Taito et construite autour de mécaniques de tir de bulles, de formes-cibles fixes et d’un rythme arcade rapide. Lancée en 1995, elle s’est distinguée en retravaillant la formule de Puzzle Bobble, l’objectif n’étant plus simplement de vider l’écran, mais de libérer la forme centrale emprisonnée dans les bulles.
+
+À l’échelle de la collection, les épisodes clés sont Puzzle de Pon! (1995, Arcade - Neo-Geo) et Puzzle de Pon! R! (1997, Arcade - Neo-Geo). Le premier jeu reste le titre de référence, tandis que la série est surtout retenue comme une proche cousine de Puzzle Bobble, avec une identité propre, plutôt que comme une grande franchise indépendante.</CustomColDescription>
+
+<CustomColDescription lang="es">Puzzle de Pon es la pequeña línea de puzles Neo-Geo vinculada a SNK, desarrollada por Visco bajo licencia de Taito y construida en torno a mecánicas de disparo de burbujas, formas objetivo fijas y un rápido ritmo arcade. Lanzada en 1995, destacó por rehacer la fórmula de Puzzle Bobble de modo que el objetivo no fuera simplemente limpiar la pantalla, sino liberar la figura central atrapada dentro de las burbujas.
+
+Dentro de la colección, las entregas clave son Puzzle de Pon! (1995, Arcade - Neo-Geo) y Puzzle de Pon! R! (1997, Arcade - Neo-Geo). El primer juego sigue siendo el título definitorio, mientras que la serie es recordada sobre todo como una pariente cercana pero distintiva de Puzzle Bobble, más que como una gran franquicia independiente.</CustomColDescription>
+
+<CustomColDescription lang="it">Puzzle de Pon è la piccola linea puzzle Neo-Geo legata a SNK, sviluppata da Visco su licenza di Taito e costruita attorno a meccaniche di tiro con bolle, forme-obiettivo fisse e ritmo arcade veloce. Lanciata nel 1995, si distinse per aver rielaborato la formula di Puzzle Bobble in modo che l’obiettivo non fosse semplicemente ripulire lo schermo, ma liberare la forma centrale intrappolata nelle bolle.
+
+All’interno della collection, i titoli chiave sono Puzzle de Pon! (1995, Arcade - Neo-Geo) e Puzzle de Pon! R! (1997, Arcade - Neo-Geo). Il primo gioco resta il titolo di riferimento, mentre la serie è ricordata soprattutto come una cugina stretta ma distinta di Puzzle Bobble più che come una grande franchise autonoma.</CustomColDescription>
+
+<CustomColDescription lang="pt">Puzzle de Pon é a pequena linha de puzzles Neo-Geo ligada à SNK, desenvolvida pela Visco sob licença da Taito e construída em torno de mecânicas de disparo de bolhas, formas-alvo fixas e um ritmo arcade rápido. Lançada em 1995, destacou-se por reformular a fórmula de Puzzle Bobble de modo que o objetivo não fosse apenas limpar o ecrã, mas libertar a forma central presa dentro das bolhas.
+
+Dentro da coleção, os títulos-chave são Puzzle de Pon! (1995, Arcade - Neo-Geo) e Puzzle de Pon! R! (1997, Arcade - Neo-Geo). O primeiro jogo continua a ser o título definidor, enquanto a série é especialmente lembrada como uma prima próxima mas distinta de Puzzle Bobble, mais do que como uma grande franquia autónoma.</CustomColDescription>
+
+<CustomColDescription lang="de">Puzzle de Pon ist die kleine Neo-Geo-Puzzle-Reihe mit SNK-Bezug, die von Visco unter Lizenz von Taito entwickelt wurde und auf Bubble-Shooting-Mechaniken, feste Zielformen und schnelles Arcade-Spiel setzt. Seit ihrem Start 1995 fiel sie dadurch auf, dass sie die Formel von Puzzle Bobble so abwandelte, dass das Ziel nicht einfach nur das Leeren des Bildschirms war, sondern das Befreien der in den Blasen eingeschlossenen Zentralform.
+
+Innerhalb der Sammlung sind Puzzle de Pon! (1995, Arcade - Neo-Geo) und Puzzle de Pon! R! (1997, Arcade - Neo-Geo) die zentralen Titel. Das erste Spiel bleibt der prägende Teil, während die Reihe vor allem als naher, aber eigenständiger Verwandter von Puzzle Bobble in Erinnerung geblieben ist und nicht als große eigenständige Franchise.</CustomColDescription>
+
+<CustomColDescription lang="ru">Puzzle de Pon - это небольшая puzzle-линейка для Neo-Geo, связанная со SNK, разработанная Visco по лицензии Taito и построенная вокруг механики стрельбы пузырями, фиксированных целевых форм и быстрого аркадного ритма. Запущенная в 1995 году, она выделялась тем, что переработала формулу Puzzle Bobble: целью было не просто очистить экран, а освободить центральную фигуру, заключённую в пузырях.
+
+В рамках коллекции ключевыми играми являются Puzzle de Pon! (1995, Arcade - Neo-Geo) и Puzzle de Pon! R! (1997, Arcade - Neo-Geo). Первая игра остаётся определяющей, а сама серия особенно запомнилась как близкий, но самостоятельный родственник Puzzle Bobble, а не как крупная самостоятельная франшиза.</CustomColDescription>
+
+<CustomColDescription lang="pl">Puzzle de Pon to niewielka linia puzzle na Neo-Geo powiązana z SNK, opracowana przez Visco na licencji Taito i zbudowana wokół mechaniki strzelania bańkami, stałych kształtów celu i szybkiego rytmu arcade. Uruchomiona w 1995 roku, wyróżniała się tym, że przerabiała formułę Puzzle Bobble tak, by celem nie było po prostu wyczyszczenie planszy, lecz uwolnienie centralnego kształtu uwięzionego w bańkach.
+
+W obrębie tej kolekcji kluczowe odsłony to Puzzle de Pon! (1995, Arcade - Neo-Geo) oraz Puzzle de Pon! R! (1997, Arcade - Neo-Geo). Pierwsza gra pozostaje częścią definiującą serię, a całość jest szczególnie pamiętana jako bliska, ale wyraźnie odrębna kuzynka Puzzle Bobble, a nie jako duża samodzielna franczyza.</CustomColDescription>
+
+<CustomColDescription lang="ja">Puzzle de Ponは、SNKに関連する小規模なNeo-Geo puzzleラインで、TaitoのライセンスのもとViscoが開発し、バブルを撃つ仕組み、固定された目標形状、そして素早いアーケード性を軸にしています。1995年に登場し、単に画面を消すのではなく、バブルの中に閉じ込められた中央の形を解放することを目標にしたことで、Puzzle Bobbleの形式を独自に作り変えた作品として際立っていました。
+
+このコレクションの中心となる作品は、Puzzle de Pon! (1995, Arcade - Neo-Geo) と Puzzle de Pon! R! (1997, Arcade - Neo-Geo) です。初代がシリーズを代表する作品であり、このシリーズは大きな独立フランチャイズというより、Puzzle Bobbleに近いながらも独自性のある近縁作として特に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

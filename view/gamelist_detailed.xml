@@ -1,0 +1,330 @@
+<theme>
+<formatVersion>7</formatVersion>
+
+<view name="detailed">
+
+	<!-- =========== -->
+	<!-- SYSTEM LOGO -->
+	<!-- =========== -->
+	<container name="Container_SystemLogo">
+		<pos>0.158854 0.089815</pos>
+		<size>0.269792 0.155556</size>
+	</container>
+
+
+	<!-- ============= -->
+	<!-- GAMELIST AREA -->
+	<!-- ============= -->
+	<container name="Container_GameListFrame">
+		<origin>0.5 1</origin>
+		<zIndex>3</zIndex>
+
+		<pos  ifSubset="background:whitemarble">0.158854 0.922222</pos>
+		<size ifSubset="background:whitemarble">0.300 0.744444</size>
+
+		<pos  ifSubset="background:bluecardboard">0.158854 0.922222</pos>
+		<size ifSubset="background:bluecardboard">0.302083 0.744444</size>
+			
+		<pos  ifSubset="background:greengrass">0.158854 0.922222</pos>
+		<size ifSubset="background:greengrass">0.302083 0.744444</size>
+			
+		<pos  ifSubset="background:graywood">0.158854 0.922222</pos>
+		<size ifSubset="background:graywood">0.297917 0.744444</size>
+
+		<pos  ifSubset="background:carbonfiber">0.158854 0.922222</pos>
+		<size ifSubset="background:carbonfiber">0.297917 0.744444</size>
+
+		<pos  ifSubset="background:bluehexagons">0.158854 0.922222</pos>
+		<size ifSubset="background:bluehexagons">0.302083 0.744444</size>
+
+		<pos  ifSubset="background:windowsxp">0.158854 0.922222</pos>
+		<size ifSubset="background:windowsxp">0.302083 0.744444</size>
+
+		<image name="GameListBackground">
+			<path>${themePath}/art/ui/element/black.png</path>
+			<origin>0 0</origin>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<tile>1</tile>
+			<color>FFFFFF</color>
+			<padding>0.02 0.008 0.02 0.008</padding>
+			<zIndex>1</zIndex>
+			<opacity>0.5</opacity>
+			<opacity ifSubset="background:whitemarble">0.5</opacity>
+			<opacity ifSubset="background:bluecardboard">0.3</opacity>
+			<opacity ifSubset="background:greengrass">0.5</opacity>
+			<opacity ifSubset="background:graywood">0.5</opacity>
+			<opacity ifSubset="background:carbonfiber">0.4</opacity>
+			<opacity ifSubset="background:bluehexagons">0.3</opacity>
+			<opacity ifSubset="background:windowsxp">0.6</opacity>
+		</image>
+
+		<ninepatch name="Frame">
+			<origin>0 0</origin>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<path>${var_FrameV}</path>
+			<zIndex>2</zIndex>
+		</ninepatch>
+	</container>
+
+
+	<textlist name="gamelist">
+		<fontPath>${themePath}/font/ubuntu.ttf</fontPath>
+		<origin>0 0</origin>
+		<pos>0.027083 0.208333</pos>
+		<size>0.261979 0.613889</size>
+		<fontSize>0.022</fontSize>
+		<alignment>left</alignment>
+		<glowColor>00000010</glowColor>
+		<glowSize>2</glowSize>
+		<horizontalMargin>0.003</horizontalMargin>
+		<lines>17</lines>
+		<primaryColor>FFFFFF</primaryColor>
+		<secondaryColor>F0F0F0</secondaryColor>
+		<extraTextColor>c0a767</extraTextColor>
+		<selectorColor>3070FFFF</selectorColor>
+		<selectedColor>FDDE0B</selectedColor>
+		<selectorImagePath>${themePath}/art/ui/element/barSelector.png</selectorImagePath>
+		<selectorOffsetY>0.001852</selectorOffsetY>
+		<selectorHeight>0.033333</selectorHeight>
+		<scrollbarSize>0.003</scrollbarSize>
+		<scrollbarAlignment>outer left</scrollbarAlignment>
+		<scrollbarColor>949292</scrollbarColor>
+		<scrollbarCorner>0.5</scrollbarCorner>
+		<zIndex>4</zIndex>
+	</textlist>
+
+
+
+	<!-- ==================== -->
+	<!-- GAMELIST STATS PANEL -->
+	<!-- ==================== -->
+	<image name="GameListStatsPanel" extra="true">
+		<pos>0.159 0.862</pos>
+		<size>0.257 0.05</size>
+	</image>
+
+	<image name="GameListStatsPanelOff" extra="true">
+		<pos>0.159 0.862</pos>
+		<size>0.257 0.05</size>
+	</image>
+
+
+	<!-- Icon Player Number -->
+	<text name="md_players">
+		<pos>0.037 0.837</pos>
+		<fontSize>0.038</fontSize>
+	</text>
+
+
+	<!-- Icon SaveState -->
+	<control name="md_savestate, md_nosavestate, ghost_savestate">
+		<pos>0.094 0.862</pos> 
+	</control>
+
+
+	<!-- Icon Manual -->
+	<image name="md_manual,md_nomanual, ghost_manual">
+		<pos>0.116 0.862</pos>
+	</image>
+
+
+	<!-- Icon Kid Game -->
+	<image name="md_kidgame, md_notkidgame, ghost_kidgame">
+		<pos>0.1364 0.862</pos>
+	</image>
+
+
+	<!-- Icon Map -->
+	<image name="md_map, md_nomap, ghost_md_map">				
+		<pos>0.153 0.862</pos>
+	</image>
+
+
+	<!-- Icon retro achivement -->
+	<image name="md_cheevos, md_notcheevos, ghost_cheevos">
+		<pos>0.170 0.862</pos>
+	</image>
+
+
+	<!-- Icon Hidden Game -->
+	<image name="md_hidden, ghost_hidden">								
+		<pos>0.189 0.862</pos>	
+	</image>
+
+	<image name="ghost_manual, ghost_savestate, ghost_kidgame, ghost_md_map, ghost_cheevos, ghost_hidden" extra="true">
+	</image>
+
+
+	<!-- Game Rating -->
+	<rating name="md_rating">
+		<origin>0.5 0.5</origin>
+		<pos>0.242 0.861</pos>
+		<size>0 0.028</size>
+	</rating>
+
+
+
+	<!-- ================= -->
+	<!-- STATISTICAL PANEL -->
+	<!-- ================= -->
+	<container name="Container_SystemStatsPanel">
+		<pos>0.458333 0.922222</pos>
+	</container>
+
+
+	<!-- Game Region : Content in ${themePath}/layout/game_region.xml -->
+	<stackpanel name="GameRegion">
+		<origin>0.5 0.5</origin>
+		<pos>0.354 0.883</pos>
+		<size>0.236 0.025</size>
+		<separator>0.008</separator>
+		<orientation>horizontal</orientation>
+		<clipChildren>1</clipChildren>
+		<visible>!{game:folder}</visible>
+	</stackpanel>
+
+
+
+	<!-- ============================================= -->
+	<!--   FIGURINE : SYSTEM GROUP & COLLECTION GROUP  -->
+	<!-- ============================================= -->
+	<image name="FigSystemOrientationR, FigSystemOrientationLFlipX, FigSystemWaifuOrientationR, FigSystemWaifuOrientationLFlipX,
+				   FigAutoColOrientationR, FigAutoColOrientationLFlipX,
+				   FigCustomColOrientationR, FigCustomColOrientationLFlipX" extra="true">
+		<pos>0.458333 0.501</pos>
+		<maxSize>0.280208 0.492</maxSize>
+	</image>
+
+
+
+	<!-- ================ -->
+	<!--   SYSTEM IMAGE   -->
+	<!-- ================ -->
+	<image name="SysImageGroup, SysImageGroupParentFolder, AutoColImage, CustomColImage" extra="true">
+		<pos>0.800 0.501</pos>
+		<maxSize>0.377 0.482</maxSize>
+    </image>
+
+
+
+	<!-- ============= -->
+	<!--    GAME BOX   -->
+	<!-- ============= -->
+	<image name="GameBox" extra="true">
+		<pos>0.441 0.260</pos>
+		<maxSize>0.246 0.482</maxSize>
+		<visible>!{game:folder}</visible>
+    </image>
+
+
+
+	<!-- =============== -->
+	<!--    GAME IMAGE   -->
+	<!-- =============== -->
+	<image name="GameImage" extra="true">
+		<pos>0.785938 0.260185</pos>
+		<maxSize>0.406250 0.482407</maxSize>
+		<visible>!{game:folder}</visible>
+	</image>
+
+
+
+	<!-- =============== -->
+	<!--    GAME VIDEO   -->
+	<!-- =============== -->
+	<container name="Container_GameVideo">
+		<pos>0.785938 0.260185</pos>
+		<size>0.406250 0.482407</size>
+		<visible>!{game:folder}</visible>
+	</container>
+
+
+
+	<!-- ========================= -->
+	<!-- GAME NAME AND DESCRIPTION -->
+	<!-- ========================= -->
+	<container name="Container_BackgroundSynopsis">
+		<pos>0.800000 0.922222</pos>
+		<size>0.381771 0.395370</size>
+	</container>
+
+
+	<text name="md_name">
+		<pos>0.630 0.557</pos>
+		<size>0.336 0.030</size>
+	</text>
+
+
+	<!--  mask the default md_name to display Custum name depending on the case  -->
+	<image name="md_NameMask, md_NameMaskAutoCol" extra="true">
+		<pos>0.800 0.573</pos>
+		<size>0.348 0.034</size>
+	</image>
+
+
+	<text name="NameDefaultSystem, NameDefaultAutoCol, NameDefaultCustomCol" extra="true">
+		<pos>0.630 0.557</pos>
+		<size>0.336 0.030</size>
+	</text>
+
+	
+	<!-- md_description used for game and folder without group -->
+	<text name="md_description" extra="true" if="${system.manufacturer} != 'Collections'">
+		<pos>0.628 0.602</pos>
+		<size>0.342 0.286</size>
+	</text>
+
+
+	<!-- Permenant Mast: Activated when system are grouped (like megadrive, msu-md & pico) and display folder is ON and xml exist -->
+	<image name="md_description_Mask_Permanent" extra="true" if="${system.manufacturer} != 'Collections'">
+		<pos>0.800 0.747</pos>
+		<size>0.351 0.300</size>
+	</image>
+
+
+	<!-- Temporary Mast: Activated when system are grouped (like megadrive, msu-md & pico) and display folder is ON and LOGO dont exist -->
+	<image name="md_description_Mask_WaitingLogo" extra="true">
+		<pos>0.800 0.747</pos>
+		<size>0.351 0.300</size>
+	</image>
+
+
+
+	<!-- COLLECTION DESCRIPTION -->
+	<text name="DescColGame, DescInstantAutoColFolder, DescDelayedAutoColFolder, DescInstantCustomColFolder, DescDelayedCustomColFolder" extra="true">
+		<pos>0.628 0.602</pos>
+		<size>0.342 0.286</size>
+	</text>
+
+
+
+	<!-- ========= -->
+	<!-- GAME LOGO -->
+	<!-- ========= -->
+	<image name="Marquee, MarqueeBackFolder, MarqueeGameCol, MarqueeSystemAutoCol, MarqueeSystemCustomCol" extra="true">
+		<pos>0.801 0.744</pos>
+		<maxSize>0.206 0.240</maxSize>
+
+		<storyboard event="open">
+			<animation property='opacity' from="0" to="1" mode="easeOut" duration="250"/>
+			<animation property='opacity' to="0" mode="easeIn" duration="250" begin="2300"/>
+		</storyboard>
+		<storyboard event="activateNext">
+			<animation property='opacity' from="0" to="1" mode="easeOut" duration="250"/>
+			<animation property='opacity' to="0" mode="easeIn" duration="250" begin='2300'/>
+		</storyboard>
+		<storyboard event="activatePrev">
+			<animation property="opacity" from="0" to="1" mode="easeOut" duration="250"/>
+			<animation property="opacity" to="0" mode="easeIn" duration="250" begin="2300"/>
+		</storyboard>
+		<storyboard event="deactivatePrev">
+			<animation property="opacity" to="0" mode="linear" duration="1"/>
+		</storyboard>
+		<storyboard event="deactivateNext">
+			<animation property="opacity" to="0" mode="linear" duration="1"/>
+		</storyboard>
+	</image>
+</view>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Xenoblade Chronicles</CustomColName>
+
+<CustomColReleaseDate>2010</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Xenoblade Chronicles is a Monolith Soft RPG series published by Nintendo, known for huge open environments, real-time party combat and science-fantasy worlds built around Titans, lifeforms and ancient technology. It began with Xenoblade Chronicles (2010, Wii), later expanded through 3DS, Switch and Definitive Edition releases.
+
+The series continued with Xenoblade Chronicles X (2015, Wii U), focused on exploration of planet Mira and Skell mechs, then Xenoblade Chronicles 2 (2017, Switch) and Torna: The Golden Country (2018, Switch). Xenoblade Chronicles 3 (2022, Switch) connected major themes from the earlier numbered games.</CustomColDescription>
+
+<CustomColDescription lang="fr">Xenoblade Chronicles est une série RPG de Monolith Soft publiée par Nintendo, connue pour ses immenses environnements ouverts, ses combats d'équipe en temps réel et ses mondes science-fantasy construits autour de Titans, formes de vie et technologies anciennes. Elle débute avec Xenoblade Chronicles (2010, Wii), ensuite étendu par des sorties 3DS, Switch et Definitive Edition.
+
+La série continue avec Xenoblade Chronicles X (2015, Wii U), centré sur l'exploration de la planète Mira et les mechas Skell, puis Xenoblade Chronicles 2 (2017, Switch) et Torna: The Golden Country (2018, Switch). Xenoblade Chronicles 3 (2022, Switch) relie des thèmes majeurs des précédents épisodes numérotés.</CustomColDescription>
+
+<CustomColDescription lang="es">Xenoblade Chronicles es una serie RPG de Monolith Soft publicada por Nintendo, conocida por enormes entornos abiertos, combate de grupo en tiempo real y mundos science-fantasy construidos alrededor de Titans, formas de vida y tecnología antigua. Comenzó con Xenoblade Chronicles (2010, Wii), expandido después mediante lanzamientos en 3DS, Switch y Definitive Edition.
+
+La serie continuó con Xenoblade Chronicles X (2015, Wii U), centrado en la exploración del planeta Mira y los mechas Skell, luego Xenoblade Chronicles 2 (2017, Switch) y Torna: The Golden Country (2018, Switch). Xenoblade Chronicles 3 (2022, Switch) conectó temas importantes de los anteriores juegos numerados.</CustomColDescription>
+
+<CustomColDescription lang="it">Xenoblade Chronicles è una serie RPG di Monolith Soft pubblicata da Nintendo, nota per enormi ambienti aperti, combattimenti di gruppo in tempo reale e mondi science-fantasy costruiti attorno a Titans, forme di vita e tecnologia antica. Inizia con Xenoblade Chronicles (2010, Wii), poi ampliato tramite uscite 3DS, Switch e Definitive Edition.
+
+La serie continua con Xenoblade Chronicles X (2015, Wii U), concentrato sull'esplorazione del pianeta Mira e sui mecha Skell, poi Xenoblade Chronicles 2 (2017, Switch) e Torna: The Golden Country (2018, Switch). Xenoblade Chronicles 3 (2022, Switch) collega temi importanti dei precedenti giochi numerati.</CustomColDescription>
+
+<CustomColDescription lang="pt">Xenoblade Chronicles é uma série RPG da Monolith Soft publicada pela Nintendo, conhecida por enormes ambientes abertos, combate de grupo em tempo real e mundos science-fantasy construídos em torno de Titans, formas de vida e tecnologia antiga. Começou com Xenoblade Chronicles (2010, Wii), depois expandido por lançamentos na 3DS, Switch e Definitive Edition.
+
+A série continuou com Xenoblade Chronicles X (2015, Wii U), focado na exploração do planeta Mira e nos mechas Skell, depois Xenoblade Chronicles 2 (2017, Switch) e Torna: The Golden Country (2018, Switch). Xenoblade Chronicles 3 (2022, Switch) ligou temas importantes dos jogos numerados anteriores.</CustomColDescription>
+
+<CustomColDescription lang="de">Xenoblade Chronicles ist eine RPG-Serie von Monolith Soft, veröffentlicht von Nintendo, bekannt für riesige offene Umgebungen, Echtzeit-Gruppenkämpfe und Science-Fantasy-Welten rund um Titans, Lebensformen und alte Technologie. Sie begann mit Xenoblade Chronicles (2010, Wii) und wurde später durch 3DS-, Switch- und Definitive-Edition-Veröffentlichungen erweitert.
+
+Die Serie wurde mit Xenoblade Chronicles X (2015, Wii U) fortgesetzt, fokussiert auf die Erkundung des Planeten Mira und Skell-Mechs, danach folgten Xenoblade Chronicles 2 (2017, Switch) und Torna: The Golden Country (2018, Switch). Xenoblade Chronicles 3 (2022, Switch) verband zentrale Themen der früheren nummerierten Spiele.</CustomColDescription>
+
+<CustomColDescription lang="ru">Xenoblade Chronicles - это RPG-серия Monolith Soft, издаваемая Nintendo, известная огромными открытыми локациями, real-time party combat и science-fantasy мирами, построенными вокруг Titans, форм жизни и древних технологий. Она началась с Xenoblade Chronicles (2010, Wii), позже расширенной через релизы на 3DS, Switch и Definitive Edition.
+
+Серия продолжилась Xenoblade Chronicles X (2015, Wii U), сосредоточенной на исследовании планеты Mira и мехах Skell, затем Xenoblade Chronicles 2 (2017, Switch) и Torna: The Golden Country (2018, Switch). Xenoblade Chronicles 3 (2022, Switch) связала главные темы ранних номерных игр.</CustomColDescription>
+
+<CustomColDescription lang="pl">Xenoblade Chronicles to seria RPG od Monolith Soft, wydawana przez Nintendo, znana z ogromnych otwartych środowisk, real-time party combat i światów science-fantasy zbudowanych wokół Titans, form życia oraz dawnej technologii. Rozpoczęła się od Xenoblade Chronicles (2010, Wii), później rozwiniętego przez wydania 3DS, Switch i Definitive Edition.
+
+Seria była kontynuowana przez Xenoblade Chronicles X (2015, Wii U), skupione na eksploracji planety Mira i mechach Skell, a następnie Xenoblade Chronicles 2 (2017, Switch) i Torna: The Golden Country (2018, Switch). Xenoblade Chronicles 3 (2022, Switch) połączyło główne motywy wcześniejszych numerowanych gier.</CustomColDescription>
+
+<CustomColDescription lang="ja">Xenoblade Chroniclesは、Monolith Softが開発しNintendoが発売するRPGシリーズで、巨大なオープン環境、real-time party combat、Titans、生命体、古代技術を軸にしたscience-fantasy世界で知られる。Xenoblade Chronicles (2010, Wii)から始まり、その後3DS、Switch、Definitive Editionで展開された。
+
+シリーズは惑星Miraの探索とSkellメカに焦点を置いたXenoblade Chronicles X (2015, Wii U)へ続き、さらにXenoblade Chronicles 2 (2017, Switch)とTorna: The Golden Country (2018, Switch)が続いた。Xenoblade Chronicles 3 (2022, Switch)は、以前のナンバリング作品の主要テーマを結びつけた。</CustomColDescription>
+
+</variables>
+</theme>

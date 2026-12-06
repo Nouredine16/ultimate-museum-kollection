@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Hyper Pac-Man</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>SemiCom</CustomColManufacturer>
+
+<CustomColRegion>kr</CustomColRegion>
+
+<CustomColDescription>Hyper Pac-Man is a small arcade maze collection by SemiCom, built around Pac-Man-style dot eating, jumping, power-ups, and two-player simultaneous play. It began with Hyper Pac-Man (1995) in arcades, later also known as Hyper Man, with boss fights and item-based upgrades giving it a more arcade-action feel than classic Pac-Man.
+
+Rather than a long-running official Namco line, it is mainly remembered as a Korean arcade reinterpretation of the formula, with pseudo-3D visuals, faster movement, and a stronger emphasis on score play and power-ups.</CustomColDescription>
+
+<CustomColDescription lang="fr">Hyper Pac-Man est une petite collection de jeux de labyrinthe arcade par SemiCom, construite autour du ramassage de pastilles à la manière de Pac-Man, du saut, des power-ups et du jeu simultané à deux joueurs. Elle débute avec Hyper Pac-Man (1995) en arcade, plus tard aussi connu sous le nom Hyper Man, avec des combats de boss et des améliorations par objets qui lui donnent un style plus orienté arcade-action que le Pac-Man classique.
+
+Plutôt qu'une longue lignée officielle de Namco, elle reste surtout connue comme une réinterprétation coréenne de la formule, avec des visuels pseudo-3D, des déplacements plus rapides et un accent plus fort sur le score et les power-ups.</CustomColDescription>
+
+<CustomColDescription lang="es">Hyper Pac-Man es una pequeña colección arcade de laberinto de SemiCom, construida alrededor de comer puntos al estilo Pac-Man, saltar, usar power-ups y jugar en simultáneo a dos jugadores. Comenzó con Hyper Pac-Man (1995) en arcades, más tarde también conocido como Hyper Man, con combates contra jefes y mejoras por objetos que le dan un estilo más orientado a la acción arcade que el Pac-Man clásico.
+
+Más que una larga línea oficial de Namco, se recuerda sobre todo como una reinterpretación coreana de la fórmula, con gráficos pseudo-3D, movimiento más rápido y un mayor énfasis en la puntuación y los power-ups.</CustomColDescription>
+
+<CustomColDescription lang="it">Hyper Pac-Man è una piccola raccolta arcade di giochi da labirinto di SemiCom, costruita attorno al mangiare puntini in stile Pac-Man, al salto, ai power-up e al gioco simultaneo per due giocatori. Iniziò con Hyper Pac-Man (1995) nelle sale giochi, più tardi noto anche come Hyper Man, con boss fight e potenziamenti tramite oggetti che gli danno un taglio più action arcade rispetto al Pac-Man classico.
+
+Più che una lunga linea ufficiale di Namco, è ricordata soprattutto come una reinterpretazione coreana della formula, con grafica pseudo-3D, movimento più veloce e maggiore enfasi su punteggio e power-up.</CustomColDescription>
+
+<CustomColDescription lang="pt">Hyper Pac-Man é uma pequena coleção arcade de labirinto da SemiCom, construída em torno de comer pontos ao estilo Pac-Man, saltos, power-ups e jogo simultâneo para dois jogadores. Começou com Hyper Pac-Man (1995) nos arcades, depois também conhecido como Hyper Man, com lutas contra chefes e melhorias por itens que lhe dão um estilo mais arcade-action do que o Pac-Man clássico.
+
+Mais do que uma longa linha oficial da Namco, é lembrado principalmente como uma reinterpretação coreana da fórmula, com visuais pseudo-3D, movimento mais rápido e maior foco em pontuação e power-ups.</CustomColDescription>
+
+<CustomColDescription lang="de">Hyper Pac-Man ist eine kleine Arcade-Labyrinthsammlung von SemiCom, die auf Pac-Man-artigem Punktesammeln, Springen, Power-ups und gleichzeitiges Spiel für zwei Spieler aufbaut. Sie begann mit Hyper Pac-Man (1995) in den Arcades, später auch als Hyper Man bekannt, und erhielt durch Bosskämpfe und Item-Upgrades einen stärkeren Arcade-Action-Charakter als klassisches Pac-Man.
+
+Statt einer langen offiziellen Namco-Reihe wird es vor allem als koreanische Neuinterpretation der Formel erinnert, mit Pseudo-3D-Grafik, schnellerer Bewegung und stärkerem Fokus auf Score-Spiel und Power-ups.</CustomColDescription>
+
+<CustomColDescription lang="ru">Hyper Pac-Man - это небольшая аркадная коллекция лабиринтных игр от SemiCom, построенная вокруг поедания точек в стиле Pac-Man, прыжков, power-up и одновременной игры для двух игроков. Серия началась с Hyper Pac-Man (1995) в аркадах, позже также известной как Hyper Man, а бои с боссами и усиления через предметы придали ей более выраженный arcade-action стиль по сравнению с классическим Pac-Man.
+
+Это не длинная официальная линейка Namco, а скорее запомнившаяся корейская интерпретация формулы, с pseudo-3D графикой, более быстрым движением и более сильным акцентом на набор очков и power-up.</CustomColDescription>
+
+<CustomColDescription lang="pl">Hyper Pac-Man to mała arcade'owa kolekcja gier labiryntowych od SemiCom, zbudowana wokół zjadania kropek w stylu Pac-Mana, skakania, power-upów i jednoczesnej gry dla dwóch graczy. Zaczęła się od Hyper Pac-Man (1995) w arcade, później znanego także jako Hyper Man, a walki z bossami i ulepszenia przedmiotami nadały jej bardziej arcade'actionowy charakter niż klasyczny Pac-Man.
+
+Nie jest to długa oficjalna linia Namco, lecz raczej koreańska reinterpretacja tej formuły, pamiętana dzięki pseudo-3D grafice, szybszemu ruchowi i większemu naciskowi na wynik oraz power-upy.</CustomColDescription>
+
+<CustomColDescription lang="ja">Hyper Pac-Man は、Pac-Man 風のドット回収、ジャンプ、Power-Up、そして 2 人同時プレイを軸にした SemiCom の小規模な Arcade Maze Collection である。始まりは Arcade の Hyper Pac-Man (1995) で、後に Hyper Man の名でも知られ、Boss Fight や Item Upgrade によって、古典的な Pac-Man よりも Arcade Action 色の強い内容になっている。
+
+長く続く公式 Namco Line というより、Pseudo-3D Visual、より速い Movement、そして Score Play と Power-Up を強調した、韓国産の再解釈として主に記憶されている。</CustomColDescription>
+
+</variables>
+</theme>

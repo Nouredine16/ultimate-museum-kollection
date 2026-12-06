@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Crazy Climber</CustomColName>
+
+<CustomColReleaseDate>1980</CustomColReleaseDate>
+
+<CustomColManufacturer>Nichibutsu</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Crazy Climber is an action game series launched by Nichibutsu in 1980. It is best known for its unusual dual-joystick climbing controls, asking players to scale skyscrapers while avoiding hazards rather than fighting enemies in a traditional action format.
+
+The series began with Crazy Climber in arcades, later followed by ports on systems such as Atari 2600 and Famicom, then by Crazy Climber 2 and later Japanese revivals like Hyper Crazy Climber and Crazy Climber 2000. The original arcade game remains the key entry and the core identity of the series.</CustomColDescription>
+
+<CustomColDescription lang="pl">Crazy Climber to seria gier akcji zapoczątkowana przez Nichibutsu w 1980 roku. Najbardziej znana jest z nietypowego sterowania dwoma joystickami, w którym gracz wspina się po drapaczach chmur i unika zagrożeń zamiast walczyć z przeciwnikami w bardziej klasycznej formule akcji.
+
+Seria zaczęła się od Crazy Climber w salonach arcade, a później doczekała się portów na systemy takie jak Atari 2600 i Famicom, następnie Crazy Climber 2 oraz późniejszych japońskich powrotów, takich jak Hyper Crazy Climber i Crazy Climber 2000. Oryginalna gra arcade pozostaje najważniejszą odsłoną i główną tożsamością serii.</CustomColDescription>
+
+<CustomColDescription lang="ru">Crazy Climber - это серия экшен-игр, начатая Nichibutsu в 1980 году. Она больше всего известна своим необычным управлением двумя джойстиками, где игроку нужно карабкаться по небоскрёбам и избегать опасностей, а не сражаться с врагами в привычном формате экшена.
+
+Серия началась с Crazy Climber в аркадных автоматах, позже получила порты на такие системы, как Atari 2600 и Famicom, затем продолжилась Crazy Climber 2 и более поздними японскими возрождениями вроде Hyper Crazy Climber и Crazy Climber 2000. Оригинальная аркадная игра остаётся ключевой частью серии и её основной идентичностью.</CustomColDescription>
+
+<CustomColDescription lang="es">Crazy Climber es una serie de juegos de acción lanzada por Nichibutsu en 1980. Es conocida sobre todo por su inusual control con dos joysticks, que pide al jugador escalar rascacielos mientras evita peligros en lugar de luchar contra enemigos en un formato de acción más tradicional.
+
+La serie comenzó con Crazy Climber en recreativas, seguida más tarde por conversiones para sistemas como Atari 2600 y Famicom, después por Crazy Climber 2 y por revivals japoneses posteriores como Hyper Crazy Climber y Crazy Climber 2000. El juego arcade original sigue siendo la entrega clave y la identidad central de la serie.</CustomColDescription>
+
+<CustomColDescription lang="de">Crazy Climber ist eine Actionspiel-Reihe, die 1980 von Nichibutsu gestartet wurde. Sie ist vor allem für ihre ungewöhnliche Klettersteuerung mit zwei Joysticks bekannt, bei der Spieler Wolkenkratzer erklimmen und Gefahren ausweichen, statt Gegner in einem traditionellen Actionformat zu bekämpfen.
+
+Die Reihe begann mit Crazy Climber in Spielhallen, erhielt später Umsetzungen für Systeme wie Atari 2600 und Famicom, gefolgt von Crazy Climber 2 und späteren japanischen Wiederbelebungen wie Hyper Crazy Climber und Crazy Climber 2000. Das ursprüngliche Arcade-Spiel bleibt der wichtigste Teil und die zentrale Identität der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="fr">Crazy Climber est une série de jeux d’action lancée par Nichibutsu en 1980. Elle est surtout connue pour son système de contrôle inhabituel à deux joysticks, demandant au joueur d’escalader des gratte-ciel tout en évitant des dangers plutôt que d’affronter des ennemis dans une formule d’action plus classique.
+
+La série débute avec Crazy Climber en arcade, puis connaît des portages sur des systèmes comme l’Atari 2600 et la Famicom, avant Crazy Climber 2 et de plus tardives relances japonaises comme Hyper Crazy Climber et Crazy Climber 2000. Le jeu d’arcade original reste l’épisode clé et l’identité centrale de la série.</CustomColDescription>
+
+<CustomColDescription lang="it">Crazy Climber è una serie di giochi d’azione lanciata da Nichibutsu nel 1980. È nota soprattutto per il suo insolito controllo a due joystick, che chiede al giocatore di scalare grattacieli evitando pericoli invece di combattere nemici in una formula d’azione più tradizionale.
+
+La serie iniziò con Crazy Climber nelle sale giochi, poi arrivò su sistemi come Atari 2600 e Famicom, seguita da Crazy Climber 2 e da successivi revival giapponesi come Hyper Crazy Climber e Crazy Climber 2000. Il gioco arcade originale resta il capitolo chiave e l’identità centrale della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Crazy Climber é uma série de jogos de ação lançada pela Nichibutsu em 1980. É mais conhecida pelo seu controlo invulgar com dois joysticks, em que o jogador escala arranha-céus enquanto evita perigos em vez de combater inimigos num formato de ação mais tradicional.
+
+A série começou com Crazy Climber nos arcades, mais tarde recebeu versões em sistemas como Atari 2600 e Famicom, depois Crazy Climber 2 e posteriores regressos japoneses como Hyper Crazy Climber e Crazy Climber 2000. O jogo arcade original continua a ser a entrada-chave e a identidade central da série.</CustomColDescription>
+
+<CustomColDescription lang="nl">Crazy Climber is een actiegamereeks die in 1980 door Nichibutsu werd gelanceerd. De reeks staat vooral bekend om haar ongebruikelijke besturing met twee joysticks, waarbij spelers wolkenkrabbers beklimmen en gevaren ontwijken in plaats van vijanden te bevechten in een traditioneler actieformat.
+
+De reeks begon met Crazy Climber in de arcadehallen, kreeg later ports op systemen zoals Atari 2600 en Famicom, en werd daarna gevolgd door Crazy Climber 2 en latere Japanse heroplevingen zoals Hyper Crazy Climber en Crazy Climber 2000. Het oorspronkelijke arcadespel blijft de belangrijkste titel en de centrale identiteit van de reeks.</CustomColDescription>
+
+<CustomColDescription lang="ja">Crazy Climberは、1980年にNichibutsuが始めたアクションゲームシリーズです。2本のジョイスティックを使う独特な操作で特に知られており、一般的なアクションゲームのように敵と戦うのではなく、高層ビルをよじ登りながら危険を避けていく内容になっています。
+
+シリーズはアーケードのCrazy Climberから始まり、その後Atari 2600やFamicomなどへの移植、続編のCrazy Climber 2、さらに後年の日本での復活作であるHyper Crazy ClimberやCrazy Climber 2000へと続きました。初代アーケード作品はいまもシリーズの中心作であり、その個性をもっともよく表す作品です。</CustomColDescription>
+
+</variables>
+</theme>

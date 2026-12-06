@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Virtua Striker</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Virtua Striker is a SEGA arcade football series developed by AM2, built around fast matches, simple controls and polygonal 3D presentation. It began with Virtua Striker (1994, SEGA Model 2), followed by Virtua Striker 2 (1997, SEGA Model 3), later adapted through several arcade revisions and Dreamcast releases.
+
+The series continued with Virtua Striker 3 (2001, NAOMI 2, GameCube) and Virtua Striker 4 (2004, Triforce), keeping its arcade-first identity instead of a simulation approach. Its appeal came from direct play, national teams and quick competitive sessions.</CustomColDescription>
+
+<CustomColDescription lang="fr">Virtua Striker est une série de football arcade de SEGA développée par AM2, construite autour de matchs rapides, de commandes simples et d'une présentation 3D polygonale. Elle débute avec Virtua Striker (1994, SEGA Model 2), suivi de Virtua Striker 2 (1997, SEGA Model 3), ensuite adapté à travers plusieurs révisions arcade et sorties Dreamcast.
+
+La série continue avec Virtua Striker 3 (2001, NAOMI 2, GameCube) et Virtua Striker 4 (2004, Triforce), en gardant une identité pensée d'abord pour l'arcade plutôt qu'une approche simulation. Son intérêt vient du jeu direct, des équipes nationales et des sessions compétitives rapides.</CustomColDescription>
+
+<CustomColDescription lang="es">Virtua Striker es una serie de fútbol arcade de SEGA desarrollada por AM2, basada en partidos rápidos, controles simples y presentación 3D poligonal. Comenzó con Virtua Striker (1994, SEGA Model 2), seguido de Virtua Striker 2 (1997, SEGA Model 3), adaptado después mediante varias revisiones arcade y lanzamientos para Dreamcast.
+
+La serie continuó con Virtua Striker 3 (2001, NAOMI 2, GameCube) y Virtua Striker 4 (2004, Triforce), manteniendo una identidad pensada primero para el arcade en lugar de un enfoque de simulación. Su atractivo venía del juego directo, las selecciones nacionales y las sesiones competitivas rápidas.</CustomColDescription>
+
+<CustomColDescription lang="it">Virtua Striker è una serie di calcio arcade di SEGA sviluppata da AM2, costruita su partite rapide, comandi semplici e presentazione 3D poligonale. Inizia con Virtua Striker (1994, SEGA Model 2), seguito da Virtua Striker 2 (1997, SEGA Model 3), poi adattato attraverso varie revisioni arcade e uscite Dreamcast.
+
+La serie continua con Virtua Striker 3 (2001, NAOMI 2, GameCube) e Virtua Striker 4 (2004, Triforce), mantenendo un'identità pensata prima di tutto per l'arcade invece di un approccio simulativo. Il suo richiamo veniva dal gioco diretto, dalle nazionali e dalle sessioni competitive rapide.</CustomColDescription>
+
+<CustomColDescription lang="pt">Virtua Striker é uma série de futebol arcade da SEGA desenvolvida pela AM2, construída em torno de partidas rápidas, controlos simples e apresentação 3D poligonal. Começou com Virtua Striker (1994, SEGA Model 2), seguido por Virtua Striker 2 (1997, SEGA Model 3), depois adaptado através de várias revisões arcade e lançamentos Dreamcast.
+
+A série continuou com Virtua Striker 3 (2001, NAOMI 2, GameCube) e Virtua Striker 4 (2004, Triforce), mantendo uma identidade pensada primeiro para arcade em vez de uma abordagem de simulação. O seu apelo vinha do jogo direto, das seleções nacionais e das sessões competitivas rápidas.</CustomColDescription>
+
+<CustomColDescription lang="de">Virtua Striker ist eine Arcade-Fußballserie von SEGA, entwickelt von AM2, aufgebaut auf schnellen Spielen, einfachen Eingaben und polygonaler 3D-Darstellung. Sie begann mit Virtua Striker (1994, SEGA Model 2), gefolgt von Virtua Striker 2 (1997, SEGA Model 3), das später über mehrere Arcade-Revisionen und Dreamcast-Versionen angepasst wurde.
+
+Die Serie wurde mit Virtua Striker 3 (2001, NAOMI 2, GameCube) und Virtua Striker 4 (2004, Triforce) fortgesetzt und behielt ihre arcade-orientierte Identität statt eines Simulationsansatzes. Ihr Reiz lag im direkten Spiel, den Nationalmannschaften und schnellen Wettkampfrunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Virtua Striker - это аркадная футбольная серия SEGA, разработанная AM2, построенная вокруг быстрых матчей, простого управления и полигональной 3D-подачи. Она началась с Virtua Striker (1994, SEGA Model 2), за которой последовала Virtua Striker 2 (1997, SEGA Model 3), позже адаптированная через несколько аркадных ревизий и релизов на Dreamcast.
+
+Серия продолжилась Virtua Striker 3 (2001, NAOMI 2, GameCube) и Virtua Striker 4 (2004, Triforce), сохранив прежде всего аркадную идентичность вместо симуляционного подхода. Ее привлекательность строилась на прямой игре, национальных сборных и быстрых соревновательных партиях.</CustomColDescription>
+
+<CustomColDescription lang="pl">Virtua Striker to arcade'owa seria piłkarska od SEGA, opracowana przez AM2, oparta na szybkich meczach, prostym sterowaniu i poligonalnej prezentacji 3D. Rozpoczęła się od Virtua Striker (1994, SEGA Model 2), po którym pojawiło się Virtua Striker 2 (1997, SEGA Model 3), później rozwijane przez kilka rewizji arcade i wydań Dreamcast.
+
+Seria była kontynuowana przez Virtua Striker 3 (2001, NAOMI 2, GameCube) i Virtua Striker 4 (2004, Triforce), zachowując tożsamość tworzoną najpierw z myślą o arcade zamiast podejścia symulacyjnego. Jej siła wynikała z bezpośredniej rozgrywki, drużyn narodowych i szybkich sesji rywalizacji.</CustomColDescription>
+
+<CustomColDescription lang="ja">Virtua Strikerは、AM2が開発したSEGAのアーケードサッカーシリーズで、速い試合展開、シンプルな操作、ポリゴン3D表現を軸にしている。Virtua Striker (1994, SEGA Model 2)から始まり、Virtua Striker 2 (1997, SEGA Model 3)へ続き、その後いくつかのアーケード改訂版とDreamcast版に展開された。
+
+シリーズはVirtua Striker 3 (2001, NAOMI 2, GameCube)とVirtua Striker 4 (2004, Triforce)へ続き、シミュレーションではなくアーケード優先の個性を保った。魅力は直接的なプレイ、代表チーム、短時間で競える対戦にあった。</CustomColDescription>
+
+</variables>
+</theme>

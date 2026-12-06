@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gunbird</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Psikyo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Gunbird is a vertical shoot'em up series by Psikyo, known for its fantasy-steampunk style, fast scoring, and short, intense arcade structure. It began with Gunbird (1994) on Psikyo 1st Generation arcade hardware, then reached Sega Saturn and PlayStation, followed by Gunbird 2 (1998) on Psikyo SH2 arcade hardware and later on Dreamcast.
+
+The series is best known for its colorful cast, comic tone, and dense bullet patterns, with Gunbird 2 usually seen as the key sequel. It is also closely tied to Psikyo's wider arcade shooter identity of the 1990s.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gunbird est une série de shoot'em up verticaux par Psikyo, connue pour son style fantasy-steampunk, son scoring rapide et sa structure arcade courte et intense. Elle débute avec Gunbird (1994) sur hardware arcade Psikyo 1st Generation, puis arrive sur Sega Saturn et PlayStation, suivie par Gunbird 2 (1998) sur hardware arcade Psikyo SH2 puis plus tard sur Dreamcast.
+
+La série est surtout connue pour son casting coloré, son ton comique et ses patterns de boulettes denses, Gunbird 2 étant généralement vu comme la suite principale. Elle est aussi étroitement liée à l'identité plus large de Psikyo dans le shoot arcade des années 1990.</CustomColDescription>
+
+<CustomColDescription lang="es">Gunbird es una serie de shoot'em up verticales de Psikyo, conocida por su estilo fantasy-steampunk, su puntuación rápida y su estructura arcade corta e intensa. Comenzó con Gunbird (1994) en hardware arcade Psikyo 1st Generation, luego llegó a Sega Saturn y PlayStation, seguido por Gunbird 2 (1998) en hardware arcade Psikyo SH2 y más tarde en Dreamcast.
+
+La serie es conocida sobre todo por su colorido reparto, su tono cómico y sus densos patrones de balas, y Gunbird 2 suele verse como la secuela clave. También está muy ligada a la identidad más amplia de Psikyo dentro de los shooters arcade de los años 1990.</CustomColDescription>
+
+<CustomColDescription lang="it">Gunbird è una serie di shoot'em up verticali di Psikyo, nota per il suo stile fantasy-steampunk, il punteggio rapido e la sua struttura arcade breve e intensa. Iniziò con Gunbird (1994) su hardware arcade Psikyo 1st Generation, per poi arrivare su Sega Saturn e PlayStation, seguito da Gunbird 2 (1998) su hardware arcade Psikyo SH2 e più tardi su Dreamcast.
+
+La serie è nota soprattutto per il suo cast colorato, il tono comico e i fitti pattern di proiettili, con Gunbird 2 generalmente visto come il seguito principale. È anche strettamente legata alla più ampia identità di Psikyo negli shooter arcade degli anni 1990.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gunbird é uma série de shoot'em up verticais da Psikyo, conhecida por seu estilo fantasy-steampunk, pontuação rápida e estrutura arcade curta e intensa. Começou com Gunbird (1994) no hardware arcade Psikyo 1st Generation, depois chegou ao Sega Saturn e PlayStation, seguido por Gunbird 2 (1998) no hardware arcade Psikyo SH2 e mais tarde no Dreamcast.
+
+A série é mais conhecida por seu elenco colorido, tom cômico e padrões densos de tiros, com Gunbird 2 geralmente visto como a sequência principal. Ela também está fortemente ligada à identidade mais ampla da Psikyo nos shooters arcade dos anos 1990.</CustomColDescription>
+
+<CustomColDescription lang="de">Gunbird ist eine vertikale Shoot'em-up-Reihe von Psikyo, bekannt für ihren Fantasy-Steampunk-Stil, schnelles Scoring und ihre kurze, intensive Arcade-Struktur. Sie begann mit Gunbird (1994) auf Psikyo 1st Generation-Arcade-Hardware, erschien später für Sega Saturn und PlayStation und wurde mit Gunbird 2 (1998) auf Psikyo SH2-Arcade-Hardware und später auf Dreamcast fortgesetzt.
+
+Die Reihe ist vor allem für ihre bunte Figurenriege, ihren komischen Ton und ihre dichten Bullet-Patterns bekannt, wobei Gunbird 2 meist als der wichtigste Nachfolger gilt. Sie ist außerdem eng mit Pskyio's breiterer Arcade-Shooter-Identität der 1990er verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gunbird - это серия вертикальных shoot'em up от Psikyo, известная своим стилем fantasy-steampunk, быстрым набором очков и короткой, напряженной arcade-структурой. Серия началась с Gunbird (1994) на arcade hardware Psikyo 1st Generation, затем вышла на Sega Saturn и PlayStation, а позже получила продолжение Gunbird 2 (1998) на arcade hardware Psikyo SH2 и затем на Dreamcast.
+
+Серия больше всего известна своим ярким составом персонажей, комическим тоном и плотными рисунками пуль, а Gunbird 2 обычно считается ключевым продолжением. Она также тесно связана с более широкой arcade shooter-идентичностью Psikyo 1990-х годов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gunbird to seria pionowych shoot'em upów od Psikyo, znana ze stylu fantasy-steampunk, szybkiego zdobywania punktów i krótkiej, intensywnej struktury arcade. Zaczęła się od Gunbird (1994) na arcade hardware Psikyo 1st Generation, potem trafiła na Sega Saturn i PlayStation, a następnie doczekała się Gunbird 2 (1998) na arcade hardware Psikyo SH2 i później na Dreamcast.
+
+Seria jest najbardziej znana z barwnej obsady, komediowego tonu i gęstych wzorów pocisków, a Gunbird 2 zwykle uznaje się za kluczową kontynuację. Jest też mocno związana z szerszą tożsamością arcade shooterów Psikyo z lat 1990.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gunbird は、Fantasy-Steampunk の世界観、素早いスコア稼ぎ、そして短く激しい Arcade Structure で知られる Psikyo の縦スクロール Shoot'em Up シリーズである。始まりは Psikyo 1st Generation 基板の Gunbird (1994) で、その後 Sega Saturn と PlayStation に移植され、続いて Psikyo SH2 基板の Gunbird 2 (1998) が登場し、後に Dreamcast にも展開された。
+
+シリーズは、個性的でカラフルなキャラクター、コミカルな雰囲気、密度の高い弾幕で特に知られており、Gunbird 2 は中心的な続編として見られることが多い。1990年代の Psikyo 全体の Arcade Shooter 路線とも強く結びついている。</CustomColDescription>
+
+</variables>
+</theme>

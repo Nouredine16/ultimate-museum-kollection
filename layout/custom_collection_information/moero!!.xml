@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Moero!!</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Jaleco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Moero!! is Jaleco's Famicom sports line, built around accessible arcade-style competition rather than strict simulation. In Japan, the label covered baseball, tennis, basketball, soccer, and judo, while several entries were exported under different western names, making the series better known overseas through separate brands than through the Moero!! name itself.
+
+Key titles include Moero!! Pro Yakyū (1987, Famicom), Moero!! Pro Tennis (1988, Famicom), Moero!! Junior Basket (1988, Famicom), Moero!! Pro Soccer (1988, Famicom), Shin Moero!! Pro Yakyū (1989, Famicom), and Moero!! Jūdō Warriors (1990, Famicom). The series is especially associated with Jaleco's late-1980s sports catalog and with western localizations such as Bases Loaded, Racket Attack, Hoops, and Goal!.</CustomColDescription>
+
+<CustomColDescription lang="fr">Moero!! est la lignée sportive Famicom de Jaleco, construite autour d'une compétition accessible au style arcade plutôt que d'une simulation stricte. Au Japon, le label couvrait le baseball, le tennis, le basket, le football, et le judo, tandis que plusieurs épisodes ont été exportés sous d'autres noms occidentaux, rendant la série plus connue à l'étranger à travers des marques séparées que sous le nom Moero!! lui-même.
+
+Parmi les titres marquants figurent Moero!! Pro Yakyū (1987, Famicom), Moero!! Pro Tennis (1988, Famicom), Moero!! Junior Basket (1988, Famicom), Moero!! Pro Soccer (1988, Famicom), Shin Moero!! Pro Yakyū (1989, Famicom), et Moero!! Jūdō Warriors (1990, Famicom). La série reste surtout associée au catalogue sportif de Jaleco de la fin des années 1980 et à ses localisations occidentales comme Bases Loaded, Racket Attack, Hoops, et Goal!.</CustomColDescription>
+
+<CustomColDescription lang="es">Moero!! es la línea deportiva de Famicom de Jaleco, construida alrededor de una competición accesible de estilo arcade más que de una simulación estricta. En Japón, la etiqueta cubría béisbol, tenis, baloncesto, fútbol y judo, mientras que varias entregas fueron exportadas con otros nombres occidentales, haciendo que la serie fuese más conocida fuera de Japón a través de marcas separadas que bajo el propio nombre Moero!!.
+
+Entre los títulos clave están Moero!! Pro Yakyū (1987, Famicom), Moero!! Pro Tennis (1988, Famicom), Moero!! Junior Basket (1988, Famicom), Moero!! Pro Soccer (1988, Famicom), Shin Moero!! Pro Yakyū (1989, Famicom), y Moero!! Jūdō Warriors (1990, Famicom). La serie está especialmente asociada al catálogo deportivo de Jaleco de finales de los años 1980 y a localizaciones occidentales como Bases Loaded, Racket Attack, Hoops, y Goal!.</CustomColDescription>
+
+<CustomColDescription lang="it">Moero!! è la linea sportiva Famicom di Jaleco, costruita attorno a una competizione accessibile in stile arcade più che a una simulazione rigorosa. In Giappone, l'etichetta copriva baseball, tennis, basket, calcio e judo, mentre diversi episodi furono esportati con altri nomi occidentali, rendendo la serie più nota all'estero attraverso marchi separati che sotto il nome Moero!! stesso.
+
+Tra i titoli principali ci sono Moero!! Pro Yakyū (1987, Famicom), Moero!! Pro Tennis (1988, Famicom), Moero!! Junior Basket (1988, Famicom), Moero!! Pro Soccer (1988, Famicom), Shin Moero!! Pro Yakyū (1989, Famicom), e Moero!! Jūdō Warriors (1990, Famicom). La serie è soprattutto associata al catalogo sportivo di Jaleco della fine degli anni 1980 e alle localizzazioni occidentali come Bases Loaded, Racket Attack, Hoops, e Goal!.</CustomColDescription>
+
+<CustomColDescription lang="pt">Moero!! é a linha desportiva de Famicom da Jaleco, construída em torno de competição acessível em estilo arcade em vez de simulação rigorosa. No Japão, o rótulo cobria basebol, ténis, basquetebol, futebol e judo, enquanto várias entradas foram exportadas sob outros nomes ocidentais, tornando a série mais conhecida fora do Japão através de marcas separadas do que pelo próprio nome Moero!!.
+
+Os títulos principais incluem Moero!! Pro Yakyū (1987, Famicom), Moero!! Pro Tennis (1988, Famicom), Moero!! Junior Basket (1988, Famicom), Moero!! Pro Soccer (1988, Famicom), Shin Moero!! Pro Yakyū (1989, Famicom), e Moero!! Jūdō Warriors (1990, Famicom). A série está especialmente associada ao catálogo desportivo da Jaleco do final dos anos 1980 e às localizações ocidentais como Bases Loaded, Racket Attack, Hoops, e Goal!.</CustomColDescription>
+
+<CustomColDescription lang="de">Moero!! ist Jalecos Famicom-Sportreihe, die auf zugänglichen Wettkampf im Arcade-Stil statt auf strenge Simulation setzt. In Japan deckte das Label Baseball, Tennis, Basketball, Fußball und Judo ab, während mehrere Teile unter anderen westlichen Namen exportiert wurden, sodass die Reihe außerhalb Japans eher über getrennte Marken als unter dem Namen Moero!! bekannt wurde.
+
+Zu den wichtigsten Titeln zählen Moero!! Pro Yakyū (1987, Famicom), Moero!! Pro Tennis (1988, Famicom), Moero!! Junior Basket (1988, Famicom), Moero!! Pro Soccer (1988, Famicom), Shin Moero!! Pro Yakyū (1989, Famicom) und Moero!! Jūdō Warriors (1990, Famicom). Die Reihe wird besonders mit Jalecos Sportkatalog der späten 1980er Jahre und mit westlichen Lokalisierungen wie Bases Loaded, Racket Attack, Hoops und Goal! verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Moero!! - это спортивная линейка Jaleco для Famicom, построенная вокруг доступного соревнования в аркадном стиле, а не строгой симуляции. В Японии эта серия охватывала бейсбол, теннис, баскетбол, футбол и дзюдо, тогда как несколько игр были выпущены на Западе под другими названиями, поэтому за пределами Японии она стала известнее через отдельные бренды, чем под самим именем Moero!!.
+
+К ключевым играм относятся Moero!! Pro Yakyū (1987, Famicom), Moero!! Pro Tennis (1988, Famicom), Moero!! Junior Basket (1988, Famicom), Moero!! Pro Soccer (1988, Famicom), Shin Moero!! Pro Yakyū (1989, Famicom), и Moero!! Jūdō Warriors (1990, Famicom). Серия особенно связана со спортивным каталогом Jaleco конца 1980-х и с западными локализациями вроде Bases Loaded, Racket Attack, Hoops, и Goal!.</CustomColDescription>
+
+<CustomColDescription lang="pl">Moero!! to sportowa linia Famicoma od Jaleco, oparta na przystępnej rywalizacji w stylu arcade zamiast ścisłej symulacji. W Japonii marka obejmowała baseball, tenis, koszykówkę, piłkę nożną i judo, podczas gdy kilka odsłon trafiło na Zachód pod innymi nazwami, przez co poza Japonią seria była lepiej znana przez oddzielne marki niż pod samą nazwą Moero!!.
+
+Do kluczowych tytułów należą Moero!! Pro Yakyū (1987, Famicom), Moero!! Pro Tennis (1988, Famicom), Moero!! Junior Basket (1988, Famicom), Moero!! Pro Soccer (1988, Famicom), Shin Moero!! Pro Yakyū (1989, Famicom), oraz Moero!! Jūdō Warriors (1990, Famicom). Seria jest szczególnie kojarzona ze sportowym katalogiem Jaleco z końca lat 1980 oraz z zachodnimi lokalizacjami takimi jak Bases Loaded, Racket Attack, Hoops, i Goal!.</CustomColDescription>
+
+<CustomColDescription lang="ja">Moero!!は、厳密なシミュレーションではなく、遊びやすいアーケードスタイルの対戦を軸にしたJalecoのFamicomスポーツラインです。日本では野球、テニス、バスケットボール、サッカー、柔道までを含み、いくつかの作品は欧米で別タイトルとして発売されたため、海外ではMoero!!の名前そのものよりも個別ブランド名で知られることが多くなりました。
+
+主な作品には、Moero!! Pro Yakyū (1987, Famicom)、Moero!! Pro Tennis (1988, Famicom)、Moero!! Junior Basket (1988, Famicom)、Moero!! Pro Soccer (1988, Famicom)、Shin Moero!! Pro Yakyū (1989, Famicom)、そしてMoero!! Jūdō Warriors (1990, Famicom) があります。シリーズは特に、1980年代後半のJalecoのスポーツ作品群と、Bases Loaded、Racket Attack、Hoops、Goal! といった西洋向けローカライズで知られています。</CustomColDescription>
+
+</variables>
+</theme>

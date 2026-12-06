@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Oddworld</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Oddworld Inhabitants</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Oddworld is an action-adventure line built around Abe, cinematic platforming, strange alien world-building, and a darker satirical tone than most mascot-style series. Created by Oddworld Inhabitants, it became known for blending puzzle-platform action with themes of exploitation, industry, and survival, then later expanded into 3D adventure and modern remakes rather than staying tied to one single formula.
+
+Its main pillars are Oddworld: Abe's Oddysee (1997, PlayStation / Windows), Oddworld: Abe's Exoddus (1998, PlayStation / Windows), Oddworld: Munch's Oddysee (2001, Xbox), Oddworld: Stranger's Wrath (2005, Xbox), Oddworld: New 'n' Tasty! (2014, PS4, later on Windows / Xbox One / Wii U / Switch and others), and Oddworld: Soulstorm (2021, PS4 / PS5 / Windows, later on Xbox One / Xbox Series X|S / Switch). The series is mainly remembered for Abe's Oddysee as the defining original landmark, while Stranger's Wrath, New 'n' Tasty!, and Soulstorm represent its other major branches and revivals.</CustomColDescription>
+
+<CustomColDescription lang="fr">Oddworld est une série d’action-aventure construite autour d’Abe, du platforming cinématographique, d’un univers extraterrestre étrange, et d’un ton satirique plus sombre que la plupart des séries à mascotte. Créée par Oddworld Inhabitants, elle s’est fait connaître en mêlant action-puzzle-platform avec des thèmes d’exploitation, d’industrie, et de survie, avant de s’étendre ensuite vers l’aventure en 3D et les remakes modernes plutôt que de rester liée à une seule formule.
+
+Ses piliers principaux sont Oddworld: Abe's Oddysee (1997, PlayStation / Windows), Oddworld: Abe's Exoddus (1998, PlayStation / Windows), Oddworld: Munch's Oddysee (2001, Xbox), Oddworld: Stranger's Wrath (2005, Xbox), Oddworld: New 'n' Tasty! (2014, PS4, puis sur Windows / Xbox One / Wii U / Switch et autres), et Oddworld: Soulstorm (2021, PS4 / PS5 / Windows, puis sur Xbox One / Xbox Series X|S / Switch). La série reste surtout associée à Abe's Oddysee comme épisode fondateur, tandis que Stranger's Wrath, New 'n' Tasty!, et Soulstorm représentent ses autres grandes branches et relances.</CustomColDescription>
+
+<CustomColDescription lang="es">Oddworld es una serie de acción y aventura construida en torno a Abe, el plataformas cinematográfico, un extraño mundo alienígena y un tono satírico más oscuro que el de la mayoría de las series de estilo mascota. Creada por Oddworld Inhabitants, se hizo conocida por mezclar acción de puzles y plataformas con temas de explotación, industria y supervivencia, y más tarde se amplió hacia la aventura en 3D y los remakes modernos en lugar de quedar ligada a una sola fórmula.
+
+Sus pilares principales son Oddworld: Abe's Oddysee (1997, PlayStation / Windows), Oddworld: Abe's Exoddus (1998, PlayStation / Windows), Oddworld: Munch's Oddysee (2001, Xbox), Oddworld: Stranger's Wrath (2005, Xbox), Oddworld: New 'n' Tasty! (2014, PS4, más tarde en Windows / Xbox One / Wii U / Switch y otros), y Oddworld: Soulstorm (2021, PS4 / PS5 / Windows, más tarde en Xbox One / Xbox Series X|S / Switch). La serie se recuerda sobre todo por Abe's Oddysee como el gran punto de partida original, mientras que Stranger's Wrath, New 'n' Tasty! y Soulstorm representan sus otras grandes ramas y revivals.</CustomColDescription>
+
+<CustomColDescription lang="it">Oddworld è una serie di azione e avventura costruita attorno ad Abe, al platforming cinematografico, a uno strano world-building alieno e a un tono satirico più cupo rispetto alla maggior parte delle serie con mascotte. Creata da Oddworld Inhabitants, si è fatta conoscere per aver mescolato azione, puzzle e piattaforme con temi di sfruttamento, industria e sopravvivenza, per poi allargarsi in seguito verso l’avventura 3D e i remake moderni invece di restare legata a una sola formula.
+
+I suoi pilastri principali sono Oddworld: Abe's Oddysee (1997, PlayStation / Windows), Oddworld: Abe's Exoddus (1998, PlayStation / Windows), Oddworld: Munch's Oddysee (2001, Xbox), Oddworld: Stranger's Wrath (2005, Xbox), Oddworld: New 'n' Tasty! (2014, PS4, poi su Windows / Xbox One / Wii U / Switch e altri), e Oddworld: Soulstorm (2021, PS4 / PS5 / Windows, poi su Xbox One / Xbox Series X|S / Switch). La serie è ricordata soprattutto per Abe's Oddysee come il punto di riferimento originale, mentre Stranger's Wrath, New 'n' Tasty! e Soulstorm rappresentano le altre grandi diramazioni e ripartenze della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Oddworld é uma série de ação e aventura construída em torno de Abe, do platforming cinematográfico, de um estranho world-building alienígena e de um tom satírico mais sombrio do que o da maioria das séries com mascotes. Criada pela Oddworld Inhabitants, tornou-se conhecida por misturar ação de puzzle e plataformas com temas de exploração, indústria e sobrevivência, expandindo-se depois para a aventura em 3D e para remakes modernos em vez de ficar presa a uma única fórmula.
+
+Os seus pilares principais são Oddworld: Abe's Oddysee (1997, PlayStation / Windows), Oddworld: Abe's Exoddus (1998, PlayStation / Windows), Oddworld: Munch's Oddysee (2001, Xbox), Oddworld: Stranger's Wrath (2005, Xbox), Oddworld: New 'n' Tasty! (2014, PS4, mais tarde em Windows / Xbox One / Wii U / Switch e outros), e Oddworld: Soulstorm (2021, PS4 / PS5 / Windows, mais tarde em Xbox One / Xbox Series X|S / Switch). A série é lembrada sobretudo por Abe's Oddysee como o grande marco original, enquanto Stranger's Wrath, New 'n' Tasty! e Soulstorm representam os seus outros grandes ramos e revivals.</CustomColDescription>
+
+<CustomColDescription lang="de">Oddworld ist eine Action-Adventure-Reihe, die auf Abe, filmisches Platforming, seltsames außerirdisches World-Building und einen düstereren satirischen Ton als die meisten Maskottchen-Serien setzt. Entwickelt von Oddworld Inhabitants, wurde sie dafür bekannt, Puzzle-Platform-Action mit Themen wie Ausbeutung, Industrie und Überleben zu verbinden, und erweiterte sich später in Richtung 3D-Abenteuer und moderne Remakes, statt bei nur einer Formel zu bleiben.
+
+Zu ihren Hauptsäulen gehören Oddworld: Abe's Oddysee (1997, PlayStation / Windows), Oddworld: Abe's Exoddus (1998, PlayStation / Windows), Oddworld: Munch's Oddysee (2001, Xbox), Oddworld: Stranger's Wrath (2005, Xbox), Oddworld: New 'n' Tasty! (2014, PS4, später auf Windows / Xbox One / Wii U / Switch und weiteren Plattformen) und Oddworld: Soulstorm (2021, PS4 / PS5 / Windows, später auf Xbox One / Xbox Series X|S / Switch). Die Reihe wird vor allem wegen Abe's Oddysee als prägendem Original-Meilenstein erinnert, während Stranger's Wrath, New 'n' Tasty! und Soulstorm ihre anderen großen Zweige und Wiederbelebungen darstellen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Oddworld - это серия action-adventure, построенная вокруг Эйба, кинематографичного платформинга, странного инопланетного world-building и более мрачного сатирического тона, чем у большинства серий с mascot-подходом. Созданная Oddworld Inhabitants, она стала известна благодаря сочетанию puzzle-platform action с темами эксплуатации, индустрии и выживания, а позже расширилась в сторону 3D-приключений и современных ремейков вместо того, чтобы оставаться привязанной к одной формуле.
+
+К её главным опорам относятся Oddworld: Abe's Oddysee (1997, PlayStation / Windows), Oddworld: Abe's Exoddus (1998, PlayStation / Windows), Oddworld: Munch's Oddysee (2001, Xbox), Oddworld: Stranger's Wrath (2005, Xbox), Oddworld: New 'n' Tasty! (2014, PS4, позже на Windows / Xbox One / Wii U / Switch и других), а также Oddworld: Soulstorm (2021, PS4 / PS5 / Windows, позже на Xbox One / Xbox Series X|S / Switch). Серия главным образом запомнилась Abe's Oddysee как определяющей исходной вехой, тогда как Stranger's Wrath, New 'n' Tasty! и Soulstorm представляют её другие крупные ветви и возрождения.</CustomColDescription>
+
+<CustomColDescription lang="pl">Oddworld to seria action-adventure oparta na Abe’ie, filmowym platformingu, dziwnym obcym world-buildingu i mroczniejszym satyrycznym tonie niż w większości serii z maskotkami. Stworzona przez Oddworld Inhabitants, zasłynęła z łączenia puzzle-platform action z tematami wyzysku, przemysłu i przetrwania, a później rozszerzyła się w stronę przygody 3D i nowoczesnych remake’ów zamiast pozostawać przy jednej formule.
+
+Jej główne filary to Oddworld: Abe's Oddysee (1997, PlayStation / Windows), Oddworld: Abe's Exoddus (1998, PlayStation / Windows), Oddworld: Munch's Oddysee (2001, Xbox), Oddworld: Stranger's Wrath (2005, Xbox), Oddworld: New 'n' Tasty! (2014, PS4, później na Windows / Xbox One / Wii U / Switch i innych), oraz Oddworld: Soulstorm (2021, PS4 / PS5 / Windows, później na Xbox One / Xbox Series X|S / Switch). Seria jest przede wszystkim pamiętana dzięki Abe's Oddysee jako definiującemu oryginalnemu kamieniowi milowemu, podczas gdy Stranger's Wrath, New 'n' Tasty! i Soulstorm reprezentują jej inne duże gałęzie i odrodzenia.</CustomColDescription>
+
+<CustomColDescription lang="ja">Oddworldは、Abe、シネマティックなプラットフォームアクション、奇妙な異星世界の世界観構築、そして多くのマスコット系シリーズよりもダークで風刺的な空気を軸にしたアクションアドベンチャーシリーズです。Oddworld Inhabitantsによって生み出され、搾取、産業、サバイバルといった主題をパズルプラットフォームアクションに結び付けたことで知られるようになり、その後はひとつの形式に留まらず、3Dアドベンチャーや現代的なリメイクへと広がっていきました。
+
+主な柱となる作品は、Oddworld: Abe's Oddysee (1997, PlayStation / Windows)、Oddworld: Abe's Exoddus (1998, PlayStation / Windows)、Oddworld: Munch's Oddysee (2001, Xbox)、Oddworld: Stranger's Wrath (2005, Xbox)、Oddworld: New 'n' Tasty! (2014, PS4、その後 Windows / Xbox One / Wii U / Switch ほか)、そして Oddworld: Soulstorm (2021, PS4 / PS5 / Windows、その後 Xbox One / Xbox Series X|S / Switch) です。シリーズ全体では、Abe's Oddyseeが原点となる決定的な代表作として最も強く記憶されており、Stranger's Wrath、New 'n' Tasty!、Soulstormはそのほかの大きな分岐と再展開を示しています。</CustomColDescription>
+
+</variables>
+</theme>

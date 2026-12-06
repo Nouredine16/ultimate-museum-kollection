@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Time and Magik</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Level 9</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Time and Magik is a text adventure compilation by Level 9, gathering three fantasy adventures built around magic, time travel and puzzle-solving. It includes Lords of Time (1983, BBC Micro, ZX Spectrum, Commodore 64), Red Moon (1985, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum) and The Price of Magik (1986, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum).
+
+The compilation appeared as Time and Magik (1988, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC), updating Level 9's earlier parser adventures with revised presentation and a shared fantasy theme. Its games focus on exploration, object use and written descriptions rather than action.</CustomColDescription>
+
+<CustomColDescription lang="fr">Time and Magik est une compilation d'aventures textuelles de Level 9, réunissant trois aventures fantasy construites autour de la magie, du voyage dans le temps et de la résolution d'énigmes. Elle inclut Lords of Time (1983, BBC Micro, ZX Spectrum, Commodore 64), Red Moon (1985, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum) et The Price of Magik (1986, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum).
+
+La compilation est apparue sous le titre Time and Magik (1988, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC), mettant à jour les anciennes aventures à parseur de Level 9 avec une présentation revue et un thème fantasy commun. Ses jeux se concentrent sur l'exploration, l'utilisation d'objets et les descriptions écrites plutôt que sur l'action.</CustomColDescription>
+
+<CustomColDescription lang="es">Time and Magik es una compilación de aventuras de texto de Level 9, que reúne tres aventuras de fantasía construidas alrededor de magia, viajes en el tiempo y resolución de puzles. Incluye Lords of Time (1983, BBC Micro, ZX Spectrum, Commodore 64), Red Moon (1985, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum) y The Price of Magik (1986, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum).
+
+La compilación apareció como Time and Magik (1988, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC), actualizando las primeras aventuras con parser de Level 9 con presentación revisada y un tema de fantasía común. Sus juegos se centran en exploración, uso de objetos y descripciones escritas en lugar de acción.</CustomColDescription>
+
+<CustomColDescription lang="it">Time and Magik è una raccolta di avventure testuali di Level 9, che riunisce tre avventure fantasy costruite attorno a magia, viaggi nel tempo e risoluzione di enigmi. Include Lords of Time (1983, BBC Micro, ZX Spectrum, Commodore 64), Red Moon (1985, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum) e The Price of Magik (1986, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum).
+
+La compilation apparve come Time and Magik (1988, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC), aggiornando le prime avventure a parser di Level 9 con presentazione rivista e un tema fantasy comune. I suoi giochi si concentrano su esplorazione, uso di oggetti e descrizioni scritte più che sull'azione.</CustomColDescription>
+
+<CustomColDescription lang="pt">Time and Magik é uma compilação de aventuras de texto da Level 9, reunindo três aventuras de fantasia construídas em torno de magia, viagem no tempo e resolução de puzzles. Inclui Lords of Time (1983, BBC Micro, ZX Spectrum, Commodore 64), Red Moon (1985, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum) e The Price of Magik (1986, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum).
+
+A compilação apareceu como Time and Magik (1988, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC), atualizando as primeiras aventuras com parser da Level 9 com apresentação revista e um tema de fantasia comum. Os seus jogos focam-se em exploração, uso de objetos e descrições escritas em vez de ação.</CustomColDescription>
+
+<CustomColDescription lang="de">Time and Magik ist eine Textadventure-Compilation von Level 9, die drei Fantasy-Abenteuer rund um Magie, Zeitreisen und Rätsellösen sammelt. Sie enthält Lords of Time (1983, BBC Micro, ZX Spectrum, Commodore 64), Red Moon (1985, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum) und The Price of Magik (1986, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum).
+
+Die Compilation erschien als Time and Magik (1988, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) und aktualisierte Level 9s frühere Parser-Abenteuer mit überarbeiteter Präsentation und gemeinsamem Fantasy-Thema. Die Spiele konzentrieren sich auf Erkundung, Objektverwendung und geschriebene Beschreibungen statt auf Action.</CustomColDescription>
+
+<CustomColDescription lang="ru">Time and Magik - сборник текстовых приключений от Level 9, объединяющий три fantasy adventure, построенные вокруг магии, путешествий во времени и решения головоломок. Он включает Lords of Time (1983, BBC Micro, ZX Spectrum, Commodore 64), Red Moon (1985, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum) и The Price of Magik (1986, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum).
+
+Сборник вышел как Time and Magik (1988, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC), обновив ранние parser adventures Level 9 с переработанной презентацией и общей fantasy-темой. Эти игры сосредоточены на исследовании, использовании предметов и письменных описаниях, а не на action.</CustomColDescription>
+
+<CustomColDescription lang="pl">Time and Magik to kompilacja tekstowych przygodówek od Level 9, zbierająca trzy fantasy adventure zbudowane wokół magii, podróży w czasie i rozwiązywania zagadek. Obejmuje Lords of Time (1983, BBC Micro, ZX Spectrum, Commodore 64), Red Moon (1985, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum) i The Price of Magik (1986, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum).
+
+Kompilacja ukazała się jako Time and Magik (1988, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC), odświeżając wcześniejsze parser adventures Level 9 z poprawioną prezentacją i wspólnym motywem fantasy. Gry skupiają się na eksploracji, używaniu przedmiotów i opisach tekstowych zamiast akcji.</CustomColDescription>
+
+<CustomColDescription lang="ja">Time and MagikはLevel 9によるテキストアドベンチャーのコンピレーションで、魔法、時間旅行、謎解きを軸にした三つのfantasy adventuresを収録している。Lords of Time (1983, BBC Micro, ZX Spectrum, Commodore 64)、Red Moon (1985, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum)、The Price of Magik (1986, Amstrad CPC, BBC Micro, Commodore 64, ZX Spectrum)を含む。
+
+コンピレーションはTime and Magik (1988, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC)として登場し、Level 9の初期parser adventuresを、改訂された演出と共通のfantasyテーマで更新した。これらのゲームはactionではなく、探索、アイテム使用、文章による描写を中心にしている。</CustomColDescription>
+
+</variables>
+</theme>

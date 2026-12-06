@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Master of Monsters</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>SystemSoft</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Master of Monsters is a Japanese turn-based strategy series by SystemSoft, built around summoning monsters, capturing towers and protecting a master unit on hex-based maps. The key titles are Master of Monsters (1991) on PC-9801, MSX, PC-8801, Sharp X1, PC Engine CD and Mega Drive, then Master of Monsters: Disciples of Gaia (1998) on PlayStation, with later Japanese entries continuing the series on Windows.</CustomColDescription>
+
+<CustomColDescription lang="fr">Master of Monsters est une série japonaise de stratégie au tour par tour de SystemSoft, construite autour de l’invocation de monstres, de la capture de tours et de la protection d’une unité maître sur des cartes en hexagones. Les titres principaux sont Master of Monsters (1991) sur PC-9801, MSX, PC-8801, Sharp X1, PC Engine CD et Mega Drive, puis Master of Monsters: Disciples of Gaia (1998) sur PlayStation, avant que la série ne continue au Japon sur Windows.</CustomColDescription>
+
+<CustomColDescription lang="es">Master of Monsters es una serie japonesa de estrategia por turnos de SystemSoft, construida en torno a invocar monstruos, capturar torres y proteger una unidad maestra en mapas hexagonales. Los títulos principales son Master of Monsters (1991) en PC-9801, MSX, PC-8801, Sharp X1, PC Engine CD y Mega Drive, y después Master of Monsters: Disciples of Gaia (1998) en PlayStation, con posteriores entregas japonesas que continuaron la serie en Windows.</CustomColDescription>
+
+<CustomColDescription lang="it">Master of Monsters è una serie giapponese di strategia a turni di SystemSoft, costruita attorno all’evocazione di mostri, alla conquista di torri e alla protezione di un’unità master su mappe esagonali. I titoli principali sono Master of Monsters (1991) su PC-9801, MSX, PC-8801, Sharp X1, PC Engine CD e Mega Drive, poi Master of Monsters: Disciples of Gaia (1998) su PlayStation, con successive uscite giapponesi che hanno continuato la serie su Windows.</CustomColDescription>
+
+<CustomColDescription lang="pt">Master of Monsters é uma série japonesa de estratégia por turnos da SystemSoft, construída em torno da invocação de monstros, da captura de torres e da proteção de uma unidade mestre em mapas hexagonais. Os títulos principais são Master of Monsters (1991) no PC-9801, MSX, PC-8801, Sharp X1, PC Engine CD e Mega Drive, e depois Master of Monsters: Disciples of Gaia (1998) na PlayStation, com entradas japonesas posteriores a continuarem a série em Windows.</CustomColDescription>
+
+<CustomColDescription lang="de">Master of Monsters ist eine japanische rundenbasierte Strategieserie von SystemSoft, die auf das Beschwören von Monstern, das Erobern von Türmen und den Schutz einer Meistereinheit auf hexagonalen Karten aufbaut. Die wichtigsten Titel sind Master of Monsters (1991) für PC-9801, MSX, PC-8801, Sharp X1, PC Engine CD und Mega Drive sowie danach Master of Monsters: Disciples of Gaia (1998) für PlayStation, während spätere japanische Teile die Reihe auf Windows fortsetzten.</CustomColDescription>
+
+<CustomColDescription lang="ru">Master of Monsters - это японская серия пошаговых стратегий от SystemSoft, построенная вокруг призыва монстров, захвата башен и защиты главного юнита на гексагональных картах. Основные игры серии - Master of Monsters (1991) на PC-9801, MSX, PC-8801, Sharp X1, PC Engine CD и Mega Drive, а затем Master of Monsters: Disciples of Gaia (1998) на PlayStation, после чего серия продолжилась в Японии на Windows.</CustomColDescription>
+
+<CustomColDescription lang="pl">Master of Monsters to japońska seria strategii turowych od SystemSoft, oparta na przyzywaniu potworów, przejmowaniu wież i ochronie jednostki mistrza na heksagonalnych mapach. Najważniejsze tytuły to Master of Monsters (1991) na PC-9801, MSX, PC-8801, Sharp X1, PC Engine CD i Mega Drive, a następnie Master of Monsters: Disciples of Gaia (1998) na PlayStation, po czym seria była dalej rozwijana w Japonii na Windows.</CustomColDescription>
+
+<CustomColDescription lang="ja">Master of Monstersは、SystemSoftによる日本のターン制ストラテジーシリーズで、六角形マップ上でモンスターを召喚し、塔を奪い合い、マスターユニットを守ることを軸にしています。主要作品は、PC-9801、MSX、PC-8801、Sharp X1、PC Engine CD、Mega DriveのMaster of Monsters (1991)、そしてPlayStationのMaster of Monsters: Disciples of Gaia (1998) で、その後も日本ではWindows向けにシリーズが続きました。</CustomColDescription>
+
+</variables>
+</theme>

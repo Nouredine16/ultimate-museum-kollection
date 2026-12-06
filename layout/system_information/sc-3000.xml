@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Sega SC-3000 is a home computer manufactured by Sega and released in Japan in July 1983, on the same day as the SG-1000 console. It uses the same gaming hardware base, but adds a keyboard, cassette interface and BASIC programming support.
+
+The SC-3000 features a Z80A CPU at 3.58 MHz, 2 KB of RAM expandable to 32 KB, 16 KB of VRAM, a TI TMS9918A video chip and a TI SN76489 sound chip. The original model came with a low-profile rubber keyboard. A later version, the SC-3000H, offered the same technical specifications in a more practical form factor, with a larger hard plastic keyboard better suited for typing and programming.
+
+All SG-1000 cartridges are compatible with the SC-3000 and SC-3000H, while cassette software is exclusive to the computer line. The system was sold in Japan, Australia, New Zealand and selected European markets, but never officially released in North America.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le Sega SC-3000 est un ordinateur domestique fabriqué par Sega et sorti au Japon en juillet 1983, le même jour que la console SG-1000. Il utilise la même base matérielle de jeu, mais ajoute un clavier, une interface cassette et la prise en charge de la programmation BASIC.
+
+Le SC-3000 possède un processeur Z80A à 3,58 MHz, 2 Ko de RAM extensibles à 32 Ko, 16 Ko de VRAM, une puce vidéo TI TMS9918A et une puce sonore TI SN76489. Le modèle original était équipé d’un clavier en caoutchouc à profil bas. Une version ultérieure, le SC-3000H, proposait les mêmes caractéristiques techniques dans un format plus pratique, avec un clavier rigide en plastique plus grand et mieux adapté à la saisie et à la programmation.
+
+Toutes les cartouches SG-1000 sont compatibles avec le SC-3000 et le SC-3000H, tandis que les logiciels sur cassette sont exclusifs à la gamme d’ordinateurs. Le système fut vendu au Japon, en Australie, en Nouvelle-Zélande et dans certains marchés européens, mais ne sortit jamais officiellement en Amérique du Nord.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der Sega SC-3000 ist ein von Sega hergestellter Heimcomputer, der im Juli 1983 in Japan am selben Tag wie die SG-1000-Konsole veröffentlicht wurde. Er nutzt dieselbe Spielehardwarebasis, ergänzt sie aber um eine Tastatur, eine Kassetten-Schnittstelle und BASIC-Programmierunterstützung.
+
+Der SC-3000 besitzt eine Z80A CPU mit 3,58 MHz, 2 KB RAM, erweiterbar auf 32 KB, 16 KB VRAM, einen TI TMS9918A Videochip und einen TI SN76489 Soundchip. Das ursprüngliche Modell hatte eine flache Gummitastatur. Eine spätere Version, der SC-3000H, bot dieselben technischen Daten in einem praktischeren Formfaktor, mit einer größeren Hartplastik-Tastatur, die besser zum Schreiben und Programmieren geeignet war.
+
+Alle SG-1000-Cartridges sind mit dem SC-3000 und dem SC-3000H kompatibel, während Kassetten-Software der Computerreihe vorbehalten ist. Das System wurde in Japan, Australien, Neuseeland und ausgewählten europäischen Märkten verkauft, erschien aber nie offiziell in Nordamerika.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El Sega SC-3000 es un ordenador doméstico fabricado por Sega y lanzado en Japón en julio de 1983, el mismo día que la consola SG-1000. Utiliza la misma base de hardware de juego, pero añade un teclado, una interfaz de casete y soporte para programación en BASIC.
+
+El SC-3000 cuenta con una CPU Z80A a 3,58 MHz, 2 KB de RAM ampliables a 32 KB, 16 KB de VRAM, un chip de vídeo TI TMS9918A y un chip de sonido TI SN76489. El modelo original venía con un teclado de goma de perfil bajo. Una versión posterior, el SC-3000H, ofrecía las mismas especificaciones técnicas en un formato más práctico, con un teclado rígido de plástico más grande y mejor adaptado para escribir y programar.
+
+Todos los cartuchos SG-1000 son compatibles con el SC-3000 y el SC-3000H, mientras que el software en casete es exclusivo de la línea de ordenadores. El sistema se vendió en Japón, Australia, Nueva Zelanda y algunos mercados europeos, pero nunca fue lanzado oficialmente en Norteamérica.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Sega SC-3000 è un home computer prodotto da Sega e pubblicato in Giappone nel luglio 1983, lo stesso giorno della console SG-1000. Utilizza la stessa base hardware da gioco, ma aggiunge una tastiera, un’interfaccia per cassette e il supporto alla programmazione in BASIC.
+
+L’SC-3000 monta una CPU Z80A a 3,58 MHz, 2 KB di RAM espandibili a 32 KB, 16 KB di VRAM, un chip video TI TMS9918A e un chip audio TI SN76489. Il modello originale era dotato di una tastiera in gomma a basso profilo. Una versione successiva, l’SC-3000H, offriva le stesse caratteristiche tecniche in un formato più pratico, con una tastiera rigida in plastica più grande e più adatta alla scrittura e alla programmazione.
+
+Tutte le cartucce SG-1000 sono compatibili con l’SC-3000 e l’SC-3000H, mentre il software su cassetta è esclusivo della linea di computer. Il sistema fu venduto in Giappone, Australia, Nuova Zelanda e in alcuni mercati europei, ma non fu mai pubblicato ufficialmente in Nord America.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O Sega SC-3000 é um computador doméstico fabricado pela Sega e lançado no Japão em julho de 1983, no mesmo dia que o console SG-1000. Ele usa a mesma base de hardware de jogos, mas acrescenta um teclado, uma interface de cassete e suporte à programação em BASIC.
+
+O SC-3000 possui uma CPU Z80A a 3,58 MHz, 2 KB de RAM expansíveis para 32 KB, 16 KB de VRAM, um chip de vídeo TI TMS9918A e um chip de som TI SN76489. O modelo original vinha com um teclado de borracha de perfil baixo. Uma versão posterior, o SC-3000H, oferecia as mesmas especificações técnicas em um formato mais prático, com um teclado rígido de plástico maior e mais adequado para digitação e programação.
+
+Todos os cartuchos do SG-1000 são compatíveis com o SC-3000 e o SC-3000H, enquanto o software em cassete é exclusivo da linha de computadores. O sistema foi vendido no Japão, Austrália, Nova Zelândia e em alguns mercados europeus, mas nunca foi lançado oficialmente na América do Norte.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Sega SC-3000 - домашний компьютер, произведенный Sega и выпущенный в Японии в июле 1983 года, в тот же день, что и консоль SG-1000. Он использует ту же игровую аппаратную базу, но добавляет клавиатуру, кассетный интерфейс и поддержку программирования на BASIC.
+
+SC-3000 оснащен процессором Z80A с частотой 3,58 МГц, 2 КБ ОЗУ с возможностью расширения до 32 КБ, 16 КБ видеопамяти, видеочипом TI TMS9918A и звуковым чипом TI SN76489. Оригинальная модель имела низкопрофильную резиновую клавиатуру. Более поздняя версия, SC-3000H, предлагала те же технические характеристики в более практичном форм-факторе, с более крупной жесткой пластиковой клавиатурой, лучше подходящей для набора текста и программирования.
+
+Все картриджи SG-1000 совместимы с SC-3000 и SC-3000H, тогда как кассетное программное обеспечение является эксклюзивным для компьютерной линейки. Система продавалась в Японии, Австралии, Новой Зеландии и на отдельных европейских рынках, но никогда официально не выпускалась в Северной Америке.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Sega SC-3000 to komputer domowy wyprodukowany przez Segę i wydany w Japonii w lipcu 1983 roku, tego samego dnia co konsola SG-1000. Wykorzystuje tę samą bazę sprzętową do gier, ale dodaje klawiaturę, interfejs kasetowy oraz obsługę programowania w BASIC-u.
+
+SC-3000 ma procesor Z80A taktowany zegarem 3,58 MHz, 2 KB RAM z możliwością rozszerzenia do 32 KB, 16 KB VRAM, układ wideo TI TMS9918A oraz układ dźwiękowy TI SN76489. Oryginalny model miał niskoprofilową gumową klawiaturę. Późniejsza wersja, SC-3000H, oferowała te same parametry techniczne w bardziej praktycznej obudowie, z większą twardą klawiaturą z plastiku, lepiej przystosowaną do pisania i programowania.
+
+Wszystkie kartridże SG-1000 są kompatybilne z SC-3000 i SC-3000H, natomiast oprogramowanie na kasetach jest dostępne wyłącznie dla tej linii komputerów. System był sprzedawany w Japonii, Australii, Nowej Zelandii oraz na wybranych rynkach europejskich, ale nigdy nie został oficjalnie wydany w Ameryce Północnej.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Sega SC-3000 is een homecomputer die door Sega werd geproduceerd en in juli 1983 in Japan werd uitgebracht, op dezelfde dag als de SG-1000-console. Hij gebruikt dezelfde spelhardwarebasis, maar voegt een toetsenbord, een cassette-interface en ondersteuning voor BASIC-programmering toe.
+
+De SC-3000 heeft een Z80A CPU op 3,58 MHz, 2 KB RAM uitbreidbaar tot 32 KB, 16 KB VRAM, een TI TMS9918A videochip en een TI SN76489 geluidschip. Het oorspronkelijke model had een laag rubberen toetsenbord. Een latere versie, de SC-3000H, bood dezelfde technische specificaties in een praktischer vormfactor, met een groter hard plastic toetsenbord dat beter geschikt was voor typen en programmeren.
+
+Alle SG-1000-cartridges zijn compatibel met de SC-3000 en SC-3000H, terwijl cassette-software exclusief is voor de computerlijn. Het systeem werd verkocht in Japan, Australië, Nieuw-Zeeland en geselecteerde Europese markten, maar werd nooit officieel uitgebracht in Noord-Amerika.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Sega SC-3000は、Segaが製造し、1983年7月に日本でSG-1000コンソールと同じ日に発売された家庭用コンピューターです。同じゲーム用ハードウェア基盤を使用しながら、キーボード、カセットインターフェース、BASICプログラミング機能を追加しています。
+
+SC-3000は、3.58 MHzで動作するZ80A CPU、32 KBまで拡張可能な2 KBのRAM、16 KBのVRAM、TI TMS9918Aビデオチップ、TI SN76489サウンドチップを搭載しています。初代モデルは低背のゴム製キーボードを備えていました。後期モデルのSC-3000Hは、同じ技術仕様をより実用的な本体形状で提供し、入力やプログラミングにより適した大型の硬質プラスチック製キーボードを採用しています。
+
+すべてのSG-1000カートリッジはSC-3000およびSC-3000Hと互換性がありますが、カセットソフトウェアはこのコンピューターライン専用です。このシステムは日本、オーストラリア、ニュージーランド、一部のヨーロッパ市場で販売されましたが、北米では正式に発売されませんでした。</SystemDescription>
+
+</variables>
+</theme>

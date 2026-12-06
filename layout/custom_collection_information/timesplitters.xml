@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>TimeSplitters</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Free Radical Design</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>TimeSplitters is a first-person shooter series by Free Radical Design, built around time travel, fast arcade shooting, split-screen multiplayer and a large cast from different eras. TimeSplitters (2000, PS2) introduced the format with short missions, bots and a flexible map editor.
+
+The series expanded with TimeSplitters 2 (2002, PS2, GameCube, Xbox), adding stronger story missions and more varied historical settings. TimeSplitters: Future Perfect (2005, PS2, GameCube, Xbox) gave the series a more direct narrative around Cortez while keeping multiplayer, challenges and its offbeat humor.</CustomColDescription>
+
+<CustomColDescription lang="fr">TimeSplitters est une série de first-person shooter de Free Radical Design, construite autour du voyage dans le temps, du tir arcade rapide, du multijoueur en écran partagé et d'un large casting venu de différentes époques. TimeSplitters (2000, PS2) a introduit la formule avec des missions courtes, des bots et un éditeur de cartes flexible.
+
+La série s'est développée avec TimeSplitters 2 (2002, PS2, GameCube, Xbox), ajoutant des missions scénarisées plus solides et des contextes historiques plus variés. TimeSplitters: Future Perfect (2005, PS2, GameCube, Xbox) a donné à la série une narration plus directe autour de Cortez tout en gardant le multijoueur, les défis et son humour décalé.</CustomColDescription>
+
+<CustomColDescription lang="es">TimeSplitters es una serie de first-person shooter de Free Radical Design, construida alrededor de viajes en el tiempo, disparos arcade rápidos, multijugador en pantalla dividida y un gran reparto de distintas épocas. TimeSplitters (2000, PS2) introdujo la fórmula con misiones cortas, bots y un editor de mapas flexible.
+
+La serie se expandió con TimeSplitters 2 (2002, PS2, GameCube, Xbox), añadiendo misiones de historia más fuertes y escenarios históricos más variados. TimeSplitters: Future Perfect (2005, PS2, GameCube, Xbox) dio a la serie una narrativa más directa en torno a Cortez mientras mantenía el multijugador, los desafíos y su humor excéntrico.</CustomColDescription>
+
+<CustomColDescription lang="it">TimeSplitters è una serie first-person shooter di Free Radical Design, costruita attorno a viaggi nel tempo, shooting arcade rapido, multigiocatore a schermo diviso e un grande cast da epoche diverse. TimeSplitters (2000, PS2) introdusse la formula con missioni brevi, bot e un editor di mappe flessibile.
+
+La serie si espanse con TimeSplitters 2 (2002, PS2, GameCube, Xbox), aggiungendo missioni narrative più forti e ambientazioni storiche più varie. TimeSplitters: Future Perfect (2005, PS2, GameCube, Xbox) diede alla serie una narrazione più diretta attorno a Cortez mantenendo multiplayer, sfide e il suo umorismo bizzarro.</CustomColDescription>
+
+<CustomColDescription lang="pt">TimeSplitters é uma série de first-person shooter da Free Radical Design, construída em torno de viagens no tempo, tiro arcade rápido, multijogador em ecrã dividido e um grande elenco de diferentes eras. TimeSplitters (2000, PS2) introduziu a fórmula com missões curtas, bots e um editor de mapas flexível.
+
+A série expandiu-se com TimeSplitters 2 (2002, PS2, GameCube, Xbox), adicionando missões de história mais fortes e cenários históricos mais variados. TimeSplitters: Future Perfect (2005, PS2, GameCube, Xbox) deu à série uma narrativa mais direta em torno de Cortez enquanto mantinha multijogador, desafios e o seu humor excêntrico.</CustomColDescription>
+
+<CustomColDescription lang="de">TimeSplitters ist eine First-Person-Shooter-Serie von Free Radical Design, aufgebaut rund um Zeitreisen, schnelles Arcade-Shooting, Split-Screen-Mehrspieler und eine große Besetzung aus verschiedenen Epochen. TimeSplitters (2000, PS2) führte die Formel mit kurzen Missionen, Bots und einem flexiblen Karteneditor ein.
+
+Die Serie wurde mit TimeSplitters 2 (2002, PS2, GameCube, Xbox) erweitert und fügte stärkere Story-Missionen sowie vielfältigere historische Schauplätze hinzu. TimeSplitters: Future Perfect (2005, PS2, GameCube, Xbox) gab der Serie eine direktere Erzählung rund um Cortez, behielt aber Mehrspieler, Herausforderungen und ihren schrägen Humor bei.</CustomColDescription>
+
+<CustomColDescription lang="ru">TimeSplitters - серия first-person shooter от Free Radical Design, построенная вокруг time travel, быстрого arcade shooting, split-screen multiplayer и большого состава персонажей из разных эпох. TimeSplitters (2000, PS2) ввела формат с короткими миссиями, bots и гибким map editor.
+
+Серия расширилась с TimeSplitters 2 (2002, PS2, GameCube, Xbox), добавив более сильные story missions и более разнообразные исторические settings. TimeSplitters: Future Perfect (2005, PS2, GameCube, Xbox) дала серии более прямой сюжет вокруг Cortez, сохранив multiplayer, challenges и свой offbeat humor.</CustomColDescription>
+
+<CustomColDescription lang="pl">TimeSplitters to seria first-person shooter od Free Radical Design, zbudowana wokół time travel, szybkiego arcade shooting, split-screen multiplayer i dużej obsady z różnych epok. TimeSplitters (2000, PS2) wprowadziło format z krótkimi misjami, bots i elastycznym map editor.
+
+Seria rozwinęła się wraz z TimeSplitters 2 (2002, PS2, GameCube, Xbox), dodając mocniejsze story missions i bardziej zróżnicowane historyczne settings. TimeSplitters: Future Perfect (2005, PS2, GameCube, Xbox) dało serii bardziej bezpośrednią narrację wokół Cortez, zachowując multiplayer, challenges i swój offbeat humor.</CustomColDescription>
+
+<CustomColDescription lang="ja">TimeSplittersはFree Radical Designによるfirst-person shooterシリーズで、time travel、高速なarcade shooting、split-screen multiplayer、さまざまな時代の大きなキャストを中心にしている。TimeSplitters (2000, PS2)は、短いミッション、bots、柔軟なmap editorで形式を導入した。
+
+シリーズはTimeSplitters 2 (2002, PS2, GameCube, Xbox)で広がり、より強いstory missionsと多様な歴史的settingsを追加した。TimeSplitters: Future Perfect (2005, PS2, GameCube, Xbox)は、multiplayer、challenges、offbeat humorを保ちながら、Cortezを中心としたより直接的な物語を与えた。</CustomColDescription>
+
+</variables>
+</theme>

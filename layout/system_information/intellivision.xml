@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Intellivision is a home video game console released by Mattel Electronics in 1979. The name Intellivision is a portmanteau of "intelligent television". Development of the console began in 1977, the same year as the introduction of its main competitor, the Atari 2600. From 1980 to 1983 over 3 million Intellivision units were sold. In 1984 Mattel sold their video game assets to a former Mattel Electronics executive and investors who formed an entity that became INTV Corporation. Games development, which had started in 1978, continued until 1990 when the Intellivision was discontinued.
+
+In 2009, video game website IGN named the Intellivision the No. 14 greatest video game console of all time. It remained Mattel's only video game console until the release of the HyperScan in 2006.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Intellivision – konsola gier wideo drugiej generacji wydana przez Mattel Electronics w 1979 roku. Nazwa Intellivision pochodzi od skrzyżowania słów "intelligent television". Druga najlepiej sprzedająca się konsola drugiej generacji (po Atari 2600), sprzedano ją w około 3 milionach egzemplarzy, wydano na nią 125 gier.
+
+Dane techniczne:
+- 16-bitowy procesor General Instrument CP1600 894.886 kHz, 1 mHz w wersji PAL/SECAM
+- RAM: 1465 bitów
+- ROM: 7168 bitów
+- Chip graficzny: General Instrument AY-3-8900/AY-3-8900-1
+- Rozdzielczość 159x96 pikseli
+- 16-kolorowa paleta
+- Maksymalna liczba spritów - 8
+- Chip audio: General Instrument AY-3-8914
+- Trzy kanały dźwięku w tym generator szumu(noise)</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Игровая приставка, выпущенная на рынок компанией Mattel в 1979 году. Разработка консоли началась в 1978 году, менее чем через год после выхода её основного конкурента — Atari 2600. Название «Intellivision» составлено из слов «intelligent television» — «интеллектуальное телевидение».
+
+Создание Intellivision началось, как и в случае с многими другими игровыми приставками 80-х годов, под влиянием высоких продаж Atari VCS. Сбросить короля с трона компания Mattel намеревалась при помощи достаточно продвинутой по тем временам графики, неплохих игр (по большей части спортивных) и главной «опции» — дополнительной клавиатуры, превращавшей детскую игрушку в полновесный домашний компьютер.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">La Intellivision es una videoconsola doméstica lanzada por Mattel Electronics en 1979. El nombre Intellivision es un portmanteau de "televisión inteligente". El desarrollo de la consola comenzó en 1977, el mismo año en que se presentó su principal competidora, la Atari 2600. Entre 1980 y 1983 se vendieron más de 3 millones de unidades de Intellivision. En 1984, Mattel vendió sus activos de videojuegos a un antiguo ejecutivo de Mattel Electronics y a inversores que formaron una entidad que se convirtió en INTV Corporation. El desarrollo de juegos, que había comenzado en 1978, continuó hasta 1990, año en que se dejó de fabricar la Intellivision.
+
+En 2009, el sitio web de videojuegos IGN nombró a la Intellivision la videoconsola número 14 de todos los tiempos. Siguió siendo la única videoconsola de Mattel hasta el lanzamiento de la HyperScan en 2006.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Das Intellivision ist eine Videospielkonsole für den Heimgebrauch, die 1979 von Mattel Electronics auf den Markt gebracht wurde. Der Name Intellivision ist ein Portmanteau von "intelligent television". Die Entwicklung der Konsole begann 1977, im selben Jahr wie die Einführung ihres Hauptkonkurrenten, des Atari 2600. Von 1980 bis 1983 wurden über 3 Millionen Intellivision-Geräte verkauft. 1984 verkaufte Mattel seine Videospiel-Aktiva an eine ehemalige Führungskraft von Mattel Electronics und Investoren, die ein Unternehmen gründeten, das zur INTV Corporation wurde. Die Entwicklung von Spielen, die 1978 begonnen hatte, wurde bis 1990 fortgesetzt, als das Intellivision eingestellt wurde.
+
+Im Jahr 2009 kürte die Videospiel-Website IGN das Intellivision zur Nr. 14 der besten Videospielkonsolen aller Zeiten. Sie blieb die einzige Videospielkonsole von Mattel bis zur Veröffentlichung des HyperScan im Jahr 2006.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">L'Intellivision est une console de jeux vidéo de salon commercialisée par Mattel Electronics en 1979. Le nom Intellivision est un portmanteau de "intelligent television" (télévision intelligente). Le développement de la console a commencé en 1977, la même année que l'introduction de son principal concurrent, l'Atari 2600. De 1980 à 1983, plus de 3 millions d'Intellivision ont été vendues. En 1984, Mattel a vendu ses actifs dans le domaine des jeux vidéo à un ancien cadre de Mattel Electronics et à des investisseurs qui ont formé une entité qui est devenue INTV Corporation. Le développement des jeux, qui avait commencé en 1978, s'est poursuivi jusqu'en 1990, date à laquelle l'Intellivision a été abandonnée.
+
+En 2009, le site web de jeux vidéo IGN a désigné l'Intellivision comme la 14e plus grande console de jeux vidéo de tous les temps. Elle est restée la seule console de jeux vidéo de Mattel jusqu'à la sortie de l'HyperScan en 2006.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">L'Intellivision è una console per videogiochi domestica rilasciata da Mattel Electronics nel 1979. Il nome Intellivision è una crasi di "intelligent television". Lo sviluppo della console iniziò nel 1977, lo stesso anno dell'introduzione del suo principale concorrente, l'Atari 2600. Dal 1980 al 1983 sono state vendute oltre 3 milioni di unità Intellivision. Nel 1984 Mattel vendette i propri asset videoludici a un ex dirigente di Mattel Electronics e a degli investitori che formarono un'entità che divenne INTV Corporation. Lo sviluppo dei giochi, iniziato nel 1978, continuò fino al 1990, quando l'Intellivision fu dismesso.
+
+Nel 2009, il sito web di videogiochi IGN ha nominato l'Intellivision la più grande console per videogiochi di tutti i tempi. Rimase l'unica console per videogiochi di Mattel fino all'uscita dell'HyperScan nel 2006.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Intellivision – console de videogame de segunda geração lançada pela Mattel Electronics em 1979. O nome Intellivision vem da junção das palavras "intelligent television". A segunda console mais vendida da segunda geração (após o Atari 2600), foram vendidas cerca de 3 milhões de unidades, com 125 jogos lançados para ela.
+
+Especificações:
+- Processador de 16 bits General Instrument CP1600 894.886 kHz, 1 MHz na versão PAL/SECAM
+- RAM: 1465 bits
+- ROM: 7168 bits
+- Chip gráfico: General Instrument AY-3-8900/AY-3-8900-1
+- Resolução de 159x96 pixels
+- Paleta de 16 cores
+- Número máximo de sprites - 8
+- Chip de áudio: General Instrument AY-3-8914
+- Três canais de áudio incluindo um gerador de ruído (noise)</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Intellivision, een woord gevormd door Intelligent Television, is een videospelconsole die in 1979 door Mattel werd geproduceerd. Het was de eerste die een serieuze bedreiging vormde voor de dominantie van Atari en haar 2600. In een reclamecampagne werden de mogelijkheden van de Atari 2600 genadeloos vergeleken met die van de Intellivision.</SystemDescription>
+
+<!-- ca -->
+<SystemDescription lang="ca">L'Intellivision és una consola de videojocs llançada per Mattel el 1979 a un preu de llançament de 299 dòlars als Estats Units. Va ser una de les primeres consoles de segona generació i va competir amb l'Atari 2600. 
+
+Comptava amb un processador General Instrument CP1610 a 894 kHz i tenia 16 KB de memòria RAM. Al llarg de la seva vida útil es van llançar més de 125 títols i alguns dels més populars van ser Astrosmash, Night Stalker i Major League Baseball.</SystemDescription>
+
+<!-- eu -->
+<SystemDescription lang="eu">Intellivision Mattel-ek argitaratu zuen bideo-joko konsola bat da, 1979an, $299 dolarren prezioan, Ameriketako Estatu Batuetan. Bigarren belaunaldiaren lehenengo konsolenetako bat izan zen eta Atari 2600arekin lehiatu zuen. 
+
+General Instrument CP1610 prozesadore bat hartzen zuen 894 kHz-en eta 16 KB RAM memoria zuen. Bere bizitza-ziklo osokoan, 125 baino joko gehiago argitaratu ziren eta hainbat popular izan ziren, hala nola Astrosmash, Night Stalker eta Major League Baseball.</SystemDescription>
+
+<!-- Chinese -->
+<SystemDescription lang="zh">Intellivision 是由Mattel于1979年推出的一款游戏机，美国售价为299美元。它是第二代游戏机之一，与Atari 2600竞争。它配备了一颗General Instrument CP1610处理器，频率为894 kHz，有16 KB的RAM。在它的使用寿命期内发布了125个以上的游戏，其中一些最受欢迎的游戏包括 Astrosmash，Night Stalker和Major League Baseball。</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Mattelが1979年に発売したIntellivisionは、アメリカでの発売価格が299ドルで、第2世代の最初期のコンソールの1つであり、Atari 2600と競合しました。General Instrument CP1610プロセッサーを894 kHzで搭載し、16 KBのRAMを持っていました。その寿命の間に125以上のタイトルがリリースされ、最も人気のあるタイトルのいくつかはAstrosmash、Night Stalker、Major League Baseballでした。</SystemDescription>
+
+</variables>
+</theme>

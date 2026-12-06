@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Section Z</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Section Z is Capcom's early sci-fi shooter line, built around jetpack movement, maze-like space corridors and alternating horizontal and vertical scrolling. Its core versions are Section Z (1985, arcade) and the later NES and Famicom Disk System versions, with the arcade original and the NES release standing as the two best-known forms of the game.
+
+The arcade version is remembered for its alphabet-based route through the Balangool base and its left-right shooting mechanic, while the NES version reworked the formula into a more exploratory structure with branching sections and progression choices. The line stayed very small, but Section Z remains one of Capcom's notable mid-1980s shooters.</CustomColDescription>
+
+<CustomColDescription lang="fr">Section Z est la première ligne de shoot 'em up science-fiction de Capcom, construite autour d'un déplacement au jetpack, de couloirs spatiaux en forme de labyrinthe et d'une alternance entre défilement horizontal et vertical. Ses versions centrales sont Section Z (1985, arcade) puis les versions NES et Famicom Disk System, l'arcade original et la version NES restant les deux formes les plus connues du jeu.
+
+La version arcade est surtout retenue pour son parcours alphabétique à travers la base Balangool et sa mécanique de tir gauche-droite, tandis que la version NES retravaille la formule avec une structure plus axée sur l'exploration, des sections à embranchements et des choix de progression. La série est restée très réduite, mais Section Z demeure l'un des shoot 'em up marquants de Capcom au milieu des années 1980.</CustomColDescription>
+
+<CustomColDescription lang="es">Section Z es la primera línea de shooters de ciencia ficción de Capcom, construida en torno al movimiento con jetpack, corredores espaciales laberínticos y un desplazamiento alterno horizontal y vertical. Sus versiones centrales son Section Z (1985, arcade) y las posteriores versiones de NES y Famicom Disk System, siendo el original arcade y la versión de NES las dos formas más conocidas del juego.
+
+La versión arcade es recordada por su recorrido alfabético a través de la base Balangool y por su mecánica de disparo izquierda-derecha, mientras que la versión de NES rehízo la fórmula con una estructura más exploratoria, secciones ramificadas y elecciones de progresión. La línea siguió siendo muy pequeña, pero Section Z sigue siendo uno de los shooters destacados de Capcom de mediados de los años 1980.</CustomColDescription>
+
+<CustomColDescription lang="it">Section Z è la prima linea di shooter fantascientifici di Capcom, costruita attorno al movimento con jetpack, corridoi spaziali simili a un labirinto e alternanza tra scrolling orizzontale e verticale. Le sue versioni centrali sono Section Z (1985, arcade) e le successive versioni per NES e Famicom Disk System, con l'originale arcade e la versione NES che restano le due forme più note del gioco.
+
+La versione arcade è ricordata per il suo percorso alfabetico attraverso la base Balangool e per la sua meccanica di sparo sinistra-destra, mentre la versione NES rielabora la formula con una struttura più esplorativa, sezioni ramificate e scelte di progressione. La linea è rimasta molto piccola, ma Section Z resta uno degli shooter più notevoli di Capcom della metà degli anni 1980.</CustomColDescription>
+
+<CustomColDescription lang="pt">Section Z é a primeira linha de shooters de ficção científica da Capcom, construída em torno do movimento com jetpack, corredores espaciais labirínticos e scrolling alternado horizontal e vertical. As suas versões centrais são Section Z (1985, arcade) e as versões posteriores para NES e Famicom Disk System, sendo o original arcade e a versão NES as duas formas mais conhecidas do jogo.
+
+A versão arcade é lembrada pelo seu percurso alfabético através da base Balangool e pela sua mecânica de disparo esquerda-direita, enquanto a versão NES retrabalhou a fórmula com uma estrutura mais exploratória, secções ramificadas e escolhas de progressão. A linha manteve-se muito pequena, mas Section Z continua a ser um dos shooters mais marcantes da Capcom de meados dos anos 1980.</CustomColDescription>
+
+<CustomColDescription lang="de">Section Z ist Capcoms frühe Science-Fiction-Shooter-Reihe, aufgebaut um Jetpack-Bewegung, labyrinthartige Weltraumkorridore und abwechselnd horizontales und vertikales Scrolling. Ihre zentralen Versionen sind Section Z (1985, Arcade) sowie die späteren NES- und Famicom-Disk-System-Fassungen, wobei das Arcade-Original und die NES-Version die beiden bekanntesten Formen des Spiels sind.
+
+Die Arcade-Version ist vor allem für ihre alphabetische Route durch die Balangool-Basis und ihre Links-Rechts-Schussmechanik bekannt, während die NES-Version die Formel in eine stärker auf Erkundung ausgelegte Struktur mit verzweigten Abschnitten und Fortschrittsentscheidungen umarbeitete. Die Reihe blieb sehr klein, doch Section Z zählt weiterhin zu Capcoms markanten Shootern der Mitte der 1980er Jahre.</CustomColDescription>
+
+<CustomColDescription lang="ru">Section Z - это ранняя научно-фантастическая линейка шутеров Capcom, построенная вокруг перемещения с реактивным ранцем, лабиринтных космических коридоров и чередования горизонтального и вертикального скроллинга. Её основные версии - Section Z (1985, arcade), а также более поздние версии для NES и Famicom Disk System, при этом оригинальная arcade-версия и версия для NES остаются двумя самыми известными вариантами игры.
+
+Аркадная версия запомнилась своим маршрутом по буквенным секциям базы Balangool и механикой стрельбы влево и вправо, тогда как версия для NES переработала формулу в более исследовательскую структуру с разветвлёнными секциями и выбором продвижения. Линейка осталась очень небольшой, но Section Z по-прежнему считается одним из заметных шутеров Capcom середины 1980-х годов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Section Z to wczesna science-fictionowa linia shooterów firmy Capcom, oparta na poruszaniu się z jetpackiem, labiryntowych kosmicznych korytarzach oraz naprzemiennym scrollingu poziomym i pionowym. Jej główne wersje to Section Z (1985, arcade) oraz późniejsze wydania na NES i Famicom Disk System, przy czym arcade'owy oryginał i wersja NES pozostają dwiema najlepiej znanymi formami tej gry.
+
+Wersja arcade jest pamiętana dzięki alfabetowej trasie przez bazę Balangool i mechanice strzelania w lewo i w prawo, podczas gdy wersja NES przerobiła formułę na bardziej eksploracyjną strukturę z rozgałęzionymi sekcjami i wyborami postępu. Linia pozostała bardzo niewielka, ale Section Z nadal uchodzi za jednego z bardziej charakterystycznych shooterów Capcomu z połowy lat 1980.</CustomColDescription>
+
+<CustomColDescription lang="ja">Section Z は、jetpack による移動、迷路のような宇宙通路、そして横スクロールと縦スクロールの切り替えを特徴とする Capcom 初期の sci-fi shooter 系列です。中心となる版は Section Z (1985, arcade) と、その後の NES 版および Famicom Disk System 版で、特に arcade original と NES 版が最もよく知られています。
+
+arcade 版は、Balangool base をアルファベット順に進む構成と左右射撃の仕組みで知られています。一方で NES 版は、分岐する section と進行選択を取り入れた、より exploration 寄りの構成へと作り変えられました。シリーズ自体は非常に小規模でしたが、Section Z は今も Capcom の 1980年代半ばを代表する shooter のひとつです。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Panzer General</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Strategic Simulations</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Panzer General is a World War II strategy line built around turn-based operational warfare, campaign planning, and unit progression rather than direct battlefield action. Created by Strategic Simulations, it became one of the key accessible computer wargame series of the 1990s through its hex-based battles, linked campaigns, and streamlined take on large-scale land warfare.
+
+Its major entries include Panzer General (1994, DOS / 3DO / Mac / PlayStation / Windows), Allied General (1995, Windows / Mac / PlayStation), Panzer General II (1997, Windows), Panzer General 3D Assault (1999, Windows), and Panzer General III: Scorched Earth (2000, Windows). The original game remains the clear landmark of the series, while Panzer General II is the other main classic pillar of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Panzer General est une série de stratégie sur la Seconde Guerre mondiale construite autour de la guerre opérationnelle au tour par tour, de la planification de campagne, et de la progression des unités plutôt que d’une action directe sur le champ de bataille. Créée par Strategic Simulations, elle est devenue l’une des grandes séries de computer wargame accessibles des années 1990 grâce à ses batailles sur carte hexagonale, ses campagnes liées, et sa version simplifiée de la guerre terrestre à grande échelle.
+
+Ses épisodes majeurs incluent Panzer General (1994, DOS / 3DO / Mac / PlayStation / Windows), Allied General (1995, Windows / Mac / PlayStation), Panzer General II (1997, Windows), Panzer General 3D Assault (1999, Windows), et Panzer General III: Scorched Earth (2000, Windows). Le jeu original reste le grand repère central de la série, tandis que Panzer General II en représente l’autre grand pilier classique.</CustomColDescription>
+
+<CustomColDescription lang="es">Panzer General es una serie de estrategia de la Segunda Guerra Mundial construida en torno a la guerra operacional por turnos, la planificación de campañas y la progresión de unidades, más que a la acción directa en el campo de batalla. Creada por Strategic Simulations, se convirtió en una de las grandes series accesibles de computer wargame de los años 1990 gracias a sus batallas en mapas hexagonales, sus campañas enlazadas y su enfoque simplificado de la guerra terrestre a gran escala.
+
+Sus entregas principales incluyen Panzer General (1994, DOS / 3DO / Mac / PlayStation / Windows), Allied General (1995, Windows / Mac / PlayStation), Panzer General II (1997, Windows), Panzer General 3D Assault (1999, Windows), y Panzer General III: Scorched Earth (2000, Windows). El juego original sigue siendo el gran punto de referencia de la serie, mientras que Panzer General II representa el otro gran pilar clásico de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">Panzer General è una serie di strategia sulla Seconda Guerra Mondiale costruita attorno alla guerra operativa a turni, alla pianificazione della campagna e alla progressione delle unità più che all’azione diretta sul campo di battaglia. Creata da Strategic Simulations, è diventata una delle principali serie accessibili di computer wargame degli anni 1990 grazie alle sue battaglie su mappe esagonali, alle campagne collegate e al suo approccio semplificato alla guerra terrestre su larga scala.
+
+I suoi capitoli principali includono Panzer General (1994, DOS / 3DO / Mac / PlayStation / Windows), Allied General (1995, Windows / Mac / PlayStation), Panzer General II (1997, Windows), Panzer General 3D Assault (1999, Windows), e Panzer General III: Scorched Earth (2000, Windows). Il gioco originale resta il grande punto di riferimento della serie, mentre Panzer General II rappresenta l’altro grande pilastro classico della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Panzer General é uma série de estratégia da Segunda Guerra Mundial construída em torno da guerra operacional por turnos, do planeamento de campanha e da progressão das unidades, mais do que da ação direta no campo de batalha. Criada pela Strategic Simulations, tornou-se uma das principais séries acessíveis de computer wargame dos anos 1990 graças às suas batalhas em mapas hexagonais, campanhas ligadas e a uma abordagem simplificada da guerra terrestre em grande escala.
+
+As suas entradas principais incluem Panzer General (1994, DOS / 3DO / Mac / PlayStation / Windows), Allied General (1995, Windows / Mac / PlayStation), Panzer General II (1997, Windows), Panzer General 3D Assault (1999, Windows), e Panzer General III: Scorched Earth (2000, Windows). O jogo original continua a ser o grande marco da série, enquanto Panzer General II representa o outro grande pilar clássico da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Panzer General ist eine Strategieserie zum Zweiten Weltkrieg, die auf rundenbasierte operative Kriegsführung, Kampagnenplanung und Einheitenentwicklung statt auf direkte Schlachtfeld-Action setzt. Entwickelt von Strategic Simulations, wurde sie durch ihre Hexfeld-Schlachten, verknüpften Kampagnen und ihren zugänglicheren Ansatz für groß angelegte Landkriegsführung zu einer der wichtigsten Computer-Wargame-Reihen der 1990er-Jahre.
+
+Zu den wichtigsten Teilen gehören Panzer General (1994, DOS / 3DO / Mac / PlayStation / Windows), Allied General (1995, Windows / Mac / PlayStation), Panzer General II (1997, Windows), Panzer General 3D Assault (1999, Windows) und Panzer General III: Scorched Earth (2000, Windows). Das Originalspiel bleibt der klare Meilenstein der Reihe, während Panzer General II die andere große klassische Säule der Linie darstellt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Panzer General - это стратегическая серия о Второй мировой войне, построенная вокруг пошаговой оперативной войны, планирования кампаний и развития подразделений, а не прямого действия на поле боя. Созданная Strategic Simulations, она стала одной из ключевых доступных серий computer wargame 1990-х годов благодаря своим гексагональным боям, связанным кампаниям и упрощённому подходу к крупномасштабной сухопутной войне.
+
+К её главным играм относятся Panzer General (1994, DOS / 3DO / Mac / PlayStation / Windows), Allied General (1995, Windows / Mac / PlayStation), Panzer General II (1997, Windows), Panzer General 3D Assault (1999, Windows) и Panzer General III: Scorched Earth (2000, Windows). Оригинальная игра остаётся главным ориентиром серии, тогда как Panzer General II представляет собой другой большой классический столп этой линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Panzer General to seria strategiczna o II wojnie światowej oparta na turowej wojnie operacyjnej, planowaniu kampanii i rozwoju jednostek zamiast na bezpośredniej akcji na polu bitwy. Stworzona przez Strategic Simulations, stała się jedną z kluczowych przystępnych serii computer wargame lat 1990. dzięki bitwom na heksagonalnych mapach, połączonym kampaniom i uproszczonemu podejściu do wojny lądowej na dużą skalę.
+
+Do jej najważniejszych odsłon należą Panzer General (1994, DOS / 3DO / Mac / PlayStation / Windows), Allied General (1995, Windows / Mac / PlayStation), Panzer General II (1997, Windows), Panzer General 3D Assault (1999, Windows) oraz Panzer General III: Scorched Earth (2000, Windows). Oryginalna gra pozostaje głównym punktem odniesienia dla serii, podczas gdy Panzer General II stanowi drugi wielki klasyczny filar tej linii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Panzer Generalは、直接的な戦場アクションではなく、ターン制の作戦級戦争、キャンペーン計画、そしてユニット育成を軸にした第二次世界大戦ストラテジーシリーズです。Strategic Simulationsによって生み出され、ヘックスマップ戦闘、連続したキャンペーン構成、そして大規模な地上戦をわかりやすくまとめた作風によって、1990年代を代表するアクセスしやすいcomputer wargameシリーズのひとつになりました。
+
+主な作品には、Panzer General (1994, DOS / 3DO / Mac / PlayStation / Windows)、Allied General (1995, Windows / Mac / PlayStation)、Panzer General II (1997, Windows)、Panzer General 3D Assault (1999, Windows)、そして Panzer General III: Scorched Earth (2000, Windows) があります。初代作がシリーズのもっとも明確な代表作であり、Panzer General II はもうひとつの大きなクラシック作品として位置付けられます。</CustomColDescription>
+
+</variables>
+</theme>

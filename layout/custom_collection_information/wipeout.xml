@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>WipEout</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Psygnosis</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>WipEout is a futuristic racing series created by Psygnosis, known for anti-gravity ships, weapon-based competition, electronic music and sharp graphic design. It began with WipEout (1995, PS1, Saturn, PC), followed by WipEout 2097 / WipEout XL (1996, PS1, Saturn, PC) and Wip3out (1999, PS1).
+
+The series continued under Sony with WipEout Fusion (2002, PS2), WipEout Pure (2005, PSP) and WipEout Pulse (2007, PSP, PS2). Later releases include WipEout HD (2008, PS3), WipEout 2048 (2012, PS Vita) and WipEout Omega Collection (2017, PS4), compiling modern versions of HD, Fury and 2048.</CustomColDescription>
+
+<CustomColDescription lang="fr">WipEout est une série de course futuriste créée par Psygnosis, connue pour ses vaisseaux antigravité, sa compétition armée, sa musique électronique et son design graphique marqué. Elle débute avec WipEout (1995, PS1, Saturn, PC), suivi de WipEout 2097 / WipEout XL (1996, PS1, Saturn, PC) et Wip3out (1999, PS1).
+
+La série continue sous Sony avec WipEout Fusion (2002, PS2), WipEout Pure (2005, PSP) et WipEout Pulse (2007, PSP, PS2). Les sorties suivantes incluent WipEout HD (2008, PS3), WipEout 2048 (2012, PS Vita) et WipEout Omega Collection (2017, PS4), qui regroupe des versions modernes de HD, Fury et 2048.</CustomColDescription>
+
+<CustomColDescription lang="es">WipEout es una serie de carreras futuristas creada por Psygnosis, conocida por sus naves antigravedad, competición con armas, música electrónica y diseño gráfico marcado. Comenzó con WipEout (1995, PS1, Saturn, PC), seguido de WipEout 2097 / WipEout XL (1996, PS1, Saturn, PC) y Wip3out (1999, PS1).
+
+La serie continuó bajo Sony con WipEout Fusion (2002, PS2), WipEout Pure (2005, PSP) y WipEout Pulse (2007, PSP, PS2). Las entregas posteriores incluyen WipEout HD (2008, PS3), WipEout 2048 (2012, PS Vita) y WipEout Omega Collection (2017, PS4), que reúne versiones modernas de HD, Fury y 2048.</CustomColDescription>
+
+<CustomColDescription lang="it">WipEout è una serie di corse futuristiche creata da Psygnosis, nota per navi antigravità, competizione armata, musica elettronica e design grafico deciso. Inizia con WipEout (1995, PS1, Saturn, PC), seguito da WipEout 2097 / WipEout XL (1996, PS1, Saturn, PC) e Wip3out (1999, PS1).
+
+La serie continua sotto Sony con WipEout Fusion (2002, PS2), WipEout Pure (2005, PSP) e WipEout Pulse (2007, PSP, PS2). Le uscite successive includono WipEout HD (2008, PS3), WipEout 2048 (2012, PS Vita) e WipEout Omega Collection (2017, PS4), che raccoglie versioni moderne di HD, Fury e 2048.</CustomColDescription>
+
+<CustomColDescription lang="pt">WipEout é uma série de corridas futuristas criada pela Psygnosis, conhecida por naves antigravidade, competição com armas, música eletrónica e design gráfico marcante. Começou com WipEout (1995, PS1, Saturn, PC), seguido por WipEout 2097 / WipEout XL (1996, PS1, Saturn, PC) e Wip3out (1999, PS1).
+
+A série continuou sob a Sony com WipEout Fusion (2002, PS2), WipEout Pure (2005, PSP) e WipEout Pulse (2007, PSP, PS2). Os lançamentos posteriores incluem WipEout HD (2008, PS3), WipEout 2048 (2012, PS Vita) e WipEout Omega Collection (2017, PS4), reunindo versões modernas de HD, Fury e 2048.</CustomColDescription>
+
+<CustomColDescription lang="de">WipEout ist eine futuristische Rennspielserie von Psygnosis, bekannt für Anti-Gravitations-Gleiter, waffenbasierte Wettbewerbe, elektronische Musik und markantes Grafikdesign. Sie begann mit WipEout (1995, PS1, Saturn, PC), gefolgt von WipEout 2097 / WipEout XL (1996, PS1, Saturn, PC) und Wip3out (1999, PS1).
+
+Die Serie wurde unter Sony mit WipEout Fusion (2002, PS2), WipEout Pure (2005, PSP) und WipEout Pulse (2007, PSP, PS2) fortgesetzt. Spätere Veröffentlichungen umfassen WipEout HD (2008, PS3), WipEout 2048 (2012, PS Vita) und WipEout Omega Collection (2017, PS4), das moderne Versionen von HD, Fury und 2048 bündelt.</CustomColDescription>
+
+<CustomColDescription lang="ru">WipEout - это футуристическая гоночная серия, созданная Psygnosis, известная антигравитационными кораблями, соревнованиями с оружием, электронной музыкой и резким графическим дизайном. Она началась с WipEout (1995, PS1, Saturn, PC), за которой последовали WipEout 2097 / WipEout XL (1996, PS1, Saturn, PC) и Wip3out (1999, PS1).
+
+Серия продолжилась под Sony с WipEout Fusion (2002, PS2), WipEout Pure (2005, PSP) и WipEout Pulse (2007, PSP, PS2). Поздние релизы включают WipEout HD (2008, PS3), WipEout 2048 (2012, PS Vita) и WipEout Omega Collection (2017, PS4), объединяющую современные версии HD, Fury и 2048.</CustomColDescription>
+
+<CustomColDescription lang="pl">WipEout to futurystyczna seria wyścigowa stworzona przez Psygnosis, znana z antygrawitacyjnych pojazdów, rywalizacji z bronią, muzyki elektronicznej i wyrazistego projektu graficznego. Rozpoczęła się od WipEout (1995, PS1, Saturn, PC), po którym ukazały się WipEout 2097 / WipEout XL (1996, PS1, Saturn, PC) i Wip3out (1999, PS1).
+
+Seria była kontynuowana pod Sony przez WipEout Fusion (2002, PS2), WipEout Pure (2005, PSP) i WipEout Pulse (2007, PSP, PS2). Późniejsze wydania obejmują WipEout HD (2008, PS3), WipEout 2048 (2012, PS Vita) i WipEout Omega Collection (2017, PS4), zbierające nowoczesne wersje HD, Fury i 2048.</CustomColDescription>
+
+<CustomColDescription lang="ja">WipEoutは、Psygnosisが制作した未来的なレースシリーズで、反重力マシン、武器を使う競争、電子音楽、鋭いグラフィックデザインで知られる。WipEout (1995, PS1, Saturn, PC)から始まり、WipEout 2097 / WipEout XL (1996, PS1, Saturn, PC)、Wip3out (1999, PS1)へ続いた。
+
+シリーズはSonyの下でWipEout Fusion (2002, PS2)、WipEout Pure (2005, PSP)、WipEout Pulse (2007, PSP, PS2)へ続いた。後の作品にはWipEout HD (2008, PS3)、WipEout 2048 (2012, PS Vita)、HD、Fury、2048の現代版を収録したWipEout Omega Collection (2017, PS4)が含まれる。</CustomColDescription>
+
+</variables>
+</theme>

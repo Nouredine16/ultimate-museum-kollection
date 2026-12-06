@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Tower of Druaga</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Tower of Druaga is a Namco action-RPG and maze series centered on Gilgamesh, Ki and the climb through a trap-filled tower. The Tower of Druaga (1984, arcade, Namco Super Pac-Man hardware, Famicom, MSX) mixed key hunting, hidden conditions, enemies and floor-by-floor progression.
+
+The saga continued with The Return of Ishtar (1986, arcade, Namco System 86), The Quest of Ki (1988, Famicom) and The Blue Crystal Rod (1994, Super Famicom). Later entries include The Nightmare of Druaga: Fushigino Dungeon (2004, PS2), a mystery dungeon spin-off developed with Arika and Chunsoft.</CustomColDescription>
+
+<CustomColDescription lang="fr">Tower of Druaga est une série action-RPG et labyrinthe de Namco, centrée sur Gilgamesh, Ki et l'ascension d'une tour remplie de pièges. The Tower of Druaga (1984, arcade, Namco Super Pac-Man hardware, Famicom, MSX) mêlait chasse aux clés, conditions cachées, ennemis et progression étage par étage.
+
+La saga a continué avec The Return of Ishtar (1986, arcade, Namco System 86), The Quest of Ki (1988, Famicom) et The Blue Crystal Rod (1994, Super Famicom). Les épisodes suivants incluent The Nightmare of Druaga: Fushigino Dungeon (2004, PS2), un spin-off mystery dungeon développé avec Arika et Chunsoft.</CustomColDescription>
+
+<CustomColDescription lang="es">Tower of Druaga es una serie action-RPG y de laberintos de Namco centrada en Gilgamesh, Ki y la subida por una torre llena de trampas. The Tower of Druaga (1984, arcade, Namco Super Pac-Man hardware, Famicom, MSX) mezclaba búsqueda de llaves, condiciones ocultas, enemigos y progresión piso a piso.
+
+La saga continuó con The Return of Ishtar (1986, arcade, Namco System 86), The Quest of Ki (1988, Famicom) y The Blue Crystal Rod (1994, Super Famicom). Las entregas posteriores incluyen The Nightmare of Druaga: Fushigino Dungeon (2004, PS2), un spin-off mystery dungeon desarrollado con Arika y Chunsoft.</CustomColDescription>
+
+<CustomColDescription lang="it">Tower of Druaga è una serie action-RPG e labirintica di Namco incentrata su Gilgamesh, Ki e la scalata di una torre piena di trappole. The Tower of Druaga (1984, arcade, Namco Super Pac-Man hardware, Famicom, MSX) combinava ricerca di chiavi, condizioni nascoste, nemici e progressione piano per piano.
+
+La saga continuò con The Return of Ishtar (1986, arcade, Namco System 86), The Quest of Ki (1988, Famicom) e The Blue Crystal Rod (1994, Super Famicom). Gli episodi successivi includono The Nightmare of Druaga: Fushigino Dungeon (2004, PS2), uno spin-off mystery dungeon sviluppato con Arika e Chunsoft.</CustomColDescription>
+
+<CustomColDescription lang="pt">Tower of Druaga é uma série action-RPG e de labirintos da Namco centrada em Gilgamesh, Ki e na subida por uma torre cheia de armadilhas. The Tower of Druaga (1984, arcade, Namco Super Pac-Man hardware, Famicom, MSX) misturava procura de chaves, condições escondidas, inimigos e progressão andar a andar.
+
+A saga continuou com The Return of Ishtar (1986, arcade, Namco System 86), The Quest of Ki (1988, Famicom) e The Blue Crystal Rod (1994, Super Famicom). As entradas posteriores incluem The Nightmare of Druaga: Fushigino Dungeon (2004, PS2), um spin-off mystery dungeon desenvolvido com Arika e Chunsoft.</CustomColDescription>
+
+<CustomColDescription lang="de">Tower of Druaga ist eine Action-RPG- und Labyrinth-Serie von Namco rund um Gilgamesh, Ki und den Aufstieg durch einen von Fallen gefüllten Turm. The Tower of Druaga (1984, arcade, Namco Super Pac-Man hardware, Famicom, MSX) verband Schlüsselsuche, versteckte Bedingungen, Gegner und Etagenfortschritt.
+
+Die Saga wurde mit The Return of Ishtar (1986, arcade, Namco System 86), The Quest of Ki (1988, Famicom) und The Blue Crystal Rod (1994, Super Famicom) fortgesetzt. Spätere Einträge umfassen The Nightmare of Druaga: Fushigino Dungeon (2004, PS2), einen Mystery-Dungeon-Spin-off, entwickelt mit Arika und Chunsoft.</CustomColDescription>
+
+<CustomColDescription lang="ru">Tower of Druaga - серия action-RPG и лабиринтов от Namco, сосредоточенная на Gilgamesh, Ki и подъеме по башне, полной ловушек. The Tower of Druaga (1984, arcade, Namco Super Pac-Man hardware, Famicom, MSX) сочетала поиск ключей, скрытые условия, врагов и продвижение этаж за этажом.
+
+Сага продолжилась играми The Return of Ishtar (1986, arcade, Namco System 86), The Quest of Ki (1988, Famicom) и The Blue Crystal Rod (1994, Super Famicom). Более поздние игры включают The Nightmare of Druaga: Fushigino Dungeon (2004, PS2), mystery dungeon spin-off, разработанный вместе с Arika и Chunsoft.</CustomColDescription>
+
+<CustomColDescription lang="pl">Tower of Druaga to seria action-RPG i labiryntów od Namco, skupiona na Gilgamesh, Ki i wspinaczce przez wieżę pełną pułapek. The Tower of Druaga (1984, arcade, Namco Super Pac-Man hardware, Famicom, MSX) łączyło szukanie kluczy, ukryte warunki, wrogów i postęp piętro po piętrze.
+
+Saga była kontynuowana przez The Return of Ishtar (1986, arcade, Namco System 86), The Quest of Ki (1988, Famicom) i The Blue Crystal Rod (1994, Super Famicom). Późniejsze odsłony obejmują The Nightmare of Druaga: Fushigino Dungeon (2004, PS2), mystery dungeon spin-off rozwijany z Arika i Chunsoft.</CustomColDescription>
+
+<CustomColDescription lang="ja">Tower of DruagaはNamcoによるaction-RPGおよび迷路シリーズで、Gilgamesh、Ki、罠だらけの塔を登る展開を中心にしている。The Tower of Druaga (1984, arcade, Namco Super Pac-Man hardware, Famicom, MSX)は、鍵探し、隠し条件、敵、階層ごとの進行を組み合わせていた。
+
+サーガはThe Return of Ishtar (1986, arcade, Namco System 86)、The Quest of Ki (1988, Famicom)、The Blue Crystal Rod (1994, Super Famicom)へ続いた。後の作品には、ArikaとChunsoftと共に開発されたmystery dungeon spin-off、The Nightmare of Druaga: Fushigino Dungeon (2004, PS2)がある。</CustomColDescription>
+
+</variables>
+</theme>

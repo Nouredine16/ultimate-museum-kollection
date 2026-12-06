@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Golden Axe</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Golden Axe is SEGA's fantasy beat 'em up series built around barbarian combat, rideable beasts and screen-clearing magic attacks. It began with Golden Axe (1989) in arcades on SEGA System 16B, then continued with Golden Axe II (1991) and Golden Axe III (1993) on Mega Drive, while the arcade side later produced Golden Axe: The Revenge of Death Adder (1992) on SEGA System 32.
+
+The series became especially known for its co-op play, Tyris Flare / Ax Battler / Gilius Thunderhead lineup, and its strong link to SEGA's late arcade and Mega Drive era. Although it later branched into titles like Golden Axe: The Duel (1995), the original beat 'em up run remains the core of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Golden Axe est la série de beat 'em up fantasy de SEGA, construite autour de combats barbares, de montures et de magies capables de nettoyer l'écran. Elle débute avec Golden Axe (1989) en arcade sur SEGA System 16B, puis continue avec Golden Axe II (1991) et Golden Axe III (1993) sur Mega Drive, tandis que l'arcade produit plus tard Golden Axe: The Revenge of Death Adder (1992) sur SEGA System 32.
+
+La série est surtout connue pour son co-op, son trio Tyris Flare / Ax Battler / Gilius Thunderhead, et son lien fort avec la fin de l'ère arcade et Mega Drive de SEGA. Même si elle a ensuite dérivé vers des titres comme Golden Axe: The Duel (1995), sa vraie colonne vertébrale reste la lignée beat 'em up d'origine.</CustomColDescription>
+
+<CustomColDescription lang="es">Golden Axe es la serie fantasy de beat 'em up de SEGA, construida alrededor de combates bárbaros, monturas y ataques mágicos capables de limpiar la pantalla. Comenzó con Golden Axe (1989) en arcades sobre SEGA System 16B, y luego continuó con Golden Axe II (1991) y Golden Axe III (1993) en Mega Drive, mientras que la parte arcade produjo más tarde Golden Axe: The Revenge of Death Adder (1992) en SEGA System 32.
+
+La serie se hizo especialmente conocida por su co-op, por su trío Tyris Flare / Ax Battler / Gilius Thunderhead y por su fuerte vínculo con la última etapa arcade y Mega Drive de SEGA. Aunque más tarde derivó hacia títulos como Golden Axe: The Duel (1995), la línea original de beat 'em up sigue siendo el núcleo de la serie.</CustomColDescription>
+
+<CustomColDescription lang="it">Golden Axe è la serie fantasy beat 'em up di SEGA, costruita attorno a combattimenti barbarici, cavalcature e attacchi magici capaci di ripulire lo schermo. Iniziò con Golden Axe (1989) nelle sale giochi su SEGA System 16B, poi continuò con Golden Axe II (1991) e Golden Axe III (1993) su Mega Drive, mentre il lato arcade produsse più tardi Golden Axe: The Revenge of Death Adder (1992) su SEGA System 32.
+
+La serie divenne particolarmente nota per il suo co-op, per il trio Tyris Flare / Ax Battler / Gilius Thunderhead e per il suo forte legame con l'ultima fase arcade e Mega Drive di SEGA. Anche se in seguito si diramò in titoli come Golden Axe: The Duel (1995), la linea beat 'em up originale resta il cuore della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Golden Axe é a série fantasy beat 'em up da SEGA, construída em torno de combate bárbaro, montadas e ataques mágicos capazes de limpar o ecrã. Começou com Golden Axe (1989) nos arcades em SEGA System 16B, e depois continuou com Golden Axe II (1991) e Golden Axe III (1993) na Mega Drive, enquanto o lado arcade produziu mais tarde Golden Axe: The Revenge of Death Adder (1992) em SEGA System 32.
+
+A série tornou-se especialmente conhecida pelo seu co-op, pelo trio Tyris Flare / Ax Battler / Gilius Thunderhead e pela sua forte ligação à fase final arcade e Mega Drive da SEGA. Embora mais tarde tenha derivado para títulos como Golden Axe: The Duel (1995), a linha beat 'em up original continua a ser o núcleo da série.</CustomColDescription>
+
+<CustomColDescription lang="de">Golden Axe ist SEGAs Fantasy-Beat-'em-up-Reihe, aufgebaut um barbarische Kämpfe, reitbare Kreaturen und bildschirmleer räumende Magieangriffe. Sie begann mit Golden Axe (1989) in den Arcades auf SEGA System 16B und wurde dann mit Golden Axe II (1991) und Golden Axe III (1993) auf Mega Drive fortgesetzt, während die Arcade-Seite später Golden Axe: The Revenge of Death Adder (1992) auf SEGA System 32 hervorbrachte.
+
+Die Reihe wurde besonders für ihr Co-op-Spiel, ihr Trio aus Tyris Flare / Ax Battler / Gilius Thunderhead und ihre enge Verbindung mit SEGAs später Arcade- und Mega-Drive-Ära bekannt. Obwohl sie später mit Titeln wie Golden Axe: The Duel (1995) weitere Wege einschlug, bleibt der ursprüngliche Beat-'em-up-Lauf der Kern der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="ru">Golden Axe - это fantasy beat 'em up-серия SEGA, построенная вокруг варварских сражений, ездовых существ и магических атак, очищающих весь экран. Она началась с Golden Axe (1989) в аркадах на SEGA System 16B, затем продолжилась Golden Axe II (1991) и Golden Axe III (1993) на Mega Drive, а аркадная ветка позже дала Golden Axe: The Revenge of Death Adder (1992) на SEGA System 32.
+
+Серия особенно запомнилась своим co-op, составом Tyris Flare / Ax Battler / Gilius Thunderhead и прочной связью с поздней arcade- и Mega Drive-эпохой SEGA. Хотя позже она разветвилась в сторону таких игр, как Golden Axe: The Duel (1995), именно оригинальная beat 'em up-линия остаётся её ядром.</CustomColDescription>
+
+<CustomColDescription lang="pl">Golden Axe to fantasyczna seria beat 'em up od SEGA, zbudowana wokół barbarzyńskiej walki, jeździeckich bestii i magicznych ataków czyszczących cały ekran. Zaczęła się od Golden Axe (1989) w salonach arcade na SEGA System 16B, a potem była kontynuowana przez Golden Axe II (1991) i Golden Axe III (1993) na Mega Drive, podczas gdy strona arcade wydała później Golden Axe: The Revenge of Death Adder (1992) na SEGA System 32.
+
+Seria zasłynęła szczególnie z co-opu, składu Tyris Flare / Ax Battler / Gilius Thunderhead i silnego związku z późną epoką arcade i Mega Drive od SEGA. Choć później rozeszła się w stronę tytułów takich jak Golden Axe: The Duel (1995), to właśnie oryginalna linia beat 'em up pozostaje jej trzonem.</CustomColDescription>
+
+<CustomColDescription lang="nl">Golden Axe is SEGA's fantasy beat 'em up-reeks, opgebouwd rond barbaarse gevechten, berijdbare beesten en magische aanvallen die het scherm leegvegen. De reeks begon met Golden Axe (1989) in de arcades op SEGA System 16B en ging daarna verder met Golden Axe II (1991) en Golden Axe III (1993) op Mega Drive, terwijl de arcadekant later Golden Axe: The Revenge of Death Adder (1992) op SEGA System 32 voortbracht.
+
+De serie werd vooral bekend om haar co-op, het trio Tyris Flare / Ax Battler / Gilius Thunderhead en haar sterke band met SEGA's late arcade- en Mega Drive-tijdperk. Hoewel de reeks later zijtakken kreeg met titels zoals Golden Axe: The Duel (1995), blijft de oorspronkelijke beat 'em up-lijn de kern van de reeks.</CustomColDescription>
+
+<CustomColDescription lang="ja">Golden Axeは、蛮族的な戦闘、騎乗できる獣、そして画面全体を一掃する魔法攻撃を特徴とするSEGAのfantasy beat 'em upシリーズです。1989年にSEGA System 16Bのアーケード版Golden Axeから始まり、その後はMega DriveのGolden Axe II (1991) とGolden Axe III (1993) へと続き、アーケード側ではのちにSEGA System 32のGolden Axe: The Revenge of Death Adder (1992) も登場しました。
+
+このシリーズは、とくにco-opプレイ、Tyris Flare / Ax Battler / Gilius Thunderheadの3人組、そしてSEGA後期のアーケードとMega Drive時代との強い結びつきで知られています。のちにGolden Axe: The Duel (1995) のような派生も生まれましたが、シリーズの中心にあるのはやはりオリジナルのbeat 'em up路線です。</CustomColDescription>
+
+</variables>
+</theme>

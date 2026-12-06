@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Risk</CustomColName>
+
+<CustomColReleaseDate>1957</CustomColReleaseDate>
+
+<CustomColManufacturer>Parker Brothers</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Risk is based on the classic board game created by Albert Lamorisse and first published in 1957 as La Conquête du Monde before becoming Parker Brothers’ Risk, so it fits better as a board-game license than as a video game series created by one publisher. Video game adaptations began with Risk (1988, C64) and later appeared on Mac, DOS, Amiga, Mega Drive, PlayStation, PS2, Game Boy Advance and Switch.
+
+Major dedicated versions include Risk (1996, Windows, with the “Ultimate Risk” variant), Risk II (2000, Windows, Mac) and Risk: Factions (2010, Xbox 360, PS3, Windows). One useful anecdote is that the video game line never really replaced the board game’s identity, and most releases stayed focused on digitizing or lightly reworking the original world-conquest formula rather than turning it into a separate franchise.</CustomColDescription>
+
+<CustomColDescription lang="fr">Risk est tiré du jeu de société classique créé par Albert Lamorisse et publié pour la première fois en 1957 sous le nom La Conquête du Monde, avant de devenir le Risk de Parker Brothers, et correspond donc davantage à une licence de jeu de société qu’à une série de jeux vidéo créée par un seul éditeur. Les adaptations vidéoludiques commencent avec Risk (1988, C64) puis apparaissent ensuite sur Mac, DOS, Amiga, Mega Drive, PlayStation, PS2, Game Boy Advance et Switch.
+
+Les principales versions dédiées incluent Risk (1996, Windows, avec la variante “Ultimate Risk”), Risk II (2000, Windows, Mac) et Risk: Factions (2010, Xbox 360, PS3, Windows). Une anecdote utile est que la branche vidéoludique n’a jamais vraiment remplacé l’identité du jeu de société, et que la plupart des sorties se sont concentrées sur une numérisation ou une légère réinterprétation de la formule originale de conquête mondiale plutôt que sur la création d’une franchise distincte.</CustomColDescription>
+
+<CustomColDescription lang="es">Risk está basado en el clásico juego de mesa creado por Albert Lamorisse y publicado por primera vez en 1957 como La Conquête du Monde antes de convertirse en el Risk de Parker Brothers, por lo que encaja mejor como una licencia de juego de mesa que como una serie de videojuegos creada por una sola compañía. Las adaptaciones en videojuegos comenzaron con Risk (1988, C64) y más tarde aparecieron en Mac, DOS, Amiga, Mega Drive, PlayStation, PS2, Game Boy Advance y Switch.
+
+Entre las versiones principales figuran Risk (1996, Windows, con la variante “Ultimate Risk”), Risk II (2000, Windows, Mac) y Risk: Factions (2010, Xbox 360, PS3, Windows). Una anécdota útil es que la línea de videojuegos nunca sustituyó realmente la identidad del juego de mesa, y la mayoría de las entregas se centraron en digitalizar o retocar ligeramente la fórmula original de conquista mundial en lugar de convertirla en una franquicia aparte.</CustomColDescription>
+
+<CustomColDescription lang="it">Risk è basato sul classico gioco da tavolo creato da Albert Lamorisse e pubblicato per la prima volta nel 1957 come La Conquête du Monde, prima di diventare il Risk di Parker Brothers, quindi si colloca meglio come licenza da gioco da tavolo che come serie videoludica creata da un solo editore. Le adattazioni videoludiche iniziarono con Risk (1988, C64) e in seguito arrivarono su Mac, DOS, Amiga, Mega Drive, PlayStation, PS2, Game Boy Advance e Switch.
+
+Tra le principali versioni dedicate ci sono Risk (1996, Windows, con la variante “Ultimate Risk”), Risk II (2000, Windows, Mac) e Risk: Factions (2010, Xbox 360, PS3, Windows). Un aneddoto utile è che la linea videoludica non ha mai davvero sostituito l’identità del gioco da tavolo, e la maggior parte delle uscite si è concentrata sulla digitalizzazione o su una leggera rielaborazione della formula originale di conquista del mondo piuttosto che sulla creazione di una franchise separata.</CustomColDescription>
+
+<CustomColDescription lang="pt">Risk baseia-se no clássico jogo de tabuleiro criado por Albert Lamorisse e publicado pela primeira vez em 1957 como La Conquête du Monde, antes de se tornar o Risk da Parker Brothers, pelo que se enquadra melhor como uma licença de jogo de tabuleiro do que como uma série de videojogos criada por uma única editora. As adaptações para videojogos começaram com Risk (1988, C64) e mais tarde surgiram em Mac, DOS, Amiga, Mega Drive, PlayStation, PS2, Game Boy Advance e Switch.
+
+As principais versões dedicadas incluem Risk (1996, Windows, com a variante “Ultimate Risk”), Risk II (2000, Windows, Mac) e Risk: Factions (2010, Xbox 360, PS3, Windows). Uma curiosidade útil é que a linha de videojogos nunca substituiu realmente a identidade do jogo de tabuleiro, e a maioria dos lançamentos concentrou-se em digitalizar ou retrabalhar ligeiramente a fórmula original de conquista mundial em vez de a transformar numa franquia separada.</CustomColDescription>
+
+<CustomColDescription lang="de">Risk basiert auf dem klassischen Brettspiel, das von Albert Lamorisse entwickelt und 1957 erstmals als La Conquête du Monde veröffentlicht wurde, bevor es zu Parker Brothers’ Risk wurde. Daher passt es besser zu einer Brettspiel-Lizenz als zu einer Videospielreihe, die von einem einzelnen Publisher geschaffen wurde. Videospielumsetzungen begannen mit Risk (1988, C64) und erschienen später auch für Mac, DOS, Amiga, Mega Drive, PlayStation, PS2, Game Boy Advance und Switch.
+
+Zu den wichtigsten eigenständigen Versionen zählen Risk (1996, Windows, mit der Variante „Ultimate Risk“), Risk II (2000, Windows, Mac) und Risk: Factions (2010, Xbox 360, PS3, Windows). Eine nützliche Anekdote ist, dass die Videospielreihe die Identität des Brettspiels nie wirklich ersetzte und sich die meisten Veröffentlichungen darauf beschränkten, die ursprüngliche Welteroberungsformel zu digitalisieren oder leicht zu überarbeiten, statt daraus eine eigenständige Franchise zu machen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Risk основана на классической настольной игре, созданной Альбером Ламориссом и впервые изданной в 1957 году под названием La Conquête du Monde, прежде чем она стала Risk от Parker Brothers, поэтому её правильнее рассматривать как лицензию настольной игры, а не как видеоигровую серию, созданную одним издателем. Видеоигровые адаптации начались с Risk (1988, C64), а позже выходили на Mac, DOS, Amiga, Mega Drive, PlayStation, PS2, Game Boy Advance и Switch.
+
+К основным самостоятельным версиям относятся Risk (1996, Windows, с вариантом “Ultimate Risk”), Risk II (2000, Windows, Mac) и Risk: Factions (2010, Xbox 360, PS3, Windows). Полезный факт состоит в том, что видеоигровая линия так и не заменила идентичность настольной игры, и большинство релизов было сосредоточено на цифровой адаптации или лёгкой переработке оригинальной формулы мирового завоевания, а не на превращении её в отдельную франшизу.</CustomColDescription>
+
+<CustomColDescription lang="pl">Risk opiera się na klasycznej grze planszowej stworzonej przez Alberta Lamorisse’a i wydanej po raz pierwszy w 1957 roku jako La Conquête du Monde, zanim stała się Risk od Parker Brothers, dlatego lepiej traktować ją jako licencję planszówkową niż jako serię gier wideo stworzoną przez jednego wydawcę. Adaptacje growe zaczęły się od Risk (1988, C64), a później pojawiły się także na Macu, DOS-ie, Amidze, Mega Drive, PlayStation, PS2, Game Boy Advance i Switchu.
+
+Do głównych samodzielnych wersji należą Risk (1996, Windows, z wariantem “Ultimate Risk”), Risk II (2000, Windows, Mac) oraz Risk: Factions (2010, Xbox 360, PS3, Windows). Przydatną ciekawostką jest to, że growa linia nigdy naprawdę nie zastąpiła tożsamości gry planszowej, a większość wydań skupiała się na cyfryzacji lub lekkim przerobieniu oryginalnej formuły podboju świata, zamiast przekształcenia jej w osobną franczyzę.</CustomColDescription>
+
+<CustomColDescription lang="ja">Riskは、Albert Lamorisseが考案し、1957年にLa Conquête du Mondeとして最初に発売されたクラシックなボードゲームを原作としており、その後Parker BrothersのRiskとなった。そのため、ひとつのゲーム会社が作ったビデオゲームシリーズというより、ボードゲームのライセンス作品として捉えるほうが自然である。ビデオゲーム版はRisk (1988, C64) から始まり、その後Mac、DOS、Amiga、Mega Drive、PlayStation、PS2、Game Boy Advance、Switchにも展開された。
+
+主な独立版には、Risk (1996, Windows, with the “Ultimate Risk” variant)、Risk II (2000, Windows, Mac)、Risk: Factions (2010, Xbox 360, PS3, Windows) がある。役立つ逸話として、ビデオゲーム版は結局のところボードゲーム本来の存在感を置き換えることはなく、多くの作品は世界征服という原作の基本構造をデジタル化したり軽く調整したりするにとどまり、独自の大きなフランチャイズへ発展したわけではない。</CustomColDescription>
+
+</variables>
+</theme>

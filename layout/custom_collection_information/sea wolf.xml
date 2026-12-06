@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sea Wolf</CustomColName>
+
+<CustomColReleaseDate>1976</CustomColReleaseDate>
+
+<CustomColManufacturer>Midway</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Sea Wolf is Midway's early arcade submarine shooting line, built around a faux periscope cabinet, timed torpedo attacks and naval targets crossing the screen. Its core entries are Sea Wolf (1976, arcade, Midway 8080/BW) and Sea Wolf II (1978, arcade), with later home versions of the original appearing on Commodore 64 and VIC-20.
+
+The 1976 original is the landmark game and one of Midway's first major arcade hits, itself following the electro-mechanical submarine game tradition established by Periscope. Sea Wolf II expanded the formula in color, but the series remained short and is mainly remembered for its periscope presentation and its place in the early history of arcade shooting games.</CustomColDescription>
+
+<CustomColDescription lang="fr">Sea Wolf est la première série de tir sous-marin arcade de Midway, construite autour d'une borne à faux périscope, d'attaques à la torpille chronométrées et de cibles navales traversant l'écran. Ses épisodes centraux sont Sea Wolf (1976, arcade, Midway 8080/BW) et Sea Wolf II (1978, arcade), avec plus tard des versions domestiques du premier jeu sur Commodore 64 et VIC-20.
+
+L'original de 1976 est le titre fondateur et l'un des premiers grands succès arcade de Midway, dans la continuité de la tradition des jeux électromécaniques de sous-marins lancée par Periscope. Sea Wolf II a élargi la formule avec la couleur, mais la série est restée courte et demeure surtout connue pour sa présentation au périscope et sa place dans l'histoire des débuts du tir arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">Sea Wolf es la primera línea de disparos submarinos arcade de Midway, construida alrededor de una cabina con falso periscopio, ataques de torpedos cronometrados y objetivos navales que cruzan la pantalla. Sus entregas centrales son Sea Wolf (1976, arcade, Midway 8080/BW) y Sea Wolf II (1978, arcade), con posteriores versiones domésticas del original en Commodore 64 y VIC-20.
+
+El original de 1976 es el título de referencia y uno de los primeros grandes éxitos arcade de Midway, siguiendo la tradición de los juegos electromecánicos de submarinos iniciada por Periscope. Sea Wolf II amplió la fórmula con color, pero la serie siguió siendo corta y hoy se recuerda sobre todo por su presentación con periscopio y por su lugar en la historia temprana de los juegos de disparos arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">Sea Wolf è la prima linea di sparatutto sottomarini arcade di Midway, costruita attorno a un cabinato con falso periscopio, attacchi con siluri a tempo e bersagli navali che attraversano lo schermo. I suoi episodi centrali sono Sea Wolf (1976, arcade, Midway 8080/BW) e Sea Wolf II (1978, arcade), con successive versioni domestiche dell'originale su Commodore 64 e VIC-20.
+
+L'originale del 1976 è il titolo di riferimento e uno dei primi grandi successi arcade di Midway, in continuità con la tradizione dei giochi elettromeccanici di sottomarini avviata da Periscope. Sea Wolf II ampliò la formula con il colore, ma la serie rimase breve ed è ricordata soprattutto per la sua presentazione con periscopio e per il suo posto nella storia iniziale degli sparatutto arcade.</CustomColDescription>
+
+<CustomColDescription lang="pt">Sea Wolf é a primeira linha de jogos de tiro submarino arcade da Midway, construída em torno de uma cabine com falso periscópio, ataques de torpedos cronometrados e alvos navais a cruzar o ecrã. As suas entradas centrais são Sea Wolf (1976, arcade, Midway 8080/BW) e Sea Wolf II (1978, arcade), com versões domésticas posteriores do original no Commodore 64 e VIC-20.
+
+O original de 1976 é o título de referência e um dos primeiros grandes sucessos arcade da Midway, seguindo a tradição dos jogos eletromecânicos de submarinos iniciada por Periscope. Sea Wolf II expandiu a fórmula com cor, mas a série manteve-se curta e é hoje lembrada sobretudo pela sua apresentação com periscópio e pelo seu lugar na história inicial dos jogos de tiro arcade.</CustomColDescription>
+
+<CustomColDescription lang="de">Sea Wolf ist Midways frühe Arcade-Unterwasser-Shooter-Reihe, aufgebaut um ein Pseudo-Periskop-Gehäuse, zeitgesteuerte Torpedoangriffe und über den Bildschirm ziehende Seeziele. Ihre zentralen Teile sind Sea Wolf (1976, Arcade, Midway 8080/BW) und Sea Wolf II (1978, Arcade), wobei spätere Heimversionen des Originals für Commodore 64 und VIC-20 erschienen.
+
+Das Original von 1976 ist der prägende Titel und einer von Midways ersten großen Arcade-Erfolgen, in der Tradition der elektromechanischen U-Boot-Spiele, die durch Periscope etabliert wurde. Sea Wolf II erweiterte die Formel in Farbe, doch die Reihe blieb kurz und wird heute vor allem für ihre Periskop-Präsentation und ihren Platz in der frühen Geschichte der Arcade-Shooter erinnert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Sea Wolf - это ранняя arcade-линейка подводных шутеров Midway, построенная вокруг корпуса с ложным перископом, торпедных атак на время и морских целей, пересекающих экран. Её основные части - Sea Wolf (1976, arcade, Midway 8080/BW) и Sea Wolf II (1978, arcade), а позже у оригинала появились домашние версии на Commodore 64 и VIC-20.
+
+Оригинал 1976 года - ключевая игра серии и один из первых крупных arcade-хитов Midway, продолжающий традицию электромеханических подводных игр, начатую Periscope. Sea Wolf II расширила формулу за счёт цвета, но серия осталась короткой и сегодня в основном запоминается своим перископным оформлением и местом в ранней истории arcade-шутеров.</CustomColDescription>
+
+<CustomColDescription lang="pl">Sea Wolf to wczesna arcade'owa linia podwodnych strzelanek firmy Midway, oparta na obudowie z atrapą peryskopu, torpedowych atakach na czas i morskich celach przesuwających się przez ekran. Jej główne odsłony to Sea Wolf (1976, arcade, Midway 8080/BW) oraz Sea Wolf II (1978, arcade), a później oryginał doczekał się domowych wersji na Commodore 64 i VIC-20.
+
+Oryginał z 1976 roku to przełomowy tytuł i jeden z pierwszych dużych arcade'owych hitów Midway, rozwijający tradycję elektromechanicznych gier o okrętach podwodnych zapoczątkowaną przez Periscope. Sea Wolf II rozszerzyło formułę o kolor, ale seria pozostała krótka i dziś jest pamiętana głównie za swoją peryskopową prezentację oraz miejsce we wczesnej historii arcade'owych strzelanek.</CustomColDescription>
+
+<CustomColDescription lang="ja">Sea Wolf は、疑似 periscope cabinet、時間制の torpedo attack、そして画面を横切る naval target を特徴とする Midway 初期の arcade submarine shooting シリーズです。中心となる作品は Sea Wolf (1976, arcade, Midway 8080/BW) と Sea Wolf II (1978, arcade) で、初代には後に Commodore 64 と VIC-20 向けの home version も登場しました。
+
+1976年の初代はシリーズの基準作であり、Midway にとって初期の大きな arcade hit のひとつです。また、Periscope によって確立された electro-mechanical submarine game の流れを受け継いだ作品でもあります。Sea Wolf II は color 表現で内容を広げましたが、シリーズ自体は短命に終わり、今日では periscope presentation と arcade shooting game 初期史における位置づけで主に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

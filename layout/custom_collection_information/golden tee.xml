@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Golden Tee</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Incredible Technologies</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Golden Tee is Incredible Technologies' long-running arcade golf series, built around trackball controls, fast round structure and a style that sits closer to barroom competition than to traditional golf sims. It began with Golden Tee Golf (1989) in arcades, then grew through key versions like Golden Tee 3D Golf (1995), Golden Tee Fore! (2000) and Golden Tee Live (2005), which helped define the series across arcades, home editions and tournament play.
+
+The series is especially known for its trackball shot control, yearly updates and strong competitive scene, with the arcade line remaining its core identity. More than most golf games, Golden Tee stayed closely tied to bars and dedicated cabinets, which is a big part of why it remained such a durable name in arcade golf.</CustomColDescription>
+
+<CustomColDescription lang="fr">Golden Tee est la longue série de golf arcade d'Incredible Technologies, construite autour du contrôle à la trackball, de parties rapides et d'un style plus proche de la compétition de bar que des simulations de golf traditionnelles. Elle débute avec Golden Tee Golf (1989) en arcade, puis se développe avec des versions marquantes comme Golden Tee 3D Golf (1995), Golden Tee Fore! (2000) et Golden Tee Live (2005), qui ont défini la série entre arcade, éditions domestiques et jeu compétitif.
+
+La série est surtout connue pour son contrôle des frappes à la trackball, ses mises à jour annuelles et sa scène compétitive solide, la lignée arcade restant son identité centrale. Plus que la plupart des jeux de golf, Golden Tee est resté étroitement lié aux bars et aux bornes dédiées, ce qui explique en grande partie sa longévité dans le golf arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">Golden Tee es la longeva serie de golf arcade de Incredible Technologies, construida alrededor del control con trackball, la estructura de partidas rápidas y un estilo más cercano a la competición de bar que a los simuladores de golf tradicionales. Comenzó con Golden Tee Golf (1989) en arcades, y luego creció con versiones clave como Golden Tee 3D Golf (1995), Golden Tee Fore! (2000) y Golden Tee Live (2005), que ayudaron a definir la serie entre arcades, ediciones domésticas y juego competitivo.
+
+La serie es especialmente conocida por su control de golpeo con trackball, sus actualizaciones anuales y su fuerte escena competitiva, con la línea arcade como identidad principal. Más que la mayoría de los juegos de golf, Golden Tee siguió estrechamente ligado a bares y cabinas dedicadas, lo que explica en gran parte su permanencia como nombre importante del golf arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">Golden Tee è la longeva serie arcade di golf di Incredible Technologies, costruita attorno al controllo con trackball, a partite rapide e a uno stile più vicino alla competizione da bar che alle simulazioni di golf tradizionali. Iniziò con Golden Tee Golf (1989) nelle sale giochi, poi si sviluppò attraverso versioni chiave come Golden Tee 3D Golf (1995), Golden Tee Fore! (2000) e Golden Tee Live (2005), che contribuirono a definire la serie tra arcade, edizioni domestiche e gioco competitivo.
+
+La serie è nota soprattutto per il controllo del tiro con trackball, gli aggiornamenti annuali e la sua solida scena competitiva, con la linea arcade che resta la sua identità centrale. Più di molti altri giochi di golf, Golden Tee è rimasto strettamente legato ai bar e ai cabinati dedicati, ed è anche per questo che è rimasto un nome così duraturo nel golf arcade.</CustomColDescription>
+
+<CustomColDescription lang="pt">Golden Tee é a longa série arcade de golfe da Incredible Technologies, construída em torno do controlo por trackball, de partidas rápidas e de um estilo mais próximo da competição de bar do que dos simuladores de golfe tradicionais. Começou com Golden Tee Golf (1989) nos arcades, e depois cresceu através de versões importantes como Golden Tee 3D Golf (1995), Golden Tee Fore! (2000) e Golden Tee Live (2005), que ajudaram a definir a série entre arcades, edições domésticas e jogo competitivo.
+
+A série é especialmente conhecida pelo controlo de tacadas com trackball, pelas atualizações anuais e pela sua forte cena competitiva, com a linha arcade a permanecer como a sua identidade principal. Mais do que a maioria dos jogos de golfe, Golden Tee manteve-se fortemente ligada a bares e cabinets dedicados, o que explica em grande parte a sua longevidade no golfe arcade.</CustomColDescription>
+
+<CustomColDescription lang="de">Golden Tee ist Incredible Technologies' langlebige Arcade-Golfreihe, aufgebaut um Trackball-Steuerung, schnelle Rundenstruktur und einen Stil, der eher an Bar-Wettbewerbe als an traditionelle Golfsimulationen erinnert. Sie begann mit Golden Tee Golf (1989) in den Arcades und wuchs dann mit wichtigen Versionen wie Golden Tee 3D Golf (1995), Golden Tee Fore! (2000) und Golden Tee Live (2005), die die Reihe in Arcades, Heimfassungen und Turnierspiel mitprägten.
+
+Die Reihe ist besonders für ihre Schlagsteuerung per Trackball, ihre jährlichen Updates und ihre starke Wettbewerbsszene bekannt, wobei die Arcade-Linie ihre Kernidentität bleibt. Mehr als die meisten Golfspiele blieb Golden Tee eng mit Bars und speziellen Automaten verbunden, was ein großer Teil des Grundes ist, warum die Reihe im Arcade-Golf so beständig blieb.</CustomColDescription>
+
+<CustomColDescription lang="ru">Golden Tee - это долгоживущая аркадная серия гольфа от Incredible Technologies, построенная вокруг управления через trackball, быстрых партий и стиля, который ближе к барному соревнованию, чем к традиционным симуляторам гольфа. Она началась с Golden Tee Golf (1989) в аркадах, а затем развивалась через ключевые версии вроде Golden Tee 3D Golf (1995), Golden Tee Fore! (2000) и Golden Tee Live (2005), которые помогли определить серию в аркадах, домашних изданиях и турнирной игре.
+
+Серия особенно известна своим управлением ударом через trackball, ежегодными обновлениями и сильной соревновательной сценой, при этом аркадная линия остаётся её основной идентичностью. Больше, чем большинство игр про гольф, Golden Tee оставалась тесно связанной с барами и специализированными автоматами, и именно поэтому она так долго сохраняла своё имя в аркадном гольфе.</CustomColDescription>
+
+<CustomColDescription lang="pl">Golden Tee to długowieczna arcade'owa seria golfowa od Incredible Technologies, zbudowana wokół sterowania trackballem, szybkiej struktury rund i stylu bliższego barowej rywalizacji niż tradycyjnym symulacjom golfa. Zaczęła się od Golden Tee Golf (1989) w salonach arcade, a następnie rozwinęła się poprzez ważne wersje takie jak Golden Tee 3D Golf (1995), Golden Tee Fore! (2000) i Golden Tee Live (2005), które pomogły zdefiniować serię w arcade, wydaniach domowych i grze turniejowej.
+
+Seria jest szczególnie znana z kontroli uderzeń za pomocą trackballa, corocznych aktualizacji i silnej sceny rywalizacyjnej, a linia arcade pozostaje jej główną tożsamością. Bardziej niż większość gier golfowych Golden Tee pozostało mocno związane z barami i dedykowanymi automatami, co w dużej mierze tłumaczy jej trwałą pozycję w arcade'owym golfie.</CustomColDescription>
+
+<CustomColDescription lang="nl">Golden Tee is de langlopende arcade-golfreeks van Incredible Technologies, opgebouwd rond trackballbesturing, snelle rondestructuur en een stijl die dichter bij barkompetitie ligt dan bij traditionele golfsimulaties. De reeks begon met Golden Tee Golf (1989) in de arcades en groeide daarna verder via belangrijke versies zoals Golden Tee 3D Golf (1995), Golden Tee Fore! (2000) en Golden Tee Live (2005), die de serie hielpen definiëren in arcades, thuisedities en toernooispel.
+
+De serie staat vooral bekend om haar slagbesturing via trackball, jaarlijkse updates en sterke competitieve scene, waarbij de arcadelijn haar kernidentiteit blijft. Meer dan de meeste golfgames bleef Golden Tee nauw verbonden met bars en speciale cabinets, wat een groot deel verklaart van haar duurzame naam in arcadegolf.</CustomColDescription>
+
+<CustomColDescription lang="ja">Golden Teeは、trackball操作、短いラウンド構成、そして従来のゴルフsimよりもバーでの対戦感覚に近い作りを特徴とするIncredible Technologiesの長寿アーケードゴルフシリーズです。1989年のアーケード版Golden Tee Golfから始まり、その後はGolden Tee 3D Golf (1995)、Golden Tee Fore! (2000)、Golden Tee Live (2005) といった重要な版を通じて発展し、アーケード、家庭用展開、そして大会文化の中でシリーズの形を作っていきました。
+
+このシリーズは、とくにtrackballによるショット操作、毎年の更新、そして強い競技シーンで知られており、アーケード路線こそが今も中心的な個性になっています。多くのゴルフゲーム以上に、Golden Teeはバーや専用筐体と強く結びついてきたため、アーケードゴルフの分野で長く残る名前になりました。</CustomColDescription>
+
+</variables>
+</theme>

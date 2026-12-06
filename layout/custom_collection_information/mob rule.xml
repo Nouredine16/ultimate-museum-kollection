@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mob Rule</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Studio 3</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Mob Rule is a mafia-themed real-time strategy and management line built around urban construction, resource control, gang warfare, and indirect city-building rather than classic military strategy. Developed by Studio 3 as the successor to Constructor, it is mostly associated with criminal empire expansion, rival sabotage, and the mix of base building with street-level conflict.
+
+Key titles include Mob Rule (1999, Windows) and Mob Rule: Platinum Edition (2001, Windows). Rather than a broad long-running franchise, it is mainly remembered as a small offshoot of Constructor, also released under alternate titles such as Constructor: Street Wars and Street Wars: Constructor Underworld in Europe.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mob Rule est une petite lignée de stratégie en temps réel et de gestion à thème mafieux, fondée sur la construction urbaine, le contrôle des ressources, les guerres de gangs et un city-building indirect plutôt que sur une stratégie militaire classique. Développé par Studio 3 comme successeur de Constructor, le jeu reste surtout associé à l'expansion d'un empire criminel, au sabotage des rivaux et au mélange entre construction de base et conflits de rue.
+
+Les titres principaux incluent Mob Rule (1999, Windows) et Mob Rule: Platinum Edition (2001, Windows). Plutôt qu'une grande franchise de longue durée, il est surtout retenu comme un petit dérivé de Constructor, également sorti en Europe sous des titres alternatifs comme Constructor: Street Wars et Street Wars: Constructor Underworld.</CustomColDescription>
+
+<CustomColDescription lang="es">Mob Rule es una pequeña línea de estrategia en tiempo real y gestión con temática mafiosa, construida alrededor de la construcción urbana, el control de recursos, la guerra de bandas y un city-building indirecto más que de la estrategia militar clásica. Desarrollado por Studio 3 como sucesor de Constructor, se asocia sobre todo con la expansión de un imperio criminal, el sabotaje de rivales y la mezcla de construcción de bases con conflicto callejero.
+
+Los títulos principales incluyen Mob Rule (1999, Windows) y Mob Rule: Platinum Edition (2001, Windows). Más que una gran franquicia de larga duración, se recuerda sobre todo como una pequeña derivación de Constructor, también publicada en Europa bajo títulos alternativos como Constructor: Street Wars y Street Wars: Constructor Underworld.</CustomColDescription>
+
+<CustomColDescription lang="it">Mob Rule è una piccola linea di strategia in tempo reale e gestione a tema mafioso, costruita attorno alla costruzione urbana, al controllo delle risorse, alla guerra tra bande e a un city-building indiretto più che alla classica strategia militare. Sviluppato da Studio 3 come successore di Constructor, è associato soprattutto all'espansione di un impero criminale, al sabotaggio dei rivali e alla miscela tra costruzione di basi e conflitto di strada.
+
+I titoli principali includono Mob Rule (1999, Windows) e Mob Rule: Platinum Edition (2001, Windows). Più che una grande franchise di lunga durata, è ricordato soprattutto come un piccolo ramo derivato di Constructor, pubblicato anche in Europa con titoli alternativi come Constructor: Street Wars e Street Wars: Constructor Underworld.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mob Rule é uma pequena linha de estratégia em tempo real e gestão com tema mafioso, construída em torno da construção urbana, controlo de recursos, guerra de gangs e city-building indireto, mais do que da estratégia militar clássica. Desenvolvido pela Studio 3 como sucessor de Constructor, está sobretudo associado à expansão de um império criminoso, à sabotagem de rivais e à mistura de construção de base com conflito de rua.
+
+Os títulos principais incluem Mob Rule (1999, Windows) e Mob Rule: Platinum Edition (2001, Windows). Mais do que uma grande franquia de longa duração, é sobretudo lembrado como um pequeno derivado de Constructor, também lançado na Europa com títulos alternativos como Constructor: Street Wars e Street Wars: Constructor Underworld.</CustomColDescription>
+
+<CustomColDescription lang="de">Mob Rule ist eine kleine Mafia-Echtzeitstrategie- und Management-Reihe, die auf Städtebau, Ressourcenkontrolle, Bandenkrieg und indirektem City-Building statt auf klassischer Militärstrategie aufbaut. Entwickelt von Studio 3 als Nachfolger von Constructor, wird sie vor allem mit dem Ausbau eines kriminellen Imperiums, der Sabotage von Rivalen und der Verbindung von Basisbau mit Straßenkonflikten assoziiert.
+
+Zu den wichtigsten Titeln zählen Mob Rule (1999, Windows) und Mob Rule: Platinum Edition (2001, Windows). Statt eine große langlebige Franchise zu sein, ist sie vor allem als kleiner Ableger von Constructor in Erinnerung geblieben und erschien in Europa auch unter alternativen Titeln wie Constructor: Street Wars und Street Wars: Constructor Underworld.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mob Rule - это небольшая линия mafia-themed strategy в реальном времени и management, построенная вокруг городской застройки, контроля ресурсов, бандитских войн и непрямого city-building, а не классической военной стратегии. Разработанная Studio 3 как наследник Constructor, она в основном ассоциируется с расширением криминальной империи, саботажем соперников и сочетанием строительства базы с уличными конфликтами.
+
+К основным версиям относятся Mob Rule (1999, Windows) и Mob Rule: Platinum Edition (2001, Windows). Это не большая долгоживущая франшиза, а скорее небольшой ответвлённый проект от Constructor, также выходивший в Европе под альтернативными названиями Constructor: Street Wars и Street Wars: Constructor Underworld.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mob Rule to niewielka seria strategii czasu rzeczywistego i zarządzania o tematyce mafijnej, oparta na rozbudowie miasta, kontroli zasobów, wojnach gangów i pośrednim city-buildingu zamiast klasycznej strategii militarnej. Stworzona przez Studio 3 jako następca Constructora, kojarzona jest głównie z rozbudową przestępczego imperium, sabotażem rywali oraz połączeniem budowy bazy z ulicznym konfliktem.
+
+Do głównych tytułów należą Mob Rule (1999, Windows) oraz Mob Rule: Platinum Edition (2001, Windows). Zamiast dużej długowiecznej franczyzy, seria zapisała się głównie jako niewielka odnoga Constructora, wydana także w Europie pod alternatywnymi tytułami Constructor: Street Wars i Street Wars: Constructor Underworld.</CustomColDescription>
+
+<CustomColDescription lang="ja">Mob Ruleは、古典的な軍事戦略ではなく、都市建設、資源管理、ギャング抗争、そして間接的なcity-buildingを軸にした、マフィア題材の小規模なリアルタイム戦略・経営系ラインです。Studio 3がConstructorの後継作として制作し、犯罪帝国の拡大、 rivalの妨害、そして拠点構築とストリートレベルの争いを組み合わせた作風で知られています。
+
+主な作品には、Mob Rule (1999, Windows) とMob Rule: Platinum Edition (2001, Windows) があります。大きく長く続くフランチャイズというよりは、Constructorの小さな派生作として知られており、ヨーロッパではConstructor: Street WarsやStreet Wars: Constructor Underworldといった別題でも発売されました。</CustomColDescription>
+
+</variables>
+</theme>

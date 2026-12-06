@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rally-X</CustomColName>
+
+<CustomColReleaseDate>1980</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Rally-X is Namco’s early maze-racing series, built around collecting flags, avoiding enemy cars and navigating scrolling tracks with smoke screens and fuel management. Launched in 1980, it became one of the company’s earliest arcade hits and is especially remembered for combining driving action with maze design in a way that felt unusual for its time.
+
+New Rally-X followed in 1981 to refine the formula, but the collection begins with Rally-X (1980, Arcade, VIC-20, MSX, Sharp X1, FM-7) as its central reference point. Later versions and remakes such as Rally-X Arrangement extended the concept, while New Rally-X is often remembered as the more approachable follow-up.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rally-X est la série de course-labyrinthe des débuts de Namco, construite autour de la collecte de drapeaux, de l’évitement des voitures ennemies et de la navigation sur des circuits à défilement avec écrans de fumée et gestion du carburant. Lancée en 1980, elle est devenue l’un des premiers succès arcade de la société et reste surtout connue pour avoir mêlé action de conduite et structure de labyrinthe d’une manière inhabituelle pour l’époque.
+
+New Rally-X est arrivé en 1981 pour affiner la formule, mais la collection prend bien Rally-X (1980, Arcade, VIC-20, MSX, Sharp X1, FM-7) comme point de référence central. Des versions ultérieures et des remakes comme Rally-X Arrangement ont prolongé le concept, tandis que New Rally-X est souvent retenu comme la suite la plus accessible.</CustomColDescription>
+
+<CustomColDescription lang="es">Rally-X es la temprana serie de carreras-laberinto de Namco, construida en torno a recoger banderas, evitar coches enemigos y recorrer circuitos con desplazamiento usando pantallas de humo y gestión de combustible. Lanzada en 1980, se convirtió en uno de los primeros éxitos arcade de la compañía y se recuerda especialmente por combinar acción de conducción con diseño de laberinto de una forma poco habitual para su época.
+
+New Rally-X llegó en 1981 para refinar la fórmula, pero la colección toma a Rally-X (1980, Arcade, VIC-20, MSX, Sharp X1, FM-7) como su punto de referencia central. Versiones posteriores y remakes como Rally-X Arrangement ampliaron la idea, mientras que New Rally-X suele recordarse como la secuela más accesible.</CustomColDescription>
+
+<CustomColDescription lang="it">Rally-X è la prima serie di guida-labirinto di Namco, costruita attorno alla raccolta di bandiere, all’evitare auto nemiche e al muoversi su tracciati a scorrimento con schermi fumogeni e gestione del carburante. Lanciata nel 1980, divenne uno dei primi successi arcade della compagnia ed è ricordata soprattutto per aver unito azione di guida e struttura da labirinto in un modo insolito per l’epoca.
+
+New Rally-X arrivò nel 1981 per rifinire la formula, ma la collection prende Rally-X (1980, Arcade, VIC-20, MSX, Sharp X1, FM-7) come proprio punto di riferimento centrale. Versioni successive e remake come Rally-X Arrangement hanno esteso il concetto, mentre New Rally-X è spesso ricordato come il seguito più accessibile.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rally-X é a série inicial de corrida-labirinto da Namco, construída em torno de recolher bandeiras, evitar carros inimigos e percorrer pistas com deslocamento usando ecrãs de fumo e gestão de combustível. Lançada em 1980, tornou-se um dos primeiros sucessos arcade da empresa e é especialmente lembrada por combinar ação de condução com design de labirinto de uma forma pouco comum para a época.
+
+New Rally-X surgiu em 1981 para refinar a fórmula, mas a coleção toma Rally-X (1980, Arcade, VIC-20, MSX, Sharp X1, FM-7) como o seu ponto de referência central. Versões posteriores e remakes como Rally-X Arrangement prolongaram o conceito, enquanto New Rally-X é muitas vezes lembrado como a sequela mais acessível.</CustomColDescription>
+
+<CustomColDescription lang="de">Rally-X ist Namcos frühe Renn-Labyrinth-Reihe, die auf dem Einsammeln von Flaggen, dem Ausweichen vor feindlichen Autos und dem Navigieren durch scrollende Strecken mit Rauchwänden und Treibstoffverwaltung basiert. Die Reihe erschien 1980 und wurde zu einem der ersten Arcade-Erfolge des Unternehmens. Besonders in Erinnerung blieb sie dafür, Fahr-Action und Labyrinth-Design auf eine für ihre Zeit ungewöhnliche Weise zu verbinden.
+
+New Rally-X folgte 1981, um die Formel zu verfeinern, doch der zentrale Bezugspunkt der Sammlung bleibt Rally-X (1980, Arcade, VIC-20, MSX, Sharp X1, FM-7). Spätere Versionen und Remakes wie Rally-X Arrangement erweiterten das Konzept, während New Rally-X oft als zugänglicherer Nachfolger gilt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rally-X - это ранняя серия гоночных лабиринтов от Namco, построенная вокруг сбора флагов, уклонения от вражеских машин и прохождения прокручивающихся трасс с дымовыми завесами и управлением топливом. Выпущенная в 1980 году, она стала одним из первых аркадных хитов компании и особенно запомнилась тем, что объединила автомобильный экшен с лабиринтным дизайном необычным для своего времени образом.
+
+New Rally-X вышла в 1981 году, чтобы доработать формулу, но центральной точкой отсчёта коллекции остаётся Rally-X (1980, Arcade, VIC-20, MSX, Sharp X1, FM-7). Более поздние версии и ремейки, такие как Rally-X Arrangement, расширили эту идею, тогда как New Rally-X часто вспоминают как более доступное продолжение.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rally-X to wczesna seria wyścigowo-labiryntowa Namco, zbudowana wokół zbierania flag, unikania wrogich samochodów i poruszania się po przewijanych trasach z zasłonami dymnymi oraz zarządzaniem paliwem. Uruchomiona w 1980 roku, stała się jednym z pierwszych arcade’owych hitów firmy i jest szczególnie pamiętana za połączenie akcji samochodowej z projektem labiryntu w sposób nietypowy jak na swoje czasy.
+
+New Rally-X pojawiło się w 1981 roku, aby dopracować formułę, ale centralnym punktem odniesienia tej kolekcji pozostaje Rally-X (1980, Arcade, VIC-20, MSX, Sharp X1, FM-7). Późniejsze wersje i remake’i, takie jak Rally-X Arrangement, rozwinęły ten pomysł, podczas gdy New Rally-X jest często wspominane jako bardziej przystępna kontynuacja.</CustomColDescription>
+
+<CustomColDescription lang="ja">Rally-Xは、旗の回収、敵車の回避、そして煙幕や燃料管理を使いながらスクロールするコースを走ることを軸にした、Namco初期の迷路型レースシリーズです。1980年に登場し、同社初期のアーケードヒットのひとつとなりました。とくに、ドライビングアクションと迷路的な構成を当時としては珍しい形で組み合わせた作品としてよく知られています。
+
+1981年にはNew Rally-Xが登場してこの形式を洗練させましたが、このコレクションの中心的な基準作はあくまで Rally-X (1980, Arcade, VIC-20, MSX, Sharp X1, FM-7) です。その後のバージョンや Rally-X Arrangement のようなリメイクがコンセプトを広げていきましたが、New Rally-Xはより遊びやすく調整された続編として語られることが多いです。</CustomColDescription>
+
+</variables>
+</theme>

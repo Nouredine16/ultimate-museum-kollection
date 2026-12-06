@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Anno</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Max Design</CustomColManufacturer>
+
+<CustomColRegion>eu</CustomColRegion>
+
+<CustomColDescription>Anno is a city-building and economic simulation game series developed by Max Design and later by Ubisoft Blue Byte, and published by Ubisoft, debuting in 1998 with Anno 1602.
+
+The series includes major entries such as Anno 1503, Anno 1701, Anno 1404, Anno 2070, Anno 2205, and Anno 1800 (2019). Each game combines city-building, resource management, and trade systems, often set in different historical or futuristic periods, with the number in the title reflecting the setting.
+
+The franchise is known for its complex economic mechanics, naval trade routes, and large-scale settlement development, making it one of the most prominent strategy simulation series in its genre.</CustomColDescription>
+
+<CustomColDescription lang="pl">Anno to seria gier strategicznych typu city-builder i symulacji ekonomicznej opracowana przez Max Design, a później przez Ubisoft Blue Byte, wydawana przez Ubisoft, która zadebiutowała w 1998 roku wraz z Anno 1602.
+
+Seria obejmuje takie części jak Anno 1503, Anno 1701, Anno 1404, Anno 2070, Anno 2205 oraz Anno 1800 (2019). Każda gra łączy budowę miast, zarządzanie zasobami i systemy handlowe, osadzone w różnych epokach historycznych lub przyszłości, gdzie liczba w tytule odnosi się do okresu.
+
+Seria znana jest z rozbudowanej ekonomii, handlu morskiego i rozwijania dużych osad, co czyni ją jedną z najważniejszych serii symulacji strategicznych.</CustomColDescription>
+
+<CustomColDescription lang="ru">Anno — это серия стратегических игр в жанре градостроительных и экономических симуляторов, разработанная Max Design, а позже Ubisoft Blue Byte, и изданная Ubisoft, дебютировавшая в 1998 году с Anno 1602.
+
+В серию входят такие части, как Anno 1503, Anno 1701, Anno 1404, Anno 2070, Anno 2205 и Anno 1800 (2019). Каждая игра сочетает строительство городов, управление ресурсами и торговлю, действие происходит в разных исторических или футуристических эпохах, отражённых в названии.
+
+Серия известна сложной экономической системой, морской торговлей и развитием масштабных поселений, что делает её одной из ключевых стратегических серий в своём жанре.</CustomColDescription>
+
+<CustomColDescription lang="es">Anno es una serie de juegos de construcción de ciudades y simulación económica desarrollada por Max Design y posteriormente por Ubisoft Blue Byte, publicada por Ubisoft, que debutó en 1998 con Anno 1602.
+
+La serie incluye títulos como Anno 1503, Anno 1701, Anno 1404, Anno 2070, Anno 2205 y Anno 1800 (2019). Cada juego combina construcción de ciudades, gestión de recursos y sistemas de comercio, ambientados en diferentes épocas históricas o futuristas, reflejadas en el número del título.
+
+La franquicia es conocida por su compleja economía, rutas comerciales marítimas y el desarrollo de grandes asentamientos, siendo una de las series más importantes del género.</CustomColDescription>
+
+<CustomColDescription lang="de">Anno ist eine Städtebau- und Wirtschaftssimulationsspielreihe, die von Max Design und später von Ubisoft Blue Byte entwickelt und von Ubisoft veröffentlicht wurde und 1998 mit Anno 1602 debütierte.
+
+Zur Serie gehören Titel wie Anno 1503, Anno 1701, Anno 1404, Anno 2070, Anno 2205 und Anno 1800 (2019). Jedes Spiel kombiniert Städtebau, Ressourcenmanagement und Handelssysteme und spielt in verschiedenen historischen oder futuristischen Epochen, die sich in der Jahreszahl widerspiegeln.
+
+Die Reihe ist bekannt für ihre komplexe Wirtschaft, Seehandelsrouten und den Aufbau großer Siedlungen und gilt als eine der bedeutendsten Strategieserien ihres Genres.</CustomColDescription>
+
+<CustomColDescription lang="fr">Anno est une série de jeux de gestion et de construction de villes développée par Max Design puis Ubisoft Blue Byte, éditée par Ubisoft, et lancée en 1998 avec Anno 1602.
+
+La série comprend des titres majeurs comme Anno 1503, Anno 1701, Anno 1404, Anno 2070, Anno 2205 et Anno 1800 (2019). Chaque jeu combine construction de villes, gestion des ressources et commerce, dans des périodes historiques ou futuristes indiquées par le chiffre du titre.
+
+La franchise est connue pour ses mécaniques économiques complexes, ses routes commerciales maritimes et le développement de grandes colonies, ce qui en fait une référence du genre.</CustomColDescription>
+
+<CustomColDescription lang="it">Anno è una serie di giochi di costruzione di città e simulazione economica sviluppata da Max Design e successivamente da Ubisoft Blue Byte, pubblicata da Ubisoft, che ha debuttato nel 1998 con Anno 1602.
+
+La serie include titoli come Anno 1503, Anno 1701, Anno 1404, Anno 2070, Anno 2205 e Anno 1800 (2019). Ogni gioco combina costruzione urbana, gestione delle risorse e commercio, ambientati in epoche storiche o futuristiche indicate dal numero nel titolo.
+
+La serie è nota per le sue complesse meccaniche economiche, le rotte commerciali navali e lo sviluppo di grandi insediamenti, rendendola una delle più importanti del genere.</CustomColDescription>
+
+<CustomColDescription lang="pt">Anno é uma série de jogos de construção de cidades e simulação económica desenvolvida pela Max Design e posteriormente pela Ubisoft Blue Byte, publicada pela Ubisoft, que estreou em 1998 com Anno 1602.
+
+A série inclui títulos como Anno 1503, Anno 1701, Anno 1404, Anno 2070, Anno 2205 e Anno 1800 (2019). Cada jogo combina construção de cidades, gestão de recursos e sistemas de comércio, ambientados em diferentes períodos históricos ou futuristas, refletidos no número do título.
+
+A franquia é conhecida pelas suas mecânicas económicas complexas, rotas comerciais marítimas e desenvolvimento de grandes assentamentos, sendo uma das mais importantes do género.</CustomColDescription>
+
+<CustomColDescription lang="nl">Anno is een stedenbouw- en economische simulatieserie ontwikkeld door Max Design en later door Ubisoft Blue Byte, uitgegeven door Ubisoft, die in 1998 debuteerde met Anno 1602.
+
+De serie omvat titels zoals Anno 1503, Anno 1701, Anno 1404, Anno 2070, Anno 2205 en Anno 1800 (2019). Elk spel combineert stadsbouw, resourcebeheer en handelssystemen, gesitueerd in verschillende historische of futuristische perioden die in de titel worden weergegeven.
+
+De reeks staat bekend om zijn complexe economie, maritieme handelsroutes en grootschalige nederzettingsontwikkeling en geldt als een van de belangrijkste strategische simulatiereeksen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Annoは、Max Designおよび後にUbisoft Blue Byteによって開発され、Ubisoftから発売された都市建設・経済シミュレーションゲームシリーズで、1998年のAnno 1602で登場しました。
+
+シリーズにはAnno 1503、Anno 1701、Anno 1404、Anno 2070、Anno 2205、Anno 1800（2019年）などがあり、それぞれ異なる歴史時代や未来を舞台に、都市建設、資源管理、交易システムを組み合わせています。
+
+複雑な経済システムや海上交易、大規模な都市開発で知られ、同ジャンルを代表するシリーズの一つです。</CustomColDescription>
+
+</variables>
+</theme>

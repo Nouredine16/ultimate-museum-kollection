@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>ParaParaParadise</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>KONAMI</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>ParaParaParadise is a BEMANI rhythm game series developed and published by Konami, beginning with ParaParaParadise (2000, Arcade – Konami FireBeat). Inspired by the Japanese Para Para dance style, players move their arms over five infrared sensors in time with fast-paced Eurobeat music.
+
+ParaParaParadise 1st Mix Plus (2000, Arcade – Konami FireBeat) expanded the original with additional songs and routines, while the Korean adaptation ParaParaDancing introduced a modified song selection. ParaParaParadise 2nd Mix (2001, Arcade – Konami Viper) became the final major arcade installment.
+
+Para Para Paradise (2001, PS2) brought the concept to home consoles in Japan, using a dedicated five-sensor controller to reproduce the arcade game's arm-based dance mechanics.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">ParaParaParadise est une série de jeux de rythme BEMANI développée et éditée par Konami, débutant avec ParaParaParadise (2000, Arcade – Konami FireBeat). Inspirés du style de danse japonais Para Para, les joueurs déplacent leurs bras au-dessus de cinq capteurs infrarouges au rythme de musiques Eurobeat rapides.
+
+ParaParaParadise 1st Mix Plus (2000, Arcade – Konami FireBeat) a enrichi l'original avec des morceaux et des chorégraphies supplémentaires, tandis que l'adaptation coréenne ParaParaDancing a introduit une sélection musicale modifiée. ParaParaParadise 2nd Mix (2001, Arcade – Konami Viper) est devenu le dernier épisode majeur en arcade.
+
+Para Para Paradise (2001, PS2) a adapté le concept aux consoles de salon au Japon, en utilisant un contrôleur dédié à cinq capteurs pour reproduire les mécaniques de danse basées sur les mouvements des bras de la version arcade.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">ParaParaParadise es una serie de juegos de ritmo BEMANI desarrollada y publicada por Konami, que comenzó con ParaParaParadise (2000, Arcade – Konami FireBeat). Inspirada en el estilo de baile japonés Para Para, los jugadores mueven los brazos sobre cinco sensores infrarrojos al ritmo de rápida música Eurobeat.
+
+ParaParaParadise 1st Mix Plus (2000, Arcade – Konami FireBeat) amplió el original con canciones y rutinas adicionales, mientras que la adaptación coreana ParaParaDancing introdujo una selección musical modificada. ParaParaParadise 2nd Mix (2001, Arcade – Konami Viper) se convirtió en la última entrega principal para arcade.
+
+Para Para Paradise (2001, PS2) llevó el concepto a las consolas domésticas en Japón, utilizando un controlador dedicado con cinco sensores para reproducir las mecánicas de baile basadas en los movimientos de los brazos del juego arcade.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">ParaParaParadise è una serie di giochi ritmici BEMANI sviluppata e pubblicata da Konami, iniziata con ParaParaParadise (2000, Arcade – Konami FireBeat). Ispirata allo stile di danza giapponese Para Para, richiede ai giocatori di muovere le braccia sopra cinque sensori a infrarossi seguendo il ritmo della veloce musica Eurobeat.
+
+ParaParaParadise 1st Mix Plus (2000, Arcade – Konami FireBeat) ampliò l'originale con brani e coreografie aggiuntive, mentre l'adattamento coreano ParaParaDancing introdusse una selezione musicale modificata. ParaParaParadise 2nd Mix (2001, Arcade – Konami Viper) divenne l'ultimo importante capitolo arcade.
+
+Para Para Paradise (2001, PS2) portò il concetto sulle console domestiche in Giappone, utilizzando un controller dedicato con cinque sensori per riprodurre le meccaniche di danza basate sui movimenti delle braccia della versione arcade.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">ParaParaParadise é uma série de jogos de ritmo BEMANI desenvolvida e publicada pela Konami, iniciada com ParaParaParadise (2000, Arcade – Konami FireBeat). Inspirada no estilo de dança japonês Para Para, os jogadores movimentam os braços sobre cinco sensores infravermelhos ao ritmo de música Eurobeat acelerada.
+
+ParaParaParadise 1st Mix Plus (2000, Arcade – Konami FireBeat) expandiu o original com músicas e coreografias adicionais, enquanto a adaptação coreana ParaParaDancing introduziu uma seleção musical modificada. ParaParaParadise 2nd Mix (2001, Arcade – Konami Viper) tornou-se a última grande entrada da série nos arcades.
+
+Para Para Paradise (2001, PS2) levou o conceito às consolas domésticas no Japão, utilizando um controlador dedicado com cinco sensores para reproduzir as mecânicas de dança baseadas nos movimentos dos braços do jogo arcade.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">ParaParaParadise ist eine von Konami entwickelte und veröffentlichte BEMANI-Rhythmusspielserie, die mit ParaParaParadise (2000, Arcade – Konami FireBeat) begann. Inspiriert vom japanischen Para-Para-Tanzstil bewegen die Spieler ihre Arme im Takt schneller Eurobeat-Musik über fünf Infrarotsensoren.
+
+ParaParaParadise 1st Mix Plus (2000, Arcade – Konami FireBeat) erweiterte das Original um zusätzliche Songs und Choreografien, während die koreanische Adaption ParaParaDancing eine veränderte Songauswahl einführte. ParaParaParadise 2nd Mix (2001, Arcade – Konami Viper) wurde zum letzten großen Arcade-Teil der Reihe.
+
+Para Para Paradise (2001, PS2) brachte das Konzept in Japan auf Heimkonsolen und verwendete einen speziellen Controller mit fünf Sensoren, um die auf Armbewegungen basierende Tanzmechanik des Arcade-Spiels nachzubilden.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">ParaParaParadise — серия ритм-игр BEMANI, разработанная и изданная Konami, начало которой положила ParaParaParadise (2000, Arcade – Konami FireBeat). Вдохновлённая японским танцевальным стилем Para Para, игра предлагает двигать руками над пятью инфракрасными датчиками в ритме быстрой музыки Eurobeat.
+
+ParaParaParadise 1st Mix Plus (2000, Arcade – Konami FireBeat) расширила оригинал дополнительными композициями и танцевальными движениями, а корейская адаптация ParaParaDancing предложила изменённый набор песен. ParaParaParadise 2nd Mix (2001, Arcade – Konami Viper) стала последней крупной аркадной частью серии.
+
+Para Para Paradise (2001, PS2) перенесла концепцию на домашние консоли в Японии, используя специальный контроллер с пятью датчиками для воспроизведения основанной на движениях рук танцевальной механики аркадной версии.</CustomColDescription>
+
+
+</variables>
+</theme>

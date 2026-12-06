@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Star Raiders</CustomColName>
+
+<CustomColReleaseDate>1979</CustomColReleaseDate>
+
+<CustomColManufacturer>Atari</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Star Raiders is Atari’s space combat line, built around first-person starfighter battles, sector-based navigation and real-time defense of allied bases. It began with Star Raiders (1979, Atari 8-bit), a landmark early space sim, then later returned with Star Raiders II (1986, Atari 8-bit, Atari 5200).
+
+The series reappeared much later with Star Raiders (2011, Windows, Xbox 360), a modern reboot rather than a direct continuation of the original games. More than a long-running franchise, Star Raiders is mainly defined by the influence of the 1979 classic and its place among Atari’s foundational science-fiction titles.</CustomColDescription>
+
+<CustomColDescription lang="fr">Star Raiders est la lignée de combat spatial d’Atari, construite autour de batailles de chasseurs en vue à la première personne, de navigation par secteurs et de défense en temps réel de bases alliées. Elle a commencé avec Star Raiders (1979, Atari 8-bit), l’un des grands premiers space sims, puis est revenue plus tard avec Star Raiders II (1986, Atari 8-bit, Atari 5200).
+
+La série est réapparue bien plus tard avec Star Raiders (2011, Windows, Xbox 360), un reboot moderne plutôt qu’une continuation directe des jeux d’origine. Plus qu’une longue franchise continue, Star Raiders reste surtout défini par l’influence du classique de 1979 et par sa place parmi les grands titres fondateurs de la science-fiction chez Atari.</CustomColDescription>
+
+<CustomColDescription lang="es">Star Raiders es la línea de combate espacial de Atari, construida alrededor de batallas de cazas en primera persona, navegación por sectores y defensa en tiempo real de bases aliadas. Comenzó con Star Raiders (1979, Atari 8-bit), uno de los primeros grandes space sims, y más tarde regresó con Star Raiders II (1986, Atari 8-bit, Atari 5200).
+
+La serie reapareció mucho después con Star Raiders (2011, Windows, Xbox 360), un reinicio moderno en lugar de una continuación directa de los juegos originales. Más que una franquicia larga y continua, Star Raiders queda definido sobre todo por la influencia del clásico de 1979 y por su lugar entre los títulos fundacionales de ciencia ficción de Atari.</CustomColDescription>
+
+<CustomColDescription lang="it">Star Raiders è la linea di combattimento spaziale di Atari, costruita attorno a battaglie tra caccia in prima persona, navigazione a settori e difesa in tempo reale di basi alleate. Iniziň con Star Raiders (1979, Atari 8-bit), uno dei primi grandi space sim, per poi tornare più tardi con Star Raiders II (1986, Atari 8-bit, Atari 5200).
+
+La serie riapparve molto più tardi con Star Raiders (2011, Windows, Xbox 360), un reboot moderno invece di una continuazione diretta dei giochi originali. Più che una lunga franchise continua, Star Raiders resta definito soprattutto dall’influenza del classico del 1979 e dal suo posto tra i titoli fondanti della fantascienza di Atari.</CustomColDescription>
+
+<CustomColDescription lang="pt">Star Raiders é a linha de combate espacial da Atari, construída em torno de batalhas de caças em primeira pessoa, navegação por setores e defesa em tempo real de bases aliadas. Começou com Star Raiders (1979, Atari 8-bit), um dos primeiros grandes space sims, e regressou mais tarde com Star Raiders II (1986, Atari 8-bit, Atari 5200).
+
+A série reapareceu muito mais tarde com Star Raiders (2011, Windows, Xbox 360), um reboot moderno em vez de uma continuação direta dos jogos originais. Mais do que uma longa franquia contínua, Star Raiders é sobretudo definido pela influência do clássico de 1979 e pelo seu lugar entre os títulos fundadores de ficção científica da Atari.</CustomColDescription>
+
+<CustomColDescription lang="de">Star Raiders ist Ataris Weltraumkampf-Reihe, die auf Raumjäger-Gefechte in der Ego-Perspektive, sektorbasierte Navigation und die Echtzeit-Verteidigung verbündeter Basen aufbaut. Sie begann mit Star Raiders (1979, Atari 8-bit), einer frühen prägenden Space-Sim, und kehrte später mit Star Raiders II (1986, Atari 8-bit, Atari 5200) zurück.
+
+Sehr viel später tauchte die Reihe mit Star Raiders (2011, Windows, Xbox 360) erneut auf, einem modernen Reboot statt einer direkten Fortsetzung der Originalspiele. Mehr als eine langlebige fortlaufende Franchise wird Star Raiders vor allem durch den Einfluss des Klassikers von 1979 und seinen Platz unter Ataris grundlegenden Science-Fiction-Titeln definiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Star Raiders - это космическая боевая линейка Atari, построенная вокруг боёв истребителей от первого лица, навигации по секторам и защиты союзных баз в реальном времени. Она началась с Star Raiders (1979, Atari 8-bit), одной из ранних знаковых space sim, а позже вернулась в Star Raiders II (1986, Atari 8-bit, Atari 5200).
+
+Гораздо позже серия снова появилась в виде Star Raiders (2011, Windows, Xbox 360), современного перезапуска, а не прямого продолжения оригинальных игр. Больше чем длинная непрерывная франшиза, Star Raiders определяется прежде всего влиянием классики 1979 года и её местом среди основополагающих научно-фантастических игр Atari.</CustomColDescription>
+
+<CustomColDescription lang="pl">Star Raiders to kosmiczna seria walki od Atari, zbudowana wokół starć myśliwców z perspektywy pierwszej osoby, nawigacji sektorowej i obrony sojuszniczych baz w czasie rzeczywistym. Zaczęła się od Star Raiders (1979, Atari 8-bit), jednego z wczesnych ważnych space simów, a później wróciła jako Star Raiders II (1986, Atari 8-bit, Atari 5200).
+
+Seria pojawiła się ponownie znacznie później w postaci Star Raiders (2011, Windows, Xbox 360), nowoczesnego rebootu zamiast bezpośredniej kontynuacji oryginalnych gier. Bardziej niż długa ciągła franczyza, Star Raiders definiuje przede wszystkim wpływ klasyka z 1979 roku i jego miejsce wśród fundamentalnych tytułów science fiction Atari.</CustomColDescription>
+
+<CustomColDescription lang="ja">Star Raidersは、一人称視点の宇宙戦闘機バトル、セクター移動、そして味方基地のリアルタイム防衛を軸にしたAtariのスペースコンバットシリーズです。Star Raiders (1979, Atari 8-bit) から始まり、初期の代表的なspace simのひとつとなりました。その後、Star Raiders II (1986, Atari 8-bit, Atari 5200) で再び展開されました。
+
+さらにかなり後になって、Star Raiders (2011, Windows, Xbox 360) としてシリーズは再登場しましたが、これはオリジナル作品の直接的な続編ではなく、現代的なリブートでした。長く続く大規模フランチャイズというより、Star Raidersは主に1979年の古典作の影響力と、Atariにおける初期SF作品の重要な一角として特徴づけられます。</CustomColDescription>
+
+</variables>
+</theme>

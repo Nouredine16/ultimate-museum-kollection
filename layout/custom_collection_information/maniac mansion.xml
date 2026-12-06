@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Maniac Mansion</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Lucasfilm Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Maniac Mansion is a landmark Lucasfilm Games adventure series built around comedy, puzzle-solving and a cast of playable teenagers exploring the Edison mansion. The key titles are Maniac Mansion (1987) on Commodore 64, Apple II, DOS, Amiga, Atari ST, NES and other versions, and its sequel Day of the Tentacle / Maniac Mansion II: Day of the Tentacle (1993) on DOS and Mac.
+
+The series is especially important for the early SCUMM interface, multiple solutions, and the shift from the original game’s character selection system to the more streamlined time-travel structure of Day of the Tentacle (1993).</CustomColDescription>
+
+<CustomColDescription lang="fr">Maniac Mansion est une série majeure de jeux d’aventure Lucasfilm Games construite autour de l’humour, de la résolution d’énigmes et d’un groupe d’adolescents jouables explorant le manoir Edison. Les titres principaux sont Maniac Mansion (1987) sur Commodore 64, Apple II, DOS, Amiga, Atari ST, NES et d’autres versions, ainsi que sa suite Day of the Tentacle / Maniac Mansion II: Day of the Tentacle (1993) sur DOS et Mac.
+
+La série est particulièrement importante pour sa première interface SCUMM, ses solutions multiples, et le passage entre le système de sélection des personnages du jeu original et la structure temporelle plus fluide de Day of the Tentacle (1993).</CustomColDescription>
+
+<CustomColDescription lang="es">Maniac Mansion es una serie histórica de aventuras de Lucasfilm Games construida en torno al humor, la resolución de puzles y un grupo de adolescentes jugables explorando la mansión Edison. Los títulos principales son Maniac Mansion (1987) en Commodore 64, Apple II, DOS, Amiga, Atari ST, NES y otras versiones, y su secuela Day of the Tentacle / Maniac Mansion II: Day of the Tentacle (1993) en DOS y Mac.
+
+La serie es especialmente importante por la temprana interfaz SCUMM, las soluciones múltiples y el paso del sistema de selección de personajes del juego original a la estructura de viajes temporales más fluida de Day of the Tentacle (1993).</CustomColDescription>
+
+<CustomColDescription lang="it">Maniac Mansion è una serie storica di avventure Lucasfilm Games costruita attorno all’umorismo, alla risoluzione di enigmi e a un gruppo di adolescenti giocabili che esplorano la magione Edison. I titoli principali sono Maniac Mansion (1987) su Commodore 64, Apple II, DOS, Amiga, Atari ST, NES e altre versioni, e il suo seguito Day of the Tentacle / Maniac Mansion II: Day of the Tentacle (1993) su DOS e Mac.
+
+La serie è particolarmente importante per la prima interfaccia SCUMM, le soluzioni multiple e il passaggio dal sistema di selezione dei personaggi del gioco originale alla struttura temporale più fluida di Day of the Tentacle (1993).</CustomColDescription>
+
+<CustomColDescription lang="pt">Maniac Mansion é uma série marcante de aventuras da Lucasfilm Games construída em torno de humor, resolução de puzzles e um grupo de adolescentes jogáveis explorando a mansão Edison. Os títulos principais são Maniac Mansion (1987) no Commodore 64, Apple II, DOS, Amiga, Atari ST, NES e outras versões, e a sua sequela Day of the Tentacle / Maniac Mansion II: Day of the Tentacle (1993) em DOS e Mac.
+
+A série é especialmente importante pela interface SCUMM inicial, pelas múltiplas soluções e pela passagem do sistema de seleção de personagens do jogo original para a estrutura de viagem no tempo mais fluida de Day of the Tentacle (1993).</CustomColDescription>
+
+<CustomColDescription lang="de">Maniac Mansion ist eine prägende Lucasfilm-Games-Adventure-Reihe, die auf Humor, Rätsellösen und eine Gruppe spielbarer Jugendlicher setzt, die das Edison-Anwesen erkunden. Die wichtigsten Titel sind Maniac Mansion (1987) für Commodore 64, Apple II, DOS, Amiga, Atari ST, NES und weitere Versionen sowie die Fortsetzung Day of the Tentacle / Maniac Mansion II: Day of the Tentacle (1993) für DOS und Mac.
+
+Die Reihe ist besonders wegen der frühen SCUMM-Oberfläche, der mehreren Lösungswege und des Wechsels vom Figurenauswahlsystem des Originals zur geradlinigeren Zeitreise-Struktur von Day of the Tentacle (1993) wichtig.</CustomColDescription>
+
+<CustomColDescription lang="ru">Maniac Mansion - это знаковая серия приключенческих игр Lucasfilm Games, построенная на юморе, решении головоломок и группе игровых подростков, исследующих особняк Edison. Основные игры серии - Maniac Mansion (1987) на Commodore 64, Apple II, DOS, Amiga, Atari ST, NES и других платформах, а также продолжение Day of the Tentacle / Maniac Mansion II: Day of the Tentacle (1993) на DOS и Mac.
+
+Серия особенно важна благодаря раннему интерфейсу SCUMM, множественным вариантам прохождения и переходу от системы выбора персонажей в оригинале к более цельной структуре путешествий во времени в Day of the Tentacle (1993).</CustomColDescription>
+
+<CustomColDescription lang="pl">Maniac Mansion to przełomowa seria gier przygodowych Lucasfilm Games, oparta na humorze, rozwiązywaniu zagadek i grupie grywalnych nastolatków eksplorujących posiadłość Edisonów. Najważniejsze tytuły to Maniac Mansion (1987) na Commodore 64, Apple II, DOS, Amidze, Atari ST, NES i innych wersjach oraz jego kontynuacja Day of the Tentacle / Maniac Mansion II: Day of the Tentacle (1993) na DOS i Mac.
+
+Seria jest szczególnie ważna ze względu na wczesny interfejs SCUMM, wiele rozwiązań i przejście od systemu wyboru postaci z oryginału do bardziej płynnej struktury podróży w czasie w Day of the Tentacle (1993).</CustomColDescription>
+
+<CustomColDescription lang="ja">Maniac Mansionは、ユーモア、パズル解決、そしてEdison邸を探索する複数の操作可能な若者たちを軸にした、Lucasfilm Gamesの代表的なアドベンチャーシリーズです。主要作品は、Commodore 64、Apple II、DOS、Amiga、Atari ST、NESなどで展開されたManiac Mansion (1987) と、その続編であるDOSとMacのDay of the Tentacle / Maniac Mansion II: Day of the Tentacle (1993) です。
+
+このシリーズは、初期のSCUMMインターフェース、複数の解法、そしてオリジナルのキャラクター選択方式から、Day of the Tentacle (1993) におけるより整理された時間移動構造への変化で特に重要です。</CustomColDescription>
+
+</variables>
+</theme>

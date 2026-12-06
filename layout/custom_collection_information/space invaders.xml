@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Space Invaders</CustomColName>
+
+<CustomColReleaseDate>1978</CustomColReleaseDate>
+
+<CustomColManufacturer>Taito</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Space Invaders is Taito’s fixed shooter series, built around descending alien formations, score attack play and one of the clearest arcade templates ever made. It began with Space Invaders (1978, arcade), then quickly expanded with Space Invaders Part II (1979, arcade) and Return of the Invaders (1985, arcade).
+
+Later revivals kept reworking the formula rather than replacing it, notably with Space Invaders Extreme (2008, DS, PSP) and Space Invaders Infinity Gene (2008, mobile; later PS3, Xbox 360), which pushed the series toward faster visuals, evolving mechanics and more modern scoring ideas.
+
+More than a single continuous saga, Space Invaders became one of Taito’s defining arcade lines, constantly revisited across consoles, handhelds, computers and mobile systems while keeping the same basic invasion-and-counterattack structure.</CustomColDescription>
+
+<CustomColDescription lang="fr">Space Invaders est la série de fixed shooters de Taito, construite autour de vagues d’aliens descendantes, du score attack et de l’un des modèles arcade les plus fondateurs jamais créés. Elle a commencé avec Space Invaders (1978, arcade), puis s’est rapidement développée avec Space Invaders Part II (1979, arcade) et Return of the Invaders (1985, arcade).
+
+Les relances ultérieures ont retravaillé la formule au lieu de la remplacer, notamment avec Space Invaders Extreme (2008, DS, PSP) et Space Invaders Infinity Gene (2008, mobile ; plus tard PS3, Xbox 360), qui ont poussé la série vers des visuels plus rapides, des mécaniques évolutives et des idées de scoring plus modernes.
+
+Plus qu’une saga continue, Space Invaders est devenu l’une des grandes lignées arcade de Taito, sans cesse revisitée sur consoles, portables, ordinateurs et mobiles tout en conservant la même structure de base entre invasion et contre-attaque.</CustomColDescription>
+
+<CustomColDescription lang="es">Space Invaders es la serie de fixed shooters de Taito, construida alrededor de formaciones de alienígenas descendentes, juego orientado a la puntuación y una de las plantillas arcade más influyentes jamás creadas. Comenzó con Space Invaders (1978, arcade), y luego se amplió rápidamente con Space Invaders Part II (1979, arcade) y Return of the Invaders (1985, arcade).
+
+Los regresos posteriores siguieron rehaciendo la fórmula en lugar de sustituirla, especialmente con Space Invaders Extreme (2008, DS, PSP) y Space Invaders Infinity Gene (2008, mobile; más tarde PS3, Xbox 360), que llevaron la serie hacia visuales más rápidos, mecánicas en evolución e ideas de puntuación más modernas.
+
+Más que una saga continua, Space Invaders se convirtió en una de las grandes líneas arcade de Taito, revisitada constantemente en consolas, portátiles, ordenadores y sistemas móviles mientras mantenía la misma estructura básica de invasión y contraataque.</CustomColDescription>
+
+<CustomColDescription lang="it">Space Invaders è la serie di fixed shooter di Taito, costruita attorno a formazioni di alieni discendenti, gioco orientato al punteggio e uno dei modelli arcade più fondamentali mai creati. Iniziň con Space Invaders (1978, arcade), poi si espanse rapidamente con Space Invaders Part II (1979, arcade) e Return of the Invaders (1985, arcade).
+
+Le successive riprese continuarono a rielaborare la formula invece di sostituirla, in particolare con Space Invaders Extreme (2008, DS, PSP) e Space Invaders Infinity Gene (2008, mobile; più tardi PS3, Xbox 360), che spinsero la serie verso visuali più rapide, meccaniche in evoluzione e idee di punteggio più moderne.
+
+Più che una saga continua, Space Invaders è diventata una delle grandi linee arcade di Taito, costantemente ripresa su console, portatili, computer e sistemi mobili mantenendo la stessa struttura di base tra invasione e contrattacco.</CustomColDescription>
+
+<CustomColDescription lang="pt">Space Invaders é a série de fixed shooters da Taito, construída em torno de formações de alienígenas descendentes, jogabilidade centrada na pontuação e um dos modelos arcade mais marcantes alguma vez criados. Começou com Space Invaders (1978, arcade), e depois expandiu-se rapidamente com Space Invaders Part II (1979, arcade) e Return of the Invaders (1985, arcade).
+
+Os regressos posteriores continuaram a retrabalhar a fórmula em vez de a substituir, em especial com Space Invaders Extreme (2008, DS, PSP) e Space Invaders Infinity Gene (2008, mobile; mais tarde PS3, Xbox 360), que empurraram a série para visuais mais rápidos, mecânicas em evolução e ideias de pontuação mais modernas.
+
+Mais do que uma saga contínua, Space Invaders tornou-se uma das grandes linhas arcade da Taito, constantemente revisitada em consolas, portáteis, computadores e sistemas móveis, mantendo a mesma estrutura básica de invasão e contra-ataque.</CustomColDescription>
+
+<CustomColDescription lang="de">Space Invaders ist Taitos Fixed-Shooter-Reihe, aufgebaut um herabsteigende Alien-Formationen, scoreorientiertes Spiel und eine der prägendsten Arcade-Vorlagen überhaupt. Sie begann mit Space Invaders (1978, Arcade) und wurde dann schnell mit Space Invaders Part II (1979, Arcade) und Return of the Invaders (1985, Arcade) erweitert.
+
+Spätere Wiederaufnahmen überarbeiteten die Formel weiter, statt sie zu ersetzen, besonders mit Space Invaders Extreme (2008, DS, PSP) und Space Invaders Infinity Gene (2008, mobile; später PS3, Xbox 360), die die Reihe in Richtung schnellerer Optik, sich entwickelnder Mechaniken und modernerer Scoring-Ideen verschoben.
+
+Mehr als eine einzelne fortlaufende Saga wurde Space Invaders zu einer der prägenden Arcade-Linien von Taito, die immer wieder auf Konsolen, Handhelds, Computern und Mobilgeräten aufgegriffen wurde und dabei dieselbe grundlegende Invasions-und-Gegenangriffs-Struktur beibehielt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Space Invaders - это серия fixed shooter от Taito, построенная вокруг нисходящих формаций пришельцев, игры на очки и одного из самых фундаментальных arcade-шаблонов в истории. Она началась с Space Invaders (1978, arcade), а затем быстро расширилась за счёт Space Invaders Part II (1979, arcade) и Return of the Invaders (1985, arcade).
+
+Поздние возвращения не заменяли формулу, а переосмысляли её, особенно в Space Invaders Extreme (2008, DS, PSP) и Space Invaders Infinity Gene (2008, mobile; позднее PS3, Xbox 360), которые повели серию к более быстрым визуальным эффектам, развивающимся механикам и более современным идеям набора очков.
+
+Больше чем единая непрерывная сага, Space Invaders стала одной из определяющих arcade-линий Taito, постоянно возвращаясь на консоли, портативные системы, компьютеры и мобильные устройства, сохраняя при этом ту же базовую структуру вторжения и контратаки.</CustomColDescription>
+
+<CustomColDescription lang="pl">Space Invaders to seria fixed shooterów od Taito, zbudowana wokół schodzących formacji obcych, rozgrywki nastawionej na wynik i jednego z najbardziej podstawowych wzorców arcade w historii. Zaczęła się od Space Invaders (1978, arcade), a następnie szybko rozwinęła się dzięki Space Invaders Part II (1979, arcade) i Return of the Invaders (1985, arcade).
+
+Późniejsze powroty dalej przerabiały formułę zamiast ją zastępować, szczególnie w Space Invaders Extreme (2008, DS, PSP) i Space Invaders Infinity Gene (2008, mobile; później PS3, Xbox 360), które przesunęły serię w stronę szybszej oprawy, rozwijających się mechanik i nowocześniejszych pomysłów na punktację.
+
+Bardziej niż jedna ciągła saga, Space Invaders stało się jedną z najważniejszych arcade’owych linii Taito, stale odwiedzaną na konsolach, handheldach, komputerach i urządzeniach mobilnych, przy zachowaniu tej samej podstawowej struktury inwazji i kontrataku.</CustomColDescription>
+
+<CustomColDescription lang="ja">Space Invadersは、降下してくるエイリアン編隊、スコアアタック性、そしてアーケード史でもっとも明快な雛形のひとつを軸にしたTaitoのfixed shooterシリーズです。Space Invaders (1978, arcade) から始まり、その後すぐにSpace Invaders Part II (1979, arcade) とReturn of the Invaders (1985, arcade) へ広がりました。
+
+後年の復活作では、公式を置き換えるのではなく再構築する方向が取られ、特にSpace Invaders Extreme (2008, DS, PSP) とSpace Invaders Infinity Gene (2008, mobile; のちにPS3, Xbox 360) では、より速いビジュアル、変化するメカニクス、現代的なスコア設計へと発展しました。
+
+ひとつの連続した物語というより、Space InvadersはTaitoを代表するアーケードシリーズのひとつとなり、家庭用機、携帯機、コンピュータ、モバイルで何度も再解釈されながらも、侵略と反撃という基本構造を保ち続けています。</CustomColDescription>
+
+</variables>
+</theme>

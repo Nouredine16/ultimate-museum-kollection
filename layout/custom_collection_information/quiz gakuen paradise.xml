@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Quiz Gakuen Paradise</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Quiz Gakuen Paradise is a Japanese arcade quiz series beginning with Quiz Gakuen Paradise (1991, Arcade), developed and published by NMK. Set around a colorful school theme, the game combines trivia questions with characters and progression through different stages.
+
+Quiz Gekiretsu Scramble: Gakuen Paradise 2 (1992, Arcade), developed and published by FACE, continued the series with faster-paced quiz gameplay, new characters and questions covering a wide range of subjects.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Quiz Gakuen Paradise est une série japonaise de jeux de quiz d'arcade débutant avec Quiz Gakuen Paradise (1991, Arcade), développé et édité par NMK. Avec son thème scolaire coloré, le jeu associe des questions de culture générale à des personnages et à une progression à travers différentes étapes.
+
+Quiz Gekiretsu Scramble: Gakuen Paradise 2 (1992, Arcade), développé et édité par FACE, a poursuivi la série avec un rythme de quiz plus rapide, de nouveaux personnages et des questions couvrant un large éventail de sujets.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Quiz Gakuen Paradise es una serie japonesa de juegos de preguntas y respuestas para arcade que comenzó con Quiz Gakuen Paradise (1991, Arcade), desarrollado y publicado por NMK. Ambientado en un colorido entorno escolar, el juego combina preguntas de cultura general con personajes y progresión a través de diferentes etapas.
+
+Quiz Gekiretsu Scramble: Gakuen Paradise 2 (1992, Arcade), desarrollado y publicado por FACE, continuó la serie con un ritmo de preguntas más rápido, nuevos personajes y preguntas sobre una amplia variedad de temas.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Quiz Gakuen Paradise è una serie giapponese di giochi a quiz arcade iniziata con Quiz Gakuen Paradise (1991, Arcade), sviluppato e pubblicato da NMK. Ambientato in un colorato contesto scolastico, il gioco combina domande di cultura generale con personaggi e progressione attraverso diverse fasi.
+
+Quiz Gekiretsu Scramble: Gakuen Paradise 2 (1992, Arcade), sviluppato e pubblicato da FACE, continuò la serie con un ritmo di gioco più rapido, nuovi personaggi e domande riguardanti un'ampia varietà di argomenti.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Quiz Gakuen Paradise é uma série japonesa de jogos de perguntas e respostas para arcade iniciada com Quiz Gakuen Paradise (1991, Arcade), desenvolvido e publicado pela NMK. Com um colorido tema escolar, o jogo combina perguntas de cultura geral com personagens e progressão através de diferentes etapas.
+
+Quiz Gekiretsu Scramble: Gakuen Paradise 2 (1992, Arcade), desenvolvido e publicado pela FACE, deu continuidade à série com um ritmo de perguntas mais rápido, novas personagens e questões sobre uma grande variedade de temas.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Quiz Gakuen Paradise ist eine japanische Arcade-Quizspielreihe, die mit Quiz Gakuen Paradise (1991, Arcade), entwickelt und veröffentlicht von NMK, begann. Mit seinem farbenfrohen Schulthema verbindet das Spiel Wissensfragen mit Charakteren und einem Fortschritt durch verschiedene Abschnitte.
+
+Quiz Gekiretsu Scramble: Gakuen Paradise 2 (1992, Arcade), entwickelt und veröffentlicht von FACE, führte die Reihe mit schnellerem Quiz-Gameplay, neuen Charakteren und Fragen aus einer breiten Palette von Themen fort.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Quiz Gakuen Paradise — японская серия аркадных викторин, начавшаяся с Quiz Gakuen Paradise (1991, Arcade), разработанной и изданной NMK. Игра выполнена в красочной школьной тематике и сочетает вопросы на общие знания с персонажами и прохождением различных этапов.
+
+Quiz Gekiretsu Scramble: Gakuen Paradise 2 (1992, Arcade), разработанная и изданная FACE, продолжила серию более быстрым темпом викторины, новыми персонажами и вопросами на самые разные темы.</CustomColDescription>
+
+
+</variables>
+</theme>

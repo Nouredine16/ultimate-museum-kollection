@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Robin Hood</CustomColName>
+
+<CustomColReleaseDate>1949</CustomColReleaseDate>
+
+<CustomColManufacturer>Warner Bros.</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Robin Hood is better treated as a literary and film license than as a game series created by one publisher, since its video game history is spread across many genres and studios adapting the same outlaw legend. The games range from action-platformers to adventure and strategy, depending on the period and the adaptation.
+
+Notable titles include Super Robin Hood / Robin Hood: Legend Quest (1986/1993, Amstrad CPC, ZX Spectrum, C64, Atari ST, Amiga, NES), Robin Hood: Prince of Thieves (1991, NES, Game Boy), Conquests of the Longbow: The Legend of Robin Hood (1991, DOS, Amiga), Robin Hood: The Legend of Sherwood (2002, Windows) and Robin Hood: Defender of the Crown (2003, PS2, Xbox, Windows). One useful anecdote is that the video game side never became a single coherent franchise, because each era tended to reinterpret Robin Hood through whatever genre was popular at the time.</CustomColDescription>
+
+<CustomColDescription lang="fr">Robin Hood doit plutôt être vu comme une licence littéraire et cinématographique que comme une série de jeux créée par un seul éditeur, car son histoire vidéoludique est répartie entre de nombreux genres et studios adaptant la même légende de hors-la-loi. Les jeux vont du plate-forme action à l’aventure et à la stratégie, selon l’époque et l’adaptation.
+
+Parmi les titres marquants figurent Super Robin Hood / Robin Hood: Legend Quest (1986/1993, Amstrad CPC, ZX Spectrum, C64, Atari ST, Amiga, NES), Robin Hood: Prince of Thieves (1991, NES, Game Boy), Conquests of the Longbow: The Legend of Robin Hood (1991, DOS, Amiga), Robin Hood: The Legend of Sherwood (2002, Windows) et Robin Hood: Defender of the Crown (2003, PS2, Xbox, Windows). Une anecdote utile est que la branche vidéoludique n’est jamais devenue une franchise vraiment cohérente, car chaque époque a eu tendance à réinterpréter Robin Hood à travers le genre alors le plus populaire.</CustomColDescription>
+
+<CustomColDescription lang="es">Robin Hood encaja mejor como una licencia literaria y cinematográfica que como una serie de videojuegos creada por una sola compañía, ya que su historia en los videojuegos está repartida entre muchos géneros y estudios que adaptan la misma leyenda del forajido. Los juegos van desde plataformas de acción hasta aventura y estrategia, según la época y la adaptación.
+
+Entre los títulos destacados están Super Robin Hood / Robin Hood: Legend Quest (1986/1993, Amstrad CPC, ZX Spectrum, C64, Atari ST, Amiga, NES), Robin Hood: Prince of Thieves (1991, NES, Game Boy), Conquests of the Longbow: The Legend of Robin Hood (1991, DOS, Amiga), Robin Hood: The Legend of Sherwood (2002, Windows) y Robin Hood: Defender of the Crown (2003, PS2, Xbox, Windows). Una anécdota útil es que la vertiente de videojuegos nunca se convirtió en una franquicia realmente coherente, porque cada época tendió a reinterpretar a Robin Hood a través del género más popular del momento.</CustomColDescription>
+
+<CustomColDescription lang="it">Robin Hood va considerato più come una licenza letteraria e cinematografica che come una serie videoludica creata da un solo editore, perché la sua storia nei videogiochi è distribuita tra molti generi e studi che adattano la stessa leggenda del fuorilegge. I giochi spaziano dai platform d’azione all’avventura e alla strategia, a seconda del periodo e dell’adattamento.
+
+Tra i titoli più importanti ci sono Super Robin Hood / Robin Hood: Legend Quest (1986/1993, Amstrad CPC, ZX Spectrum, C64, Atari ST, Amiga, NES), Robin Hood: Prince of Thieves (1991, NES, Game Boy), Conquests of the Longbow: The Legend of Robin Hood (1991, DOS, Amiga), Robin Hood: The Legend of Sherwood (2002, Windows) e Robin Hood: Defender of the Crown (2003, PS2, Xbox, Windows). Un aneddoto utile è che il lato videoludico non è mai diventato una vera franchigia coerente, perché ogni epoca ha teso a reinterpretare Robin Hood attraverso il genere più popolare del momento.</CustomColDescription>
+
+<CustomColDescription lang="pt">Robin Hood deve ser visto sobretudo como uma licença literária e cinematográfica, e não como uma série de videojogos criada por uma única editora, porque a sua história nos videojogos está espalhada por muitos géneros e estúdios que adaptam a mesma lenda de fora-da-lei. Os jogos vão de plataformas de ação a aventura e estratégia, conforme a época e a adaptação.
+
+Entre os títulos mais marcantes estão Super Robin Hood / Robin Hood: Legend Quest (1986/1993, Amstrad CPC, ZX Spectrum, C64, Atari ST, Amiga, NES), Robin Hood: Prince of Thieves (1991, NES, Game Boy), Conquests of the Longbow: The Legend of Robin Hood (1991, DOS, Amiga), Robin Hood: The Legend of Sherwood (2002, Windows) e Robin Hood: Defender of the Crown (2003, PS2, Xbox, Windows). Uma curiosidade útil é que a vertente de videojogos nunca se tornou uma franquia verdadeiramente coerente, porque cada época tendeu a reinterpretar Robin Hood através do género mais popular do momento.</CustomColDescription>
+
+<CustomColDescription lang="de">Robin Hood ist eher als literarische und filmische Lizenz zu verstehen als als Videospielreihe, die von einem einzelnen Publisher geschaffen wurde, da seine Videospielgeschichte auf viele Genres und Studios verteilt ist, die dieselbe Outlaw-Legende adaptieren. Die Spiele reichen je nach Zeit und Umsetzung von Action-Jump-’n’-Runs bis zu Adventures und Strategiespielen.
+
+Zu den bemerkenswerten Titeln zählen Super Robin Hood / Robin Hood: Legend Quest (1986/1993, Amstrad CPC, ZX Spectrum, C64, Atari ST, Amiga, NES), Robin Hood: Prince of Thieves (1991, NES, Game Boy), Conquests of the Longbow: The Legend of Robin Hood (1991, DOS, Amiga), Robin Hood: The Legend of Sherwood (2002, Windows) und Robin Hood: Defender of the Crown (2003, PS2, Xbox, Windows). Eine nützliche Anekdote ist, dass die Videospielseite nie zu einer wirklich geschlossenen Franchise wurde, weil jede Ära Robin Hood eher durch das jeweils populäre Genre neu interpretierte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Robin Hood правильнее рассматривать как литературную и кинематографическую лицензию, а не как игровую серию, созданную одним издателем, поскольку её история в видеоиграх распределена между многими жанрами и студиями, адаптирующими одну и ту же легенду о разбойнике. Игры варьируются от action-platformer до adventure и strategy в зависимости от эпохи и конкретной адаптации.
+
+Среди заметных игр - Super Robin Hood / Robin Hood: Legend Quest (1986/1993, Amstrad CPC, ZX Spectrum, C64, Atari ST, Amiga, NES), Robin Hood: Prince of Thieves (1991, NES, Game Boy), Conquests of the Longbow: The Legend of Robin Hood (1991, DOS, Amiga), Robin Hood: The Legend of Sherwood (2002, Windows) и Robin Hood: Defender of the Crown (2003, PS2, Xbox, Windows). Полезный факт в том, что игровая ветвь так и не стала единой цельной франшизой, потому что каждая эпоха переосмысливала Robin Hood через наиболее популярный на тот момент жанр.</CustomColDescription>
+
+<CustomColDescription lang="pl">Robin Hood najlepiej traktować jako licencję literacką i filmową, a nie jako serię gier stworzoną przez jednego wydawcę, ponieważ jego historia w grach wideo jest rozproszona między wiele gatunków i studiów adaptujących tę samą legendę o banicie. Gry obejmują platformówki akcji, przygodówki i strategie, zależnie od okresu i konkretnej adaptacji.
+
+Do najbardziej znanych tytułów należą Super Robin Hood / Robin Hood: Legend Quest (1986/1993, Amstrad CPC, ZX Spectrum, C64, Atari ST, Amiga, NES), Robin Hood: Prince of Thieves (1991, NES, Game Boy), Conquests of the Longbow: The Legend of Robin Hood (1991, DOS, Amiga), Robin Hood: The Legend of Sherwood (2002, Windows) oraz Robin Hood: Defender of the Crown (2003, PS2, Xbox, Windows). Przydatną ciekawostką jest to, że growa część nigdy nie stała się jedną spójną franczyzą, ponieważ każda epoka miała tendencję do reinterpretowania Robin Hooda poprzez akurat popularny gatunek.</CustomColDescription>
+
+<CustomColDescription lang="ja">Robin Hoodは、ひとつのゲーム会社が作ったシリーズというより、文学と映画のライセンス作品として捉えるほうが自然である。ビデオゲーム化の歴史は、同じ義賊伝説を題材にした多くのジャンルやスタジオに分散しており、時代や作品ごとにaction-platformer、adventure、strategyへと形を変えてきた。
+
+代表的な作品には、Super Robin Hood / Robin Hood: Legend Quest (1986/1993, Amstrad CPC, ZX Spectrum, C64, Atari ST, Amiga, NES)、Robin Hood: Prince of Thieves (1991, NES, Game Boy)、Conquests of the Longbow: The Legend of Robin Hood (1991, DOS, Amiga)、Robin Hood: The Legend of Sherwood (2002, Windows)、Robin Hood: Defender of the Crown (2003, PS2, Xbox, Windows) がある。役立つ逸話として、ゲーム分野では一貫した単独フランチャイズにはならず、各時代ごとに当時人気だったジャンルを通してRobin Hoodが再解釈されてきた点が挙げられる。</CustomColDescription>
+
+</variables>
+</theme>

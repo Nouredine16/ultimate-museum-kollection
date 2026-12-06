@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>wr</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>Final Burn Neo (aka FBNeo) is the new official branch of the Final Burn Alpha emulator, which is compatible with hundreds of arcade and console games. The libretro core of FBNeo brings its library of compatible titles to RetroArch, where the core's tight integration with the libretro API allows it to work with RetroArch's advanced time-bending features like rollback-based netplay and runahead latency reduction. It includes input presets for automatic mapping of buttons for different games, including fighting game layouts for both modern and old-school arcade controls (aka fightsticks).</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Final Burn Neo (aka FBNeo) to nowa oficjalna odmiana emulatora Final Burn Alpha, który jest kompatybilny z setkami gier arcade i konsolowych. Rdzeń libretro FBNeo przenosi bibliotekę kompatybilnych tytułów do RetroArch, gdzie ścisła integracja z API libretro pozwala na pracę z zaawansowanymi funkcjami RetroArch, takimi jak odtwarzanie sieciowe oparte na cofaniu i redukcja opóźnień. Zawiera presety wejściowe do automatycznego mapowania przycisków dla różnych gier, w tym układy gier walki dla nowoczesnych i oldschoolowych kontrolerów arcade (aka fightsticków).
+
+Uruchamia gry z automatów:
+
+- Capcom CPS-1
+- Capcom CPS-2
+- Capcom CPS-3
+- Cave
+- Sprzęt oparty na Galaxian
+- Kaneko 16
+- Konami
+- Neo-Geo
+- Pacman oparty na Iron
+- PGM
+- Sprzęt oparty na Psikyo 68EC020
+- Sega System 1, System 16 (i podobne), System 18, X-Board i Y-Board
+- Toaplan 1
+- Toaplan 2
+- Taito F2, X, Z i inne</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Эмулятор аркадных игр. Проект с открытым исходным кодом, его программирует группа людей, известная как FBA Team.
+
+Запускает игры с автоматов:
+
+Capcom CPS-1
+Capcom CPS-2
+Capcom CPS-3
+Cave
+Железо на базе Galaxian
+Kaneko 16
+Konami
+Neo-Geo
+Железо на базе Pacman
+PGM
+Железо на базе Psikyo 68EC020
+Sega System 1, System 16 (и схожие), System 18, X-Board и Y-Board
+Toaplan 1
+Toaplan 2
+Taito F2, X, Z и другие</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Final Burn Neo (también conocido como FBNeo) es la nueva rama oficial del emulador Final Burn Alpha, compatible con cientos de juegos arcade y de consola. El núcleo libretro de FBNeo lleva su biblioteca de títulos compatibles a RetroArch, donde la estrecha integración del núcleo con la API libretro le permite trabajar con las funciones avanzadas de retroceso de RetroArch, como el juego en red basado en rollback y la reducción de latencia runahead. Incluye preajustes de entrada para el mapeado automático de botones para diferentes juegos, incluyendo diseños de juegos de lucha para controles arcade modernos y de la vieja escuela (también conocidos como fightsticks).</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Final Burn Neo (alias FBNeo) ist der neue offizielle Zweig des Final Burn Alpha-Emulators, der mit Hunderten von Arcade- und Konsolenspielen kompatibel ist. Der libretro-Kern von FBNeo bringt seine Bibliothek kompatibler Titel nach RetroArch, wo die enge Integration des Kerns in die libretro-API es ermöglicht, mit den fortschrittlichen Zeitverschiebungsfunktionen von RetroArch wie Rollback-basiertem Netplay und Runahead-Latenzreduzierung zu arbeiten. Es enthält Eingabevoreinstellungen für die automatische Zuordnung von Tasten für verschiedene Spiele, einschließlich Kampfspiel-Layouts für moderne und Old-School-Arcade-Steuerungen (aka Fightsticks).</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Final Burn Neo (aka FBNeo) est la nouvelle branche officielle de l'émulateur Final Burn Alpha, qui est compatible avec des centaines de jeux d'arcade et de console. Le noyau libretro de FBNeo apporte sa bibliothèque de titres compatibles à RetroArch, où l'intégration étroite du noyau avec l'API libretro lui permet de travailler avec les fonctionnalités avancées de RetroArch comme le rollback-based netplay et la réduction de la latence runahead. Il comprend des préréglages d'entrée pour l'affectation automatique des boutons à différents jeux, y compris des dispositions de jeux de combat pour les commandes d'arcade modernes et anciennes (alias bâtons de combat).</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Final Burn Neo (alias FBNeo) è il nuovo ramo ufficiale dell'emulatore Final Burn Alpha, compatibile con centinaia di giochi arcade e per console. Il nucleo libretro di FBNeo porta la sua libreria di titoli compatibili a RetroArch, dove la stretta integrazione con le API libretro gli permette di lavorare con le funzioni avanzate di time-bending di RetroArch, come il netplay basato sul rollback e la riduzione della latenza runahead. Include preset di input per la mappatura automatica dei pulsanti per diversi giochi, compresi i layout dei giochi di combattimento per i controlli arcade moderni e della vecchia scuola (alias fightstick).</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Final Burn Neo (também conhecido como FBNeo) é uma nova versão oficial do emulador Final Burn Alpha, compatível com centenas de jogos de arcade e console. O núcleo libretro do FBNeo transfere a biblioteca de títulos compatíveis para o RetroArch, onde a integração estreita com a API libretro permite o uso de recursos avançados do RetroArch, como rollback netplay e redução de lag. Ele inclui presets de entrada para mapeamento automático de botões para vários jogos, incluindo layouts de jogos de luta para controladores de arcade modernos e antigos (também conhecidos como fight sticks).
+
+Executa jogos de arcade:
+
+- Capcom CPS-1
+- Capcom CPS-2
+- Capcom CPS-3
+- Cave
+- Hardware baseado em Galaxian
+- Kaneko 16
+- Konami
+- Neo-Geo
+- Pacman baseado em Iron
+- PGM
+- Hardware baseado em Psikyo 68EC020
+- Sega System 1, System 16 (e similares), System 18, X-Board e Y-Board
+- Toaplan 1
+- Toaplan 2
+- Taito F2, X, Z e outros</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">Final Burn Neo is een arcade game emulator gebaseerd op de Final Burn emulator, die verschillende systemen emuleert zoals de MVS, CPS1 en CPS2, System 16, System 18, X en Y Board van Sega, alsook een hele lijst van Cave Toaplan, Taito, Psikyo, Kaneko, ... games. Het draait op Windows maar is ook geport naar Linux, OSX en Android.</SystemDescription>
+
+<!-- ca -->
+<SystemDescription lang="ca">Final Burn Neo va ser creat com una versió millorada del popular emulador Final Burn Alpha, i pot emular jocs d'arcade d'una àmplia gamma de sistemes, com ara Neo Geo, Capcom CPS-1 i CPS-2, entre altres.</SystemDescription>
+
+<!-- eu -->
+<SystemDescription lang="eu">Final Burn Neo Final Burn Alpha emuladore famatua hobetzeko sortu zen, eta Neo Geo, Capcom CPS-1 eta CPS-2 sistema anitzeko arcade jokoak emulatzeko gaitasuna du.</SystemDescription>
+
+<!-- Chinese -->
+<SystemDescription lang="zh">Final Burn Neo被创建为流行的模拟器Final Burn Alpha的改进版本，可以模拟来自多个系统的街机游戏，例如Neo Geo，Capcom CPS-1和CPS-2等。</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Final Burn Neoは、人気のエミュレーターであるFinal Burn Alphaの改良版として作成され、Neo Geo、Capcom CPS-1、CPS-2などの様々なシステムのアーケードゲームをエミュレートすることができます。</SystemDescription>
+
+</variables>
+</theme>

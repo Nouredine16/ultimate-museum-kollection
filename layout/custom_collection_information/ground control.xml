@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Ground Control</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Massive Entertainment</CustomColManufacturer>
+
+<CustomColRegion>se</CustomColRegion>
+
+<CustomColDescription>Ground Control is Massive Entertainment's sci-fi real-time tactics series, built around squad-based warfare, full 3D battlefields and a focus on tactics rather than base building. It began with Ground Control (2000) on Windows, followed the same year by the expansion Ground Control: Dark Conspiracy, then continued with Ground Control II: Operation Exodus (2004) on Windows.
+
+The series is especially known for its free camera, terrain-based combat and for standing apart from traditional RTS games by removing economy management almost entirely.</CustomColDescription>
+
+<CustomColDescription lang="fr">Ground Control est la série de tactique en temps réel de science-fiction de Massive Entertainment, construite autour de combats en escouades, de champs de bataille entièrement en 3D et d'un accent mis sur la tactique plutôt que sur la construction de base. Elle débute avec Ground Control (2000) sur Windows, suivie la même année par l'extension Ground Control: Dark Conspiracy, puis continue avec Ground Control II: Operation Exodus (2004) sur Windows.
+
+La série est surtout connue pour sa caméra libre, ses combats fondés sur le terrain et le fait qu'elle se distingue des RTS traditionnels en supprimant presque entièrement la gestion économique.</CustomColDescription>
+
+<CustomColDescription lang="es">Ground Control es la serie de táctica en tiempo real de ciencia ficción de Massive Entertainment, construida alrededor de guerras por escuadras, campos de batalla totalmente en 3D y un enfoque en la táctica más que en la construcción de bases. Comenzó con Ground Control (2000) en Windows, seguida ese mismo año por la expansión Ground Control: Dark Conspiracy, y luego continuó con Ground Control II: Operation Exodus (2004) en Windows.
+
+La serie es especialmente conocida por su cámara libre, su combate basado en el terreno y por apartarse de los RTS tradicionales al eliminar casi por completo la gestión económica.</CustomColDescription>
+
+<CustomColDescription lang="it">Ground Control è la serie di tattica in tempo reale fantascientifica di Massive Entertainment, costruita attorno a guerre a squadre, campi di battaglia interamente in 3D e a un focus sulla tattica più che sulla costruzione di basi. Iniziò con Ground Control (2000) su Windows, seguita nello stesso anno dall'espansione Ground Control: Dark Conspiracy, poi continuò con Ground Control II: Operation Exodus (2004) su Windows.
+
+La serie è soprattutto nota per la sua telecamera libera, per il combattimento basato sul terreno e per distinguersi dagli RTS tradizionali eliminando quasi del tutto la gestione economica.</CustomColDescription>
+
+<CustomColDescription lang="pt">Ground Control é a série de tática em tempo real de ficção científica da Massive Entertainment, construída em torno de guerra por esquadras, campos de batalha totalmente em 3D e um foco na tática mais do que na construção de bases. Começou com Ground Control (2000) no Windows, seguida no mesmo ano pela expansão Ground Control: Dark Conspiracy, e depois continuou com Ground Control II: Operation Exodus (2004) no Windows.
+
+A série é especialmente conhecida pela sua câmara livre, pelo combate baseado no terreno e por se afastar dos RTS tradicionais ao remover quase por completo a gestão económica.</CustomColDescription>
+
+<CustomColDescription lang="de">Ground Control ist Massive Entertainments Sci-Fi-Echtzeit-Taktikreihe, aufgebaut um squadbasierte Kriegsführung, vollständig dreidimensionale Schlachtfelder und einen Fokus auf Taktik statt auf Basenbau. Sie begann mit Ground Control (2000) auf Windows, gefolgt noch im selben Jahr von der Erweiterung Ground Control: Dark Conspiracy, und wurde dann mit Ground Control II: Operation Exodus (2004) auf Windows fortgesetzt.
+
+Die Reihe ist besonders für ihre freie Kamera, ihr geländebasiertes Kampfsystem und dafür bekannt, sich von traditionellen RTS-Spielen abzusetzen, indem sie Wirtschaftsmanagement fast vollständig entfernt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Ground Control - это научно-фантастическая серия тактики в реальном времени от Massive Entertainment, построенная вокруг отрядных боёв, полностью трёхмерных полей сражений и акцента на тактике, а не на строительстве базы. Она началась с Ground Control (2000) на Windows, в том же году получила дополнение Ground Control: Dark Conspiracy, а затем продолжилась в Ground Control II: Operation Exodus (2004) на Windows.
+
+Серия особенно известна своей свободной камерой, боем с учётом рельефа и тем, что почти полностью убирает экономическое управление, заметно отличаясь от традиционных RTS.</CustomColDescription>
+
+<CustomColDescription lang="pl">Ground Control to science fiction seria taktyki czasu rzeczywistego od Massive Entertainment, zbudowana wokół walki oddziałowej, w pełni trójwymiarowych pól bitew i nacisku na taktykę zamiast rozbudowy bazy. Zaczęła się od Ground Control (2000) na Windows, jeszcze w tym samym roku otrzymała dodatek Ground Control: Dark Conspiracy, a następnie była kontynuowana przez Ground Control II: Operation Exodus (2004) na Windows.
+
+Seria jest szczególnie znana z wolnej kamery, walki opartej na ukształtowaniu terenu i z tego, że wyraźnie odróżnia się od tradycyjnych RTS-ów niemal całkowitym usunięciem zarządzania ekonomią.</CustomColDescription>
+
+<CustomColDescription lang="nl">Ground Control is Massive Entertainments sciencefictionreeks in real-time tactics, opgebouwd rond squadgevechten, volledig 3D-slagvelden en een focus op tactiek in plaats van basisbouw. De reeks begon met Ground Control (2000) op Windows, gevolgd in hetzelfde jaar door de uitbreiding Ground Control: Dark Conspiracy, en ging daarna verder met Ground Control II: Operation Exodus (2004) op Windows.
+
+De serie staat vooral bekend om haar vrije camera, gevechten die sterk afhangen van het terrein en doordat ze zich van traditionele RTS-games onderscheidt door economisch beheer bijna volledig weg te laten.</CustomColDescription>
+
+<CustomColDescription lang="ja">Ground Controlは、部隊単位の戦闘、完全3Dの戦場、そして基地建設よりも戦術を重視した作りを特徴とするMassive Entertainmentのsfリアルタイムタクティクスシリーズです。2000年にWindowsのGround Controlから始まり、同年に拡張版Ground Control: Dark Conspiracyが登場し、その後はGround Control II: Operation Exodus (2004) がWindowsで発売されました。
+
+このシリーズは、自由に動かせるカメラ、地形を活かした戦闘、そして経済管理をほぼ排したことで従来のRTSと明確に異なる点で特に知られています。</CustomColDescription>
+
+</variables>
+</theme>

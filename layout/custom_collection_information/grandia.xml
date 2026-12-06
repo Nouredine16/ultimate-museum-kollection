@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Grandia</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Game Arts</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Grandia is Game Arts' fantasy JRPG series, known for its adventure-driven tone, visible enemies, and a battle system built around movement, timing and action cancellation. It began with Grandia (1997) on Sega Saturn, later ported to PlayStation, then continued with Grandia II (2000) on Dreamcast and later PS2 and Windows, and Grandia III (2005) on PS2.
+
+The series is especially remembered for the original game's youthful sense of exploration and for Grandia II's darker tone, while both remain the core of the line. Later releases such as Grandia HD Collection and HD remasters brought the first games back to Switch, Windows, PS4 and Xbox One, but the main identity of the series stays closely tied to the Saturn, PlayStation, Dreamcast and PS2 era.</CustomColDescription>
+
+<CustomColDescription lang="fr">Grandia est la série de fantasy JRPG de Game Arts, connue pour son ton d'aventure, ses ennemis visibles et son système de combat construit autour du déplacement, du timing et de l'annulation d'action. Elle débute avec Grandia (1997) sur Sega Saturn, plus tard porté sur PlayStation, puis continue avec Grandia II (2000) sur Dreamcast puis sur PS2 et Windows, et Grandia III (2005) sur PS2.
+
+La série reste surtout connue pour le sens de l'exploration très jeune du premier jeu et pour le ton plus sombre de Grandia II, qui forment tous deux le cœur de la lignée. Des sorties plus récentes comme Grandia HD Collection et les remasters HD ont ramené les premiers jeux sur Switch, Windows, PS4 et Xbox One, mais l'identité principale de la série reste étroitement liée aux époques Saturn, PlayStation, Dreamcast et PS2.</CustomColDescription>
+
+<CustomColDescription lang="es">Grandia es la serie de fantasy JRPG de Game Arts, conocida por su tono de aventura, sus enemigos visibles y un sistema de combate construido alrededor del movimiento, el timing y la cancelación de acciones. Comenzó con Grandia (1997) en Sega Saturn, más tarde llevado a PlayStation, y luego continuó con Grandia II (2000) en Dreamcast y después en PS2 y Windows, y Grandia III (2005) en PS2.
+
+La serie se recuerda especialmente por el sentido juvenil de la exploración del juego original y por el tono más oscuro de Grandia II, que siguen siendo el núcleo de la línea. Lanzamientos posteriores como Grandia HD Collection y los remasters HD devolvieron los primeros juegos a Switch, Windows, PS4 y Xbox One, pero la identidad principal de la serie sigue ligada sobre todo a la era Saturn, PlayStation, Dreamcast y PS2.</CustomColDescription>
+
+<CustomColDescription lang="it">Grandia è la serie fantasy JRPG di Game Arts, conosciuta per il suo tono avventuroso, i nemici visibili e un sistema di combattimento costruito attorno a movimento, tempismo e cancellazione delle azioni. Iniziò con Grandia (1997) su Sega Saturn, poi portato su PlayStation, e continuò con Grandia II (2000) su Dreamcast e più tardi su PS2 e Windows, e Grandia III (2005) su PS2.
+
+La serie è ricordata soprattutto per il senso di esplorazione giovanile del gioco originale e per il tono più cupo di Grandia II, che restano entrambi il cuore della linea. Uscite successive come Grandia HD Collection e i remaster HD hanno riportato i primi giochi su Switch, Windows, PS4 e Xbox One, ma l'identità principale della serie resta strettamente legata all'era Saturn, PlayStation, Dreamcast e PS2.</CustomColDescription>
+
+<CustomColDescription lang="pt">Grandia é a série de fantasy JRPG da Game Arts, conhecida pelo seu tom de aventura, pelos inimigos visíveis e por um sistema de batalha construído em torno de movimento, timing e cancelamento de ações. Começou com Grandia (1997) na Sega Saturn, mais tarde convertido para PlayStation, e depois continuou com Grandia II (2000) na Dreamcast e mais tarde na PS2 e Windows, e Grandia III (2005) na PS2.
+
+A série é especialmente lembrada pelo sentido juvenil de exploração do jogo original e pelo tom mais sombrio de Grandia II, que continuam a ser o núcleo da linha. Lançamentos posteriores como Grandia HD Collection e os remasters HD trouxeram os primeiros jogos de volta para Switch, Windows, PS4 e Xbox One, mas a identidade principal da série continua fortemente ligada à era Saturn, PlayStation, Dreamcast e PS2.</CustomColDescription>
+
+<CustomColDescription lang="de">Grandia ist die Fantasy-JRPG-Reihe von Game Arts und bekannt für ihren abenteuerbetonten Ton, sichtbare Gegner und ein Kampfsystem, das auf Bewegung, Timing und Aktionsunterbrechung aufbaut. Sie begann mit Grandia (1997) auf Sega Saturn, später auf PlayStation portiert, und wurde dann mit Grandia II (2000) auf Dreamcast und später PS2 und Windows sowie Grandia III (2005) auf PS2 fortgesetzt.
+
+Die Reihe wird besonders für den jugendlichen Entdeckergeist des Originals und den dunkleren Ton von Grandia II erinnert, die beide den Kern der Linie bilden. Spätere Veröffentlichungen wie Grandia HD Collection und HD-Remaster brachten die ersten Spiele auf Switch, Windows, PS4 und Xbox One zurück, doch die Hauptidentität der Reihe bleibt eng mit der Saturn-, PlayStation-, Dreamcast- und PS2-Ära verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Grandia - это fantasy JRPG-серия Game Arts, известная своим приключенческим тоном, видимыми врагами и боевой системой, построенной вокруг перемещения, тайминга и отмены действий. Она началась с Grandia (1997) на Sega Saturn, позже была перенесена на PlayStation, а затем продолжилась в Grandia II (2000) на Dreamcast, а позже на PS2 и Windows, и Grandia III (2005) на PS2.
+
+Серия особенно запомнилась юношеским чувством исследования в оригинальной игре и более мрачным тоном Grandia II, и именно эти две части остаются ядром линии. Более поздние издания, такие как Grandia HD Collection и HD-ремастеры, вернули первые игры на Switch, Windows, PS4 и Xbox One, но основная идентичность серии по-прежнему тесно связана с эпохой Saturn, PlayStation, Dreamcast и PS2.</CustomColDescription>
+
+<CustomColDescription lang="pl">Grandia to fantasyczna seria JRPG od Game Arts, znana z przygodowego tonu, widocznych przeciwników i systemu walki opartego na ruchu, wyczuciu czasu i przerywaniu akcji. Zaczęła się od Grandia (1997) na Sega Saturn, później przeniesionego na PlayStation, a następnie była kontynuowana przez Grandia II (2000) na Dreamcast, a później PS2 i Windows, oraz Grandia III (2005) na PS2.
+
+Seria jest szczególnie pamiętana za młodzieńcze poczucie odkrywania w pierwszej grze i za mroczniejszy ton Grandia II, które razem pozostają rdzeniem tej linii. Późniejsze wydania, takie jak Grandia HD Collection i remastery HD, przywróciły pierwsze gry na Switch, Windows, PS4 i Xbox One, ale główna tożsamość serii nadal pozostaje silnie związana z erą Saturn, PlayStation, Dreamcast i PS2.</CustomColDescription>
+
+<CustomColDescription lang="nl">Grandia is de fantasy-JRPG-reeks van Game Arts, bekend om haar avontuurlijke toon, zichtbare vijanden en een gevechtssysteem dat draait om beweging, timing en het onderbreken van acties. De reeks begon met Grandia (1997) op Sega Saturn, later overgezet naar PlayStation, en ging daarna verder met Grandia II (2000) op Dreamcast en later PS2 en Windows, en Grandia III (2005) op PS2.
+
+De serie wordt vooral herinnerd om het jeugdige gevoel van ontdekking van de eerste game en de donkerdere toon van Grandia II, die samen de kern van de lijn vormen. Latere uitgaven zoals Grandia HD Collection en HD-remasters brachten de eerste games terug naar Switch, Windows, PS4 en Xbox One, maar de hoofdidentiteit van de reeks blijft nauw verbonden met het Saturn-, PlayStation-, Dreamcast- en PS2-tijdperk.</CustomColDescription>
+
+<CustomColDescription lang="ja">Grandiaは、冒険色の強い雰囲気、画面上に見える敵、そして移動、タイミング、行動キャンセルを軸にしたバトルシステムで知られるGame Artsのfantasy JRPGシリーズです。1997年にSega SaturnのGrandiaから始まり、その後PlayStationへ移植され、続いてDreamcast、のちにPS2とWindowsのGrandia II (2000)、そしてPS2のGrandia III (2005) へと続きました。
+
+このシリーズは、初代の若々しい冒険感とGrandia IIのよりダークな作風で特に記憶されており、この2作がシリーズの中心を成しています。のちにはGrandia HD CollectionやHD remasterによって初期作品がSwitch、Windows、PS4、Xbox Oneに再登場しましたが、シリーズの主な個性はいまもSaturn、PlayStation、Dreamcast、PS2時代に強く結びついています。</CustomColDescription>
+
+</variables>
+</theme>

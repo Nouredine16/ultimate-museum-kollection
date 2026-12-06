@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>MotoGP</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Dorna Sports</CustomColManufacturer>
+
+<CustomColRegion>es</CustomColRegion>
+
+<CustomColDescription>MotoGP is a motorcycle racing series built around official Grand Prix bikes, licensed riders and circuits, and a balance between arcade speed and track-based simulation. Across the years, the games have passed through several publishers and studios, but the series stayed defined by world championship authenticity, high-speed road racing, and a focus on adapting each season of MotoGP competition.
+
+Key titles include MotoGP (2000, PS2), MotoGP 2 (2003, Xbox / Windows), MotoGP 08 (2008, PS2 / Windows / Xbox 360), MotoGP 13 (2013, PS3 / Xbox 360 / PS Vita / Windows), MotoGP 20 (2020, PS4 / Xbox One / Switch / Windows / Stadia), and MotoGP 25 (2025, PS5 / PS4 / Xbox Series X|S / Xbox One / Switch / Windows). The series is especially associated with its shift from earlier Namco and THQ-era racers to the long-running Milestone line, which turned MotoGP into an annual licensed championship series.</CustomColDescription>
+
+<CustomColDescription lang="fr">MotoGP est une série de course moto fondée sur les motos officielles de Grand Prix, les pilotes et circuits sous licence, et un équilibre entre vitesse arcade et simulation sur circuit. Au fil des années, les jeux sont passés entre plusieurs éditeurs et studios, mais la série est restée définie par l'authenticité du championnat du monde, la course sur route à haute vitesse, et l'adaptation de chaque saison de la compétition MotoGP.
+
+Parmi les titres marquants figurent MotoGP (2000, PS2), MotoGP 2 (2003, Xbox / Windows), MotoGP 08 (2008, PS2 / Windows / Xbox 360), MotoGP 13 (2013, PS3 / Xbox 360 / PS Vita / Windows), MotoGP 20 (2020, PS4 / Xbox One / Switch / Windows / Stadia), et MotoGP 25 (2025, PS5 / PS4 / Xbox Series X|S / Xbox One / Switch / Windows). La série reste particulièrement associée à son passage des jeux de course de l'ère Namco et THQ vers la longue lignée Milestone, qui a fait de MotoGP une série annuelle de championnat sous licence.</CustomColDescription>
+
+<CustomColDescription lang="es">MotoGP es una serie de carreras de motos construida alrededor de motos oficiales de Grand Prix, pilotos y circuitos con licencia, y un equilibrio entre velocidad arcade y simulación en pista. A lo largo de los años, los juegos han pasado por varios editores y estudios, pero la serie siguió definida por la autenticidad del campeonato mundial, las carreras de alta velocidad y el enfoque en adaptar cada temporada de la competición MotoGP.
+
+Entre los títulos clave están MotoGP (2000, PS2), MotoGP 2 (2003, Xbox / Windows), MotoGP 08 (2008, PS2 / Windows / Xbox 360), MotoGP 13 (2013, PS3 / Xbox 360 / PS Vita / Windows), MotoGP 20 (2020, PS4 / Xbox One / Switch / Windows / Stadia), y MotoGP 25 (2025, PS5 / PS4 / Xbox Series X|S / Xbox One / Switch / Windows). La serie está especialmente asociada a su paso de los primeros juegos de la era Namco y THQ a la larga línea de Milestone, que convirtió MotoGP en una serie anual licenciada del campeonato.</CustomColDescription>
+
+<CustomColDescription lang="it">MotoGP è una serie di corse motociclistiche costruita attorno a moto ufficiali del Grand Prix, piloti e circuiti su licenza, e a un equilibrio tra velocità arcade e simulazione su pista. Nel corso degli anni, i giochi sono passati tra diversi editori e studi, ma la serie è rimasta definita dall'autenticità del campionato mondiale, dalle gare ad alta velocità e dall'attenzione nell'adattare ogni stagione della competizione MotoGP.
+
+Tra i titoli principali ci sono MotoGP (2000, PS2), MotoGP 2 (2003, Xbox / Windows), MotoGP 08 (2008, PS2 / Windows / Xbox 360), MotoGP 13 (2013, PS3 / Xbox 360 / PS Vita / Windows), MotoGP 20 (2020, PS4 / Xbox One / Switch / Windows / Stadia), e MotoGP 25 (2025, PS5 / PS4 / Xbox Series X|S / Xbox One / Switch / Windows). La serie è particolarmente associata al passaggio dai primi racer dell'era Namco e THQ alla lunga linea Milestone, che ha trasformato MotoGP in una serie annuale di campionato su licenza.</CustomColDescription>
+
+<CustomColDescription lang="pt">MotoGP é uma série de corridas de motos construída em torno de motos oficiais de Grand Prix, pilotos e circuitos licenciados, e de um equilíbrio entre velocidade arcade e simulação em pista. Ao longo dos anos, os jogos passaram por vários editores e estúdios, mas a série manteve-se definida pela autenticidade do campeonato do mundo, pelas corridas em alta velocidade e pelo foco em adaptar cada época da competição MotoGP.
+
+Os títulos principais incluem MotoGP (2000, PS2), MotoGP 2 (2003, Xbox / Windows), MotoGP 08 (2008, PS2 / Windows / Xbox 360), MotoGP 13 (2013, PS3 / Xbox 360 / PS Vita / Windows), MotoGP 20 (2020, PS4 / Xbox One / Switch / Windows / Stadia), e MotoGP 25 (2025, PS5 / PS4 / Xbox Series X|S / Xbox One / Switch / Windows). A série está especialmente associada à sua transição dos primeiros racers da era Namco e THQ para a longa linha da Milestone, que transformou MotoGP numa série anual licenciada do campeonato.</CustomColDescription>
+
+<CustomColDescription lang="de">MotoGP ist eine Motorrad-Rennspielreihe, die auf offiziellen Grand-Prix-Motorrädern, lizenzierten Fahrern und Strecken sowie auf einem Gleichgewicht zwischen Arcade-Geschwindigkeit und Streckensimulation aufbaut. Im Lauf der Jahre wechselten die Spiele zwischen mehreren Publishern und Studios, doch die Reihe blieb durch Weltmeisterschafts-Authentizität, Hochgeschwindigkeitsrennen und den Fokus auf die Umsetzung jeder MotoGP-Saison geprägt.
+
+Zu den wichtigsten Titeln zählen MotoGP (2000, PS2), MotoGP 2 (2003, Xbox / Windows), MotoGP 08 (2008, PS2 / Windows / Xbox 360), MotoGP 13 (2013, PS3 / Xbox 360 / PS Vita / Windows), MotoGP 20 (2020, PS4 / Xbox One / Switch / Windows / Stadia) und MotoGP 25 (2025, PS5 / PS4 / Xbox Series X|S / Xbox One / Switch / Windows). Die Reihe wird besonders mit dem Wandel von frühen Rennspielen der Namco- und THQ-Ära hin zur langlebigen Milestone-Linie verbunden, die MotoGP zu einer jährlich erscheinenden lizenzierten Meisterschaftsserie machte.</CustomColDescription>
+
+<CustomColDescription lang="ru">MotoGP - это серия мотогоночных игр, построенная вокруг официальных мотоциклов Grand Prix, лицензированных гонщиков и трасс, а также баланса между аркадной скоростью и трековой симуляцией. За годы игры переходили между разными издателями и студиями, но серия оставалась определяемой аутентичностью мирового чемпионата, высокоскоростными заездами и стремлением адаптировать каждый сезон соревнований MotoGP.
+
+К ключевым играм относятся MotoGP (2000, PS2), MotoGP 2 (2003, Xbox / Windows), MotoGP 08 (2008, PS2 / Windows / Xbox 360), MotoGP 13 (2013, PS3 / Xbox 360 / PS Vita / Windows), MotoGP 20 (2020, PS4 / Xbox One / Switch / Windows / Stadia), и MotoGP 25 (2025, PS5 / PS4 / Xbox Series X|S / Xbox One / Switch / Windows). Серия особенно ассоциируется с переходом от ранних гонок эпохи Namco и THQ к долгой линии Milestone, которая превратила MotoGP в ежегодную лицензированную серию по мировому чемпионату.</CustomColDescription>
+
+<CustomColDescription lang="pl">MotoGP to seria wyścigów motocyklowych oparta na oficjalnych motocyklach Grand Prix, licencjonowanych zawodnikach i torach oraz równowadze między arcade'ową prędkością a symulacją jazdy po torze. Przez lata gry przechodziły między różnymi wydawcami i studiami, ale seria pozostała definiowana przez autentyczność mistrzostw świata, szybkie wyścigi i nacisk na odwzorowanie każdego sezonu MotoGP.
+
+Do kluczowych tytułów należą MotoGP (2000, PS2), MotoGP 2 (2003, Xbox / Windows), MotoGP 08 (2008, PS2 / Windows / Xbox 360), MotoGP 13 (2013, PS3 / Xbox 360 / PS Vita / Windows), MotoGP 20 (2020, PS4 / Xbox One / Switch / Windows / Stadia), oraz MotoGP 25 (2025, PS5 / PS4 / Xbox Series X|S / Xbox One / Switch / Windows). Seria jest szczególnie kojarzona z przejściem od wcześniejszych racerów ery Namco i THQ do długiej linii Milestone, która uczyniła z MotoGP coroczną licencjonowaną serię mistrzostw.</CustomColDescription>
+
+<CustomColDescription lang="ja">MotoGPは、公式Grand Prixマシン、ライセンスされたライダーとサーキット、そしてアーケード的なスピード感とサーキットシミュレーションのバランスを軸にしたバイクレースシリーズです。長年のあいだに複数のパブリッシャーやスタジオを経てきましたが、世界選手権としての本格性、高速ロードレース、そしてMotoGP各シーズンを反映する作りによってシリーズ性を保ってきました。
+
+主な作品には、MotoGP (2000, PS2)、MotoGP 2 (2003, Xbox / Windows)、MotoGP 08 (2008, PS2 / Windows / Xbox 360)、MotoGP 13 (2013, PS3 / Xbox 360 / PS Vita / Windows)、MotoGP 20 (2020, PS4 / Xbox One / Switch / Windows / Stadia)、そしてMotoGP 25 (2025, PS5 / PS4 / Xbox Series X|S / Xbox One / Switch / Windows) があります。シリーズは特に、初期のNamcoやTHQ時代のレース作品から、MotoGPを毎年展開される公式選手権シリーズへ押し上げたMilestoneの長期ラインへの移行で知られています。</CustomColDescription>
+
+</variables>
+</theme>

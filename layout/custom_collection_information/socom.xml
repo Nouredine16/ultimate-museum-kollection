@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>SOCOM / SOCOM U.S. Navy SEALs</CustomColName>
+
+<CustomColReleaseDate>2002</CustomColReleaseDate>
+
+<CustomColManufacturer>Sony Computer Entertainment</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>SOCOM is Sony Computer Entertainment’s tactical shooter line built around U.S. special operations missions, squad commands and early console online play. It began with SOCOM U.S. Navy SEALs (2002, PS2), then quickly became one of the defining online shooters on PlayStation with SOCOM II U.S. Navy SEALs (2003, PS2).
+
+The PS2 line continued with SOCOM 3 U.S. Navy SEALs (2005, PS2) and SOCOM: U.S. Navy SEALs Combined Assault (2006, PS2), while the portable branch added SOCOM: U.S. Navy SEALs Fireteam Bravo (2005, PSP), Fireteam Bravo 2 (2006, PSP) and Tactical Strike (2007, PSP). Later entries included SOCOM: Confrontation (2008, PS3) and SOCOM 4 U.S. Navy SEALs / SOCOM: Special Forces (2011, PS3).</CustomColDescription>
+
+<CustomColDescription lang="fr">SOCOM est la série de jeux de tir tactique de Sony Computer Entertainment, construite autour de missions des forces spéciales américaines, des commandes d’escouade et des débuts du jeu en ligne sur console. Elle a commencé avec SOCOM U.S. Navy SEALs (2002, PS2), puis est vite devenue l’un des shooters en ligne marquants de PlayStation avec SOCOM II U.S. Navy SEALs (2003, PS2).
+
+La lignée PS2 s’est poursuivie avec SOCOM 3 U.S. Navy SEALs (2005, PS2) et SOCOM: U.S. Navy SEALs Combined Assault (2006, PS2), tandis que la branche portable a ajouté SOCOM: U.S. Navy SEALs Fireteam Bravo (2005, PSP), Fireteam Bravo 2 (2006, PSP) et Tactical Strike (2007, PSP). Les épisodes suivants incluent SOCOM: Confrontation (2008, PS3) et SOCOM 4 U.S. Navy SEALs / SOCOM: Special Forces (2011, PS3).</CustomColDescription>
+
+<CustomColDescription lang="es">SOCOM es la línea de shooters tácticos de Sony Computer Entertainment, construida en torno a misiones de fuerzas especiales de Estados Unidos, órdenes de escuadrón y los primeros pasos del juego en línea en consola. Comenzó con SOCOM U.S. Navy SEALs (2002, PS2) y pronto se convirtió en uno de los shooters en línea más representativos de PlayStation con SOCOM II U.S. Navy SEALs (2003, PS2).
+
+La línea de PS2 continuó con SOCOM 3 U.S. Navy SEALs (2005, PS2) y SOCOM: U.S. Navy SEALs Combined Assault (2006, PS2), mientras que la rama portátil añadió SOCOM: U.S. Navy SEALs Fireteam Bravo (2005, PSP), Fireteam Bravo 2 (2006, PSP) y Tactical Strike (2007, PSP). Las entregas posteriores incluyeron SOCOM: Confrontation (2008, PS3) y SOCOM 4 U.S. Navy SEALs / SOCOM: Special Forces (2011, PS3).</CustomColDescription>
+
+<CustomColDescription lang="it">SOCOM è la linea di sparatutto tattici di Sony Computer Entertainment, costruita attorno a missioni delle forze speciali statunitensi, ordini di squadra e ai primi anni del gioco online su console. Iniziň con SOCOM U.S. Navy SEALs (2002, PS2), poi divenne rapidamente uno degli sparatutto online simbolo di PlayStation con SOCOM II U.S. Navy SEALs (2003, PS2).
+
+La linea PS2 continuò con SOCOM 3 U.S. Navy SEALs (2005, PS2) e SOCOM: U.S. Navy SEALs Combined Assault (2006, PS2), mentre il ramo portatile aggiunse SOCOM: U.S. Navy SEALs Fireteam Bravo (2005, PSP), Fireteam Bravo 2 (2006, PSP) e Tactical Strike (2007, PSP). Le uscite successive inclusero SOCOM: Confrontation (2008, PS3) e SOCOM 4 U.S. Navy SEALs / SOCOM: Special Forces (2011, PS3).</CustomColDescription>
+
+<CustomColDescription lang="pt">SOCOM é a linha de shooters táticos da Sony Computer Entertainment, construída em torno de missões de forças especiais dos Estados Unidos, comandos de esquadra e dos primeiros anos do jogo online em consola. Começou com SOCOM U.S. Navy SEALs (2002, PS2), e rapidamente se tornou uma das séries de tiro online mais marcantes da PlayStation com SOCOM II U.S. Navy SEALs (2003, PS2).
+
+A linha da PS2 continuou com SOCOM 3 U.S. Navy SEALs (2005, PS2) e SOCOM: U.S. Navy SEALs Combined Assault (2006, PS2), enquanto a vertente portátil acrescentou SOCOM: U.S. Navy SEALs Fireteam Bravo (2005, PSP), Fireteam Bravo 2 (2006, PSP) e Tactical Strike (2007, PSP). As entradas posteriores incluíram SOCOM: Confrontation (2008, PS3) e SOCOM 4 U.S. Navy SEALs / SOCOM: Special Forces (2011, PS3).</CustomColDescription>
+
+<CustomColDescription lang="de">SOCOM ist die Tactical-Shooter-Reihe von Sony Computer Entertainment, aufgebaut um U.S.-Spezialeinsatzmissionen, Squad-Befehle und frühes Online-Spiel auf Konsolen. Sie begann mit SOCOM U.S. Navy SEALs (2002, PS2) und wurde mit SOCOM II U.S. Navy SEALs (2003, PS2) schnell zu einer der prägenden Online-Shooter-Reihen auf PlayStation.
+
+Die PS2-Reihe wurde mit SOCOM 3 U.S. Navy SEALs (2005, PS2) und SOCOM: U.S. Navy SEALs Combined Assault (2006, PS2) fortgesetzt, während der portable Zweig SOCOM: U.S. Navy SEALs Fireteam Bravo (2005, PSP), Fireteam Bravo 2 (2006, PSP) und Tactical Strike (2007, PSP) hinzufügte. Spätere Teile waren SOCOM: Confrontation (2008, PS3) und SOCOM 4 U.S. Navy SEALs / SOCOM: Special Forces (2011, PS3).</CustomColDescription>
+
+<CustomColDescription lang="ru">SOCOM - это серия тактических шутеров Sony Computer Entertainment, построенная вокруг миссий американских сил специального назначения, команд управления отрядом и раннего консольного онлайн-гейминга. Она началась с SOCOM U.S. Navy SEALs (2002, PS2), а затем быстро стала одной из определяющих онлайн-шутерных серий на PlayStation благодаря SOCOM II U.S. Navy SEALs (2003, PS2).
+
+Линейка на PS2 продолжилась в SOCOM 3 U.S. Navy SEALs (2005, PS2) и SOCOM: U.S. Navy SEALs Combined Assault (2006, PS2), а портативная ветка добавила SOCOM: U.S. Navy SEALs Fireteam Bravo (2005, PSP), Fireteam Bravo 2 (2006, PSP) и Tactical Strike (2007, PSP). Поздние выпуски включали SOCOM: Confrontation (2008, PS3) и SOCOM 4 U.S. Navy SEALs / SOCOM: Special Forces (2011, PS3).</CustomColDescription>
+
+<CustomColDescription lang="pl">SOCOM to taktyczna seria shooterów od Sony Computer Entertainment, zbudowana wokół misji amerykańskich sił specjalnych, dowodzenia oddziałem i wczesnej rozgrywki online na konsolach. Zaczęła się od SOCOM U.S. Navy SEALs (2002, PS2), a następnie szybko stała się jedną z najważniejszych sieciowych serii strzelanek na PlayStation dzięki SOCOM II U.S. Navy SEALs (2003, PS2).
+
+Linia na PS2 była kontynuowana przez SOCOM 3 U.S. Navy SEALs (2005, PS2) i SOCOM: U.S. Navy SEALs Combined Assault (2006, PS2), a gałąź przenośna dodała SOCOM: U.S. Navy SEALs Fireteam Bravo (2005, PSP), Fireteam Bravo 2 (2006, PSP) i Tactical Strike (2007, PSP). Późniejsze odsłony obejmowały SOCOM: Confrontation (2008, PS3) i SOCOM 4 U.S. Navy SEALs / SOCOM: Special Forces (2011, PS3).</CustomColDescription>
+
+<CustomColDescription lang="ja">SOCOMは、U.S.特殊作戦任務、分隊指揮、そして家庭用機における初期オンライン対戦を軸にしたSony Computer Entertainmentのタクティカルシューターシリーズです。SOCOM U.S. Navy SEALs (2002, PS2) から始まり、SOCOM II U.S. Navy SEALs (2003, PS2) によってPlayStationを代表するオンラインシューターのひとつになりました。
+
+PS2向けシリーズはSOCOM 3 U.S. Navy SEALs (2005, PS2) とSOCOM: U.S. Navy SEALs Combined Assault (2006, PS2) へ続き、携帯機向けにはSOCOM: U.S. Navy SEALs Fireteam Bravo (2005, PSP)、Fireteam Bravo 2 (2006, PSP)、Tactical Strike (2007, PSP) が加わりました。その後の作品にはSOCOM: Confrontation (2008, PS3) とSOCOM 4 U.S. Navy SEALs / SOCOM: Special Forces (2011, PS3) があります。</CustomColDescription>
+
+</variables>
+</theme>

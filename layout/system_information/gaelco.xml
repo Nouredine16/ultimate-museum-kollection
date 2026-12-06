@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>es</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>Gaelco 3D is an arcade system board developed by the Spanish company Gaelco and used between 1999 and 2003. It was designed for polygon-based 3D arcade games and mainly used for racing, driving and sports titles. Its PowerVR-based hardware shares similarities with SEGA NAOMI, using Hitachi SH-4 processors and dedicated NEC PowerVR graphics technology.
+
+The system powered a small but distinctive library, including Radikal Bikers (1999), Rolling eX.tre.me (1999), Football Power (2000), Smashing Drive (2000), ATV Track (2002), Gaelco Football (2002) and Tokyo Cop (2003). These games reflect Gaelco’s late arcade period, focused on fast 3D action, dedicated cabinets and accessible coin-op gameplay.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Gaelco 3D to arcade’owa płyta systemowa opracowana przez hiszpańską firmę Gaelco i używana w latach 1999-2003. Została zaprojektowana z myślą o polygonowych grach arcade 3D i wykorzystywana głównie w tytułach wyścigowych, samochodowych i sportowych. Jej sprzęt oparty na PowerVR ma podobieństwa z SEGA NAOMI, używając procesorów Hitachi SH-4 oraz dedykowanej technologii graficznej NEC PowerVR.
+
+System obsłużył małą, ale charakterystyczną bibliotekę, obejmującą Radikal Bikers (1999), Rolling eX.tre.me (1999), Football Power (2000), Smashing Drive (2000), ATV Track (2002), Gaelco Football (2002) i Tokyo Cop (2003). Gry te odzwierciedlają późny okres arcade firmy Gaelco, skupiony na szybkiej akcji 3D, dedykowanych kabinach i przystępnej rozgrywce coin-op.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Gaelco 3D - аркадная системная плата, разработанная испанской компанией Gaelco и использовавшаяся с 1999 по 2003 год. Она была создана для полигональных аркадных 3D-игр и применялась в основном в гоночных, автомобильных и спортивных проектах. Ее аппаратная часть на базе PowerVR имеет сходство с SEGA NAOMI, используя процессоры Hitachi SH-4 и специализированную графическую технологию NEC PowerVR.
+
+Система получила небольшую, но характерную библиотеку, включающую Radikal Bikers (1999), Rolling eX.tre.me (1999), Football Power (2000), Smashing Drive (2000), ATV Track (2002), Gaelco Football (2002) и Tokyo Cop (2003). Эти игры отражают поздний аркадный период Gaelco, ориентированный на быструю 3D-акцию, специализированные кабинеты и доступный coin-op геймплей.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Gaelco 3D es una placa de sistema arcade desarrollada por la empresa española Gaelco y utilizada entre 1999 y 2003. Fue diseñada para juegos arcade 3D basados en polígonos y se usó principalmente en títulos de carreras, conducción y deportes. Su hardware basado en PowerVR comparte similitudes con SEGA NAOMI, usando procesadores Hitachi SH-4 y tecnología gráfica dedicada NEC PowerVR.
+
+El sistema tuvo una biblioteca pequeña pero distintiva, incluyendo Radikal Bikers (1999), Rolling eX.tre.me (1999), Football Power (2000), Smashing Drive (2000), ATV Track (2002), Gaelco Football (2002) y Tokyo Cop (2003). Estos juegos reflejan la etapa arcade tardía de Gaelco, centrada en acción 3D rápida, cabinas dedicadas y jugabilidad coin-op accesible.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Gaelco 3D ist eine Arcade-Systemplatine, die vom spanischen Unternehmen Gaelco entwickelt und zwischen 1999 und 2003 verwendet wurde. Sie wurde für polygonbasierte 3D-Arcadespiele konzipiert und hauptsächlich für Renn-, Fahr- und Sporttitel eingesetzt. Die auf PowerVR basierende Hardware weist Gemeinsamkeiten mit SEGA NAOMI auf und nutzt Hitachi SH-4 Prozessoren sowie dedizierte NEC PowerVR Grafiktechnologie.
+
+Das System betrieb eine kleine, aber markante Bibliothek, darunter Radikal Bikers (1999), Rolling eX.tre.me (1999), Football Power (2000), Smashing Drive (2000), ATV Track (2002), Gaelco Football (2002) und Tokyo Cop (2003). Diese Spiele spiegeln Gaelcos späte Arcade-Phase wider, geprägt von schneller 3D-Action, dedizierten Automaten und zugänglichem Coin-op-Gameplay.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Gaelco 3D est une carte système arcade développée par la société espagnole Gaelco et utilisée entre 1999 et 2003. Elle a été conçue pour les jeux d’arcade 3D à base de polygones et principalement utilisée pour des titres de course, de conduite et de sport. Son hardware basé sur PowerVR partage des similarités avec SEGA NAOMI, en utilisant des processeurs Hitachi SH-4 et une technologie graphique dédiée NEC PowerVR.
+
+Le système a accueilli une petite ludothèque distinctive, comprenant Radikal Bikers (1999), Rolling eX.tre.me (1999), Football Power (2000), Smashing Drive (2000), ATV Track (2002), Gaelco Football (2002) et Tokyo Cop (2003). Ces jeux reflètent la période arcade tardive de Gaelco, centrée sur l’action 3D rapide, les bornes dédiées et un gameplay coin-op accessible.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Gaelco 3D è una scheda di sistema arcade sviluppata dall’azienda spagnola Gaelco e utilizzata tra il 1999 e il 2003. Fu progettata per giochi arcade 3D basati su poligoni e impiegata principalmente per titoli di corse, guida e sport. Il suo hardware basato su PowerVR condivide somiglianze con SEGA NAOMI, usando processori Hitachi SH-4 e tecnologia grafica dedicata NEC PowerVR.
+
+Il sistema supportò una libreria piccola ma distintiva, che include Radikal Bikers (1999), Rolling eX.tre.me (1999), Football Power (2000), Smashing Drive (2000), ATV Track (2002), Gaelco Football (2002) e Tokyo Cop (2003). Questi giochi riflettono il tardo periodo arcade di Gaelco, incentrato su azione 3D veloce, cabinet dedicati e gameplay coin-op accessibile.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Gaelco 3D é uma placa de sistema arcade desenvolvida pela empresa espanhola Gaelco e usada entre 1999 e 2003. Foi projetada para jogos arcade 3D baseados em polígonos e usada principalmente em títulos de corrida, condução e esportes. Seu hardware baseado em PowerVR compartilha semelhanças com SEGA NAOMI, usando processadores Hitachi SH-4 e tecnologia gráfica dedicada NEC PowerVR.
+
+O sistema teve uma biblioteca pequena, mas distinta, incluindo Radikal Bikers (1999), Rolling eX.tre.me (1999), Football Power (2000), Smashing Drive (2000), ATV Track (2002), Gaelco Football (2002) e Tokyo Cop (2003). Esses jogos refletem o período arcade tardio da Gaelco, focado em ação 3D rápida, gabinetes dedicados e jogabilidade coin-op acessível.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">Gaelco 3D is een arcade-systeembord ontwikkeld door het Spaanse bedrijf Gaelco en gebruikt tussen 1999 en 2003. Het werd ontworpen voor polygonale 3D-arcadespellen en vooral gebruikt voor race-, rij- en sporttitels. De op PowerVR gebaseerde hardware vertoont overeenkomsten met SEGA NAOMI, met Hitachi SH-4 processoren en speciale NEC PowerVR grafische technologie.
+
+Het systeem kreeg een kleine maar herkenbare bibliotheek, waaronder Radikal Bikers (1999), Rolling eX.tre.me (1999), Football Power (2000), Smashing Drive (2000), ATV Track (2002), Gaelco Football (2002) en Tokyo Cop (2003). Deze games weerspiegelen Gaelco’s late arcadeperiode, gericht op snelle 3D-actie, dedicated cabinets en toegankelijke coin-op gameplay.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Gaelco 3Dは、スペインのGaelcoが開発し、1999年から2003年まで使用されたアーケードシステム基板です。ポリゴンベースの3Dアーケードゲーム向けに設計され、主にレース、ドライブ、スポーツ系タイトルで使われました。PowerVRベースのハードウェアはSEGA NAOMIと類似点があり、Hitachi SH-4プロセッサと専用のNEC PowerVRグラフィック技術を使用しています。
+
+このシステムは小規模ながら個性的なライブラリを持ち、Radikal Bikers (1999)、Rolling eX.tre.me (1999)、Football Power (2000)、Smashing Drive (2000)、ATV Track (2002)、Gaelco Football (2002)、Tokyo Cop (2003)などを動作させました。これらのゲームは、高速な3Dアクション、専用筐体、遊びやすいコインオペレーション型ゲームプレイに重点を置いた、Gaelco後期のアーケード時代を示しています。</SystemDescription>
+
+</variables>
+</theme>

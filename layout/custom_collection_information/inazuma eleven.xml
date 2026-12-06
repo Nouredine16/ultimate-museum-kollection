@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Inazuma Eleven</CustomColName>
+
+<CustomColReleaseDate>2008</CustomColReleaseDate>
+
+<CustomColManufacturer>Level-5</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Inazuma Eleven is a football RPG series by Level-5, known for mixing team building, special moves, and story-driven matches. It began with Inazuma Eleven (2008) on Nintendo DS, then continued with Inazuma Eleven 2 (2009) and Inazuma Eleven 3 (2010) on DS, before moving to Nintendo 3DS with Inazuma Eleven GO (2011), GO 2: Chrono Stones (2012), and GO 3: Galaxy (2013).
+
+The series is mainly remembered for Mark Evans, Arion Sherwind, flashy hissatsu techniques, and its mix of football, friendship, and anime-style progression rather than pure simulation. The DS trilogy and the GO games are the core of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Inazuma Eleven est une série de football RPG par Level-5, connue pour mélanger la construction d'équipe, les techniques spéciales et les matchs scénarisés. Elle débute avec Inazuma Eleven (2008) sur Nintendo DS, puis continue avec Inazuma Eleven 2 (2009) et Inazuma Eleven 3 (2010) sur DS, avant de passer sur Nintendo 3DS avec Inazuma Eleven GO (2011), GO 2: Chrono Stones (2012) et GO 3: Galaxy (2013).
+
+La série est surtout connue pour Mark Evans, Arion Sherwind, ses techniques hissatsu spectaculaires, et son mélange de football, d'amitié et de progression de style anime plutôt que de pure simulation. La trilogie DS et les jeux GO forment le cœur de la ligne.</CustomColDescription>
+
+<CustomColDescription lang="es">Inazuma Eleven es una serie de football RPG de Level-5, conocida por mezclar formación de equipos, movimientos especiales y partidos con historia. Comenzó con Inazuma Eleven (2008) en Nintendo DS, y luego continuó con Inazuma Eleven 2 (2009) e Inazuma Eleven 3 (2010) en DS, antes de pasar a Nintendo 3DS con Inazuma Eleven GO (2011), GO 2: Chrono Stones (2012) y GO 3: Galaxy (2013).
+
+La serie se recuerda sobre todo por Mark Evans, Arion Sherwind, sus llamativas técnicas hissatsu y su mezcla de fútbol, amistad y progresión de estilo anime más que de simulación pura. La trilogía de DS y los juegos GO forman el núcleo de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">Inazuma Eleven è una serie di football RPG di Level-5, nota per mescolare costruzione della squadra, mosse speciali e partite guidate dalla storia. Iniziò con Inazuma Eleven (2008) su Nintendo DS, poi continuò con Inazuma Eleven 2 (2009) e Inazuma Eleven 3 (2010) su DS, prima di passare a Nintendo 3DS con Inazuma Eleven GO (2011), GO 2: Chrono Stones (2012) e GO 3: Galaxy (2013).
+
+La serie è ricordata soprattutto per Mark Evans, Arion Sherwind, le appariscenti tecniche hissatsu e il suo mix di calcio, amicizia e progressione in stile anime più che di pura simulazione. La trilogia DS e i giochi GO formano il cuore della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Inazuma Eleven é uma série de football RPG da Level-5, conhecida por misturar formação de equipe, movimentos especiais e partidas guiadas pela história. Começou com Inazuma Eleven (2008) no Nintendo DS, depois continuou com Inazuma Eleven 2 (2009) e Inazuma Eleven 3 (2010) no DS, antes de passar para o Nintendo 3DS com Inazuma Eleven GO (2011), GO 2: Chrono Stones (2012) e GO 3: Galaxy (2013).
+
+A série é mais lembrada por Mark Evans, Arion Sherwind, suas técnicas hissatsu chamativas e sua mistura de futebol, amizade e progressão em estilo anime em vez de pura simulação. A trilogia de DS e os jogos GO formam o núcleo da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Inazuma Eleven ist eine Football-RPG-Reihe von Level-5, bekannt für die Mischung aus Teamaufbau, Spezialtechniken und storygetriebenen Spielen. Sie begann mit Inazuma Eleven (2008) auf Nintendo DS, wurde dann mit Inazuma Eleven 2 (2009) und Inazuma Eleven 3 (2010) auf DS fortgesetzt und wechselte anschließend auf Nintendo 3DS mit Inazuma Eleven GO (2011), GO 2: Chrono Stones (2012) und GO 3: Galaxy (2013).
+
+Die Reihe ist vor allem für Mark Evans, Arion Sherwind, auffällige Hissatsu-Techniken und ihre Mischung aus Fußball, Freundschaft und Anime-artiger Entwicklung statt reiner Simulation bekannt. Die DS-Trilogie und die GO-Spiele bilden den Kern der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="ru">Inazuma Eleven - это серия football RPG от Level-5, известная сочетанием построения команды, специальных приемов и сюжетных матчей. Серия началась с Inazuma Eleven (2008) на Nintendo DS, затем продолжилась в Inazuma Eleven 2 (2009) и Inazuma Eleven 3 (2010) на DS, а позже перешла на Nintendo 3DS с Inazuma Eleven GO (2011), GO 2: Chrono Stones (2012) и GO 3: Galaxy (2013).
+
+Серия больше всего известна Mark Evans, Arion Sherwind, зрелищными техниками hissatsu и своим сочетанием футбола, дружбы и аниме-стиля развития вместо чистой симуляции. Трилогия на DS и игры GO составляют ядро этой линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Inazuma Eleven to seria football RPG od Level-5, znana z łączenia budowy drużyny, specjalnych ruchów i fabularnych meczów. Zaczęła się od Inazuma Eleven (2008) na Nintendo DS, potem była kontynuowana przez Inazuma Eleven 2 (2009) i Inazuma Eleven 3 (2010) na DS, zanim przeniosła się na Nintendo 3DS wraz z Inazuma Eleven GO (2011), GO 2: Chrono Stones (2012) i GO 3: Galaxy (2013).
+
+Seria jest najbardziej znana z Marka Evansa, Ariona Sherwinda, efektownych technik hissatsu oraz połączenia piłki nożnej, przyjaźni i progresji w stylu anime zamiast czystej symulacji. Trylogia DS i gry GO tworzą rdzeń tej linii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Inazuma Eleven は、Team Building、Special Moves、そして Story-Driven Matches を組み合わせたことで知られる Level-5 の Football RPG Series である。始まりは Nintendo DS の Inazuma Eleven (2008) で、その後 Inazuma Eleven 2 (2009) と Inazuma Eleven 3 (2010) が DS で続き、さらに Nintendo 3DS では Inazuma Eleven GO (2011)、GO 2: Chrono Stones (2012)、GO 3: Galaxy (2013) へと展開した。
+
+このシリーズは、Mark Evans、Arion Sherwind、派手な Hissatsu Technique、そして純粋な Simulation よりも Football、Friendship、Anime-Style Progression の組み合わせで主に知られている。DS Trilogy と GO Games がこのラインの中心である。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Tactics Ogre</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Quest</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Tactics Ogre is a tactical RPG series created by Quest, distinguished by turn-based battles on isometric maps, character classes, political conflicts, and branching story choices. Tactics Ogre: Let Us Cling Together (1995, Super Famicom / later Saturn and PlayStation) established the series and became one of its most influential titles.
+
+Tactics Ogre: The Knight of Lodis (2001, GBA), developed by Quest and published by Nintendo in Japan and Atlus in North America, introduced a separate story set earlier in the saga. Tactics Ogre: Let Us Cling Together was later remade for PSP in 2010, followed by the expanded Tactics Ogre: Reborn (2022, Windows, Nintendo Switch, PS4 and PS5).</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Tactics Ogre est une série de tactical RPG créée par Quest, caractérisée par des combats au tour par tour sur des cartes isométriques, des classes de personnages, des conflits politiques et des choix scénaristiques à embranchements. Tactics Ogre: Let Us Cling Together (1995, Super Famicom / puis Saturn et PlayStation) établit la série et devient l’un de ses titres les plus influents.
+
+Tactics Ogre: The Knight of Lodis (2001, GBA), développé par Quest et édité par Nintendo au Japon et Atlus en Amérique du Nord, introduit une histoire distincte située plus tôt dans la saga. Tactics Ogre: Let Us Cling Together est ensuite remaké sur PSP en 2010, puis suivi de la version enrichie Tactics Ogre: Reborn (2022, Windows, Nintendo Switch, PS4 et PS5).</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Tactics Ogre es una serie de tactical RPG creada por Quest, caracterizada por combates por turnos en mapas isométricos, clases de personajes, conflictos políticos y decisiones narrativas ramificadas. Tactics Ogre: Let Us Cling Together (1995, Super Famicom / posteriormente Saturn y PlayStation) estableció la serie y se convirtió en uno de sus títulos más influyentes.
+
+Tactics Ogre: The Knight of Lodis (2001, GBA), desarrollado por Quest y publicado por Nintendo en Japón y Atlus en Norteamérica, presentó una historia independiente ambientada en una etapa anterior de la saga. Tactics Ogre: Let Us Cling Together fue posteriormente rehecho para PSP en 2010, seguido por la versión ampliada Tactics Ogre: Reborn (2022, Windows, Nintendo Switch, PS4 y PS5).</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Tactics Ogre è una serie di tactical RPG creata da Quest, caratterizzata da combattimenti a turni su mappe isometriche, classi dei personaggi, conflitti politici e scelte narrative ramificate. Tactics Ogre: Let Us Cling Together (1995, Super Famicom / successivamente Saturn e PlayStation) definì la serie e divenne uno dei suoi titoli più influenti.
+
+Tactics Ogre: The Knight of Lodis (2001, GBA), sviluppato da Quest e pubblicato da Nintendo in Giappone e Atlus in Nord America, introdusse una storia separata ambientata in un periodo precedente della saga. Tactics Ogre: Let Us Cling Together fu successivamente rifatto per PSP nel 2010, seguito dalla versione ampliata Tactics Ogre: Reborn (2022, Windows, Nintendo Switch, PS4 e PS5).</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Tactics Ogre é uma série de tactical RPG criada pela Quest, caracterizada por combates por turnos em mapas isométricos, classes de personagens, conflitos políticos e escolhas narrativas ramificadas. Tactics Ogre: Let Us Cling Together (1995, Super Famicom / posteriormente Saturn e PlayStation) estabeleceu a série e tornou-se um dos seus títulos mais influentes.
+
+Tactics Ogre: The Knight of Lodis (2001, GBA), desenvolvido pela Quest e publicado pela Nintendo no Japão e pela Atlus na América do Norte, apresentou uma história separada situada numa fase anterior da saga. Tactics Ogre: Let Us Cling Together foi posteriormente refeito para PSP em 2010, seguido pela versão expandida Tactics Ogre: Reborn (2022, Windows, Nintendo Switch, PS4 e PS5).</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Tactics Ogre ist eine von Quest entwickelte Tactical-RPG-Reihe, die sich durch rundenbasierte Kämpfe auf isometrischen Karten, Charakterklassen, politische Konflikte und verzweigte Handlungsentscheidungen auszeichnet. Tactics Ogre: Let Us Cling Together (1995, Super Famicom / später Saturn und PlayStation) begründete die Reihe und wurde zu einem ihrer einflussreichsten Titel.
+
+Tactics Ogre: The Knight of Lodis (2001, GBA), entwickelt von Quest und in Japan von Nintendo sowie in Nordamerika von Atlus veröffentlicht, führte eine eigenständige Geschichte ein, die früher innerhalb der Saga angesiedelt ist. Tactics Ogre: Let Us Cling Together wurde 2010 für PSP neu aufgelegt, gefolgt von der erweiterten Version Tactics Ogre: Reborn (2022, Windows, Nintendo Switch, PS4 und PS5).</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Tactics Ogre — серия tactical RPG, созданная Quest и отличающаяся пошаговыми сражениями на изометрических картах, системой классов персонажей, политическими конфликтами и разветвлёнными сюжетными решениями. Tactics Ogre: Let Us Cling Together (1995, Super Famicom / позднее Saturn и PlayStation) заложила основу серии и стала одной из её наиболее влиятельных игр.
+
+Tactics Ogre: The Knight of Lodis (2001, GBA), разработанная Quest и изданная Nintendo в Японии и Atlus в Северной Америке, представила отдельную историю, происходящую ранее в хронологии саги. Tactics Ogre: Let Us Cling Together позднее была переделана для PSP в 2010 году, после чего вышла расширенная версия Tactics Ogre: Reborn (2022, Windows, Nintendo Switch, PS4 и PS5).</CustomColDescription>
+
+
+</variables>
+</theme>

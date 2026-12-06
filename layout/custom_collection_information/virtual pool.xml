@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Virtual Pool</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Celeris</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Virtual Pool is a billiards simulation series by Celeris, built around realistic ball physics, precise aiming, and multiple cue sports variants. Key entries include Virtual Pool (1995, DOS, Windows), Virtual Pool 2 (1997, Windows), Virtual Pool 64 (1998, Nintendo 64), and Virtual Pool 3 (2000, Windows).
+
+The series became known for its technical approach to pool, with training modes, tournament play, online competition, and detailed 3D tables. Later versions expanded the formula with improved physics, career-style progression, and a broad range of rule sets, keeping the focus on simulation rather than arcade-style play.</CustomColDescription>
+
+<CustomColDescription lang="fr">Virtual Pool est une série de simulation de billard par Celeris, construite autour d’une physique de boule réaliste, d’une visée précise et de plusieurs variantes de sports de queue. Ses épisodes clés incluent Virtual Pool (1995, DOS, Windows), Virtual Pool 2 (1997, Windows), Virtual Pool 64 (1998, Nintendo 64) et Virtual Pool 3 (2000, Windows).
+
+La série est devenue connue pour son approche technique du billard, avec modes d’entraînement, tournois, compétition en ligne et tables 3D détaillées. Les versions suivantes ont enrichi la formule avec une physique améliorée, une progression de type carrière et un large choix de règles, en gardant l’accent sur la simulation plutôt que sur le jeu arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">Virtual Pool es una serie de simulación de billar de Celeris, basada en una física realista de las bolas, una puntería precisa y múltiples variantes de deportes de taco. Sus entregas clave incluyen Virtual Pool (1995, DOS, Windows), Virtual Pool 2 (1997, Windows), Virtual Pool 64 (1998, Nintendo 64) y Virtual Pool 3 (2000, Windows).
+
+La serie se hizo conocida por su enfoque técnico del billar, con modos de entrenamiento, torneos, competición en línea y mesas 3D detalladas. Las versiones posteriores ampliaron la fórmula con física mejorada, progresión de estilo carrera y una amplia variedad de reglas, manteniendo el foco en la simulación más que en el juego arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">Virtual Pool è una serie di simulazione del biliardo di Celeris, costruita attorno a una fisica realistica delle biglie, una mira precisa e diverse varianti degli sport con stecca. Gli episodi chiave includono Virtual Pool (1995, DOS, Windows), Virtual Pool 2 (1997, Windows), Virtual Pool 64 (1998, Nintendo 64) e Virtual Pool 3 (2000, Windows).
+
+La serie divenne nota per il suo approccio tecnico al biliardo, con modalità di allenamento, tornei, competizione online e tavoli 3D dettagliati. Le versioni successive ampliarono la formula con fisica migliorata, progressione in stile carriera e un’ampia gamma di regolamenti, mantenendo l’attenzione sulla simulazione più che sul gioco arcade.</CustomColDescription>
+
+<CustomColDescription lang="pt">Virtual Pool é uma série de simulação de bilhar da Celeris, construída em torno de física realista das bolas, mira precisa e várias modalidades de esportes com taco. Suas entradas principais incluem Virtual Pool (1995, DOS, Windows), Virtual Pool 2 (1997, Windows), Virtual Pool 64 (1998, Nintendo 64) e Virtual Pool 3 (2000, Windows).
+
+A série ficou conhecida por sua abordagem técnica do bilhar, com modos de treino, torneios, competição online e mesas 3D detalhadas. As versões posteriores expandiram a fórmula com física aprimorada, progressão em estilo carreira e uma ampla variedade de regras, mantendo o foco na simulação em vez do estilo arcade.</CustomColDescription>
+
+<CustomColDescription lang="de">Virtual Pool ist eine Billardsimulationsreihe von Celeris, aufgebaut um realistische Kugelphysik, präzises Zielen und mehrere Varianten des Queuesports. Zu den wichtigsten Einträgen gehören Virtual Pool (1995, DOS, Windows), Virtual Pool 2 (1997, Windows), Virtual Pool 64 (1998, Nintendo 64) und Virtual Pool 3 (2000, Windows).
+
+Die Reihe wurde für ihren technischen Ansatz beim Poolbillard bekannt, mit Trainingsmodi, Turnierspiel, Online-Wettbewerb und detaillierten 3D-Tischen. Spätere Versionen erweiterten die Formel mit verbesserter Physik, karriereartigem Fortschritt und einer großen Auswahl an Regelwerken, wobei der Schwerpunkt auf Simulation statt Arcade-Spiel blieb.</CustomColDescription>
+
+<CustomColDescription lang="ru">Virtual Pool - серия симуляторов бильярда от Celeris, построенная вокруг реалистичной физики шаров, точного прицеливания и нескольких вариантов игр с кием. Ключевые части включают Virtual Pool (1995, DOS, Windows), Virtual Pool 2 (1997, Windows), Virtual Pool 64 (1998, Nintendo 64) и Virtual Pool 3 (2000, Windows).
+
+Серия стала известна техническим подходом к пулу, с режимами тренировки, турнирами, онлайн-соревнованиями и детализированными 3D-столами. Более поздние версии расширили формулу улучшенной физикой, карьерной прогрессией и широким набором правил, сохраняя акцент на симуляции, а не на аркадной игре.</CustomColDescription>
+
+<CustomColDescription lang="pl">Virtual Pool to seria symulacji bilarda od Celeris, oparta na realistycznej fizyce bil, precyzyjnym celowaniu i wielu odmianach sportów bilardowych. Kluczowe odsłony obejmują Virtual Pool (1995, DOS, Windows), Virtual Pool 2 (1997, Windows), Virtual Pool 64 (1998, Nintendo 64) oraz Virtual Pool 3 (2000, Windows).
+
+Seria zasłynęła technicznym podejściem do poola, z trybami treningowymi, turniejami, rywalizacją online i szczegółowymi stołami 3D. Późniejsze wersje rozwinęły formułę dzięki ulepszonej fizyce, progresji w stylu kariery i szerokiemu zestawowi zasad, utrzymując nacisk na symulację zamiast gry arcade.</CustomColDescription>
+
+<CustomColDescription lang="ja">Virtual Poolは、Celerisによるビリヤードシミュレーションシリーズで、リアルなボール物理、精密な照準、複数のキュースポーツ種目を軸にしている。主な作品にはVirtual Pool (1995, DOS, Windows)、Virtual Pool 2 (1997, Windows)、Virtual Pool 64 (1998, Nintendo 64)、Virtual Pool 3 (2000, Windows)がある。
+
+このシリーズは、トレーニングモード、トーナメント、オンライン対戦、詳細な3Dテーブルを備えた技術的なプール表現で知られるようになった。後のバージョンでは、物理演算の改善、キャリア風の進行、多彩なルールセットを加え、アーケード寄りではなくシミュレーション重視の方向性を保った。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sports Trivia</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Sports Trivia is a short SEGA quiz line for Game Gear, built around timed question rounds and American sports themes rather than action or simulation gameplay. It began with Sports Trivia (1995, Game Gear), a handheld quiz game covering multiple sports through fast-answer challenges.
+
+It was followed by Sports Trivia: Championship Edition (1995, Game Gear), which reworked the idea around a football field presentation and play-based structure while keeping the same trivia focus. More than a broad franchise, Sports Trivia is mainly defined by these two small Game Gear releases.</CustomColDescription>
+
+<CustomColDescription lang="fr">Sports Trivia est une courte lignée de quiz SEGA sur Game Gear, construite autour de séries de questions chronométrées et de thèmes liés aux sports américains plutôt qu’à l’action ou à la simulation. Elle a commencé avec Sports Trivia (1995, Game Gear), un jeu de quiz portable couvrant plusieurs sports à travers des défis de réponses rapides.
+
+Elle a été suivie par Sports Trivia: Championship Edition (1995, Game Gear), qui a retravaillé l’idée autour d’une présentation sur terrain de football américain et d’une structure basée sur les phases de jeu tout en conservant le même axe trivia. Plus qu’une franchise étendue, Sports Trivia reste surtout défini par ces deux petits épisodes Game Gear.</CustomColDescription>
+
+<CustomColDescription lang="es">Sports Trivia es una breve línea de concursos de SEGA para Game Gear, construida alrededor de rondas de preguntas contrarreloj y temas de deportes estadounidenses más que de jugabilidad de acción o simulación. Comenzó con Sports Trivia (1995, Game Gear), un juego portátil de preguntas que cubría varios deportes mediante desafíos de respuesta rápida.
+
+Luego llegó Sports Trivia: Championship Edition (1995, Game Gear), que rehízo la idea con una presentación basada en un campo de fútbol americano y una estructura organizada por jugadas, manteniendo el mismo enfoque de trivia. Más que una franquicia amplia, Sports Trivia queda definida sobre todo por estas dos pequeñas entregas de Game Gear.</CustomColDescription>
+
+<CustomColDescription lang="it">Sports Trivia è una breve linea di quiz di SEGA per Game Gear, costruita attorno a round di domande a tempo e temi sportivi americani più che a un gameplay d’azione o simulazione. Iniziň con Sports Trivia (1995, Game Gear), un quiz portatile che copriva più sport attraverso sfide di risposta rapida.
+
+Fu seguito da Sports Trivia: Championship Edition (1995, Game Gear), che rielaborò l’idea attorno a una presentazione da campo di football americano e a una struttura basata sulle azioni di gioco, mantenendo lo stesso focus da trivia. Più che una vasta franchise, Sports Trivia resta definito soprattutto da queste due piccole uscite per Game Gear.</CustomColDescription>
+
+<CustomColDescription lang="pt">Sports Trivia é uma curta linha de quiz da SEGA para Game Gear, construída em torno de rondas de perguntas cronometradas e temas de desporto americano em vez de jogabilidade de ação ou simulação. Começou com Sports Trivia (1995, Game Gear), um jogo portátil de perguntas que cobria vários desportos através de desafios de resposta rápida.
+
+Foi seguido por Sports Trivia: Championship Edition (1995, Game Gear), que retrabalhou a ideia em torno de uma apresentação de campo de futebol americano e de uma estrutura baseada nas jogadas, mantendo o mesmo foco de trivia. Mais do que uma franquia ampla, Sports Trivia é sobretudo definido por estes dois pequenos lançamentos de Game Gear.</CustomColDescription>
+
+<CustomColDescription lang="de">Sports Trivia ist eine kurze Quiz-Reihe von SEGA für Game Gear, die auf zeitbegrenzten Fragerunden und amerikanischen Sportthemen statt auf Action- oder Simulations-Gameplay basiert. Sie begann mit Sports Trivia (1995, Game Gear), einem Handheld-Quizspiel mit mehreren Sportarten und Schnellantwort-Herausforderungen.
+
+Darauf folgte Sports Trivia: Championship Edition (1995, Game Gear), das die Idee mit einer Football-Feld-Präsentation und einer spielzugbasierten Struktur überarbeitete, dabei aber denselben Trivia-Fokus beibehielt. Mehr als eine große Franchise wird Sports Trivia vor allem durch diese beiden kleinen Game-Gear-Veröffentlichungen definiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Sports Trivia - это короткая quiz-линейка SEGA для Game Gear, построенная вокруг раундов с вопросами на время и тем американского спорта, а не action- или simulation-геймплея. Она началась с Sports Trivia (1995, Game Gear), портативной викторины, охватывающей несколько видов спорта через задания на быстрые ответы.
+
+За ней последовала Sports Trivia: Championship Edition (1995, Game Gear), которая переосмыслила идею через подачу в стиле поля для американского футбола и структуру, основанную на игровых розыгрышах, сохранив тот же trivia-фокус. Больше чем широкая франшиза, Sports Trivia в основном определяется именно этими двумя небольшими выпусками для Game Gear.</CustomColDescription>
+
+<CustomColDescription lang="pl">Sports Trivia to krótka seria quizowa SEGA na Game Gear, oparta na limitowanych czasowo rundach pytań i tematyce amerykańskich sportów, a nie na rozgrywce akcji czy symulacji. Zaczęła się od Sports Trivia (1995, Game Gear), przenośnej gry quizowej obejmującej wiele dyscyplin poprzez wyzwania szybkich odpowiedzi.
+
+Następnie ukazało się Sports Trivia: Championship Edition (1995, Game Gear), które przerobiło ten pomysł wokół oprawy boiska futbolu amerykańskiego i struktury opartej na zagrywkach, zachowując ten sam charakter trivia. Bardziej niż szeroka franczyza, Sports Trivia definiują przede wszystkim te dwa małe wydania na Game Gear.</CustomColDescription>
+
+<CustomColDescription lang="ja">Sports Triviaは、アクションやシミュレーションではなく、時間制限付きの設問ラウンドとアメリカンスポーツ題材を中心にしたSEGAのGame Gear向け小規模クイズシリーズです。Sports Trivia (1995, Game Gear) から始まり、複数のスポーツを素早い回答チャレンジで扱う携帯型クイズ作品でした。
+
+続いて登場したSports Trivia: Championship Edition (1995, Game Gear) は、アメリカンフットボールのフィールド演出とプレイ単位の構成で内容を作り直しつつ、同じくクイズ中心の作りを保っていました。大きなフランチャイズというより、Sports Triviaはこの2本の小規模なGame Gear作品によって主に特徴づけられます。</CustomColDescription>
+
+</variables>
+</theme>

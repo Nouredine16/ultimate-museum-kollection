@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Williams Pinball</CustomColName>
+
+<CustomColReleaseDate>1943</CustomColReleaseDate>
+
+<CustomColManufacturer>Williams</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Williams Pinball is a game collection built around digital recreations of classic Williams and Bally pinball tables, including licensed and original machines from the arcade era. It is closely linked to The Pinball Arcade (2012, PS3, Xbox 360, PS Vita, mobile) and Williams Pinball Classics (2001, PC).
+
+Later releases include Pinball Hall of Fame: The Williams Collection (2008, Wii, PS2, PSP, PS3, Xbox 360) and Williams Pinball volumes for Pinball FX3 (2018, PS4, Xbox One, Switch, PC). The collection focuses on table physics, authentic layouts and machines such as Medieval Madness, Attack from Mars and The Getaway: High Speed II.</CustomColDescription>
+
+<CustomColDescription lang="fr">Williams Pinball est une collection de jeux construite autour de recréations numériques de tables de flipper classiques Williams et Bally, incluant des machines licenciées et originales de l'ère arcade. Elle est étroitement liée à The Pinball Arcade (2012, PS3, Xbox 360, PS Vita, mobile) et Williams Pinball Classics (2001, PC).
+
+Les sorties suivantes incluent Pinball Hall of Fame: The Williams Collection (2008, Wii, PS2, PSP, PS3, Xbox 360) et les volumes Williams Pinball pour Pinball FX3 (2018, PS4, Xbox One, Switch, PC). La collection met l'accent sur la physique des tables, les tracés authentiques et des machines comme Medieval Madness, Attack from Mars et The Getaway: High Speed II.</CustomColDescription>
+
+<CustomColDescription lang="es">Williams Pinball es una colección de juegos construida alrededor de recreaciones digitales de mesas clásicas de pinball Williams y Bally, incluyendo máquinas con licencia y originales de la era arcade. Está estrechamente vinculada a The Pinball Arcade (2012, PS3, Xbox 360, PS Vita, mobile) y Williams Pinball Classics (2001, PC).
+
+Los lanzamientos posteriores incluyen Pinball Hall of Fame: The Williams Collection (2008, Wii, PS2, PSP, PS3, Xbox 360) y los volúmenes Williams Pinball para Pinball FX3 (2018, PS4, Xbox One, Switch, PC). La colección se centra en la física de las mesas, diseños auténticos y máquinas como Medieval Madness, Attack from Mars y The Getaway: High Speed II.</CustomColDescription>
+
+<CustomColDescription lang="it">Williams Pinball è una raccolta di giochi costruita attorno a ricreazioni digitali di tavoli da flipper classici Williams e Bally, incluse macchine con licenza e originali dell'era arcade. È strettamente legata a The Pinball Arcade (2012, PS3, Xbox 360, PS Vita, mobile) e Williams Pinball Classics (2001, PC).
+
+Le uscite successive includono Pinball Hall of Fame: The Williams Collection (2008, Wii, PS2, PSP, PS3, Xbox 360) e i volumi Williams Pinball per Pinball FX3 (2018, PS4, Xbox One, Switch, PC). La raccolta si concentra sulla fisica dei tavoli, layout autentici e macchine come Medieval Madness, Attack from Mars e The Getaway: High Speed II.</CustomColDescription>
+
+<CustomColDescription lang="pt">Williams Pinball é uma coleção de jogos construída em torno de recriações digitais de mesas clássicas de pinball Williams e Bally, incluindo máquinas licenciadas e originais da era arcade. Está intimamente ligada a The Pinball Arcade (2012, PS3, Xbox 360, PS Vita, mobile) e Williams Pinball Classics (2001, PC).
+
+Os lançamentos posteriores incluem Pinball Hall of Fame: The Williams Collection (2008, Wii, PS2, PSP, PS3, Xbox 360) e os volumes Williams Pinball para Pinball FX3 (2018, PS4, Xbox One, Switch, PC). A coleção foca-se na física das mesas, layouts autênticos e máquinas como Medieval Madness, Attack from Mars e The Getaway: High Speed II.</CustomColDescription>
+
+<CustomColDescription lang="de">Williams Pinball ist eine Spielesammlung rund um digitale Nachbildungen klassischer Williams- und Bally-Flipper, einschließlich lizenzierter und originaler Automaten aus der Arcade-Ära. Sie ist eng mit The Pinball Arcade (2012, PS3, Xbox 360, PS Vita, mobile) und Williams Pinball Classics (2001, PC) verbunden.
+
+Spätere Veröffentlichungen umfassen Pinball Hall of Fame: The Williams Collection (2008, Wii, PS2, PSP, PS3, Xbox 360) und Williams-Pinball-Volumes für Pinball FX3 (2018, PS4, Xbox One, Switch, PC). Die Sammlung konzentriert sich auf Tischphysik, authentische Layouts und Automaten wie Medieval Madness, Attack from Mars und The Getaway: High Speed II.</CustomColDescription>
+
+<CustomColDescription lang="ru">Williams Pinball - это коллекция игр, построенная вокруг цифровых воссозданий классических пинбольных столов Williams и Bally, включая лицензированные и оригинальные автоматы аркадной эпохи. Она тесно связана с The Pinball Arcade (2012, PS3, Xbox 360, PS Vita, mobile) и Williams Pinball Classics (2001, PC).
+
+Более поздние релизы включают Pinball Hall of Fame: The Williams Collection (2008, Wii, PS2, PSP, PS3, Xbox 360) и тома Williams Pinball для Pinball FX3 (2018, PS4, Xbox One, Switch, PC). Коллекция сосредоточена на физике столов, аутентичных схемах и автоматах вроде Medieval Madness, Attack from Mars и The Getaway: High Speed II.</CustomColDescription>
+
+<CustomColDescription lang="pl">Williams Pinball to kolekcja gier zbudowana wokół cyfrowych rekonstrukcji klasycznych stołów pinballowych Williams i Bally, obejmująca licencjonowane oraz oryginalne automaty z epoki arcade. Jest mocno związana z The Pinball Arcade (2012, PS3, Xbox 360, PS Vita, mobile) i Williams Pinball Classics (2001, PC).
+
+Późniejsze wydania obejmują Pinball Hall of Fame: The Williams Collection (2008, Wii, PS2, PSP, PS3, Xbox 360) oraz tomy Williams Pinball dla Pinball FX3 (2018, PS4, Xbox One, Switch, PC). Kolekcja skupia się na fizyce stołów, autentycznych układach i maszynach takich jak Medieval Madness, Attack from Mars i The Getaway: High Speed II.</CustomColDescription>
+
+<CustomColDescription lang="ja">Williams Pinballは、WilliamsとBallyのクラシックなピンボール台をデジタルで再現したゲームコレクションで、arcade時代のライセンス機とオリジナル機を含んでいる。The Pinball Arcade (2012, PS3, Xbox 360, PS Vita, mobile)とWilliams Pinball Classics (2001, PC)に強く結びついている。
+
+後のリリースにはPinball Hall of Fame: The Williams Collection (2008, Wii, PS2, PSP, PS3, Xbox 360)と、Pinball FX3向けWilliams Pinball volumes (2018, PS4, Xbox One, Switch, PC)が含まれる。このコレクションは、テーブル物理、忠実なレイアウト、Medieval Madness、Attack from Mars、The Getaway: High Speed IIなどの台に焦点を置いている。</CustomColDescription>
+
+</variables>
+</theme>

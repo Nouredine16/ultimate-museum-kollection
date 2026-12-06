@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>CAVE 3rd Generation, also known as CAVE CV1000 or CAVE SH-3, is an arcade system created by the Japanese developer CAVE in 2004. Built around a Hitachi SH-3 CPU, the board became the company's main platform for its late arcade era and was especially associated with fast, dense "bullet hell" shooters. The system appeared in two main versions, CV1000B and the upgraded CV1000D.
+
+The hardware powered many of CAVE's most famous modern arcade releases, including Mushihime-sama (2004), Espgaluda II (2005), Ibara (2005), Deathsmiles (2007), Muchi Muchi Pork! (2007), Dodonpachi Dai Fukkatsu (2008) and Dodonpachi Saidaioujou (2012). Most of its library focuses on vertical or horizontal "danmaku" shooters, with detailed 2D graphics, heavy enemy patterns and precise scoring systems.
+
+As CAVE's last major dedicated arcade board, the CV1000 represents the peak of the studio's 2D arcade output before the company moved away from traditional PCB-based releases. It is now closely linked with the final golden age of Japanese arcade shoot 'em ups.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">CAVE 3rd Generation, znany także jako CAVE CV1000 lub CAVE SH-3, to system arcade stworzony przez japońskie studio CAVE w 2004 roku. Oparty na procesorze Hitachi SH-3, stał się główną platformą firmy w późnym okresie jej działalności arcade i był szczególnie kojarzony z szybkimi, gęstymi strzelankami "bullet hell". System występował w dwóch głównych wersjach, CV1000B i ulepszonej CV1000D.
+
+Sprzęt obsługiwał wiele najsłynniejszych nowoczesnych gier arcade CAVE, w tym Mushihime-sama (2004), Espgaluda II (2005), Ibara (2005), Deathsmiles (2007), Muchi Muchi Pork! (2007), Dodonpachi Dai Fukkatsu (2008) i Dodonpachi Saidaioujou (2012). Większość biblioteki skupia się na pionowych lub poziomych strzelankach "danmaku", z dopracowaną grafiką 2D, gęstymi wzorami ataków przeciwników i precyzyjnymi systemami punktacji.
+
+Jako ostatnia duża dedykowana płyta arcade CAVE, CV1000 reprezentuje szczyt 2D dorobku arcade studia, zanim firma odeszła od tradycyjnych wydań opartych na PCB. Dziś jest ściśle kojarzona z końcowym złotym okresem japońskich arcade shoot 'em up.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">CAVE 3rd Generation, также известная как CAVE CV1000 или CAVE SH-3, - аркадная система, созданная японским разработчиком CAVE в 2004 году. Построенная на процессоре Hitachi SH-3, эта плата стала основной платформой компании в поздний аркадный период и особенно ассоциировалась с быстрыми и плотными шутерами "bullet hell". Система существовала в двух основных версиях, CV1000B и улучшенной CV1000D.
+
+На этом железе работали многие самые известные современные аркадные релизы CAVE, включая Mushihime-sama (2004), Espgaluda II (2005), Ibara (2005), Deathsmiles (2007), Muchi Muchi Pork! (2007), Dodonpachi Dai Fukkatsu (2008) и Dodonpachi Saidaioujou (2012). Большая часть библиотеки сосредоточена на вертикальных или горизонтальных шутерах "danmaku", с детализированной 2D-графикой, плотными схемами атак противников и точными системами подсчета очков.
+
+Как последняя крупная специализированная аркадная плата CAVE, CV1000 представляет пик 2D-аркадного творчества студии до того, как компания отошла от традиционных релизов на печатных платах. Сегодня она тесно связана с финальным золотым периодом японских аркадных shoot 'em up.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">CAVE 3rd Generation, también conocido como CAVE CV1000 o CAVE SH-3, es un sistema arcade creado por el desarrollador japonés CAVE en 2004. Construida alrededor de una CPU Hitachi SH-3, la placa se convirtió en la principal plataforma de la compañía durante su etapa arcade tardía y quedó especialmente asociada a los rápidos y densos shooters "bullet hell". El sistema apareció en dos versiones principales, CV1000B y la versión mejorada CV1000D.
+
+El hardware impulsó muchos de los lanzamientos arcade modernos más famosos de CAVE, incluidos Mushihime-sama (2004), Espgaluda II (2005), Ibara (2005), Deathsmiles (2007), Muchi Muchi Pork! (2007), Dodonpachi Dai Fukkatsu (2008) y Dodonpachi Saidaioujou (2012). La mayor parte de su biblioteca se centra en shooters "danmaku" verticales u horizontales, con gráficos 2D detallados, patrones enemigos densos y sistemas de puntuación precisos.
+
+Como última gran placa arcade dedicada de CAVE, la CV1000 representa la cima de la producción arcade 2D del estudio antes de que la compañía se alejara de los lanzamientos tradicionales basados en PCB. Hoy está estrechamente ligada a la última edad de oro de los shoot 'em ups arcade japoneses.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">CAVE 3rd Generation, auch bekannt als CAVE CV1000 oder CAVE SH-3, ist ein Arcade-System, das 2004 vom japanischen Entwickler CAVE geschaffen wurde. Die Platine basiert auf einer Hitachi SH-3 CPU, wurde zur Hauptplattform des Unternehmens in seiner späten Arcade-Ära und war besonders mit schnellen, dichten "Bullet Hell"-Shootern verbunden. Das System erschien in zwei Hauptversionen, CV1000B und der verbesserten CV1000D.
+
+Die Hardware trieb viele der bekanntesten modernen Arcade-Veröffentlichungen von CAVE an, darunter Mushihime-sama (2004), Espgaluda II (2005), Ibara (2005), Deathsmiles (2007), Muchi Muchi Pork! (2007), Dodonpachi Dai Fukkatsu (2008) und Dodonpachi Saidaioujou (2012). Der Großteil der Bibliothek konzentriert sich auf vertikale oder horizontale "Danmaku"-Shooter, mit detaillierter 2D-Grafik, dichten gegnerischen Angriffsmustern und präzisen Punktesystemen.
+
+Als letzte große dedizierte Arcade-Platine von CAVE steht die CV1000 für den Höhepunkt der 2D-Arcade-Produktion des Studios, bevor sich das Unternehmen von traditionellen PCB-basierten Veröffentlichungen entfernte. Heute ist sie eng mit der letzten goldenen Ära japanischer Arcade-Shoot-'em-ups verbunden.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">CAVE 3rd Generation, aussi connu sous le nom de CAVE CV1000 ou CAVE SH-3, est un système arcade créé par le développeur japonais CAVE en 2004. Conçue autour d'un processeur Hitachi SH-3, la carte est devenue la principale plateforme de la société pendant sa fin de période arcade et reste surtout associée aux shoot 'em ups "bullet hell" rapides et denses. Le système existe en deux versions principales, CV1000B et la version améliorée CV1000D.
+
+Le hardware a accueilli plusieurs des sorties arcade modernes les plus célèbres de CAVE, dont Mushihime-sama (2004), Espgaluda II (2005), Ibara (2005), Deathsmiles (2007), Muchi Muchi Pork! (2007), Dodonpachi Dai Fukkatsu (2008) et Dodonpachi Saidaioujou (2012). La majorité de sa ludothèque se concentre sur des shooters "danmaku" verticaux ou horizontaux, avec des graphismes 2D détaillés, des patterns ennemis très chargés et des systèmes de scoring précis.
+
+En tant que dernière grande carte arcade dédiée de CAVE, la CV1000 représente le sommet de la production arcade 2D du studio avant que la société ne s'éloigne des sorties traditionnelles sur PCB. Elle est aujourd'hui étroitement liée au dernier âge d'or des shoot 'em ups arcade japonais.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">CAVE 3rd Generation, noto anche come CAVE CV1000 o CAVE SH-3, è un sistema arcade creato dallo sviluppatore giapponese CAVE nel 2004. Basata su una CPU Hitachi SH-3, la scheda divenne la piattaforma principale dell'azienda nella sua tarda era arcade ed è associata soprattutto agli shooter "bullet hell" veloci e densi. Il sistema apparve in due versioni principali, CV1000B e la versione migliorata CV1000D.
+
+L'hardware supportò molte delle uscite arcade moderne più famose di CAVE, tra cui Mushihime-sama (2004), Espgaluda II (2005), Ibara (2005), Deathsmiles (2007), Muchi Muchi Pork! (2007), Dodonpachi Dai Fukkatsu (2008) e Dodonpachi Saidaioujou (2012). La maggior parte della sua libreria si concentra su shooter "danmaku" verticali o orizzontali, con grafica 2D dettagliata, schemi nemici fitti e sistemi di punteggio precisi.
+
+Come ultima grande scheda arcade dedicata di CAVE, la CV1000 rappresenta l'apice della produzione arcade 2D dello studio prima che l'azienda si allontanasse dalle uscite tradizionali basate su PCB. Oggi è strettamente legata all'ultima età dell'oro degli arcade shoot 'em up giapponesi.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">CAVE 3rd Generation, também conhecido como CAVE CV1000 ou CAVE SH-3, é um sistema arcade criado pela desenvolvedora japonesa CAVE em 2004. Construída em torno de uma CPU Hitachi SH-3, a placa tornou-se a principal plataforma da empresa em sua fase arcade tardia e ficou especialmente associada a shooters "bullet hell" rápidos e densos. O sistema apareceu em duas versões principais, CV1000B e a versão melhorada CV1000D.
+
+O hardware recebeu muitos dos lançamentos arcade modernos mais famosos da CAVE, incluindo Mushihime-sama (2004), Espgaluda II (2005), Ibara (2005), Deathsmiles (2007), Muchi Muchi Pork! (2007), Dodonpachi Dai Fukkatsu (2008) e Dodonpachi Saidaioujou (2012). A maior parte da sua biblioteca concentra-se em shooters "danmaku" verticais ou horizontais, com gráficos 2D detalhados, padrões de inimigos densos e sistemas de pontuação precisos.
+
+Como a última grande placa arcade dedicada da CAVE, a CV1000 representa o auge da produção arcade 2D do estúdio antes de a empresa se afastar dos lançamentos tradicionais baseados em PCB. Hoje ela está fortemente ligada à última era de ouro dos shoot 'em ups arcade japoneses.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">CAVE 3rd Generation, ook bekend als CAVE CV1000 of CAVE SH-3, is een arcadesysteem dat in 2004 werd gemaakt door de Japanse ontwikkelaar CAVE. Gebouwd rond een Hitachi SH-3 CPU werd de printplaat het belangrijkste platform van het bedrijf in zijn late arcadeperiode en vooral geassocieerd met snelle, dichte "bullet hell"-shooters. Het systeem verscheen in twee hoofdversies, CV1000B en de verbeterde CV1000D.
+
+De hardware draaide veel van CAVE's bekendste moderne arcade-uitgaven, waaronder Mushihime-sama (2004), Espgaluda II (2005), Ibara (2005), Deathsmiles (2007), Muchi Muchi Pork! (2007), Dodonpachi Dai Fukkatsu (2008) en Dodonpachi Saidaioujou (2012). Het grootste deel van de bibliotheek richt zich op verticale of horizontale "danmaku"-shooters, met gedetailleerde 2D-graphics, dichte vijandelijke patronen en precieze scoresystemen.
+
+Als CAVE's laatste grote dedicated arcadeboard vertegenwoordigt de CV1000 het hoogtepunt van de 2D-arcadeproductie van de studio voordat het bedrijf afstand nam van traditionele PCB-gebaseerde releases. Het systeem is nu nauw verbonden met de laatste gouden periode van Japanse arcade shoot 'em ups.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">CAVE 3rd Generationは、CAVE CV1000またはCAVE SH-3としても知られる、日本の開発会社CAVEが2004年に作ったアーケードシステムです。Hitachi SH-3 CPUを中心に設計されたこの基板は、同社の後期アーケード時代の主力プラットフォームとなり、特に高速で密度の高い「bullet hell」シューティングと結び付けられました。システムには主にCV1000Bと、強化版のCV1000Dの2種類がありました。
+
+このハードウェアでは、Mushihime-sama (2004)、Espgaluda II (2005)、Ibara (2005)、Deathsmiles (2007)、Muchi Muchi Pork! (2007)、Dodonpachi Dai Fukkatsu (2008)、Dodonpachi Saidaioujou (2012) など、CAVEの有名な近代アーケード作品が多数稼働しました。ライブラリの大半は縦または横スクロールの「danmaku」シューティングで、精細な2Dグラフィック、濃密な敵弾パターン、精密なスコアリングシステムを特徴とします。
+
+CAVE最後の主要な専用アーケード基板として、CV1000は同社が従来のPCBベースのリリースから離れる前の、2Dアーケード作品の頂点を示しています。現在では、日本のアーケードshoot 'em upにおける最後の黄金期と強く結び付いています。</SystemDescription>
+
+</variables>
+</theme>

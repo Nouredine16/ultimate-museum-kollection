@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Trackball Games</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Jeux à Trackball</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Juegos con Trackball</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Giochi con Trackball</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Jogos com Trackball</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Trackball-Spiele</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Игры c Трекболом</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Gry z Trackballem</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">トラックボールゲーム</AutoColName>
+
+<AutoColDescription>A collection of video games designed for or compatible with a trackball, offering precise control and a unique retro gameplay experience.</AutoColDescription>
+
+<AutoColDescription lang="pt">Uma coleção de jogos de vídeo concebidos para ou compatíveis com uma trackball, oferecendo um controlo preciso e uma experiência de jogo retro única.</AutoColDescription>
+
+<AutoColDescription lang="it">Una raccolta di videogiochi progettati o compatibili con una trackball, che offrono un controllo preciso e un'esperienza di gioco retrò unica.</AutoColDescription>
+
+<AutoColDescription lang="fr">Une collection de jeux vidéo conçus pour ou compatibles avec un trackball, offrant un contrôle précis et une expérience de jeu rétro unique.</AutoColDescription>
+
+<AutoColDescription lang="de">Eine Sammlung von Videospielen, die für einen Trackball entwickelt wurden oder mit diesem kompatibel sind und eine präzise Steuerung und ein einzigartiges Retro-Gameplay-Erlebnis bieten.</AutoColDescription>
+
+<AutoColDescription lang="es">Una colección de videojuegos diseñados para un trackball o compatibles con él, que ofrecen un control preciso y una experiencia de juego retro única.</AutoColDescription>
+
+<AutoColDescription lang="ru">Коллекция видеоигр, разработанных для трекбола или совместимых с ним, обеспечивающих точное управление и уникальный ретро-геймплей.</AutoColDescription>
+
+<AutoColDescription lang="pl">Kolekcja gier wideo zaprojektowanych lub kompatybilnych z trackballem, oferujących precyzyjne sterowanie i wyjątkowe wrażenia z rozgrywki w stylu retro.</AutoColDescription>
+
+</variables>
+</theme>

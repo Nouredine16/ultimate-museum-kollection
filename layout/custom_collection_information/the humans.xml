@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Humans</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Imagitec Design</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>The Humans is a puzzle-platform series by Imagitec Design, built around guiding cavemen through levels by combining tools, teamwork and timing. The Humans (1992, Amiga, Atari ST, PC, Mega Drive, SNES, Game Boy, Lynx) used ladders, spears, ropes and cooperative character abilities to solve prehistoric stages.
+
+The formula continued with The Humans 2: The Jurassic Levels (1992, Amiga, Atari ST, PC) and Humans 3: Evolution - Lost in Time (1995, Amiga, Amiga CD32, PC). These sequels kept the same lemmings-like structure while adding new eras, obstacles and tools.</CustomColDescription>
+
+<CustomColDescription lang="fr">The Humans est une série de puzzle-plateforme d'Imagitec Design, construite autour de la progression de hommes préhistoriques à travers des niveaux grâce aux outils, au travail d'équipe et au timing. The Humans (1992, Amiga, Atari ST, PC, Mega Drive, SNES, Game Boy, Lynx) utilisait échelles, lances, cordes et capacités coopératives pour résoudre des stages préhistoriques.
+
+La formule a continué avec The Humans 2: The Jurassic Levels (1992, Amiga, Atari ST, PC) et Humans 3: Evolution - Lost in Time (1995, Amiga, Amiga CD32, PC). Ces suites ont gardé la même structure proche de Lemmings tout en ajoutant de nouvelles époques, obstacles et outils.</CustomColDescription>
+
+<CustomColDescription lang="es">The Humans es una serie de puzzle-platform de Imagitec Design, construida alrededor de guiar a cavernícolas por niveles combinando herramientas, trabajo en equipo y timing. The Humans (1992, Amiga, Atari ST, PC, Mega Drive, SNES, Game Boy, Lynx) usaba escaleras, lanzas, cuerdas y habilidades cooperativas para resolver fases prehistóricas.
+
+La fórmula continuó con The Humans 2: The Jurassic Levels (1992, Amiga, Atari ST, PC) y Humans 3: Evolution - Lost in Time (1995, Amiga, Amiga CD32, PC). Estas secuelas conservaron la misma estructura similar a Lemmings mientras añadían nuevas eras, obstáculos y herramientas.</CustomColDescription>
+
+<CustomColDescription lang="it">The Humans è una serie puzzle-platform di Imagitec Design, costruita attorno alla guida di uomini primitivi attraverso livelli combinando strumenti, lavoro di squadra e tempismo. The Humans (1992, Amiga, Atari ST, PC, Mega Drive, SNES, Game Boy, Lynx) usava scale, lance, corde e abilità cooperative per risolvere livelli preistorici.
+
+La formula continuò con The Humans 2: The Jurassic Levels (1992, Amiga, Atari ST, PC) e Humans 3: Evolution - Lost in Time (1995, Amiga, Amiga CD32, PC). Questi seguiti mantennero la stessa struttura simile a Lemmings aggiungendo nuove epoche, ostacoli e strumenti.</CustomColDescription>
+
+<CustomColDescription lang="pt">The Humans é uma série puzzle-platform da Imagitec Design, construída em torno de guiar homens das cavernas por níveis combinando ferramentas, trabalho de equipa e timing. The Humans (1992, Amiga, Atari ST, PC, Mega Drive, SNES, Game Boy, Lynx) usava escadas, lanças, cordas e habilidades cooperativas para resolver fases pré-históricas.
+
+A fórmula continuou com The Humans 2: The Jurassic Levels (1992, Amiga, Atari ST, PC) e Humans 3: Evolution - Lost in Time (1995, Amiga, Amiga CD32, PC). Estas sequelas mantiveram a mesma estrutura semelhante a Lemmings enquanto adicionavam novas eras, obstáculos e ferramentas.</CustomColDescription>
+
+<CustomColDescription lang="de">The Humans ist eine Puzzle-Plattform-Serie von Imagitec Design, aufgebaut darauf, Höhlenmenschen mit Werkzeugen, Teamwork und Timing durch Levels zu führen. The Humans (1992, Amiga, Atari ST, PC, Mega Drive, SNES, Game Boy, Lynx) nutzte Leitern, Speere, Seile und kooperative Figurenfähigkeiten, um prähistorische Stages zu lösen.
+
+Die Formel wurde mit The Humans 2: The Jurassic Levels (1992, Amiga, Atari ST, PC) und Humans 3: Evolution - Lost in Time (1995, Amiga, Amiga CD32, PC) fortgesetzt. Diese Fortsetzungen behielten die Lemmings-ähnliche Struktur bei und fügten neue Zeitalter, Hindernisse und Werkzeuge hinzu.</CustomColDescription>
+
+<CustomColDescription lang="ru">The Humans - серия puzzle-platform от Imagitec Design, построенная вокруг проведения пещерных людей через уровни с помощью инструментов, командной работы и точного тайминга. The Humans (1992, Amiga, Atari ST, PC, Mega Drive, SNES, Game Boy, Lynx) использовала лестницы, копья, веревки и совместные способности персонажей для решения доисторических уровней.
+
+Формула продолжилась в The Humans 2: The Jurassic Levels (1992, Amiga, Atari ST, PC) и Humans 3: Evolution - Lost in Time (1995, Amiga, Amiga CD32, PC). Эти сиквелы сохранили структуру, похожую на Lemmings, добавив новые эпохи, препятствия и инструменты.</CustomColDescription>
+
+<CustomColDescription lang="pl">The Humans to seria puzzle-platform od Imagitec Design, zbudowana wokół prowadzenia jaskiniowców przez poziomy dzięki łączeniu narzędzi, pracy zespołowej i wyczucia czasu. The Humans (1992, Amiga, Atari ST, PC, Mega Drive, SNES, Game Boy, Lynx) używało drabin, włóczni, lin i kooperacyjnych zdolności postaci do rozwiązywania prehistorycznych etapów.
+
+Formuła była kontynuowana w The Humans 2: The Jurassic Levels (1992, Amiga, Atari ST, PC) i Humans 3: Evolution - Lost in Time (1995, Amiga, Amiga CD32, PC). Te sequele zachowały strukturę podobną do Lemmings, dodając nowe epoki, przeszkody i narzędzia.</CustomColDescription>
+
+<CustomColDescription lang="ja">The HumansはImagitec Designによるpuzzle-platformシリーズで、道具、チームワーク、タイミングを組み合わせて原始人をステージの先へ導く内容になっている。The Humans (1992, Amiga, Atari ST, PC, Mega Drive, SNES, Game Boy, Lynx)は、はしご、槍、ロープ、協力型のキャラクター能力で先史時代のステージを解いていく。
+
+この形式はThe Humans 2: The Jurassic Levels (1992, Amiga, Atari ST, PC)とHumans 3: Evolution - Lost in Time (1995, Amiga, Amiga CD32, PC)へ続いた。これらの続編はLemmings風の構造を保ちながら、新しい時代、障害物、道具を追加した。</CustomColDescription>
+
+</variables>
+</theme>

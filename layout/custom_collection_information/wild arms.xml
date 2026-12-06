@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Wild Arms</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>Sony Computer Entertainment</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Wild Arms is a Media.Vision RPG series published by Sony Computer Entertainment, known for mixing Western frontier imagery with fantasy, ancient technology and puzzle-based dungeons. It began with Wild Arms (1996, PS1), followed by Wild Arms 2 (1999, PS1) and Wild Arms 3 (2002, PS2).
+
+The series continued with Wild Arms Alter Code: F (2003, PS2), a remake of the first game, then Wild Arms 4 (2005, PS2) and Wild Arms 5 (2006, PS2). Wild Arms XF (2007, PSP) shifted the series toward tactical RPG battles.</CustomColDescription>
+
+<CustomColDescription lang="fr">Wild Arms est une série RPG de Media.Vision publiée par Sony Computer Entertainment, connue pour mêler imagerie de western, fantasy, technologie ancienne et donjons à énigmes. Elle débute avec Wild Arms (1996, PS1), suivi de Wild Arms 2 (1999, PS1) et Wild Arms 3 (2002, PS2).
+
+La série continue avec Wild Arms Alter Code: F (2003, PS2), un remake du premier jeu, puis Wild Arms 4 (2005, PS2) et Wild Arms 5 (2006, PS2). Wild Arms XF (2007, PSP) oriente la série vers des combats RPG tactiques.</CustomColDescription>
+
+<CustomColDescription lang="es">Wild Arms es una serie RPG de Media.Vision publicada por Sony Computer Entertainment, conocida por mezclar imágenes del western con fantasía, tecnología antigua y mazmorras basadas en puzles. Comenzó con Wild Arms (1996, PS1), seguido de Wild Arms 2 (1999, PS1) y Wild Arms 3 (2002, PS2).
+
+La serie continuó con Wild Arms Alter Code: F (2003, PS2), un remake del primer juego, luego Wild Arms 4 (2005, PS2) y Wild Arms 5 (2006, PS2). Wild Arms XF (2007, PSP) orientó la serie hacia combates RPG tácticos.</CustomColDescription>
+
+<CustomColDescription lang="it">Wild Arms è una serie RPG di Media.Vision pubblicata da Sony Computer Entertainment, nota per mescolare immaginario western, fantasy, tecnologia antica e dungeon basati su enigmi. Inizia con Wild Arms (1996, PS1), seguito da Wild Arms 2 (1999, PS1) e Wild Arms 3 (2002, PS2).
+
+La serie continua con Wild Arms Alter Code: F (2003, PS2), un remake del primo gioco, poi Wild Arms 4 (2005, PS2) e Wild Arms 5 (2006, PS2). Wild Arms XF (2007, PSP) orienta la serie verso combattimenti RPG tattici.</CustomColDescription>
+
+<CustomColDescription lang="pt">Wild Arms é uma série RPG da Media.Vision publicada pela Sony Computer Entertainment, conhecida por misturar imaginário de western com fantasia, tecnologia antiga e masmorras baseadas em puzzles. Começou com Wild Arms (1996, PS1), seguido por Wild Arms 2 (1999, PS1) e Wild Arms 3 (2002, PS2).
+
+A série continuou com Wild Arms Alter Code: F (2003, PS2), um remake do primeiro jogo, depois Wild Arms 4 (2005, PS2) e Wild Arms 5 (2006, PS2). Wild Arms XF (2007, PSP) levou a série para combates RPG táticos.</CustomColDescription>
+
+<CustomColDescription lang="de">Wild Arms ist eine RPG-Serie von Media.Vision, veröffentlicht von Sony Computer Entertainment, bekannt für die Mischung aus Western-Grenzlandbildern, Fantasy, alter Technologie und rätselbasierten Dungeons. Sie begann mit Wild Arms (1996, PS1), gefolgt von Wild Arms 2 (1999, PS1) und Wild Arms 3 (2002, PS2).
+
+Die Serie wurde mit Wild Arms Alter Code: F (2003, PS2), einem Remake des ersten Spiels, sowie Wild Arms 4 (2005, PS2) und Wild Arms 5 (2006, PS2) fortgesetzt. Wild Arms XF (2007, PSP) verlagerte die Serie in Richtung taktischer RPG-Kämpfe.</CustomColDescription>
+
+<CustomColDescription lang="ru">Wild Arms - это RPG-серия Media.Vision, изданная Sony Computer Entertainment, известная сочетанием образов вестерна, fantasy, древних технологий и подземелий с puzzle-элементами. Она началась с Wild Arms (1996, PS1), за которой последовали Wild Arms 2 (1999, PS1) и Wild Arms 3 (2002, PS2).
+
+Серия продолжилась Wild Arms Alter Code: F (2003, PS2), ремейком первой игры, затем Wild Arms 4 (2005, PS2) и Wild Arms 5 (2006, PS2). Wild Arms XF (2007, PSP) сместила серию в сторону тактических RPG-сражений.</CustomColDescription>
+
+<CustomColDescription lang="pl">Wild Arms to seria RPG od Media.Vision, wydawana przez Sony Computer Entertainment, znana z łączenia obrazów westernowego pogranicza z fantasy, dawną technologią i dungeonami opartymi na zagadkach. Rozpoczęła się od Wild Arms (1996, PS1), po którym ukazały się Wild Arms 2 (1999, PS1) i Wild Arms 3 (2002, PS2).
+
+Seria była kontynuowana przez Wild Arms Alter Code: F (2003, PS2), remake pierwszej gry, a następnie Wild Arms 4 (2005, PS2) i Wild Arms 5 (2006, PS2). Wild Arms XF (2007, PSP) przesunęło serię w stronę taktycznych walk RPG.</CustomColDescription>
+
+<CustomColDescription lang="ja">Wild Armsは、Media.Visionが開発しSony Computer Entertainmentが発売したRPGシリーズで、西部劇的な辺境イメージ、fantasy、古代技術、puzzle-based dungeonsを組み合わせていることで知られる。Wild Arms (1996, PS1)から始まり、Wild Arms 2 (1999, PS1)、Wild Arms 3 (2002, PS2)へ続いた。
+
+シリーズは初代のリメイクであるWild Arms Alter Code: F (2003, PS2)、Wild Arms 4 (2005, PS2)、Wild Arms 5 (2006, PS2)へ続いた。Wild Arms XF (2007, PSP)では、戦闘がtactical RPG寄りに変化した。</CustomColDescription>
+
+</variables>
+</theme>

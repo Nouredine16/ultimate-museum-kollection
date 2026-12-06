@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>A directory that allows you to install Windows games; simply place the executables (.exe, .iso, .msi) in the folder, then refresh the game list to install the games.
+
+Once done, the game will be located in the Windows directory</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Un dossier qui permet d’installer des jeux Windows ; il suffit de placer les exécutables (.exe, .iso, .msi) dans le dossier, puis d’actualiser la liste des jeux pour installer les jeux.
+
+Une fois terminé, le jeu sera situé dans le répertoire Windows</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Un directorio que permite instalar juegos de Windows; simplemente coloca los ejecutables (.exe, .iso, .msi) en la carpeta y luego actualiza la lista de juegos para instalarlos.
+
+Una vez hecho, el juego se ubicará en el directorio de Windows</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Ein Verzeichnis, mit dem Sie Windows-Spiele installieren können; legen Sie einfach die ausführbaren Dateien (.exe, .iso, .msi) in den Ordner und aktualisieren Sie anschließend die Spieleliste, um die Spiele zu installieren.
+
+Nach Abschluss befindet sich das Spiel im Windows-Verzeichnis</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Una directory che consente di installare giochi Windows; basta inserire gli eseguibili (.exe, .iso, .msi) nella cartella e aggiornare l’elenco dei giochi per installarli.
+
+Una volta completato, il gioco si troverà nella directory Windows</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Um diretório que permite instalar jogos do Windows; basta colocar os executáveis (.exe, .iso, .msi) na pasta e atualizar a lista de jogos para instalá-los.
+
+Após a conclusão, o jogo estará localizado no diretório Windows</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Каталог, позволяющий устанавливать игры Windows; просто поместите исполняемые файлы (.exe, .iso, .msi) в папку, затем обновите список игр, чтобы установить их.
+
+После завершения игра будет находиться в каталоге Windows</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Katalog umożliwiający instalację gier Windows; wystarczy umieścić pliki wykonywalne (.exe, .iso, .msi) w folderze, a następnie odświeżyć listę gier, aby je zainstalować.
+
+Po zakończeniu gra będzie znajdować się w katalogu Windows</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">Een map waarmee je Windows-games kunt installeren; plaats eenvoudig de uitvoerbare bestanden (.exe, .iso, .msi) in de map en vernieuw vervolgens de gamelijst om de games te installeren.
+
+Na voltooiing bevindt de game zich in de Windows-map</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Windowsゲームをインストールできるディレクトリです。実行ファイル（.exe、.iso、.msi）をフォルダに配置し、ゲームリストを更新することでインストールできます。
+
+完了すると、ゲームはWindowsディレクトリ内に配置されます</SystemDescription>
+
+</variables>
+</theme>

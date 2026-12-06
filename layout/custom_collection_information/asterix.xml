@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Astérix</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Asterix is a series of video games based on the comic franchise created by René Goscinny and Albert Uderzo, released across numerous platforms since the 1980s.
+
+The series includes titles such as Asterix (1983), Asterix &amp; Obelix (1995), Asterix: Mega Madness (2001), and Asterix &amp; Obelix XXL (2003), spanning systems like Amstrad CPC, Mega Drive, PlayStation, and modern consoles. The games feature a variety of genres including platformers, action-adventure, and party games, centered around the adventures of Asterix and Obelix.</CustomColDescription>
+
+<CustomColDescription lang="pl">Asterix to seria gier wideo oparta na komiksach stworzonych przez René Goscinny’ego i Alberta Uderzo, wydawana na wielu platformach od lat 80.
+
+Seria obejmuje tytuły takie jak Asterix (1983), Asterix &amp; Obelix (1995), Asterix: Mega Madness (2001) oraz Asterix &amp; Obelix XXL (2003), dostępne na platformach takich jak Amstrad CPC, Mega Drive, PlayStation i nowoczesne konsole. Gry reprezentują różne gatunki, w tym platformówki, gry akcji i party games, skupiając się na przygodach Asteriksa i Obeliksa.</CustomColDescription>
+
+<CustomColDescription lang="ru">Asterix — это серия видеоигр, основанная на комиксах, созданных Рене Госинни и Альбером Удерзо, выпускаемая на различных платформах с 1980-х годов.
+
+В серию входят такие игры, как Asterix (1983), Asterix &amp; Obelix (1995), Asterix: Mega Madness (2001) и Asterix &amp; Obelix XXL (2003), выходившие на платформах Amstrad CPC, Mega Drive, PlayStation и современных консолях. Игры охватывают разные жанры, включая платформеры, экшен и party-игры, и рассказывают о приключениях Астерикса и Обеликса.</CustomColDescription>
+
+<CustomColDescription lang="es">Asterix es una serie de videojuegos basada en los cómics creados por René Goscinny y Albert Uderzo, publicada en numerosas plataformas desde los años 80.
+
+La serie incluye títulos como Asterix (1983), Asterix &amp; Obelix (1995), Asterix: Mega Madness (2001) y Asterix &amp; Obelix XXL (2003), disponibles en sistemas como Amstrad CPC, Mega Drive, PlayStation y consolas modernas. Los juegos abarcan diversos géneros como plataformas, acción-aventura y party games, centrados en las aventuras de Asterix y Obelix.</CustomColDescription>
+
+<CustomColDescription lang="de">Asterix ist eine Videospielreihe, die auf den Comics von René Goscinny und Albert Uderzo basiert und seit den 1980er Jahren auf zahlreichen Plattformen erschienen ist.
+
+Zur Serie gehören Titel wie Asterix (1983), Asterix &amp; Obelix (1995), Asterix: Mega Madness (2001) und Asterix &amp; Obelix XXL (2003), die auf Systemen wie Amstrad CPC, Mega Drive, PlayStation und modernen Konsolen veröffentlicht wurden. Die Spiele decken verschiedene Genres ab, darunter Plattformspiele, Action-Adventure und Partyspiele.</CustomColDescription>
+
+<CustomColDescription lang="fr">Astérix est une série de jeux vidéo basée sur la bande dessinée créée par René Goscinny et Albert Uderzo, publiée sur de nombreuses plateformes depuis les années 1980.
+
+La série comprend des titres comme Astérix (1983), Astérix &amp; Obélix (1995), Astérix: Mega Madness (2001) et Astérix &amp; Obélix XXL (2003), sortis sur des systèmes comme l’Amstrad CPC, la Mega Drive, la PlayStation et des consoles modernes. Les jeux couvrent plusieurs genres, dont les jeux de plateforme, d’action-aventure et les party games, autour des aventures d’Astérix et Obélix.</CustomColDescription>
+
+<CustomColDescription lang="it">Asterix è una serie di videogiochi basata sul fumetto creato da René Goscinny e Albert Uderzo, pubblicata su numerose piattaforme dagli anni '80.
+
+La serie include titoli come Asterix (1983), Asterix &amp; Obelix (1995), Asterix: Mega Madness (2001) e Asterix &amp; Obelix XXL (2003), usciti su sistemi come Amstrad CPC, Mega Drive, PlayStation e console moderne. I giochi coprono vari generi tra cui platform, azione-avventura e party game.</CustomColDescription>
+
+<CustomColDescription lang="pt">Asterix é uma série de videojogos baseada na banda desenhada criada por René Goscinny e Albert Uderzo, lançada em várias plataformas desde os anos 80.
+
+A série inclui títulos como Asterix (1983), Asterix &amp; Obelix (1995), Asterix: Mega Madness (2001) e Asterix &amp; Obelix XXL (2003), disponíveis em sistemas como Amstrad CPC, Mega Drive, PlayStation e consolas modernas. Os jogos abrangem vários géneros, incluindo plataformas, ação-aventura e party games.</CustomColDescription>
+
+<CustomColDescription lang="nl">Asterix is een reeks videogames gebaseerd op de stripreeks van René Goscinny en Albert Uderzo, uitgebracht op diverse platforms sinds de jaren 80.
+
+De serie omvat titels zoals Asterix (1983), Asterix &amp; Obelix (1995), Asterix: Mega Madness (2001) en Asterix &amp; Obelix XXL (2003), verschenen op systemen zoals Amstrad CPC, Mega Drive, PlayStation en moderne consoles. De spellen beslaan verschillende genres, waaronder platformgames, actie-avonturen en partygames.</CustomColDescription>
+
+<CustomColDescription lang="ja">アステリックスは、ルネ・ゴシニとアルベール・ユデルゾによる漫画を原作としたゲームシリーズで、1980年代からさまざまなプラットフォームで展開されています。
+
+代表作にはAsterix（1983年）、Asterix &amp; Obelix（1995年）、Asterix: Mega Madness（2001年）、Asterix &amp; Obelix XXL（2003年）などがあり、Amstrad CPC、Mega Drive、PlayStation、現代のゲーム機などで発売されています。ジャンルはプラットフォーム、アクションアドベンチャー、パーティゲームなど多岐にわたります。</CustomColDescription>
+
+</variables>
+</theme>

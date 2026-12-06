@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Konamic</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Konamic is a small Konami sports line on Famicom Disk System, centered on Konamic Ice Hockey (1988) and Konamic Tennis (1988). Rather than a long-running series, it reflects a short-lived naming label used by Konami for Japanese console sports games, with fast arcade-style play and a clear focus on accessible two-player competition.</CustomColDescription>
+
+<CustomColDescription lang="fr">Konamic est une petite gamme sportive de Konami sur Famicom Disk System, centrée sur Konamic Ice Hockey (1988) et Konamic Tennis (1988). Plus qu’une longue série, elle correspond à un label de courte durée utilisé par Konami pour des jeux de sport japonais sur console, avec un rythme arcade rapide et un accent clair sur une compétition à deux joueurs accessible.</CustomColDescription>
+
+<CustomColDescription lang="es">Konamic es una pequeña línea deportiva de Konami en Famicom Disk System, centrada en Konamic Ice Hockey (1988) y Konamic Tennis (1988). Más que una serie de larga duración, representa una etiqueta de corta vida usada por Konami para juegos deportivos japoneses de consola, con un ritmo arcade rápido y un claro enfoque en una competición accesible para dos jugadores.</CustomColDescription>
+
+<CustomColDescription lang="it">Konamic è una piccola linea sportiva di Konami su Famicom Disk System, incentrata su Konamic Ice Hockey (1988) e Konamic Tennis (1988). Più che una serie di lunga durata, riflette un’etichetta di breve vita usata da Konami per giochi sportivi giapponesi su console, con un ritmo arcade veloce e una chiara attenzione alla competizione accessibile per due giocatori.</CustomColDescription>
+
+<CustomColDescription lang="pt">Konamic é uma pequena linha esportiva da Konami no Famicom Disk System, centrada em Konamic Ice Hockey (1988) e Konamic Tennis (1988). Mais do que uma série de longa duração, ela reflete um rótulo de curta vida usado pela Konami para jogos esportivos japoneses de console, com ritmo arcade rápido e um foco claro em competição acessível para dois jogadores.</CustomColDescription>
+
+<CustomColDescription lang="de">Konamic ist eine kleine Sportspiel-Reihe von Konami für das Famicom Disk System, die sich um Konamic Ice Hockey (1988) und Konamic Tennis (1988) dreht. Statt einer langlebigen Serie handelt es sich eher um ein kurzlebiges Label, das Konami für japanische Konsolen-Sportspiele nutzte, mit schnellem Arcade-Spielgefühl und einem klaren Fokus auf zugänglichen Wettkampf für zwei Spieler.</CustomColDescription>
+
+<CustomColDescription lang="ru">Konamic - это небольшая спортивная линейка Konami для Famicom Disk System, построенная вокруг Konamic Ice Hockey (1988) и Konamic Tennis (1988). Это не длинная серия, а скорее кратковременный ярлык, который Konami использовала для японских консольных спортивных игр, с быстрым аркадным темпом и явным акцентом на доступное соревнование для двух игроков.</CustomColDescription>
+
+<CustomColDescription lang="pl">Konamic to niewielka sportowa linia Konami na Famicom Disk System, skupiona wokół Konamic Ice Hockey (1988) i Konamic Tennis (1988). Bardziej niż długą serię stanowi krótkotrwałą etykietę używaną przez Konami dla japońskich konsolowych gier sportowych, z szybkim arcade’owym tempem i wyraźnym naciskiem na przystępną rywalizację dla dwóch graczy.</CustomColDescription>
+
+<CustomColDescription lang="ja">Konamic は、Famicom Disk System の Konamic Ice Hockey (1988) と Konamic Tennis (1988) を中心とした、Konami の小規模なスポーツラインです。長く続いたシリーズというより、日本の家庭用スポーツゲームに対して Konami が短期間使っていた名称ラベルに近く、テンポの速いアーケード風の内容と、遊びやすい 2 人対戦をはっきり重視しているのが特徴です。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sorcer Striker / Mahou Daisakusen</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Raizing</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Sorcer Striker is Raizing’s fantasy vertical shooter line, known in Japan as Mahou Daisakusen. It began with Sorcer Striker / Mahou Daisakusen (1993, arcade), then was ported to X68000 and FM Towns while introducing the studio’s medieval-fantasy shooting style.
+
+The series continued with Kingdom Grandprix (1994, arcade; 1996, Saturn) and Dimahoo / Great Mahou Daisakusen (2000, arcade on CPS-2), moving from straightforward vertical shooting toward a mix of racing elements, scoring depth and denser bullet patterns. More than a single one-game title, Sorcer Striker is best seen as the opening chapter of Raizing’s Mahou Daisakusen trilogy.</CustomColDescription>
+
+<CustomColDescription lang="fr">Sorcer Striker est la lignée de shoot ’em up verticaux fantasy de Raizing, connue au Japon sous le nom de Mahou Daisakusen. Elle a commencé avec Sorcer Striker / Mahou Daisakusen (1993, arcade), puis a été portée sur X68000 et FM Towns, tout en posant le style de tir médiéval-fantasy du studio.
+
+La série s’est poursuivie avec Kingdom Grandprix (1994, arcade ; 1996, Saturn) et Dimahoo / Great Mahou Daisakusen (2000, arcade sur CPS-2), en faisant évoluer la formule du tir vertical classique vers un mélange d’éléments de course, de scoring plus poussé et de patterns plus denses. Plus qu’un simple titre isolé, Sorcer Striker constitue le premier chapitre de la trilogie Mahou Daisakusen de Raizing.</CustomColDescription>
+
+<CustomColDescription lang="es">Sorcer Striker es la línea de shooters verticales de fantasía de Raizing, conocida en Japón como Mahou Daisakusen. Comenzó con Sorcer Striker / Mahou Daisakusen (1993, arcade), y luego fue adaptado a X68000 y FM Towns mientras establecía el estilo de disparos medieval-fantástico del estudio.
+
+La serie continuó con Kingdom Grandprix (1994, arcade; 1996, Saturn) y Dimahoo / Great Mahou Daisakusen (2000, arcade en CPS-2), pasando del shooter vertical directo a una mezcla de elementos de carreras, mayor profundidad de puntuación y patrones de disparo más densos. Más que un único juego aislado, Sorcer Striker se entiende mejor como el capítulo inicial de la trilogía Mahou Daisakusen de Raizing.</CustomColDescription>
+
+<CustomColDescription lang="it">Sorcer Striker è la linea di sparatutto verticali fantasy di Raizing, conosciuta in Giappone come Mahou Daisakusen. Iniziň con Sorcer Striker / Mahou Daisakusen (1993, arcade), poi fu convertito per X68000 e FM Towns, introducendo allo stesso tempo lo stile di shooting fantasy-medievale dello studio.
+
+La serie proseguì con Kingdom Grandprix (1994, arcade; 1996, Saturn) e Dimahoo / Great Mahou Daisakusen (2000, arcade su CPS-2), passando da uno shooting verticale diretto a una miscela di elementi racing, maggiore profondità di punteggio e pattern di proiettili più densi. Più che un titolo unico isolato, Sorcer Striker è soprattutto il capitolo iniziale della trilogia Mahou Daisakusen di Raizing.</CustomColDescription>
+
+<CustomColDescription lang="pt">Sorcer Striker é a linha de shoot ’em up vertical fantasy da Raizing, conhecida no Japão como Mahou Daisakusen. Começou com Sorcer Striker / Mahou Daisakusen (1993, arcade), e depois recebeu versões para X68000 e FM Towns, ao mesmo tempo que estabelecia o estilo de tiro medieval-fantasy do estúdio.
+
+A série continuou com Kingdom Grandprix (1994, arcade; 1996, Saturn) e Dimahoo / Great Mahou Daisakusen (2000, arcade em CPS-2), passando do tiro vertical direto para uma mistura de elementos de corrida, maior profundidade de pontuação e padrões de projéteis mais densos. Mais do que um único jogo isolado, Sorcer Striker é melhor visto como o capítulo inicial da trilogia Mahou Daisakusen da Raizing.</CustomColDescription>
+
+<CustomColDescription lang="de">Sorcer Striker ist Raizings Fantasy-Vertikal-Shooter-Reihe, die in Japan als Mahou Daisakusen bekannt ist. Sie begann mit Sorcer Striker / Mahou Daisakusen (1993, Arcade) und wurde später für X68000 und FM Towns portiert, wobei sie zugleich den mittelalterlich-fantastischen Shooter-Stil des Studios einführte.
+
+Die Reihe wurde mit Kingdom Grandprix (1994, Arcade; 1996, Saturn) und Dimahoo / Great Mahou Daisakusen (2000, Arcade auf CPS-2) fortgesetzt und entwickelte sich von geradlinigem Vertikal-Shooting hin zu einer Mischung aus Renn-Elementen, mehr Scoring-Tiefe und dichteren Bullet-Patterns. Mehr als ein einzelner Titel ist Sorcer Striker am besten als Auftakt von Raizings Mahou-Daisakusen-Trilogie zu sehen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Sorcer Striker - это fantasy-линия вертикальных shoot ’em up от Raizing, известная в Японии как Mahou Daisakusen. Она началась с Sorcer Striker / Mahou Daisakusen (1993, arcade), а затем была портирована на X68000 и FM Towns, одновременно задав средневеково-фэнтезийный стиль стрельбы студии.
+
+Серия продолжилась в Kingdom Grandprix (1994, arcade; 1996, Saturn) и Dimahoo / Great Mahou Daisakusen (2000, arcade на CPS-2), двигаясь от прямолинейного вертикального шутера к смеси гоночных элементов, более глубокой системы набора очков и более плотных bullet patterns. Больше чем отдельная одиночная игра, Sorcer Striker лучше всего воспринимается как вступительная глава трилогии Mahou Daisakusen от Raizing.</CustomColDescription>
+
+<CustomColDescription lang="pl">Sorcer Striker to fantasyczna seria pionowych shoot ’em upów od Raizing, znana w Japonii jako Mahou Daisakusen. Zaczęła się od Sorcer Striker / Mahou Daisakusen (1993, arcade), a później została przeniesiona na X68000 i FM Towns, jednocześnie ustanawiając średniowieczno-fantastyczny styl strzelania studia.
+
+Seria była kontynuowana przez Kingdom Grandprix (1994, arcade; 1996, Saturn) i Dimahoo / Great Mahou Daisakusen (2000, arcade na CPS-2), przechodząc od prostego pionowego strzelania do mieszanki elementów wyścigowych, głębszego systemu punktacji i gęstszych wzorów pocisków. Bardziej niż pojedynczy odosobniony tytuł, Sorcer Striker najlepiej postrzegać jako otwierający rozdział trylogii Mahou Daisakusen studia Raizing.</CustomColDescription>
+
+<CustomColDescription lang="ja">Sorcer Strikerは、日本ではMahou Daisakusenとして知られるRaizingのファンタジー系縦スクロールシューティングシリーズです。Sorcer Striker / Mahou Daisakusen (1993, arcade) から始まり、その後にX68000やFM Townsへ移植され、同時にスタジオの中世ファンタジー色の強いシューティングスタイルを形作りました。
+
+シリーズはKingdom Grandprix (1994, arcade; 1996, Saturn) とDimahoo / Great Mahou Daisakusen (2000, arcade on CPS-2) へ続き、単純な縦スクロールシューティングから、レース要素、より深いスコアリング、さらに密度の高い弾幕を組み合わせた方向へ発展しました。単独の1作タイトルというより、Sorcer StrikerはRaizingのMahou Daisakusen三部作の始まりとして見るのが最も適切です。</CustomColDescription>
+
+</variables>
+</theme>

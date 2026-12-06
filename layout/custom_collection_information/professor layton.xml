@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Professor Layton</CustomColName>
+
+<CustomColReleaseDate>2007</CustomColReleaseDate>
+
+<CustomColManufacturer>Level-5</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Professor Layton is Level-5’s puzzle-adventure series, built around Professor Hershel Layton, Luke Triton and mysteries solved through riddles, logic puzzles and story-driven exploration. Launched in 2007 on Nintendo DS, it became one of Level-5’s signature series thanks to its elegant presentation and distinctive atmosphere.
+
+Its main entries are Professor Layton and the Curious Village (2007, DS), Pandora’s Box / The Diabolical Box (2007, DS), The Lost Future / The Unwound Future (2008, DS), The Spectre’s Call / The Last Specter (2009, DS), Miracle Mask (2011, 3DS) and Azran Legacy (2013, 3DS). The original trilogy remains the most iconic part of the collection, with Lost Future / Unwound Future often seen as its high point.</CustomColDescription>
+
+<CustomColDescription lang="fr">Professor Layton est la série de puzzle-aventure de Level-5, construite autour du professeur Hershel Layton, de Luke Triton et d’enquêtes résolues à travers des énigmes, des casse-têtes logiques et une exploration guidée par le récit. Lancée en 2007 sur Nintendo DS, elle est devenue l’une des séries emblématiques de Level-5 grâce à sa présentation élégante et à son atmosphère distinctive.
+
+Ses principaux épisodes sont Professor Layton and the Curious Village (2007, DS), Pandora’s Box / The Diabolical Box (2007, DS), The Lost Future / The Unwound Future (2008, DS), The Spectre’s Call / The Last Specter (2009, DS), Miracle Mask (2011, 3DS) et Azran Legacy (2013, 3DS). La trilogie originale reste la partie la plus emblématique de la collection, Lost Future / Unwound Future étant souvent considéré comme son sommet.</CustomColDescription>
+
+<CustomColDescription lang="es">Professor Layton es la serie de puzle-aventura de Level-5, construida en torno al profesor Hershel Layton, Luke Triton y misterios resueltos mediante acertijos, puzles lógicos y una exploración guiada por la historia. Lanzada en 2007 para Nintendo DS, se convirtió en una de las series emblemáticas de Level-5 gracias a su presentación elegante y su atmósfera distintiva.
+
+Sus principales entregas son Professor Layton and the Curious Village (2007, DS), Pandora’s Box / The Diabolical Box (2007, DS), The Lost Future / The Unwound Future (2008, DS), The Spectre’s Call / The Last Specter (2009, DS), Miracle Mask (2011, 3DS) y Azran Legacy (2013, 3DS). La trilogía original sigue siendo la parte más icónica de la colección, y Lost Future / Unwound Future suele considerarse su punto más alto.</CustomColDescription>
+
+<CustomColDescription lang="it">Professor Layton è la serie puzzle-adventure di Level-5, costruita attorno al professor Hershel Layton, a Luke Triton e a misteri risolti attraverso enigmi, rompicapi logici ed esplorazione guidata dalla narrazione. Lanciata nel 2007 su Nintendo DS, è diventata una delle serie simbolo di Level-5 grazie alla sua presentazione elegante e alla sua atmosfera distintiva.
+
+Le sue uscite principali sono Professor Layton and the Curious Village (2007, DS), Pandora’s Box / The Diabolical Box (2007, DS), The Lost Future / The Unwound Future (2008, DS), The Spectre’s Call / The Last Specter (2009, DS), Miracle Mask (2011, 3DS) e Azran Legacy (2013, 3DS). La trilogia originale resta la parte più iconica della collection, con Lost Future / Unwound Future spesso visto come il suo punto più alto.</CustomColDescription>
+
+<CustomColDescription lang="pt">Professor Layton é a série de puzzle-adventure da Level-5, construída em torno do Professor Hershel Layton, de Luke Triton e de mistérios resolvidos através de enigmas, puzzles lógicos e exploração guiada pela narrativa. Lançada em 2007 na Nintendo DS, tornou-se uma das séries de assinatura da Level-5 graças à sua apresentação elegante e à sua atmosfera distinta.
+
+As suas principais entradas são Professor Layton and the Curious Village (2007, DS), Pandora’s Box / The Diabolical Box (2007, DS), The Lost Future / The Unwound Future (2008, DS), The Spectre’s Call / The Last Specter (2009, DS), Miracle Mask (2011, 3DS) e Azran Legacy (2013, 3DS). A trilogia original continua a ser a parte mais icónica da coleção, com Lost Future / Unwound Future frequentemente visto como o seu ponto mais alto.</CustomColDescription>
+
+<CustomColDescription lang="de">Professor Layton ist Level-5s Puzzle-Adventure-Reihe, die um Professor Hershel Layton, Luke Triton und Geheimnisse aufgebaut ist, die durch Rätsel, Logikpuzzles und storygetriebene Erkundung gelöst werden. Die 2007 für Nintendo DS gestartete Reihe wurde dank ihrer eleganten Präsentation und ihrer markanten Atmosphäre zu einer der prägenden Serien von Level-5.
+
+Zu ihren wichtigsten Teilen gehören Professor Layton and the Curious Village (2007, DS), Pandora’s Box / The Diabolical Box (2007, DS), The Lost Future / The Unwound Future (2008, DS), The Spectre’s Call / The Last Specter (2009, DS), Miracle Mask (2011, 3DS) und Azran Legacy (2013, 3DS). Die ursprüngliche Trilogie bleibt der ikonischste Teil der Sammlung, wobei Lost Future / Unwound Future oft als ihr Höhepunkt gilt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Professor Layton - это серия puzzle-adventure от Level-5, построенная вокруг профессора Хершела Лейтона, Люка Тритона и загадок, которые решаются через головоломки, логические задачи и сюжетно ориентированное исследование. Запущенная в 2007 году на Nintendo DS, она стала одной из фирменных серий Level-5 благодаря своей элегантной подаче и узнаваемой атмосфере.
+
+К основным частям относятся Professor Layton and the Curious Village (2007, DS), Pandora’s Box / The Diabolical Box (2007, DS), The Lost Future / The Unwound Future (2008, DS), The Spectre’s Call / The Last Specter (2009, DS), Miracle Mask (2011, 3DS) и Azran Legacy (2013, 3DS). Оригинальная трилогия остаётся самой знаковой частью коллекции, а Lost Future / Unwound Future часто считается её вершиной.</CustomColDescription>
+
+<CustomColDescription lang="pl">Professor Layton to seria puzzle-adventure od Level-5, zbudowana wokół profesora Hershela Laytona, Luke’a Tritona oraz zagadek rozwiązywanych poprzez łamigłówki, logiczne puzzle i eksplorację prowadzoną przez fabułę. Uruchomiona w 2007 roku na Nintendo DS, stała się jedną z charakterystycznych serii Level-5 dzięki eleganckiej prezentacji i wyrazistej atmosferze.
+
+Jej główne odsłony to Professor Layton and the Curious Village (2007, DS), Pandora’s Box / The Diabolical Box (2007, DS), The Lost Future / The Unwound Future (2008, DS), The Spectre’s Call / The Last Specter (2009, DS), Miracle Mask (2011, 3DS) oraz Azran Legacy (2013, 3DS). Oryginalna trylogia pozostaje najbardziej ikoniczną częścią kolekcji, a Lost Future / Unwound Future często uchodzi za jej najwybitniejszy punkt.</CustomColDescription>
+
+<CustomColDescription lang="ja">Professor Laytonは、Professor Hershel Layton、Luke Triton、そしてなぞなぞや論理パズル、物語主導の探索によって解かれる謎を中心にしたLevel-5のpuzzle-adventureシリーズです。2007年にNintendo DSで始まり、その洗練された演出と独特の雰囲気によって、Level-5を代表するシリーズのひとつになりました。
+
+主な作品は、Professor Layton and the Curious Village (2007, DS)、Pandora’s Box / The Diabolical Box (2007, DS)、The Lost Future / The Unwound Future (2008, DS)、The Spectre’s Call / The Last Specter (2009, DS)、Miracle Mask (2011, 3DS)、Azran Legacy (2013, 3DS) です。オリジナル三部作がこのコレクションでもっとも象徴的な部分であり、Lost Future / Unwound Futureはその頂点として語られることが多いです。</CustomColDescription>
+
+</variables>
+</theme>

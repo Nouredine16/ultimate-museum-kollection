@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>gb</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Amstrad PCW, Personal Computer Word Processor, is a series of personal computers launched in September 1985 by Amstrad, the UK electronics company founded by Alan Sugar. It was designed as a dedicated, affordable word processing solution, a complete system with monitor, computer, printer, and software all in one box.
+
+The PCW features a Z80A CPU at 4 MHz, 256-512 KB RAM, a built-in monochrome CRT monitor with 720×256 pixels and 90×32 text, and a bundled printer. It runs CP/M Plus, CP/M 3.1, loaded from floppy disk, and comes with LocoScript, the bundled word processor that was the system's killer app. For many users, LocoScript was the entire reason to own a PCW. The system has no dedicated sound chip, only an internal beeper.
+
+Alan Sugar identified a massive untapped market: millions of people who needed word processing but found existing PCs too expensive and complicated. The original PCW8256 launched at GBP 399 including printer, undercutting both dedicated word processors and IBM PC clones.
+
+Models include the PCW8256, released in 1985 with 256 KB RAM, a single 3-inch CF2 floppy drive, dot-matrix printer and green-screen monitor; the PCW8512, released in 1986 with 512 KB RAM and dual 3-inch CF2 floppy drives; and the PCW9512, released in 1987 with 512 KB RAM, a 3.5-inch 720 KB floppy drive and a daisywheel printer for letter-quality output.
+
+Amstrad sold over 8 million PCW units, making it one of the best-selling computer lines in European history. It was particularly popular with writers, journalists, small businesses, and students. Despite being a word processor, a small games scene existed, with developers finding creative ways to work within the monochrome, beeper-only constraints.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Amstrad PCW, Personal Computer Word Processor, to seria komputerów osobistych wprowadzona we wrześniu 1985 roku przez Amstrad, brytyjską firmę elektroniczną założoną przez Alana Sugara. Została zaprojektowana jako dedykowane, niedrogie rozwiązanie do edycji tekstu, kompletny system z monitorem, komputerem, drukarką i oprogramowaniem w jednym zestawie.
+
+PCW ma procesor Z80A taktowany zegarem 4 MHz, 256-512 KB RAM, wbudowany monochromatyczny monitor CRT o rozdzielczości 720×256 pikseli i trybie tekstowym 90×32 oraz dołączoną drukarkę. Uruchamia CP/M Plus, CP/M 3.1, ładowany z dyskietki, i zawiera LocoScript, dołączony edytor tekstu, który był killer app systemu. Dla wielu użytkowników LocoScript był głównym powodem posiadania PCW. System nie ma dedykowanego układu dźwiękowego, tylko wewnętrzny beeper.
+
+Alan Sugar dostrzegł ogromny, niewykorzystany rynek: miliony ludzi potrzebujących edycji tekstu, dla których istniejące komputery PC były zbyt drogie i skomplikowane. Oryginalny PCW8256 kosztował GBP 399 z drukarką w zestawie, podcinając ceny zarówno dedykowanych edytorów tekstu, jak i klonów IBM PC.
+
+Modele obejmują PCW8256, wydany w 1985 roku z 256 KB RAM, pojedynczym 3-calowym napędem dyskietek CF2, drukarką igłową i zielonym monitorem; PCW8512, wydany w 1986 roku z 512 KB RAM i dwoma 3-calowymi napędami CF2; oraz PCW9512, wydany w 1987 roku z 512 KB RAM, 3,5-calowym napędem dyskietek 720 KB i drukarką rozetkową do wydruku jakości listowej.
+
+Amstrad sprzedał ponad 8 milionów egzemplarzy PCW, czyniąc z niego jedną z najlepiej sprzedających się linii komputerów w historii Europy. Był szczególnie popularny wśród pisarzy, dziennikarzy, małych firm i studentów. Mimo że był edytorem tekstu, istniała mała scena gier, a twórcy znajdowali kreatywne sposoby pracy w ograniczeniach monochromatycznego obrazu i samego beepera.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Amstrad PCW, Personal Computer Word Processor, - серия персональных компьютеров, выпущенная в сентябре 1985 года компанией Amstrad, британской фирмой электроники, основанной Аланом Шугаром. Она была задумана как специализированное и доступное решение для обработки текста, полный комплект с монитором, компьютером, принтером и программным обеспечением в одной коробке.
+
+PCW оснащен процессором Z80A с частотой 4 МГц, 256-512 КБ RAM, встроенным монохромным CRT-монитором с разрешением 720×256 пикселей и текстовым режимом 90×32, а также принтером в комплекте. Он запускает CP/M Plus, CP/M 3.1, загружаемый с дискеты, и поставляется с LocoScript, встроенным текстовым процессором, который стал killer app системы. Для многих пользователей LocoScript был главной причиной владеть PCW. У системы нет выделенного звукового чипа, только внутренний beeper.
+
+Алан Шугар увидел огромный неосвоенный рынок: миллионы людей нуждались в обработке текста, но существующие ПК казались им слишком дорогими и сложными. Оригинальный PCW8256 вышел по цене GBP 399 с принтером в комплекте, обходя по цене как специализированные текстовые процессоры, так и клоны IBM PC.
+
+Модели включают PCW8256, выпущенный в 1985 году с 256 КБ RAM, одним 3-дюймовым дисководом CF2, матричным принтером и зеленым монитором; PCW8512, выпущенный в 1986 году с 512 КБ RAM и двумя 3-дюймовыми дисководами CF2; и PCW9512, выпущенный в 1987 году с 512 КБ RAM, 3,5-дюймовым дисководом на 720 КБ и ромашковым принтером для печати качества машинописного письма.
+
+Amstrad продала более 8 миллионов компьютеров PCW, сделав эту линейку одной из самых продаваемых в истории европейских компьютеров. Она была особенно популярна среди писателей, журналистов, малого бизнеса и студентов. Несмотря на то что это был текстовый процессор, существовала небольшая игровая сцена, а разработчики находили творческие способы работать с ограничениями монохромного экрана и одного beeper.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El Amstrad PCW, Personal Computer Word Processor, es una serie de ordenadores personales lanzada en septiembre de 1985 por Amstrad, la empresa británica de electrónica fundada por Alan Sugar. Fue diseñado como una solución dedicada y asequible para procesamiento de textos, un sistema completo con monitor, ordenador, impresora y software en una sola caja.
+
+El PCW cuenta con una CPU Z80A a 4 MHz, 256-512 KB de RAM, un monitor CRT monocromo integrado de 720×256 píxeles y texto 90×32, y una impresora incluida. Ejecuta CP/M Plus, CP/M 3.1, cargado desde disquete, y viene con LocoScript, el procesador de textos incluido que fue la killer app del sistema. Para muchos usuarios, LocoScript era la razón principal para tener un PCW. El sistema no tiene chip de sonido dedicado, solo un beeper interno.
+
+Alan Sugar identificó un enorme mercado sin explotar: millones de personas que necesitaban procesamiento de textos pero encontraban los PC existentes demasiado caros y complicados. El PCW8256 original salió a GBP 399 con impresora incluida, por debajo tanto de los procesadores de texto dedicados como de los clones IBM PC.
+
+Los modelos incluyen el PCW8256, lanzado en 1985 con 256 KB de RAM, una sola unidad de disquete CF2 de 3 pulgadas, impresora matricial y monitor de pantalla verde; el PCW8512, lanzado en 1986 con 512 KB de RAM y dos unidades CF2 de 3 pulgadas; y el PCW9512, lanzado en 1987 con 512 KB de RAM, una unidad de disquete de 3,5 pulgadas y 720 KB, y una impresora de margarita para salida con calidad de carta.
+
+Amstrad vendió más de 8 millones de unidades PCW, convirtiéndola en una de las líneas de ordenadores más vendidas de la historia europea. Fue especialmente popular entre escritores, periodistas, pequeñas empresas y estudiantes. A pesar de ser un procesador de textos, existió una pequeña escena de juegos, con desarrolladores que encontraron formas creativas de trabajar dentro de las limitaciones monocromas y del beeper.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der Amstrad PCW, Personal Computer Word Processor, ist eine Serie von Personal Computern, die im September 1985 von Amstrad vorgestellt wurde, dem von Alan Sugar gegründeten britischen Elektronikunternehmen. Er wurde als dedizierte, erschwingliche Lösung für Textverarbeitung entwickelt, ein komplettes System mit Monitor, Computer, Drucker und Software in einer einzigen Box.
+
+Der PCW besitzt eine Z80A CPU mit 4 MHz, 256-512 KB RAM, einen eingebauten monochromen CRT-Monitor mit 720×256 Pixeln und 90×32 Textdarstellung sowie einen mitgelieferten Drucker. Er läuft mit CP/M Plus, CP/M 3.1, das von Diskette geladen wird, und wird mit LocoScript geliefert, der gebündelten Textverarbeitung, die zur killer app des Systems wurde. Für viele Nutzer war LocoScript der eigentliche Grund, einen PCW zu besitzen. Das System hat keinen dedizierten Soundchip, nur einen internen Beeper.
+
+Alan Sugar erkannte einen riesigen unerschlossenen Markt: Millionen von Menschen benötigten Textverarbeitung, fanden vorhandene PCs aber zu teuer und zu kompliziert. Der ursprüngliche PCW8256 erschien für GBP 399 inklusive Drucker und unterbot damit sowohl dedizierte Textverarbeitungssysteme als auch IBM PC Klone.
+
+Zu den Modellen gehören der PCW8256, erschienen 1985 mit 256 KB RAM, einem einzelnen 3-Zoll-CF2-Diskettenlaufwerk, Nadeldrucker und grünem Bildschirm; der PCW8512, erschienen 1986 mit 512 KB RAM und zwei 3-Zoll-CF2-Diskettenlaufwerken; sowie der PCW9512, erschienen 1987 mit 512 KB RAM, einem 3,5-Zoll-Diskettenlaufwerk mit 720 KB und einem Typenraddrucker für Ausdrucke in Briefqualität.
+
+Amstrad verkaufte über 8 Millionen PCW-Einheiten und machte die Reihe zu einer der meistverkauften Computerlinien der europäischen Geschichte. Besonders beliebt war sie bei Schriftstellern, Journalisten, kleinen Unternehmen und Studenten. Obwohl es sich um ein Textverarbeitungssystem handelte, entstand eine kleine Spieleszene, deren Entwickler kreative Wege fanden, innerhalb der monochromen Darstellung und der Beeper-Beschränkungen zu arbeiten.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">L’Amstrad PCW, Personal Computer Word Processor, est une série d’ordinateurs personnels lancée en septembre 1985 par Amstrad, la société britannique d’électronique fondée par Alan Sugar. Il a été conçu comme une solution dédiée et abordable de traitement de texte, un système complet avec moniteur, ordinateur, imprimante et logiciel dans une seule boîte.
+
+Le PCW dispose d’un processeur Z80A à 4 MHz, de 256-512 KB de RAM, d’un moniteur CRT monochrome intégré de 720×256 pixels avec affichage texte 90×32, et d’une imprimante fournie. Il exécute CP/M Plus, CP/M 3.1, chargé depuis disquette, et inclut LocoScript, le traitement de texte fourni qui fut la killer app du système. Pour beaucoup d’utilisateurs, LocoScript était la raison principale de posséder un PCW. Le système n’a pas de puce sonore dédiée, seulement un beeper interne.
+
+Alan Sugar identifie alors un énorme marché inexploité : des millions de personnes ayant besoin de traitement de texte, mais trouvant les PC existants trop chers et trop compliqués. Le PCW8256 original est lancé à GBP 399 avec imprimante incluse, moins cher que les traitements de texte dédiés et les clones IBM PC.
+
+Les modèles incluent le PCW8256, sorti en 1985 avec 256 KB de RAM, un seul lecteur de disquettes CF2 3 pouces, une imprimante matricielle et un moniteur vert ; le PCW8512, sorti en 1986 avec 512 KB de RAM et deux lecteurs de disquettes CF2 3 pouces ; et le PCW9512, sorti en 1987 avec 512 KB de RAM, un lecteur de disquettes 3,5 pouces de 720 KB et une imprimante à marguerite pour une sortie de qualité courrier.
+
+Amstrad a vendu plus de 8 millions d’unités PCW, en faisant l’une des gammes d’ordinateurs les plus vendues de l’histoire européenne. Il était particulièrement populaire auprès des écrivains, journalistes, petites entreprises et étudiants. Malgré sa nature de traitement de texte, une petite scène de jeux a existé, les développeurs trouvant des moyens créatifs de travailler avec les contraintes du monochrome et du simple beeper.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">L’Amstrad PCW, Personal Computer Word Processor, è una serie di personal computer lanciata nel settembre 1985 da Amstrad, l’azienda britannica di elettronica fondata da Alan Sugar. Fu progettata come soluzione dedicata ed economica per la videoscrittura, un sistema completo con monitor, computer, stampante e software in un’unica confezione.
+
+Il PCW è dotato di una CPU Z80A a 4 MHz, 256-512 KB di RAM, un monitor CRT monocromatico integrato da 720×256 pixel con testo 90×32 e una stampante inclusa. Esegue CP/M Plus, CP/M 3.1, caricato da floppy disk, e include LocoScript, il word processor in dotazione che fu la killer app del sistema. Per molti utenti, LocoScript era l’intero motivo per possedere un PCW. Il sistema non ha un chip audio dedicato, solo un beeper interno.
+
+Alan Sugar individuò un enorme mercato non sfruttato: milioni di persone avevano bisogno della videoscrittura, ma trovavano i PC esistenti troppo costosi e complicati. Il PCW8256 originale fu lanciato a GBP 399 con stampante inclusa, costando meno sia dei word processor dedicati sia dei cloni IBM PC.
+
+I modelli includono il PCW8256, uscito nel 1985 con 256 KB di RAM, un singolo floppy CF2 da 3 pollici, stampante ad aghi e monitor a schermo verde; il PCW8512, uscito nel 1986 con 512 KB di RAM e due floppy CF2 da 3 pollici; e il PCW9512, uscito nel 1987 con 512 KB di RAM, un floppy da 3,5 pollici da 720 KB e una stampante a margherita per output di qualità lettera.
+
+Amstrad vendette oltre 8 milioni di unità PCW, rendendola una delle linee di computer più vendute nella storia europea. Fu particolarmente popolare tra scrittori, giornalisti, piccole imprese e studenti. Pur essendo un sistema di videoscrittura, esistette una piccola scena di giochi, con sviluppatori che trovarono modi creativi per lavorare entro i limiti del monocromatico e del solo beeper.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O Amstrad PCW, Personal Computer Word Processor, é uma série de computadores pessoais lançada em setembro de 1985 pela Amstrad, a empresa britânica de eletrônicos fundada por Alan Sugar. Foi projetado como uma solução dedicada e acessível para processamento de texto, um sistema completo com monitor, computador, impressora e software em uma única caixa.
+
+O PCW possui uma CPU Z80A a 4 MHz, 256-512 KB de RAM, um monitor CRT monocromático integrado com 720×256 pixels e texto 90×32, além de uma impressora incluída. Ele executa CP/M Plus, CP/M 3.1, carregado a partir de disquete, e vem com LocoScript, o processador de texto incluído que foi a killer app do sistema. Para muitos usuários, LocoScript era todo o motivo para possuir um PCW. O sistema não tem chip de som dedicado, apenas um beeper interno.
+
+Alan Sugar identificou um enorme mercado inexplorado: milhões de pessoas precisavam de processamento de texto, mas consideravam os PCs existentes caros e complicados demais. O PCW8256 original foi lançado por GBP 399 incluindo impressora, ficando abaixo tanto dos processadores de texto dedicados quanto dos clones IBM PC.
+
+Os modelos incluem o PCW8256, lançado em 1985 com 256 KB de RAM, uma única unidade de disquete CF2 de 3 polegadas, impressora matricial e monitor de tela verde; o PCW8512, lançado em 1986 com 512 KB de RAM e duas unidades CF2 de 3 polegadas; e o PCW9512, lançado em 1987 com 512 KB de RAM, uma unidade de disquete de 3,5 polegadas e 720 KB, e uma impressora margarida para saída com qualidade de carta.
+
+A Amstrad vendeu mais de 8 milhões de unidades PCW, tornando-a uma das linhas de computadores mais vendidas da história europeia. Foi particularmente popular entre escritores, jornalistas, pequenas empresas e estudantes. Apesar de ser um processador de texto, existiu uma pequena cena de jogos, com desenvolvedores encontrando formas criativas de trabalhar dentro das limitações monocromáticas e do beeper.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Amstrad PCW, Personal Computer Word Processor, is een serie personal computers die in september 1985 werd gelanceerd door Amstrad, het Britse elektronicabedrijf opgericht door Alan Sugar. Hij werd ontworpen als een speciale, betaalbare oplossing voor tekstverwerking, een compleet systeem met monitor, computer, printer en software in één doos.
+
+De PCW heeft een Z80A CPU op 4 MHz, 256-512 KB RAM, een ingebouwde monochrome CRT-monitor met 720×256 pixels en 90×32 tekst, en een meegeleverde printer. Hij draait CP/M Plus, CP/M 3.1, geladen vanaf floppy disk, en wordt geleverd met LocoScript, de meegeleverde tekstverwerker die de killer app van het systeem was. Voor veel gebruikers was LocoScript de volledige reden om een PCW te bezitten. Het systeem heeft geen speciale geluidschip, alleen een interne beeper.
+
+Alan Sugar zag een enorme onbenutte markt: miljoenen mensen hadden tekstverwerking nodig, maar vonden bestaande pc’s te duur en te ingewikkeld. De oorspronkelijke PCW8256 werd gelanceerd voor GBP 399 inclusief printer, goedkoper dan zowel speciale tekstverwerkers als IBM PC klonen.
+
+De modellen omvatten de PCW8256, uitgebracht in 1985 met 256 KB RAM, één 3-inch CF2-floppydrive, matrixprinter en groenschermmonitor; de PCW8512, uitgebracht in 1986 met 512 KB RAM en twee 3-inch CF2-floppydrives; en de PCW9512, uitgebracht in 1987 met 512 KB RAM, een 3,5-inch 720 KB floppydrive en een daisywheelprinter voor uitvoer van briefkwaliteit.
+
+Amstrad verkocht meer dan 8 miljoen PCW-eenheden, waardoor het een van de bestverkochte computerlijnen in de Europese geschiedenis werd. Hij was vooral populair bij schrijvers, journalisten, kleine bedrijven en studenten. Ondanks dat het een tekstverwerker was, bestond er een kleine gamescene, waarbij ontwikkelaars creatieve manieren vonden om te werken binnen de beperkingen van monochroom beeld en alleen een beeper.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Amstrad PCW、Personal Computer Word Processorは、Alan Sugarが設立した英国の電子機器メーカーAmstradが1985年9月に発売したパーソナルコンピューターのシリーズです。専用で手頃な価格のワープロ環境として設計され、モニター、コンピューター、プリンター、ソフトウェアを一つの箱にまとめた完全なシステムでした。
+
+PCWは、4 MHzで動作するZ80A CPU、256-512 KB RAM、720×256ピクセルおよび90×32文字表示の内蔵モノクロCRTモニター、同梱プリンターを備えています。フロッピーディスクから読み込むCP/M Plus、CP/M 3.1を実行し、システムのkiller appとなった同梱ワープロソフトLocoScriptが付属しました。多くのユーザーにとって、LocoScriptこそがPCWを所有する理由でした。専用サウンドチップはなく、内蔵beeperのみを備えています。
+
+Alan Sugarは、文章作成を必要としながら既存のPCを高価で複雑すぎると感じていた数百万人の大きな未開拓市場を見出しました。初代PCW8256はプリンター込みでGBP 399で発売され、専用ワープロ機やIBM PC互換機よりも低価格でした。
+
+モデルには、1985年発売のPCW8256があります。これは256 KB RAM、単一の3インチCF2フロッピードライブ、ドットマトリックスプリンター、グリーンスクリーンモニターを備えていました。1986年発売のPCW8512は512 KB RAMと2基の3インチCF2フロッピードライブを搭載し、1987年発売のPCW9512は512 KB RAM、3.5インチ720 KBフロッピードライブ、そして文字品質出力用のデイジーホイールプリンターを備えていました。
+
+AmstradはPCWを800万台以上販売し、ヨーロッパ史上最も売れたコンピューターラインの一つとなりました。作家、ジャーナリスト、小規模事業者、学生に特に人気がありました。ワープロ機でありながら小規模なゲームシーンも存在し、開発者たちはモノクロ表示とbeeperのみという制約の中で創造的な方法を見つけました。</SystemDescription>
+
+</variables>
+</theme>

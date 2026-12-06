@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>THQ</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>THQ</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>THQ was founded in California in 1990 as Toy Headquarters, first publishing licensed and family-oriented games across NES, SNES, Game Boy and Mega Drive. Early releases included Home Alone (1991, NES), Wayne's World (1993, SNES, Mega Drive) and Disney's Beauty and the Beast (1994, SNES, Mega Drive).
+
+The company grew through acquisitions and studios such as Malibu Games, GameFX, Volition, Relic Entertainment, Rainbow Studios and Vigil Games. Its catalogue broadened with WCW/nWo Revenge (1998, Nintendo 64), WWF No Mercy (2000, Nintendo 64), Red Faction (2001, PS2, Windows), MX 2002 (2001, PS2, Xbox) and Warhammer 40,000: Dawn of War (2004, Windows).
+
+THQ became strongly associated with WWE, Nickelodeon, Pixar and major licensed games, while also building original properties. SpongeBob SquarePants: Battle for Bikini Bottom (2003, PS2, Xbox, GameCube), The Incredibles (2004, PS2, Xbox, GameCube), Destroy All Humans! (2005, PS2, Xbox) and Company of Heroes (2006, Windows) marked this period.
+
+Its later years brought Saints Row 2 (2008, Windows, PS3, Xbox 360), Darksiders (2010, Windows, PS3, Xbox 360), Metro 2033 (2010, Windows, Xbox 360), Homefront (2011, Windows, PS3, Xbox 360) and Saints Row: The Third (2011, Windows, PS3, Xbox 360). THQ filed for bankruptcy in 2012, and its assets were sold in 2013.</CustomColDescription>
+
+<CustomColDescription lang="fr">THQ a été fondé en Californie en 1990 sous le nom Toy Headquarters, publiant d'abord des jeux sous licence et familiaux sur NES, SNES, Game Boy et Mega Drive. Les premières sorties incluent Home Alone (1991, NES), Wayne's World (1993, SNES, Mega Drive) et Disney's Beauty and the Beast (1994, SNES, Mega Drive).
+
+La société s'est développée par acquisitions et studios comme Malibu Games, GameFX, Volition, Relic Entertainment, Rainbow Studios et Vigil Games. Son catalogue s'est élargi avec WCW/nWo Revenge (1998, Nintendo 64), WWF No Mercy (2000, Nintendo 64), Red Faction (2001, PS2, Windows), MX 2002 (2001, PS2, Xbox) et Warhammer 40,000: Dawn of War (2004, Windows).
+
+THQ est devenu fortement associé à WWE, Nickelodeon, Pixar et aux grands jeux sous licence, tout en créant aussi des propriétés originales. SpongeBob SquarePants: Battle for Bikini Bottom (2003, PS2, Xbox, GameCube), The Incredibles (2004, PS2, Xbox, GameCube), Destroy All Humans! (2005, PS2, Xbox) et Company of Heroes (2006, Windows) ont marqué cette période.
+
+Ses dernières années ont apporté Saints Row 2 (2008, Windows, PS3, Xbox 360), Darksiders (2010, Windows, PS3, Xbox 360), Metro 2033 (2010, Windows, Xbox 360), Homefront (2011, Windows, PS3, Xbox 360) et Saints Row: The Third (2011, Windows, PS3, Xbox 360). THQ a déposé le bilan en 2012, et ses actifs ont été vendus en 2013.</CustomColDescription>
+
+<CustomColDescription lang="es">THQ fue fundada en California en 1990 como Toy Headquarters, publicando primero juegos con licencia y familiares para NES, SNES, Game Boy y Mega Drive. Los primeros lanzamientos incluyeron Home Alone (1991, NES), Wayne's World (1993, SNES, Mega Drive) y Disney's Beauty and the Beast (1994, SNES, Mega Drive).
+
+La compañía creció mediante adquisiciones y estudios como Malibu Games, GameFX, Volition, Relic Entertainment, Rainbow Studios y Vigil Games. Su catálogo se amplió con WCW/nWo Revenge (1998, Nintendo 64), WWF No Mercy (2000, Nintendo 64), Red Faction (2001, PS2, Windows), MX 2002 (2001, PS2, Xbox) y Warhammer 40,000: Dawn of War (2004, Windows).
+
+THQ quedó muy asociada a WWE, Nickelodeon, Pixar y grandes juegos con licencia, mientras también creaba propiedades originales. SpongeBob SquarePants: Battle for Bikini Bottom (2003, PS2, Xbox, GameCube), The Incredibles (2004, PS2, Xbox, GameCube), Destroy All Humans! (2005, PS2, Xbox) y Company of Heroes (2006, Windows) marcaron este periodo.
+
+Sus últimos años trajeron Saints Row 2 (2008, Windows, PS3, Xbox 360), Darksiders (2010, Windows, PS3, Xbox 360), Metro 2033 (2010, Windows, Xbox 360), Homefront (2011, Windows, PS3, Xbox 360) y Saints Row: The Third (2011, Windows, PS3, Xbox 360). THQ se declaró en bancarrota en 2012, y sus activos se vendieron en 2013.</CustomColDescription>
+
+<CustomColDescription lang="it">THQ fu fondata in California nel 1990 come Toy Headquarters, pubblicando inizialmente giochi su licenza e per famiglie su NES, SNES, Game Boy e Mega Drive. Le prime uscite inclusero Home Alone (1991, NES), Wayne's World (1993, SNES, Mega Drive) e Disney's Beauty and the Beast (1994, SNES, Mega Drive).
+
+La compagnia crebbe tramite acquisizioni e studi come Malibu Games, GameFX, Volition, Relic Entertainment, Rainbow Studios e Vigil Games. Il suo catalogo si ampliò con WCW/nWo Revenge (1998, Nintendo 64), WWF No Mercy (2000, Nintendo 64), Red Faction (2001, PS2, Windows), MX 2002 (2001, PS2, Xbox) e Warhammer 40,000: Dawn of War (2004, Windows).
+
+THQ divenne fortemente associata a WWE, Nickelodeon, Pixar e ai grandi giochi su licenza, costruendo anche proprietà originali. SpongeBob SquarePants: Battle for Bikini Bottom (2003, PS2, Xbox, GameCube), The Incredibles (2004, PS2, Xbox, GameCube), Destroy All Humans! (2005, PS2, Xbox) e Company of Heroes (2006, Windows) segnarono questo periodo.
+
+Gli ultimi anni portarono Saints Row 2 (2008, Windows, PS3, Xbox 360), Darksiders (2010, Windows, PS3, Xbox 360), Metro 2033 (2010, Windows, Xbox 360), Homefront (2011, Windows, PS3, Xbox 360) e Saints Row: The Third (2011, Windows, PS3, Xbox 360). THQ dichiarò bancarotta nel 2012, e i suoi asset furono venduti nel 2013.</CustomColDescription>
+
+<CustomColDescription lang="pt">A THQ foi fundada na Califórnia em 1990 como Toy Headquarters, publicando primeiro jogos licenciados e familiares para NES, SNES, Game Boy e Mega Drive. Os primeiros lançamentos incluíram Home Alone (1991, NES), Wayne's World (1993, SNES, Mega Drive) e Disney's Beauty and the Beast (1994, SNES, Mega Drive).
+
+A empresa cresceu através de aquisições e estúdios como Malibu Games, GameFX, Volition, Relic Entertainment, Rainbow Studios e Vigil Games. O seu catálogo ampliou-se com WCW/nWo Revenge (1998, Nintendo 64), WWF No Mercy (2000, Nintendo 64), Red Faction (2001, PS2, Windows), MX 2002 (2001, PS2, Xbox) e Warhammer 40,000: Dawn of War (2004, Windows).
+
+A THQ ficou fortemente associada a WWE, Nickelodeon, Pixar e grandes jogos licenciados, enquanto também criava propriedades originais. SpongeBob SquarePants: Battle for Bikini Bottom (2003, PS2, Xbox, GameCube), The Incredibles (2004, PS2, Xbox, GameCube), Destroy All Humans! (2005, PS2, Xbox) e Company of Heroes (2006, Windows) marcaram este período.
+
+Os seus últimos anos trouxeram Saints Row 2 (2008, Windows, PS3, Xbox 360), Darksiders (2010, Windows, PS3, Xbox 360), Metro 2033 (2010, Windows, Xbox 360), Homefront (2011, Windows, PS3, Xbox 360) e Saints Row: The Third (2011, Windows, PS3, Xbox 360). A THQ declarou falência em 2012, e os seus ativos foram vendidos em 2013.</CustomColDescription>
+
+<CustomColDescription lang="de">THQ wurde 1990 in Kalifornien als Toy Headquarters gegründet und veröffentlichte zunächst Lizenz- und Familienspiele für NES, SNES, Game Boy und Mega Drive. Frühe Veröffentlichungen waren Home Alone (1991, NES), Wayne's World (1993, SNES, Mega Drive) und Disney's Beauty and the Beast (1994, SNES, Mega Drive).
+
+Das Unternehmen wuchs durch Übernahmen und Studios wie Malibu Games, GameFX, Volition, Relic Entertainment, Rainbow Studios und Vigil Games. Der Katalog erweiterte sich mit WCW/nWo Revenge (1998, Nintendo 64), WWF No Mercy (2000, Nintendo 64), Red Faction (2001, PS2, Windows), MX 2002 (2001, PS2, Xbox) und Warhammer 40,000: Dawn of War (2004, Windows).
+
+THQ wurde stark mit WWE, Nickelodeon, Pixar und großen Lizenzspielen verbunden, baute aber auch eigene Marken auf. SpongeBob SquarePants: Battle for Bikini Bottom (2003, PS2, Xbox, GameCube), The Incredibles (2004, PS2, Xbox, GameCube), Destroy All Humans! (2005, PS2, Xbox) und Company of Heroes (2006, Windows) prägten diese Zeit.
+
+Die späteren Jahre brachten Saints Row 2 (2008, Windows, PS3, Xbox 360), Darksiders (2010, Windows, PS3, Xbox 360), Metro 2033 (2010, Windows, Xbox 360), Homefront (2011, Windows, PS3, Xbox 360) und Saints Row: The Third (2011, Windows, PS3, Xbox 360). THQ meldete 2012 Insolvenz an, und die Vermögenswerte wurden 2013 verkauft.</CustomColDescription>
+
+<CustomColDescription lang="ru">THQ была основана в Калифорнии в 1990 году как Toy Headquarters, сначала издавая лицензионные и семейные игры для NES, SNES, Game Boy и Mega Drive. Ранние релизы включали Home Alone (1991, NES), Wayne's World (1993, SNES, Mega Drive) и Disney's Beauty and the Beast (1994, SNES, Mega Drive).
+
+Компания росла через приобретения и студии, такие как Malibu Games, GameFX, Volition, Relic Entertainment, Rainbow Studios и Vigil Games. Ее каталог расширился с WCW/nWo Revenge (1998, Nintendo 64), WWF No Mercy (2000, Nintendo 64), Red Faction (2001, PS2, Windows), MX 2002 (2001, PS2, Xbox) и Warhammer 40,000: Dawn of War (2004, Windows).
+
+THQ стала прочно ассоциироваться с WWE, Nickelodeon, Pixar и крупными лицензионными играми, при этом создавая и оригинальные бренды. SpongeBob SquarePants: Battle for Bikini Bottom (2003, PS2, Xbox, GameCube), The Incredibles (2004, PS2, Xbox, GameCube), Destroy All Humans! (2005, PS2, Xbox) и Company of Heroes (2006, Windows) отметили этот период.
+
+Последние годы принесли Saints Row 2 (2008, Windows, PS3, Xbox 360), Darksiders (2010, Windows, PS3, Xbox 360), Metro 2033 (2010, Windows, Xbox 360), Homefront (2011, Windows, PS3, Xbox 360) и Saints Row: The Third (2011, Windows, PS3, Xbox 360). THQ объявила о банкротстве в 2012 году, а ее активы были проданы в 2013 году.</CustomColDescription>
+
+<CustomColDescription lang="pl">THQ zostało założone w Kalifornii w 1990 roku jako Toy Headquarters, początkowo wydając gry licencyjne i rodzinne na NES, SNES, Game Boy i Mega Drive. Wczesne wydania obejmowały Home Alone (1991, NES), Wayne's World (1993, SNES, Mega Drive) i Disney's Beauty and the Beast (1994, SNES, Mega Drive).
+
+Firma rosła przez przejęcia i studia, takie jak Malibu Games, GameFX, Volition, Relic Entertainment, Rainbow Studios i Vigil Games. Katalog rozszerzył się o WCW/nWo Revenge (1998, Nintendo 64), WWF No Mercy (2000, Nintendo 64), Red Faction (2001, PS2, Windows), MX 2002 (2001, PS2, Xbox) i Warhammer 40,000: Dawn of War (2004, Windows).
+
+THQ mocno kojarzono z WWE, Nickelodeon, Pixar i dużymi grami licencyjnymi, ale firma budowała też oryginalne marki. SpongeBob SquarePants: Battle for Bikini Bottom (2003, PS2, Xbox, GameCube), The Incredibles (2004, PS2, Xbox, GameCube), Destroy All Humans! (2005, PS2, Xbox) i Company of Heroes (2006, Windows) wyznaczyły ten okres.
+
+Późniejsze lata przyniosły Saints Row 2 (2008, Windows, PS3, Xbox 360), Darksiders (2010, Windows, PS3, Xbox 360), Metro 2033 (2010, Windows, Xbox 360), Homefront (2011, Windows, PS3, Xbox 360) i Saints Row: The Third (2011, Windows, PS3, Xbox 360). THQ ogłosiło upadłość w 2012 roku, a jego aktywa sprzedano w 2013 roku.</CustomColDescription>
+
+<CustomColDescription lang="ja">THQは1990年にカリフォルニアでToy Headquartersとして設立され、当初はNES、SNES、Game Boy、Mega Drive向けのライセンス作品やファミリー向けゲームを出版した。初期作には Home Alone (1991, NES)、Wayne's World (1993, SNES, Mega Drive)、Disney's Beauty and the Beast (1994, SNES, Mega Drive) がある。
+
+同社は Malibu Games、GameFX、Volition、Relic Entertainment、Rainbow Studios、Vigil Games などの買収とスタジオで成長した。カタログは WCW/nWo Revenge (1998, Nintendo 64)、WWF No Mercy (2000, Nintendo 64)、Red Faction (2001, PS2, Windows)、MX 2002 (2001, PS2, Xbox)、Warhammer 40,000: Dawn of War (2004, Windows) で広がった。
+
+THQはWWE、Nickelodeon、Pixar、大型ライセンスゲームと強く結びつきながら、オリジナル作品も築いた。SpongeBob SquarePants: Battle for Bikini Bottom (2003, PS2, Xbox, GameCube)、The Incredibles (2004, PS2, Xbox, GameCube)、Destroy All Humans! (2005, PS2, Xbox)、Company of Heroes (2006, Windows) がこの時期を示している。
+
+後年には Saints Row 2 (2008, Windows, PS3, Xbox 360)、Darksiders (2010, Windows, PS3, Xbox 360)、Metro 2033 (2010, Windows, Xbox 360)、Homefront (2011, Windows, PS3, Xbox 360)、Saints Row: The Third (2011, Windows, PS3, Xbox 360) が登場した。THQは2012年に破産を申請し、資産は2013年に売却された。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Operation Flashpoint</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Bohemia Interactive</CustomColManufacturer>
+
+<CustomColRegion>cz</CustomColRegion>
+
+<CustomColDescription>Operation Flashpoint is a military action line built around large battlefields, squad tactics, and realism-minded warfare rather than arcade shooting. First shaped by Bohemia Interactive’s 2001 game, it later split between Bohemia’s path toward Arma and Codemasters’ later use of the name.
+
+Its main titles are Operation Flashpoint: Cold War Crisis (2001, Windows / later Xbox), Operation Flashpoint: Dragon Rising (2009, PS3 / Xbox 360 / Windows), and Operation Flashpoint: Red River (2011, PS3 / Xbox 360 / Windows). The original Cold War Crisis remains the main landmark of the series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Operation Flashpoint est une série d’action militaire construite autour de grands champs de bataille, de tactiques d’escouade, et d’une approche de la guerre plus réaliste qu’arcade. D’abord définie par le jeu de Bohemia Interactive en 2001, elle s’est ensuite divisée entre l’évolution de Bohemia vers Arma et l’utilisation plus tardive du nom par Codemasters.
+
+Ses principaux titres sont Operation Flashpoint: Cold War Crisis (2001, Windows / puis Xbox), Operation Flashpoint: Dragon Rising (2009, PS3 / Xbox 360 / Windows), et Operation Flashpoint: Red River (2011, PS3 / Xbox 360 / Windows). Le premier Cold War Crisis reste le grand repère central de la série.</CustomColDescription>
+
+<CustomColDescription lang="es">Operation Flashpoint es una serie de acción militar construida en torno a grandes campos de batalla, tácticas de escuadra y una guerra más orientada al realismo que al arcade. Primero definida por el juego de Bohemia Interactive de 2001, más tarde se dividió entre la evolución de Bohemia hacia Arma y el uso posterior del nombre por parte de Codemasters.
+
+Sus títulos principales son Operation Flashpoint: Cold War Crisis (2001, Windows / más tarde Xbox), Operation Flashpoint: Dragon Rising (2009, PS3 / Xbox 360 / Windows), y Operation Flashpoint: Red River (2011, PS3 / Xbox 360 / Windows). El Cold War Crisis original sigue siendo el principal punto de referencia de la serie.</CustomColDescription>
+
+<CustomColDescription lang="it">Operation Flashpoint è una serie di azione militare costruita attorno a grandi campi di battaglia, tattiche di squadra e a una guerra più orientata al realismo che all’arcade. Definita inizialmente dal gioco di Bohemia Interactive del 2001, si è poi divisa tra il percorso di Bohemia verso Arma e l’uso successivo del nome da parte di Codemasters.
+
+I suoi titoli principali sono Operation Flashpoint: Cold War Crisis (2001, Windows / poi Xbox), Operation Flashpoint: Dragon Rising (2009, PS3 / Xbox 360 / Windows), e Operation Flashpoint: Red River (2011, PS3 / Xbox 360 / Windows). Il primo Cold War Crisis resta il principale punto di riferimento della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Operation Flashpoint é uma série de ação militar construída em torno de grandes campos de batalha, táticas de esquadra e uma guerra mais orientada para o realismo do que para o arcade. Definida primeiro pelo jogo da Bohemia Interactive de 2001, dividiu-se depois entre o caminho da Bohemia para Arma e o uso posterior do nome pela Codemasters.
+
+Os seus títulos principais são Operation Flashpoint: Cold War Crisis (2001, Windows / mais tarde Xbox), Operation Flashpoint: Dragon Rising (2009, PS3 / Xbox 360 / Windows), e Operation Flashpoint: Red River (2011, PS3 / Xbox 360 / Windows). O Cold War Crisis original continua a ser o principal marco da série.</CustomColDescription>
+
+<CustomColDescription lang="de">Operation Flashpoint ist eine militärische Action-Reihe, die auf große Schlachtfelder, Squad-Taktik und eine stärker realitätsorientierte Kriegsdarstellung statt auf Arcade-Shooting setzt. Zuerst durch Bohemia Interactives Spiel von 2001 geprägt, teilte sie sich später in Bohemias Weg hin zu Arma und Codemasters’ spätere Nutzung des Namens auf.
+
+Zu den wichtigsten Titeln gehören Operation Flashpoint: Cold War Crisis (2001, Windows / später Xbox), Operation Flashpoint: Dragon Rising (2009, PS3 / Xbox 360 / Windows) und Operation Flashpoint: Red River (2011, PS3 / Xbox 360 / Windows). Das ursprüngliche Cold War Crisis bleibt der wichtigste Bezugspunkt der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="ru">Operation Flashpoint - это серия военных экшенов, построенная вокруг больших полей боя, тактики отряда и более реалистичного подхода к войне, а не аркадной стрельбы. Сначала её определила игра Bohemia Interactive 2001 года, а позже серия разделилась между развитием Bohemia в сторону Arma и более поздним использованием названия компанией Codemasters.
+
+Её главные игры - Operation Flashpoint: Cold War Crisis (2001, Windows / позже Xbox), Operation Flashpoint: Dragon Rising (2009, PS3 / Xbox 360 / Windows) и Operation Flashpoint: Red River (2011, PS3 / Xbox 360 / Windows). Оригинальная Cold War Crisis остаётся главным ориентиром серии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Operation Flashpoint to seria militarnej akcji oparta na dużych polach bitwy, taktyce drużynowej i bardziej realistycznym podejściu do wojny niż do zręcznościowego strzelania. Najpierw została ukształtowana przez grę Bohemia Interactive z 2001 roku, a później rozdzieliła się między drogę Bohemii prowadzącą do Arma i późniejsze użycie nazwy przez Codemasters.
+
+Jej główne tytuły to Operation Flashpoint: Cold War Crisis (2001, Windows / później Xbox), Operation Flashpoint: Dragon Rising (2009, PS3 / Xbox 360 / Windows) oraz Operation Flashpoint: Red River (2011, PS3 / Xbox 360 / Windows). Oryginalne Cold War Crisis pozostaje głównym punktem odniesienia dla serii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Operation Flashpointは、アーケード的なシューティングではなく、大規模な戦場、分隊戦術、そしてより現実寄りの戦争表現を軸にしたミリタリーアクションシリーズです。2001年のBohemia Interactive作品によって形作られ、その後はBohemia側のArmaへの流れと、Codemastersによる後年の名称使用へと分かれていきました。
+
+主な作品は、Operation Flashpoint: Cold War Crisis (2001, Windows / 後にXbox)、Operation Flashpoint: Dragon Rising (2009, PS3 / Xbox 360 / Windows)、そしてOperation Flashpoint: Red River (2011, PS3 / Xbox 360 / Windows)です。シリーズ全体では、初代Cold War Crisisがもっとも大きな基準作として残っています。</CustomColDescription>
+
+</variables>
+</theme>

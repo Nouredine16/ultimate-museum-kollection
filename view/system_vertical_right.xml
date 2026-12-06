@@ -1,0 +1,114 @@
+<theme>
+<formatVersion>7</formatVersion>
+
+<include>${themePath}/view/system_vertical.xml</include>
+
+<view name="system">
+
+	<!-- ============= -->
+	<!-- VERTICAL AREA -->
+	<!-- ============= -->
+	<carousel name="systemcarousel">
+		<pos>0.800 0</pos>
+	</carousel>
+
+
+
+	<!-- ------------------ -->
+	<!-- SYSTEM DESCRIPTION -->
+	<!-- ------------------ -->
+	<container name="Container_BgSystemDescription">
+		<pos ifSubset="DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.556771 0.015741</pos>
+		<pos ifSubset="DisplayHardware:yes,DisplayFigurine:no ,systemvideo:yes">0.192188 0.922222</pos>
+		<pos ifSubset="DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no" >0.556771 0.015741</pos>
+		<pos ifSubset="DisplayHardware:yes,DisplayFigurine:no ,systemvideo:no" >0.555208 0.015741</pos>
+		<pos ifSubset="DisplayHardware:no ,DisplayFigurine:yes,systemvideo:yes">0.583854 0.922222</pos>
+		<pos ifSubset="DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.583854 0.922222</pos>
+		<pos ifSubset="DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes">0.404167 0.922222</pos>
+		<pos ifSubset="DisplayHardware:no ,DisplayFigurine:no ,systemvideo:no" >0.404167 0.586111</pos>
+	</container>
+
+
+
+	<!-- ------------ -->
+	<!-- RANDOM VIDEO -->
+	<!-- ------------ -->
+	<video name="RandomVideo" extra="true" ifSubset="systemvideo:yes">
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes">0.154167 0.198148</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no" >0.192188 0.259259</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:yes">0.154167 0.013889</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:no" >0.555208 0.194444</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:yes">0.583854 0.244444</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:no" >0.554167 0.242593</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:yes">0.594792 0.583333</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:no" >0.404167 0.572222</pos>
+	</video>
+
+
+
+	<!-- ------------------ -->
+	<!-- SYSTEM STATS PANEL -->
+	<!-- ------------------ -->
+	<container name="Container_SystemStatsPanel">
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes,systemvideo:yes">0.154167 0.015741</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no ,systemvideo:yes">0.592188 0.015741</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes,systemvideo:no" >0.154167 0.015741</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no ,systemvideo:no" >0.168229 0.100000</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:yes,systemvideo:yes">0.556771 0.015741</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:no ,systemvideo:yes">0.168229 0.112037</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:yes,systemvideo:no" >0.154167 0.015741</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:no ,systemvideo:no" >0.404167 0.015741</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:yes,systemvideo:yes">0.182292 0.015741</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:yes,systemvideo:no" >0.583854 0.119444</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:no ,systemvideo:yes">0.161979 0.242593</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:no ,systemvideo:no" >0.404167 0.053704</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:yes,systemvideo:yes">0.594792 0.055556</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:yes,systemvideo:no" >0.640104 0.383333</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:no ,systemvideo:yes">0.404167 0.117593</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:no ,systemvideo:no" >0.404167 0.383333</pos>
+	</container>
+ 
+
+
+	<!-- --------------- -->
+	<!-- SYSTEM FIGURINE -->
+	<!-- --------------- -->
+	<image name="FigSystemOrientationR, FigSystemOrientationLFlipX, FigSystemWaifuOrientationR, FigSystemWaifuOrientationLFlipX,
+				 FigAutoColOrientationR, FigAutoColOrientationLFlipX,
+				 FigCustomColOrientationR, FigCustomColOrientationLFlipX,
+				 FigSystemDefaultOrientationR">
+
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,systemvideo:yes">0.154167 0.922222</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,systemvideo:no" >0.154167 0.922222</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,systemvideo:yes">0.154167 0.922222</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,systemvideo:no" >0.154167 0.922222</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,systemvideo:yes">0.182292 0.922222</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,systemvideo:no" >0.182292 0.922222</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,systemvideo:yes">0.196354 0.922222</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,systemvideo:no" >0.246354 0.922222</pos>
+	</image>
+
+
+
+	<!-- ------------ -->
+	<!-- SYSTEM IMAGE -->
+	<!-- ------------ -->
+	<image name="SysImage, SysImageExtended1, SysImageExtended2,
+				 SysImageAutoCollection, SysImageCustomCollection,
+				 SysDevice2ImagesImage2,
+				 SysDevice3ImagesImage2, SysDevice3ImagesImage3,
+                 SysDevice4ImagesImage2, SysDevice4ImagesImage3, SysDevice4ImagesImage4,
+				 SysDevice5ImagesImage2, SysDevice5ImagesImage3, SysDevice5ImagesImage4, SysDevice5ImagesImage5,
+				 SysDevice6ImagesImage2, SysDevice6ImagesImage3, SysDevice6ImagesImage4, SysDevice6ImagesImage5, SysDevice6ImagesImage6">
+
+		<pos ifSubset="displaydescription:yes,DisplayFigurine:yes,systemvideo:yes">0.556771 0.922222</pos>
+		<pos ifSubset="displaydescription:yes,DisplayFigurine:no ,systemvideo:yes">0.592188 0.922222</pos>
+		<pos ifSubset="displaydescription:yes,DisplayFigurine:yes,systemvideo:no" >0.556771 0.922222</pos>
+		<pos ifSubset="displaydescription:yes,DisplayFigurine:no ,systemvideo:no ">0.397917 0.922222</pos>
+		<pos ifSubset="displaydescription:no ,DisplayFigurine:yes,systemvideo:yes">0.556771 0.922222</pos>
+		<pos ifSubset="displaydescription:no ,DisplayFigurine:no ,systemvideo:yes">0.404167 0.922222</pos>
+		<pos ifSubset="displaydescription:no ,DisplayFigurine:yes,systemvideo:no" >0.556771 0.922222</pos>
+		<pos ifSubset="displaydescription:no ,DisplayFigurine:no ,systemvideo:no ">0.404167 0.922222</pos>
+	</image>
+</view>
+</theme>

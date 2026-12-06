@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Ford Racing</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Empire Interactive</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>The Ford Racing series was a short-lived run of licensed arcade-style racers built around Ford road cars, muscle cars, trucks, and concepts, beginning with Ford Racing (2000) on PC and PlayStation. Its main entries, Ford Racing 2 (2003) and Ford Racing 3 (2004), were released on PC, PS2, Xbox, and later handheld formats, focusing on accessible handling, garage progression, and large selections of official Ford vehicles rather than sim realism.
+
+The line later branched into Ford Street Racing (2006) and ended with Ford Racing Off Road / Off Road (2008) on PC, PS2, PSP, and Wii. One small curiosity is that the final game also added Land Rover vehicles, reflecting Ford's ownership link at the time.</CustomColDescription>
+
+<CustomColDescription lang="fr">La série Ford Racing fut une courte lignée de jeux de course arcade sous licence, construite autour de voitures de route Ford, de muscle cars, de pick-up et de concept-cars, à partir de Ford Racing (2000) sur PC et PlayStation. Ses principaux épisodes, Ford Racing 2 (2003) et Ford Racing 3 (2004), sont sortis sur PC, PS2, Xbox, puis sur portables, avec une conduite accessible, une progression par garage et de larges sélections de véhicules Ford officiels plutôt qu'une approche simulation.
+
+La série a ensuite bifurqué avec Ford Street Racing (2006) et s'est terminée avec Ford Racing Off Road / Off Road (2008) sur PC, PS2, PSP et Wii. Petite curiosité, ce dernier épisode ajoutait aussi des véhicules Land Rover, en lien avec la propriété de la marque par Ford à cette époque.</CustomColDescription>
+
+<CustomColDescription lang="es">La serie Ford Racing fue una corta línea de juegos de carreras arcade con licencia, centrada en coches de calle Ford, muscle cars, camionetas y prototipos, comenzando con Ford Racing (2000) en PC y PlayStation. Sus entregas principales, Ford Racing 2 (2003) y Ford Racing 3 (2004), salieron en PC, PS2, Xbox y más tarde en formatos portátiles, con una conducción accesible, progresión de garaje y amplias selecciones de vehículos Ford oficiales en lugar de un enfoque de simulación.
+
+La serie más tarde se amplió con Ford Street Racing (2006) y terminó con Ford Racing Off Road / Off Road (2008) en PC, PS2, PSP y Wii. Una pequeña curiosidad es que el juego final también añadió vehículos Land Rover, reflejando el vínculo de propiedad de Ford en aquel momento.</CustomColDescription>
+
+<CustomColDescription lang="it">La serie Ford Racing fu una breve linea di giochi di corse arcade su licenza, costruita attorno ad auto stradali Ford, muscle car, pick-up e concept car, iniziando con Ford Racing (2000) su PC e PlayStation. I suoi capitoli principali, Ford Racing 2 (2003) e Ford Racing 3 (2004), uscirono su PC, PS2, Xbox e poi in formati portatili, puntando su una guida accessibile, progressione nel garage e ampie selezioni di veicoli Ford ufficiali più che sul realismo simulativo.
+
+La serie si ampliò poi con Ford Street Racing (2006) e si concluse con Ford Racing Off Road / Off Road (2008) su PC, PS2, PSP e Wii. Una piccola curiosità è che l'ultimo gioco aggiunse anche veicoli Land Rover, riflettendo il legame di proprietà con Ford in quel periodo.</CustomColDescription>
+
+<CustomColDescription lang="pt">A série Ford Racing foi uma curta linha de jogos de corrida arcade licenciados, centrada em carros de estrada Ford, muscle cars, carrinhas e concept cars, começando com Ford Racing (2000) para PC e PlayStation. As suas entradas principais, Ford Racing 2 (2003) e Ford Racing 3 (2004), saíram para PC, PS2, Xbox e mais tarde em formatos portáteis, apostando numa condução acessível, progressão de garagem e grandes seleções de veículos Ford oficiais em vez de realismo de simulação.
+
+A linha expandiu-se depois com Ford Street Racing (2006) e terminou com Ford Racing Off Road / Off Road (2008) para PC, PS2, PSP e Wii. Uma pequena curiosidade é que o jogo final também adicionou veículos Land Rover, refletindo a ligação de propriedade da Ford nessa altura.</CustomColDescription>
+
+<CustomColDescription lang="de">Die Ford Racing-Reihe war eine kurzlebige Serie lizenzierter Arcade-Rennspiele rund um Ford-Straßenwagen, Muscle-Cars, Pick-ups und Konzeptfahrzeuge und begann mit Ford Racing (2000) für PC und PlayStation. Ihre wichtigsten Teile, Ford Racing 2 (2003) und Ford Racing 3 (2004), erschienen für PC, PS2, Xbox und später auch für Handhelds und setzten auf zugängliches Fahrverhalten, Garage-Fortschritt und große Auswahlen offizieller Ford-Fahrzeuge statt auf Simulationsrealismus.
+
+Später wurde die Reihe mit Ford Street Racing (2006) erweitert und endete mit Ford Racing Off Road / Off Road (2008) für PC, PS2, PSP und Wii. Eine kleine Besonderheit ist, dass das letzte Spiel auch Land Rover-Fahrzeuge hinzufügte, was Fords Eigentumsverbindung zu dieser Zeit widerspiegelte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Серия Ford Racing была недолгой линейкой аркадных гоночных игр по лицензии, построенной вокруг дорожных моделей Ford, muscle car, пикапов и концептов, начиная с Ford Racing (2000) на PC и PlayStation. Её главные части, Ford Racing 2 (2003) и Ford Racing 3 (2004), выходили на PC, PS2, Xbox, а позже и на портативных системах, делая ставку на доступное управление, прогрессию через гараж и большие подборки официальных автомобилей Ford вместо симуляторного реализма.
+
+Позже линейка разветвилась с Ford Street Racing (2006) и завершилась Ford Racing Off Road / Off Road (2008) на PC, PS2, PSP и Wii. Небольшая любопытная деталь в том, что последняя игра также добавила автомобили Land Rover, что отражало принадлежность марки Ford в тот период.</CustomColDescription>
+
+<CustomColDescription lang="pl">Seria Ford Racing była krótką linią licencjonowanych zręcznościowych wyścigów opartych na drogowych Fordach, muscle carach, pickupach i samochodach koncepcyjnych, zaczynając od Ford Racing (2000) na PC i PlayStation. Jej główne odsłony, Ford Racing 2 (2003) i Ford Racing 3 (2004), ukazały się na PC, PS2, Xboxie, a później także w formatach przenośnych, stawiając na przystępny model jazdy, progresję garażu i duże zestawy oficjalnych pojazdów Forda zamiast symulacyjnego realizmu.
+
+Później seria rozwinęła się o Ford Street Racing (2006) i zakończyła się wraz z Ford Racing Off Road / Off Road (2008) na PC, PS2, PSP i Wii. Małą ciekawostką jest to, że finałowa gra dodała także pojazdy Land Rovera, co odzwierciedlało związek własnościowy Forda w tamtym czasie.</CustomColDescription>
+
+<CustomColDescription lang="nl">De Ford Racing-serie was een kortlopende reeks gelicentieerde arcade-racegames rond Ford-straatauto's, muscle cars, pick-ups en conceptauto's, begonnen met Ford Racing (2000) op pc en PlayStation. De belangrijkste delen, Ford Racing 2 (2003) en Ford Racing 3 (2004), verschenen op pc, PS2, Xbox en later ook op handhelds, met de nadruk op toegankelijke besturing, garageprogressie en grote selecties officiële Ford-voertuigen in plaats van simulatieralisme.
+
+De reeks breidde later uit met Ford Street Racing (2006) en eindigde met Ford Racing Off Road / Off Road (2008) op pc, PS2, PSP en Wii. Een kleine bijzonderheid is dat de laatste game ook Land Rover-voertuigen toevoegde, wat Fords eigendomsband in die periode weerspiegelde.</CustomColDescription>
+
+<CustomColDescription lang="ja">Ford Racingシリーズは、Fordの市販車、マッスルカー、トラック、コンセプトカーを題材にした短命なライセンス系アーケードレース作品群で、Ford Racing (2000) に始まり、PCとPlayStationで展開されました。主な作品である Ford Racing 2 (2003) と Ford Racing 3 (2004) は、PC、PS2、Xbox、のちに携帯機向けにも発売され、シム寄りの現実性よりも、遊びやすい操作、ガレージ進行、そして多数の公式Ford車両を重視していました。
+
+その後シリーズは Ford Street Racing (2006) へ枝分かれし、Ford Racing Off Road / Off Road (2008) でPC、PS2、PSP、Wiiにて幕を閉じました。小さな豆知識として、最終作にはLand Rover車両も収録されており、当時のFordとの所有関係を反映していました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Grouped Collections</CustomColName>
+<CustomColName lang="fr">Collections Groupées</CustomColName>
+<CustomColName lang="es">Colecciones Agrupadas</CustomColName>
+<CustomColName lang="it">Raccolte Raggruppate</CustomColName>
+<CustomColName lang="pt">Coleções Agrupadas</CustomColName>
+<CustomColName lang="de">Gruppierte Sammlungen</CustomColName>
+<CustomColName lang="ru">Сгруппированные Коллекции</CustomColName>
+<CustomColName lang="pl">Pogrupowane Kolekcje</CustomColName>
+<CustomColName lang="ja">グループ化されたコレクション</CustomColName>
+
+
+<CustomColDescription>Collection Group. This folder brings together custom collections, such as game series (family), publishers or any other user-created selection. It may also include certain automatic collections, depending on the distribution or frontend used, as well as its version.
+
+This group appears only when collection grouping is enabled in the collection settings of the main menu.
+
+When the user chooses not to group collections, this folder is not displayed. Automatic and custom collections are then shown as independent systems.</CustomColDescription>
+
+<CustomColDescription lang="fr">Groupe de collections. Ce dossier regroupe les collections personnalisées, comme les séries de jeux (famille), les éditeurs ou toute autre sélection créée par l’utilisateur. Il peut également inclure certaines collections automatiques, selon la distribution ou le frontend utilisé, ainsi que sa version.
+
+Ce groupe apparaît uniquement lorsque l’option de regroupement des collections est activée dans les paramètres de collection du menu général.
+
+Lorsque l’utilisateur choisit de ne pas regrouper les collections, ce dossier n’est pas affiché. Les collections automatiques et personnalisées sont alors présentées comme des systèmes indépendants.</CustomColDescription>
+
+<CustomColDescription lang="es">Grupo de colecciones. Esta carpeta reúne las colecciones personalizadas, como series de juegos (familia), editores o cualquier otra selección creada por el usuario. También puede incluir algunas colecciones automáticas, según la distribución o el frontend utilizado, así como su versión.
+
+Este grupo aparece únicamente cuando la agrupación de colecciones está activada en los ajustes de colección del menú principal.
+
+Cuando el usuario decide no agrupar las colecciones, esta carpeta no se muestra. Las colecciones automáticas y personalizadas se presentan entonces como sistemas independientes.</CustomColDescription>
+
+<CustomColDescription lang="it">Gruppo di raccolte. Questa cartella riunisce le raccolte personalizzate, come serie di giochi (famiglia), editori o qualsiasi altra selezione creata dall’utente. Può anche includere alcune raccolte automatiche, a seconda della distribuzione o del frontend utilizzato, oltre che della sua versione.
+
+Questo gruppo appare solo quando il raggruppamento delle raccolte è attivato nelle impostazioni delle raccolte del menu principale.
+
+Quando l’utente sceglie di non raggruppare le raccolte, questa cartella non viene mostrata. Le raccolte automatiche e personalizzate vengono quindi presentate come sistemi indipendenti.</CustomColDescription>
+
+<CustomColDescription lang="pt">Grupo de coleções. Esta pasta reúne as coleções personalizadas, como séries de jogos (família), editoras ou qualquer outra seleção criada pelo utilizador. Também pode incluir algumas coleções automáticas, dependendo da distribuição ou do frontend utilizado, bem como da sua versão.
+
+Este grupo aparece apenas quando o agrupamento de coleções está ativado nas definições de coleção do menu principal.
+
+Quando o utilizador escolhe não agrupar as coleções, esta pasta não é apresentada. As coleções automáticas e personalizadas passam então a ser mostradas como sistemas independentes.</CustomColDescription>
+
+<CustomColDescription lang="de">Sammlungsgruppe. Dieser Ordner fasst benutzerdefinierte Sammlungen zusammen, etwa Spielereihen (Familie), Publisher oder jede andere vom Benutzer erstellte Auswahl. Je nach verwendeter Distribution oder Frontend sowie deren Version kann er auch bestimmte automatische Sammlungen enthalten.
+
+Diese Gruppe erscheint nur, wenn die Gruppierung von Sammlungen in den Sammlungseinstellungen des Hauptmenüs aktiviert ist.
+
+Wenn der Benutzer sich entscheidet, Sammlungen nicht zu gruppieren, wird dieser Ordner nicht angezeigt. Automatische und benutzerdefinierte Sammlungen werden dann als eigenständige Systeme dargestellt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Группа коллекций. Эта папка объединяет пользовательские коллекции, такие как серии игр (семейство), издатели или любые другие подборки, созданные пользователем. Она также может включать некоторые автоматические коллекции, в зависимости от используемого дистрибутива или фронтенда, а также его версии.
+
+Эта группа появляется только тогда, когда группировка коллекций включена в настройках коллекций главного меню.
+
+Если пользователь выбирает не группировать коллекции, эта папка не отображается. Автоматические и пользовательские коллекции в этом случае показываются как отдельные системы.</CustomColDescription>
+
+<CustomColDescription lang="pl">Grupa kolekcji. Ten folder łączy kolekcje niestandardowe, takie jak serie gier (rodzina), wydawcy lub dowolne inne zestawy utworzone przez użytkownika. Może również zawierać niektóre kolekcje automatyczne, w zależności od używanej dystrybucji lub frontendu oraz jego wersji.
+
+Ta grupa pojawia się tylko wtedy, gdy grupowanie kolekcji jest włączone w ustawieniach kolekcji w menu głównym.
+
+Gdy użytkownik wybierze brak grupowania kolekcji, ten folder nie jest wyświetlany. Kolekcje automatyczne i niestandardowe są wtedy prezentowane jako niezależne systemy.</CustomColDescription>
+
+<CustomColDescription lang="ja">コレクショングループ。このフォルダーは、ゲームシリーズ（ファミリー）、パブリッシャー、またはユーザーが作成したその他の選択項目など、カスタムコレクションをまとめるものです。使用しているディストリビューションやフロントエンド、およびそのバージョンによっては、一部の自動コレクションも含まれる場合があります。
+
+このグループは、メインメニューのコレクション設定でコレクションのグループ化が有効になっている場合にのみ表示されます。
+
+ユーザーがコレクションをグループ化しないことを選択した場合、このフォルダーは表示されません。自動コレクションとカスタムコレクションは、それぞれ独立したシステムとして表示されます。</CustomColDescription>
+
+</variables>
+</theme>

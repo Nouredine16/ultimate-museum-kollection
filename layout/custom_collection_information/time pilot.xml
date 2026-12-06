@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Time Pilot</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Time Pilot is a multidirectional shooter by Konami, centered on a fighter pilot traveling through different eras of aerial combat. Time Pilot (1982, arcade, Konami Scramble hardware, ColecoVision, Atari 2600, MSX) used free-scrolling dogfights, rescue targets and period-based enemy waves.
+
+The series continued with Time Pilot '84 (1984, arcade, Konami GX388 hardware, MSX), shifting toward futuristic combat while keeping the open arena shooting structure. Both games later appeared in Konami arcade compilations, preserving their fast stage-based shooter format.</CustomColDescription>
+
+<CustomColDescription lang="fr">Time Pilot est un shooter multidirectionnel de Konami, centré sur un pilote de chasse voyageant à travers différentes époques de combat aérien. Time Pilot (1982, arcade, Konami Scramble hardware, ColecoVision, Atari 2600, MSX) utilisait des combats aériens à défilement libre, des cibles de sauvetage et des vagues ennemies liées aux époques.
+
+La série a continué avec Time Pilot '84 (1984, arcade, Konami GX388 hardware, MSX), s'orientant vers un combat futuriste tout en gardant la structure de tir en arène ouverte. Les deux jeux sont ensuite apparus dans des compilations arcade Konami, conservant leur format de shooter rapide par stages.</CustomColDescription>
+
+<CustomColDescription lang="es">Time Pilot es un shooter multidireccional de Konami, centrado en un piloto de caza que viaja por distintas épocas de combate aéreo. Time Pilot (1982, arcade, Konami Scramble hardware, ColecoVision, Atari 2600, MSX) usaba combates aéreos con desplazamiento libre, objetivos de rescate y oleadas enemigas basadas en periodos.
+
+La serie continuó con Time Pilot '84 (1984, arcade, Konami GX388 hardware, MSX), orientándose hacia combate futurista mientras mantenía la estructura de disparos en arena abierta. Ambos juegos aparecieron más tarde en recopilaciones arcade de Konami, preservando su formato de shooter rápido por stages.</CustomColDescription>
+
+<CustomColDescription lang="it">Time Pilot è uno shooter multidirezionale di Konami, incentrato su un pilota da caccia che viaggia attraverso diverse epoche di combattimento aereo. Time Pilot (1982, arcade, Konami Scramble hardware, ColecoVision, Atari 2600, MSX) usava duelli aerei a scorrimento libero, obiettivi di salvataggio e ondate nemiche basate sui periodi.
+
+La serie continuò con Time Pilot '84 (1984, arcade, Konami GX388 hardware, MSX), spostandosi verso combattimenti futuristici pur mantenendo la struttura di shooting in arena aperta. Entrambi i giochi apparvero poi in compilation arcade Konami, preservando il loro formato shooter rapido a stage.</CustomColDescription>
+
+<CustomColDescription lang="pt">Time Pilot é um shooter multidirecional da Konami, centrado num piloto de caça que viaja por diferentes eras de combate aéreo. Time Pilot (1982, arcade, Konami Scramble hardware, ColecoVision, Atari 2600, MSX) usava combates aéreos com deslocamento livre, alvos de resgate e vagas inimigas baseadas em períodos.
+
+A série continuou com Time Pilot '84 (1984, arcade, Konami GX388 hardware, MSX), avançando para combate futurista enquanto mantinha a estrutura de tiro em arena aberta. Ambos os jogos apareceram mais tarde em compilações arcade da Konami, preservando o seu formato de shooter rápido por stages.</CustomColDescription>
+
+<CustomColDescription lang="de">Time Pilot ist ein multidirektionaler Shooter von Konami, zentriert auf einen Kampfpiloten, der durch verschiedene Epochen des Luftkampfs reist. Time Pilot (1982, arcade, Konami Scramble hardware, ColecoVision, Atari 2600, MSX) nutzte frei scrollende Luftkämpfe, Rettungsziele und zeitperiodenbasierte Gegnerwellen.
+
+Die Serie wurde mit Time Pilot '84 (1984, arcade, Konami GX388 hardware, MSX) fortgesetzt und verlagerte sich zu futuristischem Kampf, während sie die offene Arena-Shooting-Struktur beibehielt. Beide Spiele erschienen später in Konami-Arcade-Compilations und bewahrten ihr schnelles stagebasiertes Shooter-Format.</CustomColDescription>
+
+<CustomColDescription lang="ru">Time Pilot - многодirectional shooter от Konami, сосредоточенный на пилоте истребителя, путешествующем через разные эпохи воздушного боя. Time Pilot (1982, arcade, Konami Scramble hardware, ColecoVision, Atari 2600, MSX) использовала свободно прокручиваемые dogfights, rescue targets и волны врагов по историческим периодам.
+
+Серия продолжилась Time Pilot '84 (1984, arcade, Konami GX388 hardware, MSX), сместившись к футуристическому бою, но сохранив структуру open arena shooting. Обе игры позже появлялись в arcade-сборниках Konami, сохранив быстрый stage-based shooter format.</CustomColDescription>
+
+<CustomColDescription lang="pl">Time Pilot to wielokierunkowy shooter od Konami, skupiony na pilocie myśliwca podróżującym przez różne epoki walk powietrznych. Time Pilot (1982, arcade, Konami Scramble hardware, ColecoVision, Atari 2600, MSX) używało swobodnie przewijanych dogfights, celów ratunkowych i fal wrogów opartych na okresach.
+
+Seria była kontynuowana przez Time Pilot '84 (1984, arcade, Konami GX388 hardware, MSX), przechodząc ku futurystycznej walce, ale zachowując strukturę open arena shooting. Obie gry później pojawiały się w kompilacjach arcade Konami, zachowując szybki stage-based shooter format.</CustomColDescription>
+
+<CustomColDescription lang="ja">Time PilotはKonamiによる多方向shooterで、戦闘機パイロットが異なる時代の空中戦を旅する内容を中心にしている。Time Pilot (1982, arcade, Konami Scramble hardware, ColecoVision, Atari 2600, MSX)は、自由スクロールのdogfights、救出目標、時代別の敵の波を使っていた。
+
+シリーズはTime Pilot '84 (1984, arcade, Konami GX388 hardware, MSX)へ続き、未来的な戦闘へ移りながらも、open arena shooting構造を保った。両作は後にKonamiのarcadeコンピレーションにも収録され、速いstage-based shooter formatを残している。</CustomColDescription>
+
+</variables>
+</theme>

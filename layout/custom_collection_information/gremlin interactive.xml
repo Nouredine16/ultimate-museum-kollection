@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gremlin Interactive</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Gremlin Interactive</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Gremlin Interactive was founded in Sheffield in 1984 as Gremlin Graphics, becoming one of the notable British home-computer publishers. Early releases included Wanted: Monty Mole (1984, ZX Spectrum, Commodore 64), Thing on a Spring (1985, Commodore 64), Bounder (1985, Commodore 64, ZX Spectrum) and Monty on the Run (1985, ZX Spectrum, Commodore 64).
+
+The company expanded across 8-bit, 16-bit and PC systems with titles such as Trailblazer (1986, Commodore 64), Jack the Nipper (1986, ZX Spectrum, Commodore 64), Lotus Esprit Turbo Challenge (1990, Amiga, Atari ST), Zool (1992, Amiga, Mega Drive) and Premier Manager (1992, Amiga, DOS).
+
+Gremlin later moved into 3D sports, racing and console publishing with Actua Soccer (1995, PlayStation, Windows), Hardcore 4X4 (1996, PlayStation, Saturn), Motorhead (1998, Windows, PlayStation) and Hogs of War (2000, PlayStation, Windows). Infogrames acquired the company in 1999, and the Gremlin name disappeared soon after.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gremlin Interactive a été fondé à Sheffield en 1984 sous le nom Gremlin Graphics, devenant l'un des éditeurs britanniques notables sur ordinateurs familiaux. Les premières sorties incluent Wanted: Monty Mole (1984, ZX Spectrum, Commodore 64), Thing on a Spring (1985, Commodore 64), Bounder (1985, Commodore 64, ZX Spectrum) et Monty on the Run (1985, ZX Spectrum, Commodore 64).
+
+La société s'est développée sur systèmes 8-bit, 16-bit et PC avec des titres comme Trailblazer (1986, Commodore 64), Jack the Nipper (1986, ZX Spectrum, Commodore 64), Lotus Esprit Turbo Challenge (1990, Amiga, Atari ST), Zool (1992, Amiga, Mega Drive) et Premier Manager (1992, Amiga, DOS).
+
+Gremlin s'est ensuite orienté vers le sport 3D, la course et l'édition console avec Actua Soccer (1995, PlayStation, Windows), Hardcore 4X4 (1996, PlayStation, Saturn), Motorhead (1998, Windows, PlayStation) et Hogs of War (2000, PlayStation, Windows). Infogrames a acquis la société en 1999, et le nom Gremlin a disparu peu après.</CustomColDescription>
+
+<CustomColDescription lang="es">Gremlin Interactive fue fundada en Sheffield en 1984 como Gremlin Graphics, convirtiéndose en uno de los editores británicos destacados de ordenadores domésticos. Los primeros lanzamientos incluyeron Wanted: Monty Mole (1984, ZX Spectrum, Commodore 64), Thing on a Spring (1985, Commodore 64), Bounder (1985, Commodore 64, ZX Spectrum) y Monty on the Run (1985, ZX Spectrum, Commodore 64).
+
+La compañía se expandió por sistemas 8-bit, 16-bit y PC con títulos como Trailblazer (1986, Commodore 64), Jack the Nipper (1986, ZX Spectrum, Commodore 64), Lotus Esprit Turbo Challenge (1990, Amiga, Atari ST), Zool (1992, Amiga, Mega Drive) y Premier Manager (1992, Amiga, DOS).
+
+Gremlin se movió después hacia deportes 3D, carreras y publicación en consola con Actua Soccer (1995, PlayStation, Windows), Hardcore 4X4 (1996, PlayStation, Saturn), Motorhead (1998, Windows, PlayStation) y Hogs of War (2000, PlayStation, Windows). Infogrames adquirió la compañía en 1999, y el nombre Gremlin desapareció poco después.</CustomColDescription>
+
+<CustomColDescription lang="it">Gremlin Interactive fu fondata a Sheffield nel 1984 come Gremlin Graphics, diventando uno dei notevoli publisher britannici per home computer. Le prime uscite inclusero Wanted: Monty Mole (1984, ZX Spectrum, Commodore 64), Thing on a Spring (1985, Commodore 64), Bounder (1985, Commodore 64, ZX Spectrum) e Monty on the Run (1985, ZX Spectrum, Commodore 64).
+
+La compagnia si espanse su sistemi 8-bit, 16-bit e PC con titoli come Trailblazer (1986, Commodore 64), Jack the Nipper (1986, ZX Spectrum, Commodore 64), Lotus Esprit Turbo Challenge (1990, Amiga, Atari ST), Zool (1992, Amiga, Mega Drive) e Premier Manager (1992, Amiga, DOS).
+
+Gremlin si spostò poi verso sport 3D, corse e pubblicazione console con Actua Soccer (1995, PlayStation, Windows), Hardcore 4X4 (1996, PlayStation, Saturn), Motorhead (1998, Windows, PlayStation) e Hogs of War (2000, PlayStation, Windows). Infogrames acquisì la compagnia nel 1999, e il nome Gremlin scomparve poco dopo.</CustomColDescription>
+
+<CustomColDescription lang="pt">A Gremlin Interactive foi fundada em Sheffield em 1984 como Gremlin Graphics, tornando-se uma das notáveis editoras britânicas de computadores domésticos. Os primeiros lançamentos incluíram Wanted: Monty Mole (1984, ZX Spectrum, Commodore 64), Thing on a Spring (1985, Commodore 64), Bounder (1985, Commodore 64, ZX Spectrum) e Monty on the Run (1985, ZX Spectrum, Commodore 64).
+
+A empresa expandiu-se por sistemas 8-bit, 16-bit e PC com títulos como Trailblazer (1986, Commodore 64), Jack the Nipper (1986, ZX Spectrum, Commodore 64), Lotus Esprit Turbo Challenge (1990, Amiga, Atari ST), Zool (1992, Amiga, Mega Drive) e Premier Manager (1992, Amiga, DOS).
+
+A Gremlin passou depois para desporto 3D, corridas e publicação em consola com Actua Soccer (1995, PlayStation, Windows), Hardcore 4X4 (1996, PlayStation, Saturn), Motorhead (1998, Windows, PlayStation) e Hogs of War (2000, PlayStation, Windows). A Infogrames adquiriu a empresa em 1999, e o nome Gremlin desapareceu pouco depois.</CustomColDescription>
+
+<CustomColDescription lang="de">Gremlin Interactive wurde 1984 in Sheffield als Gremlin Graphics gegründet und wurde zu einem der bemerkenswerten britischen Heimcomputer-Publisher. Frühe Veröffentlichungen waren Wanted: Monty Mole (1984, ZX Spectrum, Commodore 64), Thing on a Spring (1985, Commodore 64), Bounder (1985, Commodore 64, ZX Spectrum) und Monty on the Run (1985, ZX Spectrum, Commodore 64).
+
+Das Unternehmen expandierte über 8-bit-, 16-bit- und PC-Systeme mit Titeln wie Trailblazer (1986, Commodore 64), Jack the Nipper (1986, ZX Spectrum, Commodore 64), Lotus Esprit Turbo Challenge (1990, Amiga, Atari ST), Zool (1992, Amiga, Mega Drive) und Premier Manager (1992, Amiga, DOS).
+
+Gremlin wechselte später zu 3D-Sport, Rennspielen und Konsolen-Publishing mit Actua Soccer (1995, PlayStation, Windows), Hardcore 4X4 (1996, PlayStation, Saturn), Motorhead (1998, Windows, PlayStation) und Hogs of War (2000, PlayStation, Windows). Infogrames übernahm das Unternehmen 1999, und der Name Gremlin verschwand kurz darauf.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gremlin Interactive была основана в Шеффилде в 1984 году как Gremlin Graphics, став одним из заметных британских издателей для домашних компьютеров. Ранние релизы включали Wanted: Monty Mole (1984, ZX Spectrum, Commodore 64), Thing on a Spring (1985, Commodore 64), Bounder (1985, Commodore 64, ZX Spectrum) и Monty on the Run (1985, ZX Spectrum, Commodore 64).
+
+Компания расширилась на 8-bit, 16-bit и PC-системы с такими играми, как Trailblazer (1986, Commodore 64), Jack the Nipper (1986, ZX Spectrum, Commodore 64), Lotus Esprit Turbo Challenge (1990, Amiga, Atari ST), Zool (1992, Amiga, Mega Drive) и Premier Manager (1992, Amiga, DOS).
+
+Позже Gremlin перешла к 3D-спорту, гонкам и консольному изданию с Actua Soccer (1995, PlayStation, Windows), Hardcore 4X4 (1996, PlayStation, Saturn), Motorhead (1998, Windows, PlayStation) и Hogs of War (2000, PlayStation, Windows). Infogrames приобрела компанию в 1999 году, и имя Gremlin вскоре исчезло.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gremlin Interactive zostało założone w Sheffield w 1984 roku jako Gremlin Graphics, stając się jednym z ważniejszych brytyjskich wydawców na komputery domowe. Wczesne wydania obejmowały Wanted: Monty Mole (1984, ZX Spectrum, Commodore 64), Thing on a Spring (1985, Commodore 64), Bounder (1985, Commodore 64, ZX Spectrum) i Monty on the Run (1985, ZX Spectrum, Commodore 64).
+
+Firma rozszerzyła się na systemy 8-bit, 16-bit i PC z tytułami takimi jak Trailblazer (1986, Commodore 64), Jack the Nipper (1986, ZX Spectrum, Commodore 64), Lotus Esprit Turbo Challenge (1990, Amiga, Atari ST), Zool (1992, Amiga, Mega Drive) i Premier Manager (1992, Amiga, DOS).
+
+Gremlin później przeszło w sport 3D, wyścigi i wydawanie konsolowe z Actua Soccer (1995, PlayStation, Windows), Hardcore 4X4 (1996, PlayStation, Saturn), Motorhead (1998, Windows, PlayStation) i Hogs of War (2000, PlayStation, Windows). Infogrames przejęło firmę w 1999 roku, a nazwa Gremlin zniknęła niedługo później.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gremlin Interactiveは1984年にシェフィールドでGremlin Graphicsとして設立され、イギリスの注目すべき家庭用コンピューター向けパブリッシャーの一つになった。初期作には Wanted: Monty Mole (1984, ZX Spectrum, Commodore 64)、Thing on a Spring (1985, Commodore 64)、Bounder (1985, Commodore 64, ZX Spectrum)、Monty on the Run (1985, ZX Spectrum, Commodore 64) がある。
+
+同社は Trailblazer (1986, Commodore 64)、Jack the Nipper (1986, ZX Spectrum, Commodore 64)、Lotus Esprit Turbo Challenge (1990, Amiga, Atari ST)、Zool (1992, Amiga, Mega Drive)、Premier Manager (1992, Amiga, DOS) で8-bit、16-bit、PCシステムへ広がった。
+
+Gremlinはその後、Actua Soccer (1995, PlayStation, Windows)、Hardcore 4X4 (1996, PlayStation, Saturn)、Motorhead (1998, Windows, PlayStation)、Hogs of War (2000, PlayStation, Windows) で3Dスポーツ、レース、コンソール出版へ移った。Infogramesは1999年に同社を買収し、Gremlinの名前はまもなく消えた。</CustomColDescription>
+
+</variables>
+</theme>

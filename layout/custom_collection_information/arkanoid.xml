@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Arkanoid</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Taito</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Arkanoid is a breakout-style arcade game series developed and published by Taito, debuting in 1986 in arcades.
+
+The series includes Arkanoid (1986), Arkanoid: Revenge of Doh (1987), and numerous later entries such as Arkanoid Returns (1997) and modern adaptations on various platforms. It builds upon the classic Breakout formula, introducing power-ups, varied stage designs, and boss encounters.
+
+Known for its addictive gameplay and innovative mechanics, Arkanoid became one of the most influential brick-breaking games and a major success for Taito in arcades and home systems.</CustomColDescription>
+
+<CustomColDescription lang="pl">Arkanoid to seria gier arcade typu breakout opracowana i wydana przez Taito, która zadebiutowała w 1986 roku w salonach arcade.
+
+Seria obejmuje Arkanoid (1986), Arkanoid: Revenge of Doh (1987) oraz liczne późniejsze odsłony, takie jak Arkanoid Returns (1997) i nowoczesne adaptacje. Rozwija klasyczną formułę Breakout, wprowadzając bonusy, zróżnicowane poziomy i walki z bossami.
+
+Seria znana jest z uzależniającej rozgrywki i innowacyjnych mechanik, stając się jednym z najbardziej wpływowych przedstawicieli gatunku.</CustomColDescription>
+
+<CustomColDescription lang="ru">Arkanoid — это серия аркадных игр в стиле Breakout, разработанная и изданная Taito, дебютировавшая в 1986 году в аркадных автоматах.
+
+В серию входят Arkanoid (1986), Arkanoid: Revenge of Doh (1987), а также более поздние части, такие как Arkanoid Returns (1997) и современные версии. Игра развивает формулу Breakout, добавляя бонусы, разнообразные уровни и сражения с боссами.
+
+Серия известна своей захватывающей механикой и оказала большое влияние на жанр.</CustomColDescription>
+
+<CustomColDescription lang="es">Arkanoid es una serie de juegos arcade de estilo breakout desarrollada y publicada por Taito, que debutó en 1986 en recreativas.
+
+La serie incluye Arkanoid (1986), Arkanoid: Revenge of Doh (1987) y numerosas entregas posteriores como Arkanoid Returns (1997) y adaptaciones modernas. Amplía la fórmula clásica de Breakout introduciendo potenciadores, niveles variados y jefes.
+
+La serie es conocida por su jugabilidad adictiva y su influencia en el género de romper bloques.</CustomColDescription>
+
+<CustomColDescription lang="de">Arkanoid ist eine Arcade-Spielreihe im Breakout-Stil, die von Taito entwickelt und veröffentlicht wurde und 1986 in Spielhallen debütierte.
+
+Zur Serie gehören Arkanoid (1986), Arkanoid: Revenge of Doh (1987) sowie spätere Titel wie Arkanoid Returns (1997) und moderne Umsetzungen. Sie erweitert das klassische Breakout-Prinzip durch Power-ups, abwechslungsreiche Level und Bosskämpfe.
+
+Die Reihe ist bekannt für ihr süchtig machendes Gameplay und ihren großen Einfluss auf das Genre.</CustomColDescription>
+
+<CustomColDescription lang="fr">Arkanoid est une série de jeux d’arcade de type casse-briques développée et éditée par Taito, lancée en 1986 en arcade.
+
+La série comprend Arkanoid (1986), Arkanoid: Revenge of Doh (1987) ainsi que de nombreux épisodes ultérieurs comme Arkanoid Returns (1997) et des adaptations modernes. Elle reprend le concept de Breakout en y ajoutant des bonus, des niveaux variés et des boss.
+
+La série est connue pour son gameplay addictif et son influence majeure sur le genre des jeux de casse-briques.</CustomColDescription>
+
+<CustomColDescription lang="it">Arkanoid è una serie di giochi arcade in stile breakout sviluppata e pubblicata da Taito, che ha debuttato nel 1986 nelle sale giochi.
+
+La serie include Arkanoid (1986), Arkanoid: Revenge of Doh (1987) e numerosi titoli successivi come Arkanoid Returns (1997) e adattamenti moderni. Espande la formula classica di Breakout introducendo power-up, livelli vari e boss.
+
+La serie è nota per il gameplay coinvolgente e per la sua influenza sul genere.</CustomColDescription>
+
+<CustomColDescription lang="pt">Arkanoid é uma série de jogos arcade no estilo breakout desenvolvida e publicada pela Taito, que estreou em 1986 nas arcades.
+
+A série inclui Arkanoid (1986), Arkanoid: Revenge of Doh (1987) e várias entradas posteriores como Arkanoid Returns (1997) e adaptações modernas. Expande a fórmula clássica de Breakout com power-ups, níveis variados e bosses.
+
+A série é conhecida pela jogabilidade viciante e pela sua grande influência no género.</CustomColDescription>
+
+<CustomColDescription lang="nl">Arkanoid is een arcadegame-reeks in breakout-stijl ontwikkeld en uitgegeven door Taito, die in 1986 debuteerde in speelhallen.
+
+De serie omvat Arkanoid (1986), Arkanoid: Revenge of Doh (1987) en latere titels zoals Arkanoid Returns (1997) en moderne adaptaties. Het bouwt voort op de klassieke Breakout-formule met power-ups, gevarieerde levels en eindbazen.
+
+De reeks staat bekend om zijn verslavende gameplay en invloed op het genre van brick-breaking games.</CustomColDescription>
+
+<CustomColDescription lang="ja">アルカノイドは、タイトーによって開発・発売されたブロック崩し型アーケードゲームシリーズで、1986年に登場しました。
+
+シリーズにはアルカノイド（1986年）、アルカノイド リベンジ オブ ドー（1987年）、アルカノイド リターンズ（1997年）などがあり、後に様々なプラットフォームで展開されました。ブロック崩しの基本に加え、パワーアップや多彩なステージ、ボス戦などが特徴です。
+
+中毒性の高いゲームプレイと革新的な要素で知られ、ブロック崩しジャンルに大きな影響を与えたシリーズです。</CustomColDescription>
+
+</variables>
+</theme>

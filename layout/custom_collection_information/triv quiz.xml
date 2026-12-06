@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Triv Quiz</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Status Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Triv Quiz is a series of arcade trivia games developed and published by Status Games, beginning with Triv Quiz (1984, Arcade) and Triv Two (1984, Arcade). The games challenge players with multiple-choice questions covering general knowledge, entertainment, sports and other popular subjects.
+
+Triv Four (1985, Arcade), Triv Five Special Edition (1985, Arcade) and Super Triv-Quiz (1985, Arcade) continued the formula with new question sets. Super Triv II (1986, Arcade) and Super Triv III (1988, Arcade) later extended the series while retaining its straightforward coin-operated quiz gameplay.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Triv Quiz est une série de jeux de quiz d'arcade développée et éditée par Status Games, débutant avec Triv Quiz (1984, Arcade) et Triv Two (1984, Arcade). Les jeux proposent aux joueurs des questions à choix multiples portant sur la culture générale, le divertissement, le sport et d'autres sujets populaires.
+
+Triv Four (1985, Arcade), Triv Five Special Edition (1985, Arcade) et Super Triv-Quiz (1985, Arcade) ont poursuivi la formule avec de nouvelles séries de questions. Super Triv II (1986, Arcade) et Super Triv III (1988, Arcade) ont ensuite prolongé la série tout en conservant son gameplay de quiz simple conçu pour les bornes à monnayeur.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Triv Quiz es una serie de juegos de preguntas y respuestas para arcade desarrollada y publicada por Status Games, que comenzó con Triv Quiz (1984, Arcade) y Triv Two (1984, Arcade). Los juegos desafían a los jugadores con preguntas de opción múltiple sobre cultura general, entretenimiento, deportes y otros temas populares.
+
+Triv Four (1985, Arcade), Triv Five Special Edition (1985, Arcade) y Super Triv-Quiz (1985, Arcade) continuaron la fórmula con nuevos conjuntos de preguntas. Super Triv II (1986, Arcade) y Super Triv III (1988, Arcade) ampliaron posteriormente la serie manteniendo su sencillo sistema de preguntas y respuestas para máquinas recreativas operadas con monedas.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Triv Quiz è una serie di giochi a quiz arcade sviluppata e pubblicata da Status Games, iniziata con Triv Quiz (1984, Arcade) e Triv Two (1984, Arcade). I giochi propongono ai giocatori domande a scelta multipla su cultura generale, intrattenimento, sport e altri argomenti popolari.
+
+Triv Four (1985, Arcade), Triv Five Special Edition (1985, Arcade) e Super Triv-Quiz (1985, Arcade) continuarono la formula con nuove serie di domande. Super Triv II (1986, Arcade) e Super Triv III (1988, Arcade) ampliarono successivamente la serie mantenendo il suo semplice gameplay a quiz per cabinati a gettoni.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Triv Quiz é uma série de jogos de perguntas e respostas para arcade desenvolvida e publicada pela Status Games, iniciada com Triv Quiz (1984, Arcade) e Triv Two (1984, Arcade). Os jogos desafiam os jogadores com perguntas de escolha múltipla sobre conhecimentos gerais, entretenimento, desporto e outros temas populares.
+
+Triv Four (1985, Arcade), Triv Five Special Edition (1985, Arcade) e Super Triv-Quiz (1985, Arcade) deram continuidade à fórmula com novos conjuntos de perguntas. Super Triv II (1986, Arcade) e Super Triv III (1988, Arcade) ampliaram posteriormente a série, mantendo a sua jogabilidade simples de quiz para máquinas operadas por moedas.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Triv Quiz ist eine von Status Games entwickelte und veröffentlichte Reihe von Arcade-Quizspielen, die mit Triv Quiz (1984, Arcade) und Triv Two (1984, Arcade) begann. Die Spiele stellen den Spielern Multiple-Choice-Fragen zu Allgemeinwissen, Unterhaltung, Sport und anderen populären Themen.
+
+Triv Four (1985, Arcade), Triv Five Special Edition (1985, Arcade) und Super Triv-Quiz (1985, Arcade) führten das Konzept mit neuen Fragensätzen fort. Super Triv II (1986, Arcade) und Super Triv III (1988, Arcade) erweiterten die Reihe später und behielten dabei das unkomplizierte münzbetriebene Quiz-Gameplay bei.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Triv Quiz — серия аркадных викторин, разработанная и изданная Status Games, начало которой положили Triv Quiz (1984, Arcade) и Triv Two (1984, Arcade). Игры предлагают игрокам вопросы с несколькими вариантами ответов на темы общих знаний, развлечений, спорта и других популярных областей.
+
+Triv Four (1985, Arcade), Triv Five Special Edition (1985, Arcade) и Super Triv-Quiz (1985, Arcade) продолжили эту формулу с новыми наборами вопросов. Super Triv II (1986, Arcade) и Super Triv III (1988, Arcade) позднее расширили серию, сохранив простой формат викторины для монетных аркадных автоматов.</CustomColDescription>
+
+
+</variables>
+</theme>

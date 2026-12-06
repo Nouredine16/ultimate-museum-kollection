@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Lightgun Games</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Jeux de Pistolet Optique</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Juegos de Pistola Óptica</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Giochi con Pistola Ottica</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Jogos de Pistola Óptica</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Lightgun-Spiele</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Игры cо Световым Пистолетом</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Gry z Pistoletem Świetlnym</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">ライトガンゲーム</AutoColName>
+
+<AutoColDescription>Automatic game list. Got an itchy trigger finger? Then you've come to the right place to satisfy your cravings!
+</AutoColDescription>
+
+<AutoColDescription lang="pl">Automatyczna lista gier. Masz swędzący palec u nogi? W takim razie trafiłeś we właściwe miejsce, aby zaspokoić swoje pragnienia!
+</AutoColDescription>
+
+<AutoColDescription lang="ru">Автоматический список игр. У вас чешется палец? Тогда вы пришли в правильное место, чтобы удовлетворить свои желания!
+</AutoColDescription>
+
+<AutoColDescription lang="es">Lista automática de juegos. ¿Le pica el dedo en el gatillo? Entonces ha venido al lugar adecuado para satisfacer sus ansias.
+</AutoColDescription>
+
+<AutoColDescription lang="de">Automatische Liste von Spielen. Juckt es Sie in den Fingern, den Abzug zu betätigen? Dann sind Sie hier genau richtig, um Ihre Lust zu befriedigen!
+</AutoColDescription>
+
+<AutoColDescription lang="fr">Liste de jeux automatique. Vous avez la gâchette qui démange ? Alors vous êtes au bon endroit pour satisfaire vos envies !
+</AutoColDescription>
+
+<AutoColDescription lang="it">Elenco automatico dei giochi. Vi prude il dito del grilletto? Allora siete nel posto giusto per soddisfare le vostre voglie!
+</AutoColDescription>
+
+<AutoColDescription lang="pt">Lista de jogos automática. Tem comichão no dedo do gatilho? Então veio ao lugar certo para satisfazer os seus desejos!
+</AutoColDescription>
+
+<AutoColDescription lang="nl">Automatische spelletjeslijst. Heb je een jeukende vinger? Dan ben je op de juiste plaats om je verlangens te bevredigen!
+</AutoColDescription>
+
+<AutoColDescription lang="ja">自動ゲームリスト。トリガーフィンガーが痒い？それなら、あなたの欲求を満たすために正しい場所に来たんだ!
+</AutoColDescription>
+
+</variables>
+</theme>

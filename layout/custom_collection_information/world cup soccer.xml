@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>World Cup Soccer</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>wr</CustomColRegion>
+
+<CustomColDescription>World Cup Soccer is a football game collection tied to FIFA World Cup-style tournament play, national teams and arcade or console interpretations of international competition. Early examples include World Cup Soccer (1985, arcade), World Cup Italia '90 (1990, Master System, Mega Drive) and World Cup USA '94 (1994, SNES, Mega Drive, Game Boy, PC).
+
+The name appears across different publishers rather than one continuous series, with entries focused on quick matches, tournament brackets and national squads. It fits a broader group of licensed or World Cup-inspired football games before later FIFA-branded releases became dominant.</CustomColDescription>
+
+<CustomColDescription lang="fr">World Cup Soccer est une collection de jeux de football liée aux tournois de style FIFA World Cup, aux équipes nationales et aux interprétations arcade ou console de la compétition internationale. Les premiers exemples incluent World Cup Soccer (1985, arcade), World Cup Italia '90 (1990, Master System, Mega Drive) et World Cup USA '94 (1994, SNES, Mega Drive, Game Boy, PC).
+
+Le nom apparaît chez différents éditeurs plutôt que dans une série continue, avec des jeux centrés sur les matchs rapides, les tableaux de tournoi et les sélections nationales. Il s'inscrit dans un groupe plus large de jeux de football licenciés ou inspirés de la World Cup avant que les sorties marquées FIFA ne deviennent dominantes.</CustomColDescription>
+
+<CustomColDescription lang="es">World Cup Soccer es una colección de juegos de fútbol vinculada a torneos de estilo FIFA World Cup, selecciones nacionales e interpretaciones arcade o de consola de la competición internacional. Los primeros ejemplos incluyen World Cup Soccer (1985, arcade), World Cup Italia '90 (1990, Master System, Mega Drive) y World Cup USA '94 (1994, SNES, Mega Drive, Game Boy, PC).
+
+El nombre aparece con distintos editores más que como una serie continua, con entregas centradas en partidos rápidos, cuadros de torneo y selecciones nacionales. Encaja en un grupo más amplio de juegos de fútbol con licencia o inspirados en la World Cup antes de que los lanzamientos con marca FIFA se volvieran dominantes.</CustomColDescription>
+
+<CustomColDescription lang="it">World Cup Soccer è una raccolta di giochi di calcio legata ai tornei in stile FIFA World Cup, alle nazionali e a interpretazioni arcade o console della competizione internazionale. I primi esempi includono World Cup Soccer (1985, arcade), World Cup Italia '90 (1990, Master System, Mega Drive) e World Cup USA '94 (1994, SNES, Mega Drive, Game Boy, PC).
+
+Il nome appare con editori diversi più che come una serie continua, con titoli centrati su partite rapide, tabelloni di torneo e squadre nazionali. Rientra in un gruppo più ampio di giochi di calcio con licenza o ispirati alla World Cup prima che le uscite a marchio FIFA diventassero dominanti.</CustomColDescription>
+
+<CustomColDescription lang="pt">World Cup Soccer é uma coleção de jogos de futebol ligada a torneios ao estilo FIFA World Cup, seleções nacionais e interpretações arcade ou de consola da competição internacional. Os primeiros exemplos incluem World Cup Soccer (1985, arcade), World Cup Italia '90 (1990, Master System, Mega Drive) e World Cup USA '94 (1994, SNES, Mega Drive, Game Boy, PC).
+
+O nome aparece entre diferentes editoras em vez de uma série contínua, com entradas focadas em partidas rápidas, quadros de torneio e seleções nacionais. Encaixa num grupo mais amplo de jogos de futebol licenciados ou inspirados na World Cup antes de os lançamentos com marca FIFA se tornarem dominantes.</CustomColDescription>
+
+<CustomColDescription lang="de">World Cup Soccer ist eine Fußballspielesammlung, verbunden mit FIFA-World-Cup-artigem Turnierspiel, Nationalteams und Arcade- oder Konsoleninterpretationen internationaler Wettbewerbe. Frühe Beispiele umfassen World Cup Soccer (1985, Arcade), World Cup Italia '90 (1990, Master System, Mega Drive) und World Cup USA '94 (1994, SNES, Mega Drive, Game Boy, PC).
+
+Der Name erscheint bei verschiedenen Publishern statt als durchgehende Serie, mit Spielen rund um schnelle Partien, Turnierbäume und Nationalmannschaften. Er gehört zu einer breiteren Gruppe lizenzierter oder von der World Cup inspirierter Fußballspiele, bevor spätere FIFA-Markenveröffentlichungen dominant wurden.</CustomColDescription>
+
+<CustomColDescription lang="ru">World Cup Soccer - это коллекция футбольных игр, связанная с турнирами в стиле FIFA World Cup, национальными сборными и аркадными или консольными интерпретациями международных соревнований. Ранние примеры включают World Cup Soccer (1985, arcade), World Cup Italia '90 (1990, Master System, Mega Drive) и World Cup USA '94 (1994, SNES, Mega Drive, Game Boy, PC).
+
+Название появлялось у разных издателей, а не как единая непрерывная серия, с играми, сосредоточенными на быстрых матчах, турнирных сетках и национальных составах. Оно относится к более широкой группе лицензированных или вдохновленных World Cup футбольных игр до того, как релизы под брендом FIFA стали доминирующими.</CustomColDescription>
+
+<CustomColDescription lang="pl">World Cup Soccer to kolekcja gier piłkarskich związana z turniejami w stylu FIFA World Cup, reprezentacjami narodowymi oraz arcade'owymi lub konsolowymi interpretacjami międzynarodowej rywalizacji. Wczesne przykłady obejmują World Cup Soccer (1985, arcade), World Cup Italia '90 (1990, Master System, Mega Drive) i World Cup USA '94 (1994, SNES, Mega Drive, Game Boy, PC).
+
+Nazwa pojawia się u różnych wydawców zamiast jako jedna ciągła seria, z grami skupionymi na szybkich meczach, drabinkach turniejowych i składach narodowych. Pasuje do szerszej grupy licencjonowanych lub inspirowanych World Cup gier piłkarskich, zanim późniejsze wydania oznaczone marką FIFA stały się dominujące.</CustomColDescription>
+
+<CustomColDescription lang="ja">World Cup Soccerは、FIFA World Cup風のトーナメントプレイ、各国代表チーム、国際大会をアーケードやコンソール向けに解釈したサッカーゲームコレクションである。初期の例にはWorld Cup Soccer (1985, arcade)、World Cup Italia '90 (1990, Master System, Mega Drive)、World Cup USA '94 (1994, SNES, Mega Drive, Game Boy, PC)がある。
+
+この名称は一つの連続したシリーズというより、複数の出版社の作品に現れ、短い試合、トーナメント表、代表チームに焦点を置いていた。後にFIFAブランドのリリースが主流になる前の、ライセンス付きまたはWorld Cupに着想を得たサッカーゲーム群に含まれる。</CustomColDescription>
+
+</variables>
+</theme>

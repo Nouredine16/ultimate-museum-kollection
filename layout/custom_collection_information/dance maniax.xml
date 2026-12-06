@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dance ManiaX</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>KONAMI</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Dance Maniax is a BEMANI rhythm game series published by Konami, beginning with Dance Maniax (2000, Arcade – Konami BEMANI System 573 Digital). Players move their hands above and below infrared sensors in time with scrolling notes, creating a distinctive touch-free dance system. Dance Freaks was released as a Korean version with a different song selection.
+
+Dance Maniax 2ndMIX (2000, Arcade – Konami BEMANI System 573 Digital) expanded the game with more than 50 songs, additional modes and new routines. Dance Maniax 2ndMIX append J-PARADISE (2001, Arcade – Konami BEMANI System 573 Digital) followed with additional Japanese pop music and courses.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Dance Maniax est une série de jeux de rythme BEMANI éditée par Konami, débutant avec Dance Maniax (2000, Arcade – Konami BEMANI System 573 Digital). Les joueurs déplacent leurs mains au-dessus et en dessous de capteurs infrarouges au rythme des notes qui défilent, créant un système de danse distinctif sans contact. Dance Freaks est sorti comme version coréenne avec une sélection de morceaux différente.
+
+Dance Maniax 2ndMIX (2000, Arcade – Konami BEMANI System 573 Digital) a enrichi le jeu avec plus de 50 morceaux, des modes supplémentaires et de nouvelles chorégraphies. Dance Maniax 2ndMIX append J-PARADISE (2001, Arcade – Konami BEMANI System 573 Digital) a suivi avec davantage de musique pop japonaise et de parcours.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Dance Maniax es una serie de juegos de ritmo BEMANI publicada por Konami, que comenzó con Dance Maniax (2000, Arcade – Konami BEMANI System 573 Digital). Los jugadores mueven las manos por encima y por debajo de sensores infrarrojos al ritmo de las notas que se desplazan, creando un característico sistema de baile sin contacto. Dance Freaks fue lanzado como una versión coreana con una selección de canciones diferente.
+
+Dance Maniax 2ndMIX (2000, Arcade – Konami BEMANI System 573 Digital) amplió el juego con más de 50 canciones, modos adicionales y nuevas rutinas. Dance Maniax 2ndMIX append J-PARADISE (2001, Arcade – Konami BEMANI System 573 Digital) le siguió con más música pop japonesa y recorridos.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Dance Maniax è una serie di giochi ritmici BEMANI pubblicata da Konami, iniziata con Dance Maniax (2000, Arcade – Konami BEMANI System 573 Digital). I giocatori muovono le mani sopra e sotto sensori a infrarossi seguendo le note che scorrono, creando un caratteristico sistema di danza senza contatto. Dance Freaks fu pubblicato come versione coreana con una diversa selezione di brani.
+
+Dance Maniax 2ndMIX (2000, Arcade – Konami BEMANI System 573 Digital) ampliò il gioco con più di 50 brani, modalità aggiuntive e nuove coreografie. Dance Maniax 2ndMIX append J-PARADISE (2001, Arcade – Konami BEMANI System 573 Digital) seguì con ulteriore musica pop giapponese e percorsi.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Dance Maniax é uma série de jogos de ritmo BEMANI publicada pela Konami, iniciada com Dance Maniax (2000, Arcade – Konami BEMANI System 573 Digital). Os jogadores movimentam as mãos acima e abaixo de sensores infravermelhos ao ritmo das notas que percorrem o ecrã, criando um sistema de dança distinto sem contacto. Dance Freaks foi lançado como uma versão coreana com uma seleção de músicas diferente.
+
+Dance Maniax 2ndMIX (2000, Arcade – Konami BEMANI System 573 Digital) expandiu o jogo com mais de 50 músicas, modos adicionais e novas coreografias. Dance Maniax 2ndMIX append J-PARADISE (2001, Arcade – Konami BEMANI System 573 Digital) surgiu depois com mais música pop japonesa e percursos.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Dance Maniax ist eine von Konami veröffentlichte BEMANI-Rhythmusspielserie, die mit Dance Maniax (2000, Arcade – Konami BEMANI System 573 Digital) begann. Die Spieler bewegen ihre Hände im Takt der vorbeilaufenden Noten über und unter Infrarotsensoren und erzeugen so ein charakteristisches berührungsloses Tanzsystem. Dance Freaks erschien als koreanische Version mit einer anderen Songauswahl.
+
+Dance Maniax 2ndMIX (2000, Arcade – Konami BEMANI System 573 Digital) erweiterte das Spiel um mehr als 50 Songs, zusätzliche Modi und neue Choreografien. Dance Maniax 2ndMIX append J-PARADISE (2001, Arcade – Konami BEMANI System 573 Digital) folgte mit weiterer japanischer Popmusik und zusätzlichen Kursen.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Dance Maniax — серия ритм-игр BEMANI, издаваемая Konami и начавшаяся с Dance Maniax (2000, Arcade – Konami BEMANI System 573 Digital). Игроки двигают руками над и под инфракрасными датчиками в ритме движущихся нот, создавая характерную бесконтактную систему танца. Dance Freaks была выпущена как корейская версия с другим набором композиций.
+
+Dance Maniax 2ndMIX (2000, Arcade – Konami BEMANI System 573 Digital) расширила игру более чем 50 композициями, дополнительными режимами и новыми хореографиями. Dance Maniax 2ndMIX append J-PARADISE (2001, Arcade – Konami BEMANI System 573 Digital) последовала за ней, добавив больше японской поп-музыки и новых курсов.</CustomColDescription>
+
+
+</variables>
+</theme>

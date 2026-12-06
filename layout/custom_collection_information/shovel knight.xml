@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Shovel Knight</CustomColName>
+
+<CustomColReleaseDate>2014</CustomColReleaseDate>
+
+<CustomColManufacturer>Yacht Club Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Shovel Knight is a retro-styled action-platform series by Yacht Club Games, built around 8-bit aesthetics and tight, DuckTales-inspired gameplay. It began with Shovel Knight: Shovel of Hope (2014, 3DS, Wii U, PC), later expanded as Shovel Knight: Treasure Trove.
+
+Treasure Trove adds Plague of Shadows, Specter of Torment (2017, Switch, PS4, Vita, Xbox One, 3DS, Wii U, PC), King of Cards, and the arena fighter Showdown (2019, Switch, PS4, Xbox One, PC), turning the original release into a multi-campaign collection.
+
+The series later branched into Shovel Knight Pocket Dungeon (2021, Switch, PS4, PC) and Shovel Knight Dig (2022, Switch, PC, iOS), with Dig developed alongside Nitrome and reworking the formula into a downward roguelite platformer.</CustomColDescription>
+
+<CustomColDescription lang="fr">Shovel Knight est une série d'action-platform rétro de Yacht Club Games, construite autour d'une esthétique 8-bit et d'un gameplay précis inspiré de DuckTales. Elle débute avec Shovel Knight: Shovel of Hope (2014, 3DS, Wii U, PC), puis s'élargit avec Shovel Knight: Treasure Trove.
+
+Treasure Trove ajoute Plague of Shadows, Specter of Torment (2017, Switch, PS4, Vita, Xbox One, 3DS, Wii U, PC), King of Cards, et le jeu de combat en arène Showdown (2019, Switch, PS4, Xbox One, PC), transformant la sortie originale en collection à campagnes multiples.
+
+La série s'est ensuite diversifiée avec Shovel Knight Pocket Dungeon (2021, Switch, PS4, PC) et Shovel Knight Dig (2022, Switch, PC, iOS), Dig étant développé avec Nitrome et réinventant la formule sous la forme d'un platformer roguelite en descente.</CustomColDescription>
+
+<CustomColDescription lang="es">Shovel Knight es una serie de action-platform de estilo retro creada por Yacht Club Games, construida en torno a una estética de 8 bits y una jugabilidad precisa inspirada en DuckTales. Comenzó con Shovel Knight: Shovel of Hope (2014, 3DS, Wii U, PC), y más tarde se amplió con Shovel Knight: Treasure Trove.
+
+Treasure Trove añade Plague of Shadows, Specter of Torment (2017, Switch, PS4, Vita, Xbox One, 3DS, Wii U, PC), King of Cards y el juego de lucha en arena Showdown (2019, Switch, PS4, Xbox One, PC), convirtiendo el lanzamiento original en una colección con múltiples campañas.
+
+Más adelante, la serie se diversificó con Shovel Knight Pocket Dungeon (2021, Switch, PS4, PC) y Shovel Knight Dig (2022, Switch, PC, iOS), con Dig desarrollado junto a Nitrome y reformulando la propuesta como un roguelite de plataformas en descenso.</CustomColDescription>
+
+<CustomColDescription lang="it">Shovel Knight è una serie action-platform dallo stile rétro di Yacht Club Games, costruita attorno a un'estetica a 8 bit e a un gameplay preciso ispirato a DuckTales. È iniziata con Shovel Knight: Shovel of Hope (2014, 3DS, Wii U, PC), poi ampliata con Shovel Knight: Treasure Trove.
+
+Treasure Trove aggiunge Plague of Shadows, Specter of Torment (2017, Switch, PS4, Vita, Xbox One, 3DS, Wii U, PC), King of Cards e il picchiaduro in arena Showdown (2019, Switch, PS4, Xbox One, PC), trasformando l'uscita originale in una raccolta con più campagne.
+
+La serie si è poi ampliata con Shovel Knight Pocket Dungeon (2021, Switch, PS4, PC) e Shovel Knight Dig (2022, Switch, PC, iOS), con Dig sviluppato insieme a Nitrome e una formula rielaborata come platform roguelite in discesa.</CustomColDescription>
+
+<CustomColDescription lang="pt">Shovel Knight é uma série de ação e plataformas em estilo retro da Yacht Club Games, construída em torno de uma estética 8-bit e de uma jogabilidade precisa inspirada em DuckTales. Começou com Shovel Knight: Shovel of Hope (2014, 3DS, Wii U, PC), depois expandido como Shovel Knight: Treasure Trove.
+
+Treasure Trove adiciona Plague of Shadows, Specter of Torment (2017, Switch, PS4, Vita, Xbox One, 3DS, Wii U, PC), King of Cards e o jogo de luta em arena Showdown (2019, Switch, PS4, Xbox One, PC), transformando o lançamento original numa coleção com várias campanhas.
+
+Mais tarde, a série expandiu-se com Shovel Knight Pocket Dungeon (2021, Switch, PS4, PC) e Shovel Knight Dig (2022, Switch, PC, iOS), com Dig desenvolvido em conjunto com a Nitrome e reformulando a proposta como um roguelite de plataformas em descida.</CustomColDescription>
+
+<CustomColDescription lang="de">Shovel Knight ist eine retro-inspirierte Action-Platform-Reihe von Yacht Club Games, aufgebaut auf 8-Bit-Ästhetik und einem präzisen, von DuckTales inspirierten Gameplay. Sie begann mit Shovel Knight: Shovel of Hope (2014, 3DS, Wii U, PC) und wurde später mit Shovel Knight: Treasure Trove erweitert.
+
+Treasure Trove ergänzt Plague of Shadows, Specter of Torment (2017, Switch, PS4, Vita, Xbox One, 3DS, Wii U, PC), King of Cards und das Arena-Kampfspiel Showdown (2019, Switch, PS4, Xbox One, PC) und macht die ursprüngliche Veröffentlichung zu einer Sammlung mit mehreren Kampagnen.
+
+Später wurde die Reihe mit Shovel Knight Pocket Dungeon (2021, Switch, PS4, PC) und Shovel Knight Dig (2022, Switch, PC, iOS) erweitert, wobei Dig zusammen mit Nitrome entwickelt wurde und die Formel zu einem abwärts gerichteten Roguelite-Platformer umarbeitet.</CustomColDescription>
+
+<CustomColDescription lang="ru">Shovel Knight - это серия ретро-стилизованных action-platform игр от Yacht Club Games, построенная на 8-битной эстетике и точном игровом процессе в духе DuckTales. Она началась с Shovel Knight: Shovel of Hope (2014, 3DS, Wii U, PC), а позже была расширена в Shovel Knight: Treasure Trove.
+
+Treasure Trove включает Plague of Shadows, Specter of Torment (2017, Switch, PS4, Vita, Xbox One, 3DS, Wii U, PC), King of Cards и аренный файтинг Showdown (2019, Switch, PS4, Xbox One, PC), превращая оригинальный релиз в многокампанийную коллекцию.
+
+Позже серия разрослась за счёт Shovel Knight Pocket Dungeon (2021, Switch, PS4, PC) и Shovel Knight Dig (2022, Switch, PC, iOS), причём Dig была создана совместно с Nitrome и переосмыслила формулу как roguelite-платформер с движением вниз.</CustomColDescription>
+
+<CustomColDescription lang="pl">Shovel Knight to utrzymana w retro stylu seria action-platform od Yacht Club Games, oparta na 8-bitowej estetyce i precyzyjnej rozgrywce inspirowanej DuckTales. Rozpoczęła się od Shovel Knight: Shovel of Hope (2014, 3DS, Wii U, PC), a później została rozwinięta w Shovel Knight: Treasure Trove.
+
+Treasure Trove dodaje Plague of Shadows, Specter of Torment (2017, Switch, PS4, Vita, Xbox One, 3DS, Wii U, PC), King of Cards oraz arenową bijatykę Showdown (2019, Switch, PS4, Xbox One, PC), zamieniając pierwotne wydanie w kolekcję z wieloma kampaniami.
+
+Później seria rozrosła się o Shovel Knight Pocket Dungeon (2021, Switch, PS4, PC) i Shovel Knight Dig (2022, Switch, PC, iOS), przy czym Dig powstało we współpracy z Nitrome i przekształciło formułę w schodzącego w dół roguelite platformera.</CustomColDescription>
+
+<CustomColDescription lang="ja">Shovel Knightは、Yacht Club Gamesによるレトロ調のaction-platformシリーズで、8-bit風のビジュアルとDuckTalesに影響を受けたタイトなゲームプレイを軸にしている。始まりはShovel Knight: Shovel of Hope (2014, 3DS, Wii U, PC)で、その後Shovel Knight: Treasure Troveへと発展した。
+
+Treasure Troveには、Plague of Shadows、Specter of Torment (2017, Switch, PS4, Vita, Xbox One, 3DS, Wii U, PC)、King of Cards、そしてアリーナファイターShowdown (2019, Switch, PS4, Xbox One, PC)が追加され、初期作品は複数キャンペーンを収めたコレクションとなった。
+
+その後シリーズは、Shovel Knight Pocket Dungeon (2021, Switch, PS4, PC)とShovel Knight Dig (2022, Switch, PC, iOS)へと広がった。DigはNitromeとの共同開発で、シリーズの方式を下方向に進むroguelite platformerへと再構築している。</CustomColDescription>
+
+</variables>
+</theme>

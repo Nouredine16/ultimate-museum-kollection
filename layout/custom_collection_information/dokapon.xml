@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dokapon</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Asmik Ace Entertainment</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Dokapon is a party RPG name built around board game movement, turn-based battles, and the constant rivalry of players trying to ruin each other’s progress. It is mainly known for Dokapon Kingdom on PS2, Wii, Switch, and Windows, Dokapon Journey on DS, and later titles such as Dokapon Up! Mugen no Roulette on Switch and PS4.
+
+The name comes from a long-running line that began on Super Famicom and kept mixing RPG systems with board game structure, comedy, and sabotage-focused multiplayer.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dokapon to nazwa party RPG oparta na ruchu po planszy, walkach turowych i stałej rywalizacji graczy próbujących zrujnować sobie nawzajem postępy. Najbardziej znana jest z Dokapon Kingdom na PS2, Wii, Switch i Windows, Dokapon Journey na DS oraz późniejszych tytułów takich jak Dokapon Up! Mugen no Roulette na Switch i PS4.
+
+Nazwa wywodzi się z długiej linii rozpoczętej na Super Famicom, która stale łączyła systemy RPG ze strukturą planszową, humorem i wieloosobową rywalizacją opartą na sabotażu.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dokapon - это название party RPG, построенное вокруг перемещения по настольной карте, пошаговых боёв и постоянного соперничества игроков, пытающихся разрушить прогресс друг друга. Оно прежде всего известно по Dokapon Kingdom на PS2, Wii, Switch и Windows, Dokapon Journey на DS, а также по более поздним играм вроде Dokapon Up! Mugen no Roulette на Switch и PS4.
+
+Это имя происходит из долгой линейки, начавшейся на Super Famicom и продолжавшей смешивать RPG-системы со структурой настольной игры, юмором и многопользовательским саботажем.</CustomColDescription>
+
+<CustomColDescription lang="es">Dokapon es un nombre de party RPG construido alrededor del movimiento por tablero, los combates por turnos y la rivalidad constante entre jugadores que intentan arruinar el progreso de los demás. Se conoce principalmente por Dokapon Kingdom en PS2, Wii, Switch y Windows, Dokapon Journey en DS, y títulos posteriores como Dokapon Up! Mugen no Roulette en Switch y PS4.
+
+El nombre procede de una larga línea que comenzó en Super Famicom y siguió mezclando sistemas RPG con estructura de juego de mesa, humor y multijugador centrado en el sabotaje.</CustomColDescription>
+
+<CustomColDescription lang="de">Dokapon ist ein Party-RPG-Name, der auf Brettspielbewegung, rundenbasierten Kämpfen und der ständigen Rivalität von Spielern aufbaut, die gegenseitig ihren Fortschritt ruinieren wollen. Bekannt ist er vor allem durch Dokapon Kingdom für PS2, Wii, Switch und Windows, Dokapon Journey für DS sowie spätere Titel wie Dokapon Up! Mugen no Roulette für Switch und PS4.
+
+Der Name stammt aus einer langjährigen Reihe, die auf Super Famicom begann und weiterhin RPG-Systeme mit Brettspielstruktur, Humor und sabotagelastigem Mehrspieler-Spiel verband.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dokapon est un nom de party RPG fondé sur des déplacements de jeu de plateau, des combats au tour par tour et une rivalité constante entre joueurs cherchant à ruiner la progression des autres. Il est surtout connu pour Dokapon Kingdom sur PS2, Wii, Switch et Windows, Dokapon Journey sur DS, et des titres plus récents comme Dokapon Up! Mugen no Roulette sur Switch et PS4.
+
+Le nom vient d’une longue lignée commencée sur Super Famicom, qui a continué à mêler systèmes de RPG, structure de jeu de plateau, humour et multijoueur centré sur le sabotage.</CustomColDescription>
+
+<CustomColDescription lang="it">Dokapon è un nome party RPG costruito attorno al movimento da gioco da tavolo, ai combattimenti a turni e alla rivalità costante tra giocatori che cercano di rovinarsi a vicenda i progressi. È conosciuto soprattutto per Dokapon Kingdom su PS2, Wii, Switch e Windows, Dokapon Journey su DS, e per titoli successivi come Dokapon Up! Mugen no Roulette su Switch e PS4.
+
+Il nome deriva da una lunga linea iniziata su Super Famicom, che ha continuato a mescolare sistemi RPG con struttura da gioco da tavolo, umorismo e multigiocatore centrato sul sabotaggio.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dokapon é um nome de party RPG construído em torno de movimento de jogo de tabuleiro, batalhas por turnos e da rivalidade constante entre jogadores que tentam arruinar o progresso uns dos outros. É principalmente conhecido por Dokapon Kingdom na PS2, Wii, Switch e Windows, Dokapon Journey na DS, e títulos posteriores como Dokapon Up! Mugen no Roulette na Switch e PS4.
+
+O nome vem de uma longa linha iniciada na Super Famicom, que continuou a misturar sistemas de RPG com estrutura de jogo de tabuleiro, humor e multijogador focado em sabotagem.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dokapon is een party RPG-naam die draait om bordspelbeweging, turn-based gevechten en de voortdurende rivaliteit van spelers die elkaars voortgang proberen te verpesten. De naam is vooral bekend van Dokapon Kingdom op PS2, Wii, Switch en Windows, Dokapon Journey op DS, en latere titels zoals Dokapon Up! Mugen no Roulette op Switch en PS4.
+
+De naam komt voort uit een langlopende lijn die begon op Super Famicom en RPG-systemen bleef combineren met bordspelstructuur, humor en multiplayer gericht op sabotage.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dokaponは、ボードゲーム的な移動、ターン制バトル、そして互いの進行を台無しにしようとするプレイヤー同士の絶えないライバル関係を軸にしたparty RPG名義です。代表作はPS2、Wii、Switch、WindowsのDokapon Kingdom、DSのDokapon Journey、そしてSwitchとPS4のDokapon Up! Mugen no Rouletteなどです。
+
+この名前はSuper Famicomで始まった長い系譜から来ており、RPGの仕組みとボードゲーム構造、ユーモア、そして妨害重視のマルチプレイを組み合わせ続けてきました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Amiga</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Commodore</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Amiga is a line of home computers developed by Commodore, first released in 1985 with the Amiga 1000, and later expanded with models such as the Amiga 500, Amiga 2000, Amiga 600, and Amiga 1200.
+
+The platform was highly advanced for its time, featuring custom chips like Agnus, Denise, and Paula, enabling multitasking, high-resolution graphics, and multi-channel stereo sound well ahead of most competitors. It became a major platform for video games, with iconic titles such as Shadow of the Beast, Lemmings, Sensible Soccer, and Turrican.
+
+Beyond gaming, the Amiga was widely used in digital art, music production, and video editing, notably with the Video Toaster, making it popular in television and multimedia production. It also played a key role in the European demo scene, showcasing technical creativity and pushing the hardware to its limits.
+
+The Amiga remained influential throughout the late 1980s and early 1990s, particularly in Europe, before declining after Commodore’s bankruptcy in 1994.</CustomColDescription>
+
+<CustomColDescription lang="pl">Amiga to linia komputerów domowych opracowana przez Commodore, po raz pierwszy wydana w 1985 roku wraz z Amiga 1000, a następnie rozwinięta o modele takie jak Amiga 500, Amiga 2000, Amiga 600 i Amiga 1200.
+
+Platforma była bardzo zaawansowana jak na swoje czasy, oferując specjalizowane układy Agnus, Denise i Paula, które umożliwiały wielozadaniowość, grafikę wysokiej rozdzielczości i wielokanałowy dźwięk stereo, wyprzedzając konkurencję. Stała się ważną platformą dla gier, z kultowymi tytułami takimi jak Shadow of the Beast, Lemmings, Sensible Soccer i Turrican.
+
+Poza grami Amiga była szeroko wykorzystywana w grafice cyfrowej, produkcji muzyki i montażu wideo, szczególnie dzięki Video Toaster, co uczyniło ją popularną w telewizji i produkcji multimedialnej. Odegrała także kluczową rolę w europejskiej scenie demo.
+
+Amiga pozostawała wpływowa pod koniec lat 80. i na początku lat 90., szczególnie w Europie, zanim straciła znaczenie po bankructwie Commodore w 1994 roku.</CustomColDescription>
+
+<CustomColDescription lang="ru">Amiga — это линейка домашних компьютеров, разработанная компанией Commodore и впервые выпущенная в 1985 году с моделью Amiga 1000, позже расширенная моделями Amiga 500, Amiga 2000, Amiga 600 и Amiga 1200.
+
+Платформа была значительно опережающей своё время благодаря специализированным чипам Agnus, Denise и Paula, обеспечивающим многозадачность, высококачественную графику и многоканальный стереозвук. Она стала важной платформой для игр с такими знаковыми проектами, как Shadow of the Beast, Lemmings, Sensible Soccer и Turrican.
+
+Помимо игр, Amiga широко использовалась в цифровом искусстве, музыкальном производстве и видеомонтаже, особенно благодаря Video Toaster, что сделало её популярной в телевидении и мультимедийной индустрии. Она также сыграла важную роль в европейской демосцене.
+
+Amiga оставалась влиятельной в конце 1980-х и начале 1990-х годов, особенно в Европе, прежде чем потеряла позиции после банкротства Commodore в 1994 году.</CustomColDescription>
+
+<CustomColDescription lang="es">Amiga es una línea de ordenadores domésticos desarrollada por Commodore, lanzada por primera vez en 1985 con el Amiga 1000, y posteriormente ampliada con modelos como Amiga 500, Amiga 2000, Amiga 600 y Amiga 1200.
+
+La plataforma era muy avanzada para su época, con chips personalizados como Agnus, Denise y Paula, que permitían multitarea, gráficos de alta resolución y sonido estéreo multicanal, superando a la competencia. Se convirtió en una plataforma clave para videojuegos, con títulos icónicos como Shadow of the Beast, Lemmings, Sensible Soccer y Turrican.
+
+Más allá de los juegos, Amiga fue ampliamente utilizada en arte digital, producción musical y edición de vídeo, especialmente con Video Toaster, lo que la hizo popular en televisión y producción multimedia. También desempeñó un papel clave en la demoscene europea.
+
+Amiga siguió siendo influyente a finales de los años 80 y principios de los 90, especialmente en Europa, antes de declinar tras la quiebra de Commodore en 1994.</CustomColDescription>
+
+<CustomColDescription lang="de">Amiga ist eine Reihe von Heimcomputern, die von Commodore entwickelt wurde und 1985 mit dem Amiga 1000 erstmals erschien, später erweitert durch Modelle wie Amiga 500, Amiga 2000, Amiga 600 und Amiga 1200.
+
+Die Plattform war ihrer Zeit weit voraus und verfügte über spezielle Chips wie Agnus, Denise und Paula, die Multitasking, hochauflösende Grafik und Mehrkanal-Stereosound ermöglichten. Sie wurde zu einer wichtigen Spieleplattform mit ikonischen Titeln wie Shadow of the Beast, Lemmings, Sensible Soccer und Turrican.
+
+Über Spiele hinaus wurde der Amiga in digitaler Kunst, Musikproduktion und Videobearbeitung eingesetzt, insbesondere mit dem Video Toaster, wodurch er in Fernsehen und Multimedia weit verbreitet war. Er spielte auch eine wichtige Rolle in der europäischen Demoszene.
+
+Der Amiga blieb bis in die frühen 1990er Jahre einflussreich, insbesondere in Europa, bevor er nach der Insolvenz von Commodore im Jahr 1994 an Bedeutung verlor.</CustomColDescription>
+
+<CustomColDescription lang="fr">Amiga est une gamme d’ordinateurs personnels développée par Commodore, lancée en 1985 avec l’Amiga 1000, puis déclinée en modèles comme l’Amiga 500, Amiga 2000, Amiga 600 et Amiga 1200.
+
+La plateforme était très en avance sur son temps grâce à des puces dédiées comme Agnus, Denise et Paula, permettant le multitâche, des graphismes haute résolution et un son stéréo multicanal. Elle est devenue une plateforme majeure pour le jeu vidéo, avec des titres emblématiques comme Shadow of the Beast, Lemmings, Sensible Soccer et Turrican.
+
+Au-delà du jeu, l’Amiga a été largement utilisé dans le domaine du graphisme, de la musique et du montage vidéo, notamment avec le Video Toaster, ce qui l’a rendu populaire dans la production télévisuelle et multimédia. Il a également joué un rôle important dans la demoscene européenne.
+
+L’Amiga est resté influent à la fin des années 80 et au début des années 90, surtout en Europe, avant de décliner après la faillite de Commodore en 1994.</CustomColDescription>
+
+<CustomColDescription lang="it">Amiga è una linea di computer domestici sviluppata da Commodore, lanciata nel 1985 con l’Amiga 1000 e successivamente ampliata con modelli come Amiga 500, Amiga 2000, Amiga 600 e Amiga 1200.
+
+La piattaforma era molto avanzata per l’epoca, grazie a chip dedicati come Agnus, Denise e Paula, che permettevano multitasking, grafica ad alta risoluzione e audio stereo multicanale. Divenne una piattaforma importante per i videogiochi, con titoli iconici come Shadow of the Beast, Lemmings, Sensible Soccer e Turrican.
+
+Oltre ai videogiochi, Amiga fu ampiamente utilizzato per grafica digitale, produzione musicale e montaggio video, soprattutto grazie al Video Toaster, diventando popolare in ambito televisivo e multimediale. Ebbe anche un ruolo chiave nella demoscene europea.
+
+Amiga rimase influente tra la fine degli anni '80 e l’inizio degli anni '90, soprattutto in Europa, prima di perdere rilevanza dopo il fallimento di Commodore nel 1994.</CustomColDescription>
+
+<CustomColDescription lang="pt">Amiga é uma linha de computadores domésticos desenvolvida pela Commodore, lançada em 1985 com o Amiga 1000 e posteriormente expandida com modelos como Amiga 500, Amiga 2000, Amiga 600 e Amiga 1200.
+
+A plataforma era muito avançada para a sua época, com chips dedicados como Agnus, Denise e Paula, permitindo multitarefa, gráficos de alta resolução e som estéreo multicanal. Tornou-se uma plataforma importante para videojogos, com títulos icónicos como Shadow of the Beast, Lemmings, Sensible Soccer e Turrican.
+
+Para além dos jogos, o Amiga foi amplamente utilizado em arte digital, produção musical e edição de vídeo, especialmente com o Video Toaster, tornando-se popular na televisão e produção multimédia. Também teve um papel importante na demoscene europeia.
+
+O Amiga manteve-se influente no final dos anos 80 e início dos anos 90, especialmente na Europa, antes de entrar em declínio após a falência da Commodore em 1994.</CustomColDescription>
+
+<CustomColDescription lang="nl">Amiga is een reeks homecomputers ontwikkeld door Commodore, voor het eerst uitgebracht in 1985 met de Amiga 1000 en later uitgebreid met modellen zoals de Amiga 500, Amiga 2000, Amiga 600 en Amiga 1200.
+
+Het platform was zijn tijd ver vooruit dankzij speciale chips zoals Agnus, Denise en Paula, die multitasking, hoge resolutie graphics en meerkanaals stereogeluid mogelijk maakten. Het werd een belangrijk platform voor videogames met iconische titels zoals Shadow of the Beast, Lemmings, Sensible Soccer en Turrican.
+
+Naast gaming werd de Amiga veel gebruikt voor digitale kunst, muziekproductie en videobewerking, met name dankzij de Video Toaster, waardoor hij populair werd in televisie en multimedia. Het speelde ook een belangrijke rol in de Europese demoscene.
+
+De Amiga bleef invloedrijk tot begin jaren 90, vooral in Europa, voordat hij aan betekenis verloor na het faillissement van Commodore in 1994.</CustomColDescription>
+
+<CustomColDescription lang="ja">Amigaは、Commodoreによって開発された家庭用コンピュータシリーズで、1985年にAmiga 1000として登場し、その後Amiga 500、Amiga 2000、Amiga 600、Amiga 1200などへと展開されました。
+
+本機はAgnus、Denise、Paulaといった専用チップを搭載し、マルチタスク、高解像度グラフィック、多チャンネルステレオ音源を実現するなど、当時としては非常に先進的な性能を誇っていました。Shadow of the Beast、Lemmings、Sensible Soccer、Turricanなどの名作ゲームでも知られています。
+
+ゲーム以外にも、デジタルアートや音楽制作、映像編集に広く利用され、特にVideo Toasterによってテレビやマルチメディア制作の分野でも活躍しました。また、ヨーロッパのデモシーンでも重要な役割を果たしました。
+
+Amigaは1980年代後半から1990年代初頭にかけて特にヨーロッパで大きな影響力を持ちましたが、1994年のCommodore倒産後に衰退しました。</CustomColDescription>
+
+</variables>
+</theme>

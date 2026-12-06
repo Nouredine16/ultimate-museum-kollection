@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Chaos Engine / Soldiers of Fortune</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>The Bitmap Brothers</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>The Chaos Engine is a top-down run-and-gun series by The Bitmap Brothers, set in a Victorian steampunk world filled with mutants, machines and mercenaries. Its main entry, The Chaos Engine (1993, Amiga, Atari ST, Mega Drive, SNES, Amiga CD32, PC), was also released as Soldiers of Fortune in North America.
+
+The Chaos Engine 2 (1996, Amiga) changed the formula into a split-screen competitive shooter, while keeping the same industrial style and character-based action. A modern remake of The Chaos Engine (2013, PC) later updated the original with online co-op.</CustomColDescription>
+
+<CustomColDescription lang="fr">The Chaos Engine est une série run-and-gun en vue de dessus de The Bitmap Brothers, située dans un monde steampunk victorien rempli de mutants, de machines et de mercenaires. Son épisode principal, The Chaos Engine (1993, Amiga, Atari ST, Mega Drive, SNES, Amiga CD32, PC), est aussi sorti sous le titre Soldiers of Fortune en Amérique du Nord.
+
+The Chaos Engine 2 (1996, Amiga) a transformé la formule en jeu de tir compétitif en écran partagé, tout en gardant le même style industriel et l'action basée sur les personnages. Un remake moderne de The Chaos Engine (2013, PC) a ensuite remis à jour l'original avec du coopératif en ligne.</CustomColDescription>
+
+<CustomColDescription lang="es">The Chaos Engine es una serie run-and-gun con vista cenital de The Bitmap Brothers, ambientada en un mundo steampunk victoriano lleno de mutantes, máquinas y mercenarios. Su entrega principal, The Chaos Engine (1993, Amiga, Atari ST, Mega Drive, SNES, Amiga CD32, PC), también se lanzó como Soldiers of Fortune en Norteamérica.
+
+The Chaos Engine 2 (1996, Amiga) cambió la fórmula hacia un shooter competitivo en pantalla dividida, manteniendo el mismo estilo industrial y la acción basada en personajes. Un remake moderno de The Chaos Engine (2013, PC) actualizó más tarde el original con cooperativo en línea.</CustomColDescription>
+
+<CustomColDescription lang="it">The Chaos Engine è una serie run-and-gun con visuale dall'alto di The Bitmap Brothers, ambientata in un mondo steampunk vittoriano pieno di mutanti, macchine e mercenari. Il suo episodio principale, The Chaos Engine (1993, Amiga, Atari ST, Mega Drive, SNES, Amiga CD32, PC), uscì anche come Soldiers of Fortune in Nord America.
+
+The Chaos Engine 2 (1996, Amiga) cambiò la formula in uno sparatutto competitivo a schermo diviso, mantenendo lo stesso stile industriale e l'azione basata sui personaggi. Un remake moderno di The Chaos Engine (2013, PC) aggiornò in seguito l'originale con la cooperativa online.</CustomColDescription>
+
+<CustomColDescription lang="pt">The Chaos Engine é uma série run-and-gun com vista de cima da The Bitmap Brothers, ambientada num mundo steampunk vitoriano cheio de mutantes, máquinas e mercenários. A sua entrada principal, The Chaos Engine (1993, Amiga, Atari ST, Mega Drive, SNES, Amiga CD32, PC), também foi lançada como Soldiers of Fortune na América do Norte.
+
+The Chaos Engine 2 (1996, Amiga) mudou a fórmula para um jogo de tiro competitivo em ecrã dividido, mantendo o mesmo estilo industrial e a ação baseada em personagens. Um remake moderno de The Chaos Engine (2013, PC) atualizou mais tarde o original com cooperação online.</CustomColDescription>
+
+<CustomColDescription lang="de">The Chaos Engine ist eine Top-down-Run-and-Gun-Serie von The Bitmap Brothers, angesiedelt in einer viktorianischen Steampunk-Welt voller Mutanten, Maschinen und Söldner. Der Haupteintrag, The Chaos Engine (1993, Amiga, Atari ST, Mega Drive, SNES, Amiga CD32, PC), erschien in Nordamerika auch als Soldiers of Fortune.
+
+The Chaos Engine 2 (1996, Amiga) änderte die Formel zu einem kompetitiven Split-Screen-Shooter, behielt aber denselben industriellen Stil und die charakterbasierte Action bei. Ein modernes Remake von The Chaos Engine (2013, PC) aktualisierte später das Original mit Online-Koop.</CustomColDescription>
+
+<CustomColDescription lang="ru">The Chaos Engine - серия run-and-gun с видом сверху от The Bitmap Brothers, действие которой происходит в викторианском стимпанк-мире, полном мутантов, машин и наемников. Ее главная игра, The Chaos Engine (1993, Amiga, Atari ST, Mega Drive, SNES, Amiga CD32, PC), также вышла в Северной Америке под названием Soldiers of Fortune.
+
+The Chaos Engine 2 (1996, Amiga) изменила формулу на соревновательный шутер с разделенным экраном, сохранив тот же индустриальный стиль и персонажный экшен. Современный ремейк The Chaos Engine (2013, PC) позже обновил оригинал, добавив онлайн-кооператив.</CustomColDescription>
+
+<CustomColDescription lang="pl">The Chaos Engine to seria run-and-gun z widokiem z góry od The Bitmap Brothers, osadzona w wiktoriańskim świecie steampunkowym pełnym mutantów, maszyn i najemników. Jej główna część, The Chaos Engine (1993, Amiga, Atari ST, Mega Drive, SNES, Amiga CD32, PC), ukazała się też w Ameryce Północnej jako Soldiers of Fortune.
+
+The Chaos Engine 2 (1996, Amiga) zmieniło formułę w konkurencyjną strzelankę na podzielonym ekranie, zachowując ten sam industrialny styl i akcję opartą na postaciach. Współczesny remake The Chaos Engine (2013, PC) później odświeżył oryginał, dodając kooperację online.</CustomColDescription>
+
+<CustomColDescription lang="ja">The Chaos EngineはThe Bitmap Brothersによる見下ろし型run-and-gunシリーズで、ミュータント、機械、傭兵が登場するヴィクトリア朝風スチームパンク世界を舞台にしている。中心作のThe Chaos Engine (1993, Amiga, Atari ST, Mega Drive, SNES, Amiga CD32, PC)は、北米ではSoldiers of Fortuneとしても発売された。
+
+The Chaos Engine 2 (1996, Amiga)は、同じインダストリアルな雰囲気とキャラクター主体のアクションを保ちながら、分割画面の対戦型シューティングへと形式を変えた。後に現代向けリメイクのThe Chaos Engine (2013, PC)が登場し、オリジナルにオンライン協力プレイを追加した。</CustomColDescription>
+
+</variables>
+</theme>

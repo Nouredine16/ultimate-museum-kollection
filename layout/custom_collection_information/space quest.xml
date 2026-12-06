@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Space Quest</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Sierra On-Line</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Space Quest is Sierra’s comedic graphic adventure series about Roger Wilco, a janitor constantly pulled into absurd space-opera disasters and parody science-fiction settings. It began with Space Quest I: The Sarien Encounter (1986, PC), then continued with Space Quest II: Vohaul’s Revenge (1987, PC) and Space Quest III: The Pirates of Pestulon (1989, PC), establishing the mix of puzzle-solving, deaths and slapstick satire.
+
+The series grew with Space Quest IV: Roger Wilco and the Time Rippers (1991, PC), Space Quest V: The Next Mutation (1993, PC) and Space Quest 6: Roger Wilco in The Spinal Frontier (1995, PC), each pushing the formula toward richer presentation while keeping its sarcastic tone. More than a standard sci-fi adventure line, Space Quest is remembered as one of Sierra’s defining parser-to-point-and-click comedy series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Space Quest est la série d’aventure graphique comique de Sierra autour de Roger Wilco, un concierge sans cesse entraîné dans des catastrophes de space opera absurdes et des univers de science-fiction parodiques. Elle a commencé avec Space Quest I: The Sarien Encounter (1986, PC), puis s’est poursuivie avec Space Quest II: Vohaul’s Revenge (1987, PC) et Space Quest III: The Pirates of Pestulon (1989, PC), posant le mélange d’énigmes, de morts fréquentes et de satire burlesque.
+
+La série s’est développée avec Space Quest IV: Roger Wilco and the Time Rippers (1991, PC), Space Quest V: The Next Mutation (1993, PC) et Space Quest 6: Roger Wilco in The Spinal Frontier (1995, PC), chacun enrichissant la présentation tout en conservant son ton sarcastique. Plus qu’une simple série d’aventure spatiale, Space Quest reste l’une des grandes lignées comiques de Sierra, du parser au point-and-click.</CustomColDescription>
+
+<CustomColDescription lang="es">Space Quest es la serie de aventuras gráficas cómicas de Sierra sobre Roger Wilco, un conserje arrastrado constantemente a absurdos desastres de space opera y escenarios de ciencia ficción paródicos. Comenzó con Space Quest I: The Sarien Encounter (1986, PC), y luego continuó con Space Quest II: Vohaul’s Revenge (1987, PC) y Space Quest III: The Pirates of Pestulon (1989, PC), estableciendo la mezcla de puzles, muertes frecuentes y sátira disparatada.
+
+La serie creció con Space Quest IV: Roger Wilco and the Time Rippers (1991, PC), Space Quest V: The Next Mutation (1993, PC) y Space Quest 6: Roger Wilco in The Spinal Frontier (1995, PC), cada uno llevando la fórmula hacia una presentación más rica sin perder su tono sarcástico. Más que una línea estándar de aventuras de ciencia ficción, Space Quest es recordada como una de las grandes series cómicas de Sierra, del parser al point-and-click.</CustomColDescription>
+
+<CustomColDescription lang="it">Space Quest è la serie di avventure grafiche comiche di Sierra incentrata su Roger Wilco, un bidello trascinato continuamente in assurdi disastri space opera e ambientazioni fantascientifiche parodistiche. Iniziň con Space Quest I: The Sarien Encounter (1986, PC), poi continuò con Space Quest II: Vohaul’s Revenge (1987, PC) e Space Quest III: The Pirates of Pestulon (1989, PC), fissando la miscela di enigmi, morti frequenti e satira slapstick.
+
+La serie crebbe con Space Quest IV: Roger Wilco and the Time Rippers (1991, PC), Space Quest V: The Next Mutation (1993, PC) e Space Quest 6: Roger Wilco in The Spinal Frontier (1995, PC), ognuno spingendo la formula verso una presentazione più ricca pur mantenendo il tono sarcastico. Più che una normale linea di avventure fantascientifiche, Space Quest è ricordata come una delle serie comiche più rappresentative di Sierra, dal parser al point-and-click.</CustomColDescription>
+
+<CustomColDescription lang="pt">Space Quest é a série de aventuras gráficas cómicas da Sierra sobre Roger Wilco, um empregado da limpeza constantemente arrastado para desastres absurdos de space opera e cenários de ficção científica paródicos. Começou com Space Quest I: The Sarien Encounter (1986, PC), e depois continuou com Space Quest II: Vohaul’s Revenge (1987, PC) e Space Quest III: The Pirates of Pestulon (1989, PC), estabelecendo a mistura de puzzles, mortes frequentes e sátira burlesca.
+
+A série cresceu com Space Quest IV: Roger Wilco and the Time Rippers (1991, PC), Space Quest V: The Next Mutation (1993, PC) e Space Quest 6: Roger Wilco in The Spinal Frontier (1995, PC), cada um levando a fórmula para uma apresentação mais rica sem perder o tom sarcástico. Mais do que uma linha padrão de aventuras de ficção científica, Space Quest é lembrada como uma das grandes séries cómicas da Sierra, do parser ao point-and-click.</CustomColDescription>
+
+<CustomColDescription lang="de">Space Quest ist Sierras komödiantische Graphic-Adventure-Reihe über Roger Wilco, einen Hausmeister, der ständig in absurde Space-Opera-Katastrophen und parodistische Science-Fiction-Welten hineingezogen wird. Sie begann mit Space Quest I: The Sarien Encounter (1986, PC) und wurde mit Space Quest II: Vohaul’s Revenge (1987, PC) sowie Space Quest III: The Pirates of Pestulon (1989, PC) fortgesetzt, wodurch sich die Mischung aus Rätseln, häufigen Toden und Slapstick-Satire etablierte.
+
+Die Reihe wuchs mit Space Quest IV: Roger Wilco and the Time Rippers (1991, PC), Space Quest V: The Next Mutation (1993, PC) und Space Quest 6: Roger Wilco in The Spinal Frontier (1995, PC), die die Formel jeweils aufwendiger präsentierten und dennoch ihren sarkastischen Ton bewahrten. Mehr als eine gewöhnliche Sci-Fi-Adventure-Reihe gilt Space Quest als eine von Sierras prägenden Comedy-Serien vom Parser bis zum Point-and-Click.</CustomColDescription>
+
+<CustomColDescription lang="ru">Space Quest - это комедийная серия графических приключений Sierra о Roger Wilco, уборщике, который постоянно оказывается втянут в абсурдные катастрофы в духе space opera и пародийные научно-фантастические миры. Она началась с Space Quest I: The Sarien Encounter (1986, PC), а затем продолжилась в Space Quest II: Vohaul’s Revenge (1987, PC) и Space Quest III: The Pirates of Pestulon (1989, PC), задав сочетание головоломок, частых смертей и буффонадной сатиры.
+
+Серия выросла с выходом Space Quest IV: Roger Wilco and the Time Rippers (1991, PC), Space Quest V: The Next Mutation (1993, PC) и Space Quest 6: Roger Wilco in The Spinal Frontier (1995, PC), каждая из которых делала подачу богаче, сохраняя саркастический тон. Больше чем обычная научно-фантастическая приключенческая линия, Space Quest помнят как одну из определяющих комедийных серий Sierra от parser до point-and-click.</CustomColDescription>
+
+<CustomColDescription lang="pl">Space Quest to komediowa seria przygodówek graficznych Sierry o Rogerze Wilco, woźnym nieustannie wciąganym w absurdalne katastrofy space opera i parodystyczne realia science fiction. Zaczęła się od Space Quest I: The Sarien Encounter (1986, PC), a następnie była kontynuowana przez Space Quest II: Vohaul’s Revenge (1987, PC) i Space Quest III: The Pirates of Pestulon (1989, PC), ustanawiając połączenie zagadek, częstych zgonów i slapstickowej satyry.
+
+Seria rozwinęła się wraz z Space Quest IV: Roger Wilco and the Time Rippers (1991, PC), Space Quest V: The Next Mutation (1993, PC) i Space Quest 6: Roger Wilco in The Spinal Frontier (1995, PC), z których każda prowadziła formułę ku bogatszej oprawie, zachowując przy tym sarkastyczny ton. Bardziej niż standardowa linia przygodówek science fiction, Space Quest zapisało się jako jedna z najważniejszych komediowych serii Sierry, od parsera po point-and-click.</CustomColDescription>
+
+<CustomColDescription lang="ja">Space Questは、Roger Wilcoという清掃員を主人公にしたSierraのコメディ色の強いグラフィックアドベンチャーシリーズで、不条理なスペースオペラ的災難やSFパロディ世界に何度も巻き込まれていきます。Space Quest I: The Sarien Encounter (1986, PC) から始まり、Space Quest II: Vohaul’s Revenge (1987, PC)、Space Quest III: The Pirates of Pestulon (1989, PC) へと続き、パズル、頻繁な死亡、そしてスラップスティックな風刺の組み合わせを確立しました。
+
+その後、Space Quest IV: Roger Wilco and the Time Rippers (1991, PC)、Space Quest V: The Next Mutation (1993, PC)、Space Quest 6: Roger Wilco in The Spinal Frontier (1995, PC) へと発展し、それぞれがより豊かな演出へ進みつつも皮肉な調子を保ちました。単なるSFアドベンチャーシリーズ以上に、Space QuestはSierraを代表する、parserからpoint-and-clickへ移ったコメディシリーズのひとつとして記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

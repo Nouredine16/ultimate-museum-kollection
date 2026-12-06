@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>gb</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>Traider is a Batocera port of TRX, an open-source reimplementation of Tomb Raider I–III. It supports Tomb Raider (1996), Tomb Raider II (1997), and Tomb Raider III: Adventures of Lara Croft (1998), while preserving the classic gameplay of each title.
+
+TRX adds bug fixes and enhancements, including customizable controls and graphics options, and supports custom levels.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Traider est un portage Batocera de TRX, une réimplémentation open-source de Tomb Raider I–III. Il prend en charge Tomb Raider (1996), Tomb Raider II (1997) et Tomb Raider III: Adventures of Lara Croft (1998), tout en préservant le gameplay classique de chaque jeu.
+
+TRX apporte des corrections de bugs et des améliorations, notamment des commandes personnalisables et des options graphiques, et prend en charge les niveaux personnalisés.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Traider ist ein Batocera-Port von TRX, einer quelloffenen Neuimplementierung von Tomb Raider I–III. Es unterstützt Tomb Raider (1996), Tomb Raider II (1997) und Tomb Raider III: Adventures of Lara Croft (1998) und bewahrt dabei das klassische Gameplay jedes Spiels.
+
+TRX bietet Fehlerbehebungen und Verbesserungen, darunter anpassbare Steuerung und Grafikoptionen, sowie Unterstützung für benutzerdefinierte Level.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Traider es un port para Batocera de TRX, una reimplementación de código abierto de Tomb Raider I–III. Es compatible con Tomb Raider (1996), Tomb Raider II (1997) y Tomb Raider III: Adventures of Lara Croft (1998), y conserva la jugabilidad clásica de cada título.
+
+TRX incorpora correcciones de errores y mejoras, como controles personalizables y opciones gráficas, además de compatibilidad con niveles personalizados.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Traider è un port per Batocera di TRX, una reimplementazione open source di Tomb Raider I–III. Supporta Tomb Raider (1996), Tomb Raider II (1997) e Tomb Raider III: Adventures of Lara Croft (1998), preservando il gameplay classico di ogni titolo.
+
+TRX include correzioni di bug e miglioramenti, tra cui comandi personalizzabili e opzioni grafiche, oltre al supporto per livelli personalizzati.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">Traider é um port para Batocera do TRX, uma reimplementação de código aberto de Tomb Raider I–III. Ele oferece suporte a Tomb Raider (1996), Tomb Raider II (1997) e Tomb Raider III: Adventures of Lara Croft (1998), preservando a jogabilidade clássica de cada título.
+
+O TRX inclui correções de erros e melhorias, como controles personalizáveis e opções gráficas, além de suporte a níveis personalizados.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Traider — это порт TRX для Batocera, представляющий собой открытую реализацию Tomb Raider I–III. Он поддерживает Tomb Raider (1996), Tomb Raider II (1997) и Tomb Raider III: Adventures of Lara Croft (1998), сохраняя классический игровой процесс каждой части.
+
+TRX включает исправления ошибок и улучшения, в том числе настраиваемое управление и графические параметры, а также поддержку пользовательских уровней.</SystemDescription>
+
+
+</variables>
+</theme>

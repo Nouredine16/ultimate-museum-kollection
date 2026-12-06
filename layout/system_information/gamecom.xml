@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Game.com is a portable game console marketed by Tiger Electronics. It was the first video game console to include a touch screen and the first handheld console to include Internet connectivity. The Game.com sold less than 300,000 units and was discontinued in 2000 due to poor sales.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">La Game.com est une console de jeu portable commercialisée par Tiger Electronics. Elle fut la première console de jeu vidéo à intégrer un écran tactile et la première console portable à proposer une connexion Internet. La Game.com s’est vendue à moins de 300 000 exemplaires et fut abandonnée en 2000 en raison de faibles ventes.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">La Game.com es una consola de videojuegos portátil comercializada por Tiger Electronics. Fue la primera consola de videojuegos en incluir una pantalla táctil y la primera consola portátil en ofrecer conectividad a Internet. La Game.com vendió menos de 300.000 unidades y fue descontinuada en 2000 debido a sus bajas ventas.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Game.com è una console portatile commercializzata da Tiger Electronics. Fu la prima console per videogiochi a includere uno schermo touch e la prima console portatile a offrire connettività Internet. Il Game.com vendette meno di 300.000 unità e fu dismesso nel 2000 a causa delle scarse vendite.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O Game.com é um console portátil comercializado pela Tiger Electronics. Foi o primeiro console de videogame a incluir uma tela sensível ao toque e o primeiro console portátil a oferecer conectividade com a Internet. O Game.com vendeu menos de 300.000 unidades e foi descontinuado em 2000 devido às baixas vendas.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der Game.com ist eine tragbare Spielkonsole, die von Tiger Electronics vermarktet wurde. Sie war die erste Videospielkonsole mit Touchscreen und die erste Handheld-Konsole mit Internetverbindung. Der Game.com verkaufte sich weniger als 300.000 Mal und wurde 2000 wegen schwacher Verkaufszahlen eingestellt.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Game.com — портативная игровая консоль, выпущенная на рынок компанией Tiger Electronics. Это была первая игровая консоль с сенсорным экраном и первая портативная консоль с подключением к Интернету. Game.com разошлась тиражом менее 300 000 экземпляров и была снята с производства в 2000 году из-за слабых продаж.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Game.com to przenośna konsola do gier sprzedawana przez Tiger Electronics. Była pierwszą konsolą do gier z ekranem dotykowym i pierwszą konsolą przenośną z łącznością internetową. Game.com sprzedał się w liczbie poniżej 300 000 egzemplarzy i został wycofany w 2000 roku z powodu słabej sprzedaży.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Game.comは、Tiger Electronicsが販売した携帯型ゲーム機です。タッチスクリーンを搭載した初のビデオゲーム機であり、インターネット接続に対応した初の携帯型ゲーム機でもありました。Game.comの販売台数は30万台未満にとどまり、販売不振のため2000年に販売終了となりました。</SystemDescription>
+
+</variables>
+</theme>

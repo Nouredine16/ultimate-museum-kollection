@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Cabal</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>TAD Corporation</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Cabal is a military shooting game line developed by TAD Corporation and first released in 1988 in arcades. It is especially known for its behind-the-back shooting view, destructible scenery, and cooperative play, which gave it a distinct style among arcade action games.
+
+The collection is mainly associated with Cabal (1988) in arcades and its home versions on NES, MS-DOS, Amiga, Atari ST, Commodore 64, Amstrad CPC, and ZX Spectrum. These releases remain the main games tied to the name.</CustomColDescription>
+
+<CustomColDescription lang="pl">Cabal to seria wojskowych gier strzelankowych stworzona przez TAD Corporation i wydana po raz pierwszy w 1988 roku w salonach arcade. Seria jest szczególnie znana z widoku zza pleców, zniszczalnego otoczenia i trybu współpracy, które nadały jej wyraźny styl wśród zręcznościowych gier akcji.
+
+Kolekcja jest głównie kojarzona z Cabal (1988) w arcade oraz z domowymi wersjami na NES, MS-DOS, Amidze, Atari ST, Commodore 64, Amstrad CPC i ZX Spectrum. To właśnie te wydania pozostają głównymi grami związanymi z tą nazwą.</CustomColDescription>
+
+<CustomColDescription lang="ru">Cabal - это линия военных шутеров, созданная TAD Corporation и впервые выпущенная в 1988 году в аркадных автоматах. Она особенно известна видом из-за спины, разрушаемым окружением и кооперативной игрой, что придало ей особый стиль среди аркадных экшенов.
+
+Коллекция главным образом связана с Cabal (1988) в аркадах и её домашними версиями на NES, MS-DOS, Amiga, Atari ST, Commodore 64, Amstrad CPC и ZX Spectrum. Именно эти версии остаются основными играми, связанными с этим названием.</CustomColDescription>
+
+<CustomColDescription lang="es">Cabal es una línea de juegos de disparos militares desarrollada por TAD Corporation y lanzada por primera vez en 1988 en recreativas. Es especialmente conocida por su vista de disparo desde detrás del personaje, sus escenarios destructibles y su juego cooperativo, que le dieron un estilo distintivo dentro de la acción arcade.
+
+La colección se asocia principalmente con Cabal (1988) en arcade y con sus versiones domésticas para NES, MS-DOS, Amiga, Atari ST, Commodore 64, Amstrad CPC y ZX Spectrum. Estos lanzamientos siguen siendo los principales juegos ligados al nombre.</CustomColDescription>
+
+<CustomColDescription lang="de">Cabal ist eine militärische Shooter-Reihe von TAD Corporation, die 1988 erstmals in Spielhallen erschien. Sie ist besonders für ihre Schussansicht von hinten, zerstörbare Umgebungen und kooperatives Spiel bekannt, was ihr einen eigenen Stil unter den Arcade-Actionspielen verlieh.
+
+Die Sammlung wird vor allem mit Cabal (1988) in der Arcade und den Heimversionen für NES, MS-DOS, Amiga, Atari ST, Commodore 64, Amstrad CPC und ZX Spectrum verbunden. Diese Veröffentlichungen bleiben die wichtigsten Spiele unter diesem Namen.</CustomColDescription>
+
+<CustomColDescription lang="fr">Cabal est une ligne de jeux de tir militaires développée par TAD Corporation et sortie pour la première fois en 1988 en arcade. Elle est surtout connue pour sa vue de tir derrière le personnage, ses décors destructibles et son mode coopératif, qui lui ont donné un style particulier parmi les jeux d’action arcade.
+
+La collection est surtout associée à Cabal (1988) en arcade et à ses versions domestiques sur NES, MS-DOS, Amiga, Atari ST, Commodore 64, Amstrad CPC et ZX Spectrum. Ces sorties restent les principaux jeux liés à ce nom.</CustomColDescription>
+
+<CustomColDescription lang="it">Cabal è una linea di giochi di tiro militari sviluppata da TAD Corporation e uscita per la prima volta nel 1988 nelle sale arcade. È particolarmente nota per la visuale di tiro da dietro il personaggio, gli scenari distruttibili e il gioco cooperativo, che le hanno dato uno stile distinto tra i giochi d’azione arcade.
+
+La raccolta è principalmente associata a Cabal (1988) nelle sale arcade e alle sue versioni domestiche per NES, MS-DOS, Amiga, Atari ST, Commodore 64, Amstrad CPC e ZX Spectrum. Queste versioni restano i principali giochi legati al nome.</CustomColDescription>
+
+<CustomColDescription lang="pt">Cabal é uma linha de jogos de tiro militares desenvolvida pela TAD Corporation e lançada pela primeira vez em 1988 nos arcades. Tornou-se especialmente conhecida pela sua vista de tiro por trás do personagem, pelos cenários destrutíveis e pelo jogo cooperativo, que lhe deram um estilo distinto entre os jogos de ação arcade.
+
+A coleção está principalmente associada a Cabal (1988) nos arcades e às suas versões domésticas para NES, MS-DOS, Amiga, Atari ST, Commodore 64, Amstrad CPC e ZX Spectrum. Esses lançamentos continuam a ser os principais jogos ligados ao nome.</CustomColDescription>
+
+<CustomColDescription lang="nl">Cabal is een militaire schietspellijn ontwikkeld door TAD Corporation en voor het eerst uitgebracht in 1988 in arcades. Het staat vooral bekend om het schieten vanuit een achteraanzicht, vernietigbare omgevingen en coöperatieve gameplay, wat het een eigen stijl gaf binnen arcade-actiegames.
+
+De collectie wordt vooral geassocieerd met Cabal (1988) in arcades en de thuisversies voor NES, MS-DOS, Amiga, Atari ST, Commodore 64, Amstrad CPC en ZX Spectrum. Deze releases blijven de belangrijkste games die met de naam verbonden zijn.</CustomColDescription>
+
+<CustomColDescription lang="ja">Cabalは、TAD Corporationが手がけたミリタリーシューティング作品群で、1988年にアーケードで初めて発売されました。背後視点のシューティング、破壊可能な背景、そして協力プレイによって、アーケードアクションの中でも独自の個性を持つ作品として知られています。
+
+このコレクションは、アーケード版のCabal（1988年）と、NES、MS-DOS、Amiga、Atari ST、Commodore 64、Amstrad CPC、ZX Spectrum向けの家庭用版と特に結びついています。これらの版が、この名前に結びつく主要な作品群です。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Star Trek</CustomColName>
+
+<CustomColReleaseDate>1966</CustomColReleaseDate>
+
+<CustomColManufacturer>CBS Studios</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Star Trek covers a broad set of licensed games based on the television and film franchise, moving between starship simulation, adventure, strategy, shooters and narrative games rather than one fixed formula. It began early with titles like Star Trek: Strategic Operations Simulator (1983, arcade), then later expanded on computers and consoles with Star Trek: 25th Anniversary (1992, DOS, NES) and Star Trek: The Next Generation - A Final Unity (1995, DOS).
+
+Among the most defining later entries are Star Trek: Voyager - Elite Force (2000, Windows, PS2), Star Trek Online (2010, Windows, PS4, Xbox One) and Star Trek: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S), which carried the licence across shooting, online role-playing and narrative adventure formats. More than a single continuous gameplay line, Star Trek is defined by repeated attempts to translate Starfleet, exploration and alien diplomacy into different genres and hardware eras.</CustomColDescription>
+
+<CustomColDescription lang="fr">Star Trek regroupe un large ensemble de jeux sous licence tirés de la franchise télévisée et cinématographique, passant de la simulation de vaisseaux à l’aventure, à la stratégie, au shooter et au jeu narratif plutôt que de suivre une formule unique. La lignée a commencé tôt avec des titres comme Star Trek: Strategic Operations Simulator (1983, arcade), puis s’est développée sur ordinateurs et consoles avec Star Trek: 25th Anniversary (1992, DOS, NES) et Star Trek: The Next Generation - A Final Unity (1995, DOS).
+
+Parmi les épisodes les plus marquants ensuite figurent Star Trek: Voyager - Elite Force (2000, Windows, PS2), Star Trek Online (2010, Windows, PS4, Xbox One) et Star Trek: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S), qui ont porté la licence vers le shooter, le jeu de rôle en ligne et l’aventure narrative. Plus qu’une lignée de gameplay continue, Star Trek se définit par des tentatives répétées de traduire Starfleet, l’exploration et la diplomatie alien à travers différents genres et différentes générations de hardware.</CustomColDescription>
+
+<CustomColDescription lang="es">Star Trek reúne un amplio conjunto de juegos con licencia basados en la franquicia televisiva y cinematográfica, pasando entre simulación de naves, aventura, estrategia, shooters y juegos narrativos en lugar de una fórmula fija. La línea comenzó pronto con títulos como Star Trek: Strategic Operations Simulator (1983, arcade), y más tarde se expandió en ordenadores y consolas con Star Trek: 25th Anniversary (1992, DOS, NES) y Star Trek: The Next Generation - A Final Unity (1995, DOS).
+
+Entre las entregas más definitorias posteriores están Star Trek: Voyager - Elite Force (2000, Windows, PS2), Star Trek Online (2010, Windows, PS4, Xbox One) y Star Trek: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S), que llevaron la licencia por formatos de shooter, rol online y aventura narrativa. Más que una sola línea continua de jugabilidad, Star Trek queda definido por intentos repetidos de traducir Starfleet, la exploración y la diplomacia alienígena a distintos géneros y distintas eras de hardware.</CustomColDescription>
+
+<CustomColDescription lang="it">Star Trek raccoglie un ampio insieme di giochi su licenza basati sulla franchise televisiva e cinematografica, passando tra simulazione di astronavi, avventura, strategia, shooter e giochi narrativi invece di seguire una formula fissa. La linea iniziò presto con titoli come Star Trek: Strategic Operations Simulator (1983, arcade), per poi espandersi su computer e console con Star Trek: 25th Anniversary (1992, DOS, NES) e Star Trek: The Next Generation - A Final Unity (1995, DOS).
+
+Tra gli episodi successivi più importanti ci sono Star Trek: Voyager - Elite Force (2000, Windows, PS2), Star Trek Online (2010, Windows, PS4, Xbox One) e Star Trek: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S), che hanno portato la licenza tra shooter, gioco di ruolo online e avventura narrativa. Più che una singola linea continua di gameplay, Star Trek è definito da ripetuti tentativi di tradurre Starfleet, l’esplorazione e la diplomazia aliena attraverso generi e generazioni hardware differenti.</CustomColDescription>
+
+<CustomColDescription lang="pt">Star Trek reúne um amplo conjunto de jogos licenciados baseados na franquia televisiva e cinematográfica, passando entre simulação de naves, aventura, estratégia, shooters e jogos narrativos em vez de uma fórmula fixa. A linha começou cedo com títulos como Star Trek: Strategic Operations Simulator (1983, arcade), e depois expandiu-se em computadores e consolas com Star Trek: 25th Anniversary (1992, DOS, NES) e Star Trek: The Next Generation - A Final Unity (1995, DOS).
+
+Entre as entradas posteriores mais marcantes estão Star Trek: Voyager - Elite Force (2000, Windows, PS2), Star Trek Online (2010, Windows, PS4, Xbox One) e Star Trek: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S), que levaram a licença por formatos de shooter, role-playing online e aventura narrativa. Mais do que uma única linha contínua de jogabilidade, Star Trek é definido por tentativas repetidas de traduzir Starfleet, a exploração e a diplomacia alienígena através de diferentes géneros e eras de hardware.</CustomColDescription>
+
+<CustomColDescription lang="de">Star Trek umfasst eine breite Auswahl lizenzierter Spiele auf Basis der Fernseh- und Filmfranchise und bewegt sich zwischen Raumschiffsimulation, Adventure, Strategie, Shootern und narrativen Spielen statt einer festen Formel zu folgen. Die Reihe begann früh mit Titeln wie Star Trek: Strategic Operations Simulator (1983, Arcade) und wurde später auf Computern und Konsolen mit Star Trek: 25th Anniversary (1992, DOS, NES) sowie Star Trek: The Next Generation - A Final Unity (1995, DOS) ausgebaut.
+
+Zu den später prägenden Teilen zählen Star Trek: Voyager - Elite Force (2000, Windows, PS2), Star Trek Online (2010, Windows, PS4, Xbox One) und Star Trek: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S), die die Lizenz in Richtung Shooter, Online-Rollenspiel und narrative Adventures trugen. Mehr als eine einzelne fortlaufende Gameplay-Linie wird Star Trek durch wiederholte Versuche definiert, Starfleet, Erkundung und Alien-Diplomatie in unterschiedliche Genres und Hardware-Epochen zu übersetzen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Star Trek объединяет широкий набор лицензированных игр по телевизионной и кинематографической франшизе, переходя между симуляторами космических кораблей, приключениями, стратегией, шутерами и повествовательными играми вместо одной фиксированной формулы. Всё началось рано с таких игр, как Star Trek: Strategic Operations Simulator (1983, arcade), а затем линия расширилась на компьютерах и консолях в Star Trek: 25th Anniversary (1992, DOS, NES) и Star Trek: The Next Generation - A Final Unity (1995, DOS).
+
+Среди наиболее определяющих более поздних выпусков - Star Trek: Voyager - Elite Force (2000, Windows, PS2), Star Trek Online (2010, Windows, PS4, Xbox One) и Star Trek: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S), которые провели лицензию через форматы шутера, онлайн-ролевой игры и повествовательного приключения. Вместо одной непрерывной линии геймплея Star Trek определяется повторяющимися попытками перевести Starfleet, исследование и инопланетную дипломатию в разные жанры и разные эпохи hardware.</CustomColDescription>
+
+<CustomColDescription lang="pl">Star Trek obejmuje szeroki zestaw licencjonowanych gier opartych na telewizyjnej i filmowej franczyzie, przechodząc między symulacją statków kosmicznych, przygodówkami, strategią, shooterami i grami narracyjnymi zamiast jednej stałej formuły. Linia zaczęła się wcześnie od tytułów takich jak Star Trek: Strategic Operations Simulator (1983, arcade), a później rozwinęła się na komputerach i konsolach dzięki Star Trek: 25th Anniversary (1992, DOS, NES) oraz Star Trek: The Next Generation - A Final Unity (1995, DOS).
+
+Do najbardziej definiujących późniejszych odsłon należą Star Trek: Voyager - Elite Force (2000, Windows, PS2), Star Trek Online (2010, Windows, PS4, Xbox One) i Star Trek: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S), które poprowadziły licencję przez formaty shootera, internetowego RPG i narracyjnej przygodówki. Bardziej niż jedna ciągła linia rozgrywki, Star Trek definiują powtarzające się próby przełożenia Starfleet, eksploracji i obcej dyplomacji na różne gatunki i różne epoki hardware’u.</CustomColDescription>
+
+<CustomColDescription lang="ja">Star Trekは、テレビと映画のフランチャイズを原作にした幅広いライセンスゲーム群で、固定したひとつの形式ではなく、宇宙船シミュレーション、アドベンチャー、ストラテジー、シューティング、物語重視作品へとさまざまに展開してきました。初期には Star Trek: Strategic Operations Simulator (1983, arcade) のような作品があり、その後は Star Trek: 25th Anniversary (1992, DOS, NES) や Star Trek: The Next Generation - A Final Unity (1995, DOS) によってコンピュータと家庭用機へ広がりました。
+
+その後を代表する作品には Star Trek: Voyager - Elite Force (2000, Windows, PS2)、Star Trek Online (2010, Windows, PS4, Xbox One)、Star Trek: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S) があり、ライセンスはシューティング、オンラインRPG、物語重視アドベンチャーへと受け継がれていきました。ひとつの連続したゲーム性の系譜というより、Star Trekは Starfleet、探索、異星種族との外交を、さまざまなジャンルとhardware世代へ繰り返し翻訳してきた点で特徴づけられます。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dan Dare</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Virgin Games</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Dan Dare is a British science-fiction action game family based on the classic comic hero. It is mainly remembered for its strong tie to European home computers and for mixing action-adventure with later shoot ’em up sequels.
+
+The series began with Dan Dare: Pilot of the Future in 1986 on ZX Spectrum, Amstrad CPC, and Commodore 64, then continued with Dan Dare II: The Mekon's Revenge and Dan Dare III: The Escape. The first game remains the key entry, while the sequels helped give the series its short but distinct identity on 1980s home computers.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dan Dare to brytyjska rodzina gier akcji science-fiction oparta na klasycznym bohaterze komiksowym. Jest głównie pamiętana za silny związek z europejskimi komputerami domowymi oraz za połączenie action-adventure z późniejszymi sequelami shoot ’em up.
+
+Seria zaczęła się od Dan Dare: Pilot of the Future w 1986 roku na ZX Spectrum, Amstrad CPC i Commodore 64, a następnie była kontynuowana przez Dan Dare II: The Mekon's Revenge i Dan Dare III: The Escape. Pierwsza gra pozostaje najważniejszą odsłoną, podczas gdy sequele pomogły nadać serii jej krótką, ale wyraźną tożsamość na komputerach domowych lat 80.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dan Dare - это британское семейство научно-фантастических экшен-игр, основанное на классическом герое комиксов. Оно в основном запомнилось своей сильной связью с европейскими домашними компьютерами и тем, что сочетало action-adventure с более поздними продолжениями в жанре shoot ’em up.
+
+Серия началась с Dan Dare: Pilot of the Future в 1986 году на ZX Spectrum, Amstrad CPC и Commodore 64, затем продолжилась Dan Dare II: The Mekon's Revenge и Dan Dare III: The Escape. Первая игра остаётся ключевой частью серии, тогда как продолжения помогли придать ей короткую, но отчётливую индивидуальность на домашних компьютерах 1980-х годов.</CustomColDescription>
+
+<CustomColDescription lang="es">Dan Dare es una familia británica de juegos de acción y ciencia ficción basada en el clásico héroe del cómic. Se recuerda sobre todo por su fuerte vínculo con los ordenadores domésticos europeos y por mezclar action-adventure con secuelas posteriores de tipo shoot ’em up.
+
+La serie comenzó con Dan Dare: Pilot of the Future en 1986 para ZX Spectrum, Amstrad CPC y Commodore 64, y luego continuó con Dan Dare II: The Mekon's Revenge y Dan Dare III: The Escape. El primer juego sigue siendo la entrega clave, mientras que las secuelas ayudaron a dar a la serie su identidad breve pero distintiva en los ordenadores domésticos de los años 80.</CustomColDescription>
+
+<CustomColDescription lang="de">Dan Dare ist eine britische Science-Fiction-Actionspiel-Familie, die auf dem klassischen Comic-Helden basiert. Sie wird vor allem für ihre starke Verbindung zu europäischen Heimcomputern in Erinnerung behalten und dafür, Action-Adventure mit späteren Shoot-’em-up-Fortsetzungen zu verbinden.
+
+Die Reihe begann 1986 mit Dan Dare: Pilot of the Future auf ZX Spectrum, Amstrad CPC und Commodore 64 und wurde dann mit Dan Dare II: The Mekon's Revenge und Dan Dare III: The Escape fortgesetzt. Das erste Spiel bleibt der wichtigste Teil, während die Fortsetzungen der Reihe ihre kurze, aber deutliche Identität auf Heimcomputern der 1980er-Jahre gaben.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dan Dare est une famille britannique de jeux d’action science-fiction basée sur le héros classique de bande dessinée. Elle est surtout retenue pour son fort lien avec les micro-ordinateurs européens et pour son mélange d’action-aventure avec des suites plus tardives de type shoot ’em up.
+
+La série débute avec Dan Dare: Pilot of the Future en 1986 sur ZX Spectrum, Amstrad CPC et Commodore 64, puis continue avec Dan Dare II: The Mekon's Revenge et Dan Dare III: The Escape. Le premier jeu reste l’épisode clé, tandis que les suites ont aidé à donner à la série son identité courte mais distincte sur les ordinateurs domestiques des années 1980.</CustomColDescription>
+
+<CustomColDescription lang="it">Dan Dare è una famiglia britannica di giochi d’azione fantascientifici basata sul classico eroe dei fumetti. È ricordata soprattutto per il suo forte legame con i computer domestici europei e per aver unito action-adventure a seguiti successivi di tipo shoot ’em up.
+
+La serie iniziò con Dan Dare: Pilot of the Future nel 1986 su ZX Spectrum, Amstrad CPC e Commodore 64, per poi continuare con Dan Dare II: The Mekon's Revenge e Dan Dare III: The Escape. Il primo gioco resta il capitolo chiave, mentre i seguiti aiutarono a dare alla serie la sua identità breve ma distinta sui computer domestici degli anni 80.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dan Dare é uma família britânica de jogos de ação e ficção científica baseada no clássico herói de banda desenhada. É sobretudo lembrada pela sua forte ligação aos computadores domésticos europeus e por misturar action-adventure com sequelas posteriores do tipo shoot ’em up.
+
+A série começou com Dan Dare: Pilot of the Future em 1986 no ZX Spectrum, Amstrad CPC e Commodore 64, e depois continuou com Dan Dare II: The Mekon's Revenge e Dan Dare III: The Escape. O primeiro jogo continua a ser a entrada-chave, enquanto as sequelas ajudaram a dar à série a sua identidade curta mas distinta nos computadores domésticos dos anos 80.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dan Dare is een Britse sciencefiction-actiegamefamilie gebaseerd op de klassieke stripheld. De reeks wordt vooral herinnerd om haar sterke band met Europese homecomputers en om de mix van action-adventure met latere shoot ’em up-vervolgen.
+
+De reeks begon met Dan Dare: Pilot of the Future in 1986 op ZX Spectrum, Amstrad CPC en Commodore 64 en ging daarna verder met Dan Dare II: The Mekon's Revenge en Dan Dare III: The Escape. De eerste game blijft de belangrijkste titel, terwijl de vervolgen de reeks haar korte maar duidelijke identiteit op homecomputers uit de jaren 80 gaven.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dan Dareは、古典的なコミックヒーローを原作とするイギリスのsfアクションゲームシリーズです。主にヨーロッパのホームコンピュータとの強い結び付きと、action-adventureに後のshoot ’em up的な続編要素を組み合わせたことで知られています。
+
+シリーズは1986年にZX Spectrum、Amstrad CPC、Commodore 64で発売されたDan Dare: Pilot of the Futureから始まり、その後Dan Dare II: The Mekon's RevengeとDan Dare III: The Escapeへと続きました。初代作品はいまもシリーズの中心作であり、続編は1980年代ホームコンピュータ時代におけるこのシリーズの短いながらもはっきりした個性を形作りました。</CustomColDescription>
+
+</variables>
+</theme>

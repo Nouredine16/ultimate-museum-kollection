@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Vroom</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Lankhor</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Vroom is a racing series by Lankhor, known for fast Formula One-style driving and smooth 3D road scaling on home computers. It began with Vroom (1991, Atari ST, Amiga), then expanded with Vroom Data Disk (1992, Atari ST, Amiga) and Vroom Multiplayer (1993, Atari ST, Amiga).
+
+The same engine and style led into F1 (1993, Mega Drive), published by Domark, adapting the high-speed formula to console play with Grand Prix racing and split-screen competition.</CustomColDescription>
+
+<CustomColDescription lang="fr">Vroom est une série de course de Lankhor, connue pour sa conduite rapide de type Formule 1 et son affichage 3D fluide des routes sur ordinateurs domestiques. Elle débute avec Vroom (1991, Atari ST, Amiga), puis s'étend avec Vroom Data Disk (1992, Atari ST, Amiga) et Vroom Multiplayer (1993, Atari ST, Amiga).
+
+Le même moteur et le même style mènent à F1 (1993, Mega Drive), publié par Domark, qui adapte la formule à grande vitesse au jeu sur console avec course de Grand Prix et compétition en écran partagé.</CustomColDescription>
+
+<CustomColDescription lang="es">Vroom es una serie de carreras de Lankhor, conocida por su conducción rápida de estilo Fórmula 1 y su suave escalado de carreteras 3D en ordenadores domésticos. Comenzó con Vroom (1991, Atari ST, Amiga), y luego se amplió con Vroom Data Disk (1992, Atari ST, Amiga) y Vroom Multiplayer (1993, Atari ST, Amiga).
+
+El mismo motor y estilo llevaron a F1 (1993, Mega Drive), publicado por Domark, que adaptó la fórmula de alta velocidad al juego en consola con carreras de Gran Premio y competición a pantalla dividida.</CustomColDescription>
+
+<CustomColDescription lang="it">Vroom è una serie di corse di Lankhor, nota per la guida veloce in stile Formula 1 e lo scorrimento 3D fluido delle strade su home computer. Inizia con Vroom (1991, Atari ST, Amiga), poi si espande con Vroom Data Disk (1992, Atari ST, Amiga) e Vroom Multiplayer (1993, Atari ST, Amiga).
+
+Lo stesso motore e lo stesso stile portarono a F1 (1993, Mega Drive), pubblicato da Domark, che adattò la formula ad alta velocità al gioco su console con corse Grand Prix e competizione a schermo diviso.</CustomColDescription>
+
+<CustomColDescription lang="pt">Vroom é uma série de corridas da Lankhor, conhecida pela condução rápida ao estilo Fórmula 1 e pela escala fluida de estradas 3D em computadores domésticos. Começou com Vroom (1991, Atari ST, Amiga), expandindo-se depois com Vroom Data Disk (1992, Atari ST, Amiga) e Vroom Multiplayer (1993, Atari ST, Amiga).
+
+O mesmo motor e estilo levaram a F1 (1993, Mega Drive), publicado pela Domark, adaptando a fórmula de alta velocidade ao jogo em consola com corridas Grand Prix e competição em ecrã dividido.</CustomColDescription>
+
+<CustomColDescription lang="de">Vroom ist eine Rennspielserie von Lankhor, bekannt für schnelles Fahren im Formel-1-Stil und flüssiges 3D-Straßenscaling auf Heimcomputern. Sie begann mit Vroom (1991, Atari ST, Amiga) und wurde mit Vroom Data Disk (1992, Atari ST, Amiga) und Vroom Multiplayer (1993, Atari ST, Amiga) erweitert.
+
+Dieselbe Engine und derselbe Stil führten zu F1 (1993, Mega Drive), veröffentlicht von Domark, das die Hochgeschwindigkeitsformel mit Grand-Prix-Rennen und Splitscreen-Wettbewerb auf die Konsole übertrug.</CustomColDescription>
+
+<CustomColDescription lang="ru">Vroom - это гоночная серия Lankhor, известная быстрым вождением в стиле Формулы-1 и плавным 3D-масштабированием дороги на домашних компьютерах. Она началась с Vroom (1991, Atari ST, Amiga), затем расширилась Vroom Data Disk (1992, Atari ST, Amiga) и Vroom Multiplayer (1993, Atari ST, Amiga).
+
+Тот же движок и стиль привели к F1 (1993, Mega Drive), изданной Domark, где скоростная формула была адаптирована для консольной игры с гонками Grand Prix и соревнованием на разделенном экране.</CustomColDescription>
+
+<CustomColDescription lang="pl">Vroom to seria wyścigowa od Lankhor, znana z szybkiej jazdy w stylu Formuły 1 i płynnego skalowania dróg 3D na komputerach domowych. Rozpoczęła się od Vroom (1991, Atari ST, Amiga), a następnie rozwinęła się przez Vroom Data Disk (1992, Atari ST, Amiga) i Vroom Multiplayer (1993, Atari ST, Amiga).
+
+Ten sam silnik i styl doprowadziły do F1 (1993, Mega Drive), wydanego przez Domark, które przeniosło szybką formułę na konsolę z wyścigami Grand Prix i rywalizacją na podzielonym ekranie.</CustomColDescription>
+
+<CustomColDescription lang="ja">Vroomは、Lankhorによるレースシリーズで、家庭用コンピューター上の高速なFormula One風ドライビングと滑らかな3D道路スケーリングで知られる。Vroom (1991, Atari ST, Amiga)から始まり、Vroom Data Disk (1992, Atari ST, Amiga)とVroom Multiplayer (1993, Atari ST, Amiga)へ広がった。
+
+同じエンジンとスタイルは、Domark発売のF1 (1993, Mega Drive)へつながり、Grand Prixレースと画面分割対戦を備えた高速フォーミュラをコンソール向けに適応した。</CustomColDescription>
+
+</variables>
+</theme>

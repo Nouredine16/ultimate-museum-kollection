@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Janputer</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>Nakanihon</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Janputer is a Japanese arcade mahjong series published by Nakanihon through its Dynax Soft division, beginning with Janputer '96 (1996, Arcade). The game features traditional Japanese mahjong using a dedicated multi-button control layout.
+
+Janputer Special (1997, Arcade) followed as the second entry, retaining the same mahjong-focused gameplay and presentation while updating the series for a new arcade release.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Janputer est une série japonaise de jeux de mahjong d'arcade éditée par Nakanihon à travers sa division Dynax Soft, débutant avec Janputer '96 (1996, Arcade). Le jeu propose du mahjong japonais traditionnel utilisant une configuration de commandes dédiée à plusieurs boutons.
+
+Janputer Special (1997, Arcade) a suivi en tant que deuxième épisode, conservant le même gameplay centré sur le mahjong et la même présentation tout en actualisant la série pour une nouvelle sortie en arcade.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Janputer es una serie japonesa de juegos de mahjong para arcade publicada por Nakanihon a través de su división Dynax Soft, que comenzó con Janputer '96 (1996, Arcade). El juego presenta mahjong japonés tradicional utilizando una disposición de controles dedicada con múltiples botones.
+
+Janputer Special (1997, Arcade) llegó como la segunda entrega, manteniendo la misma jugabilidad centrada en el mahjong y la misma presentación, al tiempo que actualizaba la serie para un nuevo lanzamiento arcade.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Janputer è una serie giapponese di giochi di mahjong arcade pubblicata da Nakanihon attraverso la sua divisione Dynax Soft, iniziata con Janputer '96 (1996, Arcade). Il gioco propone il tradizionale mahjong giapponese utilizzando una configurazione di controllo dedicata con più pulsanti.
+
+Janputer Special (1997, Arcade) seguì come secondo capitolo, mantenendo lo stesso gameplay incentrato sul mahjong e la stessa presentazione, aggiornando al contempo la serie per una nuova uscita arcade.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Janputer é uma série japonesa de jogos de mahjong para arcade publicada pela Nakanihon através da sua divisão Dynax Soft, iniciada com Janputer '96 (1996, Arcade). O jogo apresenta mahjong japonês tradicional utilizando uma disposição de controlos dedicada com vários botões.
+
+Janputer Special (1997, Arcade) surgiu como o segundo título, mantendo a mesma jogabilidade centrada no mahjong e a mesma apresentação, enquanto atualizava a série para um novo lançamento nos arcades.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Janputer ist eine japanische Arcade-Mahjong-Reihe, die von Nakanihon über dessen Dynax-Soft-Abteilung veröffentlicht wurde und mit Janputer '96 (1996, Arcade) begann. Das Spiel bietet traditionelles japanisches Mahjong mit einer speziellen Mehrtasten-Steuerung.
+
+Janputer Special (1997, Arcade) folgte als zweiter Teil und behielt das gleiche auf Mahjong ausgerichtete Gameplay und die Präsentation bei, während die Reihe für eine neue Arcade-Veröffentlichung aktualisiert wurde.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Janputer — японская серия аркадных игр в маджонг, изданная Nakanihon через подразделение Dynax Soft и начавшаяся с Janputer '96 (1996, Arcade). Игра предлагает традиционный японский маджонг с использованием специальной многокнопочной схемы управления.
+
+Janputer Special (1997, Arcade) стала второй частью, сохранив тот же игровой процесс и оформление, ориентированные на маджонг, но обновив серию для нового аркадного выпуска.</CustomColDescription>
+
+
+</variables>
+</theme>

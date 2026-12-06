@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dragonlance</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>TSR</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Dragonlance is a fantasy RPG and adventure name tied to the Krynn setting, built around party-based quests, dragon wars, and adaptations of the original Chronicles era. It is mainly known for Heroes of the Lance (1988) on Amiga, C64, DOS, NES, Master System, and ZX Spectrum, Dragons of Flame (1989) on Amiga, C64, DOS, Famicom, and ZX Spectrum, Champions of Krynn (1990) on Amiga, Apple II, C64, DOS, and PC-98, Death Knights of Krynn (1991) on Amiga, C64, DOS, and PC-98, and The Dark Queen of Krynn (1992) on Amiga, DOS, and Mac.
+
+The name also covered related releases such as Dragonstrike (1990) on Amiga, C64, DOS, and NES, and Shadow Sorcerer (1991) on Amiga, Atari ST, and DOS, while staying especially tied to SSI’s early Dungeons &amp; Dragons computer RPG line.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dragonlance to nazwa fantasy RPG i gier przygodowych związana ze światem Krynn, oparta na drużynowych wyprawach, wojnach smoków i adaptacjach oryginalnej ery Chronicles. Najbardziej znana jest z Heroes of the Lance (1988) na Amiga, C64, DOS, NES, Master System i ZX Spectrum, Dragons of Flame (1989) na Amiga, C64, DOS, Famicom i ZX Spectrum, Champions of Krynn (1990) na Amiga, Apple II, C64, DOS i PC-98, Death Knights of Krynn (1991) na Amiga, C64, DOS i PC-98 oraz The Dark Queen of Krynn (1992) na Amiga, DOS i Mac.
+
+Nazwa obejmowała też powiązane tytuły takie jak Dragonstrike (1990) na Amiga, C64, DOS i NES oraz Shadow Sorcerer (1991) na Amiga, Atari ST i DOS, pozostając szczególnie związana z wczesną komputerową linią RPG Dungeons &amp; Dragons od SSI.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dragonlance - это название fantasy RPG и приключенческих игр, связанное с миром Krynn и построенное вокруг партийных квестов, драконьих войн и адаптаций оригинальной эпохи Chronicles. Оно прежде всего известно по Heroes of the Lance (1988) на Amiga, C64, DOS, NES, Master System и ZX Spectrum, Dragons of Flame (1989) на Amiga, C64, DOS, Famicom и ZX Spectrum, Champions of Krynn (1990) на Amiga, Apple II, C64, DOS и PC-98, Death Knights of Krynn (1991) на Amiga, C64, DOS и PC-98, а также The Dark Queen of Krynn (1992) на Amiga, DOS и Mac.
+
+Это имя также охватывало связанные релизы вроде Dragonstrike (1990) на Amiga, C64, DOS и NES и Shadow Sorcerer (1991) на Amiga, Atari ST и DOS, оставаясь особенно тесно связанным с ранней компьютерной RPG-линейкой Dungeons &amp; Dragons от SSI.</CustomColDescription>
+
+<CustomColDescription lang="es">Dragonlance es un nombre de fantasy RPG y aventura ligado al mundo de Krynn, construido alrededor de misiones en grupo, guerras de dragones y adaptaciones de la era original de Chronicles. Es conocido sobre todo por Heroes of the Lance (1988) en Amiga, C64, DOS, NES, Master System y ZX Spectrum, Dragons of Flame (1989) en Amiga, C64, DOS, Famicom y ZX Spectrum, Champions of Krynn (1990) en Amiga, Apple II, C64, DOS y PC-98, Death Knights of Krynn (1991) en Amiga, C64, DOS y PC-98, y The Dark Queen of Krynn (1992) en Amiga, DOS y Mac.
+
+El nombre también cubrió lanzamientos relacionados como Dragonstrike (1990) en Amiga, C64, DOS y NES, y Shadow Sorcerer (1991) en Amiga, Atari ST y DOS, manteniéndose especialmente ligado a la primera línea de RPG para ordenador de Dungeons &amp; Dragons de SSI.</CustomColDescription>
+
+<CustomColDescription lang="de">Dragonlance ist ein Fantasy-RPG- und Adventure-Name, der mit der Welt Krynn verbunden ist und auf gruppenbasierten Quests, Drachenkriegen und Adaptionen der ursprünglichen Chronicles-Ära aufbaut. Bekannt ist er vor allem durch Heroes of the Lance (1988) für Amiga, C64, DOS, NES, Master System und ZX Spectrum, Dragons of Flame (1989) für Amiga, C64, DOS, Famicom und ZX Spectrum, Champions of Krynn (1990) für Amiga, Apple II, C64, DOS und PC-98, Death Knights of Krynn (1991) für Amiga, C64, DOS und PC-98 sowie The Dark Queen of Krynn (1992) für Amiga, DOS und Mac.
+
+Der Name umfasste auch verwandte Veröffentlichungen wie Dragonstrike (1990) für Amiga, C64, DOS und NES sowie Shadow Sorcerer (1991) für Amiga, Atari ST und DOS und blieb besonders eng mit SSIs früher Dungeons &amp; Dragons-Computer-RPG-Linie verbunden.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dragonlance est un nom de fantasy RPG et d’aventure lié au monde de Krynn, fondé sur des quêtes en groupe, des guerres de dragons et des adaptations de l’ère originale des Chronicles. Il est surtout connu pour Heroes of the Lance (1988) sur Amiga, C64, DOS, NES, Master System et ZX Spectrum, Dragons of Flame (1989) sur Amiga, C64, DOS, Famicom et ZX Spectrum, Champions of Krynn (1990) sur Amiga, Apple II, C64, DOS et PC-98, Death Knights of Krynn (1991) sur Amiga, C64, DOS et PC-98, et The Dark Queen of Krynn (1992) sur Amiga, DOS et Mac.
+
+Le nom a aussi couvert des sorties liées comme Dragonstrike (1990) sur Amiga, C64, DOS et NES, et Shadow Sorcerer (1991) sur Amiga, Atari ST et DOS, tout en restant particulièrement associé à la première lignée de RPG informatiques Dungeons &amp; Dragons de SSI.</CustomColDescription>
+
+<CustomColDescription lang="it">Dragonlance è un nome di fantasy RPG e avventura legato al mondo di Krynn, costruito attorno a quest di gruppo, guerre di draghi e adattamenti dell’era originale delle Chronicles. È conosciuto soprattutto per Heroes of the Lance (1988) su Amiga, C64, DOS, NES, Master System e ZX Spectrum, Dragons of Flame (1989) su Amiga, C64, DOS, Famicom e ZX Spectrum, Champions of Krynn (1990) su Amiga, Apple II, C64, DOS e PC-98, Death Knights of Krynn (1991) su Amiga, C64, DOS e PC-98, e The Dark Queen of Krynn (1992) su Amiga, DOS e Mac.
+
+Il nome ha coperto anche uscite collegate come Dragonstrike (1990) su Amiga, C64, DOS e NES e Shadow Sorcerer (1991) su Amiga, Atari ST e DOS, rimanendo particolarmente legato alla prima linea di RPG per computer di Dungeons &amp; Dragons firmata SSI.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dragonlance é um nome de fantasy RPG e aventura ligado ao mundo de Krynn, construído em torno de missões em grupo, guerras de dragões e adaptações da era original de Chronicles. É principalmente conhecido por Heroes of the Lance (1988) em Amiga, C64, DOS, NES, Master System e ZX Spectrum, Dragons of Flame (1989) em Amiga, C64, DOS, Famicom e ZX Spectrum, Champions of Krynn (1990) em Amiga, Apple II, C64, DOS e PC-98, Death Knights of Krynn (1991) em Amiga, C64, DOS e PC-98, e The Dark Queen of Krynn (1992) em Amiga, DOS e Mac.
+
+O nome também cobriu lançamentos relacionados como Dragonstrike (1990) em Amiga, C64, DOS e NES, e Shadow Sorcerer (1991) em Amiga, Atari ST e DOS, mantendo-se especialmente ligado à primeira linha de RPG para computador de Dungeons &amp; Dragons da SSI.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dragonlance is een fantasy RPG- en avonturennaam die verbonden is met de wereld van Krynn en draait om groepsquests, drakenoorlogen en bewerkingen van het oorspronkelijke Chronicles-tijdperk. De naam is vooral bekend van Heroes of the Lance (1988) op Amiga, C64, DOS, NES, Master System en ZX Spectrum, Dragons of Flame (1989) op Amiga, C64, DOS, Famicom en ZX Spectrum, Champions of Krynn (1990) op Amiga, Apple II, C64, DOS en PC-98, Death Knights of Krynn (1991) op Amiga, C64, DOS en PC-98, en The Dark Queen of Krynn (1992) op Amiga, DOS en Mac.
+
+De naam omvatte ook verwante uitgaven zoals Dragonstrike (1990) op Amiga, C64, DOS en NES, en Shadow Sorcerer (1991) op Amiga, Atari ST en DOS, en bleef vooral verbonden met SSI’s vroege Dungeons &amp; Dragons-computer-RPG-lijn.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dragonlanceは、Krynnの世界観に結びついたfantasy RPGとアドベンチャーの名義で、パーティ制の冒険、ドラゴン戦争、そして初期Chronicles時代のアダプテーションを軸にしています。代表作はAmiga、C64、DOS、NES、Master System、ZX SpectrumのHeroes of the Lance (1988)、Amiga、C64、DOS、Famicom、ZX SpectrumのDragons of Flame (1989)、Amiga、Apple II、C64、DOS、PC-98のChampions of Krynn (1990)、Amiga、C64、DOS、PC-98のDeath Knights of Krynn (1991)、そしてAmiga、DOS、MacのThe Dark Queen of Krynn (1992)です。
+
+この名前にはAmiga、C64、DOS、NESのDragonstrike (1990)や、Amiga、Atari ST、DOSのShadow Sorcerer (1991)も含まれており、特にSSI初期のDungeons &amp; Dragons系コンピュータRPG路線と強く結びついています。</CustomColDescription>
+
+</variables>
+</theme>

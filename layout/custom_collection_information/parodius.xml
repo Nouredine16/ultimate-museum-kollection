@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Parodius</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>KONAMI</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Parodius is KONAMI’s parody shoot 'em up offshoot of Gradius, turning its serious horizontal shooters into bright, absurd games filled with penguins, octopuses, moai and jokes about KONAMI’s own catalog. It began with Parodius: The Octopus Saves the Earth (1988, MSX), then found its best-known form with Parodius Da! From Myth to Laughter (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES).
+
+KONAMI kept refining the formula with Gokujō Parodius (1994, arcade, SNES, PlayStation, Sega Saturn), Jikkyō Oshaberi Parodius (1995, Super Famicom, PlayStation, Sega Saturn) and Sexy Parodius (1996, arcade, PlayStation, Sega Saturn). Only part of the series was officially localized in Europe, which helped give Parodius a lasting cult reputation outside Japan.</CustomColDescription>
+
+<CustomColDescription lang="fr">Parodius est la branche parodique du shoot 'em up Gradius chez KONAMI, transformant ses shooters horizontaux sérieux en jeux colorés et absurdes remplis de pingouins, de pieuvres, de moaïs et de clins d’œil au propre catalogue de KONAMI. La série commence avec Parodius: The Octopus Saves the Earth (1988, MSX), puis trouve sa forme la plus connue avec Parodius Da! From Myth to Laughter (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES).
+
+KONAMI a ensuite affiné la formule avec Gokujō Parodius (1994, arcade, SNES, PlayStation, Sega Saturn), Jikkyō Oshaberi Parodius (1995, Super Famicom, PlayStation, Sega Saturn) et Sexy Parodius (1996, arcade, PlayStation, Sega Saturn). Seule une partie de la série a été officiellement localisée en Europe, ce qui a contribué à la réputation culte durable de Parodius hors du Japon.</CustomColDescription>
+
+<CustomColDescription lang="es">Parodius es la rama paródica de shoot 'em up de Gradius creada por KONAMI, que convierte sus serios shooters horizontales en juegos coloridos y absurdos llenos de pingüinos, pulpos, moáis y bromas sobre el propio catálogo de KONAMI. La serie comenzó con Parodius: The Octopus Saves the Earth (1988, MSX), y encontró su forma más conocida con Parodius Da! From Myth to Laughter (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES).
+
+KONAMI siguió refinando la fórmula con Gokujō Parodius (1994, arcade, SNES, PlayStation, Sega Saturn), Jikkyō Oshaberi Parodius (1995, Super Famicom, PlayStation, Sega Saturn) y Sexy Parodius (1996, arcade, PlayStation, Sega Saturn). Solo una parte de la serie fue localizada oficialmente en Europa, lo que ayudó a dar a Parodius una duradera reputación de culto fuera de Japón.</CustomColDescription>
+
+<CustomColDescription lang="it">Parodius è la diramazione parodistica degli shoot 'em up di Gradius firmata KONAMI, che trasforma i suoi seri sparatutto a scorrimento orizzontale in giochi colorati e assurdi pieni di pinguini, polpi, moai e battute sullo stesso catalogo KONAMI. La serie iniziò con Parodius: The Octopus Saves the Earth (1988, MSX), per poi trovare la sua forma più nota con Parodius Da! From Myth to Laughter (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES).
+
+KONAMI continuò ad affinare la formula con Gokujō Parodius (1994, arcade, SNES, PlayStation, Sega Saturn), Jikkyō Oshaberi Parodius (1995, Super Famicom, PlayStation, Sega Saturn) e Sexy Parodius (1996, arcade, PlayStation, Sega Saturn). Solo una parte della serie fu localizzata ufficialmente in Europa, contribuendo a dare a Parodius una duratura reputazione di culto fuori dal Giappone.</CustomColDescription>
+
+<CustomColDescription lang="pt">Parodius é a vertente paródica de shoot 'em up de Gradius feita pela KONAMI, transformando os seus shooters horizontais sérios em jogos coloridos e absurdos cheios de pinguins, polvos, moais e piadas sobre o próprio catálogo da KONAMI. A série começou com Parodius: The Octopus Saves the Earth (1988, MSX), e encontrou a sua forma mais conhecida com Parodius Da! From Myth to Laughter (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES).
+
+A KONAMI continuou a refinar a fórmula com Gokujō Parodius (1994, arcade, SNES, PlayStation, Sega Saturn), Jikkyō Oshaberi Parodius (1995, Super Famicom, PlayStation, Sega Saturn) e Sexy Parodius (1996, arcade, PlayStation, Sega Saturn). Apenas parte da série foi oficialmente localizada na Europa, o que ajudou a dar a Parodius uma reputação de culto duradoura fora do Japão.</CustomColDescription>
+
+<CustomColDescription lang="de">Parodius ist KONAMIs parodistische Shoot 'em up-Nebenreihe zu Gradius und macht aus dessen ernsten Horizontal-Shootern bunte, absurde Spiele voller Pinguine, Oktopusse, Moai und Anspielungen auf KONAMIs eigenen Katalog. Die Reihe begann mit Parodius: The Octopus Saves the Earth (1988, MSX) und fand ihre bekannteste Form mit Parodius Da! From Myth to Laughter (1990, Arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES).
+
+KONAMI verfeinerte die Formel weiter mit Gokujō Parodius (1994, Arcade, SNES, PlayStation, Sega Saturn), Jikkyō Oshaberi Parodius (1995, Super Famicom, PlayStation, Sega Saturn) und Sexy Parodius (1996, Arcade, PlayStation, Sega Saturn). Nur ein Teil der Reihe wurde offiziell in Europa veröffentlicht, was Parodius außerhalb Japans einen anhaltenden Kultstatus verschaffte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Parodius - это пародийное ответвление shoot 'em up-серии Gradius от KONAMI, превращающее её серьёзные горизонтальные шутеры в яркие и абсурдные игры с пингвинами, осьминогами, моаи и шутками о собственном каталоге KONAMI. Серия началась с Parodius: The Octopus Saves the Earth (1988, MSX), а наиболее известную форму обрела с Parodius Da! From Myth to Laughter (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES).
+
+KONAMI продолжила развивать формулу в Gokujō Parodius (1994, arcade, SNES, PlayStation, Sega Saturn), Jikkyō Oshaberi Parodius (1995, Super Famicom, PlayStation, Sega Saturn) и Sexy Parodius (1996, arcade, PlayStation, Sega Saturn). Лишь часть серии получила официальную локализацию в Европе, что помогло Parodius сохранить устойчивую культовую репутацию за пределами Японии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Parodius to parodystyczna odnoga shoot 'em up-serii Gradius od KONAMI, zamieniająca jej poważne poziome strzelanki w kolorowe i absurdalne gry pełne pingwinów, ośmiornic, moai i żartów z własnego katalogu KONAMI. Seria zaczęła się od Parodius: The Octopus Saves the Earth (1988, MSX), a swoją najbardziej znaną formę znalazła w Parodius Da! From Myth to Laughter (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES).
+
+KONAMI dalej rozwijało tę formułę w Gokujō Parodius (1994, arcade, SNES, PlayStation, Sega Saturn), Jikkyō Oshaberi Parodius (1995, Super Famicom, PlayStation, Sega Saturn) oraz Sexy Parodius (1996, arcade, PlayStation, Sega Saturn). Tylko część serii została oficjalnie wydana w Europie, co pomogło Parodius zyskać trwały kultowy status poza Japonią.</CustomColDescription>
+
+<CustomColDescription lang="ja">Parodiusは、KONAMIのGradiusから派生したパロディ系shoot 'em upシリーズで、重厚な横スクロールシューティングを、ペンギンやタコ、モアイ、そしてKONAMI自身の作品群へのネタで満ちた、明るく馬鹿らしい作風へと変えています。始まりはParodius: The Octopus Saves the Earth (1988, MSX)で、その後Parodius Da! From Myth to Laughter (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES)でシリーズの代表的な形が固まりました。
+
+その後もKONAMIは、Gokujō Parodius (1994, arcade, SNES, PlayStation, Sega Saturn)、Jikkyō Oshaberi Parodius (1995, Super Famicom, PlayStation, Sega Saturn)、Sexy Parodius (1996, arcade, PlayStation, Sega Saturn)でこの路線を洗練させていきました。公式にヨーロッパ展開されたのはシリーズの一部だけで、それが日本国外でのカルト的人気にもつながりました。</CustomColDescription>
+
+</variables>
+</theme>

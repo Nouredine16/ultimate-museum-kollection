@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Looney Tunes</CustomColName>
+
+<CustomColReleaseDate>1930</CustomColReleaseDate>
+
+<CustomColManufacturer>Warner Bros.</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Looney Tunes is a broad Warner Bros. character-based collection rather than a single continuous game series, spanning platformers, puzzle games, racing titles and licensed spin-offs across NES, Game Boy, SNES, Mega Drive/Genesis, PC, PS1, N64, Dreamcast, PS2 and GameCube. The most recognizable titles include The Bugs Bunny Crazy Castle (1989), Bugs Bunny Rabbit Rampage (1994), Bugs Bunny &amp; Taz: Time Busters (2000), Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider (2001) and Looney Tunes: Back in Action (2003).
+
+The collection’s identity comes from how often the license shifted between different characters, genres and publishers rather than following one gameplay formula. A notable detail is that some games also changed names by region, especially Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider, which makes the Looney Tunes catalog feel more like a long-running licensed universe than a single unified video game franchise.</CustomColDescription>
+
+<CustomColDescription lang="fr">Looney Tunes est une large collection fondée sur les personnages de Warner Bros. plutôt qu’une seule série de jeux continue, couvrant plateforme, puzzle, course et divers spin-offs sous licence sur NES, Game Boy, SNES, Mega Drive/Genesis, PC, PS1, N64, Dreamcast, PS2 et GameCube. Les titres les plus connus incluent The Bugs Bunny Crazy Castle (1989), Bugs Bunny Rabbit Rampage (1994), Bugs Bunny &amp; Taz: Time Busters (2000), Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider (2001) et Looney Tunes: Back in Action (2003).
+
+L’identité de la collection vient du fait que la licence a souvent changé de personnages, de genres et d’éditeurs plutôt que de suivre une seule formule de jeu. Un détail notable est que certains jeux ont aussi changé de nom selon les régions, surtout Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider, ce qui donne au catalogue Looney Tunes l’allure d’un univers sous licence durable plus que d’une franchise vidéoludique unifiée.</CustomColDescription>
+
+<CustomColDescription lang="es">Looney Tunes es una amplia colección basada en personajes de Warner Bros. más que una sola serie continua de videojuegos, con juegos de plataformas, puzles, carreras y spin-offs con licencia en NES, Game Boy, SNES, Mega Drive/Genesis, PC, PS1, N64, Dreamcast, PS2 y GameCube. Entre los títulos más reconocibles están The Bugs Bunny Crazy Castle (1989), Bugs Bunny Rabbit Rampage (1994), Bugs Bunny &amp; Taz: Time Busters (2000), Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider (2001) y Looney Tunes: Back in Action (2003).
+
+La identidad de la colección viene de cómo la licencia fue cambiando con frecuencia entre distintos personajes, géneros y editores en lugar de seguir una sola fórmula jugable. Un detalle notable es que algunos juegos también cambiaron de nombre según la región, especialmente Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider, lo que hace que el catálogo de Looney Tunes se sienta más como un universo con licencia de largo recorrido que como una única franquicia de videojuegos unificada.</CustomColDescription>
+
+<CustomColDescription lang="it">Looney Tunes è un’ampia raccolta basata sui personaggi Warner Bros. più che una singola serie videoludica continua, con platform, puzzle game, giochi di corsa e spin-off su licenza usciti su NES, Game Boy, SNES, Mega Drive/Genesis, PC, PS1, N64, Dreamcast, PS2 e GameCube. I titoli più riconoscibili includono The Bugs Bunny Crazy Castle (1989), Bugs Bunny Rabbit Rampage (1994), Bugs Bunny &amp; Taz: Time Busters (2000), Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider (2001) e Looney Tunes: Back in Action (2003).
+
+L’identità della raccolta deriva dal fatto che la licenza è passata spesso tra personaggi, generi ed editori diversi invece di seguire una sola formula di gioco. Un dettaglio notevole è che alcuni giochi cambiarono anche nome a seconda della regione, soprattutto Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider, rendendo il catalogo Looney Tunes più simile a un universo su licenza di lunga durata che a un’unica serie videoludica coerente.</CustomColDescription>
+
+<CustomColDescription lang="pt">Looney Tunes é uma ampla coleção baseada nas personagens da Warner Bros., mais do que uma única série contínua de videojogos, cobrindo platformers, jogos de puzzle, corridas e spin-offs licenciados em NES, Game Boy, SNES, Mega Drive/Genesis, PC, PS1, N64, Dreamcast, PS2 e GameCube. Os títulos mais reconhecíveis incluem The Bugs Bunny Crazy Castle (1989), Bugs Bunny Rabbit Rampage (1994), Bugs Bunny &amp; Taz: Time Busters (2000), Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider (2001) e Looney Tunes: Back in Action (2003).
+
+A identidade da coleção vem da frequência com que a licença mudou entre diferentes personagens, géneros e editoras em vez de seguir uma única fórmula jogável. Um detalhe notável é que alguns jogos também mudaram de nome conforme a região, especialmente Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider, o que faz o catálogo Looney Tunes parecer mais um universo licenciado de longa duração do que uma única franquia de videojogos unificada.</CustomColDescription>
+
+<CustomColDescription lang="de">Looney Tunes ist eine breite, auf Warner-Bros.-Figuren basierende Sammlung und keine einzelne durchgehende Spielereihe. Sie umfasst Jump'n'Runs, Puzzlespiele, Rennspiele und lizenzierte Spin-offs auf NES, Game Boy, SNES, Mega Drive/Genesis, PC, PS1, N64, Dreamcast, PS2 und GameCube. Zu den bekanntesten Titeln gehören The Bugs Bunny Crazy Castle (1989), Bugs Bunny Rabbit Rampage (1994), Bugs Bunny &amp; Taz: Time Busters (2000), Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider (2001) und Looney Tunes: Back in Action (2003).
+
+Die Identität der Sammlung ergibt sich daraus, wie oft die Lizenz zwischen verschiedenen Figuren, Genres und Publishern wechselte, statt einer einzigen Spielformel zu folgen. Bemerkenswert ist auch, dass einige Spiele je nach Region andere Namen trugen, besonders Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider, wodurch sich der Looney-Tunes-Katalog eher wie ein langlebiges Lizenzuniversum als wie eine einheitliche Videospielmarke anfühlt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Looney Tunes - это большая коллекция игр по персонажам Warner Bros., а не одна непрерывная игровая серия, охватывающая платформеры, головоломки, гонки и лицензионные спин-оффы на NES, Game Boy, SNES, Mega Drive/Genesis, PC, PS1, N64, Dreamcast, PS2 и GameCube. К самым узнаваемым играм относятся The Bugs Bunny Crazy Castle (1989), Bugs Bunny Rabbit Rampage (1994), Bugs Bunny &amp; Taz: Time Busters (2000), Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider (2001) и Looney Tunes: Back in Action (2003).
+
+Идентичность этой коллекции строится на том, как часто лицензия переходила между разными персонажами, жанрами и издателями, а не следовала одной игровой формуле. Примечательно и то, что некоторые игры меняли название в зависимости от региона, особенно Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider, из-за чего каталог Looney Tunes воспринимается скорее как долгоживущая лицензированная вселенная, чем как единая видеоигровая франшиза.</CustomColDescription>
+
+<CustomColDescription lang="pl">Looney Tunes to szeroka kolekcja oparta na postaciach Warner Bros., a nie jedna ciągła seria gier, obejmująca platformówki, gry logiczne, wyścigi i licencjonowane spin-offy na NES, Game Boya, SNES, Mega Drive/Genesis, PC, PS1, N64, Dreamcast, PS2 i GameCube. Do najbardziej rozpoznawalnych tytułów należą The Bugs Bunny Crazy Castle (1989), Bugs Bunny Rabbit Rampage (1994), Bugs Bunny &amp; Taz: Time Busters (2000), Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider (2001) i Looney Tunes: Back in Action (2003).
+
+Tożsamość tej kolekcji wynika z tego, jak często licencja przechodziła między różnymi bohaterami, gatunkami i wydawcami zamiast trzymać się jednej formuły rozgrywki. Warto też zauważyć, że część gier zmieniała nazwy zależnie od regionu, zwłaszcza Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider, przez co katalog Looney Tunes przypomina bardziej długowieczne licencjonowane uniwersum niż jedną spójną serię gier.</CustomColDescription>
+
+<CustomColDescription lang="ja">Looney Tunesは、ひとつの連続したゲームシリーズというよりも、Warner Bros.のキャラクターを軸にした幅広いコレクションであり、NES、Game Boy、SNES、Mega Drive/Genesis、PC、PS1、N64、Dreamcast、PS2、GameCubeで、プラットフォーム、パズル、レース、各種ライセンススピンオフへと広がりました。代表的な作品には、The Bugs Bunny Crazy Castle (1989)、Bugs Bunny Rabbit Rampage (1994)、Bugs Bunny &amp; Taz: Time Busters (2000)、Sheep, Dog 'n' Wolf / Looney Tunes: Sheep Raider (2001)、Looney Tunes: Back in Action (2003) があります。
+
+このコレクションの個性は、ひとつのゲーム性を貫くのではなく、さまざまなキャラクター、ジャンル、発売元へとライセンス展開が繰り返された点にあります。特にSheep, Dog 'n' Wolf / Looney Tunes: Sheep Raiderのように地域によってタイトルが変わった作品もあり、そのためLooney Tunesのゲーム群は、統一された単一のゲームフランチャイズというより、長く続くライセンス世界としての性格が強くなっています。</CustomColDescription>
+
+</variables>
+</theme>

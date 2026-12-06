@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Space Crusade</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Games Workshop</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Space Crusade is the video game adaptation of the Games Workshop and Milton Bradley board game set in the early Warhammer 40,000 universe. It began with Space Crusade (1992, Amiga, Atari ST, DOS, Amstrad CPC, Commodore 64, ZX Spectrum), a turn-based tactics game focused on Space Marine missions inside alien-filled spacecraft.
+
+Rather than becoming a large series, the name is mainly tied to that original Gremlin Interactive adaptation and its expansion The Voyage Beyond. Its identity comes from bringing the board game’s squad management, mission structure and Warhammer 40,000 setting into computer form.</CustomColDescription>
+
+<CustomColDescription lang="fr">Space Crusade est l’adaptation vidéoludique du jeu de plateau de Games Workshop et Milton Bradley, situé dans les débuts de l’univers Warhammer 40,000. La lignée a commencé avec Space Crusade (1992, Amiga, Atari ST, DOS, Amstrad CPC, Commodore 64, ZX Spectrum), un jeu de tactique au tour par tour centré sur des missions de Space Marines à l’intérieur de vaisseaux remplis d’aliens.
+
+Plutôt que de devenir une grande série, le nom reste surtout lié à cette adaptation originale de Gremlin Interactive et à son extension The Voyage Beyond. Son identité vient de la transposition sur ordinateur de la gestion d’escouade, de la structure de missions et du cadre Warhammer 40,000 du jeu de plateau.</CustomColDescription>
+
+<CustomColDescription lang="es">Space Crusade es la adaptación en videojuego del juego de mesa de Games Workshop y Milton Bradley ambientado en los inicios del universo Warhammer 40,000. Comenzó con Space Crusade (1992, Amiga, Atari ST, DOS, Amstrad CPC, Commodore 64, ZX Spectrum), un juego de táctica por turnos centrado en misiones de Space Marines dentro de naves llenas de alienígenas.
+
+Más que convertirse en una gran serie, el nombre queda ligado sobre todo a aquella adaptación original de Gremlin Interactive y a su expansión The Voyage Beyond. Su identidad viene de trasladar al ordenador la gestión de escuadras, la estructura de misiones y el marco de Warhammer 40,000 del juego de mesa.</CustomColDescription>
+
+<CustomColDescription lang="it">Space Crusade è l’adattamento videoludico del gioco da tavolo di Games Workshop e Milton Bradley ambientato nei primi anni dell’universo di Warhammer 40,000. Iniziň con Space Crusade (1992, Amiga, Atari ST, DOS, Amstrad CPC, Commodore 64, ZX Spectrum), un tattico a turni incentrato su missioni degli Space Marines all’interno di astronavi piene di alieni.
+
+Più che diventare una grande serie, il nome resta legato soprattutto a quell’adattamento originale di Gremlin Interactive e alla sua espansione The Voyage Beyond. La sua identità deriva dal portare su computer la gestione della squadra, la struttura delle missioni e l’ambientazione di Warhammer 40,000 del gioco da tavolo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Space Crusade é a adaptação em videojogo do jogo de tabuleiro da Games Workshop e Milton Bradley ambientado no início do universo Warhammer 40,000. Começou com Space Crusade (1992, Amiga, Atari ST, DOS, Amstrad CPC, Commodore 64, ZX Spectrum), um jogo tático por turnos focado em missões de Space Marines dentro de naves cheias de alienígenas.
+
+Mais do que se tornar uma grande série, o nome ficou sobretudo ligado a essa adaptação original da Gremlin Interactive e à sua expansão The Voyage Beyond. A sua identidade vem de transportar para o computador a gestão de esquadra, a estrutura de missões e o universo Warhammer 40,000 do jogo de tabuleiro.</CustomColDescription>
+
+<CustomColDescription lang="de">Space Crusade ist die Videospielumsetzung des Brettspiels von Games Workshop und Milton Bradley, das im frühen Warhammer-40,000-Universum angesiedelt ist. Es begann mit Space Crusade (1992, Amiga, Atari ST, DOS, Amstrad CPC, Commodore 64, ZX Spectrum), einem rundenbasierten Taktikspiel über Space-Marine-Missionen in von Aliens besetzten Raumschiffen.
+
+Statt zu einer großen Reihe zu werden, ist der Name hauptsächlich mit dieser ursprünglichen Gremlin-Interactive-Umsetzung und ihrer Erweiterung The Voyage Beyond verbunden. Seine Identität entsteht daraus, Squad-Management, Missionsstruktur und das Warhammer-40,000-Setting des Brettspiels in Computerform zu übertragen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Space Crusade - это видеоигровая адаптация настольной игры Games Workshop и Milton Bradley, происходящей в раннем мире Warhammer 40,000. Она началась с Space Crusade (1992, Amiga, Atari ST, DOS, Amstrad CPC, Commodore 64, ZX Spectrum), пошаговой тактической игры о миссиях Space Marines внутри космических кораблей, заполненных пришельцами.
+
+Вместо того чтобы стать большой серией, это имя в основном связано с оригинальной адаптацией Gremlin Interactive и её дополнением The Voyage Beyond. Её суть заключается в переносе на компьютер управления отрядом, структуры миссий и сеттинга Warhammer 40,000 из настольной игры.</CustomColDescription>
+
+<CustomColDescription lang="pl">Space Crusade to growa adaptacja planszówki Games Workshop i Milton Bradley osadzonej we wczesnym uniwersum Warhammer 40,000. Zaczęła się od Space Crusade (1992, Amiga, Atari ST, DOS, Amstrad CPC, Commodore 64, ZX Spectrum), turowej gry taktycznej skupionej na misjach Space Marines wewnątrz statków kosmicznych pełnych obcych.
+
+Zamiast przekształcić się w dużą serię, nazwa jest związana głównie z tą oryginalną adaptacją Gremlin Interactive i jej dodatkiem The Voyage Beyond. Jej tożsamość wynika z przeniesienia na komputer zarządzania oddziałem, struktury misji i realiów Warhammer 40,000 z gry planszowej.</CustomColDescription>
+
+<CustomColDescription lang="ja">Space Crusadeは、初期のWarhammer 40,000世界を舞台にしたGames WorkshopとMilton Bradleyのボードゲームをもとにしたビデオゲーム作品です。Space Crusade (1992, Amiga, Atari ST, DOS, Amstrad CPC, Commodore 64, ZX Spectrum) から始まり、エイリアンで満ちた宇宙船内でのSpace Marinesの任務を扱うターン制戦術ゲームでした。
+
+大きなシリーズへ発展したというより、この名前は主にGremlin Interactiveによるオリジナル版と、その拡張版The Voyage Beyondに結びついています。その特徴は、ボードゲームの分隊管理、任務構成、そしてWarhammer 40,000の世界観をコンピュータ向けに移した点にあります。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Chibi-Robo!</CustomColName>
+
+<CustomColReleaseDate>2005</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Chibi-Robo! is an adventure game family launched by Nintendo in 2005. It is known for its tiny household robot hero, light cleaning mechanics, battery management, and a warm style centered on helping others.
+
+The series began with Chibi-Robo! on GameCube, then continued with Chibi-Robo!: Park Patrol on Nintendo DS, later followed by Okaeri! Chibi-Robo! Happy Richie Ōsōji! on DS, Chibi-Robo! Photo Finder on Nintendo 3DS, and Chibi-Robo! Zip Lash on Nintendo 3DS. The original remains the key entry, while later games often shifted the formula toward more specialized ideas such as park restoration, augmented reality, or platforming.</CustomColDescription>
+
+<CustomColDescription lang="pl">Chibi-Robo! to rodzina gier przygodowych zapoczątkowana przez Nintendo w 2005 roku. Jest znana z małego domowego robota jako bohatera, lekkich mechanik sprzątania, zarządzania baterią i ciepłego stylu skupionego na pomaganiu innym.
+
+Seria zaczęła się od Chibi-Robo! na GameCube, a następnie była kontynuowana przez Chibi-Robo!: Park Patrol na Nintendo DS, później Okaeri! Chibi-Robo! Happy Richie Ōsōji! na DS, Chibi-Robo! Photo Finder na Nintendo 3DS i Chibi-Robo! Zip Lash na Nintendo 3DS. Oryginał pozostaje najważniejszą odsłoną, podczas gdy późniejsze gry często kierowały formułę w stronę bardziej wyspecjalizowanych pomysłów, takich jak odnawianie parku, rozszerzona rzeczywistość czy platformówka.</CustomColDescription>
+
+<CustomColDescription lang="ru">Chibi-Robo! - это семейство приключенческих игр, начатое Nintendo в 2005 году. Серия известна своим крошечным домашним роботом в роли героя, лёгкими механиками уборки, управлением зарядом батареи и тёплым стилем, сосредоточенным на помощи другим.
+
+Серия началась с Chibi-Robo! на GameCube, затем продолжилась в Chibi-Robo!: Park Patrol на Nintendo DS, позже появились Okaeri! Chibi-Robo! Happy Richie Ōsōji! на DS, Chibi-Robo! Photo Finder на Nintendo 3DS и Chibi-Robo! Zip Lash на Nintendo 3DS. Оригинальная игра остаётся ключевой частью серии, тогда как более поздние проекты часто уводили формулу в сторону более специализированных идей, таких как восстановление парка, дополненная реальность или платформинг.</CustomColDescription>
+
+<CustomColDescription lang="es">Chibi-Robo! es una familia de juegos de aventura lanzada por Nintendo en 2005. Es conocida por su pequeño héroe robótico doméstico, sus ligeras mecánicas de limpieza, la gestión de batería y un estilo cálido centrado en ayudar a los demás.
+
+La serie comenzó con Chibi-Robo! en GameCube, y continuó con Chibi-Robo!: Park Patrol en Nintendo DS, seguida más tarde por Okaeri! Chibi-Robo! Happy Richie Ōsōji! en DS, Chibi-Robo! Photo Finder en Nintendo 3DS y Chibi-Robo! Zip Lash en Nintendo 3DS. El original sigue siendo la entrega clave, mientras que los juegos posteriores llevaron la fórmula hacia ideas más especializadas como la restauración de parques, la realidad aumentada o las plataformas.</CustomColDescription>
+
+<CustomColDescription lang="de">Chibi-Robo! ist eine Abenteuerspiel-Reihe, die 2005 von Nintendo gestartet wurde. Sie ist bekannt für ihren winzigen Haushaltsroboter als Helden, leichte Reinigungsmechaniken, Batteriemanagement und einen warmen Stil, der auf dem Helfen anderer basiert.
+
+Die Reihe begann mit Chibi-Robo! für GameCube und wurde dann mit Chibi-Robo!: Park Patrol für Nintendo DS fortgesetzt, später gefolgt von Okaeri! Chibi-Robo! Happy Richie Ōsōji! für DS, Chibi-Robo! Photo Finder für Nintendo 3DS und Chibi-Robo! Zip Lash für Nintendo 3DS. Das Original bleibt der wichtigste Teil, während spätere Spiele die Formel oft in Richtung speziellerer Ideen wie Parkrestaurierung, Augmented Reality oder Plattform-Gameplay verschoben.</CustomColDescription>
+
+<CustomColDescription lang="fr">Chibi-Robo! est une famille de jeux d’aventure lancée par Nintendo en 2005. Elle est connue pour son petit robot domestique comme héros, ses légères mécaniques de nettoyage, sa gestion de batterie et son ton chaleureux centré sur l’aide aux autres.
+
+La série débute avec Chibi-Robo! sur GameCube, puis continue avec Chibi-Robo!: Park Patrol sur Nintendo DS, avant Okaeri! Chibi-Robo! Happy Richie Ōsōji! sur DS, Chibi-Robo! Photo Finder sur Nintendo 3DS, et Chibi-Robo! Zip Lash sur Nintendo 3DS. L’original reste l’épisode clé, tandis que les jeux suivants ont souvent déplacé la formule vers des idées plus spécialisées comme la restauration de parc, la réalité augmentée ou la plateforme.</CustomColDescription>
+
+<CustomColDescription lang="it">Chibi-Robo! è una famiglia di giochi di avventura lanciata da Nintendo nel 2005. È nota per il suo piccolo robot domestico come protagonista, per le leggere meccaniche di pulizia, la gestione della batteria e uno stile caldo incentrato sull’aiutare gli altri.
+
+La serie iniziò con Chibi-Robo! su GameCube, poi proseguì con Chibi-Robo!: Park Patrol su Nintendo DS, seguita più tardi da Okaeri! Chibi-Robo! Happy Richie Ōsōji! su DS, Chibi-Robo! Photo Finder su Nintendo 3DS e Chibi-Robo! Zip Lash su Nintendo 3DS. L’originale resta il capitolo chiave, mentre i giochi successivi spostarono spesso la formula verso idee più specializzate come il ripristino di parchi, la realtà aumentata o il platform.</CustomColDescription>
+
+<CustomColDescription lang="pt">Chibi-Robo! é uma família de jogos de aventura lançada pela Nintendo em 2005. É conhecida pelo seu pequeno herói robô doméstico, pelas leves mecânicas de limpeza, pela gestão da bateria e por um estilo acolhedor centrado em ajudar os outros.
+
+A série começou com Chibi-Robo! na GameCube, depois continuou com Chibi-Robo!: Park Patrol na Nintendo DS, seguida mais tarde por Okaeri! Chibi-Robo! Happy Richie Ōsōji! na DS, Chibi-Robo! Photo Finder na Nintendo 3DS e Chibi-Robo! Zip Lash na Nintendo 3DS. O original continua a ser a entrada-chave, enquanto os jogos posteriores muitas vezes desviaram a fórmula para ideias mais especializadas como restauração de parques, realidade aumentada ou plataformas.</CustomColDescription>
+
+<CustomColDescription lang="nl">Chibi-Robo! is een avonturengamereeks die in 2005 door Nintendo werd gelanceerd. De reeks staat bekend om zijn kleine huishoudrobot als held, lichte schoonmaakmechanieken, batterijbeheer en een warme stijl die draait om het helpen van anderen.
+
+De reeks begon met Chibi-Robo! op GameCube en ging daarna verder met Chibi-Robo!: Park Patrol op Nintendo DS, later gevolgd door Okaeri! Chibi-Robo! Happy Richie Ōsōji! op DS, Chibi-Robo! Photo Finder op Nintendo 3DS en Chibi-Robo! Zip Lash op Nintendo 3DS. Het origineel blijft de belangrijkste titel, terwijl latere spellen de formule vaak richting meer gespecialiseerde ideeën stuurden, zoals parkherstel, augmented reality of platformactie.</CustomColDescription>
+
+<CustomColDescription lang="ja">Chibi-Robo!は、2005年にNintendoが始めたアドベンチャーゲームシリーズです。小さな家庭用ロボットを主人公に、軽い掃除要素、バッテリー管理、そして人助けを中心にした温かい作風で知られています。
+
+シリーズはGameCubeのChibi-Robo!から始まり、その後Nintendo DSのChibi-Robo!: Park Patrol、DSのOkaeri! Chibi-Robo! Happy Richie Ōsōji!、Nintendo 3DSのChibi-Robo! Photo Finder、Nintendo 3DSのChibi-Robo! Zip Lashへと続きました。初代は今もシリーズの中心作であり、後の作品は公園の再生、拡張現実、プラットフォームアクションなど、より特化した方向へと展開していきました。</CustomColDescription>
+
+</variables>
+</theme>

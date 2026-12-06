@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Crysis</CustomColName>
+
+<CustomColReleaseDate>2007</CustomColReleaseDate>
+
+<CustomColManufacturer>Crytek</CustomColManufacturer>
+
+<CustomColRegion>de</CustomColRegion>
+
+<CustomColDescription>Crysis is a first-person shooter series launched by Crytek in 2007, built around the Nanosuit, open-ended combat spaces, and a strong focus on advanced graphics and technology. It became one of the defining PC action series of its era, to the point that “Can it run Crysis?” became a lasting shorthand for demanding game performance.
+
+The series began with Crysis, then continued with Crysis Warhead, Crysis 2, and Crysis 3, expanding from its original island setting toward a broader alien-war storyline. Later, Crysis Remastered and the Crysis Remastered Trilogy brought the main games back to modern platforms, while Crytek announced a new Crysis game in 2022.</CustomColDescription>
+
+<CustomColDescription lang="pl">Crysis to seria first-person shooter zapoczątkowana przez Crytek w 2007 roku, oparta na Nanosuit, otwartych przestrzeniach walki i silnym nacisku na zaawansowaną grafikę oraz technologię. Stała się jedną z najważniejszych serii akcji na PC swojej epoki, do tego stopnia, że “Can it run Crysis?” stało się trwałym skrótem oznaczającym bardzo wymagającą wydajność gier.
+
+Seria zaczęła się od Crysis, a następnie była kontynuowana przez Crysis Warhead, Crysis 2 i Crysis 3, rozwijając się od pierwotnego wyspiarskiego settingu ku szerszej historii wojny z obcymi. Później Crysis Remastered i Crysis Remastered Trilogy przywróciły główne gry na współczesne platformy, a Crytek zapowiedział nową grę Crysis w 2022 roku.</CustomColDescription>
+
+<CustomColDescription lang="ru">Crysis - это серия first-person shooter, начатая Crytek в 2007 году и построенная вокруг Nanosuit, открытых боевых пространств и сильного акцента на передовую графику и технологии. Она стала одной из определяющих PC-экшен-серий своей эпохи, до такой степени, что “Can it run Crysis?” превратилось в устойчивое обозначение чрезвычайно требовательной игровой производительности.
+
+Серия началась с Crysis, затем продолжилась Crysis Warhead, Crysis 2 и Crysis 3, развиваясь от первоначального островного сеттинга к более широкой истории войны с пришельцами. Позже Crysis Remastered и Crysis Remastered Trilogy вернули основные игры на современные платформы, а Crytek анонсировала новую игру Crysis в 2022 году.</CustomColDescription>
+
+<CustomColDescription lang="es">Crysis es una serie de first-person shooter lanzada por Crytek en 2007, construida alrededor del Nanosuit, espacios de combate abiertos y un fuerte enfoque en gráficos y tecnología avanzados. Se convirtió en una de las series de acción para PC más definitorias de su época, hasta el punto de que “Can it run Crysis?” se volvió una forma duradera de hablar del rendimiento exigente en videojuegos.
+
+La serie comenzó con Crysis y después continuó con Crysis Warhead, Crysis 2 y Crysis 3, ampliándose desde su escenario original en una isla hacia una historia más amplia de guerra alienígena. Más tarde, Crysis Remastered y Crysis Remastered Trilogy devolvieron los juegos principales a plataformas modernas, mientras que Crytek anunció un nuevo juego de Crysis en 2022.</CustomColDescription>
+
+<CustomColDescription lang="de">Crysis ist eine First-Person-Shooter-Reihe, die 2007 von Crytek gestartet wurde und auf dem Nanosuit, offenen Kampfarenen und einem starken Fokus auf fortschrittliche Grafik und Technologie basiert. Sie wurde zu einer der prägenden PC-Actionreihen ihrer Zeit, so sehr, dass „Can it run Crysis?“ zu einer dauerhaften Kurzform für besonders anspruchsvolle Spieleleistung wurde.
+
+Die Reihe begann mit Crysis und wurde dann mit Crysis Warhead, Crysis 2 und Crysis 3 fortgesetzt, wobei sie sich von ihrem ursprünglichen Insel-Setting zu einer breiteren Alien-Kriegshandlung entwickelte. Später brachten Crysis Remastered und die Crysis Remastered Trilogy die Hauptspiele auf moderne Plattformen zurück, während Crytek 2022 ein neues Crysis-Spiel ankündigte.</CustomColDescription>
+
+<CustomColDescription lang="fr">Crysis est une série de jeux de tir à la première personne lancée par Crytek en 2007, construite autour de la Nanosuit, de vastes zones de combat ouvertes et d’un fort accent sur les graphismes et la technologie de pointe. Elle est devenue l’une des séries d’action sur PC les plus marquantes de son époque, au point que “Can it run Crysis?” est devenu une formule durable pour parler des jeux très exigeants.
+
+La série débute avec Crysis, puis continue avec Crysis Warhead, Crysis 2 et Crysis 3, en élargissant son cadre initial sur île vers une histoire plus vaste de guerre contre des extraterrestres. Plus tard, Crysis Remastered et Crysis Remastered Trilogy ont ramené les jeux principaux sur des plateformes modernes, tandis que Crytek a annoncé un nouveau jeu Crysis en 2022.</CustomColDescription>
+
+<CustomColDescription lang="it">Crysis è una serie di first-person shooter lanciata da Crytek nel 2007, costruita attorno alla Nanosuit, a spazi di combattimento aperti e a una forte attenzione per grafica e tecnologia avanzate. È diventata una delle serie action per PC più importanti della sua epoca, al punto che “Can it run Crysis?” è diventato un’espressione duratura per indicare prestazioni di gioco molto esigenti.
+
+La serie iniziò con Crysis, poi proseguì con Crysis Warhead, Crysis 2 e Crysis 3, espandendosi dall’ambientazione originale sull’isola verso una trama più ampia di guerra aliena. In seguito, Crysis Remastered e Crysis Remastered Trilogy hanno riportato i giochi principali su piattaforme moderne, mentre Crytek ha annunciato un nuovo gioco di Crysis nel 2022.</CustomColDescription>
+
+<CustomColDescription lang="pt">Crysis é uma série de first-person shooter lançada pela Crytek em 2007, construída em torno do Nanosuit, de espaços de combate abertos e de um forte foco em gráficos e tecnologia avançados. Tornou-se uma das séries de ação para PC mais marcantes da sua época, ao ponto de “Can it run Crysis?” se tornar uma expressão duradoura para desempenho de jogo muito exigente.
+
+A série começou com Crysis, depois continuou com Crysis Warhead, Crysis 2 e Crysis 3, expandindo-se do cenário original numa ilha para uma história mais ampla de guerra alienígena. Mais tarde, Crysis Remastered e Crysis Remastered Trilogy trouxeram os jogos principais de volta às plataformas modernas, enquanto a Crytek anunciou um novo jogo Crysis em 2022.</CustomColDescription>
+
+<CustomColDescription lang="nl">Crysis is een first-person shooterreeks die in 2007 door Crytek werd gelanceerd en draait om de Nanosuit, open gevechtsomgevingen en een sterke focus op geavanceerde graphics en technologie. De reeks groeide uit tot een van de bepalende pc-actieseries van haar tijd, zozeer zelfs dat “Can it run Crysis?” een blijvende uitdrukking werd voor zware gameprestaties.
+
+De reeks begon met Crysis en ging daarna verder met Crysis Warhead, Crysis 2 en Crysis 3, waarbij ze zich uitbreidde van haar oorspronkelijke eilandsetting naar een breder verhaal over een oorlog met buitenaardse wezens. Later brachten Crysis Remastered en Crysis Remastered Trilogy de hoofdgames terug naar moderne platforms, terwijl Crytek in 2022 een nieuwe Crysis-game aankondigde.</CustomColDescription>
+
+<CustomColDescription lang="ja">Crysisは、2007年にCrytekが始めたfirst-person shooterシリーズで、Nanosuit、自由度の高い戦闘空間、そして先進的なグラフィックと技術への強いこだわりを軸にしています。その時代を代表するPC向けアクションシリーズのひとつとなり、「Can it run Crysis?」という言い回しが、高い性能を要求するゲームの代名詞として定着するほどでした。
+
+シリーズはCrysisから始まり、その後Crysis Warhead、Crysis 2、Crysis 3へと続き、当初の島を舞台にした設定から、より大きな異星人との戦争の物語へと広がっていきました。のちにCrysis RemasteredとCrysis Remastered Trilogyによって主要作品が現代機に戻り、さらにCrytekは2022年に新たなCrysis作品を発表しました。</CustomColDescription>
+
+</variables>
+</theme>

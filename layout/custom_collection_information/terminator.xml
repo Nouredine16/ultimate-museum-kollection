@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Terminator</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Hemdale Film Corporation</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>The Terminator spans film adaptations, arcade shooters and later action games rather than one long unified gameplay line. Its foundation is The Terminator (1991, DOS), The Terminator (1992, Mega Drive, Mega-CD, Master System, Game Gear, NES, SNES, GB) and Terminator 2: Judgment Day (1991, arcade).
+
+The best-known 1990s stretch also includes T2: Terminator 2 - Judgment Day (1993, Mega Drive, SNES) and RoboCop versus The Terminator (1993, Mega Drive; 1993, Game Gear, Master System, SNES; 1994, GB), while later releases moved through new films with Terminator 3: Rise of the Machines (2003, PS2, Xbox). Across these games, the collection stayed tied more to changing screen adaptations and action formats than to a stable standalone series.</CustomColDescription>
+
+<CustomColDescription lang="fr">The Terminator couvre des adaptations de films, des shooters arcade et plus tard des jeux d’action, plutôt qu’une longue série unifiée au gameplay stable. Sa base repose sur The Terminator (1991, DOS), The Terminator (1992, Mega Drive, Mega-CD, Master System, Game Gear, NES, SNES, GB) et Terminator 2: Judgment Day (1991, arcade).
+
+La période la plus connue des années 1990 comprend aussi T2: Terminator 2 - Judgment Day (1993, Mega Drive, SNES) et RoboCop versus The Terminator (1993, Mega Drive; 1993, Game Gear, Master System, SNES; 1994, GB), tandis que les sorties plus tardives ont suivi les nouveaux films avec Terminator 3: Rise of the Machines (2003, PS2, Xbox). À travers ces jeux, la collection est restée davantage liée à des adaptations d’écran changeantes et à différents formats d’action qu’à une série autonome stable.</CustomColDescription>
+
+<CustomColDescription lang="es">The Terminator abarca adaptaciones cinematográficas, shooters arcade y juegos de acción posteriores más que una larga línea de jugabilidad unificada. Su base la forman The Terminator (1991, DOS), The Terminator (1992, Mega Drive, Mega-CD, Master System, Game Gear, NES, SNES, GB) y Terminator 2: Judgment Day (1991, arcade).
+
+La etapa más conocida de los años 1990 también incluye T2: Terminator 2 - Judgment Day (1993, Mega Drive, SNES) y RoboCop versus The Terminator (1993, Mega Drive; 1993, Game Gear, Master System, SNES; 1994, GB), mientras que los lanzamientos posteriores siguieron las nuevas películas con Terminator 3: Rise of the Machines (2003, PS2, Xbox). A lo largo de estos juegos, la colección siguió más ligada a adaptaciones cambiantes de pantalla y a distintos formatos de acción que a una serie independiente estable.</CustomColDescription>
+
+<CustomColDescription lang="it">The Terminator copre adattamenti cinematografici, shooter arcade e successivi giochi action più che una lunga linea di gameplay unificata. Le sue basi sono The Terminator (1991, DOS), The Terminator (1992, Mega Drive, Mega-CD, Master System, Game Gear, NES, SNES, GB) e Terminator 2: Judgment Day (1991, arcade).
+
+Il periodo più noto degli anni 1990 include anche T2: Terminator 2 - Judgment Day (1993, Mega Drive, SNES) e RoboCop versus The Terminator (1993, Mega Drive; 1993, Game Gear, Master System, SNES; 1994, GB), mentre le uscite successive seguirono i nuovi film con Terminator 3: Rise of the Machines (2003, PS2, Xbox). Attraverso questi giochi, la collezione è rimasta più legata a adattamenti cinematografici mutevoli e a diversi formati action che a una serie autonoma stabile.</CustomColDescription>
+
+<CustomColDescription lang="pt">The Terminator abrange adaptações cinematográficas, shooters arcade e jogos de ação posteriores, mais do que uma longa linha de jogabilidade unificada. A sua base é formada por The Terminator (1991, DOS), The Terminator (1992, Mega Drive, Mega-CD, Master System, Game Gear, NES, SNES, GB) e Terminator 2: Judgment Day (1991, arcade).
+
+A fase mais conhecida dos anos 1990 também inclui T2: Terminator 2 - Judgment Day (1993, Mega Drive, SNES) e RoboCop versus The Terminator (1993, Mega Drive; 1993, Game Gear, Master System, SNES; 1994, GB), enquanto os lançamentos posteriores acompanharam os novos filmes com Terminator 3: Rise of the Machines (2003, PS2, Xbox). Ao longo destes jogos, a coleção manteve-se mais ligada a adaptações de ecrã em mudança e a diferentes formatos de ação do que a uma série autónoma estável.</CustomColDescription>
+
+<CustomColDescription lang="de">The Terminator umfasst Filmadaptionen, Arcade-Shooter und spätere Actionspiele statt einer langen einheitlichen Gameplay-Linie. Ihr Fundament bilden The Terminator (1991, DOS), The Terminator (1992, Mega Drive, Mega-CD, Master System, Game Gear, NES, SNES, GB) und Terminator 2: Judgment Day (1991, arcade).
+
+Die bekannteste Phase der 1990er umfasst außerdem T2: Terminator 2 - Judgment Day (1993, Mega Drive, SNES) und RoboCop versus The Terminator (1993, Mega Drive; 1993, Game Gear, Master System, SNES; 1994, GB), während spätere Veröffentlichungen mit Terminator 3: Rise of the Machines (2003, PS2, Xbox) neuen Filmen folgten. Über diese Spiele hinweg blieb die Sammlung stärker an wechselnde Leinwandadaptionen und verschiedene Actionformate gebunden als an eine stabile eigenständige Reihe.</CustomColDescription>
+
+<CustomColDescription lang="ru">The Terminator охватывает киноадаптации, arcade-шутеры и более поздние action-игры, а не одну длинную единую линию геймплея. Её основу составляют The Terminator (1991, DOS), The Terminator (1992, Mega Drive, Mega-CD, Master System, Game Gear, NES, SNES, GB) и Terminator 2: Judgment Day (1991, arcade).
+
+Самый известный этап 1990-х также включает T2: Terminator 2 - Judgment Day (1993, Mega Drive, SNES) и RoboCop versus The Terminator (1993, Mega Drive; 1993, Game Gear, Master System, SNES; 1994, GB), тогда как более поздние релизы следовали новым фильмам с Terminator 3: Rise of the Machines (2003, PS2, Xbox). На протяжении этих игр коллекция оставалась больше связанной с меняющимися экранными адаптациями и разными action-форматами, чем со стабильной самостоятельной серией.</CustomColDescription>
+
+<CustomColDescription lang="pl">The Terminator obejmuje adaptacje filmowe, arcade’owe shootery i późniejsze gry akcji, zamiast jednej długiej i spójnej linii rozgrywki. Jej fundament stanowią The Terminator (1991, DOS), The Terminator (1992, Mega Drive, Mega-CD, Master System, Game Gear, NES, SNES, GB) oraz Terminator 2: Judgment Day (1991, arcade).
+
+Najbardziej znany okres lat 1990 obejmuje także T2: Terminator 2 - Judgment Day (1993, Mega Drive, SNES) i RoboCop versus The Terminator (1993, Mega Drive; 1993, Game Gear, Master System, SNES; 1994, GB), podczas gdy późniejsze wydania podążały za nowymi filmami wraz z Terminator 3: Rise of the Machines (2003, PS2, Xbox). Na przestrzeni tych gier kolekcja pozostała bardziej związana ze zmieniającymi się adaptacjami ekranowymi i różnymi formatami akcji niż ze stabilną samodzielną serią.</CustomColDescription>
+
+<CustomColDescription lang="ja">The Terminatorは、film adaptation、arcade shooter、そして後年のaction gameにまたがる作品群であり、ひとつの長く統一されたgameplay lineを築いたシリーズではありません。その基盤となるのはThe Terminator (1991, DOS)、The Terminator (1992, Mega Drive, Mega-CD, Master System, Game Gear, NES, SNES, GB)、そしてTerminator 2: Judgment Day (1991, arcade) です。
+
+1990年代でもっともよく知られた時期には、T2: Terminator 2 - Judgment Day (1993, Mega Drive, SNES) や RoboCop versus The Terminator (1993, Mega Drive; 1993, Game Gear, Master System, SNES; 1994, GB) も含まれ、その後の作品はTerminator 3: Rise of the Machines (2003, PS2, Xbox) のように新しいfilmへと展開していきました。これらの作品を通して、このコレクションは安定した独立seriesというより、変化するscreen adaptationと複数のaction formatに強く結びついたままでした。</CustomColDescription>
+
+</variables>
+</theme>

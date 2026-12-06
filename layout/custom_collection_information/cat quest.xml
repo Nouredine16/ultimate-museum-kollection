@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Cat Quest</CustomColName>
+
+<CustomColReleaseDate>2017</CustomColReleaseDate>
+
+<CustomColManufacturer>The Gentlebros</CustomColManufacturer>
+
+<CustomColRegion>sg</CustomColRegion>
+
+<CustomColDescription>Cat Quest is an action role-playing series created by The Gentlebros in 2017. It is known for its light open-world structure, real-time combat, and playful fantasy style built around cat-themed humor and accessible adventure.
+
+The series began with Cat Quest on Windows, macOS, iOS, Android, Nintendo Switch, and PlayStation 4, followed by Cat Quest II on iOS, macOS, Windows, PlayStation 4, Xbox One, and Switch, then Cat Quest III on Windows, macOS, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S, and Switch. Cat Quest II is especially notable for adding local co-op, while Cat Quest III shifted the series to a pirate setting.</CustomColDescription>
+
+<CustomColDescription lang="pl">Cat Quest to seria action RPG stworzona przez The Gentlebros w 2017 roku. Jest znana z lekkiej struktury otwartego świata, walki w czasie rzeczywistym oraz żartobliwego fantasy z kocim humorem i przystępną przygodą.
+
+Seria zaczęła się od Cat Quest na Windows, macOS, iOS, Android, Nintendo Switch i PlayStation 4, po czym pojawiło się Cat Quest II na iOS, macOS, Windows, PlayStation 4, Xbox One i Switch, a następnie Cat Quest III na Windows, macOS, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S i Switch. Cat Quest II wyróżnia się dodaniem lokalnej kooperacji, a Cat Quest III przeniosło serię do pirackiego klimatu.</CustomColDescription>
+
+<CustomColDescription lang="ru">Cat Quest - это серия action RPG, созданная The Gentlebros в 2017 году. Она известна лёгкой структурой открытого мира, боевой системой в реальном времени и игривым фэнтези-стилем, построенным на кошачьем юморе и доступном приключении.
+
+Серия началась с Cat Quest на Windows, macOS, iOS, Android, Nintendo Switch и PlayStation 4, затем вышла Cat Quest II на iOS, macOS, Windows, PlayStation 4, Xbox One и Switch, а позже Cat Quest III на Windows, macOS, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S и Switch. Cat Quest II особенно примечательна добавлением локального кооператива, а Cat Quest III перенесла серию в пиратский сеттинг.</CustomColDescription>
+
+<CustomColDescription lang="es">Cat Quest es una serie de juegos de rol de acción creada por The Gentlebros en 2017. Es conocida por su ligera estructura de mundo abierto, su combate en tiempo real y su estilo de fantasía desenfadada construido alrededor del humor felino y una aventura accesible.
+
+La serie comenzó con Cat Quest en Windows, macOS, iOS, Android, Nintendo Switch y PlayStation 4, seguida de Cat Quest II en iOS, macOS, Windows, PlayStation 4, Xbox One y Switch, y después Cat Quest III en Windows, macOS, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S y Switch. Cat Quest II destaca especialmente por añadir cooperativo local, mientras que Cat Quest III trasladó la serie a un entorno pirata.</CustomColDescription>
+
+<CustomColDescription lang="de">Cat Quest ist eine Action-Rollenspielreihe, die 2017 von The Gentlebros geschaffen wurde. Sie ist bekannt für ihre leichte Open-World-Struktur, Echtzeitkämpfe und ihren verspielten Fantasy-Stil mit katzenbezogenem Humor und zugänglichem Abenteuergefühl.
+
+Die Reihe begann mit Cat Quest für Windows, macOS, iOS, Android, Nintendo Switch und PlayStation 4, gefolgt von Cat Quest II für iOS, macOS, Windows, PlayStation 4, Xbox One und Switch, danach Cat Quest III für Windows, macOS, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S und Switch. Cat Quest II ist besonders bemerkenswert, weil es lokalen Koop einführte, während Cat Quest III die Reihe in ein Piraten-Setting verlagerte.</CustomColDescription>
+
+<CustomColDescription lang="fr">Cat Quest est une série d’action-RPG créée par The Gentlebros en 2017. Elle est connue pour sa structure de monde ouvert légère, son combat en temps réel et son style fantasy ludique fondé sur l’humour félin et une aventure accessible.
+
+La série débute avec Cat Quest sur Windows, macOS, iOS, Android, Nintendo Switch et PlayStation 4, puis continue avec Cat Quest II sur iOS, macOS, Windows, PlayStation 4, Xbox One et Switch, avant Cat Quest III sur Windows, macOS, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S et Switch. Cat Quest II se distingue surtout par l’ajout d’une coopération locale, tandis que Cat Quest III fait basculer la série dans un univers de pirates.</CustomColDescription>
+
+<CustomColDescription lang="it">Cat Quest è una serie di action RPG creata da The Gentlebros nel 2017. È nota per la sua struttura open world leggera, il combattimento in tempo reale e uno stile fantasy giocoso costruito attorno all’umorismo felino e a un’avventura accessibile.
+
+La serie iniziò con Cat Quest su Windows, macOS, iOS, Android, Nintendo Switch e PlayStation 4, seguita da Cat Quest II su iOS, macOS, Windows, PlayStation 4, Xbox One e Switch, poi da Cat Quest III su Windows, macOS, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S e Switch. Cat Quest II è particolarmente nota per aver aggiunto la cooperativa locale, mentre Cat Quest III ha spostato la serie in un’ambientazione piratesca.</CustomColDescription>
+
+<CustomColDescription lang="pt">Cat Quest é uma série de action RPG criada pela The Gentlebros em 2017. É conhecida pela sua estrutura leve de mundo aberto, combate em tempo real e um estilo fantasy divertido construído em torno de humor felino e aventura acessível.
+
+A série começou com Cat Quest em Windows, macOS, iOS, Android, Nintendo Switch e PlayStation 4, seguida por Cat Quest II em iOS, macOS, Windows, PlayStation 4, Xbox One e Switch, e depois Cat Quest III em Windows, macOS, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S e Switch. Cat Quest II destaca-se especialmente por adicionar cooperação local, enquanto Cat Quest III levou a série para um cenário pirata.</CustomColDescription>
+
+<CustomColDescription lang="nl">Cat Quest is een action-rpg-reeks die in 2017 door The Gentlebros werd gemaakt. De reeks staat bekend om haar lichte openwereldstructuur, realtime gevechten en speelse fantasystijl vol kattengerichte humor en toegankelijke avonturen.
+
+De reeks begon met Cat Quest op Windows, macOS, iOS, Android, Nintendo Switch en PlayStation 4, gevolgd door Cat Quest II op iOS, macOS, Windows, PlayStation 4, Xbox One en Switch, en daarna Cat Quest III op Windows, macOS, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X|S en Switch. Cat Quest II valt vooral op door de toevoeging van lokale co-op, terwijl Cat Quest III de reeks naar een piratensetting verplaatste.</CustomColDescription>
+
+<CustomColDescription lang="ja">Cat Questは、2017年にThe Gentlebrosが生み出したアクションRPGシリーズです。軽めのオープンワールド構成、リアルタイム戦闘、そして猫をテーマにしたユーモアと親しみやすい冒険性を持つ遊び心あるファンタジー表現で知られています。
+
+シリーズはWindows、macOS、iOS、Android、Nintendo Switch、PlayStation 4のCat Questから始まり、その後iOS、macOS、Windows、PlayStation 4、Xbox One、SwitchのCat Quest II、さらにWindows、macOS、PlayStation 4、PlayStation 5、Xbox One、Xbox Series X|S、SwitchのCat Quest IIIへと続きました。Cat Quest IIはローカル協力プレイの追加で特に知られ、Cat Quest IIIはシリーズを海賊テーマへ移しました。</CustomColDescription>
+
+</variables>
+</theme>

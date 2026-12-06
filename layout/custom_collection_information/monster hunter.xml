@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Monster Hunter</CustomColName>
+
+<CustomColReleaseDate>2004</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Monster Hunter is an action-RPG series built around tracking large creatures, learning attack patterns, crafting equipment from monster parts, and tackling hunts in solo or 4-player co-op. Created by Capcom, it became one of Japan's biggest game series through its slower, deliberate combat, weapon variety, and loop of hunting, gathering, forging, and mastering tougher monsters over time.
+
+Key titles include Monster Hunter (2004, PS2), Monster Hunter Freedom Unite (2008, PSP), Monster Hunter 3 Ultimate (2011, 3DS / Wii U), Monster Hunter 4 Ultimate (2014, 3DS), Monster Hunter: World (2018, PS4 / Xbox One / Windows), Monster Hunter Rise (2021, Switch / Windows, later PS5 / Xbox Series X|S / Xbox One / PS4), and Monster Hunter Wilds (2025, PS5 / Xbox Series X|S / Windows). Major side branches also include Monster Hunter Stories as the turn-based Rider RPG line and Monster Hunter Now as the mobile location-based game.</CustomColDescription>
+
+<CustomColDescription lang="fr">Monster Hunter est une série d'action-RPG fondée sur la traque de grandes créatures, l'apprentissage de leurs patterns d'attaque, la fabrication d'équipement à partir de matériaux de monstres, et des chasses jouables en solo ou en coopération à 4 joueurs. Créée par Capcom, elle est devenue l'une des plus grandes séries japonaises grâce à son rythme de combat plus posé, à la variété de ses armes, et à sa boucle de chasse, collecte, forge, et progression vers des monstres toujours plus redoutables.
+
+Parmi les titres marquants figurent Monster Hunter (2004, PS2), Monster Hunter Freedom Unite (2008, PSP), Monster Hunter 3 Ultimate (2011, 3DS / Wii U), Monster Hunter 4 Ultimate (2014, 3DS), Monster Hunter: World (2018, PS4 / Xbox One / Windows), Monster Hunter Rise (2021, Switch / Windows, puis PS5 / Xbox Series X|S / Xbox One / PS4), et Monster Hunter Wilds (2025, PS5 / Xbox Series X|S / Windows). Les branches importantes incluent aussi Monster Hunter Stories comme lignée de RPG Rider au tour par tour, et Monster Hunter Now comme jeu mobile basé sur la géolocalisation.</CustomColDescription>
+
+<CustomColDescription lang="es">Monster Hunter es una serie de acción-RPG construida alrededor de rastrear grandes criaturas, aprender sus patrones de ataque, fabricar equipo con partes de monstruos y afrontar cacerías en solitario o en cooperativo para 4 jugadores. Creada por Capcom, se convirtió en una de las mayores series japonesas gracias a su combate más lento y deliberado, la variedad de armas y su ciclo de cazar, recolectar, forjar y dominar monstruos cada vez más duros.
+
+Entre los títulos clave están Monster Hunter (2004, PS2), Monster Hunter Freedom Unite (2008, PSP), Monster Hunter 3 Ultimate (2011, 3DS / Wii U), Monster Hunter 4 Ultimate (2014, 3DS), Monster Hunter: World (2018, PS4 / Xbox One / Windows), Monster Hunter Rise (2021, Switch / Windows, más tarde PS5 / Xbox Series X|S / Xbox One / PS4), y Monster Hunter Wilds (2025, PS5 / Xbox Series X|S / Windows). Las ramas secundarias importantes también incluyen Monster Hunter Stories como la línea de RPG Rider por turnos, y Monster Hunter Now como juego móvil basado en geolocalización.</CustomColDescription>
+
+<CustomColDescription lang="it">Monster Hunter è una serie action-RPG costruita attorno alla caccia di grandi creature, all'apprendimento dei loro pattern d'attacco, alla creazione di equipaggiamento con parti di mostri e a missioni affrontabili in solitaria o in cooperativa fino a 4 giocatori. Creata da Capcom, è diventata una delle serie più importanti del Giappone grazie al suo combattimento più lento e ragionato, alla varietà di armi e al ciclo di caccia, raccolta, forgia e progressione verso mostri sempre più difficili.
+
+Tra i titoli principali ci sono Monster Hunter (2004, PS2), Monster Hunter Freedom Unite (2008, PSP), Monster Hunter 3 Ultimate (2011, 3DS / Wii U), Monster Hunter 4 Ultimate (2014, 3DS), Monster Hunter: World (2018, PS4 / Xbox One / Windows), Monster Hunter Rise (2021, Switch / Windows, poi PS5 / Xbox Series X|S / Xbox One / PS4), e Monster Hunter Wilds (2025, PS5 / Xbox Series X|S / Windows). I principali rami secondari includono anche Monster Hunter Stories come linea RPG Rider a turni, e Monster Hunter Now come gioco mobile basato sulla geolocalizzazione.</CustomColDescription>
+
+<CustomColDescription lang="pt">Monster Hunter é uma série de ação-RPG construída em torno da caça a grandes criaturas, da aprendizagem dos seus padrões de ataque, da criação de equipamento a partir de partes de monstros e de caçadas em solo ou em cooperação para 4 jogadores. Criada pela Capcom, tornou-se uma das maiores séries japonesas graças ao seu combate mais lento e deliberado, à variedade de armas e ao ciclo de caçar, recolher, forjar e dominar monstros cada vez mais difíceis.
+
+Os títulos principais incluem Monster Hunter (2004, PS2), Monster Hunter Freedom Unite (2008, PSP), Monster Hunter 3 Ultimate (2011, 3DS / Wii U), Monster Hunter 4 Ultimate (2014, 3DS), Monster Hunter: World (2018, PS4 / Xbox One / Windows), Monster Hunter Rise (2021, Switch / Windows, mais tarde PS5 / Xbox Series X|S / Xbox One / PS4), e Monster Hunter Wilds (2025, PS5 / Xbox Series X|S / Windows). Os principais ramos secundários também incluem Monster Hunter Stories como a linha de RPG Rider por turnos, e Monster Hunter Now como jogo móvel baseado em localização.</CustomColDescription>
+
+<CustomColDescription lang="de">Monster Hunter ist eine Action-RPG-Reihe, die auf das Aufspüren großer Kreaturen, das Erlernen ihrer Angriffsmuster, das Herstellen von Ausrüstung aus Monsterteilen und Jagden im Solo- oder 4-Spieler-Koop setzt. Erschaffen von Capcom, wurde sie durch ihr langsameres, bewusstes Kampfsystem, ihre Waffenvielfalt und die Schleife aus Jagen, Sammeln, Schmieden und dem Meistern immer stärkerer Monster zu einer der größten japanischen Spielreihen.
+
+Zu den wichtigsten Titeln zählen Monster Hunter (2004, PS2), Monster Hunter Freedom Unite (2008, PSP), Monster Hunter 3 Ultimate (2011, 3DS / Wii U), Monster Hunter 4 Ultimate (2014, 3DS), Monster Hunter: World (2018, PS4 / Xbox One / Windows), Monster Hunter Rise (2021, Switch / Windows, später PS5 / Xbox Series X|S / Xbox One / PS4) und Monster Hunter Wilds (2025, PS5 / Xbox Series X|S / Windows). Wichtige Nebenlinien sind außerdem Monster Hunter Stories als rundenbasierte Rider-RPG-Reihe und Monster Hunter Now als standortbasiertes Mobile-Spiel.</CustomColDescription>
+
+<CustomColDescription lang="ru">Monster Hunter - это серия action-RPG, построенная вокруг выслеживания крупных существ, изучения их паттернов атак, создания экипировки из частей монстров и выполнения охот в одиночку или в кооперативе на 4 игроков. Созданная Capcom, она стала одной из крупнейших японских игровых серий благодаря более медленному и продуманному бою, разнообразию оружия и циклу охоты, сбора, ковки и освоения всё более опасных монстров.
+
+К ключевым играм относятся Monster Hunter (2004, PS2), Monster Hunter Freedom Unite (2008, PSP), Monster Hunter 3 Ultimate (2011, 3DS / Wii U), Monster Hunter 4 Ultimate (2014, 3DS), Monster Hunter: World (2018, PS4 / Xbox One / Windows), Monster Hunter Rise (2021, Switch / Windows, позже PS5 / Xbox Series X|S / Xbox One / PS4), и Monster Hunter Wilds (2025, PS5 / Xbox Series X|S / Windows). К важным побочным ветвям также относятся Monster Hunter Stories как пошаговая линия Rider RPG, и Monster Hunter Now как мобильная игра с геолокацией.</CustomColDescription>
+
+<CustomColDescription lang="pl">Monster Hunter to seria action-RPG oparta na tropieniu wielkich stworzeń, uczeniu się ich wzorców ataku, tworzeniu ekwipunku z części potworów oraz podejmowaniu polowań solo lub w kooperacji dla 4 graczy. Stworzona przez Capcom, stała się jedną z największych japońskich serii gier dzięki wolniejszemu, bardziej przemyślanemu systemowi walki, różnorodności broni oraz pętli polowania, zbierania, wykuwania i opanowywania coraz groźniejszych potworów.
+
+Do kluczowych tytułów należą Monster Hunter (2004, PS2), Monster Hunter Freedom Unite (2008, PSP), Monster Hunter 3 Ultimate (2011, 3DS / Wii U), Monster Hunter 4 Ultimate (2014, 3DS), Monster Hunter: World (2018, PS4 / Xbox One / Windows), Monster Hunter Rise (2021, Switch / Windows, później PS5 / Xbox Series X|S / Xbox One / PS4), oraz Monster Hunter Wilds (2025, PS5 / Xbox Series X|S / Windows). Ważne poboczne gałęzie obejmują także Monster Hunter Stories jako turową linię Rider RPG oraz Monster Hunter Now jako mobilną grę opartą na lokalizacji.</CustomColDescription>
+
+<CustomColDescription lang="ja">Monster Hunterは、大型モンスターの追跡、攻撃パターンの習得、モンスター素材からの装備作成、そしてソロまたは4人協力での狩猟を軸にしたaction-RPGシリーズです。Capcomが生み出し、重みのある慎重な戦闘、多彩な武器種、そして狩猟、採集、鍛冶、より強いモンスターへの挑戦という循環によって、日本を代表する大作シリーズのひとつになりました。
+
+主な作品には、Monster Hunter (2004, PS2)、Monster Hunter Freedom Unite (2008, PSP)、Monster Hunter 3 Ultimate (2011, 3DS / Wii U)、Monster Hunter 4 Ultimate (2014, 3DS)、Monster Hunter: World (2018, PS4 / Xbox One / Windows)、Monster Hunter Rise (2021, Switch / Windows, later PS5 / Xbox Series X|S / Xbox One / PS4)、そしてMonster Hunter Wilds (2025, PS5 / Xbox Series X|S / Windows) があります。主要な派生には、ターン制のRider RPGラインであるMonster Hunter Storiesと、位置情報ベースのモバイルゲームであるMonster Hunter Nowも含まれます。</CustomColDescription>
+
+</variables>
+</theme>

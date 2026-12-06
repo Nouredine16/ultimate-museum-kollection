@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Populous</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Bullfrog Productions</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Populous is Bullfrog’s landmark god game series, built around shaping land, guiding followers and crushing rival civilizations through direct divine influence rather than traditional army control. It began with Populous (1989, Amiga, Atari ST, DOS, Mac, Mega Drive, SNES), a foundational title that helped define the genre, then continued with Populous II: Trials of the Olympian Gods (1991, Amiga, DOS, Mac), which expanded the formula with a mythology theme and a much larger spell set.
+
+The series later shifted with Populous: The Beginning (1998, Windows, PlayStation), which moved toward a 3D real-time strategy format while keeping the divine power and terrain-based identity of the earlier games. More than a huge long-running franchise, Populous is remembered for its major influence on the god game concept and for the contrast between the original top-down world-shaping titles and the more tactical direction of the third game.</CustomColDescription>
+
+<CustomColDescription lang="fr">Populous est la série fondatrice de god game de Bullfrog, construite autour du modelage du terrain, de la conduite des fidèles et de l’écrasement des civilisations rivales par une influence divine directe plutôt que par un contrôle militaire classique. Elle débute avec Populous (1989, Amiga, Atari ST, DOS, Mac, Mega Drive, SNES), un titre fondamental qui a contribué à définir le genre, puis continue avec Populous II: Trials of the Olympian Gods (1991, Amiga, DOS, Mac), qui développe la formule avec un thème mythologique et un arsenal de sorts bien plus large.
+
+La série change ensuite avec Populous: The Beginning (1998, Windows, PlayStation), qui s’oriente vers un format de stratégie en temps réel en 3D tout en conservant les pouvoirs divins et l’identité fondée sur le terrain des premiers jeux. Plus qu’une immense franchise sur la durée, Populous reste marquant pour son influence majeure sur le concept de god game et pour le contraste entre les épisodes originaux de world-shaping vus de dessus et l’approche plus tactique du troisième jeu.</CustomColDescription>
+
+<CustomColDescription lang="es">Populous es la serie fundacional de god game de Bullfrog, construida alrededor de moldear el terreno, guiar a los seguidores y aplastar civilizaciones rivales mediante influencia divina directa en lugar de control militar tradicional. Comenzó con Populous (1989, Amiga, Atari ST, DOS, Mac, Mega Drive, SNES), un título fundamental que ayudó a definir el género, y luego continuó con Populous II: Trials of the Olympian Gods (1991, Amiga, DOS, Mac), que amplió la fórmula con una temática mitológica y un repertorio de hechizos mucho mayor.
+
+La serie cambió más tarde con Populous: The Beginning (1998, Windows, PlayStation), que se orientó hacia un formato de estrategia en tiempo real en 3D manteniendo al mismo tiempo los poderes divinos y la identidad basada en el terreno de los juegos anteriores. Más que una enorme franquicia de larga duración, Populous se recuerda por su gran influencia en el concepto de god game y por el contraste entre los títulos originales de world-shaping en vista cenital y la dirección más táctica del tercer juego.</CustomColDescription>
+
+<CustomColDescription lang="it">Populous è la serie fondativa di god game di Bullfrog, costruita attorno al modellare il terreno, guidare i seguaci e schiacciare civiltà rivali attraverso un’influenza divina diretta invece di un controllo militare tradizionale. Debuttò con Populous (1989, Amiga, Atari ST, DOS, Mac, Mega Drive, SNES), un titolo fondamentale che contribuì a definire il genere, per poi continuare con Populous II: Trials of the Olympian Gods (1991, Amiga, DOS, Mac), che ampliò la formula con un tema mitologico e un set di incantesimi molto più ampio.
+
+La serie cambiò poi con Populous: The Beginning (1998, Windows, PlayStation), che si orientò verso un formato di strategia in tempo reale in 3D mantenendo però i poteri divini e l’identità fondata sul terreno dei giochi precedenti. Più che una enorme franchise di lunga durata, Populous è ricordata per la sua grande influenza sul concetto di god game e per il contrasto tra i titoli originali di world-shaping con visuale dall’alto e la direzione più tattica del terzo gioco.</CustomColDescription>
+
+<CustomColDescription lang="pt">Populous é a série fundadora de god game da Bullfrog, construída em torno de moldar o terreno, guiar seguidores e esmagar civilizações rivais através de influência divina direta em vez de controlo militar tradicional. Começou com Populous (1989, Amiga, Atari ST, DOS, Mac, Mega Drive, SNES), um título fundamental que ajudou a definir o género, e depois continuou com Populous II: Trials of the Olympian Gods (1991, Amiga, DOS, Mac), que expandiu a fórmula com um tema mitológico e um conjunto de feitiços muito maior.
+
+A série mudou mais tarde com Populous: The Beginning (1998, Windows, PlayStation), que se virou para um formato de estratégia em tempo real em 3D mantendo ao mesmo tempo os poderes divinos e a identidade baseada no terreno dos jogos anteriores. Mais do que uma enorme franquia de longa duração, Populous é lembrado pela sua grande influência no conceito de god game e pelo contraste entre os títulos originais de world-shaping em vista superior e a direção mais tática do terceiro jogo.</CustomColDescription>
+
+<CustomColDescription lang="de">Populous ist Bullfrogs wegweisende God-Game-Reihe, aufgebaut um das Formen von Land, das Führen von Anhängern und das Vernichten rivalisierender Zivilisationen durch direkten göttlichen Einfluss statt durch traditionelle Armeekontrolle. Sie begann mit Populous (1989, Amiga, Atari ST, DOS, Mac, Mega Drive, SNES), einem grundlegenden Titel, der half, das Genre zu definieren, und wurde mit Populous II: Trials of the Olympian Gods (1991, Amiga, DOS, Mac) fortgesetzt, das die Formel mit einem mythologischen Thema und einer deutlich größeren Zauberpalette erweiterte.
+
+Später änderte sich die Reihe mit Populous: The Beginning (1998, Windows, PlayStation), das sich in Richtung eines 3D-Echtzeitstrategie-Formats bewegte und dabei dennoch die göttlichen Kräfte und die geländebasierte Identität der früheren Spiele beibehielt. Mehr als eine riesige langlebige Franchise wird Populous für seinen großen Einfluss auf das God-Game-Konzept und für den Kontrast zwischen den ursprünglichen Top-Down-World-Shaping-Titeln und der taktischeren Ausrichtung des dritten Spiels erinnert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Populous - это знаковая серия god game от Bullfrog, построенная вокруг изменения ландшафта, ведения последователей и сокрушения враждующих цивилизаций через прямое божественное влияние, а не традиционное управление армией. Она началась с Populous (1989, Amiga, Atari ST, DOS, Mac, Mega Drive, SNES), основополагающей игры, помогшей определить жанр, а затем продолжилась в Populous II: Trials of the Olympian Gods (1991, Amiga, DOS, Mac), где формула была расширена за счёт мифологической темы и намного большего набора заклинаний.
+
+Позже серия изменилась с выходом Populous: The Beginning (1998, Windows, PlayStation), которая двинулась в сторону 3D real-time strategy, сохранив при этом божественные силы и основанную на рельефе идентичность ранних игр. Больше чем огромная долгоживущая франшиза, Populous запомнилась своим большим влиянием на концепцию god game и контрастом между оригинальными top-down играми о преобразовании мира и более тактическим направлением третьей части.</CustomColDescription>
+
+<CustomColDescription lang="pl">Populous to przełomowa seria god game od Bullfrog, zbudowana wokół kształtowania terenu, prowadzenia wyznawców i niszczenia rywalizujących cywilizacji za pomocą bezpośredniego boskiego wpływu zamiast tradycyjnego dowodzenia armią. Zaczęła się od Populous (1989, Amiga, Atari ST, DOS, Mac, Mega Drive, SNES), fundamentalnego tytułu, który pomógł zdefiniować gatunek, a potem była kontynuowana przez Populous II: Trials of the Olympian Gods (1991, Amiga, DOS, Mac), które rozwinęło formułę o mitologiczny motyw i znacznie większy zestaw zaklęć.
+
+Seria zmieniła się później wraz z Populous: The Beginning (1998, Windows, PlayStation), które skierowało ją w stronę strategii czasu rzeczywistego w 3D, zachowując jednocześnie boskie moce i opartą na terenie tożsamość wcześniejszych gier. Bardziej niż ogromną długowieczną franczyzę, Populous pamięta się za wielki wpływ na koncepcję god game oraz za kontrast między oryginalnymi top-down tytułami o kształtowaniu świata a bardziej taktycznym kierunkiem trzeciej części.</CustomColDescription>
+
+<CustomColDescription lang="ja">Populousは、Bullfrogを代表するgod game seriesで、traditionalなarmy controlではなく、landを変形し、followersを導き、divine influenceによってrival civilizationを打ち倒していく構成を特徴としています。シリーズはPopulous (1989, Amiga, Atari ST, DOS, Mac, Mega Drive, SNES)から始まり、このgenreを定義するうえで重要なfoundation titleになりました。その後、mythology themeと大幅に増えたspell setを持つPopulous II: Trials of the Olympian Gods (1991, Amiga, DOS, Mac)へと続きました。
+
+その後シリーズはPopulous: The Beginning (1998, Windows, PlayStation)で方向を変え、earlier gameのdivine powerやterrain-based identityを残しつつ、3D real-time strategy寄りのformatへ進みました。巨大で長寿なfranchiseというより、Populousはgod game conceptに与えた大きなinfluenceと、originalのtop-down world-shaping作品群と3作目のよりtacticalな方向性との対比によって記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

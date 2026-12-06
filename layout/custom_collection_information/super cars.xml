@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Super Cars</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Gremlin Graphics</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Super Cars is a Gremlin racing line built around top-down action, car upgrades and weapon-based combat. The key entries are Super Cars (1990, Amiga, Atari ST, Amstrad CPC, C64, NES, ZX Spectrum) and Super Cars II (1991, Amiga, Atari ST, DOS), both developed by Magnetic Fields.
+
+Instead of pure simulation, the series mixed speed with shop management, armour, missiles and aggressive rival traffic, giving it a style closer to Super Sprint than to later realistic racers. Super Cars II refined that formula with split-screen multiplayer and remains the best-known entry.</CustomColDescription>
+
+<CustomColDescription lang="fr">Super Cars est une série de course de Gremlin construite autour d’une action en vue de dessus, d’améliorations de voitures et de combats basés sur les armes. Les épisodes clés sont Super Cars (1990, Amiga, Atari ST, Amstrad CPC, C64, NES, ZX Spectrum) et Super Cars II (1991, Amiga, Atari ST, DOS), tous deux développés par Magnetic Fields.
+
+Au lieu d’une simple simulation, la série mélangeait vitesse, gestion de boutique, blindage, missiles et trafic rival agressif, avec un style plus proche de Super Sprint que des jeux de course réalistes apparus plus tard. Super Cars II a affiné cette formule avec un mode multijoueur en écran partagé et reste l’épisode le plus connu.</CustomColDescription>
+
+<CustomColDescription lang="es">Super Cars es una serie de carreras de Gremlin construida alrededor de acción con vista cenital, mejoras de coches y combate con armas. Las entregas clave son Super Cars (1990, Amiga, Atari ST, Amstrad CPC, C64, NES, ZX Spectrum) y Super Cars II (1991, Amiga, Atari ST, DOS), ambas desarrolladas por Magnetic Fields.
+
+En lugar de una simulación pura, la serie mezcló velocidad con gestión de tienda, blindaje, misiles y tráfico rival agresivo, dándole un estilo más cercano a Super Sprint que a los juegos de carreras realistas posteriores. Super Cars II refinó esa fórmula con multijugador a pantalla dividida y sigue siendo la entrega más conocida.</CustomColDescription>
+
+<CustomColDescription lang="it">Super Cars è una serie di corse di Gremlin costruita attorno ad azione dall’alto, potenziamenti delle auto e combattimento con armi. Le voci principali sono Super Cars (1990, Amiga, Atari ST, Amstrad CPC, C64, NES, ZX Spectrum) e Super Cars II (1991, Amiga, Atari ST, DOS), entrambe sviluppate da Magnetic Fields.
+
+Invece di una simulazione pura, la serie mescolava velocità, gestione del negozio, corazza, missili e traffico rivale aggressivo, con uno stile più vicino a Super Sprint che ai racing realistici successivi. Super Cars II affinò questa formula con il multiplayer a schermo condiviso e resta l’episodio più noto.</CustomColDescription>
+
+<CustomColDescription lang="pt">Super Cars é uma série de corridas da Gremlin construída em torno de ação com vista de cima, melhoramentos dos carros e combate com armas. As entradas principais são Super Cars (1990, Amiga, Atari ST, Amstrad CPC, C64, NES, ZX Spectrum) e Super Cars II (1991, Amiga, Atari ST, DOS), ambas desenvolvidas pela Magnetic Fields.
+
+Em vez de uma simulação pura, a série misturava velocidade com gestão de loja, blindagem, mísseis e tráfego rival agressivo, dando-lhe um estilo mais próximo de Super Sprint do que dos jogos de corridas realistas posteriores. Super Cars II refinou essa fórmula com multijogador em ecrã dividido e continua a ser a entrada mais conhecida.</CustomColDescription>
+
+<CustomColDescription lang="de">Super Cars ist eine Rennspielreihe von Gremlin, die auf Top-Down-Action, Fahrzeug-Upgrades und waffenbasierten Kämpfen aufbaut. Die wichtigsten Titel sind Super Cars (1990, Amiga, Atari ST, Amstrad CPC, C64, NES, ZX Spectrum) und Super Cars II (1991, Amiga, Atari ST, DOS), beide entwickelt von Magnetic Fields.
+
+Statt reiner Simulation verband die Reihe Geschwindigkeit mit Shop-Management, Panzerung, Raketen und aggressivem Gegnerverkehr und hatte damit einen Stil, der näher an Super Sprint als an späteren realistischen Rennspielen lag. Super Cars II verfeinerte diese Formel mit Splitscreen-Mehrspieler und bleibt der bekannteste Teil.</CustomColDescription>
+
+<CustomColDescription lang="ru">Super Cars - это гоночная серия Gremlin, построенная вокруг вида сверху, улучшений автомобилей и боёв с использованием оружия. Ключевыми играми стали Super Cars (1990, Amiga, Atari ST, Amstrad CPC, C64, NES, ZX Spectrum) и Super Cars II (1991, Amiga, Atari ST, DOS), обе разработаны Magnetic Fields.
+
+Вместо чистой симуляции серия сочетала скорость с управлением магазином, бронёй, ракетами и агрессивным трафиком соперников, создавая стиль, который был ближе к Super Sprint, чем к более поздним реалистичным гонкам. Super Cars II развила эту формулу с разделённым экраном для мультиплеера и остаётся самой известной частью.</CustomColDescription>
+
+<CustomColDescription lang="pl">Super Cars to seria wyścigowa Gremlin oparta na akcji z widokiem z góry, ulepszeniach samochodów i walce z użyciem broni. Najważniejsze odsłony to Super Cars (1990, Amiga, Atari ST, Amstrad CPC, C64, NES, ZX Spectrum) oraz Super Cars II (1991, Amiga, Atari ST, DOS), obie stworzone przez Magnetic Fields.
+
+Zamiast czystej symulacji seria łączyła prędkość z zarządzaniem sklepem, pancerzem, pociskami i agresywnym ruchem rywali, przez co była bliższa Super Sprint niż późniejszym realistycznym wyścigom. Super Cars II dopracowało tę formułę dzięki trybowi podzielonego ekranu i pozostaje najbardziej znaną częścią.</CustomColDescription>
+
+<CustomColDescription lang="ja">Super Carsは、トップダウン視点のアクション、車両の強化、武器を使った戦闘を軸にしたGremlinのレースシリーズです。中心となる作品は、Magnetic Fieldsが開発したSuper Cars (1990, Amiga, Atari ST, Amstrad CPC, C64, NES, ZX Spectrum) と Super Cars II (1991, Amiga, Atari ST, DOS) です。
+
+このシリーズは純粋なシミュレーションではなく、スピードに加えてショップ管理、装甲、ミサイル、攻撃的なライバル車両を組み合わせており、後年のリアル志向レースゲームよりもSuper Sprintに近い作風でした。Super Cars IIはその方式を画面分割マルチプレイで洗練させ、現在でも最も知られた作品です。</CustomColDescription>
+
+</variables>
+</theme>

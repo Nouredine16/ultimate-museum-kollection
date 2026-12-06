@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Breakout</CustomColName>
+
+<CustomColReleaseDate>1976</CustomColReleaseDate>
+
+<CustomColManufacturer>Atari</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Breakout is an arcade action game line created by Atari, first released in 1976 in arcades before later expanding to Atari home systems. It became one of the earliest and most influential brick-breaking games, built around paddle-and-ball gameplay and the destruction of walls of bricks.
+
+The collection is mainly associated with Breakout (1976), Super Breakout (1978), Breakout 2000 on Atari Jaguar, and later revivals such as Breakout: Recharged and Breakout Beyond on modern platforms. While not a large character-driven franchise, it remains one of Atari's most enduring classic game lines, with the original arcade release staying the defining entry.</CustomColDescription>
+
+<CustomColDescription lang="pl">Breakout to linia zręcznościowych gier arcade stworzona przez Atari, zapoczątkowana w 1976 roku w salonach arcade, a później rozwijana także na domowych systemach Atari. Stała się jedną z najwcześniejszych i najbardziej wpływowych gier typu brick breaker, opartą na sterowaniu paletką, odbijaniu piłki i niszczeniu ścian z cegieł.
+
+Kolekcja jest głównie kojarzona z Breakout (1976), Super Breakout (1978), Breakout 2000 na Atari Jaguar oraz późniejszymi powrotami, takimi jak Breakout: Recharged i Breakout Beyond na współczesnych platformach. Choć nie jest to duża seria oparta na bohaterach, pozostaje jedną z najbardziej trwałych klasycznych linii Atari.</CustomColDescription>
+
+<CustomColDescription lang="ru">Breakout - это линия аркадных экшен-игр, созданная Atari и впервые выпущенная в 1976 году в игровых автоматах, а затем расширенная на домашние системы Atari. Она стала одной из самых ранних и влиятельных игр в жанре brick breaker, основанной на управлении платформой, отбивании мяча и разрушении стен из блоков.
+
+Коллекция в основном связана с Breakout (1976), Super Breakout (1978), Breakout 2000 для Atari Jaguar и более поздними возвращениями, такими как Breakout: Recharged и Breakout Beyond на современных платформах. Хотя это не крупная франшиза с персонажами, она остаётся одной из самых долговечных классических игровых линий Atari.</CustomColDescription>
+
+<CustomColDescription lang="es">Breakout es una línea de juegos de acción arcade creada por Atari, lanzada por primera vez en 1976 en recreativas antes de expandirse después a los sistemas domésticos de Atari. Se convirtió en uno de los juegos de romper ladrillos más tempranos e influyentes, basado en el control de una paleta, el rebote de una pelota y la destrucción de muros de bloques.
+
+La colección se asocia principalmente con Breakout (1976), Super Breakout (1978), Breakout 2000 en Atari Jaguar y regresos posteriores como Breakout: Recharged y Breakout Beyond en plataformas modernas. Aunque no es una gran franquicia centrada en personajes, sigue siendo una de las líneas clásicas más duraderas de Atari.</CustomColDescription>
+
+<CustomColDescription lang="de">Breakout ist eine Arcade-Actionspielreihe von Atari, die 1976 erstmals in Spielhallen erschien und später auf Atari-Heimsysteme ausgeweitet wurde. Sie wurde zu einem der frühesten und einflussreichsten Brick-Breaker-Spiele, basierend auf Schläger-und-Ball-Gameplay und dem Zerstören von Steinwänden.
+
+Die Sammlung wird vor allem mit Breakout (1976), Super Breakout (1978), Breakout 2000 für Atari Jaguar und späteren Wiederbelebungen wie Breakout: Recharged und Breakout Beyond auf modernen Plattformen verbunden. Auch wenn es keine große charaktergetriebene Franchise ist, bleibt sie eine der dauerhaftesten klassischen Spielreihen von Atari.</CustomColDescription>
+
+<CustomColDescription lang="fr">Breakout est une ligne de jeux d'action arcade créée par Atari, sortie pour la première fois en 1976 en arcade avant d'être ensuite étendue aux systèmes domestiques Atari. Elle est devenue l'un des tout premiers jeux de casse-briques les plus influents, fondé sur un gameplay de raquette et balle et sur la destruction de murs de briques.
+
+La collection est surtout associée à Breakout (1976), Super Breakout (1978), Breakout 2000 sur Atari Jaguar, ainsi qu'à des retours plus récents comme Breakout: Recharged et Breakout Beyond sur les plateformes modernes. Même s'il ne s'agit pas d'une grande franchise à personnages, cela reste l'une des lignes classiques les plus durables d'Atari.</CustomColDescription>
+
+<CustomColDescription lang="it">Breakout è una linea di giochi arcade d'azione creata da Atari, uscita per la prima volta nel 1976 nelle sale giochi prima di espandersi ai sistemi domestici Atari. È diventata una delle prime e più influenti serie di brick breaker, basata su gameplay con racchetta e pallina e sulla distruzione di muri di mattoni.
+
+La raccolta è principalmente associata a Breakout (1976), Super Breakout (1978), Breakout 2000 su Atari Jaguar e a ritorni successivi come Breakout: Recharged e Breakout Beyond sulle piattaforme moderne. Pur non essendo una grande franchise basata su personaggi, resta una delle linee classiche più durature di Atari.</CustomColDescription>
+
+<CustomColDescription lang="pt">Breakout é uma linha de jogos de ação arcade criada pela Atari, lançada pela primeira vez em 1976 nos arcades antes de se expandir depois para os sistemas domésticos da Atari. Tornou-se um dos primeiros e mais influentes jogos de quebrar blocos, baseado em jogabilidade de raquete e bola e na destruição de paredes de tijolos.
+
+A coleção está principalmente associada a Breakout (1976), Super Breakout (1978), Breakout 2000 no Atari Jaguar e retornos posteriores como Breakout: Recharged e Breakout Beyond em plataformas modernas. Embora não seja uma grande franquia centrada em personagens, continua a ser uma das linhas clássicas mais duradouras da Atari.</CustomColDescription>
+
+<CustomColDescription lang="nl">Breakout is een arcade-actiespellijn gemaakt door Atari, voor het eerst uitgebracht in 1976 in arcades voordat het later werd uitgebreid naar Atari-thuissystemen. Het werd een van de vroegste en invloedrijkste brick-breakergames, gebaseerd op paddle-en-bal-gameplay en het vernietigen van muren van blokken.
+
+De collectie wordt vooral geassocieerd met Breakout (1976), Super Breakout (1978), Breakout 2000 op Atari Jaguar en latere heroplevingen zoals Breakout: Recharged en Breakout Beyond op moderne platforms. Hoewel het geen grote personagegedreven franchise is, blijft het een van Atari's meest duurzame klassieke gamelijnen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Breakoutは、Atariが手がけたアーケードアクションゲーム作品群で、1976年にアーケードで初めて登場し、その後はAtariの家庭用システムにも広がりました。パドルとボールを使ってブロックの壁を壊していく仕組みにより、最初期かつ最も影響力の大きいブロック崩しゲームのひとつとなりました。
+
+このコレクションは、Breakout（1976年）、Super Breakout（1978年）、Atari JaguarのBreakout 2000、そして現代のプラットフォーム向けに展開されたBreakout: RechargedやBreakout Beyondなどと特に結びついています。大規模なキャラクター中心のフランチャイズではありませんが、Atariを代表する長く続くクラシック作品群のひとつです。</CustomColDescription>
+
+</variables>
+</theme>

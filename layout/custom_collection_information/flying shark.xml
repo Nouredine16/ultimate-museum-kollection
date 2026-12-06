@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Flying Shark / Sky Shark / Hishouzame / Fire Shark / Same! Same! Same!</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Toaplan</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Flying Shark is a Toaplan vertical shoot 'em up line that began with Flying Shark / Sky Shark / Hishouzame (1987) in arcades, then continued with Fire Shark / Same! Same! Same! (1989). Built around military-style aerial combat, the series became one of Toaplan's key late-1980s shooter lines on arcade hardware and home conversions such as NES, Mega Drive and other systems.
+
+The series is mainly remembered for its fast vertical scrolling, bomb-heavy survival play, grounded war setting and strong position in the early Toaplan shooter catalog, with the first game remaining the entry most closely tied to the name.</CustomColDescription>
+
+<CustomColDescription lang="fr">Flying Shark est une lignée de shoot 'em up verticaux de Toaplan commencée avec Flying Shark / Sky Shark / Hishouzame (1987) en arcade, puis poursuivie avec Fire Shark / Same! Same! Same! (1989). Construite autour de combats aériens de style militaire, la série est devenue l'une des lignes de shooters majeures de Toaplan à la fin des années 1980, en arcade comme sur des conversions domestiques sur NES, Mega Drive et autres systèmes.
+
+La série est surtout retenue pour son défilement vertical rapide, son gameplay de survie très axé sur les bombes, son cadre de guerre plus terre-à-terre et sa place importante dans le premier catalogue de shooters de Toaplan, le premier jeu restant l'épisode le plus étroitement lié au nom.</CustomColDescription>
+
+<CustomColDescription lang="es">Flying Shark es una línea de shoot 'em up verticales de Toaplan iniciada con Flying Shark / Sky Shark / Hishouzame (1987) en arcades, y continuada con Fire Shark / Same! Same! Same! (1989). Construida alrededor de combates aéreos de estilo militar, la serie se convirtió en una de las líneas de shooters más importantes de Toaplan a finales de los años 1980, tanto en arcade como en conversiones domésticas para NES, Mega Drive y otros sistemas.
+
+La serie se recuerda sobre todo por su rápido desplazamiento vertical, su jugabilidad de supervivencia muy apoyada en bombas, su ambientación bélica más directa y su lugar importante dentro del primer catálogo de shooters de Toaplan, y el primer juego sigue siendo la entrega más ligada al nombre.</CustomColDescription>
+
+<CustomColDescription lang="it">Flying Shark è una linea di shoot 'em up verticali di Toaplan iniziata con Flying Shark / Sky Shark / Hishouzame (1987) nelle sale giochi, poi proseguita con Fire Shark / Same! Same! Same! (1989). Costruita attorno a combattimenti aerei di stile militare, la serie è diventata una delle principali linee di shooter di Toaplan della fine degli anni 1980, sia in arcade sia nelle conversioni domestiche su NES, Mega Drive e altri sistemi.
+
+La serie è ricordata soprattutto per il suo rapido scorrimento verticale, il gameplay di sopravvivenza fortemente basato sulle bombe, l'ambientazione bellica più concreta e la sua posizione importante nel primo catalogo di shooter di Toaplan, con il primo gioco che resta il capitolo più strettamente legato al nome.</CustomColDescription>
+
+<CustomColDescription lang="pt">Flying Shark é uma linha de shoot 'em up verticais da Toaplan iniciada com Flying Shark / Sky Shark / Hishouzame (1987) nos arcades, e continuada com Fire Shark / Same! Same! Same! (1989). Construída em torno de combate aéreo de estilo militar, a série tornou-se uma das principais linhas de shooters da Toaplan no final dos anos 1980, tanto em arcade como em conversões domésticas para NES, Mega Drive e outros sistemas.
+
+A série é sobretudo lembrada pelo seu rápido deslocamento vertical, pela jogabilidade de sobrevivência muito centrada em bombas, pelo cenário de guerra mais direto e pela sua posição importante no catálogo inicial de shooters da Toaplan, com o primeiro jogo a permanecer como a entrada mais ligada ao nome.</CustomColDescription>
+
+<CustomColDescription lang="de">Flying Shark ist eine vertikale Shoot-'em-up-Reihe von Toaplan, die mit Flying Shark / Sky Shark / Hishouzame (1987) in den Arcades begann und später mit Fire Shark / Same! Same! Same! (1989) fortgesetzt wurde. Rund um militärisch geprägte Luftkämpfe aufgebaut, wurde die Reihe zu einer der wichtigen Shooter-Linien Toaplans der späten 1980er Jahre, sowohl auf Arcade-Hardware als auch in Heimversionen für NES, Mega Drive und andere Systeme.
+
+Die Reihe ist vor allem für ihr schnelles vertikales Scrolling, ihr stark bombenorientiertes Survival-Gameplay, ihr bodenständigeres Kriegsszenario und ihre wichtige Stellung im frühen Shooter-Katalog von Toaplan bekannt, wobei das erste Spiel der Teil bleibt, der am engsten mit dem Namen verbunden ist.</CustomColDescription>
+
+<CustomColDescription lang="ru">Flying Shark - это линия вертикальных shoot 'em up от Toaplan, начавшаяся с Flying Shark / Sky Shark / Hishouzame (1987) в аркадах, а затем продолженная в Fire Shark / Same! Same! Same! (1989). Построенная вокруг воздушных боёв в военном стиле, серия стала одной из ключевых линий шутеров Toaplan конца 1980-х как на аркадном железе, так и в домашних версиях для NES, Mega Drive и других систем.
+
+Серия прежде всего запомнилась быстрым вертикальным скроллингом, выживательным геймплеем с сильным упором на бомбы, более приземлённой военной тематикой и важным местом в раннем каталоге шутеров Toaplan, при этом первая игра остаётся самой тесно связанной с этим названием.</CustomColDescription>
+
+<CustomColDescription lang="pl">Flying Shark to linia pionowych shoot 'em upów od Toaplan, zapoczątkowana przez Flying Shark / Sky Shark / Hishouzame (1987) w salonach arcade, a następnie rozwinięta w Fire Shark / Same! Same! Same! (1989). Zbudowana wokół wojskowych walk powietrznych, seria stała się jedną z kluczowych linii shooterów Toaplan z końca lat 1980, zarówno na automatach, jak i w domowych konwersjach na NES, Mega Drive i inne systemy.
+
+Seria jest przede wszystkim pamiętana za szybkie pionowe przewijanie, survivalową rozgrywkę mocno opartą na bombach, bardziej przyziemne wojenne realia i ważne miejsce w początkowym katalogu shooterów Toaplan, przy czym pierwsza gra pozostaje odsłoną najmocniej związaną z tą nazwą.</CustomColDescription>
+
+<CustomColDescription lang="nl">Flying Shark is een verticale shoot 'em up-lijn van Toaplan die begon met Flying Shark / Sky Shark / Hishouzame (1987) in de arcades en later werd voortgezet met Fire Shark / Same! Same! Same! (1989). Rond militair getinte luchtgevechten opgebouwd, groeide de reeks uit tot een van Toaplans belangrijkste shooterlijnen van de late jaren 1980, zowel op arcadehardware als in thuisconversies voor NES, Mega Drive en andere systemen.
+
+De reeks wordt vooral herinnerd om haar snelle verticale scrolling, bombegerichte overlevingsgameplay, meer aardse oorlogssfeer en haar sterke positie in Toaplans vroege shootercatalogus, waarbij de eerste game het deel blijft dat het sterkst met de naam verbonden is.</CustomColDescription>
+
+<CustomColDescription lang="ja">Flying Sharkは、1987年のアーケード作品Flying Shark / Sky Shark / Hishouzameから始まり、その後Fire Shark / Same! Same! Same! (1989) へと続いたToaplanの縦スクロールshoot 'em up系統です。軍事色の強い空中戦を軸にしており、アーケード基板だけでなくNESやMega Driveなどへの家庭用移植も含め、1980年代後半のToaplanを代表するシューター路線のひとつになりました。
+
+このシリーズは、高速な縦スクロール、ボムを重視したサバイバル性の高いゲーム性、比較的現実寄りの戦争テーマ、そしてToaplan初期シューティング群の中での重要な立ち位置で主に知られています。特に第1作がシリーズ名と最も強く結び付いた作品です。</CustomColDescription>
+
+</variables>
+</theme>

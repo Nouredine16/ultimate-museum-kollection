@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Wings</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Cinemaware</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Wings is a Cinemaware World War I aviation series mixing flight combat, bombing runs, strafing missions and diary-style storytelling. It began with Wings (1990, Amiga), later adapted to Game Boy Advance, and became one of Cinemaware's most remembered story-driven action games.
+
+The series returned through Wings! Remastered Edition (2014, PC, mobile) and Wings! Arcade (2017, PC, Switch), modernized versions that kept the original's mix of dogfights, trench attacks and cinematic wartime presentation.</CustomColDescription>
+
+<CustomColDescription lang="fr">Wings est une série d'aviation de la Première Guerre mondiale de Cinemaware mêlant combats aériens, bombardements, missions de mitraillage et narration sous forme de journal. Elle débute avec Wings (1990, Amiga), ensuite adapté sur Game Boy Advance, et devient l'un des jeux d'action narratifs les plus marquants de Cinemaware.
+
+La série revient avec Wings! Remastered Edition (2014, PC, mobile) et Wings! Arcade (2017, PC, Switch), des versions modernisées qui conservent le mélange de dogfights, d'attaques de tranchées et de présentation cinématique en temps de guerre de l'original.</CustomColDescription>
+
+<CustomColDescription lang="es">Wings es una serie de aviación de la Primera Guerra Mundial de Cinemaware que mezcla combate aéreo, bombardeos, misiones de ametrallamiento y narrativa en forma de diario. Comenzó con Wings (1990, Amiga), adaptado más tarde a Game Boy Advance, y se convirtió en uno de los juegos de acción narrativos más recordados de Cinemaware.
+
+La serie regresó con Wings! Remastered Edition (2014, PC, mobile) y Wings! Arcade (2017, PC, Switch), versiones modernizadas que mantuvieron la mezcla original de dogfights, ataques a trincheras y presentación cinematográfica de guerra.</CustomColDescription>
+
+<CustomColDescription lang="it">Wings è una serie di aviazione della Prima guerra mondiale di Cinemaware che mescola combattimenti aerei, bombardamenti, missioni di mitragliamento e narrazione in forma di diario. Inizia con Wings (1990, Amiga), poi adattato per Game Boy Advance, e diventa uno dei giochi d'azione narrativi più ricordati di Cinemaware.
+
+La serie ritorna con Wings! Remastered Edition (2014, PC, mobile) e Wings! Arcade (2017, PC, Switch), versioni modernizzate che mantengono il mix originale di dogfights, attacchi alle trincee e presentazione cinematografica di guerra.</CustomColDescription>
+
+<CustomColDescription lang="pt">Wings é uma série de aviação da Primeira Guerra Mundial da Cinemaware que mistura combate aéreo, bombardeamentos, missões de metralhamento e narrativa em forma de diário. Começou com Wings (1990, Amiga), mais tarde adaptado para Game Boy Advance, e tornou-se um dos jogos de ação narrativos mais lembrados da Cinemaware.
+
+A série regressou com Wings! Remastered Edition (2014, PC, mobile) e Wings! Arcade (2017, PC, Switch), versões modernizadas que mantiveram a mistura original de dogfights, ataques a trincheiras e apresentação cinematográfica de guerra.</CustomColDescription>
+
+<CustomColDescription lang="de">Wings ist eine Luftkampfserie von Cinemaware zum Ersten Weltkrieg, die Flugkämpfe, Bombenangriffe, Tiefflugmissionen und tagebuchartige Erzählung verbindet. Sie begann mit Wings (1990, Amiga), wurde später für Game Boy Advance angepasst und wurde eines der bekanntesten erzählerischen Actionspiele von Cinemaware.
+
+Die Serie kehrte mit Wings! Remastered Edition (2014, PC, mobile) und Wings! Arcade (2017, PC, Switch) zurück, modernisierten Versionen, die die Mischung des Originals aus Dogfights, Grabenangriffen und filmischer Kriegspräsentation beibehielten.</CustomColDescription>
+
+<CustomColDescription lang="ru">Wings - это авиационная серия Cinemaware о Первой мировой войне, сочетающая воздушные бои, бомбардировки, штурмовые вылеты и повествование в стиле дневника. Она началась с Wings (1990, Amiga), позже адаптированной для Game Boy Advance, и стала одной из самых запоминающихся сюжетных экшен-игр Cinemaware.
+
+Серия вернулась через Wings! Remastered Edition (2014, PC, mobile) и Wings! Arcade (2017, PC, Switch), модернизированные версии, сохранившие смесь dogfights, атак траншей и кинематографичной военной подачи оригинала.</CustomColDescription>
+
+<CustomColDescription lang="pl">Wings to lotnicza seria Cinemaware z czasów I wojny światowej, łącząca walki powietrzne, bombardowania, misje ostrzału i narrację w formie dziennika. Rozpoczęła się od Wings (1990, Amiga), później zaadaptowanego na Game Boy Advance, i stała się jedną z najbardziej pamiętanych fabularnych gier akcji Cinemaware.
+
+Seria powróciła przez Wings! Remastered Edition (2014, PC, mobile) i Wings! Arcade (2017, PC, Switch), zmodernizowane wersje zachowujące mieszankę dogfights, ataków na okopy i filmowej wojennej prezentacji oryginału.</CustomColDescription>
+
+<CustomColDescription lang="ja">Wingsは、Cinemawareによる第一次世界大戦航空シリーズで、空中戦、爆撃、機銃掃射任務、日記形式の物語を組み合わせている。Wings (1990, Amiga)から始まり、後にGame Boy Advanceへ適応され、Cinemawareで特に記憶される物語性の強いアクションゲームの一つとなった。
+
+シリーズはWings! Remastered Edition (2014, PC, mobile)とWings! Arcade (2017, PC, Switch)で復活し、原作のdogfights、塹壕攻撃、映画的な戦時演出の組み合わせを保った近代化版となっている。</CustomColDescription>
+
+</variables>
+</theme>

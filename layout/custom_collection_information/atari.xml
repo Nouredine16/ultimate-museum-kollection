@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Atari</CustomColName>
+
+<CustomColReleaseDate>1972</CustomColReleaseDate>
+
+<CustomColManufacturer>Atari</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Atari was founded in California in 1972 by Nolan Bushnell and Ted Dabney, becoming a foundation of arcade video games with Pong (1972, arcade), Breakout (1976, arcade) and Asteroids (1979, arcade). Warner Communications acquired the company in 1976, helping fund the Atari 2600.
+
+The Atari 2600 made the company central to early home consoles, with Space Invaders (1980, Atari 2600), Adventure (1980, Atari 2600), Missile Command (1981, Atari 2600) and Pitfall! (1982, Atari 2600, published by Activision) defining the system's library.
+
+After the 1983 market crash, Atari was split, with Jack Tramiel taking the consumer division and the arcade side becoming Atari Games. The brand continued with Atari 7800, Atari ST and Atari Lynx, while arcade hits included Gauntlet (1985, arcade) and Marble Madness (1984, arcade).
+
+Atari tried to return to console hardware with the Jaguar, led by games such as Tempest 2000 (1994, Jaguar), Alien vs Predator (1994, Jaguar) and Rayman (1995, Jaguar). The machine struggled commercially, and Atari's hardware role faded during the late 1990s.
+
+The name later passed through Hasbro Interactive and Infogrames, which rebranded around Atari in the 2000s. Later releases and revivals included RollerCoaster Tycoon (1999, Windows), Atari 50: The Anniversary Celebration (2022, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch) and modern retro-focused projects.</CustomColDescription>
+
+<CustomColDescription lang="fr">Atari a été fondé en Californie en 1972 par Nolan Bushnell et Ted Dabney, devenant une base du jeu vidéo d'arcade avec Pong (1972, arcade), Breakout (1976, arcade) et Asteroids (1979, arcade). Warner Communications a acquis la société en 1976, aidant à financer l'Atari 2600.
+
+L'Atari 2600 a placé la société au centre des premières consoles de salon, avec Space Invaders (1980, Atari 2600), Adventure (1980, Atari 2600), Missile Command (1981, Atari 2600) et Pitfall! (1982, Atari 2600, publié par Activision) qui ont défini la bibliothèque du système.
+
+Après le crash du marché en 1983, Atari a été scindé, Jack Tramiel reprenant la division grand public et la branche arcade devenant Atari Games. La marque a continué avec Atari 7800, Atari ST et Atari Lynx, tandis que les succès arcade incluaient Gauntlet (1985, arcade) et Marble Madness (1984, arcade).
+
+Atari a tenté de revenir au hardware console avec la Jaguar, portée par des jeux comme Tempest 2000 (1994, Jaguar), Alien vs Predator (1994, Jaguar) et Rayman (1995, Jaguar). La machine a eu des difficultés commerciales, et le rôle hardware d'Atari s'est effacé à la fin des années 1990.
+
+Le nom est ensuite passé par Hasbro Interactive et Infogrames, qui s'est rebaptisé autour d'Atari dans les années 2000. Les sorties et reprises ultérieures incluent RollerCoaster Tycoon (1999, Windows), Atari 50: The Anniversary Celebration (2022, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch) et des projets modernes centrés sur le rétro.</CustomColDescription>
+
+<CustomColDescription lang="es">Atari fue fundada en California en 1972 por Nolan Bushnell y Ted Dabney, convirtiéndose en una base de los videojuegos arcade con Pong (1972, arcade), Breakout (1976, arcade) y Asteroids (1979, arcade). Warner Communications adquirió la compañía en 1976, ayudando a financiar la Atari 2600.
+
+La Atari 2600 hizo que la compañía fuera central en las primeras consolas domésticas, con Space Invaders (1980, Atari 2600), Adventure (1980, Atari 2600), Missile Command (1981, Atari 2600) y Pitfall! (1982, Atari 2600, publicado por Activision) definiendo la biblioteca del sistema.
+
+Tras el crash del mercado de 1983, Atari fue dividida, con Jack Tramiel tomando la división de consumo y la parte arcade convirtiéndose en Atari Games. La marca continuó con Atari 7800, Atari ST y Atari Lynx, mientras los éxitos arcade incluyeron Gauntlet (1985, arcade) y Marble Madness (1984, arcade).
+
+Atari intentó volver al hardware de consola con la Jaguar, liderada por juegos como Tempest 2000 (1994, Jaguar), Alien vs Predator (1994, Jaguar) y Rayman (1995, Jaguar). La máquina tuvo dificultades comerciales, y el papel de Atari en hardware se desvaneció durante finales de los años 1990.
+
+El nombre pasó después por Hasbro Interactive e Infogrames, que se renombró alrededor de Atari en los años 2000. Lanzamientos y recuperaciones posteriores incluyeron RollerCoaster Tycoon (1999, Windows), Atari 50: The Anniversary Celebration (2022, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch) y proyectos modernos centrados en lo retro.</CustomColDescription>
+
+<CustomColDescription lang="it">Atari fu fondata in California nel 1972 da Nolan Bushnell e Ted Dabney, diventando una base dei videogiochi arcade con Pong (1972, arcade), Breakout (1976, arcade) e Asteroids (1979, arcade). Warner Communications acquisì la compagnia nel 1976, aiutando a finanziare l'Atari 2600.
+
+L'Atari 2600 rese la compagnia centrale nelle prime console domestiche, con Space Invaders (1980, Atari 2600), Adventure (1980, Atari 2600), Missile Command (1981, Atari 2600) e Pitfall! (1982, Atari 2600, pubblicato da Activision) a definire la libreria del sistema.
+
+Dopo il crash del mercato del 1983, Atari fu divisa, con Jack Tramiel che prese la divisione consumer e la parte arcade che divenne Atari Games. Il marchio continuò con Atari 7800, Atari ST e Atari Lynx, mentre i successi arcade inclusero Gauntlet (1985, arcade) e Marble Madness (1984, arcade).
+
+Atari tentò di tornare all'hardware console con il Jaguar, guidato da giochi come Tempest 2000 (1994, Jaguar), Alien vs Predator (1994, Jaguar) e Rayman (1995, Jaguar). La macchina ebbe difficoltà commerciali, e il ruolo hardware di Atari svanì alla fine degli anni 1990.
+
+Il nome passò poi attraverso Hasbro Interactive e Infogrames, che si rinominò intorno ad Atari negli anni 2000. Le uscite e riprese successive inclusero RollerCoaster Tycoon (1999, Windows), Atari 50: The Anniversary Celebration (2022, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch) e progetti moderni centrati sul rétro.</CustomColDescription>
+
+<CustomColDescription lang="pt">A Atari foi fundada na Califórnia em 1972 por Nolan Bushnell e Ted Dabney, tornando-se uma base dos videojogos arcade com Pong (1972, arcade), Breakout (1976, arcade) e Asteroids (1979, arcade). A Warner Communications adquiriu a empresa em 1976, ajudando a financiar a Atari 2600.
+
+A Atari 2600 tornou a empresa central nas primeiras consolas domésticas, com Space Invaders (1980, Atari 2600), Adventure (1980, Atari 2600), Missile Command (1981, Atari 2600) e Pitfall! (1982, Atari 2600, publicado pela Activision) a definirem a biblioteca do sistema.
+
+Após o crash do mercado de 1983, a Atari foi dividida, com Jack Tramiel a assumir a divisão de consumo e o lado arcade a tornar-se Atari Games. A marca continuou com Atari 7800, Atari ST e Atari Lynx, enquanto os sucessos arcade incluíram Gauntlet (1985, arcade) e Marble Madness (1984, arcade).
+
+A Atari tentou regressar ao hardware de consola com a Jaguar, liderada por jogos como Tempest 2000 (1994, Jaguar), Alien vs Predator (1994, Jaguar) e Rayman (1995, Jaguar). A máquina teve dificuldades comerciais, e o papel da Atari no hardware desapareceu durante o fim dos anos 1990.
+
+O nome passou depois por Hasbro Interactive e Infogrames, que se renomeou em torno de Atari nos anos 2000. Lançamentos e recuperações posteriores incluíram RollerCoaster Tycoon (1999, Windows), Atari 50: The Anniversary Celebration (2022, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch) e projetos modernos focados no retro.</CustomColDescription>
+
+<CustomColDescription lang="de">Atari wurde 1972 in Kalifornien von Nolan Bushnell und Ted Dabney gegründet und wurde mit Pong (1972, arcade), Breakout (1976, arcade) und Asteroids (1979, arcade) zu einer Grundlage der Arcade-Videospiele. Warner Communications übernahm das Unternehmen 1976 und half, den Atari 2600 zu finanzieren.
+
+Der Atari 2600 machte das Unternehmen zentral für frühe Heimkonsolen, mit Space Invaders (1980, Atari 2600), Adventure (1980, Atari 2600), Missile Command (1981, Atari 2600) und Pitfall! (1982, Atari 2600, veröffentlicht von Activision), die die Bibliothek des Systems prägten.
+
+Nach dem Marktcrash von 1983 wurde Atari aufgeteilt, wobei Jack Tramiel die Consumer-Sparte übernahm und die Arcade-Seite zu Atari Games wurde. Die Marke setzte sich mit Atari 7800, Atari ST und Atari Lynx fort, während Arcade-Hits Gauntlet (1985, arcade) und Marble Madness (1984, arcade) einschlossen.
+
+Atari versuchte mit dem Jaguar in die Konsolenhardware zurückzukehren, angeführt von Spielen wie Tempest 2000 (1994, Jaguar), Alien vs Predator (1994, Jaguar) und Rayman (1995, Jaguar). Die Maschine hatte kommerzielle Schwierigkeiten, und Ataris Hardware-Rolle verblasste Ende der 1990er.
+
+Der Name ging später durch Hasbro Interactive und Infogrames, das sich in den 2000ern rund um Atari umbenannte. Spätere Veröffentlichungen und Wiederbelebungen umfassten RollerCoaster Tycoon (1999, Windows), Atari 50: The Anniversary Celebration (2022, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch) und moderne Retro-Projekte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Atari была основана в Калифорнии в 1972 году Ноланом Бушнеллом и Тедом Дэбни, став основой аркадных видеоигр с Pong (1972, arcade), Breakout (1976, arcade) и Asteroids (1979, arcade). Warner Communications приобрела компанию в 1976 году, помогая профинансировать Atari 2600.
+
+Atari 2600 сделала компанию центральной для ранних домашних консолей, с Space Invaders (1980, Atari 2600), Adventure (1980, Atari 2600), Missile Command (1981, Atari 2600) и Pitfall! (1982, Atari 2600, издана Activision), определившими библиотеку системы.
+
+После краха рынка 1983 года Atari была разделена: Jack Tramiel получил потребительское подразделение, а аркадная часть стала Atari Games. Бренд продолжился с Atari 7800, Atari ST и Atari Lynx, а аркадные хиты включали Gauntlet (1985, arcade) и Marble Madness (1984, arcade).
+
+Atari попыталась вернуться к консольному hardware с Jaguar, во главе с играми вроде Tempest 2000 (1994, Jaguar), Alien vs Predator (1994, Jaguar) и Rayman (1995, Jaguar). Машина испытывала коммерческие трудности, и роль Atari в hardware угасла в конце 1990-х.
+
+Позже название прошло через Hasbro Interactive и Infogrames, которая в 2000-х переименовала себя вокруг Atari. Более поздние релизы и возрождения включали RollerCoaster Tycoon (1999, Windows), Atari 50: The Anniversary Celebration (2022, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch) и современные retro-проекты.</CustomColDescription>
+
+<CustomColDescription lang="pl">Atari zostało założone w Kalifornii w 1972 roku przez Nolana Bushnella i Teda Dabneya, stając się fundamentem gier arcade dzięki Pong (1972, arcade), Breakout (1976, arcade) i Asteroids (1979, arcade). Warner Communications przejęło firmę w 1976 roku, pomagając sfinansować Atari 2600.
+
+Atari 2600 uczyniło firmę centralną dla wczesnych konsol domowych, z Space Invaders (1980, Atari 2600), Adventure (1980, Atari 2600), Missile Command (1981, Atari 2600) i Pitfall! (1982, Atari 2600, wydane przez Activision), które definiowały bibliotekę systemu.
+
+Po krachu rynku w 1983 roku Atari zostało podzielone, Jack Tramiel przejął dział konsumencki, a część arcade stała się Atari Games. Marka kontynuowała z Atari 7800, Atari ST i Atari Lynx, a hity arcade obejmowały Gauntlet (1985, arcade) i Marble Madness (1984, arcade).
+
+Atari próbowało wrócić do hardware konsolowego z Jaguarem, prowadzonym przez gry takie jak Tempest 2000 (1994, Jaguar), Alien vs Predator (1994, Jaguar) i Rayman (1995, Jaguar). Maszyna miała problemy komercyjne, a rola Atari w hardware zanikła pod koniec lat 1990.
+
+Nazwa później przeszła przez Hasbro Interactive i Infogrames, które w latach 2000 zmieniło nazwę wokół Atari. Późniejsze wydania i powroty obejmowały RollerCoaster Tycoon (1999, Windows), Atari 50: The Anniversary Celebration (2022, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch) i nowoczesne projekty skupione na retro.</CustomColDescription>
+
+<CustomColDescription lang="ja">Atariは1972年にカリフォルニアでNolan BushnellとTed Dabneyによって設立され、Pong (1972, arcade)、Breakout (1976, arcade)、Asteroids (1979, arcade) によってアーケードビデオゲームの基礎となった。Warner Communicationsは1976年に同社を買収し、Atari 2600の資金面を支えた。
+
+Atari 2600は同社を初期家庭用ゲーム機の中心に押し上げ、Space Invaders (1980, Atari 2600)、Adventure (1980, Atari 2600)、Missile Command (1981, Atari 2600)、Pitfall! (1982, Atari 2600, published by Activision) がシステムのライブラリを形作った。
+
+1983年の市場崩壊後、Atariは分割され、Jack Tramielがコンシューマー部門を取得し、アーケード部門はAtari Gamesとなった。ブランドはAtari 7800、Atari ST、Atari Lynxで続き、アーケードヒットには Gauntlet (1985, arcade) と Marble Madness (1984, arcade) が含まれた。
+
+Atariは Jaguar でコンソールhardwareへの復帰を試み、Tempest 2000 (1994, Jaguar)、Alien vs Predator (1994, Jaguar)、Rayman (1995, Jaguar) などが登場した。本体は商業的に苦戦し、Atariのhardwareでの役割は1990年代後半に薄れていった。
+
+名称はその後 Hasbro Interactive と Infogrames を経て、Infogramesは2000年代にAtariを中心に社名を変更した。後年のリリースと復活には RollerCoaster Tycoon (1999, Windows)、Atari 50: The Anniversary Celebration (2022, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch)、現代のretro志向プロジェクトが含まれる。</CustomColDescription>
+
+</variables>
+</theme>

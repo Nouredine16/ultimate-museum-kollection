@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Captain Blood</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Infogrames</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Captain Blood is a science-fiction adventure game family launched in 1988, known for its surreal style and unusual presentation. The series is especially associated with French game design of the late 1980s and 1990s.
+
+It began with Captain Blood on Atari ST before reaching Amiga, DOS, Commodore 64, ZX Spectrum, Amstrad CPC, Macintosh, Apple IIGS, and Thomson systems. It was followed by Commander Blood on MS-DOS in 1994 and Big Bug Bang in 1996, with the original remaining the best-known entry thanks to its alien dialogue system and striking audiovisual identity.</CustomColDescription>
+
+<CustomColDescription lang="pl">Captain Blood to rodzina przygodowych gier science-fiction zapoczątkowana w 1988 roku, znana z surrealistycznego stylu i nietypowej prezentacji. Seria jest szczególnie kojarzona z francuskim projektowaniem gier z końca lat 80. i lat 90.
+
+Zaczęła się od Captain Blood na Atari ST, a później trafiła także na Amigę, DOS, Commodore 64, ZX Spectrum, Amstrad CPC, Macintosh, Apple IIGS i komputery Thomson. Następnie ukazały się Commander Blood na MS-DOS w 1994 roku oraz Big Bug Bang w 1996 roku, przy czym oryginał pozostał najbardziej znaną częścią dzięki systemowi dialogów z obcymi i wyrazistej oprawie audiowizualnej.</CustomColDescription>
+
+<CustomColDescription lang="ru">Captain Blood - это семейство научно-фантастических приключенческих игр, начавшееся в 1988 году и известное своим сюрреалистичным стилем и необычной подачей. Серия особенно связана с французским игровым дизайном конца 1980-х и 1990-х годов.
+
+Она началась с Captain Blood на Atari ST, а затем появилась на Amiga, DOS, Commodore 64, ZX Spectrum, Amstrad CPC, Macintosh, Apple IIGS и системах Thomson. За ней последовали Commander Blood на MS-DOS в 1994 году и Big Bug Bang в 1996 году, при этом оригинал остаётся самой известной частью благодаря системе диалогов с пришельцами и яркой аудиовизуальной индивидуальности.</CustomColDescription>
+
+<CustomColDescription lang="es">Captain Blood es una familia de juegos de aventura y ciencia ficción iniciada en 1988, conocida por su estilo surrealista y su presentación poco común. La serie se asocia especialmente con el diseño francés de videojuegos de finales de los años 80 y de los 90.
+
+Comenzó con Captain Blood en Atari ST antes de llegar también a Amiga, DOS, Commodore 64, ZX Spectrum, Amstrad CPC, Macintosh, Apple IIGS y sistemas Thomson. Después llegaron Commander Blood en MS-DOS en 1994 y Big Bug Bang en 1996, mientras que el original sigue siendo la entrega más recordada gracias a su sistema de diálogo alienígena y a su marcada identidad audiovisual.</CustomColDescription>
+
+<CustomColDescription lang="de">Captain Blood ist eine Science-Fiction-Abenteuerspielreihe, die 1988 begann und für ihren surrealen Stil und ihre ungewöhnliche Präsentation bekannt ist. Die Serie wird besonders mit französischem Spieldesign der späten 1980er- und 1990er-Jahre verbunden.
+
+Sie begann mit Captain Blood auf dem Atari ST und erschien später auch für Amiga, DOS, Commodore 64, ZX Spectrum, Amstrad CPC, Macintosh, Apple IIGS und Thomson-Systeme. Es folgten Commander Blood für MS-DOS im Jahr 1994 und Big Bug Bang im Jahr 1996, wobei das Original dank seines Alien-Dialogsystems und seiner markanten audiovisuellen Identität der bekannteste Teil blieb.</CustomColDescription>
+
+<CustomColDescription lang="fr">Captain Blood est une famille de jeux d’aventure de science-fiction lancée en 1988, connue pour son style surréaliste et sa présentation inhabituelle. La série est particulièrement associée au game design français de la fin des années 1980 et des années 1990.
+
+Elle débute avec Captain Blood sur Atari ST avant d’être portée sur Amiga, DOS, Commodore 64, ZX Spectrum, Amstrad CPC, Macintosh, Apple IIGS et les systèmes Thomson. Elle est suivie de Commander Blood sur MS-DOS en 1994 puis de Big Bug Bang en 1996, l’épisode original restant le plus connu grâce à son système de dialogue alien et à sa forte identité audiovisuelle.</CustomColDescription>
+
+<CustomColDescription lang="it">Captain Blood è una famiglia di giochi di avventura fantascientifici avviata nel 1988, nota per il suo stile surreale e la sua presentazione insolita. La serie è particolarmente associata al game design francese della fine degli anni 80 e degli anni 90.
+
+Cominciò con Captain Blood su Atari ST prima di arrivare anche su Amiga, DOS, Commodore 64, ZX Spectrum, Amstrad CPC, Macintosh, Apple IIGS e sistemi Thomson. Fu seguita da Commander Blood su MS-DOS nel 1994 e da Big Bug Bang nel 1996, con l’originale che resta l’episodio più noto grazie al suo sistema di dialogo alieno e alla sua forte identità audiovisiva.</CustomColDescription>
+
+<CustomColDescription lang="pt">Captain Blood é uma família de jogos de aventura de ficção científica iniciada em 1988, conhecida pelo seu estilo surreal e pela sua apresentação invulgar. A série está especialmente associada ao design francês de videojogos do final dos anos 1980 e dos anos 1990.
+
+Começou com Captain Blood no Atari ST antes de chegar também ao Amiga, DOS, Commodore 64, ZX Spectrum, Amstrad CPC, Macintosh, Apple IIGS e sistemas Thomson. Foi seguida por Commander Blood no MS-DOS em 1994 e por Big Bug Bang em 1996, com o original a continuar a ser a entrada mais conhecida graças ao seu sistema de diálogo alienígena e à sua marcante identidade audiovisual.</CustomColDescription>
+
+<CustomColDescription lang="nl">Captain Blood is een sciencefiction-avonturengamereeks die in 1988 begon en bekendstaat om zijn surrealistische stijl en ongebruikelijke presentatie. De reeks wordt vooral geassocieerd met Frans game-ontwerp uit de late jaren 80 en jaren 90.
+
+Ze begon met Captain Blood op Atari ST en verscheen later ook op Amiga, DOS, Commodore 64, ZX Spectrum, Amstrad CPC, Macintosh, Apple IIGS en Thomson-systemen. Daarna volgden Commander Blood op MS-DOS in 1994 en Big Bug Bang in 1996, waarbij het origineel het bekendste deel bleef dankzij het buitenaardse dialogsysteem en de opvallende audiovisuele identiteit.</CustomColDescription>
+
+<CustomColDescription lang="ja">Captain Bloodは、1988年に始まったsfアドベンチャーゲームシリーズで、シュールな作風と独特な演出で知られています。シリーズは、1980年代末から1990年代にかけてのフランスのゲームデザインを象徴する作品群として特に知られています。
+
+Atari STのCaptain Bloodから始まり、その後Amiga、DOS、Commodore 64、ZX Spectrum、Amstrad CPC、Macintosh、Apple IIGS、Thomson系システムにも展開されました。続いて1994年にMS-DOSでCommander Blood、1996年にBig Bug Bangが登場し、初代は異星人との対話システムと強い映像音響表現によって現在ももっとも有名な作品となっています。</CustomColDescription>
+
+</variables>
+</theme>

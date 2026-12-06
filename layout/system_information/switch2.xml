@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>Nintendo Switch 2 is a hybrid home and handheld console developed by Nintendo as the successor to Nintendo Switch. It launched worldwide on June 5, 2025, retaining detachable controllers and TV, tabletop and handheld play. The European model is the Multi-Language System (2025, 500€), which supports 16 languages.
+
+Nintendo Switch 2 plays most Nintendo Switch games, although compatibility varies by title. Its Joy-Con 2 controllers attach magnetically and can also be used as mouse-style controls in compatible games.
+
+Technical specifications:
+&#160;&#160;&#160;&#160; - Processor: Custom NVIDIA processor; detailed CPU and GPU specifications not publicly disclosed
+&#160;&#160;&#160;&#160; - System memory: Not officially specified by Nintendo
+&#160;&#160;&#160;&#160; - Storage: 256 GB UFS internal storage; expandable with microSD Express cards
+&#160;&#160;&#160;&#160; - Display: 7.9-inch LCD touchscreen, 1920 × 1080, HDR10, VRR up to 120 Hz
+&#160;&#160;&#160;&#160; - Video output: Up to 4K at 60 fps or 1080p/1440p at up to 120 fps in TV mode
+&#160;&#160;&#160;&#160; - Media: Nintendo Switch 2 and Nintendo Switch game cards; digital downloads
+&#160;&#160;&#160;&#160; - Audio: Stereo speakers; HDMI output supports 5.1-channel linear PCM
+&#160;&#160;&#160;&#160; - Battery: 5220 mAh; estimated play time of 2 to 6.5 hours
+
+Notable games:
+&#160;&#160;&#160;&#160; - Mario Kart World (2025)
+&#160;&#160;&#160;&#160; - Donkey Kong Bananza (2025)
+&#160;&#160;&#160;&#160; - Pokémon Legends: Z-A – Nintendo Switch 2 Edition (2025)
+&#160;&#160;&#160;&#160; - Kirby Air Riders (2025)
+&#160;&#160;&#160;&#160; - Metroid Prime 4: Beyond (2025)
+&#160;&#160;&#160;&#160; - Splatoon Raiders (2026)
+
+Nintendo remains an independent Japanese company. Its main console competitors are Sony’s PlayStation 5 and Microsoft’s Xbox Series X|S. Nintendo reported 26.35 million Switch 2 units worldwide by September 30, 2026; those figures do not provide market shares for individual regions.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">La Nintendo Switch 2 est une console hybride de salon et portable développée par Nintendo pour succéder à la Nintendo Switch. Elle est sortie dans le monde entier le 5 juin 2025 et conserve les manettes détachables ainsi que les modes téléviseur, sur table et portable. En Europe, elle est commercialisée en version multilingue (Multi-Language System), sortie en 2025 au prix de 500 € et prenant en charge 16 langues.
+
+La Nintendo Switch 2 est compatible avec la plupart des jeux Nintendo Switch, bien que la compatibilité varie selon les titres. Les manettes Joy-Con 2 se fixent magnétiquement et peuvent aussi servir de souris dans les jeux compatibles.
+
+Spécifications techniques :
+&#160;&#160;&#160;&#160; - Processeur : processeur personnalisé NVIDIA ; les caractéristiques détaillées du CPU et du GPU ne sont pas publiées
+&#160;&#160;&#160;&#160; - Mémoire système : non précisée officiellement par Nintendo
+&#160;&#160;&#160;&#160; - Stockage : 256 Go de mémoire interne UFS ; extensible avec des cartes microSD Express
+&#160;&#160;&#160;&#160; - Écran : écran tactile LCD de 7,9 pouces, 1920 × 1080, HDR10, VRR jusqu’à 120 Hz
+&#160;&#160;&#160;&#160; - Sortie vidéo : jusqu’à 4K à 60 images par seconde ou 1080p/1440p jusqu’à 120 images par seconde en mode téléviseur
+&#160;&#160;&#160;&#160; - Supports : cartes de jeu Nintendo Switch 2 et Nintendo Switch ; téléchargements numériques
+&#160;&#160;&#160;&#160; - Audio : haut-parleurs stéréo ; sortie HDMI compatible avec le PCM linéaire 5.1
+&#160;&#160;&#160;&#160; - Batterie : 5220 mAh ; autonomie estimée de 2 à 6,5 heures
+
+Jeux marquants :
+&#160;&#160;&#160;&#160; - Mario Kart World (2025)
+&#160;&#160;&#160;&#160; - Donkey Kong Bananza (2025)
+&#160;&#160;&#160;&#160; - Pokémon Legends: Z-A – Nintendo Switch 2 Edition (2025)
+&#160;&#160;&#160;&#160; - Kirby Air Riders (2025)
+&#160;&#160;&#160;&#160; - Metroid Prime 4: Beyond (2025)
+&#160;&#160;&#160;&#160; - Splatoon Raiders (2026)
+
+Nintendo reste une entreprise japonaise indépendante. Ses principaux concurrents sur le marché des consoles sont la PlayStation 5 de Sony et la Xbox Series X|S de Microsoft. Nintendo avait déclaré 26,35 millions de Nintendo Switch 2 vendues dans le monde au 30 septembre 2026 ; ces chiffres ne donnent pas les parts de marché de chaque région.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Nintendo Switch 2 ist eine hybride Heim- und Handheld-Konsole, die Nintendo als Nachfolger der Nintendo Switch entwickelt hat. Sie erschien weltweit am 5. Juni 2025 und behält abnehmbare Controller sowie den TV-, Tisch- und Handheld-Modus bei. In Europa wird das mehrsprachige Modell (Multi-Language System) angeboten, das 2025 erschien, 500 € kostet und 16 Sprachen unterstützt.
+
+Nintendo Switch 2 spielt die meisten Nintendo-Switch-Spiele ab, wobei die Kompatibilität je nach Titel variiert. Die Joy-Con-2-Controller werden magnetisch befestigt und können in kompatiblen Spielen auch als Maus verwendet werden.
+
+Technische Daten:
+&#160;&#160;&#160;&#160; - Prozessor: Angepasster NVIDIA-Prozessor; detaillierte CPU- und GPU-Spezifikationen wurden nicht veröffentlicht
+&#160;&#160;&#160;&#160; - Systemspeicher: Von Nintendo nicht offiziell angegeben
+&#160;&#160;&#160;&#160; - Speicherplatz: 256 GB interner UFS-Speicher; erweiterbar mit microSD-Express-Karten
+&#160;&#160;&#160;&#160; - Bildschirm: 7,9-Zoll-LCD-Touchscreen, 1920 × 1080, HDR10, VRR bis zu 120 Hz
+&#160;&#160;&#160;&#160; - Videoausgabe: Bis zu 4K bei 60 fps oder 1080p/1440p mit bis zu 120 fps im TV-Modus
+&#160;&#160;&#160;&#160; - Medien: Nintendo-Switch-2- und Nintendo-Switch-Spielkarten; digitale Downloads
+&#160;&#160;&#160;&#160; - Audio: Stereo-Lautsprecher; HDMI-Ausgabe unterstützt 5.1-Kanal-Linear-PCM
+&#160;&#160;&#160;&#160; - Akku: 5220 mAh; geschätzte Spielzeit von 2 bis 6,5 Stunden
+
+Bedeutende Spiele:
+&#160;&#160;&#160;&#160; - Mario Kart World (2025)
+&#160;&#160;&#160;&#160; - Donkey Kong Bananza (2025)
+&#160;&#160;&#160;&#160; - Pokémon Legends: Z-A – Nintendo Switch 2 Edition (2025)
+&#160;&#160;&#160;&#160; - Kirby Air Riders (2025)
+&#160;&#160;&#160;&#160; - Metroid Prime 4: Beyond (2025)
+&#160;&#160;&#160;&#160; - Splatoon Raiders (2026)
+
+Nintendo ist weiterhin ein unabhängiges japanisches Unternehmen. Die wichtigsten Konkurrenten auf dem Konsolenmarkt sind Sonys PlayStation 5 und Microsofts Xbox Series X|S. Nintendo meldete bis zum 30. September 2026 weltweit 26,35 Millionen verkaufte Nintendo-Switch-2-Konsolen; diese Zahlen zeigen keine Marktanteile der einzelnen Regionen.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Nintendo Switch 2 es una consola híbrida de sobremesa y portátil desarrollada por Nintendo como sucesora de Nintendo Switch. Salió en todo el mundo el 5 de junio de 2025 y conserva los mandos desmontables y los modos televisor, sobremesa y portátil. En Europa se comercializa el modelo multilingüe (Multi-Language System), lanzado en 2025 por 500 € y compatible con 16 idiomas.
+
+Nintendo Switch 2 reproduce la mayoría de los juegos de Nintendo Switch, aunque la compatibilidad varía según el título. Los Joy-Con 2 se acoplan magnéticamente y también pueden utilizarse como ratón en los juegos compatibles.
+
+Especificaciones técnicas:
+&#160;&#160;&#160;&#160; - Procesador: procesador personalizado de NVIDIA; Nintendo no ha publicado las especificaciones detalladas de la CPU y la GPU
+&#160;&#160;&#160;&#160; - Memoria del sistema: Nintendo no la ha especificado oficialmente
+&#160;&#160;&#160;&#160; - Almacenamiento: 256 GB de memoria interna UFS; ampliable con tarjetas microSD Express
+&#160;&#160;&#160;&#160; - Pantalla: pantalla táctil LCD de 7,9 pulgadas, 1920 × 1080, HDR10, VRR hasta 120 Hz
+&#160;&#160;&#160;&#160; - Salida de vídeo: hasta 4K a 60 fps o 1080p/1440p hasta 120 fps en modo televisor
+&#160;&#160;&#160;&#160; - Soportes: tarjetas de juego de Nintendo Switch 2 y Nintendo Switch; descargas digitales
+&#160;&#160;&#160;&#160; - Audio: altavoces estéreo; salida HDMI compatible con PCM lineal de 5.1 canales
+&#160;&#160;&#160;&#160; - Batería: 5220 mAh; autonomía estimada de 2 a 6,5 horas
+
+Juegos destacados:
+&#160;&#160;&#160;&#160; - Mario Kart World (2025)
+&#160;&#160;&#160;&#160; - Donkey Kong Bananza (2025)
+&#160;&#160;&#160;&#160; - Pokémon Legends: Z-A – Nintendo Switch 2 Edition (2025)
+&#160;&#160;&#160;&#160; - Kirby Air Riders (2025)
+&#160;&#160;&#160;&#160; - Metroid Prime 4: Beyond (2025)
+&#160;&#160;&#160;&#160; - Splatoon Raiders (2026)
+
+Nintendo sigue siendo una empresa japonesa independiente. Sus principales competidores en el mercado de consolas son PlayStation 5 de Sony y Xbox Series X|S de Microsoft. Nintendo comunicó que había vendido 26,35 millones de consolas Nintendo Switch 2 en todo el mundo hasta el 30 de septiembre de 2026; esas cifras no indican las cuotas de mercado de cada región.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Nintendo Switch 2 è una console ibrida da casa e portatile sviluppata da Nintendo come successore di Nintendo Switch. È uscita in tutto il mondo il 5 giugno 2025 e mantiene i controller staccabili e le modalità TV, da tavolo e portatile. In Europa è venduto il modello multilingue (Multi-Language System), uscito nel 2025 al prezzo di 500 € e compatibile con 16 lingue.
+
+Nintendo Switch 2 riproduce la maggior parte dei giochi per Nintendo Switch, anche se la compatibilità varia a seconda del titolo. I Joy-Con 2 si agganciano magneticamente e possono essere usati anche come mouse nei giochi compatibili.
+
+Specifiche tecniche:
+&#160;&#160;&#160;&#160; - Processore: processore personalizzato NVIDIA; le specifiche dettagliate di CPU e GPU non sono state pubblicate
+&#160;&#160;&#160;&#160; - Memoria di sistema: non specificata ufficialmente da Nintendo
+&#160;&#160;&#160;&#160; - Archiviazione: 256 GB di memoria interna UFS; espandibile con schede microSD Express
+&#160;&#160;&#160;&#160; - Schermo: touchscreen LCD da 7,9 pollici, 1920 × 1080, HDR10, VRR fino a 120 Hz
+&#160;&#160;&#160;&#160; - Uscita video: fino a 4K a 60 fps oppure 1080p/1440p fino a 120 fps in modalità TV
+&#160;&#160;&#160;&#160; - Supporti: schede di gioco Nintendo Switch 2 e Nintendo Switch; download digitali
+&#160;&#160;&#160;&#160; - Audio: altoparlanti stereo; uscita HDMI compatibile con PCM lineare a 5.1 canali
+&#160;&#160;&#160;&#160; - Batteria: 5220 mAh; autonomia stimata da 2 a 6,5 ore
+
+Giochi più rappresentativi:
+&#160;&#160;&#160;&#160; - Mario Kart World (2025)
+&#160;&#160;&#160;&#160; - Donkey Kong Bananza (2025)
+&#160;&#160;&#160;&#160; - Pokémon Legends: Z-A – Nintendo Switch 2 Edition (2025)
+&#160;&#160;&#160;&#160; - Kirby Air Riders (2025)
+&#160;&#160;&#160;&#160; - Metroid Prime 4: Beyond (2025)
+&#160;&#160;&#160;&#160; - Splatoon Raiders (2026)
+
+Nintendo rimane un’azienda giapponese indipendente. I suoi principali concorrenti nel mercato delle console sono PlayStation 5 di Sony e Xbox Series X|S di Microsoft. Nintendo ha dichiarato di aver venduto 26,35 milioni di unità Nintendo Switch 2 nel mondo al 30 settembre 2026; questi dati non indicano le quote di mercato delle singole regioni.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">A Nintendo Switch 2 é uma consola híbrida de mesa e portátil desenvolvida pela Nintendo como sucessora da Nintendo Switch. Foi lançada mundialmente em 5 de junho de 2025 e mantém os comandos destacáveis e os modos de televisão, mesa e portátil. Na Europa, é comercializado o modelo multilingue (Multi-Language System), lançado em 2025 por 500 € e compatível com 16 idiomas.
+
+A Nintendo Switch 2 reproduz a maioria dos jogos da Nintendo Switch, embora a compatibilidade varie conforme o título. Os comandos Joy-Con 2 fixam-se magneticamente e também podem ser usados como rato nos jogos compatíveis.
+
+Especificações técnicas:
+&#160;&#160;&#160;&#160; - Processador: processador personalizado da NVIDIA; as especificações detalhadas da CPU e da GPU não foram divulgadas
+&#160;&#160;&#160;&#160; - Memória do sistema: não especificada oficialmente pela Nintendo
+&#160;&#160;&#160;&#160; - Armazenamento: 256 GB de memória interna UFS; expansível com cartões microSD Express
+&#160;&#160;&#160;&#160; - Ecrã: ecrã tátil LCD de 7,9 polegadas, 1920 × 1080, HDR10, VRR até 120 Hz
+&#160;&#160;&#160;&#160; - Saída de vídeo: até 4K a 60 fps ou 1080p/1440p até 120 fps no modo de televisão
+&#160;&#160;&#160;&#160; - Suportes: cartões de jogo Nintendo Switch 2 e Nintendo Switch; transferências digitais
+&#160;&#160;&#160;&#160; - Áudio: altifalantes estéreo; saída HDMI compatível com PCM linear de 5.1 canais
+&#160;&#160;&#160;&#160; - Bateria: 5220 mAh; autonomia estimada de 2 a 6,5 horas
+
+Jogos marcantes:
+&#160;&#160;&#160;&#160; - Mario Kart World (2025)
+&#160;&#160;&#160;&#160; - Donkey Kong Bananza (2025)
+&#160;&#160;&#160;&#160; - Pokémon Legends: Z-A – Nintendo Switch 2 Edition (2025)
+&#160;&#160;&#160;&#160; - Kirby Air Riders (2025)
+&#160;&#160;&#160;&#160; - Metroid Prime 4: Beyond (2025)
+&#160;&#160;&#160;&#160; - Splatoon Raiders (2026)
+
+A Nintendo continua a ser uma empresa japonesa independente. Os seus principais concorrentes no mercado das consolas são a PlayStation 5 da Sony e a Xbox Series X|S da Microsoft. A Nintendo comunicou vendas mundiais de 26,35 milhões de unidades Nintendo Switch 2 até 30 de setembro de 2026; estes valores não indicam as quotas de mercado de cada região.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Nintendo Switch 2 — гибридная домашняя и портативная консоль, разработанная Nintendo как преемница Nintendo Switch. Она вышла во всём мире 5 июня 2025 года и сохранила съёмные контроллеры, а также режимы телевизора, настольный и портативный. В Европе продаётся многоязычная версия (Multi-Language System), выпущенная в 2025 году по цене 500 € и поддерживающая 16 языков.
+
+Nintendo Switch 2 запускает большинство игр для Nintendo Switch, однако совместимость зависит от конкретной игры. Контроллеры Joy-Con 2 крепятся с помощью магнитов и в совместимых играх могут использоваться как мышь.
+
+Технические характеристики:
+&#160;&#160;&#160;&#160; - Процессор: специальный процессор NVIDIA; подробные характеристики CPU и GPU не опубликованы
+&#160;&#160;&#160;&#160; - Системная память: Nintendo официально не указала
+&#160;&#160;&#160;&#160; - Хранилище: 256 ГБ встроенной памяти UFS; расширяется картами microSD Express
+&#160;&#160;&#160;&#160; - Экран: 7,9-дюймовый сенсорный LCD-экран, 1920 × 1080, HDR10, VRR до 120 Гц
+&#160;&#160;&#160;&#160; - Видеовыход: до 4K при 60 кадрах/с или 1080p/1440p до 120 кадров/с в режиме телевизора
+&#160;&#160;&#160;&#160; - Носители: игровые карты Nintendo Switch 2 и Nintendo Switch; цифровые загрузки
+&#160;&#160;&#160;&#160; - Звук: стереодинамики; выход HDMI поддерживает 5.1-канальный линейный PCM
+&#160;&#160;&#160;&#160; - Аккумулятор: 5220 мА·ч; примерное время игры — от 2 до 6,5 часов
+
+Заметные игры:
+&#160;&#160;&#160;&#160; - Mario Kart World (2025)
+&#160;&#160;&#160;&#160; - Donkey Kong Bananza (2025)
+&#160;&#160;&#160;&#160; - Pokémon Legends: Z-A – Nintendo Switch 2 Edition (2025)
+&#160;&#160;&#160;&#160; - Kirby Air Riders (2025)
+&#160;&#160;&#160;&#160; - Metroid Prime 4: Beyond (2025)
+&#160;&#160;&#160;&#160; - Splatoon Raiders (2026)
+
+Nintendo остаётся независимой японской компанией. Её главные конкуренты на рынке консолей — PlayStation 5 от Sony и Xbox Series X|S от Microsoft. По данным Nintendo, к 30 сентября 2026 года было продано 26,35 миллиона консолей Nintendo Switch 2 по всему миру; эти цифры не показывают долю рынка в отдельных регионах.</SystemDescription>
+
+
+</variables>
+</theme>

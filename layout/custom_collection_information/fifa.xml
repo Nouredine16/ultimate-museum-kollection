@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>FIFA</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>EA Sports</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>FIFA is EA Sports' long-running football series, beginning with FIFA International Soccer (1993) on Mega Drive/Genesis and later expanding across PC, PlayStation, Xbox, Nintendo systems and handhelds. Its major entries include FIFA International Soccer (1993), FIFA 98: Road to World Cup (1997), FIFA Football 2003 (2002), FIFA 07 (2006), FIFA 12 (2011), FIFA 17 (2016) and FIFA 23 (2022), with the line ending under the FIFA name before being succeeded by EA Sports FC in 2023.
+
+The series is mainly remembered for its annual format, official teams and leagues, and its role as the dominant mainstream football game line for three decades. FIFA 23 was the last EA entry under the FIFA name.</CustomColDescription>
+
+<CustomColDescription lang="fr">FIFA est la longue série de football de EA Sports, commencée avec FIFA International Soccer (1993) sur Mega Drive/Genesis, puis étendue au PC, à la PlayStation, à la Xbox, aux consoles Nintendo et aux portables. Ses épisodes majeurs incluent FIFA International Soccer (1993), FIFA 98: Road to World Cup (1997), FIFA Football 2003 (2002), FIFA 07 (2006), FIFA 12 (2011), FIFA 17 (2016) et FIFA 23 (2022), la lignée prenant fin sous le nom FIFA avant d'être remplacée par EA Sports FC en 2023.
+
+La série est surtout retenue pour son format annuel, ses équipes et ligues officielles, et son rôle de grande référence grand public du jeu de football pendant trois décennies. FIFA 23 a été le dernier épisode EA sous le nom FIFA.</CustomColDescription>
+
+<CustomColDescription lang="es">FIFA es la larga serie de fútbol de EA Sports, iniciada con FIFA International Soccer (1993) en Mega Drive/Genesis y ampliada después a PC, PlayStation, Xbox, sistemas Nintendo y consolas portátiles. Sus entregas principales incluyen FIFA International Soccer (1993), FIFA 98: Road to World Cup (1997), FIFA Football 2003 (2002), FIFA 07 (2006), FIFA 12 (2011), FIFA 17 (2016) y FIFA 23 (2022), terminando la línea bajo el nombre FIFA antes de ser sustituida por EA Sports FC en 2023.
+
+La serie se recuerda sobre todo por su formato anual, sus equipos y ligas oficiales, y su papel como la principal línea comercial de juegos de fútbol durante tres décadas. FIFA 23 fue la última entrega de EA con el nombre FIFA.</CustomColDescription>
+
+<CustomColDescription lang="it">FIFA è la lunga serie calcistica di EA Sports, iniziata con FIFA International Soccer (1993) su Mega Drive/Genesis e poi espansa su PC, PlayStation, Xbox, sistemi Nintendo e portatili. I suoi capitoli principali includono FIFA International Soccer (1993), FIFA 98: Road to World Cup (1997), FIFA Football 2003 (2002), FIFA 07 (2006), FIFA 12 (2011), FIFA 17 (2016) e FIFA 23 (2022), con la linea terminata sotto il nome FIFA prima di essere sostituita da EA Sports FC nel 2023.
+
+La serie è ricordata soprattutto per il suo formato annuale, le squadre e le leghe ufficiali, e per il suo ruolo di principale linea calcistica mainstream per tre decenni. FIFA 23 è stato l'ultimo episodio EA sotto il nome FIFA.</CustomColDescription>
+
+<CustomColDescription lang="pt">FIFA é a longa série de futebol da EA Sports, iniciada com FIFA International Soccer (1993) na Mega Drive/Genesis e depois expandida para PC, PlayStation, Xbox, sistemas Nintendo e portáteis. Os seus principais jogos incluem FIFA International Soccer (1993), FIFA 98: Road to World Cup (1997), FIFA Football 2003 (2002), FIFA 07 (2006), FIFA 12 (2011), FIFA 17 (2016) e FIFA 23 (2022), com a linha a terminar sob o nome FIFA antes de ser sucedida por EA Sports FC em 2023.
+
+A série é sobretudo lembrada pelo seu formato anual, pelas equipas e ligas oficiais, e pelo seu papel como principal linha comercial de jogos de futebol durante três décadas. FIFA 23 foi a última entrada da EA sob o nome FIFA.</CustomColDescription>
+
+<CustomColDescription lang="de">FIFA ist die langjährige Fußballreihe von EA Sports, die mit FIFA International Soccer (1993) auf Mega Drive/Genesis begann und später auf PC, PlayStation, Xbox, Nintendo-Systeme und Handhelds ausgeweitet wurde. Zu den wichtigsten Spielen gehören FIFA International Soccer (1993), FIFA 98: Road to World Cup (1997), FIFA Football 2003 (2002), FIFA 07 (2006), FIFA 12 (2011), FIFA 17 (2016) und FIFA 23 (2022), wobei die Reihe unter dem FIFA-Namen endete, bevor sie 2023 von EA Sports FC abgelöst wurde.
+
+Die Reihe ist vor allem für ihr jährliches Format, ihre offiziellen Teams und Ligen und ihre Rolle als dominierende Mainstream-Fußballspielreihe über drei Jahrzehnte bekannt. FIFA 23 war der letzte EA-Titel unter dem Namen FIFA.</CustomColDescription>
+
+<CustomColDescription lang="ru">FIFA - это многолетняя футбольная серия EA Sports, начавшаяся с FIFA International Soccer (1993) на Mega Drive/Genesis, а затем расширившаяся на PC, PlayStation, Xbox, системы Nintendo и портативные устройства. К её главным играм относятся FIFA International Soccer (1993), FIFA 98: Road to World Cup (1997), FIFA Football 2003 (2002), FIFA 07 (2006), FIFA 12 (2011), FIFA 17 (2016) и FIFA 23 (2022), причём линия завершилась под именем FIFA, прежде чем в 2023 году ей на смену пришла EA Sports FC.
+
+Серию прежде всего помнят за ежегодный формат, официальные команды и лиги, а также за роль главной массовой футбольной игровой линии на протяжении трёх десятилетий. FIFA 23 стала последней игрой EA под названием FIFA.</CustomColDescription>
+
+<CustomColDescription lang="pl">FIFA to długoletnia piłkarska seria EA Sports, zapoczątkowana przez FIFA International Soccer (1993) na Mega Drive/Genesis, a następnie rozszerzona na PC, PlayStation, Xbox, systemy Nintendo i handheldy. Jej najważniejsze odsłony to FIFA International Soccer (1993), FIFA 98: Road to World Cup (1997), FIFA Football 2003 (2002), FIFA 07 (2006), FIFA 12 (2011), FIFA 17 (2016) oraz FIFA 23 (2022), przy czym linia zakończyła się pod nazwą FIFA, zanim w 2023 roku zastąpiło ją EA Sports FC.
+
+Seria jest przede wszystkim pamiętana za coroczny format, oficjalne drużyny i ligi oraz rolę dominującej mainstreamowej linii gier piłkarskich przez trzy dekady. FIFA 23 było ostatnią grą EA pod nazwą FIFA.</CustomColDescription>
+
+<CustomColDescription lang="nl">FIFA is de langlopende voetbalreeks van EA Sports, begonnen met FIFA International Soccer (1993) op Mega Drive/Genesis en later uitgebreid naar PC, PlayStation, Xbox, Nintendo-systemen en handhelds. De belangrijkste games zijn FIFA International Soccer (1993), FIFA 98: Road to World Cup (1997), FIFA Football 2003 (2002), FIFA 07 (2006), FIFA 12 (2011), FIFA 17 (2016) en FIFA 23 (2022), waarbij de reeks onder de naam FIFA eindigde voordat ze in 2023 werd opgevolgd door EA Sports FC.
+
+De reeks wordt vooral herinnerd om haar jaarlijkse format, officiële teams en competities, en haar rol als de dominante mainstream-voetbalgamelijn gedurende drie decennia. FIFA 23 was de laatste EA-game onder de naam FIFA.</CustomColDescription>
+
+<CustomColDescription lang="ja">FIFAは、Mega Drive/GenesisのFIFA International Soccer (1993) から始まり、その後PC、PlayStation、Xbox、Nintendo系ハード、携帯機へと広がったEA Sportsの長寿サッカーシリーズです。主な作品にはFIFA International Soccer (1993)、FIFA 98: Road to World Cup (1997)、FIFA Football 2003 (2002)、FIFA 07 (2006)、FIFA 12 (2011)、FIFA 17 (2016)、FIFA 23 (2022) があり、FIFAの名を冠したシリーズはここで終わり、2023年からはEA Sports FCへ移行しました。
+
+このシリーズは、毎年発売される形式、公式チームと公式リーグ、そして30年にわたって主流サッカーゲームの中心的存在だった点で主に知られています。FIFA 23は、FIFA名義での最後のEA作品でした。</CustomColDescription>
+
+</variables>
+</theme>

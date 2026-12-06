@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Hard Drivin'</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Atari Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Hard Drivin' is a 3D driving game series by Atari Games, known for stunt tracks, polygon graphics, and force-feedback style arcade simulation. It began with Hard Drivin' (1989) in arcades on Atari Hard Drivin' hardware, then reached Amiga, Atari ST, DOS, Mega Drive, Lynx, and other home formats, followed by Race Drivin' (1990) as the main arcade sequel.
+
+The key titles are Hard Drivin' and Race Drivin', which stood out for their cockpit cabinet, manual transmission, and early pseudo-simulation approach to 3D racing. The series is mainly remembered as one of Atari's landmark late-1980s arcade driving lines.</CustomColDescription>
+
+<CustomColDescription lang="fr">Hard Drivin' est une série de jeux de conduite 3D par Atari Games, connue pour ses circuits à cascades, ses graphismes en polygones et sa simulation arcade de type force feedback. Elle débute avec Hard Drivin' (1989) en arcade sur hardware Atari Hard Drivin', puis arrive sur Amiga, Atari ST, DOS, Mega Drive, Lynx et d'autres supports domestiques, suivie par Race Drivin' (1990) comme suite arcade principale.
+
+Les titres clés sont Hard Drivin' et Race Drivin', qui se distinguent par leur borne cockpit, leur boîte manuelle et leur approche pseudo-simulation précoce de la course 3D. La série reste surtout connue comme l'une des grandes lignées de jeux de conduite arcade d'Atari à la fin des années 1980.</CustomColDescription>
+
+<CustomColDescription lang="es">Hard Drivin' es una serie de juegos de conducción 3D de Atari Games, conocida por sus pistas de acrobacias, gráficos poligonales y simulación arcade con estilo force feedback. Comenzó con Hard Drivin' (1989) en arcades sobre hardware Atari Hard Drivin', luego llegó a Amiga, Atari ST, DOS, Mega Drive, Lynx y otros formatos domésticos, seguido por Race Drivin' (1990) como la secuela arcade principal.
+
+Los títulos clave son Hard Drivin' y Race Drivin', que destacaron por su cabina tipo cockpit, transmisión manual y su temprano enfoque de pseudo-simulación para las carreras 3D. La serie se recuerda principalmente como una de las líneas arcade de conducción más emblemáticas de Atari a finales de los años 1980.</CustomColDescription>
+
+<CustomColDescription lang="it">Hard Drivin' è una serie di giochi di guida 3D di Atari Games, nota per i tracciati con stunt, la grafica poligonale e la simulazione arcade in stile force feedback. Iniziò con Hard Drivin' (1989) nelle sale giochi su hardware Atari Hard Drivin', poi arrivò su Amiga, Atari ST, DOS, Mega Drive, Lynx e altri formati domestici, seguito da Race Drivin' (1990) come seguito arcade principale.
+
+I titoli chiave sono Hard Drivin' e Race Drivin', che si distinsero per il cabinato cockpit, il cambio manuale e il loro precoce approccio di pseudo-simulazione alla guida 3D. La serie è ricordata soprattutto come una delle grandi linee arcade di guida di Atari della fine degli anni 1980.</CustomColDescription>
+
+<CustomColDescription lang="pt">Hard Drivin' é uma série de jogos de direção 3D da Atari Games, conhecida por pistas com acrobacias, gráficos poligonais e simulação arcade em estilo force feedback. Começou com Hard Drivin' (1989) nos arcades em hardware Atari Hard Drivin', depois chegou ao Amiga, Atari ST, DOS, Mega Drive, Lynx e outros formatos domésticos, seguido por Race Drivin' (1990) como a principal sequência arcade.
+
+Os títulos principais são Hard Drivin' e Race Drivin', que se destacaram por seu gabinete cockpit, transmissão manual e abordagem inicial de pseudo-simulação para corridas em 3D. A série é lembrada principalmente como uma das linhas marcantes de direção arcade da Atari no fim dos anos 1980.</CustomColDescription>
+
+<CustomColDescription lang="de">Hard Drivin' ist eine 3D-Fahrspiel-Reihe von Atari Games, bekannt für Stunt-Strecken, Polygon-Grafik und Arcade-Simulation im Force-Feedback-Stil. Sie begann mit Hard Drivin' (1989) in den Arcades auf Atari Hard Drivin'-Hardware, erschien später auch für Amiga, Atari ST, DOS, Mega Drive, Lynx und andere Heimformate und wurde mit Race Drivin' (1990) als wichtigster Arcade-Fortsetzung fortgesetzt.
+
+Die wichtigsten Titel sind Hard Drivin' und Race Drivin', die durch ihr Cockpit-Gehäuse, ihre manuelle Schaltung und ihren frühen Pseudo-Simulationsansatz für 3D-Rennen auffielen. Die Reihe wird vor allem als eine der prägenden Arcade-Fahrspiel-Linien von Atari aus den späten 1980er-Jahren erinnert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Hard Drivin' - это серия 3D-автосимуляторов от Atari Games, известная трассами с трюками, полигональной графикой и аркадной симуляцией в стиле force feedback. Серия началась с Hard Drivin' (1989) в аркадах на hardware Atari Hard Drivin', затем вышла на Amiga, Atari ST, DOS, Mega Drive, Lynx и других домашних системах, а Race Drivin' (1990) стала главным аркадным продолжением.
+
+Ключевыми играми остаются Hard Drivin' и Race Drivin', которые выделялись cockpit-кабиной, ручной коробкой передач и ранним подходом к псевдосимуляции 3D-гонок. Серия в основном запомнилась как одна из знаковых аркадных гоночных линеек Atari конца 1980-х.</CustomColDescription>
+
+<CustomColDescription lang="pl">Hard Drivin' to seria gier wyścigowych 3D od Atari Games, znana z tras kaskaderskich, grafiki poligonowej i arcade'owej symulacji w stylu force feedback. Zaczęła się od Hard Drivin' (1989) w arcade na hardware Atari Hard Drivin', potem trafiła na Amigę, Atari ST, DOS, Mega Drive, Lynx i inne domowe platformy, a Race Drivin' (1990) zostało główną kontynuacją arcade.
+
+Kluczowymi tytułami są Hard Drivin' i Race Drivin', które wyróżniały się kokpitem, manualną skrzynią biegów i wczesnym podejściem pseudo-symulacyjnym do wyścigów 3D. Seria jest pamiętana głównie jako jedna z najważniejszych arcade'owych linii wyścigowych Atari z końca lat 1980.</CustomColDescription>
+
+<CustomColDescription lang="ja">Hard Drivin' は、Stunt Track、Polygon Graphics、そして Force-Feedback Style の Arcade Simulation で知られる Atari Games の 3D Driving Game Series である。始まりは Atari Hard Drivin' Hardware を使った Arcade の Hard Drivin' (1989) で、その後 Amiga、Atari ST、DOS、Mega Drive、Lynx などの家庭用機にも展開され、続いて Race Drivin' (1990) が主な Arcade Sequel として登場した。
+
+中心となる作品は Hard Drivin' と Race Drivin' で、Cockpit Cabinet、Manual Transmission、そして 3D Racing に対する初期の Pseudo-Simulation 的な設計で際立っていた。シリーズは、1980年代後半の Atari を代表する Arcade Driving Line のひとつとして主に記憶されている。</CustomColDescription>
+
+</variables>
+</theme>

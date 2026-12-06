@@ -1,0 +1,948 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="detailed,grid">
+    <stackpanel name="GameRegion">
+
+		<image name="flag-us">
+			<path>${themePath}/art/ui/flag/us.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'america') || contains(lower({game:nameExtra}),'american') || contains(lower({game:nameExtra}),'usa')  ||
+						contains(lower({game:nameExtra}),'(us)')    || contains(lower({game:nameExtra}),'(us ')     || contains(lower({game:nameExtra}),'(us,') || contains(lower({game:nameExtra}),',us,')  ||
+						contains(lower({game:nameExtra}),', us,')   || contains(lower({game:nameExtra}),', us ')    || contains(lower({game:nameExtra}),',us)') || contains(lower({game:nameExtra}),', us)') || 
+						contains(lower({game:nameExtra}),'(u)')     || contains(lower({game:nameExtra}),'(u ')      || contains(lower({game:nameExtra}),'(u,')  || contains(lower({game:nameExtra}),',u,')   ||
+						contains(lower({game:nameExtra}),', u,')    || contains(lower({game:nameExtra}),', u ')     || contains(lower({game:nameExtra}),',u)')  || contains(lower({game:nameExtra}),', u)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-ca">
+			<path>${themePath}/art/ui/flag/ca.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'canada') || contains(lower({game:nameExtra}),'canadian') ||
+						contains(lower({game:nameExtra}),'(can)')  || contains(lower({game:nameExtra}),'(can ')    || contains(lower({game:nameExtra}),'(can,') || contains(lower({game:nameExtra}),',can,')  ||
+						contains(lower({game:nameExtra}),', can,') || contains(lower({game:nameExtra}),', can ')   || contains(lower({game:nameExtra}),',can)') || contains(lower({game:nameExtra}),', can)') ||
+						contains(lower({game:nameExtra}),'(ca)')   || contains(lower({game:nameExtra}),'(ca ')     || contains(lower({game:nameExtra}),'(ca,')  || contains(lower({game:nameExtra}),',ca,')   ||
+						contains(lower({game:nameExtra}),', ca,')  || contains(lower({game:nameExtra}),', ca ')    || contains(lower({game:nameExtra}),',ca)')  || contains(lower({game:nameExtra}),', ca)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-en">
+			<path>${themePath}/art/ui/flag/en.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'england') || contains(lower({game:nameExtra}),'english') || 
+						contains(lower({game:nameExtra}),'(eng)')   || contains(lower({game:nameExtra}),'(eng ')   || contains(lower({game:nameExtra}),'(eng,') || contains(lower({game:nameExtra}),',eng,')  ||
+						contains(lower({game:nameExtra}),', eng,')  || contains(lower({game:nameExtra}),', eng ')  || contains(lower({game:nameExtra}),',eng)') || contains(lower({game:nameExtra}),', eng)') ||
+						contains(lower({game:nameExtra}),'(gbr)')   || contains(lower({game:nameExtra}),'(gbr ')   || contains(lower({game:nameExtra}),'(gbr,') || contains(lower({game:nameExtra}),',gbr,')  ||
+						contains(lower({game:nameExtra}),', gbr,')  || contains(lower({game:nameExtra}),', gbr ')  || contains(lower({game:nameExtra}),',gbr)') || contains(lower({game:nameExtra}),', gbr)') ||
+						contains(lower({game:nameExtra}),'(en)')    || contains(lower({game:nameExtra}),'(en ')    || contains(lower({game:nameExtra}),'(en,')  || contains(lower({game:nameExtra}),',en,')   ||
+						contains(lower({game:nameExtra}),', en,')   || contains(lower({game:nameExtra}),', en ')   || contains(lower({game:nameExtra}),',en)')  || contains(lower({game:nameExtra}),', en)')  ||
+						contains(lower({game:nameExtra}),'(uk)')    || contains(lower({game:nameExtra}),'(uk ')    || contains(lower({game:nameExtra}),'(uk,')  || contains(lower({game:nameExtra}),',uk,')   ||
+						contains(lower({game:nameExtra}),', uk,')   || contains(lower({game:nameExtra}),', uk ')   || contains(lower({game:nameExtra}),',uk)')  || contains(lower({game:nameExtra}),', uk)')  ||
+						contains(lower({game:nameExtra}),'(gb)')    || contains(lower({game:nameExtra}),'(gb ')    || contains(lower({game:nameExtra}),'(gb,')  || contains(lower({game:nameExtra}),',gb,')   ||
+						contains(lower({game:nameExtra}),', gb,')   || contains(lower({game:nameExtra}),', gb ')   || contains(lower({game:nameExtra}),',gb)')  || contains(lower({game:nameExtra}),', gb)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-fr">
+			<path>${themePath}/art/ui/flag/fr.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'france') || contains(lower({game:nameExtra}),'french') || 
+						contains(lower({game:nameExtra}),'(fra)')  || contains(lower({game:nameExtra}),'(fra ')  || contains(lower({game:nameExtra}),'(fra,') || contains(lower({game:nameExtra}),',fra,')  ||
+						contains(lower({game:nameExtra}),', fra,') || contains(lower({game:nameExtra}),', fra ') || contains(lower({game:nameExtra}),',fra)') || contains(lower({game:nameExtra}),', fra)') ||
+						contains(lower({game:nameExtra}),'(fr)')   || contains(lower({game:nameExtra}),'(fr ')   || contains(lower({game:nameExtra}),'(fr,')  || contains(lower({game:nameExtra}),',fr,')   ||
+						contains(lower({game:nameExtra}),', fr,')  || contains(lower({game:nameExtra}),', fr ')  || contains(lower({game:nameExtra}),',fr)')  || contains(lower({game:nameExtra}),', fr)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-de">
+			<path>${themePath}/art/ui/flag/de.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'german') || 
+						contains(lower({game:nameExtra}),'(deu)')  || contains(lower({game:nameExtra}),'(deu ')  || contains(lower({game:nameExtra}),'(deu,') || contains(lower({game:nameExtra}),',deu,')  ||
+						contains(lower({game:nameExtra}),', deu,') || contains(lower({game:nameExtra}),', deu ') || contains(lower({game:nameExtra}),',deu)') || contains(lower({game:nameExtra}),', deu)') ||
+						contains(lower({game:nameExtra}),'(de)')   || contains(lower({game:nameExtra}),'(de ')   || contains(lower({game:nameExtra}),'(de,')  || contains(lower({game:nameExtra}),',de,')   ||
+						contains(lower({game:nameExtra}),', de,')  || contains(lower({game:nameExtra}),', de ')  || contains(lower({game:nameExtra}),',de)')  || contains(lower({game:nameExtra}),', de)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-es">
+			<path>${themePath}/art/ui/flag/es.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'spain')  || contains(lower({game:nameExtra}),'hispanic') || contains(lower({game:nameExtra}),'spanish') ||
+						contains(lower({game:nameExtra}),'(esp)')  || contains(lower({game:nameExtra}),'(esp ')    || contains(lower({game:nameExtra}),'(esp,')   || contains(lower({game:nameExtra}),',esp,')  ||
+						contains(lower({game:nameExtra}),', esp,') || contains(lower({game:nameExtra}),', esp ')   || contains(lower({game:nameExtra}),',esp)')   || contains(lower({game:nameExtra}),', esp)') ||
+						contains(lower({game:nameExtra}),'(es)')   || contains(lower({game:nameExtra}),'(es ')     || contains(lower({game:nameExtra}),'(es,')    || contains(lower({game:nameExtra}),',es,')   ||
+						contains(lower({game:nameExtra}),', es,')  || contains(lower({game:nameExtra}),', es ')    || contains(lower({game:nameExtra}),',es)')    || contains(lower({game:nameExtra}),', es)')  ||
+						contains(lower({game:nameExtra}),'(sp)')   || contains(lower({game:nameExtra}),'(sp ')     || contains(lower({game:nameExtra}),'(sp,')    || contains(lower({game:nameExtra}),',sp,')   ||
+						contains(lower({game:nameExtra}),', sp,')  || contains(lower({game:nameExtra}),', sp ')    || contains(lower({game:nameExtra}),',sp)')    || contains(lower({game:nameExtra}),', sp)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-it">
+			<path>${themePath}/art/ui/flag/it.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'italy')  || contains(lower({game:nameExtra}),'italian') || 
+						contains(lower({game:nameExtra}),'(ita)')  || contains(lower({game:nameExtra}),'(ita ')   || contains(lower({game:nameExtra}),'(ita,') || contains(lower({game:nameExtra}),',ita,')  ||
+						contains(lower({game:nameExtra}),', ita,') || contains(lower({game:nameExtra}),', ita ')  || contains(lower({game:nameExtra}),',ita)') || contains(lower({game:nameExtra}),', ita)') ||
+						contains(lower({game:nameExtra}),'(it)')   || contains(lower({game:nameExtra}),'(it ')    || contains(lower({game:nameExtra}),'(it,')  || contains(lower({game:nameExtra}),',it,')   ||
+						contains(lower({game:nameExtra}),', it,')  || contains(lower({game:nameExtra}),', it ')   || contains(lower({game:nameExtra}),',it)')  || contains(lower({game:nameExtra}),', it)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-pt">
+			<path>${themePath}/art/ui/flag/pt.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'portugal') || contains(lower({game:nameExtra}),'portuguese') || 
+						contains(lower({game:nameExtra}),'(prt)')    || contains(lower({game:nameExtra}),'(prt ')      || contains(lower({game:nameExtra}),'(prt,') || contains(lower({game:nameExtra}),',prt,')  ||
+						contains(lower({game:nameExtra}),', prt,')   || contains(lower({game:nameExtra}),', prt ')     || contains(lower({game:nameExtra}),',prt)') || contains(lower({game:nameExtra}),', prt)') ||
+						contains(lower({game:nameExtra}),'(pt)')     || contains(lower({game:nameExtra}),'(pt ')       || contains(lower({game:nameExtra}),'(pt,')  || contains(lower({game:nameExtra}),',pt,')   ||
+						contains(lower({game:nameExtra}),', pt,')    || contains(lower({game:nameExtra}),', pt ')      || contains(lower({game:nameExtra}),',pt)')  || contains(lower({game:nameExtra}),', pt)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-nl">
+			<path>${themePath}/art/ui/flag/nl.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'netherlands') || contains(lower({game:nameExtra}),'holland') || contains(lower({game:nameExtra}),'dutch') ||
+						contains(lower({game:nameExtra}),'(nld)')       || contains(lower({game:nameExtra}),'(nld ')   || contains(lower({game:nameExtra}),'(nld,') || contains(lower({game:nameExtra}),',nld,')  ||
+						contains(lower({game:nameExtra}),', nld,')      || contains(lower({game:nameExtra}),', nld ')  || contains(lower({game:nameExtra}),',nld)') || contains(lower({game:nameExtra}),', nld)') ||
+						contains(lower({game:nameExtra}),'(nl)')        || contains(lower({game:nameExtra}),'(nl ')    || contains(lower({game:nameExtra}),'(nl,')  || contains(lower({game:nameExtra}),',nl,')   ||
+						contains(lower({game:nameExtra}),', nl,')       || contains(lower({game:nameExtra}),', nl ')   || contains(lower({game:nameExtra}),',nl)')  || contains(lower({game:nameExtra}),', nl)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-ch">
+			<path>${themePath}/art/ui/flag/ch.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'switzerland') || contains(lower({game:nameExtra}),'swiss')  ||
+						contains(lower({game:nameExtra}),'(che)')       || contains(lower({game:nameExtra}),'(che ')  || contains(lower({game:nameExtra}),'(che,') || contains(lower({game:nameExtra}),',che,')  ||
+						contains(lower({game:nameExtra}),', che,')      || contains(lower({game:nameExtra}),', che ') || contains(lower({game:nameExtra}),',che)') || contains(lower({game:nameExtra}),', che)') ||
+						contains(lower({game:nameExtra}),'(ch)')        || contains(lower({game:nameExtra}),'(ch ')   || contains(lower({game:nameExtra}),'(ch,')  || contains(lower({game:nameExtra}),',ch,')   ||
+						contains(lower({game:nameExtra}),', ch,')       || contains(lower({game:nameExtra}),', ch ')  || contains(lower({game:nameExtra}),',ch)')  || contains(lower({game:nameExtra}),', ch)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-no">
+			<path>${themePath}/art/ui/flag/no.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'norway') || contains(lower({game:nameExtra}),'norwegian') ||
+						contains(lower({game:nameExtra}),'(nor)')  || contains(lower({game:nameExtra}),'(nor ')     || contains(lower({game:nameExtra}),'(nor,') || contains(lower({game:nameExtra}),',nor,')  ||
+						contains(lower({game:nameExtra}),', nor,') || contains(lower({game:nameExtra}),', nor ')    || contains(lower({game:nameExtra}),',nor)') || contains(lower({game:nameExtra}),', nor)') ||
+						contains(lower({game:nameExtra}),'(no)')   || contains(lower({game:nameExtra}),'(no ')      || contains(lower({game:nameExtra}),'(no,')  || contains(lower({game:nameExtra}),',no,')   ||
+						contains(lower({game:nameExtra}),', no,')  || contains(lower({game:nameExtra}),',no)')      || contains(lower({game:nameExtra}),', no)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-sw">
+			<path>${themePath}/art/ui/flag/sw.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'sweden') || contains(lower({game:nameExtra}),'swedish') ||
+						contains(lower({game:nameExtra}),'(swe)')  || contains(lower({game:nameExtra}),'(swe ')   || contains(lower({game:nameExtra}),'(swe,') || contains(lower({game:nameExtra}),',swe,')  ||
+						contains(lower({game:nameExtra}),', swe,') || contains(lower({game:nameExtra}),', swe ')  || contains(lower({game:nameExtra}),',swe)') || contains(lower({game:nameExtra}),', swe)') ||
+						contains(lower({game:nameExtra}),'(sw)')   || contains(lower({game:nameExtra}),'(sw ')    || contains(lower({game:nameExtra}),'(sw,')  || contains(lower({game:nameExtra}),',sw,')   ||
+						contains(lower({game:nameExtra}),', sw,')  || contains(lower({game:nameExtra}),', sw ')   || contains(lower({game:nameExtra}),',sw)')  || contains(lower({game:nameExtra}),', sw)')  ||
+						contains(lower({game:nameExtra}),'(se)')   || contains(lower({game:nameExtra}),'(se ')    || contains(lower({game:nameExtra}),'(se,')  || contains(lower({game:nameExtra}),',se,')   ||
+						contains(lower({game:nameExtra}),', se,')  || contains(lower({game:nameExtra}),', se ')   || contains(lower({game:nameExtra}),',se)')  || contains(lower({game:nameExtra}),', se)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-gr">
+			<path>${themePath}/art/ui/flag/gr.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'greece') || contains(lower({game:nameExtra}),'greek')  ||
+						contains(lower({game:nameExtra}),'(grc)')  || contains(lower({game:nameExtra}),'(grc ')  || contains(lower({game:nameExtra}),'(grc,') || contains(lower({game:nameExtra}),',grc,')  ||
+						contains(lower({game:nameExtra}),', grc,') || contains(lower({game:nameExtra}),', grc ') || contains(lower({game:nameExtra}),',grc)') || contains(lower({game:nameExtra}),', grc)') ||
+						contains(lower({game:nameExtra}),'(gr)')   || contains(lower({game:nameExtra}),'(gr ')   || contains(lower({game:nameExtra}),'(gr,')  || contains(lower({game:nameExtra}),',gr,')   ||
+						contains(lower({game:nameExtra}),', gr,')  || contains(lower({game:nameExtra}),', gr ')  || contains(lower({game:nameExtra}),',gr)')  || contains(lower({game:nameExtra}),', gr)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-pl">
+			<path>${themePath}/art/ui/flag/pl.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'poland') || contains(lower({game:nameExtra}),'polish') ||
+						contains(lower({game:nameExtra}),'(pol)')  || contains(lower({game:nameExtra}),'(pol ')  || contains(lower({game:nameExtra}),'(pol,') || contains(lower({game:nameExtra}),',pol,')  ||
+						contains(lower({game:nameExtra}),', pol,') || contains(lower({game:nameExtra}),', pol ') || contains(lower({game:nameExtra}),',pol)') || contains(lower({game:nameExtra}),', pol)') ||
+						contains(lower({game:nameExtra}),'(pl)')   || contains(lower({game:nameExtra}),'(pl ')   || contains(lower({game:nameExtra}),'(pl,')  || contains(lower({game:nameExtra}),',pl,')   ||
+						contains(lower({game:nameExtra}),', pl,')  || contains(lower({game:nameExtra}),', pl ')  || contains(lower({game:nameExtra}),',pl)')  || contains(lower({game:nameExtra}),', pl)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-at">
+			<path>${themePath}/art/ui/flag/at.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'austria') ||
+						contains(lower({game:nameExtra}),'(aut)')   || contains(lower({game:nameExtra}),'(aut ')  || contains(lower({game:nameExtra}),'(aut,') || contains(lower({game:nameExtra}),',aut,')  ||
+						contains(lower({game:nameExtra}),', aut,')  || contains(lower({game:nameExtra}),', aut ') || contains(lower({game:nameExtra}),',aut)') || contains(lower({game:nameExtra}),', aut)') ||
+						contains(lower({game:nameExtra}),'(at)')    || contains(lower({game:nameExtra}),'(at ')   || contains(lower({game:nameExtra}),'(at,')  || contains(lower({game:nameExtra}),',at,')   ||
+						contains(lower({game:nameExtra}),', at,')   || contains(lower({game:nameExtra}),', at ')  || contains(lower({game:nameExtra}),',at)')  || contains(lower({game:nameExtra}),', at)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-ru">
+			<path>${themePath}/art/ui/flag/ru.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'russia') ||
+						contains(lower({game:nameExtra}),'(rus)')  || contains(lower({game:nameExtra}),'(rus ')     || contains(lower({game:nameExtra}),'(rus,') || contains(lower({game:nameExtra}),',rus,')  ||
+						contains(lower({game:nameExtra}),', rus,') || contains(lower({game:nameExtra}),', rus ')    || contains(lower({game:nameExtra}),',rus)') || contains(lower({game:nameExtra}),', rus)') || 
+						contains(lower({game:nameExtra}),'(ru)')   || contains(lower({game:nameExtra}),'(ru ')      || contains(lower({game:nameExtra}),'(ru,')  || contains(lower({game:nameExtra}),',ru,')   ||
+						contains(lower({game:nameExtra}),', ru,')  || contains(lower({game:nameExtra}),', ru ')     || contains(lower({game:nameExtra}),',ru)')  || contains(lower({game:nameExtra}),', ru)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-eu">
+			<path>${themePath}/art/ui/flag/eu.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'euro')   || 
+						contains(lower({game:nameExtra}),'(eur)')  || contains(lower({game:nameExtra}),'(eur ')  || contains(lower({game:nameExtra}),'(eur,') || contains(lower({game:nameExtra}),',eur,')  ||
+						contains(lower({game:nameExtra}),', eur,') || contains(lower({game:nameExtra}),', eur ') || contains(lower({game:nameExtra}),',eur)') || contains(lower({game:nameExtra}),', eur)') ||
+						contains(lower({game:nameExtra}),'(eu)')   || contains(lower({game:nameExtra}),'(eu ')   || contains(lower({game:nameExtra}),'(eu,')  || contains(lower({game:nameExtra}),',eu,')   ||
+						contains(lower({game:nameExtra}),', eu,')  || contains(lower({game:nameExtra}),', eu ')  || contains(lower({game:nameExtra}),',eu)')  || contains(lower({game:nameExtra}),', eu)')  || 
+						contains(lower({game:nameExtra}),'(ue)')   || contains(lower({game:nameExtra}),'(ue ')   || contains(lower({game:nameExtra}),'(ue,')  || contains(lower({game:nameExtra}),',ue,')   ||
+						contains(lower({game:nameExtra}),', ue,')  || contains(lower({game:nameExtra}),', ue ')  || contains(lower({game:nameExtra}),',ue)')  || contains(lower({game:nameExtra}),', ue)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')   &amp;&amp;
+						
+						!contains(lower({game:nameExtra}),'german') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(deu)')  &amp;&amp; !contains(lower({game:nameExtra}),'(deu ')  &amp;&amp; !contains(lower({game:nameExtra}),'(deu,') &amp;&amp; !contains(lower({game:nameExtra}),',deu,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', deu,') &amp;&amp; !contains(lower({game:nameExtra}),', deu ') &amp;&amp; !contains(lower({game:nameExtra}),',deu)') &amp;&amp; !contains(lower({game:nameExtra}),', deu)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(de)')   &amp;&amp; !contains(lower({game:nameExtra}),'(de ')   &amp;&amp; !contains(lower({game:nameExtra}),'(de,')  &amp;&amp; !contains(lower({game:nameExtra}),',de,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', de,')  &amp;&amp; !contains(lower({game:nameExtra}),', de ')  &amp;&amp; !contains(lower({game:nameExtra}),',de)')  &amp;&amp; !contains(lower({game:nameExtra}),', de)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'england') &amp;&amp; !contains(lower({game:nameExtra}),'english') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(eng)')   &amp;&amp; !contains(lower({game:nameExtra}),'(eng ')   &amp;&amp; !contains(lower({game:nameExtra}),'(eng,') &amp;&amp; !contains(lower({game:nameExtra}),',eng,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', eng,')  &amp;&amp; !contains(lower({game:nameExtra}),', eng ')  &amp;&amp; !contains(lower({game:nameExtra}),',eng)') &amp;&amp; !contains(lower({game:nameExtra}),', eng)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(gbr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(gbr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(gbr,') &amp;&amp; !contains(lower({game:nameExtra}),',gbr,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', gbr,')  &amp;&amp; !contains(lower({game:nameExtra}),', gbr ')  &amp;&amp; !contains(lower({game:nameExtra}),',gbr)') &amp;&amp; !contains(lower({game:nameExtra}),', gbr)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(en)')    &amp;&amp; !contains(lower({game:nameExtra}),'(en ')    &amp;&amp; !contains(lower({game:nameExtra}),'(en,')  &amp;&amp; !contains(lower({game:nameExtra}),',en,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', en,')   &amp;&amp; !contains(lower({game:nameExtra}),', en ')   &amp;&amp; !contains(lower({game:nameExtra}),',en)')  &amp;&amp; !contains(lower({game:nameExtra}),', en)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(uk)')    &amp;&amp; !contains(lower({game:nameExtra}),'(uk ')    &amp;&amp; !contains(lower({game:nameExtra}),'(uk,')  &amp;&amp; !contains(lower({game:nameExtra}),',uk,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', uk,')   &amp;&amp; !contains(lower({game:nameExtra}),', uk ')   &amp;&amp; !contains(lower({game:nameExtra}),',uk)')  &amp;&amp; !contains(lower({game:nameExtra}),', uk)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(gb)')    &amp;&amp; !contains(lower({game:nameExtra}),'(gb ')    &amp;&amp; !contains(lower({game:nameExtra}),'(gb,')  &amp;&amp; !contains(lower({game:nameExtra}),',gb,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', gb,')   &amp;&amp; !contains(lower({game:nameExtra}),', gb ')   &amp;&amp; !contains(lower({game:nameExtra}),',gb)')  &amp;&amp; !contains(lower({game:nameExtra}),', gb)')  &amp;&amp;
+							
+						!contains(lower({game:nameExtra}),'spain')  &amp;&amp; !contains(lower({game:nameExtra}),'hispanic') &amp;&amp; !contains(lower({game:nameExtra}),'spanish') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(esp)')  &amp;&amp; !contains(lower({game:nameExtra}),'(esp ')    &amp;&amp; !contains(lower({game:nameExtra}),'(esp,')   &amp;&amp; !contains(lower({game:nameExtra}),',esp,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', esp,') &amp;&amp; !contains(lower({game:nameExtra}),', esp ')   &amp;&amp; !contains(lower({game:nameExtra}),',esp)')   &amp;&amp; !contains(lower({game:nameExtra}),', esp)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(es)')   &amp;&amp; !contains(lower({game:nameExtra}),'(es ')     &amp;&amp; !contains(lower({game:nameExtra}),'(es,')    &amp;&amp; !contains(lower({game:nameExtra}),',es,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', es,')  &amp;&amp; !contains(lower({game:nameExtra}),', es ')    &amp;&amp; !contains(lower({game:nameExtra}),',es)')    &amp;&amp; !contains(lower({game:nameExtra}),', es)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(sp)')   &amp;&amp; !contains(lower({game:nameExtra}),'(sp ')     &amp;&amp; !contains(lower({game:nameExtra}),'(sp,')    &amp;&amp; !contains(lower({game:nameExtra}),',sp,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', sp,')  &amp;&amp; !contains(lower({game:nameExtra}),', sp ')    &amp;&amp; !contains(lower({game:nameExtra}),',sp)')    &amp;&amp; !contains(lower({game:nameExtra}),', sp)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'france') &amp;&amp; !contains(lower({game:nameExtra}),'french') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(fra)')  &amp;&amp; !contains(lower({game:nameExtra}),'(fra ')  &amp;&amp; !contains(lower({game:nameExtra}),'(fra,') &amp;&amp; !contains(lower({game:nameExtra}),',fra,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', fra,') &amp;&amp; !contains(lower({game:nameExtra}),', fra ') &amp;&amp; !contains(lower({game:nameExtra}),',fra)') &amp;&amp; !contains(lower({game:nameExtra}),', fra)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(fr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(fr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(fr,')  &amp;&amp; !contains(lower({game:nameExtra}),',fr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', fr,')  &amp;&amp; !contains(lower({game:nameExtra}),', fr ')  &amp;&amp; !contains(lower({game:nameExtra}),',fr)')  &amp;&amp; !contains(lower({game:nameExtra}),', fr)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'greece') &amp;&amp; !contains(lower({game:nameExtra}),'greek')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(grc)')  &amp;&amp; !contains(lower({game:nameExtra}),'(grc ')  &amp;&amp; !contains(lower({game:nameExtra}),'(grc,') &amp;&amp; !contains(lower({game:nameExtra}),',grc,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', grc,') &amp;&amp; !contains(lower({game:nameExtra}),', grc ') &amp;&amp; !contains(lower({game:nameExtra}),',grc)') &amp;&amp; !contains(lower({game:nameExtra}),', grc)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(gr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(gr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(gr,')  &amp;&amp; !contains(lower({game:nameExtra}),',gr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', gr,')  &amp;&amp; !contains(lower({game:nameExtra}),', gr ')  &amp;&amp; !contains(lower({game:nameExtra}),',gr)')  &amp;&amp; !contains(lower({game:nameExtra}),', gr)')  &amp;&amp;
+				
+						!contains(lower({game:nameExtra}),'italy')  &amp;&amp; !contains(lower({game:nameExtra}),'italian') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ita)')  &amp;&amp; !contains(lower({game:nameExtra}),'(ita ')   &amp;&amp; !contains(lower({game:nameExtra}),'(ita,') &amp;&amp; !contains(lower({game:nameExtra}),',ita,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', ita,') &amp;&amp; !contains(lower({game:nameExtra}),', ita ')  &amp;&amp; !contains(lower({game:nameExtra}),',ita)') &amp;&amp; !contains(lower({game:nameExtra}),', ita)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(it)')   &amp;&amp; !contains(lower({game:nameExtra}),'(it ')    &amp;&amp; !contains(lower({game:nameExtra}),'(it,')  &amp;&amp; !contains(lower({game:nameExtra}),',it,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', it,')  &amp;&amp; !contains(lower({game:nameExtra}),', it ')   &amp;&amp; !contains(lower({game:nameExtra}),',it)')  &amp;&amp; !contains(lower({game:nameExtra}),', it)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'netherlands') &amp;&amp; !contains(lower({game:nameExtra}),'holland') &amp;&amp; !contains(lower({game:nameExtra}),'dutch') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(nld)')       &amp;&amp; !contains(lower({game:nameExtra}),'(nld ')   &amp;&amp; !contains(lower({game:nameExtra}),'(nld,') &amp;&amp; !contains(lower({game:nameExtra}),',nld,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', nld,')      &amp;&amp; !contains(lower({game:nameExtra}),', nld ')  &amp;&amp; !contains(lower({game:nameExtra}),',nld)') &amp;&amp; !contains(lower({game:nameExtra}),', nld)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(nl)')        &amp;&amp; !contains(lower({game:nameExtra}),'(nl ')    &amp;&amp; !contains(lower({game:nameExtra}),'(nl,')  &amp;&amp; !contains(lower({game:nameExtra}),',nl,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', nl,')       &amp;&amp; !contains(lower({game:nameExtra}),', nl ')   &amp;&amp; !contains(lower({game:nameExtra}),',nl)')  &amp;&amp; !contains(lower({game:nameExtra}),', nl)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'switzerland') &amp;&amp; !contains(lower({game:nameExtra}),'swiss')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(che)')       &amp;&amp; !contains(lower({game:nameExtra}),'(che ')  &amp;&amp; !contains(lower({game:nameExtra}),'(che,') &amp;&amp; !contains(lower({game:nameExtra}),',che,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', che,')      &amp;&amp; !contains(lower({game:nameExtra}),', che ') &amp;&amp; !contains(lower({game:nameExtra}),',che)') &amp;&amp; !contains(lower({game:nameExtra}),', che)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ch)')        &amp;&amp; !contains(lower({game:nameExtra}),'(ch ')   &amp;&amp; !contains(lower({game:nameExtra}),'(ch,')  &amp;&amp; !contains(lower({game:nameExtra}),',ch,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', ch,')       &amp;&amp; !contains(lower({game:nameExtra}),', ch ')  &amp;&amp; !contains(lower({game:nameExtra}),',ch)')  &amp;&amp; !contains(lower({game:nameExtra}),', ch)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'norway') &amp;&amp; !contains(lower({game:nameExtra}),'norwegian') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(nor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(nor ')     &amp;&amp; !contains(lower({game:nameExtra}),'(nor,') &amp;&amp; !contains(lower({game:nameExtra}),',nor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', nor,') &amp;&amp; !contains(lower({game:nameExtra}),', nor ')    &amp;&amp; !contains(lower({game:nameExtra}),',nor)') &amp;&amp; !contains(lower({game:nameExtra}),', nor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(no)')   &amp;&amp; !contains(lower({game:nameExtra}),'(no ')      &amp;&amp; !contains(lower({game:nameExtra}),'(no,')  &amp;&amp; !contains(lower({game:nameExtra}),',no,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', no,')  &amp;&amp; !contains(lower({game:nameExtra}),',no)')      &amp;&amp; !contains(lower({game:nameExtra}),', no)') &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'poland') &amp;&amp; !contains(lower({game:nameExtra}),'polish') &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(pol)')  &amp;&amp; !contains(lower({game:nameExtra}),'(pol ')  &amp;&amp; !contains(lower({game:nameExtra}),'(pol,') &amp;&amp; !contains(lower({game:nameExtra}),',pol,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', pol,') &amp;&amp; !contains(lower({game:nameExtra}),', pol ') &amp;&amp; !contains(lower({game:nameExtra}),',pol)') &amp;&amp; !contains(lower({game:nameExtra}),', pol)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(pl)')   &amp;&amp; !contains(lower({game:nameExtra}),'(pl ')   &amp;&amp; !contains(lower({game:nameExtra}),'(pl,')  &amp;&amp; !contains(lower({game:nameExtra}),',pl,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', pl,')  &amp;&amp; !contains(lower({game:nameExtra}),', pl ')  &amp;&amp; !contains(lower({game:nameExtra}),',pl)')  &amp;&amp; !contains(lower({game:nameExtra}),', pl)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'portugal') &amp;&amp; !contains(lower({game:nameExtra}),'portuguese') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(prt)')    &amp;&amp; !contains(lower({game:nameExtra}),'(prt ')      &amp;&amp; !contains(lower({game:nameExtra}),'(prt,') &amp;&amp; !contains(lower({game:nameExtra}),',prt,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', prt,')   &amp;&amp; !contains(lower({game:nameExtra}),', prt ')     &amp;&amp; !contains(lower({game:nameExtra}),',prt)') &amp;&amp; !contains(lower({game:nameExtra}),', prt)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(pt)')     &amp;&amp; !contains(lower({game:nameExtra}),'(pt ')       &amp;&amp; !contains(lower({game:nameExtra}),'(pt,')  &amp;&amp; !contains(lower({game:nameExtra}),',pt,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', pt,')    &amp;&amp; !contains(lower({game:nameExtra}),', pt ')      &amp;&amp; !contains(lower({game:nameExtra}),',pt)')  &amp;&amp; !contains(lower({game:nameExtra}),', pt)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'austria') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(aut)')   &amp;&amp; !contains(lower({game:nameExtra}),'(aut ')  &amp;&amp; !contains(lower({game:nameExtra}),'(aut,') &amp;&amp; !contains(lower({game:nameExtra}),',aut,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', aut,')  &amp;&amp; !contains(lower({game:nameExtra}),', aut ') &amp;&amp; !contains(lower({game:nameExtra}),',aut)') &amp;&amp; !contains(lower({game:nameExtra}),', aut)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(at)')    &amp;&amp; !contains(lower({game:nameExtra}),'(at ')   &amp;&amp; !contains(lower({game:nameExtra}),'(at,')  &amp;&amp; !contains(lower({game:nameExtra}),',at,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', at,')   &amp;&amp; !contains(lower({game:nameExtra}),', at ')  &amp;&amp; !contains(lower({game:nameExtra}),',at)')  &amp;&amp; !contains(lower({game:nameExtra}),', at)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'sweden') &amp;&amp; !contains(lower({game:nameExtra}),'swedish') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(swe)')  &amp;&amp; !contains(lower({game:nameExtra}),'(swe ')   &amp;&amp; !contains(lower({game:nameExtra}),'(swe,') &amp;&amp; !contains(lower({game:nameExtra}),',swe,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', swe,') &amp;&amp; !contains(lower({game:nameExtra}),', swe ')  &amp;&amp; !contains(lower({game:nameExtra}),',swe)') &amp;&amp; !contains(lower({game:nameExtra}),', swe)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(sw)')   &amp;&amp; !contains(lower({game:nameExtra}),'(sw ')    &amp;&amp; !contains(lower({game:nameExtra}),'(sw,')  &amp;&amp; !contains(lower({game:nameExtra}),',sw,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', sw,')  &amp;&amp; !contains(lower({game:nameExtra}),', sw ')   &amp;&amp; !contains(lower({game:nameExtra}),',sw)')  &amp;&amp; !contains(lower({game:nameExtra}),', sw)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(se)')   &amp;&amp; !contains(lower({game:nameExtra}),'(se ')    &amp;&amp; !contains(lower({game:nameExtra}),'(se,')  &amp;&amp; !contains(lower({game:nameExtra}),',se,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', se,')  &amp;&amp; !contains(lower({game:nameExtra}),', se ')   &amp;&amp; !contains(lower({game:nameExtra}),',se)')  &amp;&amp; !contains(lower({game:nameExtra}),', se)')
+			</visible>
+		</image>
+
+		<image name="flag-jp">
+			<path>${themePath}/art/ui/flag/jp.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'japan')  || contains(lower({game:nameExtra}),'jpn')    || 
+						contains(lower({game:nameExtra}),'(jap)')  || contains(lower({game:nameExtra}),'(jap ')  || contains(lower({game:nameExtra}),'(jap,') || contains(lower({game:nameExtra}),',jap,')  ||
+						contains(lower({game:nameExtra}),', jap,') || contains(lower({game:nameExtra}),', jap ') || contains(lower({game:nameExtra}),',jap)') || contains(lower({game:nameExtra}),', jap)') ||
+						contains(lower({game:nameExtra}),'(jp)')   || contains(lower({game:nameExtra}),'(jp ')   || contains(lower({game:nameExtra}),'(jp,')  || contains(lower({game:nameExtra}),',jp,')   ||
+						contains(lower({game:nameExtra}),', jp,')  || contains(lower({game:nameExtra}),', jp ')  || contains(lower({game:nameExtra}),',jp)')  || contains(lower({game:nameExtra}),', jp)')  ||
+						contains(lower({game:nameExtra}),'(ja)')   || contains(lower({game:nameExtra}),'(ja ')   || contains(lower({game:nameExtra}),'(ja,')  || contains(lower({game:nameExtra}),',ja,')   ||
+						contains(lower({game:nameExtra}),', ja,')  || contains(lower({game:nameExtra}),', ja ')  || contains(lower({game:nameExtra}),',ja)')  || contains(lower({game:nameExtra}),', ja)')  ||
+						contains(lower({game:nameExtra}),'(j)')    || contains(lower({game:nameExtra}),'(j ')    || contains(lower({game:nameExtra}),'(j,')   || contains(lower({game:nameExtra}),',j,')    ||
+						contains(lower({game:nameExtra}),', j,')   || contains(lower({game:nameExtra}),', j ')   || contains(lower({game:nameExtra}),',j)')   || contains(lower({game:nameExtra}),', j)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-ko">
+			<path>${themePath}/art/ui/flag/kr.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'korea')  ||
+						contains(lower({game:nameExtra}),'(kor)')  || contains(lower({game:nameExtra}),'(kor ')  || contains(lower({game:nameExtra}),'(kor,') || contains(lower({game:nameExtra}),',kor,')  ||
+						contains(lower({game:nameExtra}),', kor,') || contains(lower({game:nameExtra}),', kor ') || contains(lower({game:nameExtra}),',kor)') || contains(lower({game:nameExtra}),', kor)') ||
+						contains(lower({game:nameExtra}),'(ko)')   || contains(lower({game:nameExtra}),'(ko ')   || contains(lower({game:nameExtra}),'(ko,')  || contains(lower({game:nameExtra}),',ko,')   ||
+						contains(lower({game:nameExtra}),', ko,')  || contains(lower({game:nameExtra}),', ko ')  || contains(lower({game:nameExtra}),',ko)')  || contains(lower({game:nameExtra}),', ko)')  ||
+						contains(lower({game:nameExtra}),'(kr)')   || contains(lower({game:nameExtra}),'(kr ')   || contains(lower({game:nameExtra}),'(kr,')  || contains(lower({game:nameExtra}),',kr,')   ||
+						contains(lower({game:nameExtra}),', kr,')  || contains(lower({game:nameExtra}),', kr ')  || contains(lower({game:nameExtra}),',kr)')  || contains(lower({game:nameExtra}),', kr)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-cn">
+			<path>${themePath}/art/ui/flag/cn.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'china')        || contains(lower({game:nameExtra}),'chinese')      || contains(lower({game:nameExtra}),'hong kongese') ||
+						contains(lower({game:nameExtra}),'(hong kong)')  || contains(lower({game:nameExtra}),'(hong kong ')  || contains(lower({game:nameExtra}),'(hong kong,')  || contains(lower({game:nameExtra}),',hong kong,')  ||
+						contains(lower({game:nameExtra}),', hong kong,') || contains(lower({game:nameExtra}),', hong kong ') || contains(lower({game:nameExtra}),',hong kong)')  || contains(lower({game:nameExtra}),', hong kong)') ||
+						contains(lower({game:nameExtra}),'(chn)')        || contains(lower({game:nameExtra}),'(chn ')        || contains(lower({game:nameExtra}),'(chn,')        || contains(lower({game:nameExtra}),',chn,')        ||
+						contains(lower({game:nameExtra}),', chn,')       || contains(lower({game:nameExtra}),', chn ')       || contains(lower({game:nameExtra}),',chn)')        || contains(lower({game:nameExtra}),', chn)')       ||
+						contains(lower({game:nameExtra}),'(ch)')         || contains(lower({game:nameExtra}),'(ch ')         || contains(lower({game:nameExtra}),'(ch,')         || contains(lower({game:nameExtra}),',ch,')         ||
+						contains(lower({game:nameExtra}),', ch,')        || contains(lower({game:nameExtra}),', ch ')        || contains(lower({game:nameExtra}),',ch)')         || contains(lower({game:nameExtra}),', ch)')        ||
+						contains(lower({game:nameExtra}),'(cn)')         || contains(lower({game:nameExtra}),'(cn ')         || contains(lower({game:nameExtra}),'(cn,')         || contains(lower({game:nameExtra}),',cn,')         ||
+						contains(lower({game:nameExtra}),', cn,')        || contains(lower({game:nameExtra}),', cn ')        || contains(lower({game:nameExtra}),',cn)')         || contains(lower({game:nameExtra}),', cn)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-tw">
+			<path>${themePath}/art/ui/flag/tw.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'taiwan') ||
+						contains(lower({game:nameExtra}),'(twn)')  || contains(lower({game:nameExtra}),'(twn ')  || contains(lower({game:nameExtra}),'(twn,') || contains(lower({game:nameExtra}),',twn,')  ||
+						contains(lower({game:nameExtra}),', twn,') || contains(lower({game:nameExtra}),', twn ') || contains(lower({game:nameExtra}),',twn)') || contains(lower({game:nameExtra}),', twn)') ||
+						contains(lower({game:nameExtra}),'(tw)')   || contains(lower({game:nameExtra}),'(tw ')   || contains(lower({game:nameExtra}),'(tw,')  || contains(lower({game:nameExtra}),',tw,')   ||
+						contains(lower({game:nameExtra}),', tw,')  || contains(lower({game:nameExtra}),', tw ')  || contains(lower({game:nameExtra}),',tw)')  || contains(lower({game:nameExtra}),', tw)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-asia">
+			<path>${themePath}/art/ui/flag/asia.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'asia')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')   &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'japan')  &amp;&amp; !contains(lower({game:nameExtra}),'jpn')    &amp;&amp;
+						!contains(lower({game:nameExtra}),'(jap)')  &amp;&amp; !contains(lower({game:nameExtra}),'(jap ')  &amp;&amp; !contains(lower({game:nameExtra}),'(jap,') &amp;&amp; !contains(lower({game:nameExtra}),',jap,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', jap,') &amp;&amp; !contains(lower({game:nameExtra}),', jap ') &amp;&amp; !contains(lower({game:nameExtra}),',jap)') &amp;&amp; !contains(lower({game:nameExtra}),', jap)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(jp)')   &amp;&amp; !contains(lower({game:nameExtra}),'(jp ')   &amp;&amp; !contains(lower({game:nameExtra}),'(jp,')  &amp;&amp; !contains(lower({game:nameExtra}),',jp,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', jp,')  &amp;&amp; !contains(lower({game:nameExtra}),', jp ')  &amp;&amp; !contains(lower({game:nameExtra}),',jp)')  &amp;&amp; !contains(lower({game:nameExtra}),', jp)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ja)')   &amp;&amp; !contains(lower({game:nameExtra}),'(ja ')   &amp;&amp; !contains(lower({game:nameExtra}),'(ja,')  &amp;&amp; !contains(lower({game:nameExtra}),',ja,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', ja,')  &amp;&amp; !contains(lower({game:nameExtra}),', ja ')  &amp;&amp; !contains(lower({game:nameExtra}),',ja)')  &amp;&amp; !contains(lower({game:nameExtra}),', ja)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(j)')    &amp;&amp; !contains(lower({game:nameExtra}),'(j ')    &amp;&amp; !contains(lower({game:nameExtra}),'(j,')   &amp;&amp; !contains(lower({game:nameExtra}),',j,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', j,')   &amp;&amp; !contains(lower({game:nameExtra}),', j ')   &amp;&amp; !contains(lower({game:nameExtra}),',j)')   &amp;&amp; !contains(lower({game:nameExtra}),', j)')   
+
+						!contains(lower({game:nameExtra}),'korea')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(kor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(kor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(kor,') &amp;&amp; !contains(lower({game:nameExtra}),',kor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', kor,') &amp;&amp; !contains(lower({game:nameExtra}),', kor ') &amp;&amp; !contains(lower({game:nameExtra}),',kor)') &amp;&amp; !contains(lower({game:nameExtra}),', kor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ko)')   &amp;&amp; !contains(lower({game:nameExtra}),'(ko ')   &amp;&amp; !contains(lower({game:nameExtra}),'(ko,')  &amp;&amp; !contains(lower({game:nameExtra}),',ko,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', ko,')  &amp;&amp; !contains(lower({game:nameExtra}),', ko ')  &amp;&amp; !contains(lower({game:nameExtra}),',ko)')  &amp;&amp; !contains(lower({game:nameExtra}),', ko)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(kr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(kr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(kr,')  &amp;&amp; !contains(lower({game:nameExtra}),',kr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', kr,')  &amp;&amp; !contains(lower({game:nameExtra}),', kr ')  &amp;&amp; !contains(lower({game:nameExtra}),',kr)')  &amp;&amp; !contains(lower({game:nameExtra}),', kr)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'china')  &amp;&amp; !contains(lower({game:nameExtra}),'chinese') &amp;&amp; !contains(lower({game:nameExtra}),'hong kongese')
+						!contains(lower({game:nameExtra}),'(chn)')  &amp;&amp; !contains(lower({game:nameExtra}),'(chn ')   &amp;&amp; !contains(lower({game:nameExtra}),'(chn,')        &amp;&amp; !contains(lower({game:nameExtra}),',chn,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', chn,') &amp;&amp; !contains(lower({game:nameExtra}),', chn ')  &amp;&amp; !contains(lower({game:nameExtra}),',chn)')        &amp;&amp; !contains(lower({game:nameExtra}),', chn)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ch)')   &amp;&amp; !contains(lower({game:nameExtra}),'(ch ')    &amp;&amp; !contains(lower({game:nameExtra}),'(ch,')         &amp;&amp; !contains(lower({game:nameExtra}),',ch,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', ch,')  &amp;&amp; !contains(lower({game:nameExtra}),', ch ')   &amp;&amp; !contains(lower({game:nameExtra}),',ch)')         &amp;&amp; !contains(lower({game:nameExtra}),', ch)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(cn)')   &amp;&amp; !contains(lower({game:nameExtra}),'(cn ')    &amp;&amp; !contains(lower({game:nameExtra}),'(cn,')         &amp;&amp; !contains(lower({game:nameExtra}),',cn,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', cn,')  &amp;&amp; !contains(lower({game:nameExtra}),', cn ')   &amp;&amp; !contains(lower({game:nameExtra}),',cn)')         &amp;&amp; !contains(lower({game:nameExtra}),', cn)')  &amp;&amp;
+						
+						!contains(lower({game:nameExtra}),'taiwan') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(twn)')  &amp;&amp; !contains(lower({game:nameExtra}),'(twn ')  &amp;&amp; !contains(lower({game:nameExtra}),'(twn,') &amp;&amp; !contains(lower({game:nameExtra}),',twn,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', twn,') &amp;&amp; !contains(lower({game:nameExtra}),', twn ') &amp;&amp; !contains(lower({game:nameExtra}),',twn)') &amp;&amp; !contains(lower({game:nameExtra}),', twn)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(tw)')   &amp;&amp; !contains(lower({game:nameExtra}),'(tw ')   &amp;&amp; !contains(lower({game:nameExtra}),'(tw,')  &amp;&amp; !contains(lower({game:nameExtra}),',tw,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', tw,')  &amp;&amp; !contains(lower({game:nameExtra}),', tw ')  &amp;&amp; !contains(lower({game:nameExtra}),',tw)')  &amp;&amp; !contains(lower({game:nameExtra}),', tw)')
+			</visible>
+		</image>
+
+		<image name="flag-in">
+			<path>${themePath}/art/ui/flag/in.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'india')  ||
+						contains(lower({game:nameExtra}),'(ind)')  || contains(lower({game:nameExtra}),'(ind ')  || contains(lower({game:nameExtra}),'(ind,') || contains(lower({game:nameExtra}),',ind,')  ||
+						contains(lower({game:nameExtra}),', ind,') || contains(lower({game:nameExtra}),', ind ') || contains(lower({game:nameExtra}),',ind)') || contains(lower({game:nameExtra}),', ind)') ||
+						contains(lower({game:nameExtra}),'(in)')   || contains(lower({game:nameExtra}),'(in ')   || contains(lower({game:nameExtra}),'(in,')  || contains(lower({game:nameExtra}),',in,')   ||
+						contains(lower({game:nameExtra}),', in,')  || contains(lower({game:nameExtra}),', in ')  || contains(lower({game:nameExtra}),',in)')  || contains(lower({game:nameExtra}),', in)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-au">
+			<path>${themePath}/art/ui/flag/au.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'australia') ||
+						contains(lower({game:nameExtra}),'(aus)')     || contains(lower({game:nameExtra}),'(aus ')  || contains(lower({game:nameExtra}),'(aus,') || contains(lower({game:nameExtra}),',aus,')  ||
+						contains(lower({game:nameExtra}),', aus,')    || contains(lower({game:nameExtra}),', aus ') || contains(lower({game:nameExtra}),',aus)') || contains(lower({game:nameExtra}),', aus)') ||
+						contains(lower({game:nameExtra}),'(au)')      || contains(lower({game:nameExtra}),'(au ')   || contains(lower({game:nameExtra}),'(au,')  || contains(lower({game:nameExtra}),',au,')   ||
+						contains(lower({game:nameExtra}),', au,')     || contains(lower({game:nameExtra}),', au ')  || contains(lower({game:nameExtra}),',au)')  || contains(lower({game:nameExtra}),', au)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-br">
+			<path>${themePath}/art/ui/flag/br.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'brazil') ||
+						contains(lower({game:nameExtra}),'(bra)')  || contains(lower({game:nameExtra}),'(bra ')  || contains(lower({game:nameExtra}),'(bra,') || contains(lower({game:nameExtra}),',bra,')  ||
+						contains(lower({game:nameExtra}),', bra,') || contains(lower({game:nameExtra}),', bra ') || contains(lower({game:nameExtra}),',bra)') || contains(lower({game:nameExtra}),', bra)') ||
+						contains(lower({game:nameExtra}),'(br)')   || contains(lower({game:nameExtra}),'(br ')   || contains(lower({game:nameExtra}),'(br,')  || contains(lower({game:nameExtra}),',br,')   ||
+						contains(lower({game:nameExtra}),', br,')  || contains(lower({game:nameExtra}),', br ')  || contains(lower({game:nameExtra}),',br)')  || contains(lower({game:nameExtra}),', br)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+		
+		<image name="flag-ve">
+			<path>${themePath}/art/ui/flag/ve.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'venezuela') ||
+						contains(lower({game:nameExtra}),'(ven)')     || contains(lower({game:nameExtra}),'(ven ')  || contains(lower({game:nameExtra}),'(ven,') || contains(lower({game:nameExtra}),',ven,')  ||
+						contains(lower({game:nameExtra}),', ven,')    || contains(lower({game:nameExtra}),', ven ') || contains(lower({game:nameExtra}),',ven)') || contains(lower({game:nameExtra}),', ven)') ||
+						contains(lower({game:nameExtra}),'(ve)')      || contains(lower({game:nameExtra}),'(ve ')   || contains(lower({game:nameExtra}),'(ve,')  || contains(lower({game:nameExtra}),',ve,')   ||
+						contains(lower({game:nameExtra}),', ve,')     || contains(lower({game:nameExtra}),', ve ')  || contains(lower({game:nameExtra}),',ve)')  || contains(lower({game:nameExtra}),', ve)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+
+		<image name="flag-mx">
+			<path>${themePath}/art/ui/flag/mx.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>(
+						contains(lower({game:nameExtra}),'mexico') || contains(lower({game:nameExtra}),'mexican') ||
+						contains(lower({game:nameExtra}),'(mex)')  || contains(lower({game:nameExtra}),'(mex ')   || contains(lower({game:nameExtra}),'(mex,') || contains(lower({game:nameExtra}),',mex,')  ||
+						contains(lower({game:nameExtra}),', mex,') || contains(lower({game:nameExtra}),', mex ')  || contains(lower({game:nameExtra}),',mex)') || contains(lower({game:nameExtra}),', mex)') ||
+						contains(lower({game:nameExtra}),'(mx)')   || contains(lower({game:nameExtra}),'(mx ')    || contains(lower({game:nameExtra}),'(mx,')  || contains(lower({game:nameExtra}),',mx,')   ||
+						contains(lower({game:nameExtra}),', mx,')  || contains(lower({game:nameExtra}),', mx ')   || contains(lower({game:nameExtra}),',mx)')  || contains(lower({game:nameExtra}),', mx)')
+					 )  &amp;&amp;
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')
+			</visible>
+		</image>
+		
+		<image name="flag-world">
+			<path>${themePath}/art/ui/flag/wr.png</path>
+			<maxSize>1</maxSize>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<visible>
+					(
+						contains(lower({game:nameExtra}),'world')  || 
+						contains(lower({game:nameExtra}),'(wor)')  || contains(lower({game:nameExtra}),'(wor ')  || contains(lower({game:nameExtra}),'(wor,') || contains(lower({game:nameExtra}),',wor,')  ||
+						contains(lower({game:nameExtra}),', wor,') || contains(lower({game:nameExtra}),', wor ') || contains(lower({game:nameExtra}),',wor)') || contains(lower({game:nameExtra}),', wor)') ||
+						contains(lower({game:nameExtra}),'(wr)')   || contains(lower({game:nameExtra}),'(wr ')   || contains(lower({game:nameExtra}),'(wr,')  || contains(lower({game:nameExtra}),',wr,')   ||
+						contains(lower({game:nameExtra}),', wr,')  || contains(lower({game:nameExtra}),', wr ')  || contains(lower({game:nameExtra}),',wr)')  || contains(lower({game:nameExtra}),', wr)')  || 
+						contains(lower({game:nameExtra}),'(w)')    || contains(lower({game:nameExtra}),'(w ')    || contains(lower({game:nameExtra}),'(w,')   || contains(lower({game:nameExtra}),',w,')    ||
+						contains(lower({game:nameExtra}),', w,')   || contains(lower({game:nameExtra}),', w ')   || contains(lower({game:nameExtra}),',w)')   || contains(lower({game:nameExtra}),', w)')
+					) ||
+					(
+						!contains(lower({game:nameExtra}),'world')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(wor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(wor,') &amp;&amp; !contains(lower({game:nameExtra}),',wor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', wor,') &amp;&amp; !contains(lower({game:nameExtra}),', wor ') &amp;&amp; !contains(lower({game:nameExtra}),',wor)') &amp;&amp; !contains(lower({game:nameExtra}),', wor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(wr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(wr,')  &amp;&amp; !contains(lower({game:nameExtra}),',wr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', wr,')  &amp;&amp; !contains(lower({game:nameExtra}),', wr ')  &amp;&amp; !contains(lower({game:nameExtra}),',wr)')  &amp;&amp; !contains(lower({game:nameExtra}),', wr)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(w)')    &amp;&amp; !contains(lower({game:nameExtra}),'(w ')    &amp;&amp; !contains(lower({game:nameExtra}),'(w,')   &amp;&amp; !contains(lower({game:nameExtra}),',w,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', w,')   &amp;&amp; !contains(lower({game:nameExtra}),', w ')   &amp;&amp; !contains(lower({game:nameExtra}),',w)')   &amp;&amp; !contains(lower({game:nameExtra}),', w)')   &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'america') &amp;&amp; !contains(lower({game:nameExtra}),'american') &amp;&amp; !contains(lower({game:nameExtra}),'usa')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(us)')    &amp;&amp; !contains(lower({game:nameExtra}),'(us ')     &amp;&amp; !contains(lower({game:nameExtra}),'(us,') &amp;&amp; !contains(lower({game:nameExtra}),',us,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', us,')   &amp;&amp; !contains(lower({game:nameExtra}),', us ')    &amp;&amp; !contains(lower({game:nameExtra}),',us)') &amp;&amp; !contains(lower({game:nameExtra}),', us)') &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(u)')     &amp;&amp; !contains(lower({game:nameExtra}),'(u ')      &amp;&amp; !contains(lower({game:nameExtra}),'(u,')  &amp;&amp; !contains(lower({game:nameExtra}),',u,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', u,')    &amp;&amp; !contains(lower({game:nameExtra}),', u ')     &amp;&amp; !contains(lower({game:nameExtra}),',u)')  &amp;&amp; !contains(lower({game:nameExtra}),', u)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'canada') &amp;&amp; !contains(lower({game:nameExtra}),'canadian') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(can)')  &amp;&amp; !contains(lower({game:nameExtra}),'(can ')    &amp;&amp; !contains(lower({game:nameExtra}),'(can,') &amp;&amp; !contains(lower({game:nameExtra}),',can,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', can,') &amp;&amp; !contains(lower({game:nameExtra}),', can ')   &amp;&amp; !contains(lower({game:nameExtra}),',can)') &amp;&amp; !contains(lower({game:nameExtra}),', can)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ca)')   &amp;&amp; !contains(lower({game:nameExtra}),'(ca ')     &amp;&amp; !contains(lower({game:nameExtra}),'(ca,')  &amp;&amp; !contains(lower({game:nameExtra}),',ca,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', ca,')  &amp;&amp; !contains(lower({game:nameExtra}),', ca ')    &amp;&amp; !contains(lower({game:nameExtra}),',ca)')  &amp;&amp; !contains(lower({game:nameExtra}),', ca)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'england') &amp;&amp; !contains(lower({game:nameExtra}),'english') &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(eng)')   &amp;&amp; !contains(lower({game:nameExtra}),'(eng ')   &amp;&amp; !contains(lower({game:nameExtra}),'(eng,') &amp;&amp; !contains(lower({game:nameExtra}),',eng,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', eng,')  &amp;&amp; !contains(lower({game:nameExtra}),', eng ')  &amp;&amp; !contains(lower({game:nameExtra}),',eng)') &amp;&amp; !contains(lower({game:nameExtra}),', eng)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(gbr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(gbr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(gbr,') &amp;&amp; !contains(lower({game:nameExtra}),',gbr,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', gbr,')  &amp;&amp; !contains(lower({game:nameExtra}),', gbr ')  &amp;&amp; !contains(lower({game:nameExtra}),',gbr)') &amp;&amp; !contains(lower({game:nameExtra}),', gbr)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(en)')    &amp;&amp; !contains(lower({game:nameExtra}),'(en ')    &amp;&amp; !contains(lower({game:nameExtra}),'(en,')  &amp;&amp; !contains(lower({game:nameExtra}),',en,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', en,')   &amp;&amp; !contains(lower({game:nameExtra}),', en ')   &amp;&amp; !contains(lower({game:nameExtra}),',en)')  &amp;&amp; !contains(lower({game:nameExtra}),', en)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(uk)')    &amp;&amp; !contains(lower({game:nameExtra}),'(uk ')    &amp;&amp; !contains(lower({game:nameExtra}),'(uk,')  &amp;&amp; !contains(lower({game:nameExtra}),',uk,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', uk,')   &amp;&amp; !contains(lower({game:nameExtra}),', uk ')   &amp;&amp; !contains(lower({game:nameExtra}),',uk)')  &amp;&amp; !contains(lower({game:nameExtra}),', uk)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(gb)')    &amp;&amp; !contains(lower({game:nameExtra}),'(gb ')    &amp;&amp; !contains(lower({game:nameExtra}),'(gb,')  &amp;&amp; !contains(lower({game:nameExtra}),',gb,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', gb,')   &amp;&amp; !contains(lower({game:nameExtra}),', gb ')   &amp;&amp; !contains(lower({game:nameExtra}),',gb)')  &amp;&amp; !contains(lower({game:nameExtra}),', gb)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'france') &amp;&amp; !contains(lower({game:nameExtra}),'french') &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(fra)')  &amp;&amp; !contains(lower({game:nameExtra}),'(fra ')  &amp;&amp; !contains(lower({game:nameExtra}),'(fra,') &amp;&amp; !contains(lower({game:nameExtra}),',fra,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', fra,') &amp;&amp; !contains(lower({game:nameExtra}),', fra ') &amp;&amp; !contains(lower({game:nameExtra}),',fra)') &amp;&amp; !contains(lower({game:nameExtra}),', fra)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(fr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(fr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(fr,')  &amp;&amp; !contains(lower({game:nameExtra}),',fr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', fr,')  &amp;&amp; !contains(lower({game:nameExtra}),', fr ')  &amp;&amp; !contains(lower({game:nameExtra}),',fr)')  &amp;&amp; !contains(lower({game:nameExtra}),', fr)')  &amp;&amp; 
+
+						!contains(lower({game:nameExtra}),'german') &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(deu)')  &amp;&amp; !contains(lower({game:nameExtra}),'(deu ')  &amp;&amp; !contains(lower({game:nameExtra}),'(deu,') &amp;&amp; !contains(lower({game:nameExtra}),',deu,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', deu,') &amp;&amp; !contains(lower({game:nameExtra}),', deu ') &amp;&amp; !contains(lower({game:nameExtra}),',deu)') &amp;&amp; !contains(lower({game:nameExtra}),', deu)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(de)')   &amp;&amp; !contains(lower({game:nameExtra}),'(de ')   &amp;&amp; !contains(lower({game:nameExtra}),'(de,')  &amp;&amp; !contains(lower({game:nameExtra}),',de,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', de,')  &amp;&amp; !contains(lower({game:nameExtra}),', de ')  &amp;&amp; !contains(lower({game:nameExtra}),',de)')  &amp;&amp; !contains(lower({game:nameExtra}),', de)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'spain')  &amp;&amp; !contains(lower({game:nameExtra}),'hispanic') &amp;&amp; !contains(lower({game:nameExtra}),'spanish') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(esp)')  &amp;&amp; !contains(lower({game:nameExtra}),'(esp ')    &amp;&amp; !contains(lower({game:nameExtra}),'(esp,')   &amp;&amp; !contains(lower({game:nameExtra}),',esp,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', esp,') &amp;&amp; !contains(lower({game:nameExtra}),', esp ')   &amp;&amp; !contains(lower({game:nameExtra}),',esp)')   &amp;&amp; !contains(lower({game:nameExtra}),', esp)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(es)')   &amp;&amp; !contains(lower({game:nameExtra}),'(es ')     &amp;&amp; !contains(lower({game:nameExtra}),'(es,')    &amp;&amp; !contains(lower({game:nameExtra}),',es,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', es,')  &amp;&amp; !contains(lower({game:nameExtra}),', es ')    &amp;&amp; !contains(lower({game:nameExtra}),',es)')    &amp;&amp; !contains(lower({game:nameExtra}),', es)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(sp)')   &amp;&amp; !contains(lower({game:nameExtra}),'(sp ')     &amp;&amp; !contains(lower({game:nameExtra}),'(sp,')    &amp;&amp; !contains(lower({game:nameExtra}),',sp,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', sp,')  &amp;&amp; !contains(lower({game:nameExtra}),', sp ')    &amp;&amp; !contains(lower({game:nameExtra}),',sp)')    &amp;&amp; !contains(lower({game:nameExtra}),', sp)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'italy')  &amp;&amp; !contains(lower({game:nameExtra}),'italian') &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(ita)')  &amp;&amp; !contains(lower({game:nameExtra}),'(ita ')   &amp;&amp; !contains(lower({game:nameExtra}),'(ita,') &amp;&amp; !contains(lower({game:nameExtra}),',ita,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', ita,') &amp;&amp; !contains(lower({game:nameExtra}),', ita ')  &amp;&amp; !contains(lower({game:nameExtra}),',ita)') &amp;&amp; !contains(lower({game:nameExtra}),', ita)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(it)')   &amp;&amp; !contains(lower({game:nameExtra}),'(it ')    &amp;&amp; !contains(lower({game:nameExtra}),'(it,')  &amp;&amp; !contains(lower({game:nameExtra}),',it,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', it,')  &amp;&amp; !contains(lower({game:nameExtra}),', it ')   &amp;&amp; !contains(lower({game:nameExtra}),',it)')  &amp;&amp; !contains(lower({game:nameExtra}),', it)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'portugal') &amp;&amp; !contains(lower({game:nameExtra}),'portuguese') &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(prt)')    &amp;&amp; !contains(lower({game:nameExtra}),'(prt ')      &amp;&amp; !contains(lower({game:nameExtra}),'(prt,') &amp;&amp; !contains(lower({game:nameExtra}),',prt,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', prt,')   &amp;&amp; !contains(lower({game:nameExtra}),', prt ')     &amp;&amp; !contains(lower({game:nameExtra}),',prt)') &amp;&amp; !contains(lower({game:nameExtra}),', prt)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(pt)')     &amp;&amp; !contains(lower({game:nameExtra}),'(pt ')       &amp;&amp; !contains(lower({game:nameExtra}),'(pt,')  &amp;&amp; !contains(lower({game:nameExtra}),',pt,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', pt,')    &amp;&amp; !contains(lower({game:nameExtra}),', pt ')      &amp;&amp; !contains(lower({game:nameExtra}),',pt)')  &amp;&amp; !contains(lower({game:nameExtra}),', pt)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'netherlands') &amp;&amp; !contains(lower({game:nameExtra}),'holland') &amp;&amp; !contains(lower({game:nameExtra}),'dutch') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(nld)')       &amp;&amp; !contains(lower({game:nameExtra}),'(nld ')   &amp;&amp; !contains(lower({game:nameExtra}),'(nld,') &amp;&amp; !contains(lower({game:nameExtra}),',nld,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', nld,')      &amp;&amp; !contains(lower({game:nameExtra}),', nld ')  &amp;&amp; !contains(lower({game:nameExtra}),',nld)') &amp;&amp; !contains(lower({game:nameExtra}),', nld)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(nl)')        &amp;&amp; !contains(lower({game:nameExtra}),'(nl ')    &amp;&amp; !contains(lower({game:nameExtra}),'(nl,')  &amp;&amp; !contains(lower({game:nameExtra}),',nl,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', nl,')       &amp;&amp; !contains(lower({game:nameExtra}),', nl ')   &amp;&amp; !contains(lower({game:nameExtra}),',nl)')  &amp;&amp; !contains(lower({game:nameExtra}),', nl)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'switzerland') &amp;&amp; !contains(lower({game:nameExtra}),'swiss')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(che)')       &amp;&amp; !contains(lower({game:nameExtra}),'(che ')  &amp;&amp; !contains(lower({game:nameExtra}),'(che,') &amp;&amp; !contains(lower({game:nameExtra}),',che,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', che,')      &amp;&amp; !contains(lower({game:nameExtra}),', che ') &amp;&amp; !contains(lower({game:nameExtra}),',che)') &amp;&amp; !contains(lower({game:nameExtra}),', che)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ch)')        &amp;&amp; !contains(lower({game:nameExtra}),'(ch ')   &amp;&amp; !contains(lower({game:nameExtra}),'(ch,')  &amp;&amp; !contains(lower({game:nameExtra}),',ch,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', ch,')       &amp;&amp; !contains(lower({game:nameExtra}),', ch ')  &amp;&amp; !contains(lower({game:nameExtra}),',ch)')  &amp;&amp; !contains(lower({game:nameExtra}),', ch)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'norway') &amp;&amp; !contains(lower({game:nameExtra}),'norwegian') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(nor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(nor ')     &amp;&amp; !contains(lower({game:nameExtra}),'(nor,') &amp;&amp; !contains(lower({game:nameExtra}),',nor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', nor,') &amp;&amp; !contains(lower({game:nameExtra}),', nor ')    &amp;&amp; !contains(lower({game:nameExtra}),',nor)') &amp;&amp; !contains(lower({game:nameExtra}),', nor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(no)')   &amp;&amp; !contains(lower({game:nameExtra}),'(no ')      &amp;&amp; !contains(lower({game:nameExtra}),'(no,')  &amp;&amp; !contains(lower({game:nameExtra}),',no,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', no,')  &amp;&amp; !contains(lower({game:nameExtra}),',no)')      &amp;&amp; !contains(lower({game:nameExtra}),', no)') &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'sweden') &amp;&amp; !contains(lower({game:nameExtra}),'swedish') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(swe)')  &amp;&amp; !contains(lower({game:nameExtra}),'(swe ')   &amp;&amp; !contains(lower({game:nameExtra}),'(swe,') &amp;&amp; !contains(lower({game:nameExtra}),',swe,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', swe,') &amp;&amp; !contains(lower({game:nameExtra}),', swe ')  &amp;&amp; !contains(lower({game:nameExtra}),',swe)') &amp;&amp; !contains(lower({game:nameExtra}),', swe)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(sw)')   &amp;&amp; !contains(lower({game:nameExtra}),'(sw ')    &amp;&amp; !contains(lower({game:nameExtra}),'(sw,')  &amp;&amp; !contains(lower({game:nameExtra}),',sw,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', sw,')  &amp;&amp; !contains(lower({game:nameExtra}),', sw ')   &amp;&amp; !contains(lower({game:nameExtra}),',sw)')  &amp;&amp; !contains(lower({game:nameExtra}),', sw)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(se)')   &amp;&amp; !contains(lower({game:nameExtra}),'(se ')    &amp;&amp; !contains(lower({game:nameExtra}),'(se,')  &amp;&amp; !contains(lower({game:nameExtra}),',se,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', se,')  &amp;&amp; !contains(lower({game:nameExtra}),', se ')   &amp;&amp; !contains(lower({game:nameExtra}),',se)')  &amp;&amp; !contains(lower({game:nameExtra}),', se)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'greece') &amp;&amp; !contains(lower({game:nameExtra}),'greek')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(grc)')  &amp;&amp; !contains(lower({game:nameExtra}),'(grc ')  &amp;&amp; !contains(lower({game:nameExtra}),'(grc,') &amp;&amp; !contains(lower({game:nameExtra}),',grc,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', grc,') &amp;&amp; !contains(lower({game:nameExtra}),', grc ') &amp;&amp; !contains(lower({game:nameExtra}),',grc)') &amp;&amp; !contains(lower({game:nameExtra}),', grc)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(gr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(gr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(gr,')  &amp;&amp; !contains(lower({game:nameExtra}),',gr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', gr,')  &amp;&amp; !contains(lower({game:nameExtra}),', gr ')  &amp;&amp; !contains(lower({game:nameExtra}),',gr)')  &amp;&amp; !contains(lower({game:nameExtra}),', gr)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'poland') &amp;&amp; !contains(lower({game:nameExtra}),'polish') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(pol)')  &amp;&amp; !contains(lower({game:nameExtra}),'(pol ')  &amp;&amp; !contains(lower({game:nameExtra}),'(pol,') &amp;&amp; !contains(lower({game:nameExtra}),',pol,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', pol,') &amp;&amp; !contains(lower({game:nameExtra}),', pol ') &amp;&amp; !contains(lower({game:nameExtra}),',pol)') &amp;&amp; !contains(lower({game:nameExtra}),', pol)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(pl)')   &amp;&amp; !contains(lower({game:nameExtra}),'(pl ')   &amp;&amp; !contains(lower({game:nameExtra}),'(pl,')  &amp;&amp; !contains(lower({game:nameExtra}),',pl,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', pl,')  &amp;&amp; !contains(lower({game:nameExtra}),', pl ')  &amp;&amp; !contains(lower({game:nameExtra}),',pl)')  &amp;&amp; !contains(lower({game:nameExtra}),', pl)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'austria') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(aut)')   &amp;&amp; !contains(lower({game:nameExtra}),'(aut ')  &amp;&amp; !contains(lower({game:nameExtra}),'(aut,') &amp;&amp; !contains(lower({game:nameExtra}),',aut,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', aut,')  &amp;&amp; !contains(lower({game:nameExtra}),', aut ') &amp;&amp; !contains(lower({game:nameExtra}),',aut)') &amp;&amp; !contains(lower({game:nameExtra}),', aut)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(at)')    &amp;&amp; !contains(lower({game:nameExtra}),'(at ')   &amp;&amp; !contains(lower({game:nameExtra}),'(at,')  &amp;&amp; !contains(lower({game:nameExtra}),',at,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', at,')   &amp;&amp; !contains(lower({game:nameExtra}),', at ')  &amp;&amp; !contains(lower({game:nameExtra}),',at)')  &amp;&amp; !contains(lower({game:nameExtra}),', at)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'russia') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(rus)')  &amp;&amp; !contains(lower({game:nameExtra}),'(rus ')     &amp;&amp; !contains(lower({game:nameExtra}),'(rus,') &amp;&amp; !contains(lower({game:nameExtra}),',rus,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', rus,') &amp;&amp; !contains(lower({game:nameExtra}),', rus ')    &amp;&amp; !contains(lower({game:nameExtra}),',rus)') &amp;&amp; !contains(lower({game:nameExtra}),', rus)') &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(ru)')   &amp;&amp; !contains(lower({game:nameExtra}),'(ru ')      &amp;&amp; !contains(lower({game:nameExtra}),'(ru,')  &amp;&amp; !contains(lower({game:nameExtra}),',ru,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', ru,')  &amp;&amp; !contains(lower({game:nameExtra}),', ru ')     &amp;&amp; !contains(lower({game:nameExtra}),',ru)')  &amp;&amp; !contains(lower({game:nameExtra}),', ru)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'euro')   &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(eur)')  &amp;&amp; !contains(lower({game:nameExtra}),'(eur ')  &amp;&amp; !contains(lower({game:nameExtra}),'(eur,') &amp;&amp; !contains(lower({game:nameExtra}),',eur,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', eur,') &amp;&amp; !contains(lower({game:nameExtra}),', eur ') &amp;&amp; !contains(lower({game:nameExtra}),',eur)') &amp;&amp; !contains(lower({game:nameExtra}),', eur)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(eu)')   &amp;&amp; !contains(lower({game:nameExtra}),'(eu ')   &amp;&amp; !contains(lower({game:nameExtra}),'(eu,')  &amp;&amp; !contains(lower({game:nameExtra}),',eu,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', eu,')  &amp;&amp; !contains(lower({game:nameExtra}),', eu ')  &amp;&amp; !contains(lower({game:nameExtra}),',eu)')  &amp;&amp; !contains(lower({game:nameExtra}),', eu)')  &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(ue)')   &amp;&amp; !contains(lower({game:nameExtra}),'(ue ')   &amp;&amp; !contains(lower({game:nameExtra}),'(ue,')  &amp;&amp; !contains(lower({game:nameExtra}),',ue,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', ue,')  &amp;&amp; !contains(lower({game:nameExtra}),', ue ')  &amp;&amp; !contains(lower({game:nameExtra}),',ue)')  &amp;&amp; !contains(lower({game:nameExtra}),', ue)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'asia')   &amp;&amp;
+						
+						!contains(lower({game:nameExtra}),'japan')  &amp;&amp; !contains(lower({game:nameExtra}),'jpn')    &amp;&amp; 
+						!contains(lower({game:nameExtra}),'(jap)')  &amp;&amp; !contains(lower({game:nameExtra}),'(jap ')  &amp;&amp; !contains(lower({game:nameExtra}),'(jap,') &amp;&amp; !contains(lower({game:nameExtra}),',jap,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', jap,') &amp;&amp; !contains(lower({game:nameExtra}),', jap ') &amp;&amp; !contains(lower({game:nameExtra}),',jap)') &amp;&amp; !contains(lower({game:nameExtra}),', jap)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(jp)')   &amp;&amp; !contains(lower({game:nameExtra}),'(jp ')   &amp;&amp; !contains(lower({game:nameExtra}),'(jp,')  &amp;&amp; !contains(lower({game:nameExtra}),',jp,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', jp,')  &amp;&amp; !contains(lower({game:nameExtra}),', jp ')  &amp;&amp; !contains(lower({game:nameExtra}),',jp)')  &amp;&amp; !contains(lower({game:nameExtra}),', jp)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ja)')   &amp;&amp; !contains(lower({game:nameExtra}),'(ja ')   &amp;&amp; !contains(lower({game:nameExtra}),'(ja,')  &amp;&amp; !contains(lower({game:nameExtra}),',ja,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', ja,')  &amp;&amp; !contains(lower({game:nameExtra}),', ja ')  &amp;&amp; !contains(lower({game:nameExtra}),',ja)')  &amp;&amp; !contains(lower({game:nameExtra}),', ja)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(j)')    &amp;&amp; !contains(lower({game:nameExtra}),'(j ')    &amp;&amp; !contains(lower({game:nameExtra}),'(j,')   &amp;&amp; !contains(lower({game:nameExtra}),',j,')    &amp;&amp;
+						!contains(lower({game:nameExtra}),', j,')   &amp;&amp; !contains(lower({game:nameExtra}),', j ')   &amp;&amp; !contains(lower({game:nameExtra}),',j)')   &amp;&amp; !contains(lower({game:nameExtra}),', j)')   &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'korea')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(kor)')  &amp;&amp; !contains(lower({game:nameExtra}),'(kor ')  &amp;&amp; !contains(lower({game:nameExtra}),'(kor,') &amp;&amp; !contains(lower({game:nameExtra}),',kor,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', kor,') &amp;&amp; !contains(lower({game:nameExtra}),', kor ') &amp;&amp; !contains(lower({game:nameExtra}),',kor)') &amp;&amp; !contains(lower({game:nameExtra}),', kor)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ko)')   &amp;&amp; !contains(lower({game:nameExtra}),'(ko ')   &amp;&amp; !contains(lower({game:nameExtra}),'(ko,')  &amp;&amp; !contains(lower({game:nameExtra}),',ko,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', ko,')  &amp;&amp; !contains(lower({game:nameExtra}),', ko ')  &amp;&amp; !contains(lower({game:nameExtra}),',ko)')  &amp;&amp; !contains(lower({game:nameExtra}),', ko)')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(kr)')   &amp;&amp; !contains(lower({game:nameExtra}),'(kr ')   &amp;&amp; !contains(lower({game:nameExtra}),'(kr,')  &amp;&amp; !contains(lower({game:nameExtra}),',kr,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', kr,')  &amp;&amp; !contains(lower({game:nameExtra}),', kr ')  &amp;&amp; !contains(lower({game:nameExtra}),',kr)')  &amp;&amp; !contains(lower({game:nameExtra}),', kr)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'china')        &amp;&amp; !contains(lower({game:nameExtra}),'chinese')      &amp;&amp; !contains(lower({game:nameExtra}),'hong kongese') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(hong kong)')  &amp;&amp; !contains(lower({game:nameExtra}),'(hong kong ')  &amp;&amp; !contains(lower({game:nameExtra}),'(hong kong,')  &amp;&amp; !contains(lower({game:nameExtra}),',hong kong,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', hong kong,') &amp;&amp; !contains(lower({game:nameExtra}),', hong kong ') &amp;&amp; !contains(lower({game:nameExtra}),',hong kong)')  &amp;&amp; !contains(lower({game:nameExtra}),', hong kong)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(chn)')        &amp;&amp; !contains(lower({game:nameExtra}),'(chn ')        &amp;&amp; !contains(lower({game:nameExtra}),'(chn,')        &amp;&amp; !contains(lower({game:nameExtra}),',chn,')        &amp;&amp;
+						!contains(lower({game:nameExtra}),', chn,')       &amp;&amp; !contains(lower({game:nameExtra}),', chn ')       &amp;&amp; !contains(lower({game:nameExtra}),',chn)')        &amp;&amp; !contains(lower({game:nameExtra}),', chn)')       &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ch)')         &amp;&amp; !contains(lower({game:nameExtra}),'(ch ')         &amp;&amp; !contains(lower({game:nameExtra}),'(ch,')         &amp;&amp; !contains(lower({game:nameExtra}),',ch,')         &amp;&amp;
+						!contains(lower({game:nameExtra}),', ch,')        &amp;&amp; !contains(lower({game:nameExtra}),', ch ')        &amp;&amp; !contains(lower({game:nameExtra}),',ch)')         &amp;&amp; !contains(lower({game:nameExtra}),', ch)')        &amp;&amp;
+						!contains(lower({game:nameExtra}),'(cn)')         &amp;&amp; !contains(lower({game:nameExtra}),'(cn ')         &amp;&amp; !contains(lower({game:nameExtra}),'(cn,')         &amp;&amp; !contains(lower({game:nameExtra}),',cn,')         &amp;&amp;
+						!contains(lower({game:nameExtra}),', cn,')        &amp;&amp; !contains(lower({game:nameExtra}),', cn ')        &amp;&amp; !contains(lower({game:nameExtra}),',cn)')         &amp;&amp; !contains(lower({game:nameExtra}),', cn)')        &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'taiwan') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(twn)')  &amp;&amp; !contains(lower({game:nameExtra}),'(twn ')  &amp;&amp; !contains(lower({game:nameExtra}),'(twn,') &amp;&amp; !contains(lower({game:nameExtra}),',twn,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', twn,') &amp;&amp; !contains(lower({game:nameExtra}),', twn ') &amp;&amp; !contains(lower({game:nameExtra}),',twn)') &amp;&amp; !contains(lower({game:nameExtra}),', twn)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(tw)')   &amp;&amp; !contains(lower({game:nameExtra}),'(tw ')   &amp;&amp; !contains(lower({game:nameExtra}),'(tw,')  &amp;&amp; !contains(lower({game:nameExtra}),',tw,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', tw,')  &amp;&amp; !contains(lower({game:nameExtra}),', tw ')  &amp;&amp; !contains(lower({game:nameExtra}),',tw)')  &amp;&amp; !contains(lower({game:nameExtra}),', tw)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'india')  &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ind)')  &amp;&amp; !contains(lower({game:nameExtra}),'(ind ')  &amp;&amp; !contains(lower({game:nameExtra}),'(ind,') &amp;&amp; !contains(lower({game:nameExtra}),',ind,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', ind,') &amp;&amp; !contains(lower({game:nameExtra}),', ind ') &amp;&amp; !contains(lower({game:nameExtra}),',ind)') &amp;&amp; !contains(lower({game:nameExtra}),', ind)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(in)')   &amp;&amp; !contains(lower({game:nameExtra}),'(in ')   &amp;&amp; !contains(lower({game:nameExtra}),'(in,')  &amp;&amp; !contains(lower({game:nameExtra}),',in,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', in,')  &amp;&amp; !contains(lower({game:nameExtra}),', in ')  &amp;&amp; !contains(lower({game:nameExtra}),',in)')  &amp;&amp; !contains(lower({game:nameExtra}),', in)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'australia') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(aus)')     &amp;&amp; !contains(lower({game:nameExtra}),'(aus ')  &amp;&amp; !contains(lower({game:nameExtra}),'(aus,') &amp;&amp; !contains(lower({game:nameExtra}),',aus,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', aus,')    &amp;&amp; !contains(lower({game:nameExtra}),', aus ') &amp;&amp; !contains(lower({game:nameExtra}),',aus)') &amp;&amp; !contains(lower({game:nameExtra}),', aus)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(au)')      &amp;&amp; !contains(lower({game:nameExtra}),'(au ')   &amp;&amp; !contains(lower({game:nameExtra}),'(au,')  &amp;&amp; !contains(lower({game:nameExtra}),',au,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', au,')     &amp;&amp; !contains(lower({game:nameExtra}),', au ')  &amp;&amp; !contains(lower({game:nameExtra}),',au)')  &amp;&amp; !contains(lower({game:nameExtra}),', au)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'brazil') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(bra)')  &amp;&amp; !contains(lower({game:nameExtra}),'(bra ')  &amp;&amp; !contains(lower({game:nameExtra}),'(bra,') &amp;&amp; !contains(lower({game:nameExtra}),',bra,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', bra,') &amp;&amp; !contains(lower({game:nameExtra}),', bra ') &amp;&amp; !contains(lower({game:nameExtra}),',bra)') &amp;&amp; !contains(lower({game:nameExtra}),', bra)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(br)')   &amp;&amp; !contains(lower({game:nameExtra}),'(br ')   &amp;&amp; !contains(lower({game:nameExtra}),'(br,')  &amp;&amp; !contains(lower({game:nameExtra}),',br,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', br,')  &amp;&amp; !contains(lower({game:nameExtra}),', br ')  &amp;&amp; !contains(lower({game:nameExtra}),',br)')  &amp;&amp; !contains(lower({game:nameExtra}),', br)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'venezuela') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ven)')     &amp;&amp; !contains(lower({game:nameExtra}),'(ven ')  &amp;&amp; !contains(lower({game:nameExtra}),'(ven,') &amp;&amp; !contains(lower({game:nameExtra}),',ven,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', ven,')    &amp;&amp; !contains(lower({game:nameExtra}),', ven ') &amp;&amp; !contains(lower({game:nameExtra}),',ven)') &amp;&amp; !contains(lower({game:nameExtra}),', ven)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(ve)')      &amp;&amp; !contains(lower({game:nameExtra}),'(ve ')   &amp;&amp; !contains(lower({game:nameExtra}),'(ve,')  &amp;&amp; !contains(lower({game:nameExtra}),',ve,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', ve,')     &amp;&amp; !contains(lower({game:nameExtra}),', ve ')  &amp;&amp; !contains(lower({game:nameExtra}),',ve)')  &amp;&amp; !contains(lower({game:nameExtra}),', ve)')  &amp;&amp;
+
+						!contains(lower({game:nameExtra}),'mexico') &amp;&amp; !contains(lower({game:nameExtra}),'mexican') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(mex)')  &amp;&amp; !contains(lower({game:nameExtra}),'(mex ')   &amp;&amp; !contains(lower({game:nameExtra}),'(mex,') &amp;&amp; !contains(lower({game:nameExtra}),',mex,')  &amp;&amp;
+						!contains(lower({game:nameExtra}),', mex,') &amp;&amp; !contains(lower({game:nameExtra}),', mex ')  &amp;&amp; !contains(lower({game:nameExtra}),',mex)') &amp;&amp; !contains(lower({game:nameExtra}),', mex)') &amp;&amp;
+						!contains(lower({game:nameExtra}),'(mx)')   &amp;&amp; !contains(lower({game:nameExtra}),'(mx ')    &amp;&amp; !contains(lower({game:nameExtra}),'(mx,')  &amp;&amp; !contains(lower({game:nameExtra}),',mx,')   &amp;&amp;
+						!contains(lower({game:nameExtra}),', mx,')  &amp;&amp; !contains(lower({game:nameExtra}),', mx ')   &amp;&amp; !contains(lower({game:nameExtra}),',mx)')  &amp;&amp; !contains(lower({game:nameExtra}),', mx)')
+					)
+			</visible>
+		</image>
+
+    </stackpanel>
+  </view>
+</theme>

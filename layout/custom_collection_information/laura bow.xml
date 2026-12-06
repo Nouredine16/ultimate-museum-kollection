@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Laura Bow</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Sierra On-Line</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Laura Bow is a short Sierra mystery adventure series built around The Colonel's Bequest (1989) on DOS, Amiga and Atari ST, followed by The Dagger of Amon Ra (1992) on DOS and Windows. Created around the amateur detective Laura Bow, the series is known for its murder-mystery structure, clue gathering, timed events and strong 1920s settings, from a Louisiana plantation to a New York museum.</CustomColDescription>
+
+<CustomColDescription lang="fr">Laura Bow est une courte série de jeux d'aventure policière de Sierra construite autour de The Colonel's Bequest (1989) sur DOS, Amiga et Atari ST, suivi de The Dagger of Amon Ra (1992) sur DOS et Windows. Centrée sur la détective amateur Laura Bow, la série est connue pour sa structure de murder mystery, sa collecte d'indices, ses événements chronométrés et ses décors marqués des années 1920, d'une plantation de Louisiane à un musée de New York.</CustomColDescription>
+
+<CustomColDescription lang="es">Laura Bow es una corta serie de aventuras de misterio de Sierra construida alrededor de The Colonel's Bequest (1989) en DOS, Amiga y Atari ST, seguida por The Dagger of Amon Ra (1992) en DOS y Windows. Centrada en la detective aficionada Laura Bow, la serie es conocida por su estructura de misterio criminal, la recolección de pistas, los eventos temporizados y sus marcados escenarios de los años 1920, desde una plantación en Luisiana hasta un museo de Nueva York.</CustomColDescription>
+
+<CustomColDescription lang="it">Laura Bow è una breve serie di avventure mystery di Sierra costruita attorno a The Colonel's Bequest (1989) su DOS, Amiga e Atari ST, seguita da The Dagger of Amon Ra (1992) su DOS e Windows. Incentrata sulla detective dilettante Laura Bow, la serie è nota per la sua struttura da murder mystery, la raccolta di indizi, gli eventi a tempo e le forti ambientazioni anni 1920, da una piantagione della Louisiana a un museo di New York.</CustomColDescription>
+
+<CustomColDescription lang="pt">Laura Bow é uma curta série de aventura e mistério da Sierra construída em torno de The Colonel's Bequest (1989) no DOS, Amiga e Atari ST, seguida por The Dagger of Amon Ra (1992) no DOS e Windows. Centrada na detetive amadora Laura Bow, a série é conhecida por sua estrutura de murder mystery, coleta de pistas, eventos com tempo e ambientações marcantes dos anos 1920, de uma plantação na Louisiana a um museu de Nova York.</CustomColDescription>
+
+<CustomColDescription lang="de">Laura Bow ist eine kurze Mystery-Adventure-Reihe von Sierra, die aus The Colonel's Bequest (1989) für DOS, Amiga und Atari ST sowie The Dagger of Amon Ra (1992) für DOS und Windows besteht. Rund um die Amateurdetektivin Laura Bow aufgebaut, ist die Reihe für ihre Mordfall-Struktur, das Sammeln von Hinweisen, zeitabhängige Ereignisse und ihre markanten 1920er-Jahre-Schauplätze bekannt, von einer Plantage in Louisiana bis zu einem Museum in New York.</CustomColDescription>
+
+<CustomColDescription lang="ru">Laura Bow - это небольшая серия детективных приключений Sierra, построенная вокруг The Colonel's Bequest (1989) на DOS, Amiga и Atari ST, а затем The Dagger of Amon Ra (1992) на DOS и Windows. Посвящённая девушке-детективу-любителю Лоре Боу, серия известна своей структурой murder mystery, сбором улик, событиями по времени и яркими декорациями 1920-х годов, от плантации в Луизиане до музея в Нью-Йорке.</CustomColDescription>
+
+<CustomColDescription lang="pl">Laura Bow to krótka seria przygodowych gier detektywistycznych Sierra, zbudowana wokół The Colonel's Bequest (1989) na DOS, Amidze i Atari ST, a następnie The Dagger of Amon Ra (1992) na DOS i Windows. Skupiona na amatorskiej detektyw Laurze Bow, seria jest znana z formuły murder mystery, zbierania wskazówek, wydarzeń zależnych od czasu i wyrazistych realiów lat 1920, od plantacji w Luizjanie po muzeum w Nowym Jorku.</CustomColDescription>
+
+<CustomColDescription lang="ja">Laura Bow は、DOS、Amiga、Atari ST の The Colonel's Bequest (1989) と、その後の DOS、Windows の The Dagger of Amon Ra (1992) を中心とする Sierra の短いミステリーアドベンチャーシリーズです。アマチュア探偵 Laura Bow を主人公に、殺人ミステリーの構成、手がかり集め、時間経過で進むイベント、そしてルイジアナの plantation から New York の museum まで、1920 年代らしい濃い舞台設定で知られています。</CustomColDescription>
+
+</variables>
+</theme>

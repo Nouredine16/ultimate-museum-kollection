@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Epic Games</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Epic Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Epic Games was founded in 1991 as Epic MegaGames by Tim Sweeney, first known for PC shareware titles such as ZZT (1991, DOS), Jill of the Jungle (1992, DOS), Jazz Jackrabbit (1994, DOS) and Epic Pinball (1993, DOS).
+
+The company became a major technology and game studio through Unreal (1998, Windows), Unreal Tournament (1999, Windows), Gears of War (2006, Xbox 360) and the Unreal Engine, which became one of the industry's most influential development tools.
+
+Epic later expanded with Fortnite (2017, Windows, PS4, Xbox One), the Epic Games Store and acquisitions such as Psyonix, Mediatonic, Harmonix and Bandcamp, while Tencent took a major minority stake in 2012.</CustomColDescription>
+
+<CustomColDescription lang="fr">Epic Games a été fondé en 1991 sous le nom Epic MegaGames par Tim Sweeney, d'abord connu pour des titres PC en shareware comme ZZT (1991, DOS), Jill of the Jungle (1992, DOS), Jazz Jackrabbit (1994, DOS) et Epic Pinball (1993, DOS).
+
+La société est devenue un grand studio de technologie et de jeu avec Unreal (1998, Windows), Unreal Tournament (1999, Windows), Gears of War (2006, Xbox 360) et l'Unreal Engine, devenu l'un des outils de développement les plus influents de l'industrie.
+
+Epic s'est ensuite développé avec Fortnite (2017, Windows, PS4, Xbox One), l'Epic Games Store et des acquisitions comme Psyonix, Mediatonic, Harmonix et Bandcamp, tandis que Tencent a pris une importante participation minoritaire en 2012.</CustomColDescription>
+
+<CustomColDescription lang="es">Epic Games fue fundada en 1991 como Epic MegaGames por Tim Sweeney, primero conocida por títulos shareware de PC como ZZT (1991, DOS), Jill of the Jungle (1992, DOS), Jazz Jackrabbit (1994, DOS) y Epic Pinball (1993, DOS).
+
+La compañía se convirtió en un gran estudio de tecnología y juegos con Unreal (1998, Windows), Unreal Tournament (1999, Windows), Gears of War (2006, Xbox 360) y el Unreal Engine, que pasó a ser una de las herramientas de desarrollo más influyentes de la industria.
+
+Epic se expandió después con Fortnite (2017, Windows, PS4, Xbox One), la Epic Games Store y adquisiciones como Psyonix, Mediatonic, Harmonix y Bandcamp, mientras Tencent tomó una importante participación minoritaria en 2012.</CustomColDescription>
+
+<CustomColDescription lang="it">Epic Games fu fondata nel 1991 come Epic MegaGames da Tim Sweeney, inizialmente nota per titoli shareware PC come ZZT (1991, DOS), Jill of the Jungle (1992, DOS), Jazz Jackrabbit (1994, DOS) ed Epic Pinball (1993, DOS).
+
+La compagnia divenne un grande studio tecnologico e videoludico con Unreal (1998, Windows), Unreal Tournament (1999, Windows), Gears of War (2006, Xbox 360) e l'Unreal Engine, diventato uno degli strumenti di sviluppo più influenti dell'industria.
+
+Epic si espanse poi con Fortnite (2017, Windows, PS4, Xbox One), l'Epic Games Store e acquisizioni come Psyonix, Mediatonic, Harmonix e Bandcamp, mentre Tencent acquisì una grande partecipazione minoritaria nel 2012.</CustomColDescription>
+
+<CustomColDescription lang="pt">A Epic Games foi fundada em 1991 como Epic MegaGames por Tim Sweeney, primeiro conhecida por títulos shareware de PC como ZZT (1991, DOS), Jill of the Jungle (1992, DOS), Jazz Jackrabbit (1994, DOS) e Epic Pinball (1993, DOS).
+
+A empresa tornou-se um grande estúdio de tecnologia e jogos com Unreal (1998, Windows), Unreal Tournament (1999, Windows), Gears of War (2006, Xbox 360) e o Unreal Engine, que se tornou uma das ferramentas de desenvolvimento mais influentes da indústria.
+
+A Epic expandiu-se depois com Fortnite (2017, Windows, PS4, Xbox One), a Epic Games Store e aquisições como Psyonix, Mediatonic, Harmonix e Bandcamp, enquanto a Tencent adquiriu uma grande participação minoritária em 2012.</CustomColDescription>
+
+<CustomColDescription lang="de">Epic Games wurde 1991 als Epic MegaGames von Tim Sweeney gegründet und war zuerst für PC-Shareware-Titel wie ZZT (1991, DOS), Jill of the Jungle (1992, DOS), Jazz Jackrabbit (1994, DOS) und Epic Pinball (1993, DOS) bekannt.
+
+Das Unternehmen wurde mit Unreal (1998, Windows), Unreal Tournament (1999, Windows), Gears of War (2006, Xbox 360) und der Unreal Engine zu einem wichtigen Technologie- und Spielestudio, wobei die Engine zu einem der einflussreichsten Entwicklungswerkzeuge der Branche wurde.
+
+Epic expandierte später mit Fortnite (2017, Windows, PS4, Xbox One), dem Epic Games Store und Übernahmen wie Psyonix, Mediatonic, Harmonix und Bandcamp, während Tencent 2012 eine große Minderheitsbeteiligung erwarb.</CustomColDescription>
+
+<CustomColDescription lang="ru">Epic Games была основана в 1991 году Тимом Суини под названием Epic MegaGames и сначала была известна PC-shareware играми, такими как ZZT (1991, DOS), Jill of the Jungle (1992, DOS), Jazz Jackrabbit (1994, DOS) и Epic Pinball (1993, DOS).
+
+Компания стала крупной технологической и игровой студией благодаря Unreal (1998, Windows), Unreal Tournament (1999, Windows), Gears of War (2006, Xbox 360) и Unreal Engine, который стал одним из самых влиятельных инструментов разработки в индустрии.
+
+Позже Epic расширилась с Fortnite (2017, Windows, PS4, Xbox One), Epic Games Store и приобретениями Psyonix, Mediatonic, Harmonix и Bandcamp, а Tencent получила крупную миноритарную долю в 2012 году.</CustomColDescription>
+
+<CustomColDescription lang="pl">Epic Games zostało założone w 1991 roku jako Epic MegaGames przez Tima Sweeneya i początkowo było znane z tytułów shareware na PC, takich jak ZZT (1991, DOS), Jill of the Jungle (1992, DOS), Jazz Jackrabbit (1994, DOS) i Epic Pinball (1993, DOS).
+
+Firma stała się dużym studiem technologicznym i growym dzięki Unreal (1998, Windows), Unreal Tournament (1999, Windows), Gears of War (2006, Xbox 360) oraz Unreal Engine, który stał się jednym z najbardziej wpływowych narzędzi deweloperskich w branży.
+
+Epic później rozwinęło się dzięki Fortnite (2017, Windows, PS4, Xbox One), Epic Games Store i przejęciom takim jak Psyonix, Mediatonic, Harmonix i Bandcamp, a Tencent objął dużą mniejszościową część udziałów w 2012 roku.</CustomColDescription>
+
+<CustomColDescription lang="ja">Epic Gamesは1991年にTim SweeneyによってEpic MegaGamesとして設立され、当初は ZZT (1991, DOS)、Jill of the Jungle (1992, DOS)、Jazz Jackrabbit (1994, DOS)、Epic Pinball (1993, DOS) などのPCシェアウェア作品で知られた。
+
+同社は Unreal (1998, Windows)、Unreal Tournament (1999, Windows)、Gears of War (2006, Xbox 360)、そしてUnreal Engineによって、主要な技術およびゲームスタジオとなった。Unreal Engineは業界で最も影響力のある開発ツールの一つになった。
+
+Epicはその後、Fortnite (2017, Windows, PS4, Xbox One)、Epic Games Store、Psyonix、Mediatonic、Harmonix、Bandcampなどの買収で拡大し、Tencentは2012年に大きな少数株を取得した。</CustomColDescription>
+
+</variables>
+</theme>

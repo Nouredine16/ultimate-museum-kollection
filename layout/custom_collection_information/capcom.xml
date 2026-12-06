@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Capcom</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Capcom is a Japanese game company founded in 1983, built around arcade action, console publishing and strong character-driven franchises. Its early identity came from arcade titles such as Vulgus (1984, arcade), 1942 (1984, arcade), Ghosts 'n Goblins (1985, arcade), Commando (1985, arcade), Section Z (1985, arcade), Trojan (1986, arcade) and Bionic Commando (1987, arcade).
+
+The company became one of the defining arcade developers of the late 1980s and 1990s through CPS-1 and CPS-2 hardware. Major releases include Final Fight (1989, CPS-1), Street Fighter II: The World Warrior (1991, CPS-1), Captain Commando (1991, CPS-1), The Punisher (1993, CPS-1), Darkstalkers: The Night Warriors (1994, CPS-2), Alien vs. Predator (1994, CPS-2), Dungeons &amp; Dragons: Tower of Doom (1994, CPS-2), Street Fighter Alpha (1995, CPS-2) and Marvel vs. Capcom (1998, CPS-2).
+
+Capcom's console catalog expanded with Mega Man (1987, NES), Breath of Fire (1993, SNES), Resident Evil (1996, PS1), Dino Crisis (1999, PS1), Onimusha: Warlords (2001, PS2), Devil May Cry (2001, PS2), Viewtiful Joe (2003, GameCube) and Monster Hunter (2004, PS2). These series shaped the company's identity across action, horror, RPG, fighting games, beat 'em ups and hunting-based multiplayer.
+
+Later major releases include Resident Evil 4 (2005, GameCube, PS2), Dead Rising (2006, Xbox 360), Lost Planet (2006, Xbox 360), Dragon's Dogma (2012, PS3, Xbox 360), Monster Hunter: World (2018, PS4, Xbox One, PC), Devil May Cry 5 (2019, PS4, Xbox One, PC), Resident Evil Village (2021, PS4, PS5, Xbox One, Xbox Series, PC), Street Fighter 6 (2023, PS4, PS5, Xbox Series, PC) and Dragon's Dogma 2 (2024, PS5, Xbox Series, PC).
+
+Capcom is also defined by licensing and crossover work, from Disney games such as DuckTales (1989, NES) and Chip 'n Dale: Rescue Rangers (1990, NES) to Marvel fighting games and Tatsunoko vs. Capcom (2008, arcade, Wii). Its identity mixes precise arcade design, high-impact combat, survival horror, strong franchises and long-running reinventions of its major brands.</CustomColDescription>
+
+<CustomColDescription lang="fr">Capcom est une entreprise japonaise de jeux vidéo fondée en 1983, construite autour de l'action arcade, de l'édition console et de fortes franchises portées par leurs personnages. Son identité initiale vient de titres arcade comme Vulgus (1984, arcade), 1942 (1984, arcade), Ghosts 'n Goblins (1985, arcade), Commando (1985, arcade), Section Z (1985, arcade), Trojan (1986, arcade) et Bionic Commando (1987, arcade).
+
+L'entreprise devient l'un des développeurs arcade majeurs de la fin des années 1980 et des années 1990 grâce aux hardwares CPS-1 et CPS-2. Les sorties majeures incluent Final Fight (1989, CPS-1), Street Fighter II: The World Warrior (1991, CPS-1), Captain Commando (1991, CPS-1), The Punisher (1993, CPS-1), Darkstalkers: The Night Warriors (1994, CPS-2), Alien vs. Predator (1994, CPS-2), Dungeons &amp; Dragons: Tower of Doom (1994, CPS-2), Street Fighter Alpha (1995, CPS-2) et Marvel vs. Capcom (1998, CPS-2).
+
+Le catalogue console de Capcom s'étend avec Mega Man (1987, NES), Breath of Fire (1993, SNES), Resident Evil (1996, PS1), Dino Crisis (1999, PS1), Onimusha: Warlords (2001, PS2), Devil May Cry (2001, PS2), Viewtiful Joe (2003, GameCube) et Monster Hunter (2004, PS2). Ces séries façonnent l'identité de l'entreprise entre action, horreur, RPG, jeux de combat, beat 'em ups et multijoueur basé sur la chasse.
+
+Les sorties majeures suivantes incluent Resident Evil 4 (2005, GameCube, PS2), Dead Rising (2006, Xbox 360), Lost Planet (2006, Xbox 360), Dragon's Dogma (2012, PS3, Xbox 360), Monster Hunter: World (2018, PS4, Xbox One, PC), Devil May Cry 5 (2019, PS4, Xbox One, PC), Resident Evil Village (2021, PS4, PS5, Xbox One, Xbox Series, PC), Street Fighter 6 (2023, PS4, PS5, Xbox Series, PC) et Dragon's Dogma 2 (2024, PS5, Xbox Series, PC).
+
+Capcom se définit aussi par ses licences et crossovers, des jeux Disney comme DuckTales (1989, NES) et Chip 'n Dale: Rescue Rangers (1990, NES) aux jeux de combat Marvel et Tatsunoko vs. Capcom (2008, arcade, Wii). Son identité mélange design arcade précis, combats à fort impact, survival horror, grandes franchises et réinventions durables de ses marques majeures.</CustomColDescription>
+
+<CustomColDescription lang="es">Capcom es una empresa japonesa de videojuegos fundada en 1983, construida alrededor de acción arcade, publicación en consolas y fuertes franquicias centradas en personajes. Su identidad temprana llegó de títulos arcade como Vulgus (1984, arcade), 1942 (1984, arcade), Ghosts 'n Goblins (1985, arcade), Commando (1985, arcade), Section Z (1985, arcade), Trojan (1986, arcade) y Bionic Commando (1987, arcade).
+
+La compañía se convirtió en uno de los desarrolladores arcade definitorios de finales de los años 1980 y los años 1990 mediante el hardware CPS-1 y CPS-2. Los lanzamientos importantes incluyen Final Fight (1989, CPS-1), Street Fighter II: The World Warrior (1991, CPS-1), Captain Commando (1991, CPS-1), The Punisher (1993, CPS-1), Darkstalkers: The Night Warriors (1994, CPS-2), Alien vs. Predator (1994, CPS-2), Dungeons &amp; Dragons: Tower of Doom (1994, CPS-2), Street Fighter Alpha (1995, CPS-2) y Marvel vs. Capcom (1998, CPS-2).
+
+El catálogo de consola de Capcom se expandió con Mega Man (1987, NES), Breath of Fire (1993, SNES), Resident Evil (1996, PS1), Dino Crisis (1999, PS1), Onimusha: Warlords (2001, PS2), Devil May Cry (2001, PS2), Viewtiful Joe (2003, GameCube) y Monster Hunter (2004, PS2). Estas series dieron forma a la identidad de la compañía entre acción, terror, RPG, juegos de lucha, beat 'em ups y multijugador basado en la caza.
+
+Los lanzamientos importantes posteriores incluyen Resident Evil 4 (2005, GameCube, PS2), Dead Rising (2006, Xbox 360), Lost Planet (2006, Xbox 360), Dragon's Dogma (2012, PS3, Xbox 360), Monster Hunter: World (2018, PS4, Xbox One, PC), Devil May Cry 5 (2019, PS4, Xbox One, PC), Resident Evil Village (2021, PS4, PS5, Xbox One, Xbox Series, PC), Street Fighter 6 (2023, PS4, PS5, Xbox Series, PC) y Dragon's Dogma 2 (2024, PS5, Xbox Series, PC).
+
+Capcom también se define por su trabajo con licencias y crossovers, desde juegos Disney como DuckTales (1989, NES) y Chip 'n Dale: Rescue Rangers (1990, NES) hasta juegos de lucha Marvel y Tatsunoko vs. Capcom (2008, arcade, Wii). Su identidad mezcla diseño arcade preciso, combate de alto impacto, survival horror, grandes franquicias y reinvenciones duraderas de sus marcas principales.</CustomColDescription>
+
+<CustomColDescription lang="it">Capcom è un'azienda giapponese di videogiochi fondata nel 1983, costruita attorno ad azione arcade, pubblicazione console e forti franchise guidati dai personaggi. La sua identità iniziale nasce da titoli arcade come Vulgus (1984, arcade), 1942 (1984, arcade), Ghosts 'n Goblins (1985, arcade), Commando (1985, arcade), Section Z (1985, arcade), Trojan (1986, arcade) e Bionic Commando (1987, arcade).
+
+L'azienda diventa uno degli sviluppatori arcade più importanti della fine degli anni 1980 e degli anni 1990 attraverso hardware CPS-1 e CPS-2. Le uscite principali includono Final Fight (1989, CPS-1), Street Fighter II: The World Warrior (1991, CPS-1), Captain Commando (1991, CPS-1), The Punisher (1993, CPS-1), Darkstalkers: The Night Warriors (1994, CPS-2), Alien vs. Predator (1994, CPS-2), Dungeons &amp; Dragons: Tower of Doom (1994, CPS-2), Street Fighter Alpha (1995, CPS-2) e Marvel vs. Capcom (1998, CPS-2).
+
+Il catalogo console di Capcom si espande con Mega Man (1987, NES), Breath of Fire (1993, SNES), Resident Evil (1996, PS1), Dino Crisis (1999, PS1), Onimusha: Warlords (2001, PS2), Devil May Cry (2001, PS2), Viewtiful Joe (2003, GameCube) e Monster Hunter (2004, PS2). Queste serie plasmano l'identità dell'azienda tra azione, horror, RPG, giochi di combattimento, beat 'em ups e multigiocatore basato sulla caccia.
+
+Le uscite maggiori successive includono Resident Evil 4 (2005, GameCube, PS2), Dead Rising (2006, Xbox 360), Lost Planet (2006, Xbox 360), Dragon's Dogma (2012, PS3, Xbox 360), Monster Hunter: World (2018, PS4, Xbox One, PC), Devil May Cry 5 (2019, PS4, Xbox One, PC), Resident Evil Village (2021, PS4, PS5, Xbox One, Xbox Series, PC), Street Fighter 6 (2023, PS4, PS5, Xbox Series, PC) e Dragon's Dogma 2 (2024, PS5, Xbox Series, PC).
+
+Capcom è definita anche dal lavoro su licenze e crossover, dai giochi Disney come DuckTales (1989, NES) e Chip 'n Dale: Rescue Rangers (1990, NES) ai picchiaduro Marvel e Tatsunoko vs. Capcom (2008, arcade, Wii). La sua identità mescola design arcade preciso, combattimenti ad alto impatto, survival horror, grandi franchise e reinvenzioni durature dei suoi marchi principali.</CustomColDescription>
+
+<CustomColDescription lang="pt">Capcom é uma empresa japonesa de videojogos fundada em 1983, construída em torno de ação arcade, publicação em consolas e fortes franchises centradas em personagens. A sua identidade inicial veio de títulos arcade como Vulgus (1984, arcade), 1942 (1984, arcade), Ghosts 'n Goblins (1985, arcade), Commando (1985, arcade), Section Z (1985, arcade), Trojan (1986, arcade) e Bionic Commando (1987, arcade).
+
+A empresa tornou-se um dos developers arcade definidores do fim dos anos 1980 e dos anos 1990 através do hardware CPS-1 e CPS-2. Os principais lançamentos incluem Final Fight (1989, CPS-1), Street Fighter II: The World Warrior (1991, CPS-1), Captain Commando (1991, CPS-1), The Punisher (1993, CPS-1), Darkstalkers: The Night Warriors (1994, CPS-2), Alien vs. Predator (1994, CPS-2), Dungeons &amp; Dragons: Tower of Doom (1994, CPS-2), Street Fighter Alpha (1995, CPS-2) e Marvel vs. Capcom (1998, CPS-2).
+
+O catálogo de consola da Capcom expandiu-se com Mega Man (1987, NES), Breath of Fire (1993, SNES), Resident Evil (1996, PS1), Dino Crisis (1999, PS1), Onimusha: Warlords (2001, PS2), Devil May Cry (2001, PS2), Viewtiful Joe (2003, GameCube) e Monster Hunter (2004, PS2). Estas séries moldaram a identidade da empresa entre ação, horror, RPG, jogos de luta, beat 'em ups e multijogador baseado em caça.
+
+Os lançamentos maiores posteriores incluem Resident Evil 4 (2005, GameCube, PS2), Dead Rising (2006, Xbox 360), Lost Planet (2006, Xbox 360), Dragon's Dogma (2012, PS3, Xbox 360), Monster Hunter: World (2018, PS4, Xbox One, PC), Devil May Cry 5 (2019, PS4, Xbox One, PC), Resident Evil Village (2021, PS4, PS5, Xbox One, Xbox Series, PC), Street Fighter 6 (2023, PS4, PS5, Xbox Series, PC) e Dragon's Dogma 2 (2024, PS5, Xbox Series, PC).
+
+A Capcom também é definida pelo trabalho com licenças e crossovers, desde jogos Disney como DuckTales (1989, NES) e Chip 'n Dale: Rescue Rangers (1990, NES) até jogos de luta Marvel e Tatsunoko vs. Capcom (2008, arcade, Wii). A sua identidade mistura design arcade preciso, combate de alto impacto, survival horror, grandes franchises e reinvenções duradouras das suas marcas principais.</CustomColDescription>
+
+<CustomColDescription lang="de">Capcom ist ein japanisches Spieleunternehmen, gegründet 1983, aufgebaut auf Arcade-Action, Konsolenpublishing und starken charaktergetriebenen Franchises. Die frühe Identität entstand durch Arcade-Titel wie Vulgus (1984, Arcade), 1942 (1984, Arcade), Ghosts 'n Goblins (1985, Arcade), Commando (1985, Arcade), Section Z (1985, Arcade), Trojan (1986, Arcade) und Bionic Commando (1987, Arcade).
+
+Das Unternehmen wurde durch CPS-1- und CPS-2-Hardware zu einem der prägenden Arcade-Entwickler der späten 1980er und 1990er Jahre. Wichtige Veröffentlichungen umfassen Final Fight (1989, CPS-1), Street Fighter II: The World Warrior (1991, CPS-1), Captain Commando (1991, CPS-1), The Punisher (1993, CPS-1), Darkstalkers: The Night Warriors (1994, CPS-2), Alien vs. Predator (1994, CPS-2), Dungeons &amp; Dragons: Tower of Doom (1994, CPS-2), Street Fighter Alpha (1995, CPS-2) und Marvel vs. Capcom (1998, CPS-2).
+
+Capcoms Konsolenkatalog erweiterte sich mit Mega Man (1987, NES), Breath of Fire (1993, SNES), Resident Evil (1996, PS1), Dino Crisis (1999, PS1), Onimusha: Warlords (2001, PS2), Devil May Cry (2001, PS2), Viewtiful Joe (2003, GameCube) und Monster Hunter (2004, PS2). Diese Serien prägten die Unternehmensidentität über Action, Horror, RPG, Kampfspiele, Beat 'em ups und jagdbasierten Mehrspieler hinweg.
+
+Spätere große Veröffentlichungen umfassen Resident Evil 4 (2005, GameCube, PS2), Dead Rising (2006, Xbox 360), Lost Planet (2006, Xbox 360), Dragon's Dogma (2012, PS3, Xbox 360), Monster Hunter: World (2018, PS4, Xbox One, PC), Devil May Cry 5 (2019, PS4, Xbox One, PC), Resident Evil Village (2021, PS4, PS5, Xbox One, Xbox Series, PC), Street Fighter 6 (2023, PS4, PS5, Xbox Series, PC) und Dragon's Dogma 2 (2024, PS5, Xbox Series, PC).
+
+Capcom wird außerdem durch Lizenz- und Crossover-Arbeit geprägt, von Disney-Spielen wie DuckTales (1989, NES) und Chip 'n Dale: Rescue Rangers (1990, NES) bis zu Marvel-Kampfspielen und Tatsunoko vs. Capcom (2008, Arcade, Wii). Seine Identität verbindet präzises Arcade-Design, wirkungsstarke Kämpfe, Survival Horror, starke Franchises und langfristige Neuerfindungen seiner wichtigsten Marken.</CustomColDescription>
+
+<CustomColDescription lang="ru">Capcom - это японская игровая компания, основанная в 1983 году и построенная вокруг arcade action, console publishing и сильных character-driven franchises. Ее ранняя идентичность пришла из arcade titles вроде Vulgus (1984, arcade), 1942 (1984, arcade), Ghosts 'n Goblins (1985, arcade), Commando (1985, arcade), Section Z (1985, arcade), Trojan (1986, arcade) и Bionic Commando (1987, arcade).
+
+Компания стала одним из определяющих arcade developers конца 1980-х и 1990-х через CPS-1 и CPS-2 hardware. Крупные релизы включают Final Fight (1989, CPS-1), Street Fighter II: The World Warrior (1991, CPS-1), Captain Commando (1991, CPS-1), The Punisher (1993, CPS-1), Darkstalkers: The Night Warriors (1994, CPS-2), Alien vs. Predator (1994, CPS-2), Dungeons &amp; Dragons: Tower of Doom (1994, CPS-2), Street Fighter Alpha (1995, CPS-2) и Marvel vs. Capcom (1998, CPS-2).
+
+Консольный каталог Capcom расширился Mega Man (1987, NES), Breath of Fire (1993, SNES), Resident Evil (1996, PS1), Dino Crisis (1999, PS1), Onimusha: Warlords (2001, PS2), Devil May Cry (2001, PS2), Viewtiful Joe (2003, GameCube) и Monster Hunter (2004, PS2). Эти серии сформировали идентичность компании в action, horror, RPG, fighting games, beat 'em ups и hunting-based multiplayer.
+
+Поздние крупные релизы включают Resident Evil 4 (2005, GameCube, PS2), Dead Rising (2006, Xbox 360), Lost Planet (2006, Xbox 360), Dragon's Dogma (2012, PS3, Xbox 360), Monster Hunter: World (2018, PS4, Xbox One, PC), Devil May Cry 5 (2019, PS4, Xbox One, PC), Resident Evil Village (2021, PS4, PS5, Xbox One, Xbox Series, PC), Street Fighter 6 (2023, PS4, PS5, Xbox Series, PC) и Dragon's Dogma 2 (2024, PS5, Xbox Series, PC).
+
+Capcom также определяется licensing и crossover work, от Disney games вроде DuckTales (1989, NES) и Chip 'n Dale: Rescue Rangers (1990, NES) до Marvel fighting games и Tatsunoko vs. Capcom (2008, arcade, Wii). Ее идентичность смешивает precise arcade design, high-impact combat, survival horror, сильные franchises и долгие reinventions основных брендов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Capcom to japońska firma gier założona w 1983 roku, zbudowana wokół arcade action, console publishing i silnych character-driven franchises. Jej wczesna tożsamość pochodziła z arcade titles takich jak Vulgus (1984, arcade), 1942 (1984, arcade), Ghosts 'n Goblins (1985, arcade), Commando (1985, arcade), Section Z (1985, arcade), Trojan (1986, arcade) i Bionic Commando (1987, arcade).
+
+Firma stała się jednym z definiujących arcade developers końca lat 1980. i lat 1990. dzięki CPS-1 i CPS-2 hardware. Ważne wydania obejmują Final Fight (1989, CPS-1), Street Fighter II: The World Warrior (1991, CPS-1), Captain Commando (1991, CPS-1), The Punisher (1993, CPS-1), Darkstalkers: The Night Warriors (1994, CPS-2), Alien vs. Predator (1994, CPS-2), Dungeons &amp; Dragons: Tower of Doom (1994, CPS-2), Street Fighter Alpha (1995, CPS-2) i Marvel vs. Capcom (1998, CPS-2).
+
+Katalog konsolowy Capcom rozwinął się przez Mega Man (1987, NES), Breath of Fire (1993, SNES), Resident Evil (1996, PS1), Dino Crisis (1999, PS1), Onimusha: Warlords (2001, PS2), Devil May Cry (2001, PS2), Viewtiful Joe (2003, GameCube) i Monster Hunter (2004, PS2). Te serie ukształtowały tożsamość firmy przez action, horror, RPG, fighting games, beat 'em ups i hunting-based multiplayer.
+
+Późniejsze ważne wydania obejmują Resident Evil 4 (2005, GameCube, PS2), Dead Rising (2006, Xbox 360), Lost Planet (2006, Xbox 360), Dragon's Dogma (2012, PS3, Xbox 360), Monster Hunter: World (2018, PS4, Xbox One, PC), Devil May Cry 5 (2019, PS4, Xbox One, PC), Resident Evil Village (2021, PS4, PS5, Xbox One, Xbox Series, PC), Street Fighter 6 (2023, PS4, PS5, Xbox Series, PC) i Dragon's Dogma 2 (2024, PS5, Xbox Series, PC).
+
+Capcom definiują także licensing i crossover work, od Disney games takich jak DuckTales (1989, NES) i Chip 'n Dale: Rescue Rangers (1990, NES) po Marvel fighting games i Tatsunoko vs. Capcom (2008, arcade, Wii). Jej tożsamość łączy precise arcade design, high-impact combat, survival horror, silne franchises i długotrwałe reinventions głównych marek.</CustomColDescription>
+
+<CustomColDescription lang="ja">Capcomは、1983年に設立された日本のゲーム会社で、arcade action、console publishing、強いcharacter-driven franchisesを中心にしている。初期の個性はVulgus (1984, arcade)、1942 (1984, arcade)、Ghosts 'n Goblins (1985, arcade)、Commando (1985, arcade)、Section Z (1985, arcade)、Trojan (1986, arcade)、Bionic Commando (1987, arcade)などのarcade titlesから生まれた。
+
+同社はCPS-1とCPS-2 hardwareを通じて、1980年代後半から1990年代を代表するarcade developersの一つとなった。主要作にはFinal Fight (1989, CPS-1)、Street Fighter II: The World Warrior (1991, CPS-1)、Captain Commando (1991, CPS-1)、The Punisher (1993, CPS-1)、Darkstalkers: The Night Warriors (1994, CPS-2)、Alien vs. Predator (1994, CPS-2)、Dungeons &amp; Dragons: Tower of Doom (1994, CPS-2)、Street Fighter Alpha (1995, CPS-2)、Marvel vs. Capcom (1998, CPS-2)が含まれる。
+
+CapcomのコンソールカタログはMega Man (1987, NES)、Breath of Fire (1993, SNES)、Resident Evil (1996, PS1)、Dino Crisis (1999, PS1)、Onimusha: Warlords (2001, PS2)、Devil May Cry (2001, PS2)、Viewtiful Joe (2003, GameCube)、Monster Hunter (2004, PS2)で広がった。これらのシリーズはaction、horror、RPG、fighting games、beat 'em ups、hunting-based multiplayerにわたって同社の個性を形作った。
+
+後の主要作にはResident Evil 4 (2005, GameCube, PS2)、Dead Rising (2006, Xbox 360)、Lost Planet (2006, Xbox 360)、Dragon's Dogma (2012, PS3, Xbox 360)、Monster Hunter: World (2018, PS4, Xbox One, PC)、Devil May Cry 5 (2019, PS4, Xbox One, PC)、Resident Evil Village (2021, PS4, PS5, Xbox One, Xbox Series, PC)、Street Fighter 6 (2023, PS4, PS5, Xbox Series, PC)、Dragon's Dogma 2 (2024, PS5, Xbox Series, PC)が含まれる。
+
+CapcomはDuckTales (1989, NES)やChip 'n Dale: Rescue Rangers (1990, NES)などのDisney gamesから、Marvel fighting games、Tatsunoko vs. Capcom (2008, arcade, Wii)まで、licensingとcrossover workでも定義される。その個性は、precise arcade design、high-impact combat、survival horror、強いfranchises、主要ブランドの長期的なreinventionsを組み合わせている。</CustomColDescription>
+
+</variables>
+</theme>

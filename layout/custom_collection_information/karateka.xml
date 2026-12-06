@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Karateka</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Brøderbund</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Karateka began on Apple II with Karateka (1984), then spread to home systems such as Commodore 64, Atari 8-bit, NES and DOS, before a remake in 2012 on PS3, Xbox 360, Windows and iOS. It is best known for its cinematic presentation, rotoscoped animation and one-on-one martial-arts encounters as the hero fights through Akuma’s fortress to rescue Princess Mariko.</CustomColDescription>
+
+<CustomColDescription lang="fr">Karateka débute sur Apple II avec Karateka (1984), puis arrive sur des systèmes domestiques comme Commodore 64, Atari 8-bit, NES et DOS, avant un remake en 2012 sur PS3, Xbox 360, Windows et iOS. Il est surtout connu pour sa présentation cinématographique, son animation en rotoscopie et ses affrontements d'arts martiaux en un contre un, alors que le héros traverse la forteresse d'Akuma pour sauver la princesse Mariko.</CustomColDescription>
+
+<CustomColDescription lang="es">Karateka comenzó en Apple II con Karateka (1984), y luego llegó a sistemas domésticos como Commodore 64, Atari 8-bit, NES y DOS, antes de un remake en 2012 en PS3, Xbox 360, Windows e iOS. Es conocido sobre todo por su presentación cinematográfica, su animación rotoscópica y sus combates de artes marciales uno contra uno, mientras el héroe avanza por la fortaleza de Akuma para rescatar a la princesa Mariko.</CustomColDescription>
+
+<CustomColDescription lang="it">Karateka iniziò su Apple II con Karateka (1984), poi arrivò su sistemi domestici come Commodore 64, Atari 8-bit, NES e DOS, prima di un remake nel 2012 su PS3, Xbox 360, Windows e iOS. È noto soprattutto per la sua presentazione cinematografica, l'animazione in rotoscopio e gli scontri di arti marziali uno contro uno, mentre l'eroe attraversa la fortezza di Akuma per salvare la principessa Mariko.</CustomColDescription>
+
+<CustomColDescription lang="pt">Karateka começou no Apple II com Karateka (1984), depois chegou a sistemas domésticos como Commodore 64, Atari 8-bit, NES e DOS, antes de um remake em 2012 no PS3, Xbox 360, Windows e iOS. É mais conhecido por sua apresentação cinematográfica, animação em rotoscopia e confrontos de artes marciais um contra um, enquanto o herói atravessa a fortaleza de Akuma para resgatar a princesa Mariko.</CustomColDescription>
+
+<CustomColDescription lang="de">Karateka begann auf dem Apple II mit Karateka (1984) und wurde danach auf Heimsysteme wie Commodore 64, Atari 8-bit, NES und DOS portiert, bevor 2012 ein Remake für PS3, Xbox 360, Windows und iOS erschien. Es ist vor allem für seine filmische Präsentation, rotoskopierte Animation und Eins-gegen-eins-Kämpfe im Martial-Arts-Stil bekannt, während der Held Akumas Festung durchquert, um Prinzessin Mariko zu retten.</CustomColDescription>
+
+<CustomColDescription lang="ru">Karateka началась на Apple II с Karateka (1984), затем вышла на домашних системах, таких как Commodore 64, Atari 8-bit, NES и DOS, а позже получила ремейк в 2012 году на PS3, Xbox 360, Windows и iOS. Игра больше всего известна своей кинематографичной подачей, ротоскопической анимацией и поединками один на один, в которых герой проходит через крепость Акумы, чтобы спасти принцессу Марико.</CustomColDescription>
+
+<CustomColDescription lang="pl">Karateka rozpoczęła się na Apple II wraz z Karateka (1984), a następnie trafiła na domowe systemy takie jak Commodore 64, Atari 8-bit, NES i DOS, zanim w 2012 roku otrzymała remake na PS3, Xbox 360, Windows i iOS. Najbardziej znana jest z filmowej prezentacji, animacji rotoskopowej i pojedynków sztuk walki jeden na jednego, gdy bohater przedziera się przez fortecę Akumy, aby uratować księżniczkę Mariko.</CustomColDescription>
+
+<CustomColDescription lang="ja">Karateka は Apple II の Karateka (1984) から始まり、その後 Commodore 64、Atari 8-bit、NES、DOS などの家庭用システムへ展開され、さらに 2012 年には PS3、Xbox 360、Windows、iOS でリメイク版も登場しました。映画的な演出、ロトスコープによるアニメーション、そして主人公が Akuma の要塞を進み Princess Mariko を救い出す一対一の格闘アクションで特に知られています。</CustomColDescription>
+
+</variables>
+</theme>

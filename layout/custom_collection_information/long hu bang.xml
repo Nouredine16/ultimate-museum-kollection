@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Long Hu Bang</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>IGS</CustomColManufacturer>
+
+<CustomColRegion>tw</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Long Hu Bang is an arcade mahjong series published by IGS, beginning with Long Hu Bang (1995, Arcade). Released in China, the game also appeared in regional versions as Daai Baan Sing in Hong Kong and Mahjong Ryukobou in Japan, combining traditional mahjong with gambling-oriented mechanics.
+
+Long Hu Bang II (1996, Arcade) continued the formula, with Lung Fu Bong II serving as its Hong Kong version. Long Hu Bang III: Cuo Pai Gaoshou (1996, Arcade) followed as another variation of the series, retaining the same single-player mahjong foundation.
+
+The related Long Hu Zhengba games extended the series with Long Hu Zhengba 2 (1998, Arcade), Long Hu Zhengba III (1999, Arcade) and Long Hu Zhengba 4 (2004, Arcade), all published by IGS and maintaining its Chinese arcade mahjong style.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Long Hu Bang est une série de jeux de mahjong d'arcade éditée par IGS, débutant avec Long Hu Bang (1995, Arcade). Sorti en Chine, le jeu est également apparu dans des versions régionales sous les titres Daai Baan Sing à Hong Kong et Mahjong Ryukobou au Japon, combinant le mahjong traditionnel avec des mécaniques orientées vers les jeux d'argent.
+
+Long Hu Bang II (1996, Arcade) a poursuivi la formule, Lung Fu Bong II constituant sa version hongkongaise. Long Hu Bang III: Cuo Pai Gaoshou (1996, Arcade) a suivi comme une autre variation de la série, conservant la même base de mahjong en solo.
+
+Les jeux apparentés Long Hu Zhengba ont prolongé la série avec Long Hu Zhengba 2 (1998, Arcade), Long Hu Zhengba III (1999, Arcade) et Long Hu Zhengba 4 (2004, Arcade), tous édités par IGS et conservant son style de mahjong d'arcade chinois.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Long Hu Bang es una serie de juegos de mahjong para arcade publicada por IGS, que comenzó con Long Hu Bang (1995, Arcade). Lanzado en China, el juego también apareció en versiones regionales como Daai Baan Sing en Hong Kong y Mahjong Ryukobou en Japón, combinando el mahjong tradicional con mecánicas orientadas a las apuestas.
+
+Long Hu Bang II (1996, Arcade) continuó la fórmula, con Lung Fu Bong II como su versión de Hong Kong. Long Hu Bang III: Cuo Pai Gaoshou (1996, Arcade) le siguió como otra variación de la serie, manteniendo la misma base de mahjong para un jugador.
+
+Los juegos relacionados Long Hu Zhengba ampliaron la serie con Long Hu Zhengba 2 (1998, Arcade), Long Hu Zhengba III (1999, Arcade) y Long Hu Zhengba 4 (2004, Arcade), todos publicados por IGS y manteniendo su estilo de mahjong arcade chino.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Long Hu Bang è una serie di giochi di mahjong arcade pubblicata da IGS, iniziata con Long Hu Bang (1995, Arcade). Pubblicato in Cina, il gioco apparve anche in versioni regionali come Daai Baan Sing a Hong Kong e Mahjong Ryukobou in Giappone, combinando il mahjong tradizionale con meccaniche orientate al gioco d'azzardo.
+
+Long Hu Bang II (1996, Arcade) continuò la formula, con Lung Fu Bong II come versione di Hong Kong. Long Hu Bang III: Cuo Pai Gaoshou (1996, Arcade) seguì come un'altra variazione della serie, mantenendo la stessa base di mahjong per giocatore singolo.
+
+I giochi correlati Long Hu Zhengba ampliarono la serie con Long Hu Zhengba 2 (1998, Arcade), Long Hu Zhengba III (1999, Arcade) e Long Hu Zhengba 4 (2004, Arcade), tutti pubblicati da IGS e mantenendo il suo stile di mahjong arcade cinese.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Long Hu Bang é uma série de jogos de mahjong para arcade publicada pela IGS, iniciada com Long Hu Bang (1995, Arcade). Lançado na China, o jogo também apareceu em versões regionais como Daai Baan Sing em Hong Kong e Mahjong Ryukobou no Japão, combinando o mahjong tradicional com mecânicas orientadas para jogos de apostas.
+
+Long Hu Bang II (1996, Arcade) continuou a fórmula, com Lung Fu Bong II como a sua versão de Hong Kong. Long Hu Bang III: Cuo Pai Gaoshou (1996, Arcade) surgiu como outra variação da série, mantendo a mesma base de mahjong para um jogador.
+
+Os jogos relacionados Long Hu Zhengba ampliaram a série com Long Hu Zhengba 2 (1998, Arcade), Long Hu Zhengba III (1999, Arcade) e Long Hu Zhengba 4 (2004, Arcade), todos publicados pela IGS e mantendo o seu estilo de mahjong arcade chinês.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Long Hu Bang ist eine von IGS veröffentlichte Arcade-Mahjong-Reihe, die mit Long Hu Bang (1995, Arcade) begann. Das in China erschienene Spiel wurde regional auch als Daai Baan Sing in Hongkong und Mahjong Ryukobou in Japan veröffentlicht und verbindet traditionelles Mahjong mit glücksspielorientierten Mechaniken.
+
+Long Hu Bang II (1996, Arcade) führte das Konzept fort, wobei Lung Fu Bong II die Hongkong-Version darstellte. Long Hu Bang III: Cuo Pai Gaoshou (1996, Arcade) folgte als weitere Variante der Reihe und behielt die gleiche Einzelspieler-Mahjong-Grundlage bei.
+
+Die verwandten Long Hu Zhengba-Spiele erweiterten die Reihe mit Long Hu Zhengba 2 (1998, Arcade), Long Hu Zhengba III (1999, Arcade) und Long Hu Zhengba 4 (2004, Arcade), die alle von IGS veröffentlicht wurden und den chinesischen Arcade-Mahjong-Stil beibehielten.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Long Hu Bang — серия аркадных игр в маджонг, издаваемая IGS и начавшаяся с Long Hu Bang (1995, Arcade). Игра вышла в Китае, а также получила региональные версии под названиями Daai Baan Sing в Гонконге и Mahjong Ryukobou в Японии, сочетая традиционный маджонг с механиками, ориентированными на азартную игру.
+
+Long Hu Bang II (1996, Arcade) продолжила эту формулу, а Lung Fu Bong II стала её гонконгской версией. Long Hu Bang III: Cuo Pai Gaoshou (1996, Arcade) последовала как ещё одна вариация серии, сохранив ту же основу одиночного маджонга.
+
+Связанные игры Long Hu Zhengba расширили серию выпусками Long Hu Zhengba 2 (1998, Arcade), Long Hu Zhengba III (1999, Arcade) и Long Hu Zhengba 4 (2004, Arcade), все изданные IGS и сохранившие китайский стиль аркадного маджонга.</CustomColDescription>
+
+
+</variables>
+</theme>

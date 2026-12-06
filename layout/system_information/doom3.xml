@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>Boom3 is an open-source game engine designed to run games from the Doom 3 series on modern platforms. It enhances the original game experience by offering support for higher resolutions, better fluidity and improved control handling, while retaining the original graphics and physics. The engine also makes it possible to add mods, graphical enhancements and customize the gaming experience.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Boom3 est un moteur de jeu open-source conçu pour exécuter les jeux de la série Doom 3 sur des plateformes modernes. Il améliore l’expérience de jeu originale en offrant la prise en charge de résolutions plus élevées, une meilleure fluidité et une gestion des contrôles améliorée, tout en conservant les graphismes et la physique d’origine. Le moteur permet également d’ajouter des mods, des améliorations graphiques et de personnaliser l’expérience de jeu.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Boom3 es un motor de juego de código abierto diseñado para ejecutar juegos de la serie Doom 3 en plataformas modernas. Mejora la experiencia de juego original al ofrecer soporte para resoluciones más altas, mayor fluidez y un control mejorado, manteniendo los gráficos y la física originales. El motor también permite añadir mods, mejoras gráficas y personalizar la experiencia de juego.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Boom3 ist eine Open-Source-Spiel-Engine, die entwickelt wurde, um Spiele der Doom 3-Reihe auf modernen Plattformen auszuführen. Sie verbessert das ursprüngliche Spielerlebnis durch Unterstützung höherer Auflösungen, bessere Flüssigkeit und eine verbesserte Steuerung, während die originalen Grafiken und die Physik beibehalten werden. Die Engine ermöglicht es außerdem, Mods, grafische Verbesserungen hinzuzufügen und das Spielerlebnis anzupassen.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Boom3 è un motore di gioco open-source progettato per eseguire i giochi della serie Doom 3 su piattaforme moderne. Migliora l’esperienza di gioco originale offrendo supporto per risoluzioni più elevate, maggiore fluidità e controlli migliorati, mantenendo al contempo grafica e fisica originali. Il motore consente inoltre di aggiungere mod, miglioramenti grafici e personalizzare l’esperienza di gioco.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Boom3 é um motor de jogo open-source projetado para executar jogos da série Doom 3 em plataformas modernas. Ele melhora a experiência de jogo original ao oferecer suporte a resoluções mais altas, maior fluidez e controles aprimorados, mantendo os gráficos e a física originais. O motor também permite adicionar mods, melhorias gráficas e personalizar a experiência de jogo.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Boom3 — это игровой движок с открытым исходным кодом, предназначенный для запуска игр серии Doom 3 на современных платформах. Он улучшает оригинальный игровой процесс, предлагая поддержку более высоких разрешений, лучшую плавность и улучшенное управление, сохраняя при этом оригинальную графику и физику. Движок также позволяет добавлять моды, графические улучшения и настраивать игровой процесс.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Boom3 to silnik gier open-source zaprojektowany do uruchamiania gier z serii Doom 3 na nowoczesnych platformach. Poprawia oryginalne doświadczenie z gry, oferując obsługę wyższych rozdzielczości, lepszą płynność oraz ulepszone sterowanie, przy zachowaniu oryginalnej grafiki i fizyki. Silnik umożliwia również dodawanie modów, ulepszeń graficznych oraz personalizację rozgrywki.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">Boom3 is een open-source game-engine die is ontworpen om games uit de Doom 3-serie op moderne platforms te draaien. Het verbetert de originele game-ervaring door ondersteuning te bieden voor hogere resoluties, betere vloeiendheid en verbeterde besturing, terwijl de originele graphics en physics behouden blijven. De engine maakt het ook mogelijk om mods, grafische verbeteringen toe te voegen en de game-ervaring aan te passen.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Boom3は、Doom 3シリーズのゲームを現代のプラットフォームで動作させるために設計されたオープンソースのゲームエンジンです。より高解像度への対応、滑らかな動作、改善された操作性を提供することで、オリジナルのグラフィックや物理演算を維持しながらゲーム体験を向上させます。また、このエンジンはMODの追加やグラフィックの強化、ゲーム体験のカスタマイズも可能にします。</SystemDescription>
+
+</variables>
+</theme>

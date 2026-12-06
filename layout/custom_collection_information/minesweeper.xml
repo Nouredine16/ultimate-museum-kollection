@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Minesweeper</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Microsoft</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Minesweeper is a puzzle game line built around grid-based deduction, hidden mines, and fast logic play rather than action or adventure. Its best-known form came through Microsoft Minesweeper, which helped make the concept globally popular on personal computers, especially through its long association with Windows and its simple but highly replayable design.
+
+Key versions include Microsoft Minesweeper (1990, Windows Entertainment Pack / later Windows), the standard Windows release from Windows 3.1 onward, and later Store-based versions for Windows 8 and beyond. The series is especially associated with short sessions, difficulty presets, time-based mastery, and its role as one of the most recognizable PC puzzle games of the 1990s and 2000s.</CustomColDescription>
+
+<CustomColDescription lang="fr">Minesweeper est une lignée de jeux de réflexion fondée sur la déduction sur grille, les mines cachées et une logique rapide, plutôt que sur l'action ou l'aventure. Sa forme la plus connue s'est imposée avec Microsoft Minesweeper, qui a largement popularisé le concept sur ordinateur personnel, notamment grâce à son association durable avec Windows et à son design simple mais très rejouable.
+
+Les versions principales incluent Microsoft Minesweeper (1990, Windows Entertainment Pack / puis Windows), la version standard intégrée à Windows à partir de Windows 3.1, ainsi que les versions plus récentes distribuées via le Store sur Windows 8 et au-delà. La série reste surtout associée aux sessions courtes, aux niveaux de difficulté prédéfinis, à la maîtrise du temps, et à son statut de l'un des jeux de réflexion PC les plus reconnaissables des années 1990 et 2000.</CustomColDescription>
+
+<CustomColDescription lang="es">Minesweeper es una línea de juegos de puzles construida alrededor de la deducción en cuadrícula, las minas ocultas y la lógica rápida, más que de la acción o la aventura. Su forma más conocida llegó con Microsoft Minesweeper, que ayudó a popularizar el concepto a escala mundial en los ordenadores personales, sobre todo por su larga asociación con Windows y por su diseño simple pero muy rejugable.
+
+Entre las versiones clave están Microsoft Minesweeper (1990, Windows Entertainment Pack / más tarde Windows), la versión estándar de Windows desde Windows 3.1 en adelante, y las versiones posteriores distribuidas a través de Store para Windows 8 y posteriores. La serie está especialmente asociada a partidas cortas, niveles de dificultad predefinidos, dominio basado en el tiempo y su papel como uno de los juegos de puzles para PC más reconocibles de los años 1990 y 2000.</CustomColDescription>
+
+<CustomColDescription lang="it">Minesweeper è una linea di giochi rompicapo costruita attorno alla deduzione su griglia, alle mine nascoste e a una logica veloce più che all'azione o all'avventura. La sua forma più nota arrivò con Microsoft Minesweeper, che contribuì a rendere il concetto popolare a livello mondiale sui personal computer, soprattutto grazie alla sua lunga associazione con Windows e al suo design semplice ma molto rigiocabile.
+
+Tra le versioni principali ci sono Microsoft Minesweeper (1990, Windows Entertainment Pack / poi Windows), la versione standard inclusa in Windows da Windows 3.1 in poi, e le versioni successive distribuite tramite Store per Windows 8 e oltre. La serie è particolarmente associata a sessioni brevi, livelli di difficoltà preimpostati, padronanza basata sul tempo e al suo ruolo come uno dei giochi rompicapo per PC più riconoscibili degli anni 1990 e 2000.</CustomColDescription>
+
+<CustomColDescription lang="pt">Minesweeper é uma linha de jogos de puzzle construída em torno de dedução em grelha, minas escondidas e lógica rápida, mais do que ação ou aventura. A sua forma mais conhecida surgiu com Microsoft Minesweeper, que ajudou a tornar o conceito popular em todo o mundo nos computadores pessoais, sobretudo pela sua longa associação ao Windows e pelo seu design simples mas altamente rejogável.
+
+As versões principais incluem Microsoft Minesweeper (1990, Windows Entertainment Pack / mais tarde Windows), a versão padrão do Windows a partir do Windows 3.1, e as versões posteriores distribuídas pela Store no Windows 8 e seguintes. A série está especialmente associada a sessões curtas, níveis de dificuldade predefinidos, domínio baseado no tempo e ao seu papel como um dos jogos de puzzle para PC mais reconhecíveis dos anos 1990 e 2000.</CustomColDescription>
+
+<CustomColDescription lang="de">Minesweeper ist eine Puzzle-Spielreihe, die auf rasterbasierter Deduktion, versteckten Minen und schnellem Logikspiel statt auf Action oder Abenteuer aufbaut. Seine bekannteste Form kam mit Microsoft Minesweeper, das dazu beitrug, das Konzept auf Personal Computern weltweit populär zu machen, besonders durch seine lange Verbindung mit Windows und sein einfaches, aber sehr wiederspielbares Design.
+
+Zu den wichtigsten Versionen zählen Microsoft Minesweeper (1990, Windows Entertainment Pack / später Windows), die Standard-Windows-Version ab Windows 3.1 sowie spätere Store-Versionen für Windows 8 und danach. Die Reihe wird besonders mit kurzen Sitzungen, Schwierigkeitsvorgaben, zeitbasierter Beherrschung und ihrer Rolle als eines der bekanntesten PC-Puzzlespiele der 1990er und 2000er Jahre verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Minesweeper - это линейка puzzle-игр, построенная вокруг логической дедукции на сетке, скрытых мин и быстрого логического геймплея, а не экшена или приключения. Её самая известная форма пришла с Microsoft Minesweeper, которая помогла сделать эту концепцию всемирно популярной на персональных компьютерах, особенно благодаря долгой связи с Windows и простому, но очень переигрываемому дизайну.
+
+К ключевым версиям относятся Microsoft Minesweeper (1990, Windows Entertainment Pack / позже Windows), стандартная версия Windows начиная с Windows 3.1, а также более поздние версии через Store для Windows 8 и последующих систем. Серия особенно ассоциируется с короткими сессиями, предустановленными уровнями сложности, мастерством на время и своей ролью как одной из самых узнаваемых puzzle-игр для PC 1990-х и 2000-х годов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Minesweeper to linia gier logicznych oparta na dedukcji na siatce, ukrytych minach i szybkiej rozgrywce logicznej, a nie na akcji czy przygodzie. Jej najbardziej znana forma pojawiła się wraz z Microsoft Minesweeper, które pomogło spopularyzować ten pomysł na całym świecie na komputerach osobistych, zwłaszcza dzięki długiemu związkowi z Windows i prostemu, ale bardzo grywalnemu projektowi.
+
+Do kluczowych wersji należą Microsoft Minesweeper (1990, Windows Entertainment Pack / później Windows), standardowe wydanie Windows od Windows 3.1 wzwyż oraz późniejsze wersje dostępne przez Store dla Windows 8 i kolejnych systemów. Seria jest szczególnie kojarzona z krótkimi sesjami, gotowymi poziomami trudności, opanowaniem gry na czas oraz swoją rolą jako jednej z najbardziej rozpoznawalnych gier logicznych na PC lat 1990 i 2000.</CustomColDescription>
+
+<CustomColDescription lang="ja">Minesweeperは、アクションやアドベンチャーではなく、グリッド上の推理、隠された地雷、そして素早いロジックプレイを軸にしたパズルゲーム系統です。もっとも有名な形はMicrosoft Minesweeperによって広まり、Windowsとの長い結びつきと、シンプルでありながら非常に繰り返し遊べる設計によって、パーソナルコンピュータ上で世界的にこの概念を普及させました。
+
+主なバージョンには、Microsoft Minesweeper (1990, Windows Entertainment Pack / later Windows)、Windows 3.1以降の標準搭載版、そしてWindows 8以降のStore配信版があります。シリーズは特に、短時間プレイ、難易度プリセット、タイムアタック的な習熟、そして1990年代から2000年代にかけてもっとも認知度の高いPCパズルゲームのひとつである点で知られています。</CustomColDescription>
+
+</variables>
+</theme>

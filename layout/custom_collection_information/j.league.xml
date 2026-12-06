@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>J.League</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>J.League</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>J.League covers Japanese football games built around official league teams, licensed players, and a long run of console entries across Super Famicom, Mega Drive, PC Engine, Game Boy, PlayStation, Nintendo 64, Sega Saturn, Dreamcast, PS2, GameCube, Xbox, and PC. Key titles include J.League Super Soccer (1994) on Super Famicom, J.League Live 64 (1997) on Nintendo 64, J.League Pro Soccer Club o Tsukurou! (1996) and its later entries on Sega Saturn and Dreamcast, plus J.League editions tied to Konami's football games on PlayStation and PS2.
+
+Official J.League licensing, club management, and a strong 1990s to early-2000s console identity define the line more than one single gameplay style. The Super Famicom, Nintendo 64, and Sega Saturn / Dreamcast games are the core of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">J.League couvre les jeux de football japonais construits autour des équipes officielles du championnat, des joueurs sous licence, et d'une longue série de sorties sur Super Famicom, Mega Drive, PC Engine, Game Boy, PlayStation, Nintendo 64, Sega Saturn, Dreamcast, PS2, GameCube, Xbox, et PC. Les titres majeurs incluent J.League Super Soccer (1994) sur Super Famicom, J.League Live 64 (1997) sur Nintendo 64, J.League Pro Soccer Club o Tsukurou! (1996) et ses suites sur Sega Saturn et Dreamcast, ainsi que des éditions J.League liées aux jeux de football de Konami sur PlayStation et PS2.
+
+La licence officielle J.League, la gestion de club, et une forte identité console entre les années 1990 et le début des années 2000 définissent la ligne plus qu'un seul style de gameplay. Les jeux Super Famicom, Nintendo 64, et Sega Saturn / Dreamcast forment le cœur de la ligne.</CustomColDescription>
+
+<CustomColDescription lang="es">J.League reúne juegos de fútbol japoneses construidos alrededor de equipos oficiales de la liga, jugadores con licencia y una larga serie de entregas en Super Famicom, Mega Drive, PC Engine, Game Boy, PlayStation, Nintendo 64, Sega Saturn, Dreamcast, PS2, GameCube, Xbox y PC. Entre los títulos clave están J.League Super Soccer (1994) en Super Famicom, J.League Live 64 (1997) en Nintendo 64, J.League Pro Soccer Club o Tsukurou! (1996) y sus entregas posteriores en Sega Saturn y Dreamcast, además de ediciones J.League ligadas a los juegos de fútbol de Konami en PlayStation y PS2.
+
+La licencia oficial de J.League, la gestión de clubes y una fuerte identidad de consolas entre los años 1990 y comienzos de los 2000 definen la línea más que un único estilo de juego. Los juegos de Super Famicom, Nintendo 64 y Sega Saturn / Dreamcast forman el núcleo de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">J.League raccoglie giochi di calcio giapponesi costruiti attorno a squadre ufficiali del campionato, giocatori su licenza e una lunga serie di uscite su Super Famicom, Mega Drive, PC Engine, Game Boy, PlayStation, Nintendo 64, Sega Saturn, Dreamcast, PS2, GameCube, Xbox e PC. I titoli principali includono J.League Super Soccer (1994) su Super Famicom, J.League Live 64 (1997) su Nintendo 64, J.League Pro Soccer Club o Tsukurou! (1996) e le sue uscite successive su Sega Saturn e Dreamcast, oltre alle edizioni J.League collegate ai giochi di calcio di Konami su PlayStation e PS2.
+
+La licenza ufficiale J.League, la gestione dei club e una forte identità console tra gli anni 1990 e i primi anni 2000 definiscono la linea più di un solo stile di gameplay. I giochi per Super Famicom, Nintendo 64 e Sega Saturn / Dreamcast formano il cuore della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">J.League reúne jogos de futebol japoneses construídos em torno de equipes oficiais da liga, jogadores licenciados e uma longa linha de lançamentos em Super Famicom, Mega Drive, PC Engine, Game Boy, PlayStation, Nintendo 64, Sega Saturn, Dreamcast, PS2, GameCube, Xbox e PC. Entre os principais títulos estão J.League Super Soccer (1994) no Super Famicom, J.League Live 64 (1997) no Nintendo 64, J.League Pro Soccer Club o Tsukurou! (1996) e suas entradas posteriores no Sega Saturn e Dreamcast, além de edições J.League ligadas aos jogos de futebol da Konami no PlayStation e PS2.
+
+O licenciamento oficial da J.League, a gestão de clubes e uma forte identidade de console dos anos 1990 ao início dos anos 2000 definem a linha mais do que um único estilo de jogabilidade. Os jogos de Super Famicom, Nintendo 64 e Sega Saturn / Dreamcast formam o núcleo da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">J.League umfasst japanische Fußballspiele, die auf offiziellen Liga-Teams, lizenzierten Spielern und einer langen Reihe von Konsolenveröffentlichungen für Super Famicom, Mega Drive, PC Engine, Game Boy, PlayStation, Nintendo 64, Sega Saturn, Dreamcast, PS2, GameCube, Xbox und PC aufbauen. Zu den wichtigsten Titeln gehören J.League Super Soccer (1994) auf Super Famicom, J.League Live 64 (1997) auf Nintendo 64, J.League Pro Soccer Club o Tsukurou! (1996) und seine späteren Teile auf Sega Saturn und Dreamcast sowie J.League-Editionen in Verbindung mit Konamis Fußballspielen auf PlayStation und PS2.
+
+Offizielle J.League-Lizenzierung, Vereinsmanagement und eine starke Konsolenidentität der 1990er bis frühen 2000er definieren die Reihe stärker als ein einzelner Spielstil. Die Spiele auf Super Famicom, Nintendo 64 sowie Sega Saturn / Dreamcast bilden den Kern der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="ru">J.League объединяет японские футбольные игры, построенные вокруг официальных команд лиги, лицензированных игроков и длинной линии консольных выпусков на Super Famicom, Mega Drive, PC Engine, Game Boy, PlayStation, Nintendo 64, Sega Saturn, Dreamcast, PS2, GameCube, Xbox и PC. Ключевые игры включают J.League Super Soccer (1994) на Super Famicom, J.League Live 64 (1997) на Nintendo 64, J.League Pro Soccer Club o Tsukurou! (1996) и ее более поздние части на Sega Saturn и Dreamcast, а также версии J.League, связанные с футбольными играми Konami на PlayStation и PS2.
+
+Официальная лицензия J.League, управление клубом и сильная консольная идентичность 1990-х и начала 2000-х определяют эту линию сильнее, чем какой-то один стиль геймплея. Игры для Super Famicom, Nintendo 64 и Sega Saturn / Dreamcast составляют ядро этой линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">J.League obejmuje japońskie gry piłkarskie zbudowane wokół oficjalnych drużyn ligowych, licencjonowanych zawodników i długiej serii wydań na Super Famicom, Mega Drive, PC Engine, Game Boy, PlayStation, Nintendo 64, Sega Saturn, Dreamcast, PS2, GameCube, Xbox i PC. Do kluczowych tytułów należą J.League Super Soccer (1994) na Super Famicom, J.League Live 64 (1997) na Nintendo 64, J.League Pro Soccer Club o Tsukurou! (1996) i jej późniejsze odsłony na Sega Saturn i Dreamcast, a także edycje J.League powiązane z piłkarskimi grami Konami na PlayStation i PS2.
+
+Oficjalna licencja J.League, zarządzanie klubem i silna konsolowa tożsamość lat 1990 oraz początku lat 2000 definiują tę linię bardziej niż jeden konkretny styl rozgrywki. Gry na Super Famicom, Nintendo 64 i Sega Saturn / Dreamcast tworzą rdzeń tej linii.</CustomColDescription>
+
+<CustomColDescription lang="ja">J.League は、公式 League Team、License Player、そして Super Famicom、Mega Drive、PC Engine、Game Boy、PlayStation、Nintendo 64、Sega Saturn、Dreamcast、PS2、GameCube、Xbox、PC にわたる長い Console 展開を軸にした日本の Football Game 群である。主な作品には Super Famicom の J.League Super Soccer (1994)、Nintendo 64 の J.League Live 64 (1997)、Sega Saturn と Dreamcast の J.League Pro Soccer Club o Tsukurou! (1996) とその続編群、さらに PlayStation と PS2 の Konami 製 Football Game における J.League Edition がある。
+
+公式 J.League License、Club Management、そして 1990年代から 2000年代初頭にかけての強い Console Identity が、このラインを単一の Gameplay Style 以上に特徴づけている。Super Famicom、Nintendo 64、Sega Saturn / Dreamcast の作品群が中心となる。</CustomColDescription>
+
+</variables>
+</theme>

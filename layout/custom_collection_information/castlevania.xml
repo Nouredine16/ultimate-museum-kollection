@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Castlevania</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Castlevania is a gothic action game series launched by Konami in 1986. It became one of the company’s most important franchises through its mix of monster-hunting, platform action, and Dracula’s recurring castle.
+
+Key entries include Castlevania on Famicom Disk System and NES, Super Castlevania IV on Super Nintendo, Castlevania: Rondo of Blood on PC Engine, and Castlevania: Symphony of the Night on PlayStation and Sega Saturn. Later Game Boy Advance and Nintendo DS episodes helped define the “metroidvania” side of the series, while Symphony of the Night remains its landmark title.</CustomColDescription>
+
+<CustomColDescription lang="pl">Castlevania to gotycka seria gier akcji zapoczątkowana przez Konami w 1986 roku. Stała się jedną z najważniejszych marek firmy dzięki połączeniu polowania na potwory, platformowej akcji i powracającego zamku Draculi.
+
+Do najważniejszych odsłon należą Castlevania na Famicom Disk System i NES, Super Castlevania IV na Super Nintendo, Castlevania: Rondo of Blood na PC Engine oraz Castlevania: Symphony of the Night na PlayStation i Sega Saturn. Późniejsze epizody na Game Boy Advance i Nintendo DS pomogły zdefiniować „metroidvaniową” stronę serii, a Symphony of the Night pozostaje jej najbardziej przełomowym tytułem.</CustomColDescription>
+
+<CustomColDescription lang="ru">Castlevania - это готическая серия экшен-игр, начатая Konami в 1986 году. Она стала одной из важнейших франшиз компании благодаря сочетанию охоты на чудовищ, платформенного экшена и постоянно возвращающегося замка Дракулы.
+
+Ключевые части серии включают Castlevania на Famicom Disk System и NES, Super Castlevania IV на Super Nintendo, Castlevania: Rondo of Blood на PC Engine и Castlevania: Symphony of the Night на PlayStation и Sega Saturn. Более поздние эпизоды на Game Boy Advance и Nintendo DS помогли сформировать «metroidvania»-направление серии, а Symphony of the Night остаётся её главным знаковым произведением.</CustomColDescription>
+
+<CustomColDescription lang="es">Castlevania es una serie gótica de juegos de acción lanzada por Konami en 1986. Se convirtió en una de las franquicias más importantes de la compañía gracias a su mezcla de caza de monstruos, acción de plataformas y el recurrente castillo de Drácula.
+
+Entre sus entregas clave están Castlevania en Famicom Disk System y NES, Super Castlevania IV en Super Nintendo, Castlevania: Rondo of Blood en PC Engine y Castlevania: Symphony of the Night en PlayStation y Sega Saturn. Los episodios posteriores de Game Boy Advance y Nintendo DS ayudaron a definir el lado “metroidvania” de la serie, mientras que Symphony of the Night sigue siendo su título emblemático.</CustomColDescription>
+
+<CustomColDescription lang="de">Castlevania ist eine Gothic-Actionspielreihe, die 1986 von Konami gestartet wurde. Sie wurde durch ihre Mischung aus Monsterjagd, Jump-’n’-Run-Action und Draculas wiederkehrendem Schloss zu einer der wichtigsten Marken des Unternehmens.
+
+Zu den wichtigsten Titeln gehören Castlevania für Famicom Disk System und NES, Super Castlevania IV für Super Nintendo, Castlevania: Rondo of Blood für PC Engine und Castlevania: Symphony of the Night für PlayStation und Sega Saturn. Spätere Episoden für Game Boy Advance und Nintendo DS halfen dabei, die „Metroidvania“-Seite der Reihe zu prägen, während Symphony of the Night ihr maßgeblicher Meilenstein bleibt.</CustomColDescription>
+
+<CustomColDescription lang="fr">Castlevania est une série de jeux d’action gothiques lancée par Konami en 1986. Elle est devenue l’une des franchises les plus importantes de l’éditeur grâce à son mélange de chasse aux monstres, d’action de plateforme et de château récurrent de Dracula.
+
+Parmi les épisodes majeurs figurent Castlevania sur Famicom Disk System et NES, Super Castlevania IV sur Super Nintendo, Castlevania: Rondo of Blood sur PC Engine, et Castlevania: Symphony of the Night sur PlayStation et Sega Saturn. Les épisodes suivants sur Game Boy Advance et Nintendo DS ont aidé à définir la branche « metroidvania » de la série, tandis que Symphony of the Night reste son titre repère.</CustomColDescription>
+
+<CustomColDescription lang="it">Castlevania è una serie gotica di giochi d’azione lanciata da Konami nel 1986. È diventata una delle franchigie più importanti della compagnia grazie al suo mix di caccia ai mostri, azione platform e al castello ricorrente di Dracula.
+
+Tra i capitoli chiave figurano Castlevania su Famicom Disk System e NES, Super Castlevania IV su Super Nintendo, Castlevania: Rondo of Blood su PC Engine e Castlevania: Symphony of the Night su PlayStation e Sega Saturn. I successivi episodi per Game Boy Advance e Nintendo DS hanno contribuito a definire il lato “metroidvania” della serie, mentre Symphony of the Night rimane il suo titolo simbolo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Castlevania é uma série gótica de jogos de ação lançada pela Konami em 1986. Tornou-se uma das franquias mais importantes da empresa graças à sua mistura de caça a monstros, ação de plataformas e o castelo recorrente de Drácula.
+
+Entre os títulos principais estão Castlevania na Famicom Disk System e NES, Super Castlevania IV na Super Nintendo, Castlevania: Rondo of Blood na PC Engine e Castlevania: Symphony of the Night na PlayStation e Sega Saturn. Os episódios posteriores para Game Boy Advance e Nintendo DS ajudaram a definir o lado “metroidvania” da série, enquanto Symphony of the Night continua a ser o seu título de referência.</CustomColDescription>
+
+<CustomColDescription lang="nl">Castlevania is een gotische actiegamereeks die in 1986 door Konami werd gelanceerd. De reeks groeide uit tot een van de belangrijkste franchises van het bedrijf dankzij de mix van monsterjacht, platformactie en het steeds terugkerende kasteel van Dracula.
+
+Belangrijke delen zijn Castlevania op Famicom Disk System en NES, Super Castlevania IV op Super Nintendo, Castlevania: Rondo of Blood op PC Engine en Castlevania: Symphony of the Night op PlayStation en Sega Saturn. Latere afleveringen op Game Boy Advance en Nintendo DS hielpen de “metroidvania”-kant van de reeks te definiëren, terwijl Symphony of the Night de ijktitel van de serie blijft.</CustomColDescription>
+
+<CustomColDescription lang="ja">Castlevaniaは、1986年にKonamiが始めたゴシックアクションゲームシリーズです。モンスター退治、プラットフォームアクション、そして繰り返し登場するドラキュラ城の組み合わせによって、同社を代表する重要なシリーズのひとつになりました。
+
+代表作には、Famicom Disk SystemとNESのCastlevania、Super NintendoのSuper Castlevania IV、PC EngineのCastlevania: Rondo of Blood、そしてPlayStationとSega SaturnのCastlevania: Symphony of the Nightがあります。のちのGame Boy Advance版やNintendo DS版はシリーズの「metroidvania」的な側面を形作るうえで重要となり、Symphony of the Nightはいまもシリーズの代表作と見なされています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>Psikyo (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1993</AutoColReleaseDate>
+
+<AutoColManufacturer>Psikyo Co., Ltd.</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>Psikyo (Arcade) was a Japanese developer founded in 1992 by former Video System staff, best known for fast vertical shoot ’em ups with sharp bullet patterns and compact stage design. Its arcade identity began with Samurai Aces / Sengoku Ace (1993), followed by Gunbird (1994), Strikers 1945 (1995) and Sengoku Blade / Tengai (1996).
+
+The studio became strongly associated with aggressive scoring, short loops and high-speed enemy fire through titles such as Strikers 1945 II (1997), Sol Divide (1997), Gunbird 2 (1998), Strikers 1945 III / Strikers 1999 (1999) and Dragon Blaze (2000). Psikyo also released puzzle and action titles like Taisen Hot Gimmick (1997) and Daraku Tenshi / The Fallen Angels (1998).
+
+Psikyo later became part of X-Nauts, and its original arcade output slowed during the early 2000s. Its legacy remains tied to a distinctive shooter style, focused difficulty and a compact catalogue that became important to arcade shoot ’em up fans.</AutoColDescription>
+
+<AutoColDescription lang="fr">Psikyo (Arcade) était un développeur japonais fondé en 1992 par d’anciens membres de Video System, surtout connu pour ses shoot ’em ups verticaux rapides, aux patterns de tirs secs et aux stages compacts. Son identité arcade commença avec Samurai Aces / Sengoku Ace (1993), suivi de Gunbird (1994), Strikers 1945 (1995) et Sengoku Blade / Tengai (1996).
+
+Le studio devint fortement associé au scoring agressif, aux boucles courtes et aux tirs ennemis rapides avec des titres comme Strikers 1945 II (1997), Sol Divide (1997), Gunbird 2 (1998), Strikers 1945 III / Strikers 1999 (1999) et Dragon Blaze (2000). Psikyo sortit aussi des titres de puzzle et d’action comme Taisen Hot Gimmick (1997) et Daraku Tenshi / The Fallen Angels (1998).
+
+Psikyo intégra ensuite X-Nauts, et sa production arcade originale ralentit au début des années 2000. Son héritage reste lié à un style de shooter distinctif, une difficulté concentrée et un catalogue compact devenu important pour les amateurs de shoot ’em up arcade.</AutoColDescription>
+
+<AutoColDescription lang="es">Psikyo (Arcade) fue un desarrollador japonés fundado en 1992 por antiguos miembros de Video System, conocido sobre todo por shoot ’em ups verticales rápidos con patrones de disparos afilados y diseño de fases compacto. Su identidad arcade comenzó con Samurai Aces / Sengoku Ace (1993), seguido de Gunbird (1994), Strikers 1945 (1995) y Sengoku Blade / Tengai (1996).
+
+El estudio quedó fuertemente asociado a puntuación agresiva, bucles cortos y fuego enemigo de alta velocidad mediante títulos como Strikers 1945 II (1997), Sol Divide (1997), Gunbird 2 (1998), Strikers 1945 III / Strikers 1999 (1999) y Dragon Blaze (2000). Psikyo también lanzó títulos de puzzle y acción como Taisen Hot Gimmick (1997) y Daraku Tenshi / The Fallen Angels (1998).
+
+Psikyo pasó después a formar parte de X-Nauts, y su producción arcade original se ralentizó a principios de los años 2000. Su legado sigue ligado a un estilo shooter distintivo, dificultad concentrada y un catálogo compacto que se volvió importante para los fans del shoot ’em up arcade.</AutoColDescription>
+
+<AutoColDescription lang="it">Psikyo (Arcade) era uno sviluppatore giapponese fondato nel 1992 da ex membri di Video System, noto soprattutto per shoot ’em up verticali veloci con pattern di proiettili netti e design degli stage compatto. La sua identità arcade iniziò con Samurai Aces / Sengoku Ace (1993), seguito da Gunbird (1994), Strikers 1945 (1995) e Sengoku Blade / Tengai (1996).
+
+Lo studio divenne fortemente associato a scoring aggressivo, loop brevi e fuoco nemico ad alta velocità con titoli come Strikers 1945 II (1997), Sol Divide (1997), Gunbird 2 (1998), Strikers 1945 III / Strikers 1999 (1999) e Dragon Blaze (2000). Psikyo pubblicò anche titoli puzzle e action come Taisen Hot Gimmick (1997) e Daraku Tenshi / The Fallen Angels (1998).
+
+Psikyo entrò poi a far parte di X-Nauts, e la sua produzione arcade originale rallentò nei primi anni 2000. La sua eredità resta legata a uno stile shooter distintivo, difficoltà concentrata e un catalogo compatto diventato importante per gli appassionati di shoot ’em up arcade.</AutoColDescription>
+
+<AutoColDescription lang="pt">Psikyo (Arcade) foi uma desenvolvedora japonesa fundada em 1992 por ex-integrantes da Video System, mais conhecida por shoot ’em ups verticais rápidos com padrões de tiro precisos e design de fases compacto. Sua identidade arcade começou com Samurai Aces / Sengoku Ace (1993), seguido por Gunbird (1994), Strikers 1945 (1995) e Sengoku Blade / Tengai (1996).
+
+O estúdio ficou fortemente associado a pontuação agressiva, loops curtos e tiros inimigos em alta velocidade por meio de títulos como Strikers 1945 II (1997), Sol Divide (1997), Gunbird 2 (1998), Strikers 1945 III / Strikers 1999 (1999) e Dragon Blaze (2000). A Psikyo também lançou títulos de puzzle e ação como Taisen Hot Gimmick (1997) e Daraku Tenshi / The Fallen Angels (1998).
+
+A Psikyo depois passou a fazer parte da X-Nauts, e sua produção arcade original desacelerou no início dos anos 2000. Seu legado permanece ligado a um estilo shooter distinto, dificuldade concentrada e um catálogo compacto que se tornou importante para fãs de shoot ’em up arcade.</AutoColDescription>
+
+<AutoColDescription lang="de">Psikyo (Arcade) war ein japanischer Entwickler, der 1992 von ehemaligen Video System-Mitarbeitern gegründet wurde und vor allem für schnelle vertikale Shoot ’em ups mit scharfen Bullet-Patterns und kompaktem Stage-Design bekannt wurde. Die Arcade-Identität begann mit Samurai Aces / Sengoku Ace (1993), gefolgt von Gunbird (1994), Strikers 1945 (1995) und Sengoku Blade / Tengai (1996).
+
+Das Studio wurde stark mit aggressivem Scoring, kurzen Loops und schnellem Gegnerfeuer verbunden, durch Titel wie Strikers 1945 II (1997), Sol Divide (1997), Gunbird 2 (1998), Strikers 1945 III / Strikers 1999 (1999) und Dragon Blaze (2000). Psikyo veröffentlichte außerdem Puzzle- und Action-Titel wie Taisen Hot Gimmick (1997) und Daraku Tenshi / The Fallen Angels (1998).
+
+Psikyo wurde später Teil von X-Nauts, und die originale Arcade-Produktion verlangsamte sich Anfang der 2000er Jahre. Sein Erbe bleibt mit einem unverwechselbaren Shooter-Stil, konzentrierter Schwierigkeit und einem kompakten Katalog verbunden, der für Arcade-Shoot ’em up-Fans wichtig wurde.</AutoColDescription>
+
+<AutoColDescription lang="ru">Psikyo (Arcade) - японский разработчик, основанный в 1992 году бывшими сотрудниками Video System и наиболее известный быстрыми vertical shoot ’em ups с четкими bullet patterns и компактным stage design. Его arcade-идентичность началась с Samurai Aces / Sengoku Ace (1993), затем последовали Gunbird (1994), Strikers 1945 (1995) и Sengoku Blade / Tengai (1996).
+
+Студия стала прочно ассоциироваться с aggressive scoring, короткими loops и high-speed enemy fire благодаря таким играм, как Strikers 1945 II (1997), Sol Divide (1997), Gunbird 2 (1998), Strikers 1945 III / Strikers 1999 (1999) и Dragon Blaze (2000). Psikyo также выпустила puzzle и action titles, такие как Taisen Hot Gimmick (1997) и Daraku Tenshi / The Fallen Angels (1998).
+
+Позже Psikyo стала частью X-Nauts, а ее оригинальная arcade-продукция замедлилась в начале 2000-х. Ее наследие связано с distinctive shooter style, сфокусированной сложностью и компактным каталогом, который стал важным для поклонников arcade shoot ’em up.</AutoColDescription>
+
+<AutoColDescription lang="pl">Psikyo (Arcade) było japońskim deweloperem założonym w 1992 roku przez byłych pracowników Video System, znanym głównie z szybkich vertical shoot ’em upów z ostrymi bullet patterns i kompaktowym stage design. Jego arcade’owa tożsamość zaczęła się od Samurai Aces / Sengoku Ace (1993), a następnie Gunbird (1994), Strikers 1945 (1995) i Sengoku Blade / Tengai (1996).
+
+Studio mocno związało się z agresywnym scoringiem, krótkimi loops i szybkim ostrzałem przeciwników dzięki tytułom takim jak Strikers 1945 II (1997), Sol Divide (1997), Gunbird 2 (1998), Strikers 1945 III / Strikers 1999 (1999) i Dragon Blaze (2000). Psikyo wydało także gry puzzle i action, takie jak Taisen Hot Gimmick (1997) i Daraku Tenshi / The Fallen Angels (1998).
+
+Psikyo później stało się częścią X-Nauts, a jego oryginalna produkcja arcade zwolniła na początku lat 2000. Jego dziedzictwo pozostaje związane z charakterystycznym stylem shooterów, skupioną trudnością i kompaktowym katalogiem ważnym dla fanów arcade shoot ’em up.</AutoColDescription>
+
+<AutoColDescription lang="ja">Psikyo (Arcade)は、元Video Systemスタッフによって1992年に設立された日本の開発会社で、鋭いbullet patternsとコンパクトなstage designを持つ高速vertical shoot ’em upsで特に知られました。アーケードでの存在感はSamurai Aces / Sengoku Ace (1993)から始まり、Gunbird (1994)、Strikers 1945 (1995)、Sengoku Blade / Tengai (1996)へ続きました。
+
+同スタジオはStrikers 1945 II (1997)、Sol Divide (1997)、Gunbird 2 (1998)、Strikers 1945 III / Strikers 1999 (1999)、Dragon Blaze (2000)を通じて、aggressive scoring、短いloops、高速なenemy fireと強く結びつきました。PsikyoはTaisen Hot Gimmick (1997)やDaraku Tenshi / The Fallen Angels (1998)のようなpuzzleおよびaction titlesも発売しました。
+
+Psikyoは後にX-Nautsの一部となり、2000年代初頭にはオリジナルのアーケード作品が減速しました。その遺産は、distinctive shooter style、集中した難度、そしてarcade shoot ’em upファンにとって重要になったコンパクトなカタログに結びついています。</AutoColDescription>
+
+</variables>
+</theme>

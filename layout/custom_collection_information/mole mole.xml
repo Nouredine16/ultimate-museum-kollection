@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mole Mole</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>HAL Laboratory</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Mole Mole is a small Japanese puzzle line built around single-screen stages, digging routes through the ground, collecting items, and reaching the exit with careful movement rather than fast action. Its design is often compared to Boulder Dash-style puzzle games, with the player guiding a mole through enclosed stages where planning matters more than speed.
+
+Key titles include Mole Mole (1985, MSX / FM-7 / PC-88 and other Japanese computers) and Mole Mole 2 (1986, FM-7 / PC-88 / later MSX). Rather than a broad long-running franchise, it is mainly remembered as a short mid-1980s computer puzzle series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mole Mole est une petite lignée japonaise de jeux de réflexion construite autour de stages en écran fixe, du creusement de passages dans le sol, de la collecte d'objets, et de la recherche de la sortie avec des déplacements mesurés plutôt qu'une action rapide. Son design est souvent rapproché de jeux de réflexion à la Boulder Dash, où le joueur guide une taupe dans des niveaux fermés où la planification compte davantage que la vitesse.
+
+Les titres principaux incluent Mole Mole (1985, MSX / FM-7 / PC-88 et autres ordinateurs japonais) et Mole Mole 2 (1986, FM-7 / PC-88 / plus tard MSX). Plutôt qu'une grande franchise de longue durée, la série reste surtout connue comme une courte lignée de puzzle games micro japonais du milieu des années 1980.</CustomColDescription>
+
+<CustomColDescription lang="es">Mole Mole es una pequeña línea japonesa de juegos de puzles construida alrededor de fases de pantalla fija, cavar rutas a través del suelo, recoger objetos y alcanzar la salida con movimientos cuidadosos más que con acción rápida. Su diseño suele compararse con juegos de puzles al estilo Boulder Dash, en los que el jugador guía a un topo por escenarios cerrados donde la planificación importa más que la velocidad.
+
+Los títulos principales incluyen Mole Mole (1985, MSX / FM-7 / PC-88 y otros ordenadores japoneses) y Mole Mole 2 (1986, FM-7 / PC-88 / más tarde MSX). Más que una gran franquicia de larga duración, se recuerda sobre todo como una breve serie de puzles para ordenadores japoneses de mediados de los años 1980.</CustomColDescription>
+
+<CustomColDescription lang="it">Mole Mole è una piccola linea giapponese di giochi puzzle costruita attorno a schermate singole, allo scavare percorsi nel terreno, alla raccolta di oggetti e al raggiungimento dell'uscita con movimenti misurati più che con azione veloce. Il suo design viene spesso accostato ai puzzle game in stile Boulder Dash, in cui il giocatore guida una talpa attraverso livelli chiusi dove la pianificazione conta più della velocità.
+
+I titoli principali includono Mole Mole (1985, MSX / FM-7 / PC-88 e altri computer giapponesi) e Mole Mole 2 (1986, FM-7 / PC-88 / poi MSX). Più che una grande franchise di lunga durata, la serie è ricordata soprattutto come una breve linea di puzzle game per computer giapponesi della metà degli anni 1980.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mole Mole é uma pequena linha japonesa de jogos de puzzle construída em torno de ecrãs únicos, escavar caminhos pelo solo, recolher itens e chegar à saída com movimentos cuidadosos em vez de ação rápida. O seu design é muitas vezes comparado a puzzle games no estilo Boulder Dash, em que o jogador guia uma toupeira por cenários fechados onde o planeamento importa mais do que a velocidade.
+
+Os títulos principais incluem Mole Mole (1985, MSX / FM-7 / PC-88 e outros computadores japoneses) e Mole Mole 2 (1986, FM-7 / PC-88 / mais tarde MSX). Mais do que uma grande franquia de longa duração, é sobretudo lembrada como uma curta série de puzzles para computadores japoneses de meados dos anos 1980.</CustomColDescription>
+
+<CustomColDescription lang="de">Mole Mole ist eine kleine japanische Puzzle-Reihe, die auf Einzelbildschirm-Stages, das Graben von Wegen durch den Boden, das Sammeln von Gegenständen und das Erreichen des Ausgangs mit überlegten Bewegungen statt mit schneller Action setzt. Ihr Design wird oft mit Puzzle-Spielen im Stil von Boulder Dash verglichen, bei denen der Spieler einen Maulwurf durch abgeschlossene Stages lenkt, in denen Planung wichtiger ist als Geschwindigkeit.
+
+Zu den wichtigsten Titeln zählen Mole Mole (1985, MSX / FM-7 / PC-88 und andere japanische Computer) und Mole Mole 2 (1986, FM-7 / PC-88 / später MSX). Statt eine große langlebige Franchise zu sein, ist die Reihe vor allem als kurze Computer-Puzzle-Serie aus der Mitte der 1980er Jahre in Erinnerung geblieben.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mole Mole - это небольшая японская серия puzzle-игр, построенная вокруг одноэкранных уровней, прокладывания проходов в земле, сбора предметов и достижения выхода с помощью аккуратных движений, а не быстрого экшена. Её дизайн часто сравнивают с puzzle-играми в стиле Boulder Dash, где игрок ведёт крота по закрытым уровням, в которых планирование важнее скорости.
+
+К основным играм относятся Mole Mole (1985, MSX / FM-7 / PC-88 и другие японские компьютеры) и Mole Mole 2 (1986, FM-7 / PC-88 / позже MSX). Это не большая долгоживущая франшиза, а прежде всего короткая серия компьютерных puzzle-игр середины 1980-х.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mole Mole to niewielka japońska seria gier logicznych oparta na jednoekranowych planszach, kopaniu przejść w ziemi, zbieraniu przedmiotów i docieraniu do wyjścia poprzez ostrożne ruchy zamiast szybkiej akcji. Jej projekt często porównuje się do gier logicznych w stylu Boulder Dash, w których gracz prowadzi kreta przez zamknięte plansze, gdzie planowanie jest ważniejsze niż szybkość.
+
+Do głównych tytułów należą Mole Mole (1985, MSX / FM-7 / PC-88 i inne japońskie komputery) oraz Mole Mole 2 (1986, FM-7 / PC-88 / później MSX). Zamiast dużej długowiecznej franczyzy, seria zapisała się głównie jako krótka komputerowa seria puzzle z połowy lat 1980.</CustomColDescription>
+
+<CustomColDescription lang="ja">Mole Moleは、固定画面のステージ、地面を掘って進路を作る仕組み、アイテム収集、そして素早いアクションではなく慎重な移動で出口を目指すことを軸にした、小規模な日本のパズルゲームラインです。その設計はBoulder Dash系のパズルゲームと比較されることが多く、プレイヤーは閉じたステージの中でモグラを操作し、速度よりも計画性が重要になります。
+
+主な作品には、Mole Mole (1985, MSX / FM-7 / PC-88 and other Japanese computers) とMole Mole 2 (1986, FM-7 / PC-88 / later MSX) があります。大きく長く続いたフランチャイズというよりは、1980年代半ばの日本製コンピュータ向け短編パズルシリーズとして主に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

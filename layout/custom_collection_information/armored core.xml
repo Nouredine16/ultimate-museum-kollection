@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Armored Core</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>FromSoftware</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Armored Core is a mecha action game series developed by FromSoftware and originally published by Sony Computer Entertainment, debuting in 1997 on the PlayStation.
+
+The series includes numerous entries such as Armored Core (1997), Armored Core 2 (2000), Armored Core 3 (2002), and later titles like Armored Core 4, Armored Core V, and Armored Core VI: Fires of Rubicon (2023). It is known for its deep mech customization system, allowing players to build and modify armored units called “cores”.
+
+Focused on mission-based gameplay, the franchise emphasizes tactical combat, resource management, and a dystopian sci-fi setting dominated by corporations and mercenaries.</CustomColDescription>
+
+<CustomColDescription lang="pl">Armored Core to seria gier akcji z mechami opracowana przez FromSoftware i pierwotnie wydana przez Sony Computer Entertainment, która zadebiutowała w 1997 roku na PlayStation.
+
+Seria obejmuje wiele odsłon, takich jak Armored Core (1997), Armored Core 2 (2000), Armored Core 3 (2002), a także późniejsze części jak Armored Core 4, Armored Core V i Armored Core VI: Fires of Rubicon (2023). Znana jest z rozbudowanego systemu personalizacji mechów, pozwalającego tworzyć i modyfikować jednostki zwane „core”.
+
+Seria stawia na misje, taktyczną walkę, zarządzanie zasobami oraz dystopijny świat science fiction zdominowany przez korporacje i najemników.</CustomColDescription>
+
+<CustomColDescription lang="ru">Armored Core — это серия экшен-игр про мехов, разработанная FromSoftware и первоначально изданная Sony Computer Entertainment, дебютировавшая в 1997 году на PlayStation.
+
+В серию входят многочисленные части, такие как Armored Core (1997), Armored Core 2 (2000), Armored Core 3 (2002), а также более поздние игры, включая Armored Core 4, Armored Core V и Armored Core VI: Fires of Rubicon (2023). Серия известна глубокой системой настройки мехов, позволяющей создавать и модифицировать боевые машины.
+
+Игры сосредоточены на миссиях, тактических боях, управлении ресурсами и мрачном научно-фантастическом мире, где доминируют корпорации и наёмники.</CustomColDescription>
+
+<CustomColDescription lang="es">Armored Core es una serie de juegos de acción con mechas desarrollada por FromSoftware y publicada originalmente por Sony Computer Entertainment, que debutó en 1997 en PlayStation.
+
+La serie incluye numerosas entregas como Armored Core (1997), Armored Core 2 (2000), Armored Core 3 (2002) y títulos posteriores como Armored Core 4, Armored Core V y Armored Core VI: Fires of Rubicon (2023). Es conocida por su profundo sistema de personalización de mechas, que permite construir y modificar unidades llamadas “core”.
+
+Se centra en misiones, combate táctico, gestión de recursos y un mundo de ciencia ficción distópico dominado por corporaciones y mercenarios.</CustomColDescription>
+
+<CustomColDescription lang="de">Armored Core ist eine Mecha-Actionspielreihe, die von FromSoftware entwickelt und ursprünglich von Sony Computer Entertainment veröffentlicht wurde und 1997 auf der PlayStation debütierte.
+
+Zur Serie gehören zahlreiche Teile wie Armored Core (1997), Armored Core 2 (2000), Armored Core 3 (2002) sowie spätere Titel wie Armored Core 4, Armored Core V und Armored Core VI: Fires of Rubicon (2023). Sie ist bekannt für ihr tiefgehendes Anpassungssystem, mit dem Spieler ihre Mechs individuell zusammenstellen können.
+
+Die Spiele legen den Fokus auf Missionen, taktische Kämpfe, Ressourcenmanagement und eine dystopische Sci-Fi-Welt, die von Konzernen und Söldnern beherrscht wird.</CustomColDescription>
+
+<CustomColDescription lang="fr">Armored Core est une série de jeux d’action mettant en scène des mechas, développée par FromSoftware et initialement éditée par Sony Computer Entertainment, lancée en 1997 sur PlayStation.
+
+La série comprend de nombreux épisodes comme Armored Core (1997), Armored Core 2 (2000), Armored Core 3 (2002), ainsi que des titres plus récents comme Armored Core 4, Armored Core V et Armored Core VI: Fires of Rubicon (2023). Elle est connue pour son système de personnalisation très poussé des mechas, permettant de créer et modifier des unités appelées « core ».
+
+Les jeux reposent sur des missions, un combat tactique, la gestion des ressources et un univers de science-fiction dystopique dominé par des corporations et des mercenaires.</CustomColDescription>
+
+<CustomColDescription lang="it">Armored Core è una serie di giochi d’azione con mech sviluppata da FromSoftware e originariamente pubblicata da Sony Computer Entertainment, che ha debuttato nel 1997 su PlayStation.
+
+La serie include numerosi titoli come Armored Core (1997), Armored Core 2 (2000), Armored Core 3 (2002) e giochi successivi come Armored Core 4, Armored Core V e Armored Core VI: Fires of Rubicon (2023). È nota per il suo sistema avanzato di personalizzazione dei mech, che permette di costruire e modificare unità chiamate “core”.
+
+I giochi si concentrano su missioni, combattimento tattico, gestione delle risorse e un’ambientazione fantascientifica distopica dominata da corporazioni e mercenari.</CustomColDescription>
+
+<CustomColDescription lang="pt">Armored Core é uma série de jogos de ação com mechas desenvolvida pela FromSoftware e originalmente publicada pela Sony Computer Entertainment, que estreou em 1997 na PlayStation.
+
+A série inclui vários títulos como Armored Core (1997), Armored Core 2 (2000), Armored Core 3 (2002) e jogos posteriores como Armored Core 4, Armored Core V e Armored Core VI: Fires of Rubicon (2023). É conhecida pelo seu sistema profundo de personalização de mechas, permitindo construir e modificar unidades chamadas “core”.
+
+Os jogos focam-se em missões, combate tático, gestão de recursos e um universo de ficção científica distópico dominado por corporações e mercenários.</CustomColDescription>
+
+<CustomColDescription lang="nl">Armored Core is een mecha-actiespelreeks ontwikkeld door FromSoftware en oorspronkelijk uitgegeven door Sony Computer Entertainment, die in 1997 debuteerde op de PlayStation.
+
+De serie omvat vele titels zoals Armored Core (1997), Armored Core 2 (2000), Armored Core 3 (2002) en latere spellen zoals Armored Core 4, Armored Core V en Armored Core VI: Fires of Rubicon (2023). De reeks staat bekend om zijn uitgebreide mech-aanpassingssysteem, waarmee spelers hun eigen “cores” kunnen bouwen en aanpassen.
+
+De spellen richten zich op missies, tactische gevechten, resourcebeheer en een dystopische sciencefictionwereld gedomineerd door corporaties en huurlingen.</CustomColDescription>
+
+<CustomColDescription lang="ja">アーマード・コアは、フロム・ソフトウェアによって開発され、ソニー・コンピュータエンタテインメントから発売されたメカアクションゲームシリーズで、1997年にPlayStationで登場しました。
+
+シリーズにはアーマード・コア（1997年）、アーマード・コア2（2000年）、アーマード・コア3（2002年）などがあり、さらにアーマード・コア4、アーマード・コアV、アーマード・コアVI FIRES OF RUBICON（2023年）といった続編も展開されています。プレイヤーは「コア」と呼ばれる機体を自由にカスタマイズできる点が特徴です。
+
+ミッション制のゲームプレイ、戦術的な戦闘、資源管理、そして企業と傭兵が支配するディストピア的な世界観が特徴となっています。</CustomColDescription>
+
+</variables>
+</theme>

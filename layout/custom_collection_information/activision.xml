@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Activision</CustomColName>
+
+<CustomColReleaseDate>1979</CustomColReleaseDate>
+
+<CustomColManufacturer>Activision</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Activision is one of the earliest third-party video game publishers, founded in 1979 and originally known for developing games for the Atari 2600. It is widely recognized as a pioneer of the modern video game publishing model, helping establish the role of independent publishers in the industry.
+
+Over the decades, Activision has published some of the most successful and recognizable franchises in gaming, including Call of Duty, Tony Hawk’s Pro Skater, Guitar Hero, Crash Bandicoot, and Spyro the Dragon. These titles have appeared across a wide range of platforms, from early home computers and consoles to modern systems such as PlayStation, Xbox, Nintendo consoles, and PC.
+
+Now part of Activision Blizzard and later integrated into Microsoft, Activision remains one of the most influential publishers in video game history, with a catalog spanning multiple generations since the late 1970s.</CustomColDescription>
+
+<CustomColDescription lang="pl">Activision to jeden z pierwszych niezależnych wydawców gier wideo, założony w 1979 roku i początkowo znany z produkcji gier na Atari 2600. Firma uznawana jest za pioniera nowoczesnego modelu wydawniczego w branży gier.
+
+Na przestrzeni lat Activision wydało jedne z najbardziej rozpoznawalnych serii, w tym Call of Duty, Tony Hawk’s Pro Skater, Guitar Hero, Crash Bandicoot oraz Spyro the Dragon. Gry te pojawiały się na wielu platformach, od wczesnych komputerów i konsol po współczesne systemy takie jak PlayStation, Xbox, konsole Nintendo i PC.
+
+Obecnie część Activision Blizzard, a następnie Microsoftu, Activision pozostaje jednym z najważniejszych wydawców w historii gier wideo, z katalogiem obejmującym wiele generacji sprzętu.</CustomColDescription>
+
+<CustomColDescription lang="ru">Activision — один из первых сторонних издателей видеоигр, основанный в 1979 году и изначально известный разработкой игр для Atari 2600. Компания считается пионером современной модели издательства в игровой индустрии.
+
+За годы Activision выпустила одни из самых известных игровых серий, включая Call of Duty, Tony Hawk’s Pro Skater, Guitar Hero, Crash Bandicoot и Spyro the Dragon. Эти игры выходили на различных платформах, от ранних домашних компьютеров и консолей до современных систем, таких как PlayStation, Xbox, консоли Nintendo и PC.
+
+В настоящее время Activision входит в состав Activision Blizzard, а затем Microsoft, оставаясь одним из самых влиятельных издателей в истории видеоигр.</CustomColDescription>
+
+<CustomColDescription lang="es">Activision es uno de los primeros editores independientes de videojuegos, fundado en 1979 y conocido inicialmente por desarrollar juegos para Atari 2600. La compañía es considerada pionera del modelo moderno de publicación en la industria.
+
+A lo largo de los años, Activision ha publicado algunas de las franquicias más reconocidas, como Call of Duty, Tony Hawk’s Pro Skater, Guitar Hero, Crash Bandicoot y Spyro the Dragon. Estos títulos han aparecido en una amplia variedad de plataformas, desde ordenadores y consolas antiguas hasta sistemas modernos como PlayStation, Xbox, consolas Nintendo y PC.
+
+Actualmente parte de Activision Blizzard y posteriormente integrada en Microsoft, Activision sigue siendo uno de los editores más influyentes de la historia de los videojuegos.</CustomColDescription>
+
+<CustomColDescription lang="de">Activision ist einer der ersten unabhängigen Videospielpublisher, gegründet 1979 und ursprünglich bekannt für Spiele auf dem Atari 2600. Das Unternehmen gilt als Pionier des modernen Veröffentlichungsmodells in der Spieleindustrie.
+
+Im Laufe der Jahre veröffentlichte Activision einige der bekanntesten Spielereihen, darunter Call of Duty, Tony Hawk’s Pro Skater, Guitar Hero, Crash Bandicoot und Spyro the Dragon. Diese Titel erschienen auf einer Vielzahl von Plattformen, von frühen Heimcomputern und Konsolen bis hin zu modernen Systemen wie PlayStation, Xbox, Nintendo-Konsolen und PC.
+
+Heute Teil von Activision Blizzard und später in Microsoft integriert, bleibt Activision einer der einflussreichsten Publisher in der Geschichte der Videospiele.</CustomColDescription>
+
+<CustomColDescription lang="fr">Activision est l’un des premiers éditeurs indépendants de jeux vidéo, fondé en 1979 et initialement connu pour ses jeux sur Atari 2600. L’entreprise est considérée comme un pionnier du modèle moderne d’édition dans l’industrie du jeu vidéo.
+
+Au fil des années, Activision a publié certaines des franchises les plus emblématiques, notamment Call of Duty, Tony Hawk’s Pro Skater, Guitar Hero, Crash Bandicoot et Spyro the Dragon. Ces titres ont été déclinés sur de nombreuses plateformes, des premiers ordinateurs et consoles aux systèmes modernes comme PlayStation, Xbox, les consoles Nintendo et PC.
+
+Aujourd’hui intégré à Activision Blizzard puis à Microsoft, Activision reste l’un des éditeurs les plus influents de l’histoire du jeu vidéo.</CustomColDescription>
+
+<CustomColDescription lang="it">Activision è uno dei primi editori indipendenti di videogiochi, fondato nel 1979 e inizialmente noto per lo sviluppo di giochi per Atari 2600. È considerato un pioniere del moderno modello di pubblicazione nell’industria videoludica.
+
+Nel corso degli anni, Activision ha pubblicato alcune delle serie più celebri, tra cui Call of Duty, Tony Hawk’s Pro Skater, Guitar Hero, Crash Bandicoot e Spyro the Dragon. Questi titoli sono apparsi su una vasta gamma di piattaforme, dai primi computer e console fino ai sistemi moderni come PlayStation, Xbox, console Nintendo e PC.
+
+Oggi parte di Activision Blizzard e successivamente integrata in Microsoft, Activision rimane uno degli editori più influenti nella storia dei videogiochi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Activision é uma das primeiras editoras independentes de videojogos, fundada em 1979 e inicialmente conhecida por desenvolver jogos para a Atari 2600. A empresa é considerada pioneira do modelo moderno de publicação na indústria dos videojogos.
+
+Ao longo dos anos, a Activision publicou algumas das franquias mais reconhecidas, incluindo Call of Duty, Tony Hawk’s Pro Skater, Guitar Hero, Crash Bandicoot e Spyro the Dragon. Estes jogos foram lançados em diversas plataformas, desde computadores e consolas antigas até sistemas modernos como PlayStation, Xbox, consolas Nintendo e PC.
+
+Atualmente parte da Activision Blizzard e posteriormente integrada na Microsoft, a Activision continua a ser uma das editoras mais influentes da história dos videojogos.</CustomColDescription>
+
+<CustomColDescription lang="nl">Activision is een van de eerste onafhankelijke videogame-uitgevers, opgericht in 1979 en oorspronkelijk bekend van games voor de Atari 2600. Het bedrijf wordt beschouwd als een pionier van het moderne publicatiemodel in de game-industrie.
+
+Door de jaren heen heeft Activision enkele van de meest bekende gamefranchises uitgebracht, waaronder Call of Duty, Tony Hawk’s Pro Skater, Guitar Hero, Crash Bandicoot en Spyro the Dragon. Deze titels verschenen op een breed scala aan platforms, van vroege computers en consoles tot moderne systemen zoals PlayStation, Xbox, Nintendo-consoles en PC.
+
+Tegenwoordig onderdeel van Activision Blizzard en later geïntegreerd in Microsoft, blijft Activision een van de meest invloedrijke uitgevers in de geschiedenis van videogames.</CustomColDescription>
+
+<CustomColDescription lang="ja">Activisionは、1979年に設立された初期のサードパーティ製ゲームパブリッシャーの一つであり、当初はAtari 2600向けタイトルで知られていました。同社は現代のゲーム出版モデルの先駆者として広く認識されています。
+
+これまでにCall of Duty、Tony Hawk’s Pro Skater、Guitar Hero、Crash Bandicoot、Spyro the Dragonなど、数多くの有名シリーズを手がけてきました。これらのタイトルは、初期のコンピュータや家庭用ゲーム機から、PlayStation、Xbox、Nintendo、PCなどの現代プラットフォームまで幅広く展開されています。
+
+現在はActivision Blizzardを経てMicrosoftの一部となり、Activisionは複数世代にわたるタイトルを展開する、ゲーム業界で最も影響力のあるパブリッシャーの一つであり続けています。</CustomColDescription>
+
+</variables>
+</theme>

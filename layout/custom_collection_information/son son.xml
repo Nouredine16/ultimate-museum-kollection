@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>SonSon</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>SonSon is Capcom’s early platform line, loosely inspired by Journey to the West and built around auto-scrolling action, fireball attacks and co-op play. It began with SonSon (1984, arcade), then was adapted for Famicom in Japan.
+
+The follow-up was SonSon II (1989, PC Engine), which reworked the series into a different fantasy action style closer to Black Tiger than the original arcade game. Beyond these two main entries, SonSon mostly lived on through ports, compilations and cameos in later Capcom games.</CustomColDescription>
+
+<CustomColDescription lang="fr">SonSon est l’une des premières séries de plates-formes de Capcom, librement inspirée de Journey to the West et construite autour d’une action à défilement automatique, d’attaques de boules de feu et du jeu en coopération. Elle a commencé avec SonSon (1984, arcade), puis a été adaptée sur Famicom au Japon.
+
+Sa suite est SonSon II (1989, PC Engine), qui a retravaillé la série dans un style d’action-fantasy différent, plus proche de Black Tiger que du jeu d’arcade original. Au-delà de ces deux épisodes principaux, SonSon a surtout continué à vivre à travers des portages, des compilations et des apparitions dans d’autres jeux Capcom.</CustomColDescription>
+
+<CustomColDescription lang="es">SonSon es una de las primeras series de plataformas de Capcom, inspirada libremente en Journey to the West y construida alrededor de acción con desplazamiento automático, ataques de bolas de fuego y juego cooperativo. Comenzó con SonSon (1984, arcade), y después fue adaptado a Famicom en Japón.
+
+La secuela fue SonSon II (1989, PC Engine), que rehízo la serie con un estilo de acción y fantasía diferente, más cercano a Black Tiger que al arcade original. Más allá de esas dos entregas principales, SonSon siguió viviendo sobre todo a través de conversiones, recopilaciones y cameos en otros juegos de Capcom.</CustomColDescription>
+
+<CustomColDescription lang="it">SonSon è una delle prime serie platform di Capcom, liberamente ispirata a Journey to the West e costruita attorno ad azione auto-scrolling, attacchi con palle di fuoco e cooperativa. Iniziň con SonSon (1984, arcade), poi fu adattato per Famicom in Giappone.
+
+Il seguito fu SonSon II (1989, PC Engine), che rielaborò la serie in uno stile fantasy action differente, più vicino a Black Tiger che al gioco arcade originale. Oltre a questi due episodi principali, SonSon è sopravvissuto soprattutto tramite porting, compilation e cameo in altri giochi Capcom.</CustomColDescription>
+
+<CustomColDescription lang="pt">SonSon é uma das primeiras séries de plataformas da Capcom, livremente inspirada em Journey to the West e construída em torno de ação com deslocamento automático, ataques com bolas de fogo e jogo cooperativo. Começou com SonSon (1984, arcade), e depois foi adaptado para Famicom no Japão.
+
+A continuação foi SonSon II (1989, PC Engine), que retrabalhou a série num estilo de ação e fantasia diferente, mais próximo de Black Tiger do que do jogo arcade original. Para além dessas duas entradas principais, SonSon sobreviveu sobretudo através de conversões, compilações e participações especiais em outros jogos da Capcom.</CustomColDescription>
+
+<CustomColDescription lang="de">SonSon ist eine von Capcoms frühen Platform-Reihen, lose von Journey to the West inspiriert und aufgebaut um automatisch scrollende Action, Feuerball-Angriffe und Koop-Spiel. Sie begann mit SonSon (1984, Arcade) und wurde danach in Japan für das Famicom umgesetzt.
+
+Der Nachfolger war SonSon II (1989, PC Engine), das die Reihe in einen anderen Fantasy-Action-Stil umarbeitete, der näher an Black Tiger als am ursprünglichen Arcade-Spiel lag. Über diese beiden Hauptteile hinaus lebte SonSon vor allem durch Portierungen, Compilations und Cameos in späteren Capcom-Spielen weiter.</CustomColDescription>
+
+<CustomColDescription lang="ru">SonSon - это одна из ранних платформенных серий Capcom, свободно вдохновлённая Journey to the West и построенная вокруг авто-скроллинга, огненных атак и кооперативной игры. Она началась с SonSon (1984, arcade), а затем была адаптирована для Famicom в Японии.
+
+Продолжением стала SonSon II (1989, PC Engine), которая переработала серию в другой fantasy-action стиль, более близкий к Black Tiger, чем к оригинальной аркадной игре. Помимо этих двух основных выпусков, SonSon в основном продолжала жить через порты, сборники и камео в более поздних играх Capcom.</CustomColDescription>
+
+<CustomColDescription lang="pl">SonSon to jedna z wczesnych serii platformowych Capcomu, luźno inspirowana Journey to the West i oparta na auto-scrollingu, atakach kulami ognia oraz rozgrywce kooperacyjnej. Zaczęła się od SonSon (1984, arcade), a następnie została przeniesiona na Famicoma w Japonii.
+
+Kontynuacją było SonSon II (1989, PC Engine), które przerobiło serię na inny styl fantasy action, bliższy Black Tiger niż oryginalnej grze arcade. Poza tymi dwiema głównymi odsłonami SonSon przetrwało głównie dzięki portom, kompilacjom i cameo w późniejszych grach Capcomu.</CustomColDescription>
+
+<CustomColDescription lang="ja">SonSonは、Journey to the Westにゆるく着想を得たCapcom初期のプラットフォームシリーズで、自動スクロールアクション、火の玉攻撃、協力プレイを軸にしています。SonSon (1984, arcade) から始まり、その後に日本でFamicom版が発売されました。
+
+続編のSonSon II (1989, PC Engine) は、初代アーケード版よりもBlack Tigerに近い別系統のファンタジーアクションへと作り直されました。この2本の主要作以外では、SonSonの名前は主に移植版、コンピレーション、そして後年のCapcom作品でのカメオ出演によって残っていきました。</CustomColDescription>
+
+</variables>
+</theme>

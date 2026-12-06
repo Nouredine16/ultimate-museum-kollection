@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Yu Yu Hakusho</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Shueisha</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Yu Yu Hakusho is a game collection based on Yoshihiro Togashi's Japanese manga and anime, centered on spirit detective Yusuke Urameshi, supernatural battles and tournament arcs. Early adaptations include Yu Yu Hakusho (1993, Game Boy), Yu Yu Hakusho: Yamishoubu!! Ankoku Bujutsukai (1993, NES) and Yu Yu Hakusho (1993, Super Famicom).
+
+The license became especially visible through fighting games such as Yu Yu Hakusho: Makyo Toitsusen (1994, Mega Drive), Yu Yu Hakusho Final: Makai Saikyou Retsuden (1995, Super Famicom) and Yu Yu Hakusho: Dark Tournament (2004, PS2). Later appearances mainly kept the series active through crossover anime games.</CustomColDescription>
+
+<CustomColDescription lang="fr">Yu Yu Hakusho est une collection de jeux basée sur le manga et l'anime japonais de Yoshihiro Togashi, centrée sur le détective spirituel Yusuke Urameshi, les combats surnaturels et les arcs de tournoi. Les premières adaptations incluent Yu Yu Hakusho (1993, Game Boy), Yu Yu Hakusho: Yamishoubu!! Ankoku Bujutsukai (1993, NES) et Yu Yu Hakusho (1993, Super Famicom).
+
+La licence devient particulièrement visible grâce à des jeux de combat comme Yu Yu Hakusho: Makyo Toitsusen (1994, Mega Drive), Yu Yu Hakusho Final: Makai Saikyou Retsuden (1995, Super Famicom) et Yu Yu Hakusho: Dark Tournament (2004, PS2). Les apparitions suivantes maintiennent surtout la série active via des jeux anime crossover.</CustomColDescription>
+
+<CustomColDescription lang="es">Yu Yu Hakusho es una colección de juegos basada en el manga y anime japonés de Yoshihiro Togashi, centrada en el detective espiritual Yusuke Urameshi, combates sobrenaturales y arcos de torneo. Las primeras adaptaciones incluyen Yu Yu Hakusho (1993, Game Boy), Yu Yu Hakusho: Yamishoubu!! Ankoku Bujutsukai (1993, NES) y Yu Yu Hakusho (1993, Super Famicom).
+
+La licencia se hizo especialmente visible mediante juegos de lucha como Yu Yu Hakusho: Makyo Toitsusen (1994, Mega Drive), Yu Yu Hakusho Final: Makai Saikyou Retsuden (1995, Super Famicom) y Yu Yu Hakusho: Dark Tournament (2004, PS2). Las apariciones posteriores mantuvieron principalmente la serie activa mediante juegos anime crossover.</CustomColDescription>
+
+<CustomColDescription lang="it">Yu Yu Hakusho è una raccolta di giochi basata sul manga e anime giapponese di Yoshihiro Togashi, centrata sul detective spirituale Yusuke Urameshi, battaglie soprannaturali e archi di torneo. I primi adattamenti includono Yu Yu Hakusho (1993, Game Boy), Yu Yu Hakusho: Yamishoubu!! Ankoku Bujutsukai (1993, NES) e Yu Yu Hakusho (1993, Super Famicom).
+
+La licenza diventa particolarmente visibile attraverso giochi di combattimento come Yu Yu Hakusho: Makyo Toitsusen (1994, Mega Drive), Yu Yu Hakusho Final: Makai Saikyou Retsuden (1995, Super Famicom) e Yu Yu Hakusho: Dark Tournament (2004, PS2). Le apparizioni successive hanno mantenuto la serie attiva soprattutto tramite giochi anime crossover.</CustomColDescription>
+
+<CustomColDescription lang="pt">Yu Yu Hakusho é uma coleção de jogos baseada no manga e anime japonês de Yoshihiro Togashi, centrada no detetive espiritual Yusuke Urameshi, batalhas sobrenaturais e arcos de torneio. As primeiras adaptações incluem Yu Yu Hakusho (1993, Game Boy), Yu Yu Hakusho: Yamishoubu!! Ankoku Bujutsukai (1993, NES) e Yu Yu Hakusho (1993, Super Famicom).
+
+A licença tornou-se especialmente visível através de jogos de luta como Yu Yu Hakusho: Makyo Toitsusen (1994, Mega Drive), Yu Yu Hakusho Final: Makai Saikyou Retsuden (1995, Super Famicom) e Yu Yu Hakusho: Dark Tournament (2004, PS2). As aparições posteriores mantiveram sobretudo a série ativa através de jogos anime crossover.</CustomColDescription>
+
+<CustomColDescription lang="de">Yu Yu Hakusho ist eine Spielesammlung auf Basis des japanischen Mangas und Animes von Yoshihiro Togashi, zentriert auf den Geisterdetektiv Yusuke Urameshi, übernatürliche Kämpfe und Turnierhandlungen. Frühe Umsetzungen umfassen Yu Yu Hakusho (1993, Game Boy), Yu Yu Hakusho: Yamishoubu!! Ankoku Bujutsukai (1993, NES) und Yu Yu Hakusho (1993, Super Famicom).
+
+Die Lizenz wurde besonders durch Kampfspiele wie Yu Yu Hakusho: Makyo Toitsusen (1994, Mega Drive), Yu Yu Hakusho Final: Makai Saikyou Retsuden (1995, Super Famicom) und Yu Yu Hakusho: Dark Tournament (2004, PS2) sichtbar. Spätere Auftritte hielten die Serie vor allem durch Anime-Crossover-Spiele aktiv.</CustomColDescription>
+
+<CustomColDescription lang="ru">Yu Yu Hakusho - это коллекция игр по мотивам японской манги и anime Yoshihiro Togashi, сосредоточенная на духовном детективе Yusuke Urameshi, supernatural battles и tournament arcs. Ранние адаптации включают Yu Yu Hakusho (1993, Game Boy), Yu Yu Hakusho: Yamishoubu!! Ankoku Bujutsukai (1993, NES) и Yu Yu Hakusho (1993, Super Famicom).
+
+Лицензия стала особенно заметной благодаря файтингам, таким как Yu Yu Hakusho: Makyo Toitsusen (1994, Mega Drive), Yu Yu Hakusho Final: Makai Saikyou Retsuden (1995, Super Famicom) и Yu Yu Hakusho: Dark Tournament (2004, PS2). Поздние появления в основном поддерживали серию через crossover anime games.</CustomColDescription>
+
+<CustomColDescription lang="pl">Yu Yu Hakusho to kolekcja gier oparta na japońskiej mandze i anime Yoshihiro Togashiego, skupiona na duchowym detektywie Yusuke Urameshi, supernatural battles i tournament arcs. Wczesne adaptacje obejmują Yu Yu Hakusho (1993, Game Boy), Yu Yu Hakusho: Yamishoubu!! Ankoku Bujutsukai (1993, NES) i Yu Yu Hakusho (1993, Super Famicom).
+
+Licencja stała się szczególnie widoczna dzięki bijatykom takim jak Yu Yu Hakusho: Makyo Toitsusen (1994, Mega Drive), Yu Yu Hakusho Final: Makai Saikyou Retsuden (1995, Super Famicom) i Yu Yu Hakusho: Dark Tournament (2004, PS2). Późniejsze występy głównie utrzymywały serię aktywną przez crossover anime games.</CustomColDescription>
+
+<CustomColDescription lang="ja">Yu Yu Hakushoは、冨樫義博の日本の漫画とanimeを基にしたゲームコレクションで、霊界探偵Yusuke Urameshi、supernatural battles、tournament arcsを中心にしている。初期の適応作にはYu Yu Hakusho (1993, Game Boy)、Yu Yu Hakusho: Yamishoubu!! Ankoku Bujutsukai (1993, NES)、Yu Yu Hakusho (1993, Super Famicom)がある。
+
+このライセンスはYu Yu Hakusho: Makyo Toitsusen (1994, Mega Drive)、Yu Yu Hakusho Final: Makai Saikyou Retsuden (1995, Super Famicom)、Yu Yu Hakusho: Dark Tournament (2004, PS2)などの格闘ゲームで特に目立つようになった。後の登場は主にcrossover anime gamesを通じてシリーズを維持した。</CustomColDescription>
+
+</variables>
+</theme>

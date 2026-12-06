@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Jagged Alliance</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Madlab Software</CustomColManufacturer>
+
+<CustomColRegion>ca</CustomColRegion>
+
+<CustomColDescription>Jagged Alliance builds tactical mercenary warfare around turn-based combat, squad management, and a gritty modern military tone on DOS, Windows, Linux, and later consoles. Key titles include Jagged Alliance (1995) on DOS, Jagged Alliance 2 (1999) on Windows, Jagged Alliance 2: Unfinished Business (2000), and Jagged Alliance 3 (2023) on PC, PS4, PS5, Xbox One, and Xbox Series X/S.
+
+Mercenary personalities, sector-based strategy, and demanding tactical firefights define the line, with Jagged Alliance 2 as the classic core entry and Jagged Alliance 3 as the main modern revival.</CustomColDescription>
+
+<CustomColDescription lang="fr">Jagged Alliance construit sa guerre tactique de mercenaires autour du combat au tour par tour, de la gestion d'escouade, et d'un ton militaire moderne plus rude sur DOS, Windows, Linux, puis plus tard sur consoles. Les titres majeurs incluent Jagged Alliance (1995) sur DOS, Jagged Alliance 2 (1999) sur Windows, Jagged Alliance 2: Unfinished Business (2000), et Jagged Alliance 3 (2023) sur PC, PS4, PS5, Xbox One, et Xbox Series X/S.
+
+Les personnalités des mercenaires, la stratégie par secteurs, et des fusillades tactiques exigeantes définissent la ligne, avec Jagged Alliance 2 comme entrée classique centrale et Jagged Alliance 3 comme principale relance moderne.</CustomColDescription>
+
+<CustomColDescription lang="es">Jagged Alliance construye su guerra táctica de mercenarios alrededor de combate por turnos, gestión de escuadras y un tono militar moderno más duro en DOS, Windows, Linux, y más tarde consolas. Entre los títulos clave están Jagged Alliance (1995) en DOS, Jagged Alliance 2 (1999) en Windows, Jagged Alliance 2: Unfinished Business (2000), y Jagged Alliance 3 (2023) en PC, PS4, PS5, Xbox One, y Xbox Series X/S.
+
+Las personalidades de los mercenarios, la estrategia por sectores y los tiroteos tácticos exigentes definen la línea, con Jagged Alliance 2 como la entrada clásica central y Jagged Alliance 3 como el principal renacimiento moderno.</CustomColDescription>
+
+<CustomColDescription lang="it">Jagged Alliance costruisce la sua guerra tattica di mercenari attorno a combattimento a turni, gestione della squadra e un tono militare moderno più duro su DOS, Windows, Linux, e più tardi console. I titoli principali includono Jagged Alliance (1995) su DOS, Jagged Alliance 2 (1999) su Windows, Jagged Alliance 2: Unfinished Business (2000), e Jagged Alliance 3 (2023) su PC, PS4, PS5, Xbox One, e Xbox Series X/S.
+
+Le personalità dei mercenari, la strategia a settori e gli scontri a fuoco tattici impegnativi definiscono la linea, con Jagged Alliance 2 come voce classica centrale e Jagged Alliance 3 come principale rilancio moderno.</CustomColDescription>
+
+<CustomColDescription lang="pt">Jagged Alliance constrói sua guerra tática de mercenários em torno de combate por turnos, gestão de esquadrão e um tom militar moderno mais duro em DOS, Windows, Linux, e depois também em consoles. Entre os principais títulos estão Jagged Alliance (1995) no DOS, Jagged Alliance 2 (1999) no Windows, Jagged Alliance 2: Unfinished Business (2000), e Jagged Alliance 3 (2023) no PC, PS4, PS5, Xbox One, e Xbox Series X/S.
+
+As personalidades dos mercenários, a estratégia por setores e os tiroteios táticos exigentes definem a linha, com Jagged Alliance 2 como a entrada clássica central e Jagged Alliance 3 como o principal renascimento moderno.</CustomColDescription>
+
+<CustomColDescription lang="de">Jagged Alliance baut seinen taktischen Söldnerkrieg auf rundenbasiertem Kampf, Truppverwaltung und einem rauen modernen Militärton auf DOS, Windows, Linux und später Konsolen auf. Zu den wichtigsten Titeln gehören Jagged Alliance (1995) auf DOS, Jagged Alliance 2 (1999) auf Windows, Jagged Alliance 2: Unfinished Business (2000) und Jagged Alliance 3 (2023) auf PC, PS4, PS5, Xbox One und Xbox Series X/S.
+
+Söldnerpersönlichkeiten, sektorbasierte Strategie und fordernde taktische Feuergefechte prägen die Reihe, mit Jagged Alliance 2 als klassischem Kerntitel und Jagged Alliance 3 als der wichtigsten modernen Wiederbelebung.</CustomColDescription>
+
+<CustomColDescription lang="ru">Jagged Alliance строит свою тактическую войну наемников вокруг пошагового боя, управления отрядом и более жесткого современного военного тона на DOS, Windows, Linux, а позже и на консолях. Ключевые игры включают Jagged Alliance (1995) на DOS, Jagged Alliance 2 (1999) на Windows, Jagged Alliance 2: Unfinished Business (2000), и Jagged Alliance 3 (2023) на PC, PS4, PS5, Xbox One, и Xbox Series X/S.
+
+Личности наемников, стратегия по секторам и требовательные тактические перестрелки определяют эту линию, с Jagged Alliance 2 как классической центральной частью и Jagged Alliance 3 как главным современным возрождением.</CustomColDescription>
+
+<CustomColDescription lang="pl">Jagged Alliance buduje swoją taktyczną wojnę najemników wokół walki turowej, zarządzania drużyną i surowszego nowoczesnego tonu militarnego na DOS, Windows, Linux, a później także na konsolach. Do kluczowych tytułów należą Jagged Alliance (1995) na DOS, Jagged Alliance 2 (1999) na Windows, Jagged Alliance 2: Unfinished Business (2000), oraz Jagged Alliance 3 (2023) na PC, PS4, PS5, Xbox One, i Xbox Series X/S.
+
+Osobowości najemników, strategia sektorowa i wymagające taktyczne wymiany ognia definiują tę linię, z Jagged Alliance 2 jako klasycznym centralnym tytułem i Jagged Alliance 3 jako głównym nowoczesnym odrodzeniem.</CustomColDescription>
+
+<CustomColDescription lang="ja">Jagged Alliance は、Turn-Based Combat、Squad Management、そして硬派な Modern Military Tone を軸に、DOS、Windows、Linux、さらに後の Console で Tactical Mercenary Warfare を展開している。主な作品には Jagged Alliance (1995)、Jagged Alliance 2 (1999)、Jagged Alliance 2: Unfinished Business (2000)、そして PC、PS4、PS5、Xbox One、Xbox Series X/S の Jagged Alliance 3 (2023) がある。
+
+Mercenary Personality、Sector-Based Strategy、そして手強い Tactical Firefight がこのラインを特徴づけており、Jagged Alliance 2 が古典的な中心作、Jagged Alliance 3 が主な現代的 Revival となっている。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>gb</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Dragon 64 is a home computer manufactured by Dragon Data Ltd, a Welsh company based in Port Talbot, Wales. Released in 1983, it is the upgraded successor to the Dragon 32 (1982) with doubled RAM and an added RS-232 serial port.
+
+The Dragon 64 features a Motorola 6809E CPU at 0.89 MHz, 64 KB RAM, 16 KB ROM containing Microsoft Extended Color BASIC, a Motorola MC6847 VDG (text 32×16, graphics up to 256×192), and single-channel sound via a 6-bit DAC. Storage includes a cassette interface (1500 baud) and optional floppy disk drives (DragonDOS). The key upgrade over the Dragon 32 is the built-in RS-232C serial port for modems and printers.
+
+The Dragon 32/64 is architecturally very similar to the TRS-80 Color Computer (CoCo), as both use the same Motorola reference design: 6809E CPU, MC6847 VDG, MC6883 SAM, and Microsoft BASIC. Many CoCo programs run on the Dragon with minimal modification. The Dragon 64 can also run OS-9 Level 1, a real-time multitasking Unix-like operating system.
+
+Dragon Data went into receivership in June 1984 due to intense competition from the ZX Spectrum, Commodore 64, and Amstrad CPC, a limited software library, and the bankruptcy of parent company Mettoy. The rights were acquired by Eurohard S.A. in Spain, which continued manufacturing the machine as the Dragon 200 for the Spanish market until approximately 1985.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Dragon 64 to komputer domowy produkowany przez Dragon Data Ltd, walijską firmę z siedzibą w Port Talbot w Walii. Wydany w 1983 roku, jest ulepszonym następcą Dragon 32 (1982), z podwojoną pamięcią RAM i dodanym portem szeregowym RS-232.
+
+Dragon 64 jest wyposażony w procesor Motorola 6809E taktowany zegarem 0,89 MHz, 64 KB RAM, 16 KB ROM zawierające Microsoft Extended Color BASIC, układ wideo Motorola MC6847 VDG (tekst 32×16, grafika do 256×192) oraz jednokanałowy dźwięk przez 6-bitowy DAC. Nośniki danych obejmują interfejs kasetowy (1500 bodów) oraz opcjonalne stacje dyskietek (DragonDOS). Kluczową modernizacją względem Dragon 32 jest wbudowany port szeregowy RS-232C do modemów i drukarek.
+
+Dragon 32/64 jest architektonicznie bardzo podobny do TRS-80 Color Computer (CoCo), ponieważ oba komputery korzystają z tego samego projektu referencyjnego Motoroli: procesora 6809E, układu MC6847 VDG, MC6883 SAM oraz Microsoft BASIC. Wiele programów z CoCo działa na Dragonie po minimalnych modyfikacjach. Dragon 64 może również uruchamiać OS-9 Level 1, wielozadaniowy system operacyjny czasu rzeczywistego podobny do Uniksa.
+
+Dragon Data trafiło pod zarząd komisaryczny w czerwcu 1984 roku z powodu silnej konkurencji ze strony ZX Spectrum, Commodore 64 i Amstrad CPC, ograniczonej biblioteki oprogramowania oraz bankructwa spółki macierzystej Mettoy. Prawa przejęła hiszpańska firma Eurohard S.A., która kontynuowała produkcję jako Dragon 200 na rynek hiszpański do około 1985 roku.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Dragon 64 - домашний компьютер, выпускавшийся компанией Dragon Data Ltd, валлийской фирмой из города Порт-Толбот в Уэльсе. Он вышел в 1983 году и стал улучшенным преемником Dragon 32 (1982), получив вдвое больше оперативной памяти и дополнительный последовательный порт RS-232.
+
+Dragon 64 оснащён процессором Motorola 6809E с частотой 0,89 МГц, 64 КБ RAM, 16 КБ ROM с Microsoft Extended Color BASIC, видеочипом Motorola MC6847 VDG (текст 32×16, графика до 256×192) и одноканальным звуком через 6-битный DAC. Для хранения данных использовались кассетный интерфейс (1500 бод) и дополнительные дисководы гибких дисков (DragonDOS). Главным улучшением по сравнению с Dragon 32 стал встроенный последовательный порт RS-232C для модемов и принтеров.
+
+Dragon 32/64 архитектурно очень близок к TRS-80 Color Computer (CoCo), поскольку оба компьютера используют один и тот же эталонный проект Motorola: процессор 6809E, MC6847 VDG, MC6883 SAM и Microsoft BASIC. Многие программы CoCo запускаются на Dragon с минимальными изменениями. Dragon 64 также может работать с OS-9 Level 1, многозадачной операционной системой реального времени, похожей на Unix.
+
+Dragon Data перешла под внешнее управление в июне 1984 года из-за сильной конкуренции со стороны ZX Spectrum, Commodore 64 и Amstrad CPC, ограниченной библиотеки программ и банкротства материнской компании Mettoy. Права приобрела испанская Eurohard S.A., которая продолжила выпуск компьютера как Dragon 200 для испанского рынка примерно до 1985 года.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El Dragon 64 es un ordenador doméstico fabricado por Dragon Data Ltd, una empresa galesa con sede en Port Talbot, Gales. Lanzado en 1983, es el sucesor mejorado del Dragon 32 (1982), con el doble de RAM y un puerto serie RS-232 añadido.
+
+El Dragon 64 cuenta con una CPU Motorola 6809E a 0,89 MHz, 64 KB de RAM, 16 KB de ROM con Microsoft Extended Color BASIC, un VDG Motorola MC6847 (texto 32×16, gráficos de hasta 256×192) y sonido monocanal mediante un DAC de 6 bits. El almacenamiento incluye una interfaz de casete (1500 baudios) y unidades de disquete opcionales (DragonDOS). La mejora clave frente al Dragon 32 es el puerto serie RS-232C integrado para módems e impresoras.
+
+El Dragon 32/64 es arquitectónicamente muy similar al TRS-80 Color Computer (CoCo), ya que ambos usan el mismo diseño de referencia de Motorola: CPU 6809E, MC6847 VDG, MC6883 SAM y Microsoft BASIC. Muchos programas de CoCo funcionan en el Dragon con modificaciones mínimas. El Dragon 64 también puede ejecutar OS-9 Level 1, un sistema operativo multitarea en tiempo real similar a Unix.
+
+Dragon Data entró en administración judicial en junio de 1984 debido a la fuerte competencia del ZX Spectrum, Commodore 64 y Amstrad CPC, a una biblioteca de software limitada y a la quiebra de su empresa matriz Mettoy. Los derechos fueron adquiridos por Eurohard S.A. en España, que continuó fabricando la máquina como Dragon 200 para el mercado español hasta aproximadamente 1985.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der Dragon 64 ist ein Heimcomputer von Dragon Data Ltd, einem walisischen Unternehmen mit Sitz in Port Talbot, Wales. Er erschien 1983 und ist der verbesserte Nachfolger des Dragon 32 (1982), mit verdoppeltem RAM und einem zusätzlichen seriellen RS-232-Anschluss.
+
+Der Dragon 64 besitzt eine Motorola 6809E CPU mit 0,89 MHz, 64 KB RAM, 16 KB ROM mit Microsoft Extended Color BASIC, einen Motorola MC6847 VDG (Text 32×16, Grafik bis 256×192) und einkanaligen Sound über einen 6-Bit-DAC. Zur Datenspeicherung dienen ein Kassetteninterface (1500 Baud) und optionale Diskettenlaufwerke (DragonDOS). Die wichtigste Neuerung gegenüber dem Dragon 32 ist der integrierte serielle RS-232C-Anschluss für Modems und Drucker.
+
+Der Dragon 32/64 ist architektonisch dem TRS-80 Color Computer (CoCo) sehr ähnlich, da beide denselben Motorola-Referenzentwurf nutzen: 6809E CPU, MC6847 VDG, MC6883 SAM und Microsoft BASIC. Viele CoCo-Programme laufen mit minimalen Änderungen auf dem Dragon. Der Dragon 64 kann außerdem OS-9 Level 1 ausführen, ein echtzeitfähiges, multitaskingfähiges Unix-ähnliches Betriebssystem.
+
+Dragon Data ging im Juni 1984 aufgrund der starken Konkurrenz durch ZX Spectrum, Commodore 64 und Amstrad CPC, einer begrenzten Softwarebibliothek und der Insolvenz der Muttergesellschaft Mettoy in Konkursverwaltung. Die Rechte wurden von Eurohard S.A. in Spanien übernommen, das den Computer als Dragon 200 für den spanischen Markt bis etwa 1985 weiter produzierte.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le Dragon 64 est un ordinateur domestique fabriqué par Dragon Data Ltd, une société galloise basée à Port Talbot, au pays de Galles. Sorti en 1983, il est le successeur amélioré du Dragon 32 (1982), avec une RAM doublée et un port série RS-232 ajouté.
+
+Le Dragon 64 dispose d’un processeur Motorola 6809E à 0,89 MHz, de 64 KB de RAM, de 16 KB de ROM contenant Microsoft Extended Color BASIC, d’un Motorola MC6847 VDG (texte 32×16, graphismes jusqu’à 256×192) et d’un son monocanal via un DAC 6 bits. Le stockage comprend une interface cassette (1500 bauds) et des lecteurs de disquettes optionnels (DragonDOS). L’amélioration principale par rapport au Dragon 32 est le port série RS-232C intégré pour les modems et les imprimantes.
+
+Le Dragon 32/64 est architecturalement très proche du TRS-80 Color Computer (CoCo), car les deux machines utilisent le même design de référence Motorola : processeur 6809E, MC6847 VDG, MC6883 SAM et Microsoft BASIC. De nombreux programmes CoCo fonctionnent sur Dragon avec des modifications minimes. Le Dragon 64 peut aussi exécuter OS-9 Level 1, un système d’exploitation multitâche en temps réel de type Unix.
+
+Dragon Data est placé en redressement judiciaire en juin 1984 à cause de la forte concurrence du ZX Spectrum, du Commodore 64 et de l’Amstrad CPC, d’une bibliothèque logicielle limitée et de la faillite de sa société mère Mettoy. Les droits sont acquis par Eurohard S.A. en Espagne, qui poursuit la fabrication sous le nom Dragon 200 pour le marché espagnol jusqu’environ 1985.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Dragon 64 è un home computer prodotto da Dragon Data Ltd, un’azienda gallese con sede a Port Talbot, in Galles. Uscito nel 1983, è il successore potenziato del Dragon 32 (1982), con RAM raddoppiata e una porta seriale RS-232 aggiunta.
+
+Il Dragon 64 include una CPU Motorola 6809E a 0,89 MHz, 64 KB di RAM, 16 KB di ROM con Microsoft Extended Color BASIC, un Motorola MC6847 VDG (testo 32×16, grafica fino a 256×192) e audio mono tramite DAC a 6 bit. L’archiviazione comprende un’interfaccia a cassette (1500 baud) e unità floppy opzionali (DragonDOS). L’aggiornamento principale rispetto al Dragon 32 è la porta seriale RS-232C integrata per modem e stampanti.
+
+Il Dragon 32/64 è architettonicamente molto simile al TRS-80 Color Computer (CoCo), poiché entrambi usano lo stesso progetto di riferimento Motorola: CPU 6809E, MC6847 VDG, MC6883 SAM e Microsoft BASIC. Molti programmi CoCo funzionano sul Dragon con modifiche minime. Il Dragon 64 può anche eseguire OS-9 Level 1, un sistema operativo multitasking in tempo reale simile a Unix.
+
+Dragon Data entrò in amministrazione controllata nel giugno 1984 a causa della forte concorrenza di ZX Spectrum, Commodore 64 e Amstrad CPC, di una libreria software limitata e del fallimento della società madre Mettoy. I diritti furono acquisiti da Eurohard S.A. in Spagna, che continuò a produrre la macchina come Dragon 200 per il mercato spagnolo fino a circa il 1985.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O Dragon 64 é um computador doméstico fabricado pela Dragon Data Ltd, uma empresa galesa sediada em Port Talbot, no País de Gales. Lançado em 1983, é o sucessor melhorado do Dragon 32 (1982), com o dobro de RAM e uma porta serial RS-232 adicionada.
+
+O Dragon 64 possui uma CPU Motorola 6809E a 0,89 MHz, 64 KB de RAM, 16 KB de ROM com Microsoft Extended Color BASIC, um Motorola MC6847 VDG (texto 32×16, gráficos até 256×192) e som monocanal através de um DAC de 6 bits. O armazenamento inclui uma interface de cassete (1500 bauds) e unidades de disquete opcionais (DragonDOS). A principal melhoria em relação ao Dragon 32 é a porta serial RS-232C integrada para modems e impressoras.
+
+O Dragon 32/64 é arquitetonicamente muito semelhante ao TRS-80 Color Computer (CoCo), pois ambos usam o mesmo projeto de referência da Motorola: CPU 6809E, MC6847 VDG, MC6883 SAM e Microsoft BASIC. Muitos programas do CoCo funcionam no Dragon com modificações mínimas. O Dragon 64 também pode executar o OS-9 Level 1, um sistema operacional multitarefa em tempo real semelhante ao Unix.
+
+A Dragon Data entrou em administração judicial em junho de 1984 devido à forte concorrência do ZX Spectrum, Commodore 64 e Amstrad CPC, a uma biblioteca de software limitada e à falência da empresa-mãe Mettoy. Os direitos foram adquiridos pela Eurohard S.A. na Espanha, que continuou a fabricar a máquina como Dragon 200 para o mercado espanhol até aproximadamente 1985.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Dragon 64 is een homecomputer die werd geproduceerd door Dragon Data Ltd, een Welsh bedrijf gevestigd in Port Talbot, Wales. Hij verscheen in 1983 en is de verbeterde opvolger van de Dragon 32 (1982), met dubbel zoveel RAM en een toegevoegde RS-232 seriële poort.
+
+De Dragon 64 heeft een Motorola 6809E CPU op 0,89 MHz, 64 KB RAM, 16 KB ROM met Microsoft Extended Color BASIC, een Motorola MC6847 VDG (tekst 32×16, graphics tot 256×192) en enkelkanaals geluid via een 6-bit DAC. Opslag gebeurt via een cassette-interface (1500 baud) en optionele floppy-drives (DragonDOS). De belangrijkste verbetering ten opzichte van de Dragon 32 is de ingebouwde RS-232C seriële poort voor modems en printers.
+
+De Dragon 32/64 lijkt architectonisch sterk op de TRS-80 Color Computer (CoCo), omdat beide computers hetzelfde Motorola-referentieontwerp gebruiken: 6809E CPU, MC6847 VDG, MC6883 SAM en Microsoft BASIC. Veel CoCo-programma’s werken op de Dragon met minimale aanpassingen. De Dragon 64 kan ook OS-9 Level 1 draaien, een realtime multitasking besturingssysteem dat op Unix lijkt.
+
+Dragon Data kwam in juni 1984 onder curatele te staan door hevige concurrentie van de ZX Spectrum, Commodore 64 en Amstrad CPC, een beperkte softwarebibliotheek en het faillissement van moederbedrijf Mettoy. De rechten werden overgenomen door Eurohard S.A. in Spanje, dat de machine als Dragon 200 voor de Spaanse markt bleef produceren tot ongeveer 1985.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Dragon 64は、ウェールズのポート・タルボットに拠点を置くDragon Data Ltdが製造したホームコンピューターです。1983年に発売され、Dragon 32（1982年）の強化版後継機として、RAMの倍増とRS-232シリアルポートの追加が行われました。
+
+Dragon 64は、0.89 MHzで動作するMotorola 6809E CPU、64 KB RAM、Microsoft Extended Color BASICを収録した16 KB ROM、Motorola MC6847 VDG（テキスト32×16、最大256×192のグラフィック）、6ビットDACによる単音サウンドを搭載しています。記録媒体はカセットインターフェース（1500ボー）と、オプションのフロッピーディスクドライブ（DragonDOS）に対応しています。Dragon 32からの主な強化点は、モデムやプリンター用のRS-232Cシリアルポートを内蔵したことです。
+
+Dragon 32/64は、TRS-80 Color Computer（CoCo）とアーキテクチャが非常に近く、どちらもMotorolaの同じリファレンス設計を使用しています: 6809E CPU、MC6847 VDG、MC6883 SAM、Microsoft BASICです。多くのCoCo用プログラムは、最小限の変更でDragon上でも動作します。Dragon 64は、リアルタイム・マルチタスク対応のUnix風OSであるOS-9 Level 1も実行できます。
+
+Dragon Dataは、ZX Spectrum、Commodore 64、Amstrad CPCとの激しい競争、限られたソフトウェアライブラリ、親会社Mettoyの破産により、1984年6月に管財人管理下に入りました。その権利はスペインのEurohard S.A.に取得され、同社はスペイン市場向けにDragon 200として約1985年まで製造を続けました。</SystemDescription>
+
+</variables>
+</theme>

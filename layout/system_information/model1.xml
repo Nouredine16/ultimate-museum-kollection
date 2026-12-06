@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>The Sega Model 1 is an arcade system board introduced in 1992 and Sega’s first hardware designed specifically for real-time 3D polygon graphics. Its custom geometry processors powered early flat-shaded 3D games, including linked racing cabinets and force-feedback machines.
+
+Its main hardware specifications were:
+&#160;&#160;&#160;&#160; - Main processor: 32-bit NEC V60 at 16 MHz
+&#160;&#160;&#160;&#160; - 3D coprocessor: Fujitsu MB86233 TGP
+&#160;&#160;&#160;&#160; - RAM: approximately 1,936 KB
+&#160;&#160;&#160;&#160; - Storage: title-specific ROM boards
+&#160;&#160;&#160;&#160; - Video: 496 × 384 pixels, 65,536 colors; up to 180,000 polygons per second
+&#160;&#160;&#160;&#160; - Audio: Motorola 68000 at 12 MHz; two 28-channel Sega MultiPCM chips at 8 MHz
+
+The Model 1’s arcade library included:
+&#160;&#160;&#160;&#160; - Virtua Racing (1992)
+&#160;&#160;&#160;&#160; - Virtua Formula (1992)
+&#160;&#160;&#160;&#160; - Virtua Fighter (1993)
+&#160;&#160;&#160;&#160; - Tecwar / NetMerc (1993)
+&#160;&#160;&#160;&#160; - Star Wars Arcade (1994)
+&#160;&#160;&#160;&#160; - Wing War (1994)
+&#160;&#160;&#160;&#160; - Wing War R360 (1994)
+
+Sega introduced Model 2 in 1993 as its next generation of arcade 3D hardware. Namco System 21 was a contemporary competitor. Sega and Sammy later combined to form Sega Sammy Holdings in 2004.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le Sega Model 1 est une carte système d’arcade lancée en 1992. Il s’agit du premier matériel de Sega conçu spécifiquement pour l’affichage de polygones 3D en temps réel. Ses processeurs géométriques dédiés ont permis de créer les premiers jeux 3D à ombrage plat, notamment des bornes de course reliées entre elles et des machines à retour de force.
+
+Ses principales caractéristiques techniques étaient les suivantes :
+&#160;&#160;&#160;&#160; - Processeur principal : NEC V60 32 bits à 16 MHz
+&#160;&#160;&#160;&#160; - Coprocesseur 3D : Fujitsu MB86233 TGP
+&#160;&#160;&#160;&#160; - Mémoire vive : environ 1 936 Ko
+&#160;&#160;&#160;&#160; - Stockage : cartes ROM propres à chaque jeu
+&#160;&#160;&#160;&#160; - Vidéo : 496 × 384 pixels, 65 536 couleurs ; jusqu’à 180 000 polygones par seconde
+&#160;&#160;&#160;&#160; - Audio : Motorola 68000 à 12 MHz ; deux puces Sega MultiPCM à 28 canaux, à 8 MHz
+
+La ludothèque arcade du Model 1 comprenait :
+&#160;&#160;&#160;&#160; - Virtua Racing (1992)
+&#160;&#160;&#160;&#160; - Virtua Formula (1992)
+&#160;&#160;&#160;&#160; - Virtua Fighter (1993)
+&#160;&#160;&#160;&#160; - Tecwar / NetMerc (1993)
+&#160;&#160;&#160;&#160; - Star Wars Arcade (1994)
+&#160;&#160;&#160;&#160; - Wing War (1994)
+&#160;&#160;&#160;&#160; - Wing War R360 (1994)
+
+Sega a lancé le Model 2 en 1993 pour prendre la relève dans le domaine de l’arcade 3D. Le Namco System 21 était un concurrent de la même époque. Sega et Sammy ont ensuite uni leurs activités pour former Sega Sammy Holdings en 2004.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Das Sega Model 1 ist eine Arcade-Systemplatine, die 1992 erschien. Es war Segas erste Hardware, die speziell für 3D-Polygon-Grafik in Echtzeit entwickelt wurde. Die eigens dafür vorgesehenen Geometrieprozessoren ermöglichten frühe 3D-Spiele mit flacher Schattierung, darunter vernetzte Rennspiel-Automaten und Geräte mit Force-Feedback.
+
+Die wichtigsten technischen Daten waren:
+&#160;&#160;&#160;&#160; - Hauptprozessor: 32-Bit-NEC-V60 mit 16 MHz
+&#160;&#160;&#160;&#160; - 3D-Koprozessor: Fujitsu MB86233 TGP
+&#160;&#160;&#160;&#160; - Arbeitsspeicher: ungefähr 1.936 KB
+&#160;&#160;&#160;&#160; - Speicher: spielspezifische ROM-Platinen
+&#160;&#160;&#160;&#160; - Video: 496 × 384 Pixel, 65.536 Farben; bis zu 180.000 Polygone pro Sekunde
+&#160;&#160;&#160;&#160; - Audio: Motorola 68000 mit 12 MHz; zwei Sega-MultiPCM-Chips mit 28 Kanälen und 8 MHz
+
+Zum Arcade-Spielangebot des Model 1 gehörten:
+&#160;&#160;&#160;&#160; - Virtua Racing (1992)
+&#160;&#160;&#160;&#160; - Virtua Formula (1992)
+&#160;&#160;&#160;&#160; - Virtua Fighter (1993)
+&#160;&#160;&#160;&#160; - Tecwar / NetMerc (1993)
+&#160;&#160;&#160;&#160; - Star Wars Arcade (1994)
+&#160;&#160;&#160;&#160; - Wing War (1994)
+&#160;&#160;&#160;&#160; - Wing War R360 (1994)
+
+1993 führte Sega das Model 2 als nächste Generation seiner 3D-Arcade-Hardware ein. Das Namco System 21 war ein zeitgenössischer Konkurrent. Sega und Sammy schlossen sich später zusammen und gründeten 2004 die Sega Sammy Holdings.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Sega Model 1 es una placa arcade presentada en 1992. Fue el primer hardware de Sega diseñado específicamente para generar polígonos 3D en tiempo real. Sus procesadores geométricos especializados impulsaron los primeros juegos 3D con sombreado plano, incluidas máquinas de carreras enlazadas y cabinas con respuesta de fuerza.
+
+Sus principales especificaciones técnicas eran:
+&#160;&#160;&#160;&#160; - Procesador principal: NEC V60 de 32 bits a 16 MHz
+&#160;&#160;&#160;&#160; - Coprocesador 3D: Fujitsu MB86233 TGP
+&#160;&#160;&#160;&#160; - Memoria RAM: aproximadamente 1.936 KB
+&#160;&#160;&#160;&#160; - Almacenamiento: placas ROM específicas para cada juego
+&#160;&#160;&#160;&#160; - Vídeo: 496 × 384 píxeles, 65.536 colores; hasta 180.000 polígonos por segundo
+&#160;&#160;&#160;&#160; - Audio: Motorola 68000 a 12 MHz; dos chips Sega MultiPCM de 28 canales a 8 MHz
+
+El catálogo arcade de Model 1 incluía:
+&#160;&#160;&#160;&#160; - Virtua Racing (1992)
+&#160;&#160;&#160;&#160; - Virtua Formula (1992)
+&#160;&#160;&#160;&#160; - Virtua Fighter (1993)
+&#160;&#160;&#160;&#160; - Tecwar / NetMerc (1993)
+&#160;&#160;&#160;&#160; - Star Wars Arcade (1994)
+&#160;&#160;&#160;&#160; - Wing War (1994)
+&#160;&#160;&#160;&#160; - Wing War R360 (1994)
+
+En 1993, Sega lanzó Model 2 como su siguiente generación de hardware arcade 3D. Namco System 21 fue un competidor contemporáneo. Más adelante, Sega y Sammy se unieron para formar Sega Sammy Holdings en 2004.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Sega Model 1 è una scheda arcade introdotta nel 1992. È stato il primo hardware Sega progettato specificamente per la grafica poligonale 3D in tempo reale. I suoi processori geometrici dedicati hanno dato vita ai primi giochi 3D con ombreggiatura piatta, comprese cabine di guida collegate e macchine con force feedback.
+
+Le sue principali caratteristiche tecniche erano:
+&#160;&#160;&#160;&#160; - Processore principale: NEC V60 a 32 bit, 16 MHz
+&#160;&#160;&#160;&#160; - Coprocessore 3D: Fujitsu MB86233 TGP
+&#160;&#160;&#160;&#160; - RAM: circa 1.936 KB
+&#160;&#160;&#160;&#160; - Memoria di massa: schede ROM specifiche per ogni gioco
+&#160;&#160;&#160;&#160; - Video: 496 × 384 pixel, 65.536 colori; fino a 180.000 poligoni al secondo
+&#160;&#160;&#160;&#160; - Audio: Motorola 68000 a 12 MHz; due chip Sega MultiPCM a 28 canali e 8 MHz
+
+La libreria arcade del Model 1 comprendeva:
+&#160;&#160;&#160;&#160; - Virtua Racing (1992)
+&#160;&#160;&#160;&#160; - Virtua Formula (1992)
+&#160;&#160;&#160;&#160; - Virtua Fighter (1993)
+&#160;&#160;&#160;&#160; - Tecwar / NetMerc (1993)
+&#160;&#160;&#160;&#160; - Star Wars Arcade (1994)
+&#160;&#160;&#160;&#160; - Wing War (1994)
+&#160;&#160;&#160;&#160; - Wing War R360 (1994)
+
+Nel 1993 Sega introdusse il Model 2 come nuova generazione del proprio hardware arcade 3D. Il Namco System 21 era un concorrente dello stesso periodo. In seguito Sega e Sammy si unirono, dando vita a Sega Sammy Holdings nel 2004.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">O Sega Model 1 é uma placa de sistema arcade lançada em 1992. Foi o primeiro hardware da Sega concebido especificamente para gerar polígonos 3D em tempo real. Os seus processadores geométricos dedicados permitiram os primeiros jogos 3D com sombreamento plano, incluindo máquinas de corrida interligadas e cabinas com force feedback.
+
+As suas principais especificações técnicas eram:
+&#160;&#160;&#160;&#160; - Processador principal: NEC V60 de 32 bits a 16 MHz
+&#160;&#160;&#160;&#160; - Coprocessador 3D: Fujitsu MB86233 TGP
+&#160;&#160;&#160;&#160; - Memória RAM: aproximadamente 1.936 KB
+&#160;&#160;&#160;&#160; - Armazenamento: placas ROM específicas para cada jogo
+&#160;&#160;&#160;&#160; - Vídeo: 496 × 384 píxeis, 65.536 cores; até 180.000 polígonos por segundo
+&#160;&#160;&#160;&#160; - Áudio: Motorola 68000 a 12 MHz; dois chips Sega MultiPCM de 28 canais a 8 MHz
+
+A biblioteca arcade do Model 1 incluía:
+&#160;&#160;&#160;&#160; - Virtua Racing (1992)
+&#160;&#160;&#160;&#160; - Virtua Formula (1992)
+&#160;&#160;&#160;&#160; - Virtua Fighter (1993)
+&#160;&#160;&#160;&#160; - Tecwar / NetMerc (1993)
+&#160;&#160;&#160;&#160; - Star Wars Arcade (1994)
+&#160;&#160;&#160;&#160; - Wing War (1994)
+&#160;&#160;&#160;&#160; - Wing War R360 (1994)
+
+Em 1993, a Sega lançou o Model 2 como a geração seguinte do seu hardware arcade 3D. O Namco System 21 era um concorrente da mesma época. Mais tarde, Sega e Sammy uniram-se para formar a Sega Sammy Holdings em 2004.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Sega Model 1 — аркадная системная плата, представленная в 1992 году. Это первая аппаратная платформа Sega, специально разработанная для отображения трёхмерных полигонов в реальном времени. Её специализированные геометрические процессоры обеспечили ранние 3D-игры с плоским затенением, включая связанные гоночные автоматы и кабины с силовой обратной связью.
+
+Основные технические характеристики:
+&#160;&#160;&#160;&#160; - Основной процессор: 32-разрядный NEC V60 с частотой 16 МГц
+&#160;&#160;&#160;&#160; - 3D-сопроцессор: Fujitsu MB86233 TGP
+&#160;&#160;&#160;&#160; - Оперативная память: около 1 936 КБ
+&#160;&#160;&#160;&#160; - Носитель данных: отдельные для каждой игры платы с ПЗУ
+&#160;&#160;&#160;&#160; - Видео: 496 × 384 пикселя, 65 536 цветов; до 180 000 полигонов в секунду
+&#160;&#160;&#160;&#160; - Звук: Motorola 68000 с частотой 12 МГц; два 28-канальных чипа Sega MultiPCM с частотой 8 МГц
+
+В библиотеку аркадных игр для Model 1 входили:
+&#160;&#160;&#160;&#160; - Virtua Racing (1992)
+&#160;&#160;&#160;&#160; - Virtua Formula (1992)
+&#160;&#160;&#160;&#160; - Virtua Fighter (1993)
+&#160;&#160;&#160;&#160; - Tecwar / NetMerc (1993)
+&#160;&#160;&#160;&#160; - Star Wars Arcade (1994)
+&#160;&#160;&#160;&#160; - Wing War (1994)
+&#160;&#160;&#160;&#160; - Wing War R360 (1994)
+
+В 1993 году Sega представила Model 2 — следующее поколение своей аркадной 3D-платформы. Современным конкурентом была Namco System 21. Позднее Sega и Sammy объединились и в 2004 году образовали Sega Sammy Holdings.</SystemDescription>
+
+
+</variables>
+</theme>

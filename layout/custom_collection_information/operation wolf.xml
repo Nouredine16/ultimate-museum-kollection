@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Operation Wolf</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Taito</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Operation Wolf is a military arcade shooter line built around mounted-gun action, hostage rescues, and fast target shooting rather than deeper tactical play. Created by Taito, it became one of the defining light-gun series of the late 1980s, with the original game helping set the template for many military shooting-gallery games that followed.
+
+Its main titles are Operation Wolf (1987, Arcade, later many home versions), Operation Thunderbolt (1988, Arcade, later Amiga / Atari ST / C64 / ZX Spectrum / Amstrad CPC / GX4000 / SNES), and Operation Wolf 3 (1994, Arcade). The original game remains the clear landmark of the series, while Operation Thunderbolt stands as the main sequel and Operation Wolf 3 as a later, more separate follow-up.</CustomColDescription>
+
+<CustomColDescription lang="fr">Operation Wolf est une série de shooters arcade militaires construite autour d’une action au canon fixe, de sauvetages d’otages, et d’un tir rapide sur cibles plutôt que d’un jeu tactique plus poussé. Créée par Taito, elle est devenue l’une des séries de light gun les plus marquantes de la fin des années 1980, le jeu original ayant aidé à poser le modèle de nombreux jeux de tir militaires de type shooting gallery qui ont suivi.
+
+Ses principaux titres sont Operation Wolf (1987, Arcade, puis de nombreuses versions domestiques), Operation Thunderbolt (1988, Arcade, puis Amiga / Atari ST / C64 / ZX Spectrum / Amstrad CPC / GX4000 / SNES), et Operation Wolf 3 (1994, Arcade). Le jeu original reste le grand repère central de la série, tandis que Operation Thunderbolt en constitue la suite principale et Operation Wolf 3 un prolongement plus tardif et plus isolé.</CustomColDescription>
+
+<CustomColDescription lang="es">Operation Wolf es una serie de shooters arcade militares construida en torno a acción con arma montada, rescates de rehenes y disparos rápidos a objetivos, más que a un juego táctico más profundo. Creada por Taito, se convirtió en una de las series de light gun más representativas de finales de los años 1980, y el juego original ayudó a fijar el modelo de muchos shooters militares de tipo shooting gallery que vinieron después.
+
+Sus títulos principales son Operation Wolf (1987, Arcade, más tarde con muchas versiones domésticas), Operation Thunderbolt (1988, Arcade, más tarde Amiga / Atari ST / C64 / ZX Spectrum / Amstrad CPC / GX4000 / SNES), y Operation Wolf 3 (1994, Arcade). El juego original sigue siendo el gran punto de referencia de la serie, mientras que Operation Thunderbolt actúa como la secuela principal y Operation Wolf 3 como una continuación posterior más separada.</CustomColDescription>
+
+<CustomColDescription lang="it">Operation Wolf è una serie di shooter arcade militari costruita attorno ad azione con arma montata, salvataggi di ostaggi e rapido tiro ai bersagli più che a un gioco tattico più profondo. Creata da Taito, è diventata una delle serie light gun più rappresentative della fine degli anni 1980, con il gioco originale che ha contribuito a fissare il modello per molti giochi militari da shooting gallery arrivati dopo.
+
+I suoi titoli principali sono Operation Wolf (1987, Arcade, poi molte versioni domestiche), Operation Thunderbolt (1988, Arcade, poi Amiga / Atari ST / C64 / ZX Spectrum / Amstrad CPC / GX4000 / SNES), e Operation Wolf 3 (1994, Arcade). Il gioco originale resta il chiaro punto di riferimento della serie, mentre Operation Thunderbolt rappresenta il seguito principale e Operation Wolf 3 un seguito più tardo e più separato.</CustomColDescription>
+
+<CustomColDescription lang="pt">Operation Wolf é uma série de shooters arcade militares construída em torno de ação com arma montada, resgates de reféns e tiros rápidos a alvos, mais do que de um jogo tático mais profundo. Criada pela Taito, tornou-se uma das séries light gun mais marcantes do final dos anos 1980, com o jogo original a ajudar a definir o modelo de muitos jogos militares do tipo shooting gallery que surgiram depois.
+
+Os seus títulos principais são Operation Wolf (1987, Arcade, mais tarde com muitas versões domésticas), Operation Thunderbolt (1988, Arcade, mais tarde Amiga / Atari ST / C64 / ZX Spectrum / Amstrad CPC / GX4000 / SNES), e Operation Wolf 3 (1994, Arcade). O jogo original continua a ser o grande marco da série, enquanto Operation Thunderbolt funciona como a principal sequela e Operation Wolf 3 como um seguimento mais tardio e mais separado.</CustomColDescription>
+
+<CustomColDescription lang="de">Operation Wolf ist eine militärische Arcade-Shooter-Reihe, die auf stationäre Waffen-Action, Geiselrettungen und schnelles Zielschießen statt auf tieferes taktisches Spiel setzt. Entwickelt von Taito, wurde sie zu einer der prägenden Light-Gun-Reihen der späten 1980er-Jahre, wobei das Originalspiel half, die Vorlage für viele folgende militärische Shooting-Gallery-Spiele zu schaffen.
+
+Zu den Haupttiteln gehören Operation Wolf (1987, Arcade, später viele Heimversionen), Operation Thunderbolt (1988, Arcade, später Amiga / Atari ST / C64 / ZX Spectrum / Amstrad CPC / GX4000 / SNES) und Operation Wolf 3 (1994, Arcade). Das Originalspiel bleibt der klare Meilenstein der Reihe, während Operation Thunderbolt die Hauptfortsetzung und Operation Wolf 3 ein späterer, stärker separater Nachfolger ist.</CustomColDescription>
+
+<CustomColDescription lang="ru">Operation Wolf - это серия военных аркадных шутеров, построенная вокруг стрельбы из стационарного оружия, спасения заложников и быстрого поражения целей, а не более глубокой тактики. Созданная Taito, она стала одной из определяющих light gun серий конца 1980-х, а оригинальная игра помогла задать шаблон для многих последующих военных shooting gallery игр.
+
+Её основные игры - Operation Wolf (1987, Arcade, позже многие домашние версии), Operation Thunderbolt (1988, Arcade, позже Amiga / Atari ST / C64 / ZX Spectrum / Amstrad CPC / GX4000 / SNES) и Operation Wolf 3 (1994, Arcade). Оригинальная игра остаётся главным ориентиром серии, тогда как Operation Thunderbolt выступает основной продолжением, а Operation Wolf 3 - более поздним и более отдельным продолжением.</CustomColDescription>
+
+<CustomColDescription lang="pl">Operation Wolf to seria militarnych shooterów arcade oparta na akcji z zamocowaną bronią, ratowaniu zakładników i szybkim strzelaniu do celów zamiast na głębszej taktyce. Stworzona przez Taito, stała się jedną z najbardziej charakterystycznych serii light gun końca lat 1980., a oryginalna gra pomogła wyznaczyć wzorzec dla wielu późniejszych militarnych gier typu shooting gallery.
+
+Jej główne tytuły to Operation Wolf (1987, Arcade, później wiele wersji domowych), Operation Thunderbolt (1988, Arcade, później Amiga / Atari ST / C64 / ZX Spectrum / Amstrad CPC / GX4000 / SNES) oraz Operation Wolf 3 (1994, Arcade). Oryginalna gra pozostaje głównym punktem odniesienia dla serii, podczas gdy Operation Thunderbolt stanowi główną kontynuację, a Operation Wolf 3 późniejszy i bardziej odrębny ciąg dalszy.</CustomColDescription>
+
+<CustomColDescription lang="ja">Operation Wolfは、より深い戦術性ではなく、固定銃座のアクション、人質救出、そして素早い標的射撃を軸にしたミリタリー系アーケードシューティングシリーズです。Taitoによって生み出され、1980年代後半を代表するlight gunシリーズのひとつとなり、初代作はその後に続く多くの軍事系shooting gallery作品の雛形を作る役割も果たしました。
+
+主な作品は、Operation Wolf (1987, Arcade, 後に多くの家庭用版)、Operation Thunderbolt (1988, Arcade, 後に Amiga / Atari ST / C64 / ZX Spectrum / Amstrad CPC / GX4000 / SNES)、そして Operation Wolf 3 (1994, Arcade) です。シリーズ全体では初代作がもっとも明確な代表作であり、Operation Thunderboltが主要な続編、Operation Wolf 3が後年のより独立した続編にあたります。</CustomColDescription>
+
+</variables>
+</theme>

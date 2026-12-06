@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Go! Go! Ackman</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Bandai</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Go! Go! Ackman is an action-platform series based on Akira Toriyama's manga, following the demon boy Ackman in a mix of comic violence, cartoon humor and fast side-scrolling action. It began with Go Go Ackman (1994) on Super Famicom, then continued with Go Go Ackman 2 (1995) and Go Go Ackman 3 (1995) on the same system, alongside a separate Game Boy title in 1995.
+
+The series is mainly remembered for translating Toriyama's art style and mischievous tone into colorful 16-bit action. Its identity remains closely tied to the Super Famicom games, which form the core of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Go! Go! Ackman est une série d'action-plateforme basée sur le manga d'Akira Toriyama, suivant le démon enfant Ackman dans un mélange de violence comique, d'humour cartoon et d'action rapide à défilement horizontal. Elle débute avec Go Go Ackman (1994) sur Super Famicom, puis continue avec Go Go Ackman 2 (1995) et Go Go Ackman 3 (1995) sur le même support, avec en parallèle un épisode séparé sur Game Boy en 1995.
+
+La série reste surtout connue pour avoir transposé le style graphique de Toriyama et son ton malicieux dans une action 16-bit colorée. Son identité reste étroitement liée aux jeux Super Famicom, qui forment le cœur de la lignée.</CustomColDescription>
+
+<CustomColDescription lang="es">Go! Go! Ackman es una serie de acción y plataformas basada en el manga de Akira Toriyama, que sigue al niño demonio Ackman en una mezcla de violencia cómica, humor de dibujos animados y rápida acción de desplazamiento lateral. Comenzó con Go Go Ackman (1994) en Super Famicom, y luego continuó con Go Go Ackman 2 (1995) y Go Go Ackman 3 (1995) en el mismo sistema, junto con una entrega separada en Game Boy en 1995.
+
+La serie se recuerda sobre todo por trasladar el estilo artístico de Toriyama y su tono travieso a una colorida acción 16-bit. Su identidad sigue estando muy ligada a los juegos de Super Famicom, que forman el núcleo de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">Go! Go! Ackman è una serie action-platform basata sul manga di Akira Toriyama, che segue il piccolo demone Ackman in un mix di violenza comica, umorismo da cartone animato e veloce azione a scorrimento laterale. Iniziò con Go Go Ackman (1994) su Super Famicom, poi continuò con Go Go Ackman 2 (1995) e Go Go Ackman 3 (1995) sullo stesso sistema, insieme a un titolo separato per Game Boy nel 1995.
+
+La serie è ricordata soprattutto per aver tradotto lo stile artistico di Toriyama e il suo tono malizioso in una colorata azione 16-bit. La sua identità resta strettamente legata ai giochi per Super Famicom, che formano il cuore della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Go! Go! Ackman é uma série de ação-plataformas baseada no manga de Akira Toriyama, acompanhando o menino demónio Ackman numa mistura de violência cómica, humor de cartoon e rápida ação de deslocamento lateral. Começou com Go Go Ackman (1994) na Super Famicom, e depois continuou com Go Go Ackman 2 (1995) e Go Go Ackman 3 (1995) no mesmo sistema, juntamente com um título separado para Game Boy em 1995.
+
+A série é sobretudo lembrada por traduzir o estilo artístico de Toriyama e o seu tom travesso para uma colorida ação 16-bit. A sua identidade continua fortemente ligada aos jogos da Super Famicom, que formam o núcleo da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Go! Go! Ackman ist eine Action-Platform-Reihe auf Basis von Akira Toriyamas Manga und folgt dem Dämonenjungen Ackman in einer Mischung aus komischer Gewalt, Cartoon-Humor und schneller Side-Scrolling-Action. Sie begann mit Go Go Ackman (1994) auf Super Famicom und wurde dann mit Go Go Ackman 2 (1995) und Go Go Ackman 3 (1995) auf derselben Plattform fortgesetzt, ergänzt durch einen separaten Game-Boy-Titel im Jahr 1995.
+
+Die Reihe ist vor allem dafür bekannt, Toriyamas Zeichenstil und seinen schelmischen Ton in farbenfrohe 16-bit-Action übertragen zu haben. Ihre Identität bleibt eng mit den Super-Famicom-Spielen verbunden, die den Kern der Reihe bilden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Go! Go! Ackman - это серия action-platform по манге Акиры Ториямы, рассказывающая о мальчике-демоне Акмане в смеси комического насилия, мультяшного юмора и быстрого сайд-скроллингового экшена. Она началась с Go Go Ackman (1994) на Super Famicom, а затем продолжилась играми Go Go Ackman 2 (1995) и Go Go Ackman 3 (1995) на той же системе, а также отдельной игрой для Game Boy в 1995 году.
+
+Серия в первую очередь запомнилась тем, как перенесла художественный стиль Ториямы и его озорной тон в яркий 16-bit-экшен. Её идентичность по-прежнему тесно связана с играми для Super Famicom, которые образуют ядро этой линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Go! Go! Ackman to seria action-platform oparta na mandze Akiry Toriyamy, śledząca demonicznego chłopca Ackmana w mieszance komicznej przemocy, kreskówkowego humoru i szybkiej akcji side-scrolling. Zaczęła się od Go Go Ackman (1994) na Super Famicom, a następnie była kontynuowana przez Go Go Ackman 2 (1995) i Go Go Ackman 3 (1995) na tym samym sprzęcie, obok osobnej gry na Game Boya z 1995 roku.
+
+Seria jest najbardziej pamiętana za przeniesienie stylu rysunku Toriyamy i jego psotnego tonu do kolorowej akcji 16-bit. Jej tożsamość pozostaje mocno związana z grami na Super Famicom, które tworzą trzon tej linii.</CustomColDescription>
+
+<CustomColDescription lang="nl">Go! Go! Ackman is een action-platformreeks gebaseerd op de manga van Akira Toriyama en volgt de demonenjongen Ackman in een mix van komisch geweld, tekenfilmhumor en snelle side-scrolling-actie. De reeks begon met Go Go Ackman (1994) op Super Famicom en ging daarna verder met Go Go Ackman 2 (1995) en Go Go Ackman 3 (1995) op hetzelfde systeem, naast een aparte Game Boy-titel in 1995.
+
+De serie wordt vooral herinnerd omdat ze Toriyama's tekenstijl en ondeugende toon vertaalde naar kleurrijke 16-bit-actie. Haar identiteit blijft sterk verbonden met de Super-Famicom-games, die de kern van de lijn vormen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Go! Go! Ackmanは、Akira Toriyamaの漫画をもとにしたaction-platformシリーズで、悪魔の少年Ackmanを主人公に、コミカルな暴力、cartoon調のユーモア、そしてテンポの速い横スクロールアクションを組み合わせた作品です。1994年にSuper FamicomのGo Go Ackmanから始まり、その後は同じハードでGo Go Ackman 2 (1995) とGo Go Ackman 3 (1995) が続き、さらに1995年には別系統のGame Boy作品も登場しました。
+
+このシリーズは、Toriyamaの絵柄といたずらっぽい作風を、色鮮やかな16-bitアクションへ落とし込んだことで特に知られています。シリーズの個性は今もSuper Famicom作品群に強く結びついており、それらがこのラインの中心を成しています。</CustomColDescription>
+
+</variables>
+</theme>

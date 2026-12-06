@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>IGS (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1994</AutoColReleaseDate>
+
+<AutoColManufacturer>International Games System Co., Ltd.</AutoColManufacturer>
+
+<AutoColRegion>tw</AutoColRegion>
+
+<AutoColDescription>IGS (Arcade) is a Taiwanese developer and arcade hardware maker founded in 1989 as International Games System Co., Ltd. Its arcade identity grew around dedicated boards and the PGM system, with early titles such as Dragon World (1994), Alien Challenge (1994), Killing Blade (1998, PGM) and Oriental Legend / Xi You Shi E Zhuan (1997, PGM).
+
+The company became especially known for beat ’em ups, puzzle games and gambling-style titles, including Knights of Valour / Sangoku Senki (1999, PGM), Puzzle Star (1999, PGM), The Gladiator / Shen Jian Fu Mo Lu (2003, PGM), Demon Front (2002, PGM) and Photo Y2K (1999, PGM).
+
+IGS continued with PGM2 and later arcade hardware, releasing Oriental Legend 2 (2007, PGM2), Knights of Valour 2: New Legend (2008, PGM2), DoDonPachi DaiOuJou Tamashii (2010, PGM2, licensed from CAVE) and Knights of Valour 3 (2011). The company remained active in amusement, gambling and online games.</AutoColDescription>
+
+<AutoColDescription lang="fr">IGS (Arcade) est un développeur taïwanais et fabricant de hardware arcade fondé en 1989 sous le nom International Games System Co., Ltd. Son identité arcade s’est construite autour de cartes dédiées et du système PGM, avec des titres anciens comme Dragon World (1994), Alien Challenge (1994), Killing Blade (1998, PGM) et Oriental Legend / Xi You Shi E Zhuan (1997, PGM).
+
+La société devint surtout connue pour ses beat ’em ups, jeux de puzzle et titres de style gambling, dont Knights of Valour / Sangoku Senki (1999, PGM), Puzzle Star (1999, PGM), The Gladiator / Shen Jian Fu Mo Lu (2003, PGM), Demon Front (2002, PGM) et Photo Y2K (1999, PGM).
+
+IGS continua avec le PGM2 et des hardware arcade plus récents, en sortant Oriental Legend 2 (2007, PGM2), Knights of Valour 2: New Legend (2008, PGM2), DoDonPachi DaiOuJou Tamashii (2010, PGM2, sous licence CAVE) et Knights of Valour 3 (2011). La société resta active dans l’amusement, le gambling et les jeux en ligne.</AutoColDescription>
+
+<AutoColDescription lang="es">IGS (Arcade) es un desarrollador taiwanés y fabricante de hardware arcade fundado en 1989 como International Games System Co., Ltd. Su identidad arcade creció alrededor de placas dedicadas y el sistema PGM, con títulos tempranos como Dragon World (1994), Alien Challenge (1994), Killing Blade (1998, PGM) y Oriental Legend / Xi You Shi E Zhuan (1997, PGM).
+
+La compañía se hizo especialmente conocida por beat ’em ups, juegos de puzzle y títulos de estilo gambling, incluidos Knights of Valour / Sangoku Senki (1999, PGM), Puzzle Star (1999, PGM), The Gladiator / Shen Jian Fu Mo Lu (2003, PGM), Demon Front (2002, PGM) y Photo Y2K (1999, PGM).
+
+IGS continuó con PGM2 y hardware arcade posterior, lanzando Oriental Legend 2 (2007, PGM2), Knights of Valour 2: New Legend (2008, PGM2), DoDonPachi DaiOuJou Tamashii (2010, PGM2, con licencia de CAVE) y Knights of Valour 3 (2011). La compañía siguió activa en amusement, gambling y juegos en línea.</AutoColDescription>
+
+<AutoColDescription lang="it">IGS (Arcade) è uno sviluppatore taiwanese e produttore di hardware arcade fondato nel 1989 come International Games System Co., Ltd. La sua identità arcade crebbe attorno a schede dedicate e al sistema PGM, con primi titoli come Dragon World (1994), Alien Challenge (1994), Killing Blade (1998, PGM) e Oriental Legend / Xi You Shi E Zhuan (1997, PGM).
+
+La compagnia divenne particolarmente nota per beat ’em up, giochi puzzle e titoli in stile gambling, tra cui Knights of Valour / Sangoku Senki (1999, PGM), Puzzle Star (1999, PGM), The Gladiator / Shen Jian Fu Mo Lu (2003, PGM), Demon Front (2002, PGM) e Photo Y2K (1999, PGM).
+
+IGS continuò con PGM2 e hardware arcade successivi, pubblicando Oriental Legend 2 (2007, PGM2), Knights of Valour 2: New Legend (2008, PGM2), DoDonPachi DaiOuJou Tamashii (2010, PGM2, su licenza CAVE) e Knights of Valour 3 (2011). La compagnia rimase attiva in amusement, gambling e giochi online.</AutoColDescription>
+
+<AutoColDescription lang="pt">IGS (Arcade) é uma desenvolvedora taiwanesa e fabricante de hardware arcade fundada em 1989 como International Games System Co., Ltd. Sua identidade arcade cresceu em torno de placas dedicadas e do sistema PGM, com títulos iniciais como Dragon World (1994), Alien Challenge (1994), Killing Blade (1998, PGM) e Oriental Legend / Xi You Shi E Zhuan (1997, PGM).
+
+A empresa ficou especialmente conhecida por beat ’em ups, jogos de puzzle e títulos de estilo gambling, incluindo Knights of Valour / Sangoku Senki (1999, PGM), Puzzle Star (1999, PGM), The Gladiator / Shen Jian Fu Mo Lu (2003, PGM), Demon Front (2002, PGM) e Photo Y2K (1999, PGM).
+
+A IGS continuou com PGM2 e hardwares arcade posteriores, lançando Oriental Legend 2 (2007, PGM2), Knights of Valour 2: New Legend (2008, PGM2), DoDonPachi DaiOuJou Tamashii (2010, PGM2, licenciado da CAVE) e Knights of Valour 3 (2011). A empresa permaneceu ativa em amusement, gambling e jogos online.</AutoColDescription>
+
+<AutoColDescription lang="de">IGS (Arcade) ist ein taiwanischer Entwickler und Arcade-Hardware-Hersteller, der 1989 als International Games System Co., Ltd. gegründet wurde. Die Arcade-Identität wuchs um dedizierte Boards und das PGM-System, mit frühen Titeln wie Dragon World (1994), Alien Challenge (1994), Killing Blade (1998, PGM) und Oriental Legend / Xi You Shi E Zhuan (1997, PGM).
+
+Das Unternehmen wurde besonders für Beat ’em ups, Puzzle-Spiele und Gambling-artige Titel bekannt, darunter Knights of Valour / Sangoku Senki (1999, PGM), Puzzle Star (1999, PGM), The Gladiator / Shen Jian Fu Mo Lu (2003, PGM), Demon Front (2002, PGM) und Photo Y2K (1999, PGM).
+
+IGS setzte mit PGM2 und späterer Arcade-Hardware fort und veröffentlichte Oriental Legend 2 (2007, PGM2), Knights of Valour 2: New Legend (2008, PGM2), DoDonPachi DaiOuJou Tamashii (2010, PGM2, von CAVE lizenziert) und Knights of Valour 3 (2011). Das Unternehmen blieb in Amusement, Gambling und Online-Spielen aktiv.</AutoColDescription>
+
+<AutoColDescription lang="ru">IGS (Arcade) - тайваньский разработчик и производитель arcade hardware, основанный в 1989 году как International Games System Co., Ltd. Его arcade-идентичность выросла вокруг dedicated boards и системы PGM, с ранними играми вроде Dragon World (1994), Alien Challenge (1994), Killing Blade (1998, PGM) и Oriental Legend / Xi You Shi E Zhuan (1997, PGM).
+
+Компания стала особенно известна beat ’em ups, puzzle games и gambling-style titles, включая Knights of Valour / Sangoku Senki (1999, PGM), Puzzle Star (1999, PGM), The Gladiator / Shen Jian Fu Mo Lu (2003, PGM), Demon Front (2002, PGM) и Photo Y2K (1999, PGM).
+
+IGS продолжила работу с PGM2 и более поздним arcade hardware, выпустив Oriental Legend 2 (2007, PGM2), Knights of Valour 2: New Legend (2008, PGM2), DoDonPachi DaiOuJou Tamashii (2010, PGM2, licensed from CAVE) и Knights of Valour 3 (2011). Компания осталась активной в amusement, gambling и online games.</AutoColDescription>
+
+<AutoColDescription lang="pl">IGS (Arcade) to tajwański deweloper i producent hardware arcade, założony w 1989 roku jako International Games System Co., Ltd. Jego arcade’owa tożsamość rozwinęła się wokół dedykowanych płyt i systemu PGM, z wczesnymi tytułami takimi jak Dragon World (1994), Alien Challenge (1994), Killing Blade (1998, PGM) i Oriental Legend / Xi You Shi E Zhuan (1997, PGM).
+
+Firma stała się szczególnie znana z beat ’em upów, gier puzzle i tytułów gambling-style, w tym Knights of Valour / Sangoku Senki (1999, PGM), Puzzle Star (1999, PGM), The Gladiator / Shen Jian Fu Mo Lu (2003, PGM), Demon Front (2002, PGM) i Photo Y2K (1999, PGM).
+
+IGS kontynuowało działalność z PGM2 i późniejszym hardware arcade, wydając Oriental Legend 2 (2007, PGM2), Knights of Valour 2: New Legend (2008, PGM2), DoDonPachi DaiOuJou Tamashii (2010, PGM2, licencja od CAVE) i Knights of Valour 3 (2011). Firma pozostała aktywna w amusement, gambling i grach online.</AutoColDescription>
+
+<AutoColDescription lang="ja">IGS (Arcade)は、1989年にInternational Games System Co., Ltd.として設立された台湾の開発会社兼アーケードhardwareメーカーです。アーケードでの存在感は専用基板とPGMシステムを中心に育ち、Dragon World (1994)、Alien Challenge (1994)、Killing Blade (1998, PGM)、Oriental Legend / Xi You Shi E Zhuan (1997, PGM)などの初期作品があります。
+
+同社はKnights of Valour / Sangoku Senki (1999, PGM)、Puzzle Star (1999, PGM)、The Gladiator / Shen Jian Fu Mo Lu (2003, PGM)、Demon Front (2002, PGM)、Photo Y2K (1999, PGM)など、beat ’em up、puzzle games、gambling-style titlesで特に知られるようになりました。
+
+IGSはPGM2と後期のarcade hardwareでも展開を続け、Oriental Legend 2 (2007, PGM2)、Knights of Valour 2: New Legend (2008, PGM2)、DoDonPachi DaiOuJou Tamashii (2010, PGM2, licensed from CAVE)、Knights of Valour 3 (2011)を発売しました。同社はamusement、gambling、online gamesでも活動を続けました。</AutoColDescription>
+
+</variables>
+</theme>

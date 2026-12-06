@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Shenmue</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Shenmue is Yu Suzuki's action-adventure series, first developed by SEGA AM2 and built around martial arts, investigation, daily-life simulation and detailed open environments. Its main entries are Shenmue (1999, Dreamcast), Shenmue II (2001, Dreamcast; later Xbox in western markets) and Shenmue III (2019, PS4, Windows).
+
+The first two games define the series through Ryo Hazuki's search for his father's killer across Yokosuka, Hong Kong and Kowloon, while Shenmue III continues the story in China. The line is especially known for its ambition, quick time events, day-and-night structure and cult reputation, with the Dreamcast era remaining the core of its identity.</CustomColDescription>
+
+<CustomColDescription lang="fr">Shenmue est la série d'action-aventure de Yu Suzuki, d'abord développée par SEGA AM2 et construite autour des arts martiaux, de l'enquête, de la simulation du quotidien et d'environnements ouverts très détaillés. Ses principaux épisodes sont Shenmue (1999, Dreamcast), Shenmue II (2001, Dreamcast ; puis Xbox en occident) et Shenmue III (2019, PS4, Windows).
+
+Les deux premiers jeux définissent la série à travers la quête de Ryo Hazuki pour retrouver le meurtrier de son père, de Yokosuka à Hong Kong puis Kowloon, tandis que Shenmue III poursuit l'histoire en Chine. La licence est surtout connue pour son ambition, ses quick time events, sa structure jour-nuit et sa réputation culte, l'époque Dreamcast restant le cœur de son identité.</CustomColDescription>
+
+<CustomColDescription lang="es">Shenmue es la serie de acción-aventura de Yu Suzuki, desarrollada primero por SEGA AM2 y construida en torno a artes marciales, investigación, simulación de vida cotidiana y entornos abiertos muy detallados. Sus entregas principales son Shenmue (1999, Dreamcast), Shenmue II (2001, Dreamcast; más tarde Xbox en mercados occidentales) y Shenmue III (2019, PS4, Windows).
+
+Los dos primeros juegos definen la serie a través de la búsqueda de Ryo Hazuki del asesino de su padre por Yokosuka, Hong Kong y Kowloon, mientras que Shenmue III continúa la historia en China. La línea es especialmente conocida por su ambición, sus quick time events, su estructura de día y noche y su reputación de culto, con la era Dreamcast como núcleo de su identidad.</CustomColDescription>
+
+<CustomColDescription lang="it">Shenmue è la serie action-adventure di Yu Suzuki, sviluppata inizialmente da SEGA AM2 e costruita attorno ad arti marziali, investigazione, simulazione della vita quotidiana e ambienti aperti molto dettagliati. I suoi capitoli principali sono Shenmue (1999, Dreamcast), Shenmue II (2001, Dreamcast; poi Xbox nei mercati occidentali) e Shenmue III (2019, PS4, Windows).
+
+I primi due giochi definiscono la serie attraverso la ricerca di Ryo Hazuki dell'assassino di suo padre tra Yokosuka, Hong Kong e Kowloon, mentre Shenmue III continua la storia in Cina. La linea è nota soprattutto per la sua ambizione, i quick time events, la struttura giorno-notte e la reputazione cult, con l'epoca Dreamcast che resta il cuore della sua identità.</CustomColDescription>
+
+<CustomColDescription lang="pt">Shenmue é a série de ação-aventura de Yu Suzuki, inicialmente desenvolvida pela SEGA AM2 e construída em torno de artes marciais, investigação, simulação da vida quotidiana e ambientes abertos muito detalhados. As suas principais entradas são Shenmue (1999, Dreamcast), Shenmue II (2001, Dreamcast; depois Xbox nos mercados ocidentais) e Shenmue III (2019, PS4, Windows).
+
+Os dois primeiros jogos definem a série através da procura de Ryo Hazuki pelo assassino do seu pai em Yokosuka, Hong Kong e Kowloon, enquanto Shenmue III continua a história na China. A linha é especialmente conhecida pela sua ambição, pelos quick time events, pela sua estrutura de dia e noite e pela sua reputação cult, com a era Dreamcast a permanecer como o núcleo da sua identidade.</CustomColDescription>
+
+<CustomColDescription lang="de">Shenmue ist Yu Suzukis Action-Adventure-Reihe, zunächst von SEGA AM2 entwickelt und aufgebaut um Kampfkünste, Ermittlungen, Alltagssimulation und detaillierte offene Umgebungen. Die Hauptteile sind Shenmue (1999, Dreamcast), Shenmue II (2001, Dreamcast; später Xbox in westlichen Märkten) und Shenmue III (2019, PS4, Windows).
+
+Die ersten beiden Spiele definieren die Reihe durch Ryo Hazukis Suche nach dem Mörder seines Vaters durch Yokosuka, Hongkong und Kowloon, während Shenmue III die Geschichte in China fortsetzt. Die Reihe ist besonders für ihren Ehrgeiz, ihre Quick Time Events, ihre Tag-und-Nacht-Struktur und ihren Kultstatus bekannt, wobei die Dreamcast-Ära den Kern ihrer Identität bildet.</CustomColDescription>
+
+<CustomColDescription lang="ru">Shenmue - это серия action-adventure от Yu Suzuki, сначала разработанная SEGA AM2 и построенная вокруг боевых искусств, расследования, симуляции повседневной жизни и детализированных открытых окружений. Её основные части - Shenmue (1999, Dreamcast), Shenmue II (2001, Dreamcast; позже Xbox на западных рынках) и Shenmue III (2019, PS4, Windows).
+
+Первые две игры определяют серию через поиски Рё Хадзуки убийцы своего отца в Ёкосуке, Гонконге и Коулуне, тогда как Shenmue III продолжает историю в Китае. Линия особенно известна своим масштабом, quick time events, структурой смены дня и ночи и культовой репутацией, а эпоха Dreamcast остаётся ядром её идентичности.</CustomColDescription>
+
+<CustomColDescription lang="pl">Shenmue to seria action-adventure Yu Suzukiego, początkowo tworzona przez SEGA AM2 i zbudowana wokół sztuk walki, śledztwa, symulacji codziennego życia i szczegółowych otwartych lokacji. Główne odsłony to Shenmue (1999, Dreamcast), Shenmue II (2001, Dreamcast; później Xbox na rynkach zachodnich) oraz Shenmue III (2019, PS4, Windows).
+
+Pierwsze dwie gry definiują serię poprzez poszukiwania przez Ryo Hazukiego zabójcy jego ojca w Yokosuce, Hongkongu i Kowloonie, podczas gdy Shenmue III kontynuuje historię w Chinach. Linia jest szczególnie znana z ambicji, quick time events, struktury dnia i nocy oraz kultowej reputacji, a era Dreamcast pozostaje rdzeniem jej tożsamości.</CustomColDescription>
+
+<CustomColDescription lang="ja">Shenmue は、Yu Suzuki が手がけ、最初は SEGA AM2 によって開発された action-adventure シリーズで、martial arts、investigation、daily-life simulation、そして detailed open environment を軸にしています。主な作品は Shenmue (1999, Dreamcast)、Shenmue II (2001, Dreamcast; のちに western market では Xbox)、Shenmue III (2019, PS4, Windows) です。
+
+最初の 2 作は、Ryo Hazuki が父の仇を追って Yokosuka、Hong Kong、Kowloon を巡る物語によってシリーズの核を形作り、Shenmue III はその物語を China で続けます。シリーズは ambition、quick time events、day-and-night structure、そして cult reputation で特に知られており、Dreamcast 時代が今もその identity の中心です。</CustomColDescription>
+
+</variables>
+</theme>

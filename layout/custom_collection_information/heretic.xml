@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Heretic</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Raven Software</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Heretic is a dark fantasy action series by Raven Software, built around spell-casting combat, gothic monsters, and a Doom-engine style first-person structure. It began with Heretic (1994) on DOS, later expanded as Heretic: Shadow of the Serpent Riders (1996), and then continued with Heretic II (1998) on Windows.
+
+The series is mainly known for bringing swords-and-sorcery into the early FPS formula, with inventory items, magical weapons, and the Serpent Riders setting at its core. Heretic II is the main sequel, while Hexen: Beyond Heretic (1995) remains the closest related branch of the wider universe.</CustomColDescription>
+
+<CustomColDescription lang="fr">Heretic est une série d'action dark fantasy par Raven Software, construite autour de combats à base de sorts, de monstres gothiques et d'une structure à la première personne dans le style du moteur de Doom. Elle débute avec Heretic (1994) sur DOS, s'étend ensuite avec Heretic: Shadow of the Serpent Riders (1996), puis continue avec Heretic II (1998) sur Windows.
+
+La série est surtout connue pour avoir introduit la sword-and-sorcery dans la formule FPS du début, avec des objets d'inventaire, des armes magiques et l'univers des Serpent Riders au centre. Heretic II est la suite principale, tandis que Hexen: Beyond Heretic (1995) reste la branche liée la plus proche de cet univers étendu.</CustomColDescription>
+
+<CustomColDescription lang="es">Heretic es una serie de acción dark fantasy de Raven Software, construida alrededor de combate con hechizos, monstruos góticos y una estructura en primera persona al estilo del motor de Doom. Comenzó con Heretic (1994) en DOS, luego se amplió con Heretic: Shadow of the Serpent Riders (1996), y después continuó con Heretic II (1998) en Windows.
+
+La serie es conocida sobre todo por llevar la sword-and-sorcery a la primera fórmula del FPS, con objetos de inventario, armas mágicas y el escenario de los Serpent Riders en el centro. Heretic II es la secuela principal, mientras que Hexen: Beyond Heretic (1995) sigue siendo la rama relacionada más cercana dentro del universo amplio.</CustomColDescription>
+
+<CustomColDescription lang="it">Heretic è una serie action dark fantasy di Raven Software, costruita attorno a combattimenti con magie, mostri gotici e una struttura in prima persona nello stile del motore di Doom. Iniziò con Heretic (1994) su DOS, poi si ampliò con Heretic: Shadow of the Serpent Riders (1996), e quindi continuò con Heretic II (1998) su Windows.
+
+La serie è ricordata soprattutto per aver portato la sword-and-sorcery nella prima formula FPS, con oggetti d'inventario, armi magiche e l'ambientazione dei Serpent Riders al centro. Heretic II è il seguito principale, mentre Hexen: Beyond Heretic (1995) resta il ramo collegato più vicino dell'universo più ampio.</CustomColDescription>
+
+<CustomColDescription lang="pt">Heretic é uma série de ação dark fantasy da Raven Software, construída em torno de combate com feitiços, monstros góticos e uma estrutura em primeira pessoa no estilo da engine de Doom. Começou com Heretic (1994) no DOS, depois foi expandida como Heretic: Shadow of the Serpent Riders (1996), e então continuou com Heretic II (1998) no Windows.
+
+A série é mais conhecida por levar sword-and-sorcery para a fórmula inicial do FPS, com itens de inventário, armas mágicas e o cenário dos Serpent Riders no centro. Heretic II é a sequência principal, enquanto Hexen: Beyond Heretic (1995) continua sendo o ramo relacionado mais próximo do universo mais amplo.</CustomColDescription>
+
+<CustomColDescription lang="de">Heretic ist eine Dark-Fantasy-Actionreihe von Raven Software, bekannt für Zauberkämpfe, gotische Monster und eine Ego-Perspektive im Stil der Doom-Engine. Sie begann mit Heretic (1994) auf DOS, wurde später mit Heretic: Shadow of the Serpent Riders (1996) erweitert und mit Heretic II (1998) auf Windows fortgesetzt.
+
+Die Reihe ist vor allem dafür bekannt, Sword-and-Sorcery in die frühe FPS-Formel zu bringen, mit Inventargegenständen, magischen Waffen und dem Serpent-Riders-Setting im Mittelpunkt. Heretic II ist die Hauptfortsetzung, während Hexen: Beyond Heretic (1995) der engste verwandte Zweig des größeren Universums bleibt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Heretic - это dark fantasy action серия от Raven Software, построенная вокруг сражений с заклинаниями, готических монстров и структуры от первого лица в стиле движка Doom. Серия началась с Heretic (1994) на DOS, затем была расширена в Heretic: Shadow of the Serpent Riders (1996), а после продолжилась в Heretic II (1998) на Windows.
+
+Серия прежде всего известна тем, что перенесла sword-and-sorcery в раннюю формулу FPS, с предметами инвентаря, магическим оружием и миром Serpent Riders в центре. Heretic II является главным продолжением, а Hexen: Beyond Heretic (1995) остается ближайшей связанной ветвью более широкой вселенной.</CustomColDescription>
+
+<CustomColDescription lang="pl">Heretic to seria dark fantasy action od Raven Software, zbudowana wokół walki zaklęciami, gotyckich potworów i pierwszoosobowej struktury w stylu silnika Doom. Zaczęła się od Heretic (1994) na DOS, potem została rozszerzona jako Heretic: Shadow of the Serpent Riders (1996), a następnie doczekała się kontynuacji Heretic II (1998) na Windows.
+
+Seria jest najbardziej znana z przeniesienia sword-and-sorcery do wczesnej formuły FPS, z przedmiotami ekwipunku, magiczną bronią i realiami Serpent Riders w centrum. Heretic II jest główną kontynuacją, a Hexen: Beyond Heretic (1995) pozostaje najbliższą powiązaną gałęzią szerszego uniwersum.</CustomColDescription>
+
+<CustomColDescription lang="ja">Heretic は、Spell-Casting Combat、Gothic Monsters、そして Doom Engine 風の First-Person Structure を軸にした Raven Software の Dark Fantasy Action Series である。始まりは DOS の Heretic (1994) で、その後 Heretic: Shadow of the Serpent Riders (1996) へ広がり、さらに Windows の Heretic II (1998) へと続いた。
+
+このシリーズは、Inventory Items、Magical Weapons、そして Serpent Riders の世界観を中心に、初期 FPS の方式へ Sword-and-Sorcery を持ち込んだ作品として特に知られている。Heretic II が主な続編であり、Hexen: Beyond Heretic (1995) はこの広い universe における最も近い関連分岐となっている。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Ys</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Nihon Falcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Ys is a Nihon Falcom action RPG series centered on Adol Christin's travels, fast combat and self-contained adventures across ancient ruins, lost civilizations and mythic lands. It began with Ys I: Ancient Ys Vanished (1987, PC-8801), followed by Ys II: Ancient Ys Vanished - The Final Chapter (1988, PC-8801).
+
+The series evolved through Ys III: Wanderers from Ys (1989, PC-8801, SNES, Mega Drive), Ys IV versions on PC Engine CD and SNES, and Ys V: Lost Kefin, Kingdom of Sand (1995, SNES). Later major entries include Ys VI: The Ark of Napishtim (2003, PC, PS2, PSP), Ys Seven (2009, PSP), Ys VIII: Lacrimosa of Dana (2016, PS Vita, PS4, Switch, PC) and Ys IX: Monstrum Nox (2019, PS4, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="fr">Ys est une série d'action RPG de Nihon Falcom centrée sur les voyages d'Adol Christin, les combats rapides et des aventures autonomes entre ruines anciennes, civilisations perdues et terres mythiques. Elle débute avec Ys I: Ancient Ys Vanished (1987, PC-8801), suivi de Ys II: Ancient Ys Vanished - The Final Chapter (1988, PC-8801).
+
+La série évolue avec Ys III: Wanderers from Ys (1989, PC-8801, SNES, Mega Drive), les versions de Ys IV sur PC Engine CD et SNES, puis Ys V: Lost Kefin, Kingdom of Sand (1995, SNES). Les épisodes majeurs suivants incluent Ys VI: The Ark of Napishtim (2003, PC, PS2, PSP), Ys Seven (2009, PSP), Ys VIII: Lacrimosa of Dana (2016, PS Vita, PS4, Switch, PC) et Ys IX: Monstrum Nox (2019, PS4, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="es">Ys es una serie action RPG de Nihon Falcom centrada en los viajes de Adol Christin, combate rápido y aventuras independientes entre ruinas antiguas, civilizaciones perdidas y tierras míticas. Comenzó con Ys I: Ancient Ys Vanished (1987, PC-8801), seguido de Ys II: Ancient Ys Vanished - The Final Chapter (1988, PC-8801).
+
+La serie evolucionó con Ys III: Wanderers from Ys (1989, PC-8801, SNES, Mega Drive), las versiones de Ys IV en PC Engine CD y SNES, y Ys V: Lost Kefin, Kingdom of Sand (1995, SNES). Las entregas principales posteriores incluyen Ys VI: The Ark of Napishtim (2003, PC, PS2, PSP), Ys Seven (2009, PSP), Ys VIII: Lacrimosa of Dana (2016, PS Vita, PS4, Switch, PC) y Ys IX: Monstrum Nox (2019, PS4, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="it">Ys è una serie action RPG di Nihon Falcom centrata sui viaggi di Adol Christin, combattimenti rapidi e avventure autonome tra rovine antiche, civiltà perdute e terre mitiche. Inizia con Ys I: Ancient Ys Vanished (1987, PC-8801), seguito da Ys II: Ancient Ys Vanished - The Final Chapter (1988, PC-8801).
+
+La serie evolve con Ys III: Wanderers from Ys (1989, PC-8801, SNES, Mega Drive), le versioni di Ys IV su PC Engine CD e SNES, e Ys V: Lost Kefin, Kingdom of Sand (1995, SNES). Gli episodi maggiori successivi includono Ys VI: The Ark of Napishtim (2003, PC, PS2, PSP), Ys Seven (2009, PSP), Ys VIII: Lacrimosa of Dana (2016, PS Vita, PS4, Switch, PC) e Ys IX: Monstrum Nox (2019, PS4, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="pt">Ys é uma série action RPG da Nihon Falcom centrada nas viagens de Adol Christin, combate rápido e aventuras autónomas entre ruínas antigas, civilizações perdidas e terras míticas. Começou com Ys I: Ancient Ys Vanished (1987, PC-8801), seguido por Ys II: Ancient Ys Vanished - The Final Chapter (1988, PC-8801).
+
+A série evoluiu com Ys III: Wanderers from Ys (1989, PC-8801, SNES, Mega Drive), as versões de Ys IV na PC Engine CD e SNES, e Ys V: Lost Kefin, Kingdom of Sand (1995, SNES). As entradas principais posteriores incluem Ys VI: The Ark of Napishtim (2003, PC, PS2, PSP), Ys Seven (2009, PSP), Ys VIII: Lacrimosa of Dana (2016, PS Vita, PS4, Switch, PC) e Ys IX: Monstrum Nox (2019, PS4, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="de">Ys ist eine Action-RPG-Serie von Nihon Falcom, zentriert auf Adol Christins Reisen, schnelle Kämpfe und eigenständige Abenteuer zwischen alten Ruinen, verlorenen Zivilisationen und mythischen Ländern. Sie begann mit Ys I: Ancient Ys Vanished (1987, PC-8801), gefolgt von Ys II: Ancient Ys Vanished - The Final Chapter (1988, PC-8801).
+
+Die Serie entwickelte sich mit Ys III: Wanderers from Ys (1989, PC-8801, SNES, Mega Drive), den Ys-IV-Versionen auf PC Engine CD und SNES sowie Ys V: Lost Kefin, Kingdom of Sand (1995, SNES) weiter. Spätere wichtige Einträge umfassen Ys VI: The Ark of Napishtim (2003, PC, PS2, PSP), Ys Seven (2009, PSP), Ys VIII: Lacrimosa of Dana (2016, PS Vita, PS4, Switch, PC) und Ys IX: Monstrum Nox (2019, PS4, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="ru">Ys - это action RPG серия Nihon Falcom, сосредоточенная на путешествиях Adol Christin, быстрых боях и самостоятельных приключениях среди древних руин, потерянных цивилизаций и мифических земель. Она началась с Ys I: Ancient Ys Vanished (1987, PC-8801), за которой последовала Ys II: Ancient Ys Vanished - The Final Chapter (1988, PC-8801).
+
+Серия развивалась через Ys III: Wanderers from Ys (1989, PC-8801, SNES, Mega Drive), версии Ys IV на PC Engine CD и SNES, а также Ys V: Lost Kefin, Kingdom of Sand (1995, SNES). Более поздние крупные части включают Ys VI: The Ark of Napishtim (2003, PC, PS2, PSP), Ys Seven (2009, PSP), Ys VIII: Lacrimosa of Dana (2016, PS Vita, PS4, Switch, PC) и Ys IX: Monstrum Nox (2019, PS4, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="pl">Ys to seria action RPG od Nihon Falcom, skupiona na podróżach Adol Christin, szybkiej walce i samodzielnych przygodach pośród dawnych ruin, utraconych cywilizacji i mitycznych krain. Rozpoczęła się od Ys I: Ancient Ys Vanished (1987, PC-8801), po którym ukazało się Ys II: Ancient Ys Vanished - The Final Chapter (1988, PC-8801).
+
+Seria rozwijała się przez Ys III: Wanderers from Ys (1989, PC-8801, SNES, Mega Drive), wersje Ys IV na PC Engine CD i SNES oraz Ys V: Lost Kefin, Kingdom of Sand (1995, SNES). Późniejsze główne części obejmują Ys VI: The Ark of Napishtim (2003, PC, PS2, PSP), Ys Seven (2009, PSP), Ys VIII: Lacrimosa of Dana (2016, PS Vita, PS4, Switch, PC) i Ys IX: Monstrum Nox (2019, PS4, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="ja">Ysは、Nihon Falcomによるaction RPGシリーズで、Adol Christinの旅、素早い戦闘、古代遺跡、失われた文明、神話的な土地での独立した冒険を軸にしている。Ys I: Ancient Ys Vanished (1987, PC-8801)から始まり、Ys II: Ancient Ys Vanished - The Final Chapter (1988, PC-8801)へ続いた。
+
+シリーズはYs III: Wanderers from Ys (1989, PC-8801, SNES, Mega Drive)、PC Engine CDとSNESのYs IV各版、Ys V: Lost Kefin, Kingdom of Sand (1995, SNES)で発展した。後の主要作にはYs VI: The Ark of Napishtim (2003, PC, PS2, PSP)、Ys Seven (2009, PSP)、Ys VIII: Lacrimosa of Dana (2016, PS Vita, PS4, Switch, PC)、Ys IX: Monstrum Nox (2019, PS4, Switch, PC)が含まれる。</CustomColDescription>
+
+</variables>
+</theme>

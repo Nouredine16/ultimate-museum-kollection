@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Sports with Animals</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Sports avec Animaux</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Deportes con Animales</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Sport con Animali</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Esportes com Animais</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Sport mit Tieren</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Спорт c Животными</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Sport ze Zwierzętami</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">動物スポーツ</AutoColName>
+
+<AutoColDescription lang="es,gl">En esta lista encontrás basicamente juegos de hípica o carreras de caballos.</AutoColDescription>
+
+<AutoColDescription lang="ca">En aquesta llista trobes bàsicament jocs d'hípica o curses de cavalls.</AutoColDescription>
+
+<AutoColDescription lang="eu">Listan honetan hipikako jokoak edo zaldi lasterketak daude oinarrizkoz.</AutoColDescription>
+
+<AutoColDescription lang="fr">Cette liste comprend essentiellement des jeux de courses hippiques ou équestres.</AutoColDescription>
+
+<AutoColDescription lang="pt">Esta lista inclui basicamente jogos de hipismo ou corridas de cavalos.</AutoColDescription>
+
+<AutoColDescription lang="it">In questa lista sono inclusi principalmente giochi di equitazione o di corse di cavalli.</AutoColDescription>
+
+<AutoColDescription lang="de">Diese Liste umfasst im Wesentlichen Pferderenn- oder Reitspiele.</AutoColDescription>
+
+<AutoColDescription lang="pl">Ta lista obejmuje głównie gry jeździeckie lub wyścigi konne.</AutoColDescription>
+
+<AutoColDescription lang="ru">В этом списке в основном игры на тему конной езды или скачек.</AutoColDescription>
+
+<AutoColDescription lang="zh">这个列表主要包括马术或赛马游戏。</AutoColDescription>
+
+<AutoColDescription lang="ja">このリストには、基本的に競馬または乗馬ゲームが含まれています。</AutoColDescription>
+
+<AutoColDescription lang="nl">In deze lijst vind je in principe ruiterspellen of paardenraces.</AutoColDescription>
+
+</variables>
+</theme>

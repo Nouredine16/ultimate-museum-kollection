@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rayman</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Ubisoft</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Rayman is Ubisoft’s flagship platform series, created by Michel Ancel and launched with Rayman (1995, Atari Jaguar, PlayStation, Sega Saturn, Windows). Its early identity was built on fluid 2D animation, surreal worlds and Rayman’s distinctive limbless design, which became one of Ubisoft’s most recognizable creations.
+
+The main entries are Rayman 2: The Great Escape (1999, Dreamcast, N64, PlayStation, PS2, Windows), Rayman 3: Hoodlum Havoc (2003, PS2, GameCube, Xbox, GBA, N-Gage, Windows), Rayman Origins (2011, PS3, Xbox 360, Wii, 3DS, PS Vita, Windows) and Rayman Legends (2013, Wii U, PS3, Xbox 360, PS4, Xbox One, Switch, Windows). The series is especially known for its visual style, inventive platforming and for later spawning the Rabbids as a major spin-off.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rayman est la série de plates-formes phare d’Ubisoft, créée par Michel Ancel et lancée avec Rayman (1995, Atari Jaguar, PlayStation, Sega Saturn, Windows). Son identité initiale repose sur une animation 2D fluide, des mondes surréalistes et le design sans bras ni jambes de Rayman, devenu l’une des créations les plus reconnaissables d’Ubisoft.
+
+Les principaux épisodes sont Rayman 2: The Great Escape (1999, Dreamcast, N64, PlayStation, PS2, Windows), Rayman 3: Hoodlum Havoc (2003, PS2, GameCube, Xbox, GBA, N-Gage, Windows), Rayman Origins (2011, PS3, Xbox 360, Wii, 3DS, PS Vita, Windows) et Rayman Legends (2013, Wii U, PS3, Xbox 360, PS4, Xbox One, Switch, Windows). La série est surtout connue pour son style visuel, son sens du plate-forme inventif et pour avoir ensuite donné naissance aux Lapins Crétins comme spin-off majeur.</CustomColDescription>
+
+<CustomColDescription lang="es">Rayman es la serie de plataformas insignia de Ubisoft, creada por Michel Ancel y lanzada con Rayman (1995, Atari Jaguar, PlayStation, Sega Saturn, Windows). Su identidad inicial se construyó sobre una animación 2D fluida, mundos surrealistas y el característico diseño sin extremidades de Rayman, que se convirtió en una de las creaciones más reconocibles de Ubisoft.
+
+Las entregas principales son Rayman 2: The Great Escape (1999, Dreamcast, N64, PlayStation, PS2, Windows), Rayman 3: Hoodlum Havoc (2003, PS2, GameCube, Xbox, GBA, N-Gage, Windows), Rayman Origins (2011, PS3, Xbox 360, Wii, 3DS, PS Vita, Windows) y Rayman Legends (2013, Wii U, PS3, Xbox 360, PS4, Xbox One, Switch, Windows). La serie es especialmente conocida por su estilo visual, sus plataformas imaginativas y por haber dado origen más tarde a los Rabbids como gran spin-off.</CustomColDescription>
+
+<CustomColDescription lang="it">Rayman è la serie platform di punta di Ubisoft, creata da Michel Ancel e lanciata con Rayman (1995, Atari Jaguar, PlayStation, Sega Saturn, Windows). La sua identità iniziale si basava su una fluida animazione 2D, mondi surreali e il caratteristico design senza arti di Rayman, diventato una delle creazioni più riconoscibili di Ubisoft.
+
+Gli episodi principali sono Rayman 2: The Great Escape (1999, Dreamcast, N64, PlayStation, PS2, Windows), Rayman 3: Hoodlum Havoc (2003, PS2, GameCube, Xbox, GBA, N-Gage, Windows), Rayman Origins (2011, PS3, Xbox 360, Wii, 3DS, PS Vita, Windows) e Rayman Legends (2013, Wii U, PS3, Xbox 360, PS4, Xbox One, Switch, Windows). La serie è particolarmente nota per il suo stile visivo, il platforming inventivo e per aver poi generato i Rabbids come importante spin-off.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rayman é a principal série de plataformas da Ubisoft, criada por Michel Ancel e lançada com Rayman (1995, Atari Jaguar, PlayStation, Sega Saturn, Windows). A sua identidade inicial foi construída sobre uma animação 2D fluida, mundos surreais e o design sem membros de Rayman, que se tornou uma das criações mais reconhecíveis da Ubisoft.
+
+Os principais jogos são Rayman 2: The Great Escape (1999, Dreamcast, N64, PlayStation, PS2, Windows), Rayman 3: Hoodlum Havoc (2003, PS2, GameCube, Xbox, GBA, N-Gage, Windows), Rayman Origins (2011, PS3, Xbox 360, Wii, 3DS, PS Vita, Windows) e Rayman Legends (2013, Wii U, PS3, Xbox 360, PS4, Xbox One, Switch, Windows). A série é especialmente conhecida pelo seu estilo visual, pelo platforming inventivo e por mais tarde ter dado origem aos Rabbids como um grande spin-off.</CustomColDescription>
+
+<CustomColDescription lang="de">Rayman ist Ubisofts wichtigste Jump-and-Run-Reihe, geschaffen von Michel Ancel und gestartet mit Rayman (1995, Atari Jaguar, PlayStation, Sega Saturn, Windows). Ihre frühe Identität beruhte auf flüssiger 2D-Animation, surrealen Welten und Raymans markantem gliederlosen Design, das zu einer der bekanntesten Schöpfungen von Ubisoft wurde.
+
+Die wichtigsten Teile sind Rayman 2: The Great Escape (1999, Dreamcast, N64, PlayStation, PS2, Windows), Rayman 3: Hoodlum Havoc (2003, PS2, GameCube, Xbox, GBA, N-Gage, Windows), Rayman Origins (2011, PS3, Xbox 360, Wii, 3DS, PS Vita, Windows) und Rayman Legends (2013, Wii U, PS3, Xbox 360, PS4, Xbox One, Switch, Windows). Die Reihe ist besonders für ihren visuellen Stil, ihr einfallsreiches Platforming und dafür bekannt, später die Rabbids als großes Spin-off hervorgebracht zu haben.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rayman - флагманская платформенная серия Ubisoft, созданная Мишелем Анселем и начавшаяся с Rayman (1995, Atari Jaguar, PlayStation, Sega Saturn, Windows). Её ранняя идентичность строилась на плавной 2D-анимации, сюрреалистических мирах и характерном дизайне Рэймана без рук и ног, который стал одним из самых узнаваемых образов Ubisoft.
+
+Ключевые части серии - Rayman 2: The Great Escape (1999, Dreamcast, N64, PlayStation, PS2, Windows), Rayman 3: Hoodlum Havoc (2003, PS2, GameCube, Xbox, GBA, N-Gage, Windows), Rayman Origins (2011, PS3, Xbox 360, Wii, 3DS, PS Vita, Windows) и Rayman Legends (2013, Wii U, PS3, Xbox 360, PS4, Xbox One, Switch, Windows). Серия особенно известна своим визуальным стилем, изобретательным платформингом и тем, что позже породила Rabbids как крупный спин-офф.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rayman to flagowa seria platformowa Ubisoftu, stworzona przez Michela Ancela i zapoczątkowana przez Rayman (1995, Atari Jaguar, PlayStation, Sega Saturn, Windows). Jej wczesna tożsamość opierała się na płynnej animacji 2D, surrealistycznych światach i charakterystycznym projekcie Raymana bez kończyn, który stał się jedną z najbardziej rozpoznawalnych kreacji Ubisoftu.
+
+Najważniejsze odsłony to Rayman 2: The Great Escape (1999, Dreamcast, N64, PlayStation, PS2, Windows), Rayman 3: Hoodlum Havoc (2003, PS2, GameCube, Xbox, GBA, N-Gage, Windows), Rayman Origins (2011, PS3, Xbox 360, Wii, 3DS, PS Vita, Windows) oraz Rayman Legends (2013, Wii U, PS3, Xbox 360, PS4, Xbox One, Switch, Windows). Seria jest szczególnie znana ze swojego stylu wizualnego, pomysłowego platformingu i z tego, że później dała początek Rabbids jako dużemu spin-offowi.</CustomColDescription>
+
+<CustomColDescription lang="ja">Raymanは、Michel Ancelが手がけたUbisoftの代表的なプラットフォームシリーズで、Rayman (1995, Atari Jaguar, PlayStation, Sega Saturn, Windows) から始まった。初期の個性は、滑らかな2Dアニメーション、シュールな世界観、そして手足が離れたRayman独特のデザインによって形作られ、Ubisoftを象徴する存在のひとつとなった。
+
+主な作品には、Rayman 2: The Great Escape (1999, Dreamcast, N64, PlayStation, PS2, Windows)、Rayman 3: Hoodlum Havoc (2003, PS2, GameCube, Xbox, GBA, N-Gage, Windows)、Rayman Origins (2011, PS3, Xbox 360, Wii, 3DS, PS Vita, Windows)、Rayman Legends (2013, Wii U, PS3, Xbox 360, PS4, Xbox One, Switch, Windows) がある。シリーズは、そのビジュアルスタイル、独創的なプラットフォームアクション、そして後にRabbidsという大きなスピンオフを生んだことでも特に知られている。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Hexen</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Raven Software</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Hexen is a dark fantasy action series by Raven Software, built around class-based first-person combat, hub-based level design, and spell-driven weapons. It began with Hexen: Beyond Heretic (1995) on DOS, later reached PlayStation, Sega Saturn, and Nintendo 64, then continued with Hexen II (1997) on Windows and Mac.
+
+The series is best known for its Fighter, Cleric, and Mage classes, its darker fantasy tone, and its place alongside Heretic in Raven Software's Serpent Riders universe.</CustomColDescription>
+
+<CustomColDescription lang="fr">Hexen est une série d'action dark fantasy par Raven Software, construite autour de combats à la première personne basés sur des classes, d'un level design en hubs et d'armes guidées par la magie. Elle débute avec Hexen: Beyond Heretic (1995) sur DOS, puis arrive plus tard sur PlayStation, Sega Saturn et Nintendo 64, avant de continuer avec Hexen II (1997) sur Windows et Mac.
+
+La série est surtout connue pour ses classes Fighter, Cleric et Mage, son ton fantasy plus sombre, et sa place aux côtés de Heretic dans l'univers Serpent Riders de Raven Software.</CustomColDescription>
+
+<CustomColDescription lang="es">Hexen es una serie de acción dark fantasy de Raven Software, construida alrededor de combate en primera persona basado en clases, diseño de niveles en hubs y armas impulsadas por magia. Comenzó con Hexen: Beyond Heretic (1995) en DOS, luego llegó a PlayStation, Sega Saturn y Nintendo 64, y continuó con Hexen II (1997) en Windows y Mac.
+
+La serie es conocida sobre todo por sus clases Fighter, Cleric y Mage, su tono fantasy más oscuro y su lugar junto a Heretic dentro del universo Serpent Riders de Raven Software.</CustomColDescription>
+
+<CustomColDescription lang="it">Hexen è una serie action dark fantasy di Raven Software, costruita attorno a combattimenti in prima persona basati sulle classi, level design a hub e armi guidate dalla magia. Iniziò con Hexen: Beyond Heretic (1995) su DOS, poi arrivò su PlayStation, Sega Saturn e Nintendo 64, e continuò con Hexen II (1997) su Windows e Mac.
+
+La serie è ricordata soprattutto per le classi Fighter, Cleric e Mage, il suo tono fantasy più cupo e il suo posto accanto a Heretic nell'universo Serpent Riders di Raven Software.</CustomColDescription>
+
+<CustomColDescription lang="pt">Hexen é uma série de ação dark fantasy da Raven Software, construída em torno de combate em primeira pessoa baseado em classes, level design em hubs e armas movidas por magia. Começou com Hexen: Beyond Heretic (1995) no DOS, depois chegou ao PlayStation, Sega Saturn e Nintendo 64, e continuou com Hexen II (1997) no Windows e Mac.
+
+A série é mais conhecida por suas classes Fighter, Cleric e Mage, seu tom fantasy mais sombrio e seu lugar ao lado de Heretic no universo Serpent Riders da Raven Software.</CustomColDescription>
+
+<CustomColDescription lang="de">Hexen ist eine Dark-Fantasy-Actionreihe von Raven Software, die auf klassenbasiertem Ego-Kampf, Hub-basiertem Leveldesign und zaubergetriebenen Waffen aufbaut. Sie begann mit Hexen: Beyond Heretic (1995) auf DOS, erschien später für PlayStation, Sega Saturn und Nintendo 64 und wurde mit Hexen II (1997) auf Windows und Mac fortgesetzt.
+
+Die Reihe ist vor allem für ihre Fighter-, Cleric- und Mage-Klassen, ihren düsteren Fantasy-Ton und ihren Platz neben Heretic im Serpent Riders-Universum von Raven Software bekannt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Hexen - это dark fantasy action серия от Raven Software, построенная вокруг классового боя от первого лица, hub-based level design и оружия, основанного на магии. Серия началась с Hexen: Beyond Heretic (1995) на DOS, позже вышла на PlayStation, Sega Saturn и Nintendo 64, а затем продолжилась в Hexen II (1997) на Windows и Mac.
+
+Серия больше всего известна классами Fighter, Cleric и Mage, своим более мрачным fantasy тоном и своим местом рядом с Heretic во вселенной Serpent Riders от Raven Software.</CustomColDescription>
+
+<CustomColDescription lang="pl">Hexen to seria dark fantasy action od Raven Software, zbudowana wokół klasowej walki z perspektywy pierwszej osoby, hub-based level design i broni napędzanej magią. Zaczęła się od Hexen: Beyond Heretic (1995) na DOS, później trafiła na PlayStation, Sega Saturn i Nintendo 64, a następnie była kontynuowana przez Hexen II (1997) na Windows i Mac.
+
+Seria jest najbardziej znana z klas Fighter, Cleric i Mage, mroczniejszego tonu fantasy oraz swojego miejsca obok Heretic w uniwersum Serpent Riders stworzonym przez Raven Software.</CustomColDescription>
+
+<CustomColDescription lang="ja">Hexen は、Class-Based First-Person Combat、Hub-Based Level Design、そして Spell-Driven Weapons を軸にした Raven Software の Dark Fantasy Action Series である。始まりは DOS の Hexen: Beyond Heretic (1995) で、その後 PlayStation、Sega Saturn、Nintendo 64 に展開され、さらに Windows と Mac の Hexen II (1997) へと続いた。
+
+このシリーズは、Fighter、Cleric、Mage の各 Class、よりダークな Fantasy Tone、そして Raven Software の Serpent Riders Universe において Heretic と並ぶ位置づけで特によく知られている。</CustomColDescription>
+
+</variables>
+</theme>

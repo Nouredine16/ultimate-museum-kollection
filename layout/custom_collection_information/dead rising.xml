@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dead Rising</CustomColName>
+
+<CustomColReleaseDate>2006</CustomColReleaseDate>
+
+<CustomColManufacturer>CAPCOM CO., LTD.</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<!-- English, by default -->
+<CustomColDescription>Dead Rising is a survival horror series created by Capcom, combining open-ended zombie combat with dark humor and strict time-based objectives. It debuted with Dead Rising (2006, Xbox 360) before expanding to Wii, PS4, Xbox One, and PC through later entries and remasters.
+
+The series introduced photojournalist Frank West, followed by new protagonists in Dead Rising 2 (2010, PS3, X360, PC) by Blue Castle Games and Dead Rising 3 (2013, Xbox One, PC). Improvised weapons, vehicle combinations, and large zombie hordes became its defining features.
+
+Dead Rising 4 (2016, Xbox One, PC, PS4) returned Frank West while further emphasizing sandbox gameplay. Across the series, Capcom remained the publisher, with development later shared by studios including Blue Castle Games and Capcom Vancouver.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Dead Rising est une série de survival horror créée par Capcom, mêlant combat libre contre les zombies, humour noir et objectifs strictement limités dans le temps. Elle débute avec Dead Rising (2006, Xbox 360) avant de s'étendre à la Wii, à la PS4, à la Xbox One et au PC avec les épisodes suivants et les remasters.
+
+La série introduit le photojournaliste Frank West, puis de nouveaux protagonistes dans Dead Rising 2 (2010, PS3, X360, PC) par Blue Castle Games et Dead Rising 3 (2013, Xbox One, PC). Les armes improvisées, les combinaisons de véhicules et les grandes hordes de zombies deviennent ses éléments distinctifs.
+
+Dead Rising 4 (2016, Xbox One, PC, PS4) marque le retour de Frank West tout en accentuant l'aspect bac à sable. Sur l'ensemble de la série, Capcom reste l'éditeur, avec un développement ensuite partagé par des studios comme Blue Castle Games et Capcom Vancouver.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Dead Rising es una serie de survival horror creada por Capcom, que combina combate abierto contra zombis con humor negro y objetivos estrictamente limitados por el tiempo. Debutó con Dead Rising (2006, Xbox 360) antes de expandirse a Wii, PS4, Xbox One y PC mediante entregas posteriores y remasterizaciones.
+
+La serie presentó al fotoperiodista Frank West, seguido por nuevos protagonistas en Dead Rising 2 (2010, PS3, X360, PC) de Blue Castle Games y Dead Rising 3 (2013, Xbox One, PC). Las armas improvisadas, las combinaciones de vehículos y las grandes hordas de zombis se convirtieron en sus rasgos principales.
+
+Dead Rising 4 (2016, Xbox One, PC, PS4) recuperó a Frank West mientras reforzaba aún más el enfoque sandbox. A lo largo de la serie, Capcom se mantuvo como editora, con un desarrollo compartido después por estudios como Blue Castle Games y Capcom Vancouver.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Dead Rising è una serie survival horror creata da Capcom, che combina combattimenti liberi contro gli zombi, umorismo nero e obiettivi rigidamente legati al tempo. Ha debuttato con Dead Rising (2006, Xbox 360) prima di espandersi su Wii, PS4, Xbox One e PC con episodi successivi e remaster.
+
+La serie introduce il fotoreporter Frank West, seguito da nuovi protagonisti in Dead Rising 2 (2010, PS3, X360, PC) di Blue Castle Games e Dead Rising 3 (2013, Xbox One, PC). Armi improvvisate, combinazioni di veicoli e grandi orde di zombi sono diventati i suoi tratti distintivi.
+
+Dead Rising 4 (2016, Xbox One, PC, PS4) riporta Frank West accentuando ulteriormente la struttura sandbox. Nel corso della serie, Capcom è rimasta l'editore, con lo sviluppo poi condiviso da studi come Blue Castle Games e Capcom Vancouver.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Dead Rising é uma série de survival horror criada pela Capcom, combinando combate aberto contra zumbis, humor negro e objetivos com limites de tempo rígidos. Estreou com Dead Rising (2006, Xbox 360) antes de chegar à Wii, PS4, Xbox One e PC por meio de continuações e remasterizações.
+
+A série apresentou o fotojornalista Frank West, seguido por novos protagonistas em Dead Rising 2 (2010, PS3, X360, PC) da Blue Castle Games e Dead Rising 3 (2013, Xbox One, PC). Armas improvisadas, combinações de veículos e grandes hordas de zumbis tornaram-se suas marcas principais.
+
+Dead Rising 4 (2016, Xbox One, PC, PS4) trouxe Frank West de volta enquanto reforçava ainda mais a jogabilidade sandbox. Ao longo da série, a Capcom permaneceu como editora, com o desenvolvimento depois compartilhado por estúdios como Blue Castle Games e Capcom Vancouver.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Dead Rising ist eine von Capcom geschaffene Survival-Horror-Reihe, die offene Zombie-Kämpfe mit schwarzem Humor und strengen zeitbasierten Zielen verbindet. Sie begann mit Dead Rising (2006, Xbox 360) und wurde später durch weitere Teile und Remaster auf Wii, PS4, Xbox One und PC ausgeweitet.
+
+Die Reihe stellte den Fotojournalisten Frank West vor, gefolgt von neuen Protagonisten in Dead Rising 2 (2010, PS3, X360, PC) von Blue Castle Games und Dead Rising 3 (2013, Xbox One, PC). Improvisierte Waffen, Fahrzeugkombinationen und große Zombiehorden wurden zu ihren prägenden Merkmalen.
+
+Dead Rising 4 (2016, Xbox One, PC, PS4) brachte Frank West zurück und legte noch stärkeren Fokus auf Sandbox-Gameplay. Über die gesamte Reihe hinweg blieb Capcom der Publisher, während die Entwicklung später mit Studios wie Blue Castle Games und Capcom Vancouver geteilt wurde.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Dead Rising — серия survival horror, созданная Capcom, сочетающая свободные сражения с зомби, чёрный юмор и строгие задания, ограниченные временем. Она дебютировала с Dead Rising (2006, Xbox 360), а затем вышла на Wii, PS4, Xbox One и PC через последующие части и ремастеры.
+
+Серия представила фотожурналиста Фрэнка Уэста, за которым последовали новые герои в Dead Rising 2 (2010, PS3, X360, PC) от Blue Castle Games и Dead Rising 3 (2013, Xbox One, PC). Импровизированное оружие, комбинации транспорта и огромные толпы зомби стали её главными особенностями.
+
+Dead Rising 4 (2016, Xbox One, PC, PS4) вернула Фрэнка Уэста и сделала ещё больший акцент на sandbox-геймплее. На протяжении всей серии Capcom оставалась издателем, а разработка позже была разделена со студиями вроде Blue Castle Games и Capcom Vancouver.</CustomColDescription>
+
+</variables>
+</theme>
+

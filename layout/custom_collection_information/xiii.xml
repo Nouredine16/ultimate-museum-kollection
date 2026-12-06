@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>XIII</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Dargaud</CustomColManufacturer>
+
+<CustomColRegion>be</CustomColRegion>
+
+<CustomColDescription>XIII is a cel-shaded first-person shooter series based on the Belgian graphic novel by Jean Van Hamme and William Vance, centered on amnesia, conspiracy and the search for the assassin of a U.S. president. It began with XIII (2003, PS2, Xbox, GameCube, PC), published by Ubisoft.
+
+The game became known for its comic-book presentation, on-screen sound effects and panel-style action scenes. XIII (2020, PS4, Xbox One, Switch, PC) remade the original, with a major update in 2022 that reworked visuals, AI, UI and multiplayer.</CustomColDescription>
+
+<CustomColDescription lang="fr">XIII est une série de first-person shooter en cel-shading basée sur la bande dessinée belge de Jean Van Hamme et William Vance, centrée sur l'amnésie, la conspiration et la recherche de l'assassin d'un président américain. Elle débute avec XIII (2003, PS2, Xbox, GameCube, PC), publié par Ubisoft.
+
+Le jeu devient connu pour sa présentation façon bande dessinée, ses effets sonores affichés à l'écran et ses scènes d'action en cases. XIII (2020, PS4, Xbox One, Switch, PC) refait l'original, avec une mise à jour majeure en 2022 qui retravaille les visuels, l'AI, l'UI et le multijoueur.</CustomColDescription>
+
+<CustomColDescription lang="es">XIII es una serie first-person shooter con cel-shading basada en el cómic belga de Jean Van Hamme y William Vance, centrada en amnesia, conspiración y la búsqueda del asesino de un presidente estadounidense. Comenzó con XIII (2003, PS2, Xbox, GameCube, PC), publicado por Ubisoft.
+
+El juego se hizo conocido por su presentación de cómic, efectos sonoros en pantalla y escenas de acción en paneles. XIII (2020, PS4, Xbox One, Switch, PC) rehizo el original, con una gran actualización en 2022 que revisó visuales, AI, UI y multijugador.</CustomColDescription>
+
+<CustomColDescription lang="it">XIII è una serie first-person shooter in cel-shading basata sul fumetto belga di Jean Van Hamme e William Vance, centrata su amnesia, cospirazione e ricerca dell'assassino di un presidente degli Stati Uniti. Inizia con XIII (2003, PS2, Xbox, GameCube, PC), pubblicato da Ubisoft.
+
+Il gioco divenne noto per la presentazione da fumetto, gli effetti sonori su schermo e le scene d'azione a pannelli. XIII (2020, PS4, Xbox One, Switch, PC) rifece l'originale, con un grande aggiornamento nel 2022 che rielaborò visuali, AI, UI e multiplayer.</CustomColDescription>
+
+<CustomColDescription lang="pt">XIII é uma série first-person shooter em cel-shading baseada na banda desenhada belga de Jean Van Hamme e William Vance, centrada em amnésia, conspiração e na procura do assassino de um presidente dos EUA. Começou com XIII (2003, PS2, Xbox, GameCube, PC), publicado pela Ubisoft.
+
+O jogo tornou-se conhecido pela apresentação de banda desenhada, efeitos sonoros no ecrã e cenas de ação em painéis. XIII (2020, PS4, Xbox One, Switch, PC) refez o original, com uma grande atualização em 2022 que retrabalhou visuais, AI, UI e multijogador.</CustomColDescription>
+
+<CustomColDescription lang="de">XIII ist eine Cel-Shading-First-Person-Shooter-Serie auf Basis des belgischen Comics von Jean Van Hamme und William Vance, zentriert auf Amnesie, Verschwörung und die Suche nach dem Attentäter eines US-Präsidenten. Sie begann mit XIII (2003, PS2, Xbox, GameCube, PC), veröffentlicht von Ubisoft.
+
+Das Spiel wurde durch seine Comic-Präsentation, eingeblendete Soundeffekte und panelartige Actionszenen bekannt. XIII (2020, PS4, Xbox One, Switch, PC) setzte das Original neu um, mit einem großen Update 2022, das Grafik, AI, UI und Mehrspieler überarbeitete.</CustomColDescription>
+
+<CustomColDescription lang="ru">XIII - это серия first-person shooter с cel-shading, основанная на бельгийском графическом романе Jean Van Hamme и William Vance, сосредоточенная на амнезии, заговоре и поиске убийцы президента США. Она началась с XIII (2003, PS2, Xbox, GameCube, PC), изданной Ubisoft.
+
+Игра стала известна подачей в стиле комикса, экранными звуковыми эффектами и сценами действия в виде панелей. XIII (2020, PS4, Xbox One, Switch, PC) стала ремейком оригинала, а крупное обновление 2022 года переработало визуалы, AI, UI и multiplayer.</CustomColDescription>
+
+<CustomColDescription lang="pl">XIII to seria first-person shooterów w cel-shadingu oparta na belgijskim komiksie Jeana Van Hamme'a i Williama Vance'a, skupiona na amnezji, spisku i poszukiwaniu zabójcy prezydenta USA. Rozpoczęła się od XIII (2003, PS2, Xbox, GameCube, PC), wydanego przez Ubisoft.
+
+Gra stała się znana z komiksowej prezentacji, efektów dźwiękowych na ekranie i scen akcji w panelach. XIII (2020, PS4, Xbox One, Switch, PC) odtworzyło oryginał, a duża aktualizacja w 2022 roku przerobiła grafikę, AI, UI i multiplayer.</CustomColDescription>
+
+<CustomColDescription lang="ja">XIIIは、Jean Van HammeとWilliam Vanceによるベルギーのグラフィックノベルを基にしたcel-shaded first-person shooterシリーズで、記憶喪失、陰謀、米国大統領暗殺犯の探索を軸にしている。Ubisoft発売のXIII (2003, PS2, Xbox, GameCube, PC)から始まった。
+
+このゲームはコミック風の表現、画面上の効果音、パネル形式のアクションシーンで知られるようになった。XIII (2020, PS4, Xbox One, Switch, PC)は原作をリメイクし、2022年の大規模アップデートでビジュアル、AI、UI、multiplayerを作り直した。</CustomColDescription>
+
+</variables>
+</theme>

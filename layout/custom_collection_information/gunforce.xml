@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>GunForce</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Irem</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>GunForce is a run and gun series by Irem, built around military action, vehicle hijacking, and heavy arcade firepower. It began with GunForce: Battle Fire Engulfed Terror Island (1991) on Irem M-92 arcade hardware, then came to Super NES, followed by GunForce II (1994) on Irem M-92 arcade hardware.
+
+The second game is the key title, known for its faster pace, richer animation, and design links to the future Metal Slug team. Despite being a very small series, GunForce is remembered as an important Irem arcade run and gun line of the early 1990s.</CustomColDescription>
+
+<CustomColDescription lang="fr">GunForce est une série de run and gun par Irem, construite autour de l'action militaire, du détournement de véhicules et d'une forte puissance de feu arcade. Elle débute avec GunForce: Battle Fire Engulfed Terror Island (1991) sur hardware arcade Irem M-92, puis arrive sur Super NES, suivie par GunForce II (1994) sur hardware arcade Irem M-92.
+
+Le second jeu est le titre principal, connu pour son rythme plus rapide, son animation plus riche et ses liens de conception avec la future équipe de Metal Slug. Malgré sa très petite taille, GunForce reste une ligne run and gun arcade importante d'Irem au début des années 1990.</CustomColDescription>
+
+<CustomColDescription lang="es">GunForce es una serie de run and gun de Irem, construida alrededor de acción militar, secuestro de vehículos y una gran potencia de fuego arcade. Comenzó con GunForce: Battle Fire Engulfed Terror Island (1991) en hardware arcade Irem M-92, luego llegó a Super NES, seguido por GunForce II (1994) también en hardware arcade Irem M-92.
+
+El segundo juego es el título clave, conocido por su ritmo más rápido, animación más rica y vínculos de diseño con el futuro equipo de Metal Slug. A pesar de ser una serie muy pequeña, GunForce es recordada como una importante línea arcade run and gun de Irem de comienzos de los años 1990.</CustomColDescription>
+
+<CustomColDescription lang="it">GunForce è una serie run and gun di Irem, costruita attorno ad azione militare, dirottamento di veicoli e grande potenza di fuoco arcade. Iniziò con GunForce: Battle Fire Engulfed Terror Island (1991) su hardware arcade Irem M-92, poi arrivò su Super NES, seguito da GunForce II (1994) su hardware arcade Irem M-92.
+
+Il secondo gioco è il titolo principale, noto per il ritmo più veloce, l'animazione più ricca e i legami di design con il futuro team di Metal Slug. Pur essendo una serie molto piccola, GunForce è ricordata come un'importante linea arcade run and gun di Irem dei primi anni 1990.</CustomColDescription>
+
+<CustomColDescription lang="pt">GunForce é uma série de run and gun da Irem, construída em torno de ação militar, sequestro de veículos e grande poder de fogo arcade. Começou com GunForce: Battle Fire Engulfed Terror Island (1991) no hardware arcade Irem M-92, depois chegou ao Super NES, seguido por GunForce II (1994) também no hardware arcade Irem M-92.
+
+O segundo jogo é o título principal, conhecido por seu ritmo mais rápido, animação mais rica e ligações de design com a futura equipe de Metal Slug. Apesar de ser uma série muito pequena, GunForce é lembrada como uma importante linha arcade run and gun da Irem do início dos anos 1990.</CustomColDescription>
+
+<CustomColDescription lang="de">GunForce ist eine Run-and-Gun-Reihe von Irem, die auf Militär-Action, das Kapern von Fahrzeugen und massive Arcade-Feuerkraft setzt. Sie begann mit GunForce: Battle Fire Engulfed Terror Island (1991) auf Irem M-92-Arcade-Hardware, erschien danach für Super NES und wurde mit GunForce II (1994) auf Irem M-92-Arcade-Hardware fortgesetzt.
+
+Der zweite Teil ist der wichtigste Titel und bekannt für sein höheres Tempo, seine reichere Animation und seine gestalterischen Verbindungen zum späteren Metal-Slug-Team. Trotz ihres sehr kleinen Umfangs gilt GunForce als wichtige Arcade-Run-and-Gun-Reihe von Irem aus den frühen 1990er-Jahren.</CustomColDescription>
+
+<CustomColDescription lang="ru">GunForce - это серия run and gun от Irem, построенная вокруг военного экшена, захвата техники и мощной аркадной огневой силы. Серия началась с GunForce: Battle Fire Engulfed Terror Island (1991) на arcade hardware Irem M-92, затем вышла на Super NES, после чего последовала GunForce II (1994) также на arcade hardware Irem M-92.
+
+Вторая игра является ключевой, известной более быстрым темпом, более богатой анимацией и дизайнерскими связями с будущей командой Metal Slug. Несмотря на очень небольшой размер серии, GunForce помнят как важную аркадную run and gun линию Irem начала 1990-х.</CustomColDescription>
+
+<CustomColDescription lang="pl">GunForce to seria run and gun od Irem, zbudowana wokół militarnej akcji, przejmowania pojazdów i ciężkiej arcade'owej siły ognia. Zaczęła się od GunForce: Battle Fire Engulfed Terror Island (1991) na arcade hardware Irem M-92, potem trafiła na Super NES, a następnie doczekała się GunForce II (1994) również na arcade hardware Irem M-92.
+
+Druga gra jest kluczowym tytułem, znanym z szybszego tempa, bogatszej animacji i projektowych powiązań z przyszłym zespołem Metal Slug. Mimo że to bardzo mała seria, GunForce jest pamiętane jako ważna arcade'owa linia run and gun Irem z początku lat 1990.</CustomColDescription>
+
+<CustomColDescription lang="ja">GunForce は、Military Action、Vehicle Hijacking、そして重い Arcade Firepower を軸にした Irem の Run and Gun シリーズである。始まりは Irem M-92 基板の GunForce: Battle Fire Engulfed Terror Island (1991) で、その後 Super NES に移植され、続いて GunForce II (1994) が同じく Irem M-92 基板で登場した。
+
+第2作は中心的なタイトルであり、より速いテンポ、より豊かなアニメーション、そして後の Metal Slug チームにつながる設計面で特に知られている。非常に小規模なシリーズながら、GunForce は 1990年代前半の Irem を代表する重要な Arcade Run and Gun のひとつとして記憶されている。</CustomColDescription>
+
+</variables>
+</theme>

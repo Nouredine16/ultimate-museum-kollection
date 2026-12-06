@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Initial D</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Kodansha</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Initial D is a racing game collection based on Shuichi Shigeno's manga and anime, centered on touge battles, drift driving, and heavily Japanese street racing culture. It began with Initial D (1994) in manga form, then became a long-running arcade line with Initial D Arcade Stage (2002) on SEGA NAOMI, later moving through SEGA Lindbergh and RingEdge hardware, alongside PS2, PSP, PS3, and PC entries such as Special Stage (2003), Street Stage (2006), and Extreme Stage (2008).
+
+The collection is mainly known for Akina downhill battles, eurobeat presentation, Toyota AE86 iconography, and its mix of arcade handling with mountain-pass rival races. The Arcade Stage games are the core of the line, while Special Stage and Street Stage are the main home versions.</CustomColDescription>
+
+<CustomColDescription lang="fr">Initial D est une collection de jeux de course basée sur le manga et l'anime de Shuichi Shigeno, centrée sur les affrontements de touge, le drift, et une culture de la course de rue très japonaise. Elle débute avec Initial D (1994) sous forme de manga, puis devient une longue lignée arcade avec Initial D Arcade Stage (2002) sur SEGA NAOMI, avant de passer ensuite par les hardwares SEGA Lindbergh et RingEdge, avec aussi des épisodes sur PS2, PSP, PS3 et PC comme Special Stage (2003), Street Stage (2006) et Extreme Stage (2008).
+
+La collection est surtout connue pour ses descentes d'Akina, sa présentation eurobeat, l'iconographie de la Toyota AE86, et son mélange entre conduite arcade et duels de cols de montagne. Les jeux Arcade Stage forment le cœur de la ligne, tandis que Special Stage et Street Stage sont les principales versions domestiques.</CustomColDescription>
+
+<CustomColDescription lang="es">Initial D es una colección de juegos de carreras basada en el manga y anime de Shuichi Shigeno, centrada en batallas de touge, conducción con drift y una cultura de carreras callejeras fuertemente japonesa. Comenzó con Initial D (1994) en formato manga, luego se convirtió en una larga línea arcade con Initial D Arcade Stage (2002) en SEGA NAOMI, pasando más tarde por hardware SEGA Lindbergh y RingEdge, junto a entregas en PS2, PSP, PS3 y PC como Special Stage (2003), Street Stage (2006) y Extreme Stage (2008).
+
+La colección es conocida sobre todo por las bajadas de Akina, su presentación con eurobeat, la iconografía del Toyota AE86 y su mezcla de manejo arcade con carreras rivales en puertos de montaña. Los juegos Arcade Stage son el núcleo de la línea, mientras que Special Stage y Street Stage son las principales versiones domésticas.</CustomColDescription>
+
+<CustomColDescription lang="it">Initial D è una raccolta di giochi di corse basata sul manga e anime di Shuichi Shigeno, centrata su battaglie di touge, guida in drift e una cultura delle corse su strada fortemente giapponese. Iniziò con Initial D (1994) in forma di manga, poi divenne una lunga linea arcade con Initial D Arcade Stage (2002) su SEGA NAOMI, passando più tardi per gli hardware SEGA Lindbergh e RingEdge, insieme a episodi su PS2, PSP, PS3 e PC come Special Stage (2003), Street Stage (2006) ed Extreme Stage (2008).
+
+La raccolta è ricordata soprattutto per le discese di Akina, la presentazione eurobeat, l'iconografia della Toyota AE86 e il suo mix di guida arcade con sfide tra rivali sui passi di montagna. I giochi Arcade Stage formano il cuore della linea, mentre Special Stage e Street Stage sono le principali versioni casalinghe.</CustomColDescription>
+
+<CustomColDescription lang="pt">Initial D é uma coleção de jogos de corrida baseada no mangá e anime de Shuichi Shigeno, centrada em batalhas de touge, direção em drift e uma cultura de corrida de rua fortemente japonesa. Começou com Initial D (1994) em forma de mangá, depois se tornou uma longa linha arcade com Initial D Arcade Stage (2002) no SEGA NAOMI, passando mais tarde pelos hardwares SEGA Lindbergh e RingEdge, junto com lançamentos em PS2, PSP, PS3 e PC como Special Stage (2003), Street Stage (2006) e Extreme Stage (2008).
+
+A coleção é mais conhecida pelas descidas de Akina, pela apresentação com eurobeat, pela iconografia do Toyota AE86 e por sua mistura de dirigibilidade arcade com corridas rivais em passagens de montanha. Os jogos Arcade Stage formam o núcleo da linha, enquanto Special Stage e Street Stage são as principais versões domésticas.</CustomColDescription>
+
+<CustomColDescription lang="de">Initial D ist eine Rennspiel-Sammlung auf Basis des Manga und Anime von Shuichi Shigeno und konzentriert sich auf Touge-Duelle, Drift-Fahren und stark japanisch geprägte Straßenrenn-Kultur. Sie begann mit Initial D (1994) als Manga und wurde später zu einer langlebigen Arcade-Reihe mit Initial D Arcade Stage (2002) auf SEGA NAOMI, danach auf SEGA Lindbergh- und RingEdge-Hardware, ergänzt durch PS2-, PSP-, PS3- und PC-Titel wie Special Stage (2003), Street Stage (2006) und Extreme Stage (2008).
+
+Die Sammlung ist vor allem für Akina-Abfahrten, Eurobeat-Präsentation, Toyota-AE86-Ikonografie und ihre Mischung aus Arcade-Fahrgefühl und Rivalenrennen auf Bergpässen bekannt. Die Arcade-Stage-Spiele bilden den Kern der Reihe, während Special Stage und Street Stage die wichtigsten Heimversionen sind.</CustomColDescription>
+
+<CustomColDescription lang="ru">Initial D - это игровая коллекция по манге и аниме Сюити Сигэно, сосредоточенная на гонках по touge, дрифте и ярко выраженной японской культуре уличных гонок. Серия началась с Initial D (1994) в виде манги, а затем превратилась в долгую аркадную линию с Initial D Arcade Stage (2002) на SEGA NAOMI, позже перешедшую на hardware SEGA Lindbergh и RingEdge, а также получившую версии на PS2, PSP, PS3 и PC, такие как Special Stage (2003), Street Stage (2006) и Extreme Stage (2008).
+
+Коллекция больше всего известна спусками на Акине, подачей с eurobeat, образом Toyota AE86 и сочетанием аркадного управления с дуэлями соперников на горных перевалах. Игры Arcade Stage составляют ядро этой линии, а Special Stage и Street Stage являются главными домашними версиями.</CustomColDescription>
+
+<CustomColDescription lang="pl">Initial D to kolekcja gier wyścigowych oparta na mandze i anime Shuichiego Shigeno, skupiona na pojedynkach touge, drifcie i mocno japońskiej kulturze ulicznych wyścigów. Zaczęła się od Initial D (1994) jako manga, a później stała się długą linią arcade wraz z Initial D Arcade Stage (2002) na SEGA NAOMI, następnie przechodząc na hardware SEGA Lindbergh i RingEdge, obok wersji na PS2, PSP, PS3 i PC, takich jak Special Stage (2003), Street Stage (2006) i Extreme Stage (2008).
+
+Kolekcja jest najbardziej znana z zjazdów na Akinie, oprawy eurobeat, ikonografii Toyoty AE86 oraz połączenia arcade'owego modelu jazdy z rywalizacją na górskich przełęczach. Gry Arcade Stage tworzą rdzeń tej linii, a Special Stage i Street Stage są głównymi wersjami domowymi.</CustomColDescription>
+
+<CustomColDescription lang="ja">Initial D は、Shuichi Shigeno の Manga と Anime をもとにした Racing Game Collection で、Touge Battle、Drift Driving、そして強く日本的な Street Racing Culture を軸にしている。始まりは Manga 版の Initial D (1994) で、その後は SEGA NAOMI の Initial D Arcade Stage (2002) を起点に長く続く Arcade Line となり、さらに SEGA Lindbergh や RingEdge Hardware へ移行しつつ、PS2、PSP、PS3、PC では Special Stage (2003)、Street Stage (2006)、Extreme Stage (2008) なども展開された。
+
+この Collection は、Akina の Downhill Battle、Eurobeat Presentation、Toyota AE86 の Iconography、そして Arcade Handling と Mountain-Pass Rival Race の組み合わせで主に知られている。Arcade Stage 系がこのラインの中心であり、Special Stage と Street Stage が主な Home Version となっている。</CustomColDescription>
+
+</variables>
+</theme>

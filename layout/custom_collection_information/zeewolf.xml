@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Zeewolf</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Binary Asylum</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Zeewolf is a Binary Asylum helicopter action series focused on isometric missions, hostage rescue and vehicle-based combat. It began with Zeewolf (1994, Amiga), where the player pilots an attack helicopter through military objectives, enemy bases and rescue scenarios.
+
+The series continued with Zeewolf 2: Wild Justice (1995, Amiga), adding new missions, stronger action pacing and expanded battlefield objectives. Its identity stays close to mid-1990s Amiga action games, with tactical movement, careful ammunition use and mission-by-mission progression.</CustomColDescription>
+
+<CustomColDescription lang="fr">Zeewolf est une série d'action en hélicoptère de Binary Asylum centrée sur des missions isométriques, le sauvetage d'otages et les combats en véhicule. Elle débute avec Zeewolf (1994, Amiga), où le joueur pilote un hélicoptère d'attaque à travers objectifs militaires, bases ennemies et scénarios de sauvetage.
+
+La série continue avec Zeewolf 2: Wild Justice (1995, Amiga), ajoutant de nouvelles missions, un rythme d'action plus marqué et des objectifs de champ de bataille élargis. Son identité reste proche des jeux d'action Amiga du milieu des années 1990, avec mouvement tactique, gestion prudente des munitions et progression mission par mission.</CustomColDescription>
+
+<CustomColDescription lang="es">Zeewolf es una serie de acción con helicópteros de Binary Asylum centrada en misiones isométricas, rescate de rehenes y combate con vehículos. Comenzó con Zeewolf (1994, Amiga), donde el jugador pilota un helicóptero de ataque a través de objetivos militares, bases enemigas y escenarios de rescate.
+
+La serie continuó con Zeewolf 2: Wild Justice (1995, Amiga), añadiendo nuevas misiones, ritmo de acción más fuerte y objetivos de campo de batalla ampliados. Su identidad se mantiene cercana a los juegos de acción de Amiga de mediados de los años 1990, con movimiento táctico, uso cuidadoso de munición y progresión misión por misión.</CustomColDescription>
+
+<CustomColDescription lang="it">Zeewolf è una serie d'azione con elicotteri di Binary Asylum centrata su missioni isometriche, salvataggio di ostaggi e combattimento con veicoli. Inizia con Zeewolf (1994, Amiga), dove il giocatore pilota un elicottero d'attacco attraverso obiettivi militari, basi nemiche e scenari di salvataggio.
+
+La serie continua con Zeewolf 2: Wild Justice (1995, Amiga), aggiungendo nuove missioni, ritmo d'azione più forte e obiettivi di battaglia ampliati. La sua identità resta vicina ai giochi d'azione Amiga di metà anni 1990, con movimento tattico, uso attento delle munizioni e progressione missione per missione.</CustomColDescription>
+
+<CustomColDescription lang="pt">Zeewolf é uma série de ação com helicópteros da Binary Asylum centrada em missões isométricas, resgate de reféns e combate com veículos. Começou com Zeewolf (1994, Amiga), onde o jogador pilota um helicóptero de ataque através de objetivos militares, bases inimigas e cenários de resgate.
+
+A série continuou com Zeewolf 2: Wild Justice (1995, Amiga), adicionando novas missões, ritmo de ação mais forte e objetivos de campo de batalha expandidos. A sua identidade mantém-se próxima dos jogos de ação Amiga de meados dos anos 1990, com movimento tático, uso cuidadoso de munição e progressão missão a missão.</CustomColDescription>
+
+<CustomColDescription lang="de">Zeewolf ist eine Hubschrauber-Actionserie von Binary Asylum, fokussiert auf isometrische Missionen, Geiselrettung und fahrzeugbasierten Kampf. Sie begann mit Zeewolf (1994, Amiga), in dem der Spieler einen Kampfhubschrauber durch militärische Ziele, feindliche Basen und Rettungsszenarien steuert.
+
+Die Serie wurde mit Zeewolf 2: Wild Justice (1995, Amiga) fortgesetzt, mit neuen Missionen, stärkerem Actiontempo und erweiterten Schlachtfeldzielen. Ihre Identität bleibt nah an Amiga-Actionspielen der Mitte der 1990er Jahre, mit taktischer Bewegung, vorsichtigem Munitionseinsatz und missionsweiser Progression.</CustomColDescription>
+
+<CustomColDescription lang="ru">Zeewolf - это серия вертолетных action-игр Binary Asylum, сосредоточенная на изометрических миссиях, спасении заложников и vehicle-based combat. Она началась с Zeewolf (1994, Amiga), где игрок пилотирует ударный вертолет через военные задачи, вражеские базы и rescue scenarios.
+
+Серия продолжилась Zeewolf 2: Wild Justice (1995, Amiga), добавив новые миссии, более сильный action pacing и расширенные battlefield objectives. Ее идентичность остается близкой к Amiga action games середины 1990-х, с tactical movement, осторожным использованием боеприпасов и mission-by-mission progression.</CustomColDescription>
+
+<CustomColDescription lang="pl">Zeewolf to seria akcji z helikopterami od Binary Asylum, skupiona na izometrycznych misjach, ratowaniu zakładników i vehicle-based combat. Rozpoczęła się od Zeewolf (1994, Amiga), gdzie gracz pilotuje śmigłowiec bojowy przez cele wojskowe, bazy wroga i rescue scenarios.
+
+Seria była kontynuowana przez Zeewolf 2: Wild Justice (1995, Amiga), dodając nowe misje, mocniejsze action pacing i rozszerzone battlefield objectives. Jej tożsamość pozostaje bliska Amiga action games z połowy lat 1990., z tactical movement, ostrożnym użyciem amunicji i mission-by-mission progression.</CustomColDescription>
+
+<CustomColDescription lang="ja">Zeewolfは、Binary Asylumによるヘリコプターactionシリーズで、isometric missions、人質救出、vehicle-based combatを中心にしている。Zeewolf (1994, Amiga)から始まり、プレイヤーは攻撃ヘリを操り、軍事目標、敵基地、rescue scenariosを進む。
+
+シリーズはZeewolf 2: Wild Justice (1995, Amiga)へ続き、新しいミッション、より強いaction pacing、拡張されたbattlefield objectivesを加えた。その個性は、tactical movement、慎重な弾薬使用、mission-by-mission progressionを備えた1990年代半ばのAmiga action gamesに近い。</CustomColDescription>
+
+</variables>
+</theme>

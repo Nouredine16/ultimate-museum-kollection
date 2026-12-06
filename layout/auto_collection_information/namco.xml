@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>Namco (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1978</AutoColReleaseDate>
+
+<AutoColManufacturer>Namco Limited</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>Namco (Arcade) was a Japanese developer and manufacturer that became one of the most important arcade companies from the late 1970s onward. Its early catalogue included Gee Bee (1978), Galaxian (1979), Pac-Man (1980), Rally-X (1980), Galaga (1981) and Dig Dug (1982).
+
+The company defined much of the golden age with Xevious (1983), Mappy (1983), Pole Position (1982), Pole Position II (1983), The Tower of Druaga (1984), Pac-Land (1984) and Baraduke (1985). Its hardware evolved through boards such as Namco Galaxian, Pac-Man, Galaga, Pole Position and System 86.
+
+Namco remained a major force in the 1990s with Final Lap (1987), Winning Run (1988), Ridge Racer (1993, System 22), Tekken (1994, System 11), Alpine Racer (1994, System 22), Time Crisis (1995, Super System 22) and Soul Edge / Soul Blade (1995, System 11).
+
+The company merged with Bandai in 2005 to form Namco Bandai Holdings, later Bandai Namco. Its arcade legacy spans maze games, shooters, driving cabinets, 3D fighters, light-gun games and large dedicated attractions, with Pac-Man, Galaga, Ridge Racer, Tekken and Time Crisis among its defining names.</AutoColDescription>
+
+<AutoColDescription lang="fr">Namco (Arcade) était un développeur et fabricant japonais devenu l’une des sociétés arcade les plus importantes à partir de la fin des années 1970. Son premier catalogue inclut Gee Bee (1978), Galaxian (1979), Pac-Man (1980), Rally-X (1980), Galaga (1981) et Dig Dug (1982).
+
+La société marqua une grande partie de l’âge d’or avec Xevious (1983), Mappy (1983), Pole Position (1982), Pole Position II (1983), The Tower of Druaga (1984), Pac-Land (1984) et Baraduke (1985). Son hardware évolua avec des cartes comme Namco Galaxian, Pac-Man, Galaga, Pole Position et System 86.
+
+Namco resta une force majeure dans les années 1990 avec Final Lap (1987), Winning Run (1988), Ridge Racer (1993, System 22), Tekken (1994, System 11), Alpine Racer (1994, System 22), Time Crisis (1995, Super System 22) et Soul Edge / Soul Blade (1995, System 11).
+
+La société fusionna avec Bandai en 2005 pour former Namco Bandai Holdings, devenu plus tard Bandai Namco. Son héritage arcade couvre jeux de labyrinthe, shooters, bornes de conduite, combats 3D, jeux au pistolet optique et grandes attractions dédiées, avec Pac-Man, Galaga, Ridge Racer, Tekken et Time Crisis parmi ses noms emblématiques.</AutoColDescription>
+
+<AutoColDescription lang="es">Namco (Arcade) fue un desarrollador y fabricante japonés que se convirtió en una de las compañías arcade más importantes desde finales de los años 1970. Su catálogo inicial incluyó Gee Bee (1978), Galaxian (1979), Pac-Man (1980), Rally-X (1980), Galaga (1981) y Dig Dug (1982).
+
+La compañía definió gran parte de la edad dorada con Xevious (1983), Mappy (1983), Pole Position (1982), Pole Position II (1983), The Tower of Druaga (1984), Pac-Land (1984) y Baraduke (1985). Su hardware evolucionó mediante placas como Namco Galaxian, Pac-Man, Galaga, Pole Position y System 86.
+
+Namco siguió siendo una fuerza importante en los años 1990 con Final Lap (1987), Winning Run (1988), Ridge Racer (1993, System 22), Tekken (1994, System 11), Alpine Racer (1994, System 22), Time Crisis (1995, Super System 22) y Soul Edge / Soul Blade (1995, System 11).
+
+La compañía se fusionó con Bandai en 2005 para formar Namco Bandai Holdings, más tarde Bandai Namco. Su legado arcade abarca juegos de laberinto, shooters, cabinas de conducción, luchas 3D, juegos de pistola óptica y grandes atracciones dedicadas, con Pac-Man, Galaga, Ridge Racer, Tekken y Time Crisis entre sus nombres definitorios.</AutoColDescription>
+
+<AutoColDescription lang="it">Namco (Arcade) era uno sviluppatore e produttore giapponese che divenne una delle compagnie arcade più importanti dalla fine degli anni 1970 in poi. Il suo primo catalogo includeva Gee Bee (1978), Galaxian (1979), Pac-Man (1980), Rally-X (1980), Galaga (1981) e Dig Dug (1982).
+
+La compagnia definì gran parte dell’età d’oro con Xevious (1983), Mappy (1983), Pole Position (1982), Pole Position II (1983), The Tower of Druaga (1984), Pac-Land (1984) e Baraduke (1985). Il suo hardware si evolse attraverso schede come Namco Galaxian, Pac-Man, Galaga, Pole Position e System 86.
+
+Namco rimase una forza importante negli anni 1990 con Final Lap (1987), Winning Run (1988), Ridge Racer (1993, System 22), Tekken (1994, System 11), Alpine Racer (1994, System 22), Time Crisis (1995, Super System 22) e Soul Edge / Soul Blade (1995, System 11).
+
+La compagnia si fuse con Bandai nel 2005 per formare Namco Bandai Holdings, poi Bandai Namco. La sua eredità arcade copre giochi di labirinto, shooter, cabinet di guida, combattimenti 3D, giochi light-gun e grandi attrazioni dedicate, con Pac-Man, Galaga, Ridge Racer, Tekken e Time Crisis tra i suoi nomi più rappresentativi.</AutoColDescription>
+
+<AutoColDescription lang="pt">Namco (Arcade) foi uma desenvolvedora e fabricante japonesa que se tornou uma das empresas arcade mais importantes a partir do fim dos anos 1970. Seu catálogo inicial incluiu Gee Bee (1978), Galaxian (1979), Pac-Man (1980), Rally-X (1980), Galaga (1981) e Dig Dug (1982).
+
+A empresa definiu grande parte da era dourada com Xevious (1983), Mappy (1983), Pole Position (1982), Pole Position II (1983), The Tower of Druaga (1984), Pac-Land (1984) e Baraduke (1985). Seu hardware evoluiu por placas como Namco Galaxian, Pac-Man, Galaga, Pole Position e System 86.
+
+A Namco permaneceu uma força importante nos anos 1990 com Final Lap (1987), Winning Run (1988), Ridge Racer (1993, System 22), Tekken (1994, System 11), Alpine Racer (1994, System 22), Time Crisis (1995, Super System 22) e Soul Edge / Soul Blade (1995, System 11).
+
+A empresa se fundiu com a Bandai em 2005 para formar a Namco Bandai Holdings, depois Bandai Namco. Seu legado arcade abrange jogos de labirinto, shooters, gabinetes de direção, lutas 3D, jogos de pistola óptica e grandes atrações dedicadas, com Pac-Man, Galaga, Ridge Racer, Tekken e Time Crisis entre seus nomes definidores.</AutoColDescription>
+
+<AutoColDescription lang="de">Namco (Arcade) war ein japanischer Entwickler und Hersteller, der ab den späten 1970er Jahren zu einem der wichtigsten Arcade-Unternehmen wurde. Der frühe Katalog umfasste Gee Bee (1978), Galaxian (1979), Pac-Man (1980), Rally-X (1980), Galaga (1981) und Dig Dug (1982).
+
+Das Unternehmen prägte einen großen Teil der goldenen Ära mit Xevious (1983), Mappy (1983), Pole Position (1982), Pole Position II (1983), The Tower of Druaga (1984), Pac-Land (1984) und Baraduke (1985). Die Hardware entwickelte sich über Boards wie Namco Galaxian, Pac-Man, Galaga, Pole Position und System 86.
+
+Namco blieb in den 1990er Jahren eine wichtige Kraft mit Final Lap (1987), Winning Run (1988), Ridge Racer (1993, System 22), Tekken (1994, System 11), Alpine Racer (1994, System 22), Time Crisis (1995, Super System 22) und Soul Edge / Soul Blade (1995, System 11).
+
+Das Unternehmen fusionierte 2005 mit Bandai zu Namco Bandai Holdings, später Bandai Namco. Sein Arcade-Erbe umfasst Labyrinthspiele, Shooter, Fahr-Cabinets, 3D-Kampfspiele, Light-gun-Spiele und große dedizierte Attraktionen, mit Pac-Man, Galaga, Ridge Racer, Tekken und Time Crisis als prägenden Namen.</AutoColDescription>
+
+<AutoColDescription lang="ru">Namco (Arcade) - японский разработчик и производитель, ставший одной из самых важных arcade-компаний с конца 1970-х годов. Ранний каталог включал Gee Bee (1978), Galaxian (1979), Pac-Man (1980), Rally-X (1980), Galaga (1981) и Dig Dug (1982).
+
+Компания во многом определила золотую эпоху благодаря Xevious (1983), Mappy (1983), Pole Position (1982), Pole Position II (1983), The Tower of Druaga (1984), Pac-Land (1984) и Baraduke (1985). Ее hardware развивался через платы Namco Galaxian, Pac-Man, Galaga, Pole Position и System 86.
+
+Namco оставалась крупной силой в 1990-х с Final Lap (1987), Winning Run (1988), Ridge Racer (1993, System 22), Tekken (1994, System 11), Alpine Racer (1994, System 22), Time Crisis (1995, Super System 22) и Soul Edge / Soul Blade (1995, System 11).
+
+Компания объединилась с Bandai в 2005 году, образовав Namco Bandai Holdings, позже Bandai Namco. Ее arcade-наследие охватывает maze games, shooters, driving cabinets, 3D fighters, light-gun games и крупные dedicated attractions, а Pac-Man, Galaga, Ridge Racer, Tekken и Time Crisis входят в число ее определяющих имен.</AutoColDescription>
+
+<AutoColDescription lang="pl">Namco (Arcade) było japońskim deweloperem i producentem, który od końca lat 1970 stał się jedną z najważniejszych firm arcade. Wczesny katalog obejmował Gee Bee (1978), Galaxian (1979), Pac-Man (1980), Rally-X (1980), Galaga (1981) i Dig Dug (1982).
+
+Firma zdefiniowała dużą część złotej ery dzięki Xevious (1983), Mappy (1983), Pole Position (1982), Pole Position II (1983), The Tower of Druaga (1984), Pac-Land (1984) i Baraduke (1985). Jej hardware rozwijał się przez płyty takie jak Namco Galaxian, Pac-Man, Galaga, Pole Position i System 86.
+
+Namco pozostało dużą siłą w latach 1990 dzięki Final Lap (1987), Winning Run (1988), Ridge Racer (1993, System 22), Tekken (1994, System 11), Alpine Racer (1994, System 22), Time Crisis (1995, Super System 22) i Soul Edge / Soul Blade (1995, System 11).
+
+Firma połączyła się z Bandai w 2005 roku, tworząc Namco Bandai Holdings, później Bandai Namco. Jej dziedzictwo arcade obejmuje gry labiryntowe, shootery, driving cabinets, 3D fighters, light-gun games i duże dedicated attractions, z Pac-Man, Galaga, Ridge Racer, Tekken i Time Crisis jako jednymi z najważniejszych nazw.</AutoColDescription>
+
+<AutoColDescription lang="ja">Namco (Arcade)は、1970年代後半以降、最も重要なアーケード企業の一つとなった日本の開発会社兼メーカーです。初期カタログにはGee Bee (1978)、Galaxian (1979)、Pac-Man (1980)、Rally-X (1980)、Galaga (1981)、Dig Dug (1982)があります。
+
+同社はXevious (1983)、Mappy (1983)、Pole Position (1982)、Pole Position II (1983)、The Tower of Druaga (1984)、Pac-Land (1984)、Baraduke (1985)で黄金期の大部分を形作りました。hardwareはNamco Galaxian、Pac-Man、Galaga、Pole Position、System 86などの基板を通じて発展しました。
+
+Namcoは1990年代にもFinal Lap (1987)、Winning Run (1988)、Ridge Racer (1993, System 22)、Tekken (1994, System 11)、Alpine Racer (1994, System 22)、Time Crisis (1995, Super System 22)、Soul Edge / Soul Blade (1995, System 11)で大きな存在であり続けました。
+
+同社は2005年にBandaiと統合し、Namco Bandai Holdings、後のBandai Namcoとなりました。そのアーケード遺産はmaze games、shooters、driving cabinets、3D fighters、light-gun games、大型dedicated attractionsに及び、Pac-Man、Galaga、Ridge Racer、Tekken、Time Crisisは代表的な名前です。</AutoColDescription>
+
+</variables>
+</theme>

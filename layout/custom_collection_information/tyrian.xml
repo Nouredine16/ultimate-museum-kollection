@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Tyrian</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Eclipse Software</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Tyrian is a vertical shoot 'em up by Eclipse Software, known for weapon customization, ship upgrades, story episodes and a lighter sci-fi tone than most arcade shooters. Tyrian (1995, PC) mixed fast shooting with shops, side weapons, shields and multiple difficulty options.
+
+Tyrian 2000 (1999, PC) expanded the game with a fifth episode, extra ships, new modes and updated compatibility. The game became a cult PC shooter thanks to its detailed upgrade system, two-player support, humor and Alexander Brandon's soundtrack.</CustomColDescription>
+
+<CustomColDescription lang="fr">Tyrian est un shoot 'em up vertical d'Eclipse Software, connu pour la personnalisation des armes, les améliorations du vaisseau, ses épisodes scénarisés et un ton sci-fi plus léger que la plupart des shooters arcade. Tyrian (1995, PC) mêlait tir rapide, boutiques, armes latérales, boucliers et plusieurs options de difficulté.
+
+Tyrian 2000 (1999, PC) a élargi le jeu avec un cinquième épisode, des vaisseaux supplémentaires, de nouveaux modes et une compatibilité mise à jour. Le jeu est devenu un shooter PC culte grâce à son système d'amélioration détaillé, son support deux joueurs, son humour et la bande-son d'Alexander Brandon.</CustomColDescription>
+
+<CustomColDescription lang="es">Tyrian es un shoot 'em up vertical de Eclipse Software, conocido por la personalización de armas, mejoras de nave, episodios con historia y un tono sci-fi más ligero que la mayoría de shooters arcade. Tyrian (1995, PC) mezclaba disparos rápidos con tiendas, armas laterales, escudos y varias opciones de dificultad.
+
+Tyrian 2000 (1999, PC) amplió el juego con un quinto episodio, naves extra, nuevos modos y compatibilidad actualizada. El juego se convirtió en un shooter de culto en PC gracias a su sistema detallado de mejoras, soporte para dos jugadores, humor y banda sonora de Alexander Brandon.</CustomColDescription>
+
+<CustomColDescription lang="it">Tyrian è uno shoot 'em up verticale di Eclipse Software, noto per personalizzazione delle armi, potenziamenti della nave, episodi narrativi e un tono sci-fi più leggero della maggior parte degli shooter arcade. Tyrian (1995, PC) mescolava shooting rapido con negozi, armi laterali, scudi e varie opzioni di difficoltà.
+
+Tyrian 2000 (1999, PC) ampliò il gioco con un quinto episodio, navi extra, nuove modalità e compatibilità aggiornata. Il gioco divenne uno shooter cult per PC grazie al suo sistema dettagliato di potenziamenti, supporto per due giocatori, umorismo e colonna sonora di Alexander Brandon.</CustomColDescription>
+
+<CustomColDescription lang="pt">Tyrian é um shoot 'em up vertical da Eclipse Software, conhecido pela personalização de armas, melhorias da nave, episódios com história e um tom sci-fi mais leve do que a maioria dos shooters arcade. Tyrian (1995, PC) misturava tiro rápido com lojas, armas laterais, escudos e várias opções de dificuldade.
+
+Tyrian 2000 (1999, PC) expandiu o jogo com um quinto episódio, naves extra, novos modos e compatibilidade atualizada. O jogo tornou-se um shooter de culto no PC graças ao seu sistema detalhado de melhorias, suporte para dois jogadores, humor e banda sonora de Alexander Brandon.</CustomColDescription>
+
+<CustomColDescription lang="de">Tyrian ist ein vertikales Shoot-'em-up von Eclipse Software, bekannt für Waffenanpassung, Schiff-Upgrades, Story-Episoden und einen leichteren Sci-Fi-Ton als die meisten Arcade-Shooter. Tyrian (1995, PC) mischte schnelles Shooting mit Läden, Seitenwaffen, Schilden und mehreren Schwierigkeitsoptionen.
+
+Tyrian 2000 (1999, PC) erweiterte das Spiel um eine fünfte Episode, zusätzliche Schiffe, neue Modi und aktualisierte Kompatibilität. Das Spiel wurde dank seines detaillierten Upgrade-Systems, Zwei-Spieler-Supports, Humors und Alexander Brandons Soundtrack zu einem Kult-Shooter auf PC.</CustomColDescription>
+
+<CustomColDescription lang="ru">Tyrian - вертикальный shoot 'em up от Eclipse Software, известный weapon customization, ship upgrades, сюжетными эпизодами и более легким sci-fi тоном, чем большинство arcade shooters. Tyrian (1995, PC) сочетала быстрый shooting с магазинами, боковым оружием, щитами и несколькими вариантами сложности.
+
+Tyrian 2000 (1999, PC) расширила игру пятым эпизодом, extra ships, новыми режимами и обновленной совместимостью. Игра стала культовым PC shooter благодаря детальной системе улучшений, поддержке двух игроков, юмору и саундтреку Alexander Brandon.</CustomColDescription>
+
+<CustomColDescription lang="pl">Tyrian to pionowy shoot 'em up od Eclipse Software, znany z weapon customization, ship upgrades, odcinków fabularnych i lżejszego tonu sci-fi niż większość arcade shooters. Tyrian (1995, PC) łączyło szybkie shooting ze sklepami, broniami bocznymi, tarczami i wieloma opcjami trudności.
+
+Tyrian 2000 (1999, PC) rozszerzyło grę o piąty epizod, extra ships, nowe tryby i zaktualizowaną kompatybilność. Gra stała się kultowym PC shooter dzięki szczegółowemu systemowi ulepszeń, obsłudze dwóch graczy, humorowi i ścieżce dźwiękowej Alexander Brandon.</CustomColDescription>
+
+<CustomColDescription lang="ja">TyrianはEclipse Softwareによる縦スクロールshoot 'em upで、weapon customization、ship upgrades、ストーリーエピソード、多くのarcade shootersより軽いsci-fiトーンで知られている。Tyrian (1995, PC)は、高速なshooting、ショップ、サイドウェポン、シールド、複数の難易度を組み合わせていた。
+
+Tyrian 2000 (1999, PC)は、第五エピソード、extra ships、新モード、更新された互換性でゲームを拡張した。詳細なアップグレードシステム、2人プレイ対応、ユーモア、Alexander Brandonのサウンドトラックにより、PCのカルトshooterとなった。</CustomColDescription>
+
+</variables>
+</theme>

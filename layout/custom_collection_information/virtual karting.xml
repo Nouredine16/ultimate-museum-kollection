@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Virtual Karting</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Virtual Karting is a SEGA arcade kart racing game built around compact circuits, drifting and colorful competitive racing. It was released as Virtual Racing (1995, ST-V), with its kart-style handling and cabinet-focused design separating it from SEGA's larger driving franchises.
+
+The game stayed mostly tied to arcades, with no major long-running sequel line. Its place is closer to a standalone SEGA racer than a broad series, but it fits the same 1990s arcade push toward fast polygonal racing.</CustomColDescription>
+
+<CustomColDescription lang="fr">Virtual Karting est un jeu de course de kart arcade de SEGA construit autour de circuits compacts, de dérapages et d'une compétition colorée. Il est sorti sous le nom Virtual Racing (1995, ST-V), avec une conduite de kart et une conception pensée pour la borne qui le distinguent des plus grandes franchises de course de SEGA.
+
+Le jeu est resté principalement lié à l'arcade, sans véritable lignée de suites majeures. Sa place se rapproche plus d'un jeu de course SEGA autonome que d'une grande série, mais il s'inscrit dans la même poussée arcade des années 1990 vers la course polygonale rapide.</CustomColDescription>
+
+<CustomColDescription lang="es">Virtual Karting es un juego arcade de carreras de karts de SEGA construido en torno a circuitos compactos, derrapes y competición colorida. Se lanzó como Virtual Racing (1995, ST-V), con una conducción de estilo kart y un diseño centrado en la cabina que lo separan de las franquicias de conducción más grandes de SEGA.
+
+El juego permaneció principalmente ligado a los arcades, sin una línea importante de secuelas duraderas. Su lugar está más cerca de un juego de carreras independiente de SEGA que de una gran serie, pero encaja en el mismo impulso arcade de los años 1990 hacia las carreras poligonales rápidas.</CustomColDescription>
+
+<CustomColDescription lang="it">Virtual Karting è un gioco arcade di corse con kart di SEGA costruito su circuiti compatti, derapate e competizione colorata. È uscito come Virtual Racing (1995, ST-V), con una guida in stile kart e un design pensato per il cabinato che lo separano dalle più grandi franchise di guida di SEGA.
+
+Il gioco è rimasto legato soprattutto agli arcade, senza una vera linea di seguiti importanti e duraturi. La sua posizione è più vicina a un racer SEGA autonomo che a una grande serie, ma rientra nella stessa spinta arcade degli anni 1990 verso le corse poligonali rapide.</CustomColDescription>
+
+<CustomColDescription lang="pt">Virtual Karting é um jogo arcade de corridas de kart da SEGA construído em torno de circuitos compactos, derrapagens e competição colorida. Foi lançado como Virtual Racing (1995, ST-V), com condução ao estilo kart e design focado no gabinete que o separam das maiores franchises de condução da SEGA.
+
+O jogo permaneceu sobretudo ligado aos arcades, sem uma linha importante de sequelas duradouras. O seu lugar está mais próximo de um jogo de corrida autónomo da SEGA do que de uma grande série, mas encaixa no mesmo impulso arcade dos anos 1990 para corridas poligonais rápidas.</CustomColDescription>
+
+<CustomColDescription lang="de">Virtual Karting ist ein Arcade-Kartrennspiel von SEGA, aufgebaut auf kompakten Strecken, Drifts und farbenfrohem Wettbewerb. Es erschien als Virtual Racing (1995, ST-V), wobei sich das Kart-Handling und das auf Automaten ausgelegte Design von SEGAs größeren Rennspielreihen abheben.
+
+Das Spiel blieb weitgehend an die Spielhalle gebunden, ohne eine große, langlebige Fortsetzungsreihe. Seine Rolle liegt näher an einem eigenständigen SEGA-Rennspiel als an einer breiten Serie, passt aber zur Arcade-Entwicklung der 1990er Jahre hin zu schnellen Polygon-Rennspielen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Virtual Karting - это аркадная картинговая гонка SEGA, построенная вокруг компактных трасс, дрифта и яркого соревновательного стиля. Она вышла как Virtual Racing (1995, ST-V), а ее картинговое управление и ориентация на аркадный автомат отличают игру от более крупных гоночных франшиз SEGA.
+
+Игра в основном осталась связанной с аркадами, без крупной долгой линии продолжений. Ее место ближе к самостоятельной гонке SEGA, чем к большой серии, но она вписывается в тот же аркадный рывок 1990-х к быстрым полигональным гонкам.</CustomColDescription>
+
+<CustomColDescription lang="pl">Virtual Karting to arcade'owa gra wyścigowa SEGA z kartami, oparta na kompaktowych trasach, driftach i kolorowej rywalizacji. Została wydana jako Virtual Racing (1995, ST-V), a styl prowadzenia kartów i projekt skupiony na automacie odróżniają ją od większych serii wyścigowych SEGA.
+
+Gra pozostała głównie związana z salonami arcade, bez dużej i długotrwałej linii kontynuacji. Jej miejsce jest bliższe samodzielnej grze wyścigowej SEGA niż szerokiej serii, ale pasuje do tego samego arcade'owego kierunku lat 1990. w stronę szybkich wyścigów poligonalnych.</CustomColDescription>
+
+<CustomColDescription lang="ja">Virtual Kartingは、SEGAによるアーケード向けカートレースゲームで、コンパクトなコース、ドリフト、色彩豊かな対戦型レースを軸にしている。Virtual Racing (1995, ST-V)として発売され、カート風の操作感と筐体向けの設計によって、SEGAの大型レースフランチャイズとは異なる位置づけになっている。
+
+このゲームは主にアーケードに結びついたままで、大きな長期続編ラインは持たなかった。大きなシリーズというよりSEGAの単独レースゲームに近いが、1990年代のアーケードにおける高速なポリゴンレースへの流れに含まれる。</CustomColDescription>
+
+</variables>
+</theme>

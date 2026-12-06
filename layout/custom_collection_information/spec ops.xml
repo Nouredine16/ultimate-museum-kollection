@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Spec Ops</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Spec Ops is a military shooter line built around small-unit missions, modern special forces settings and a more tactical tone than most action shooters of its era. It began with Spec Ops: Rangers Lead the Way (1998, Windows), then continued with Spec Ops II: Green Berets (1999, Windows) and the PlayStation branch through Spec Ops: Stealth Patrol (1999, PlayStation).
+
+The series later spread across several parallel sub-lines with titles such as Spec Ops: Ranger Elite (2001, PlayStation), Spec Ops: Covert Assault (2001, PlayStation), Spec Ops: Airborne Commando (2002, PlayStation) and, much later, Spec Ops: The Line (2012, PS3, Xbox 360). Rather than one fixed structure, Spec Ops is defined by repeated attempts to adapt modern military combat across PC tactics, console action and later narrative-driven war drama.</CustomColDescription>
+
+<CustomColDescription lang="fr">Spec Ops est une lignée de shooters militaires construite autour de missions en petites unités, de cadres modernes de forces spéciales et d’un ton plus tactique que la plupart des jeux d’action de son époque. Elle a commencé avec Spec Ops: Rangers Lead the Way (1998, Windows), puis s’est poursuivie avec Spec Ops II: Green Berets (1999, Windows) et la branche PlayStation via Spec Ops: Stealth Patrol (1999, PlayStation).
+
+La série s’est ensuite étendue en plusieurs sous-lignées parallèles avec des titres comme Spec Ops: Ranger Elite (2001, PlayStation), Spec Ops: Covert Assault (2001, PlayStation), Spec Ops: Airborne Commando (2002, PlayStation) et, bien plus tard, Spec Ops: The Line (2012, PS3, Xbox 360). Plus qu’une structure unique, Spec Ops se définit par plusieurs tentatives d’adapter le combat militaire moderne entre tactique sur PC, action console et, plus tard, drame de guerre narratif.</CustomColDescription>
+
+<CustomColDescription lang="es">Spec Ops es una línea de shooters militares construida alrededor de misiones de pequeñas unidades, entornos modernos de fuerzas especiales y un tono más táctico que la mayoría de los juegos de acción de su época. Comenzó con Spec Ops: Rangers Lead the Way (1998, Windows), y luego continuó con Spec Ops II: Green Berets (1999, Windows) y la rama de PlayStation a través de Spec Ops: Stealth Patrol (1999, PlayStation).
+
+La serie se amplió después en varias sublíneas paralelas con títulos como Spec Ops: Ranger Elite (2001, PlayStation), Spec Ops: Covert Assault (2001, PlayStation), Spec Ops: Airborne Commando (2002, PlayStation) y, mucho más tarde, Spec Ops: The Line (2012, PS3, Xbox 360). Más que una estructura fija, Spec Ops queda definida por intentos repetidos de adaptar el combate militar moderno entre táctica para PC, acción en consola y, más tarde, drama bélico narrativo.</CustomColDescription>
+
+<CustomColDescription lang="it">Spec Ops è una linea di shooter militari costruita attorno a missioni di piccole unità, scenari moderni da forze speciali e un tono più tattico rispetto alla maggior parte degli action shooter della sua epoca. Iniziň con Spec Ops: Rangers Lead the Way (1998, Windows), poi continuò con Spec Ops II: Green Berets (1999, Windows) e con il ramo PlayStation tramite Spec Ops: Stealth Patrol (1999, PlayStation).
+
+La serie si allargò poi in diverse sotto-linee parallele con titoli come Spec Ops: Ranger Elite (2001, PlayStation), Spec Ops: Covert Assault (2001, PlayStation), Spec Ops: Airborne Commando (2002, PlayStation) e, molto più tardi, Spec Ops: The Line (2012, PS3, Xbox 360). Più che una struttura fissa, Spec Ops è definita da ripetuti tentativi di adattare il combattimento militare moderno tra tattica su PC, azione su console e, più tardi, dramma di guerra narrativo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Spec Ops é uma linha de shooters militares construída em torno de missões de pequenas unidades, cenários modernos de forças especiais e um tom mais tático do que a maioria dos jogos de ação da sua época. Começou com Spec Ops: Rangers Lead the Way (1998, Windows), e depois continuou com Spec Ops II: Green Berets (1999, Windows) e com a vertente PlayStation através de Spec Ops: Stealth Patrol (1999, PlayStation).
+
+A série alargou-se depois em várias sublinhas paralelas com títulos como Spec Ops: Ranger Elite (2001, PlayStation), Spec Ops: Covert Assault (2001, PlayStation), Spec Ops: Airborne Commando (2002, PlayStation) e, muito mais tarde, Spec Ops: The Line (2012, PS3, Xbox 360). Mais do que uma estrutura fixa, Spec Ops define-se por tentativas repetidas de adaptar o combate militar moderno entre tática no PC, ação em consola e, mais tarde, drama de guerra narrativo.</CustomColDescription>
+
+<CustomColDescription lang="de">Spec Ops ist eine militärische Shooter-Reihe, die auf Einsätze kleiner Einheiten, moderne Spezialkräfte-Szenarien und einen taktischeren Ton als die meisten Action-Shooter ihrer Zeit setzt. Sie begann mit Spec Ops: Rangers Lead the Way (1998, Windows) und wurde mit Spec Ops II: Green Berets (1999, Windows) sowie dem PlayStation-Zweig durch Spec Ops: Stealth Patrol (1999, PlayStation) fortgesetzt.
+
+Später verzweigte sich die Reihe in mehrere parallele Unterlinien mit Titeln wie Spec Ops: Ranger Elite (2001, PlayStation), Spec Ops: Covert Assault (2001, PlayStation), Spec Ops: Airborne Commando (2002, PlayStation) und, viel später, Spec Ops: The Line (2012, PS3, Xbox 360). Mehr als durch eine feste Struktur wird Spec Ops durch wiederholte Versuche geprägt, modernen Militäreinsatz zwischen PC-Taktik, Konsolen-Action und später narrativem Kriegsdrama umzusetzen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Spec Ops - это линейка военных шутеров, построенная вокруг миссий небольших подразделений, современных сценариев спецназа и более тактического тона, чем у большинства экшен-шутеров своей эпохи. Она началась с Spec Ops: Rangers Lead the Way (1998, Windows), затем продолжилась в Spec Ops II: Green Berets (1999, Windows) и PlayStation-ветке через Spec Ops: Stealth Patrol (1999, PlayStation).
+
+Позднее серия разрослась на несколько параллельных подлинеек с играми вроде Spec Ops: Ranger Elite (2001, PlayStation), Spec Ops: Covert Assault (2001, PlayStation), Spec Ops: Airborne Commando (2002, PlayStation) и, much later, Spec Ops: The Line (2012, PS3, Xbox 360). Вместо одной фиксированной структуры Spec Ops определяется повторяющимися попытками адаптировать современный военный бой между тактикой на PC, консольным экшеном и, позже, сюжетной военной драмой.</CustomColDescription>
+
+<CustomColDescription lang="pl">Spec Ops to linia militarnych shooterów zbudowana wokół misji małych oddziałów, nowoczesnych realiów sił specjalnych i bardziej taktycznego tonu niż w większości gier akcji swojej epoki. Zaczęła się od Spec Ops: Rangers Lead the Way (1998, Windows), a następnie była kontynuowana przez Spec Ops II: Green Berets (1999, Windows) oraz playstationową gałąź w Spec Ops: Stealth Patrol (1999, PlayStation).
+
+Później seria rozeszła się na kilka równoległych podlinii z tytułami takimi jak Spec Ops: Ranger Elite (2001, PlayStation), Spec Ops: Covert Assault (2001, PlayStation), Spec Ops: Airborne Commando (2002, PlayStation) i, dużo później, Spec Ops: The Line (2012, PS3, Xbox 360). Bardziej niż jedna stała struktura, Spec Ops definiują powtarzające się próby adaptowania nowoczesnej walki militarnej między taktyką na PC, akcją na konsolach i późniejszym narracyjnym dramatem wojennym.</CustomColDescription>
+
+<CustomColDescription lang="ja">Spec Opsは、小規模部隊の任務、現代特殊部隊の設定、そして同時代の多くのアクションシューターよりも戦術寄りの作りを軸にしたミリタリーシューターシリーズです。Spec Ops: Rangers Lead the Way (1998, Windows) から始まり、その後にSpec Ops II: Green Berets (1999, Windows) と、PlayStation側のSpec Ops: Stealth Patrol (1999, PlayStation) へ続きました。
+
+その後は、Spec Ops: Ranger Elite (2001, PlayStation)、Spec Ops: Covert Assault (2001, PlayStation)、Spec Ops: Airborne Commando (2002, PlayStation)、そしてかなり後のSpec Ops: The Line (2012, PS3, Xbox 360) など、複数の並行した流れに広がっていきました。ひとつの固定した構造というより、Spec OpsはPCでの戦術性、家庭用機向けアクション、さらに後年の物語重視の戦争ドラマへと、現代軍事戦闘を何度も異なる形で適応してきた点で特徴づけられます。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Empire City / Street Fight</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Taito</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Empire City is a small Seibu action line centered on Empire City: 1931 (1986), an arcade shooting gallery game developed by Seibu Kaihatsu and published by Taito. Set in 1931 New York, it later received Japanese home versions on Famicom (1987) and MSX (1988), and was known as Street Fight in parts of Europe. Its gameplay is built around gangster shootouts, moving crosshair action and a strong Prohibition-era crime theme.</CustomColDescription>
+
+<CustomColDescription lang="fr">Empire City est une petite lignée d'action de Seibu centrée sur Empire City: 1931 (1986), un jeu de tir en galerie arcade développé par Seibu Kaihatsu et publié par Taito. Situé dans le New York de 1931, il a ensuite eu des versions japonaises sur Famicom (1987) et MSX (1988), et était connu sous le nom Street Fight dans une partie de l'Europe. Son gameplay repose sur des fusillades de gangsters, un viseur mobile et une forte ambiance criminelle de l'ère de la Prohibition.</CustomColDescription>
+
+<CustomColDescription lang="es">Empire City es una pequeña línea de acción de Seibu centrada en Empire City: 1931 (1986), un juego arcade de disparo tipo shooting gallery desarrollado por Seibu Kaihatsu y publicado por Taito. Ambientado en el Nueva York de 1931, luego recibió versiones japonesas para Famicom (1987) y MSX (1988), y fue conocido como Street Fight en partes de Europa. Su jugabilidad se basa en tiroteos de gánsteres, una mira en movimiento y una fuerte ambientación criminal de la era de la Prohibición.</CustomColDescription>
+
+<CustomColDescription lang="it">Empire City è una piccola linea action di Seibu centrata su Empire City: 1931 (1986), uno shooting gallery arcade sviluppato da Seibu Kaihatsu e pubblicato da Taito. Ambientato nella New York del 1931, ricevette poi versioni giapponesi su Famicom (1987) e MSX (1988), ed era conosciuto come Street Fight in alcune parti d'Europa. Il suo gameplay ruota attorno a sparatorie tra gangster, un mirino mobile e una forte atmosfera criminale dell'epoca del Proibizionismo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Empire City é uma pequena linha de ação da Seibu centrada em Empire City: 1931 (1986), um jogo arcade de tiro do tipo shooting gallery desenvolvido pela Seibu Kaihatsu e publicado pela Taito. Passado na Nova Iorque de 1931, recebeu depois versões japonesas para Famicom (1987) e MSX (1988), e ficou conhecido como Street Fight em partes da Europa. A sua jogabilidade assenta em tiroteios de gangsters, mira em movimento e uma forte ambientação criminal da era da Lei Seca.</CustomColDescription>
+
+<CustomColDescription lang="de">Empire City ist eine kleine Action-Reihe von Seibu, die sich um Empire City: 1931 (1986) dreht, ein Arcade-Shooting-Gallery-Spiel von Seibu Kaihatsu, das von Taito veröffentlicht wurde. Es spielt im New York des Jahres 1931, erhielt später japanische Heimversionen für Famicom (1987) und MSX (1988) und war in Teilen Europas als Street Fight bekannt. Das Gameplay basiert auf Gangster-Schießereien, einem beweglichen Fadenkreuz und einem starken Krimi-Thema aus der Prohibitionszeit.</CustomColDescription>
+
+<CustomColDescription lang="ru">Empire City - это небольшая action-линия Seibu, сосредоточенная вокруг Empire City: 1931 (1986), аркадной shooting gallery-игры, разработанной Seibu Kaihatsu и изданной Taito. Действие происходит в Нью-Йорке 1931 года, позже игра получила японские домашние версии на Famicom (1987) и MSX (1988), а в части Европы была известна как Street Fight. Её геймплей строится на гангстерских перестрелках, подвижном прицеле и ярко выраженной криминальной атмосфере эпохи сухого закона.</CustomColDescription>
+
+<CustomColDescription lang="pl">Empire City to mała linia action od Seibu, skupiona wokół Empire City: 1931 (1986), arcade'owej gry typu shooting gallery stworzonej przez Seibu Kaihatsu i wydanej przez Taito. Osadzona w Nowym Jorku roku 1931, później doczekała się japońskich wersji domowych na Famicom (1987) i MSX (1988), a w części Europy była znana jako Street Fight. Rozgrywka opiera się na gangsterskich strzelaninach, ruchomym celowniku i mocnym kryminalnym klimacie epoki prohibicji.</CustomColDescription>
+
+<CustomColDescription lang="nl">Empire City is een kleine action-lijn van Seibu rond Empire City: 1931 (1986), een arcade shooting gallery-game ontwikkeld door Seibu Kaihatsu en uitgegeven door Taito. De game speelt zich af in het New York van 1931, kreeg later Japanse thuisversies op Famicom (1987) en MSX (1988), en stond in delen van Europa bekend als Street Fight. De gameplay draait om gangster-schietpartijen, een bewegend richtkruis en een sterke misdaadsfeer uit het droogleggingstijdperk.</CustomColDescription>
+
+<CustomColDescription lang="ja">Empire Cityは、Empire City: 1931 (1986) を中心としたSeibuの小規模なアクション系統で、Seibu Kaihatsuが開発し、Taitoが発売したアーケードのshooting gallery作品です。1931年のニューヨークを舞台にしており、その後日本ではFamicom (1987) とMSX (1988) に移植され、ヨーロッパの一部ではStreet Fightの名でも知られていました。ゲーム内容は、ギャング同士の銃撃戦、動く照準、そして禁酒法時代の強い犯罪劇的な雰囲気を軸にしています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pentarou / Pentaro / Antartic Adventure</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>KONAMI</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Pentarou is not really a full standalone game series so much as a small KONAMI penguin character line spun off from the older Penta games. The character is described as the son of Penta and takes over his role from Parodius Da! (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES), while the broader penguin line goes back to Antarctic Adventure (1983, MSX) and Penguin Adventure (1986, MSX). :contentReference[oaicite:0]{index=0}
+
+As a collection focus, the clearest match is the late Penta/Pentarou character branch rather than a major separate franchise. Pentarou returned in Gokujō Parodius (1994, arcade, SNES, PlayStation, Sega Saturn), Jikkyō Oshaberi Parodius (1995, Super Famicom, PlayStation, Sega Saturn) and Paro Wars (1997, PlayStation), while the wider penguin line also includes mascot-style appearances rather than a long list of core Pentarou games. :contentReference[oaicite:1]{index=1}</CustomColDescription>
+
+<CustomColDescription lang="fr">Pentarou n’est pas vraiment une série de jeux autonome, mais plutôt une petite branche de personnage pingouin chez KONAMI, dérivée des anciens jeux de Penta. Le personnage est présenté comme le fils de Penta et reprend son rôle à partir de Parodius Da! (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES), tandis que la lignée plus large des pingouins remonte à Antarctic Adventure (1983, MSX) et Penguin Adventure (1986, MSX).</CustomColDescription>
+
+<CustomColDescription lang="es">Pentarou no es realmente una serie de juegos independiente, sino más bien una pequeña rama de personaje pingüino de KONAMI derivada de los juegos más antiguos de Penta. El personaje es presentado como el hijo de Penta y toma su lugar a partir de Parodius Da! (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES), mientras que la línea más amplia de los pingüinos se remonta a Antarctic Adventure (1983, MSX) y Penguin Adventure (1986, MSX).</CustomColDescription>
+
+<CustomColDescription lang="it">Pentarou non è davvero una serie di giochi autonoma, ma piuttosto una piccola linea di personaggio pinguino di KONAMI derivata dai vecchi giochi di Penta. Il personaggio è descritto come il figlio di Penta e ne prende il posto a partire da Parodius Da! (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES), mentre la più ampia linea dei pinguini risale ad Antarctic Adventure (1983, MSX) e Penguin Adventure (1986, MSX).</CustomColDescription>
+
+<CustomColDescription lang="pt">Pentarou não é realmente uma série de jogos autónoma, mas sim uma pequena linha de personagem pinguim da KONAMI derivada dos jogos mais antigos de Penta. A personagem é descrita como o filho de Penta e assume o seu papel a partir de Parodius Da! (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES), enquanto a linha mais ampla dos pinguins recua até Antarctic Adventure (1983, MSX) e Penguin Adventure (1986, MSX).</CustomColDescription>
+
+<CustomColDescription lang="de">Pentarou ist nicht wirklich eine eigenständige Spielereihe, sondern eher eine kleine Pinguin-Charakterlinie von KONAMI, die aus den älteren Penta-Spielen hervorgegangen ist. Die Figur wird als Sohn von Penta beschrieben und übernimmt dessen Rolle ab Parodius Da! (1990, Arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES), während die größere Pinguin-Linie bis zu Antarctic Adventure (1983, MSX) und Penguin Adventure (1986, MSX) zurückreicht.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pentarou - это не совсем самостоятельная игровая серия, а скорее небольшая линия персонажа-пингвина у KONAMI, выросшая из более ранних игр про Penta. Персонаж описывается как сын Penta и занимает его место начиная с Parodius Da! (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES), тогда как более широкая пингвинья линия уходит к Antarctic Adventure (1983, MSX) и Penguin Adventure (1986, MSX).</CustomColDescription>
+
+<CustomColDescription lang="pl">Pentarou nie jest tak naprawdę samodzielną serią gier, lecz raczej niewielką linią pingwiniego bohatera KONAMI wywodzącą się ze starszych gier o Pencie. Postać jest opisywana jako syn Penty i przejmuje jego rolę od Parodius Da! (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES), podczas gdy szersza linia pingwinów sięga Antarctic Adventure (1983, MSX) i Penguin Adventure (1986, MSX).</CustomColDescription>
+
+<CustomColDescription lang="ja">Pentarouは、独立した大きなゲームシリーズというより、古いPenta作品から派生したKONAMIの小規模なペンギンキャラクター系統です。Pentaの息子として扱われ、Parodius Da! (1990, arcade, NES, Game Boy, X68000, TurboGrafx-16, SNES) からその役割を引き継いでおり、より大きなペンギン系統自体はAntarctic Adventure (1983, MSX) とPenguin Adventure (1986, MSX) にさかのぼります。</CustomColDescription>
+
+</variables>
+</theme>

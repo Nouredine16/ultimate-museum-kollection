@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Paperboy</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Atari Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Paperboy is a small arcade action series built around newspaper delivery, obstacle-dodging and suburban chaos. It began with Paperboy (1985, arcade), whose original cabinet famously used bicycle handlebars as a controller, then continued with Paperboy 2 (1991, NES, Game Boy, SNES, Mega Drive, Game Gear, Amiga, DOS) and a later 3D revival with Paperboy (1999, Nintendo 64).</CustomColDescription>
+
+<CustomColDescription lang="fr">Paperboy est une petite série d’action arcade centrée sur la livraison de journaux, l’évitement d’obstacles et le chaos de banlieue. Elle débute avec Paperboy (1985, arcade), dont la borne originale utilisait un guidon de vélo comme contrôleur, puis continue avec Paperboy 2 (1991, NES, Game Boy, SNES, Mega Drive, Game Gear, Amiga, DOS) et un retour plus tardif en 3D avec Paperboy (1999, Nintendo 64).</CustomColDescription>
+
+<CustomColDescription lang="es">Paperboy es una pequeña serie de acción arcade centrada en el reparto de periódicos, la evasión de obstáculos y el caos suburbano. Comenzó con Paperboy (1985, arcade), cuyo mueble original utilizaba un manillar de bicicleta como controlador, y continuó con Paperboy 2 (1991, NES, Game Boy, SNES, Mega Drive, Game Gear, Amiga, DOS) y un regreso posterior en 3D con Paperboy (1999, Nintendo 64).</CustomColDescription>
+
+<CustomColDescription lang="it">Paperboy è una piccola serie action arcade costruita attorno alla consegna dei giornali, all’evitare ostacoli e al caos suburbano. Debuttò con Paperboy (1985, arcade), il cui cabinato originale utilizzava un manubrio di bicicletta come controller, per poi proseguire con Paperboy 2 (1991, NES, Game Boy, SNES, Mega Drive, Game Gear, Amiga, DOS) e con un successivo ritorno in 3D in Paperboy (1999, Nintendo 64).</CustomColDescription>
+
+<CustomColDescription lang="pt">Paperboy é uma pequena série de ação arcade centrada na entrega de jornais, em desviar obstáculos e no caos suburbano. Começou com Paperboy (1985, arcade), cujo cabinet original usava um guiador de bicicleta como controlador, e continuou com Paperboy 2 (1991, NES, Game Boy, SNES, Mega Drive, Game Gear, Amiga, DOS) e um regresso posterior em 3D com Paperboy (1999, Nintendo 64).</CustomColDescription>
+
+<CustomColDescription lang="de">Paperboy ist eine kleine Arcade-Actionreihe rund um Zeitungszustellung, Hindernisausweichen und Vorstadtchaos. Sie begann mit Paperboy (1985, Arcade), dessen Originalautomat berühmt für seinen Fahrradlenker als Steuerung war, und wurde mit Paperboy 2 (1991, NES, Game Boy, SNES, Mega Drive, Game Gear, Amiga, DOS) sowie einer späteren 3D-Rückkehr in Paperboy (1999, Nintendo 64) fortgesetzt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Paperboy - это небольшая аркадная экшен-серия, построенная вокруг доставки газет, уклонения от препятствий и хаоса в пригороде. Она началась с Paperboy (1985, arcade), у которой в оригинальном автомате в качестве контроллера использовался велосипедный руль, а затем продолжилась в Paperboy 2 (1991, NES, Game Boy, SNES, Mega Drive, Game Gear, Amiga, DOS) и позднее получила 3D-возвращение с Paperboy (1999, Nintendo 64).</CustomColDescription>
+
+<CustomColDescription lang="pl">Paperboy to niewielka seria zręcznościowych gier arcade oparta na roznoszeniu gazet, omijaniu przeszkód i chaosie na przedmieściach. Zaczęła się od Paperboy (1985, arcade), którego oryginalny automat słynął z kierownicy rowerowej jako kontrolera, a potem była kontynuowana w Paperboy 2 (1991, NES, Game Boy, SNES, Mega Drive, Game Gear, Amiga, DOS) oraz w późniejszym powrocie do 3D w Paperboy (1999, Nintendo 64).</CustomColDescription>
+
+<CustomColDescription lang="ja">Paperboyは、新聞配達、障害物回避、郊外での騒動をテーマにした小規模なアーケードアクションシリーズです。始まりはPaperboy (1985, arcade)で、オリジナル筐体では自転車のハンドル型コントローラーが使われていました。その後、Paperboy 2 (1991, NES, Game Boy, SNES, Mega Drive, Game Gear, Amiga, DOS)へ続き、さらにPaperboy (1999, Nintendo 64)で3D化された復活作も登場しました。</CustomColDescription>
+
+</variables>
+</theme>

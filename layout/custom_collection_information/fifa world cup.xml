@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>FIFA World Cup</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>wr</CustomColRegion>
+
+<CustomColDescription>FIFA World Cup is a small officially licensed football game line built around World Cup Carnival (1986), World Cup Soccer: Italia '90 / World Cup Italia '90 (1990), and World Cup USA '94 (1994). Released across home computers, Sega consoles and other systems depending on the year, it represents the pre-EA era of World Cup games before the license became part of EA Sports' broader football line.
+
+The series is mainly remembered for its direct tie to the tournaments themselves, official teams and branding, and its role as the early licensed World Cup line of the 1980s and 1990s.</CustomColDescription>
+
+<CustomColDescription lang="fr">FIFA World Cup est une petite lignée officielle de jeux de football sous licence construite autour de World Cup Carnival (1986), World Cup Soccer: Italia '90 / World Cup Italia '90 (1990), et World Cup USA '94 (1994). Sortie sur micro-ordinateurs, consoles Sega et d'autres systèmes selon les années, elle représente l'ère pré-EA des jeux de Coupe du monde avant que la licence ne soit intégrée à la grande lignée football de EA Sports.
+
+La série est surtout retenue pour son lien direct avec les tournois eux-mêmes, ses équipes et habillages officiels, et son rôle de première lignée sous licence dédiée à la Coupe du monde dans les années 1980 et 1990.</CustomColDescription>
+
+<CustomColDescription lang="es">FIFA World Cup es una pequeña línea oficial de juegos de fútbol con licencia construida alrededor de World Cup Carnival (1986), World Cup Soccer: Italia '90 / World Cup Italia '90 (1990), y World Cup USA '94 (1994). Lanzada en ordenadores domésticos, consolas Sega y otros sistemas según el año, representa la era pre-EA de los juegos del Mundial antes de que la licencia pasara a integrarse en la gran línea futbolística de EA Sports.
+
+La serie se recuerda sobre todo por su vínculo directo con los propios torneos, sus equipos e imagen oficial, y por su papel como primera línea con licencia dedicada a la Copa del Mundo en los años 1980 y 1990.</CustomColDescription>
+
+<CustomColDescription lang="it">FIFA World Cup è una piccola linea ufficiale di giochi di calcio su licenza costruita attorno a World Cup Carnival (1986), World Cup Soccer: Italia '90 / World Cup Italia '90 (1990), e World Cup USA '94 (1994). Uscita su home computer, console Sega e altri sistemi a seconda dell'anno, rappresenta l'era pre-EA dei giochi dei Mondiali prima che la licenza entrasse nella più ampia linea calcistica di EA Sports.
+
+La serie è ricordata soprattutto per il suo legame diretto con i tornei stessi, per le squadre e il branding ufficiali, e per il suo ruolo come prima linea su licenza dedicata alla Coppa del Mondo negli anni 1980 e 1990.</CustomColDescription>
+
+<CustomColDescription lang="pt">FIFA World Cup é uma pequena linha oficial de jogos de futebol licenciados construída em torno de World Cup Carnival (1986), World Cup Soccer: Italia '90 / World Cup Italia '90 (1990), e World Cup USA '94 (1994). Lançada em computadores domésticos, consolas Sega e outros sistemas conforme o ano, representa a era pré-EA dos jogos do Mundial antes de a licença passar para a linha de futebol mais ampla da EA Sports.
+
+A série é sobretudo lembrada pela sua ligação direta aos próprios torneios, pelas equipas e imagem oficiais, e pelo seu papel como primeira linha licenciada dedicada ao Campeonato do Mundo nos anos 1980 e 1990.</CustomColDescription>
+
+<CustomColDescription lang="de">FIFA World Cup ist eine kleine offizielle lizenzierte Fußballspiel-Reihe, die auf World Cup Carnival (1986), World Cup Soccer: Italia '90 / World Cup Italia '90 (1990) und World Cup USA '94 (1994) aufbaut. Sie erschien je nach Jahr für Heimcomputer, Sega-Konsolen und weitere Systeme und steht für die Pre-EA-Ära der Weltmeisterschaftsspiele, bevor die Lizenz Teil der größeren Fußballreihe von EA Sports wurde.
+
+Die Reihe ist vor allem für ihre direkte Bindung an die jeweiligen Turniere, ihre offiziellen Teams und ihr Branding bekannt und gilt als frühe lizenzierte Weltmeisterschafts-Spielreihe der 1980er und 1990er Jahre.</CustomColDescription>
+
+<CustomColDescription lang="ru">FIFA World Cup - это небольшая официальная линия лицензированных футбольных игр, построенная вокруг World Cup Carnival (1986), World Cup Soccer: Italia '90 / World Cup Italia '90 (1990) и World Cup USA '94 (1994). Она выходила на домашних компьютерах, консолях Sega и других системах в зависимости от года и представляет до-EA эпоху игр по чемпионату мира, до того как лицензия стала частью более широкой футбольной линии EA Sports.
+
+Серия прежде всего запомнилась своей прямой связью с самими турнирами, официальными командами и брендингом, а также своей ролью ранней лицензированной игровой линии по чемпионату мира в 1980-х и 1990-х годах.</CustomColDescription>
+
+<CustomColDescription lang="pl">FIFA World Cup to mała oficjalna linia licencjonowanych gier piłkarskich zbudowana wokół World Cup Carnival (1986), World Cup Soccer: Italia '90 / World Cup Italia '90 (1990), oraz World Cup USA '94 (1994). Wydawana na komputery domowe, konsole Sega i inne systemy zależnie od roku, reprezentuje erę przed EA, zanim licencja weszła do szerszej linii piłkarskiej EA Sports.
+
+Seria jest przede wszystkim pamiętana za bezpośredni związek z samymi turniejami, oficjalnymi drużynami i oprawą, a także za rolę wczesnej licencjonowanej linii gier o mistrzostwach świata w latach 1980 i 1990.</CustomColDescription>
+
+<CustomColDescription lang="nl">FIFA World Cup is een kleine officiële gelicentieerde voetbaggamelijn rond World Cup Carnival (1986), World Cup Soccer: Italia '90 / World Cup Italia '90 (1990) en World Cup USA '94 (1994). De reeks verscheen afhankelijk van het jaar op thuiscomputers, Sega-consoles en andere systemen en vertegenwoordigt het pre-EA-tijdperk van WK-games, voordat de licentie deel werd van de bredere voetballijn van EA Sports.
+
+De reeks wordt vooral herinnerd om haar directe band met de toernooien zelf, haar officiële teams en branding, en haar rol als vroege gelicentieerde WK-gamelijn van de jaren 1980 en 1990.</CustomColDescription>
+
+<CustomColDescription lang="ja">FIFA World Cupは、World Cup Carnival (1986)、World Cup Soccer: Italia '90 / World Cup Italia '90 (1990)、そしてWorld Cup USA '94 (1994) を中心とする、小規模な公式ライセンスのサッカーゲーム系統です。年ごとに家庭用コンピュータ、Segaのゲーム機、その他の機種で展開され、ライセンスが後にEA Sportsの大きなサッカー路線へ組み込まれる前の、ワールドカップゲームのpre-EA時代を代表しています。
+
+このシリーズは、大会そのものとの直接的な結び付き、公式チームと公式ブランディング、そして1980年代から1990年代にかけての初期ワールドカップ公式ゲームラインとして主に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

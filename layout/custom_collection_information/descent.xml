@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Descent</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Parallax Software</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Descent is a six-degrees-of-freedom sci-fi shooter series built around free 3D movement, maze-like mines, and battles against infected robots. It is mainly known for Descent on MS-DOS, Mac, PlayStation, and PC-98, Descent II on MS-DOS, PlayStation, Windows, and Mac OS, and Descent 3 on Windows, Mac OS, and Linux.
+
+The series is mainly tied to its 1990s PC entries, with Descent and Descent II establishing its style, then Descent 3 extending it into a later generation.</CustomColDescription>
+
+<CustomColDescription lang="pl">Descent to seria science-fiction shooterów six-degrees-of-freedom oparta na swobodnym ruchu 3D, labiryntowych kopalniach i walkach z zainfekowanymi robotami. Najbardziej znana jest z Descent na MS-DOS, Mac, PlayStation i PC-98, Descent II na MS-DOS, PlayStation, Windows i Mac OS oraz Descent 3 na Windows, Mac OS i Linux.
+
+Seria jest głównie związana ze swoimi pecetowymi odsłonami z lat 90., gdzie Descent i Descent II ukształtowały jej styl, a Descent 3 rozwinął go w późniejszej generacji.</CustomColDescription>
+
+<CustomColDescription lang="ru">Descent - это научно-фантастическая shooter-серия six-degrees-of-freedom, построенная вокруг свободного 3D-перемещения, лабиринтообразных шахт и сражений с заражёнными роботами. Она прежде всего известна по Descent на MS-DOS, Mac, PlayStation и PC-98, Descent II на MS-DOS, PlayStation, Windows и Mac OS, а также Descent 3 на Windows, Mac OS и Linux.
+
+Серия в основном связана со своими PC-выпусками 1990-х годов, где Descent и Descent II определили её стиль, а Descent 3 продолжила его в более позднем поколении.</CustomColDescription>
+
+<CustomColDescription lang="es">Descent es una serie sci-fi shooter de six-degrees-of-freedom construida alrededor del movimiento libre en 3D, minas laberínticas y combates contra robots infectados. Es conocida sobre todo por Descent en MS-DOS, Mac, PlayStation y PC-98, Descent II en MS-DOS, PlayStation, Windows y Mac OS, y Descent 3 en Windows, Mac OS y Linux.
+
+La serie está principalmente ligada a sus entregas de PC de los años 90, con Descent y Descent II definiendo su estilo, y Descent 3 prolongándolo hacia una generación posterior.</CustomColDescription>
+
+<CustomColDescription lang="de">Descent ist eine Sci-Fi-Shooter-Reihe mit six-degrees-of-freedom, die auf freier 3D-Bewegung, labyrinthartigen Minen und Kämpfen gegen infizierte Roboter basiert. Bekannt ist sie vor allem durch Descent für MS-DOS, Mac, PlayStation und PC-98, Descent II für MS-DOS, PlayStation, Windows und Mac OS sowie Descent 3 für Windows, Mac OS und Linux.
+
+Die Reihe ist vor allem mit ihren PC-Titeln der 1990er Jahre verbunden, wobei Descent und Descent II ihren Stil prägten und Descent 3 ihn in eine spätere Generation weitertrug.</CustomColDescription>
+
+<CustomColDescription lang="fr">Descent est une série de sci-fi shooters en six-degrees-of-freedom fondée sur le mouvement libre en 3D, des mines labyrinthiques et des combats contre des robots infectés. Elle est surtout connue pour Descent sur MS-DOS, Mac, PlayStation et PC-98, Descent II sur MS-DOS, PlayStation, Windows et Mac OS, et Descent 3 sur Windows, Mac OS et Linux.
+
+La série reste principalement liée à ses épisodes PC des années 1990, avec Descent et Descent II qui en ont posé le style, puis Descent 3 qui l’a prolongé dans une génération plus tardive.</CustomColDescription>
+
+<CustomColDescription lang="it">Descent è una serie sci-fi shooter six-degrees-of-freedom costruita attorno al movimento libero in 3D, a miniere labirintiche e a battaglie contro robot infetti. È conosciuta soprattutto per Descent su MS-DOS, Mac, PlayStation e PC-98, Descent II su MS-DOS, PlayStation, Windows e Mac OS, e Descent 3 su Windows, Mac OS e Linux.
+
+La serie è principalmente legata ai suoi episodi per PC degli anni 90, con Descent e Descent II che ne hanno definito lo stile, e Descent 3 che lo ha esteso a una generazione successiva.</CustomColDescription>
+
+<CustomColDescription lang="pt">Descent é uma série sci-fi shooter de six-degrees-of-freedom construída em torno de movimento livre em 3D, minas labirínticas e batalhas contra robôs infetados. É principalmente conhecida por Descent em MS-DOS, Mac, PlayStation e PC-98, Descent II em MS-DOS, PlayStation, Windows e Mac OS, e Descent 3 em Windows, Mac OS e Linux.
+
+A série está sobretudo ligada às suas entradas de PC dos anos 90, com Descent e Descent II a definirem o seu estilo, e Descent 3 a prolongá-lo numa geração posterior.</CustomColDescription>
+
+<CustomColDescription lang="nl">Descent is een sci-fi shooterreeks met six-degrees-of-freedom, gebouwd rond vrije 3D-beweging, doolhofachtige mijnen en gevechten tegen geïnfecteerde robots. De reeks is vooral bekend van Descent op MS-DOS, Mac, PlayStation en PC-98, Descent II op MS-DOS, PlayStation, Windows en Mac OS, en Descent 3 op Windows, Mac OS en Linux.
+
+De serie is vooral verbonden met haar pc-delen uit de jaren 90, waarbij Descent en Descent II de stijl vastlegden en Descent 3 die voortzette in een latere generatie.</CustomColDescription>
+
+<CustomColDescription lang="ja">Descentは、自由な3D移動、迷路のような坑道、そして感染したロボットとの戦いを軸にした、six-degrees-of-freedom型のsf shooterシリーズです。代表作は、MS-DOS、Mac、PlayStation、PC-98のDescent、MS-DOS、PlayStation、Windows、Mac OSのDescent II、そしてWindows、Mac OS、LinuxのDescent 3です。
+
+このシリーズは主に1990年代のpc作品と強く結びついており、DescentとDescent IIがそのスタイルを確立し、その後Descent 3がそれを次の世代へ広げました。</CustomColDescription>
+
+</variables>
+</theme>

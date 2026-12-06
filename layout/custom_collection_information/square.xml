@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Square</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Square</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Square is a Japanese game company founded in 1983, best known for RPGs, cinematic storytelling and major console titles before merging with Enix in 2003. Its early catalog included The Death Trap (1984, PC-8801), King's Knight (1986, NES) and Rad Racer (1987, NES), but its identity changed with Final Fantasy (1987, NES), which became one of Japan's defining RPG series.
+
+During the 16-bit era, Square built a strong RPG catalog with Final Fantasy IV (1991, SNES), Final Fantasy V (1992, Super Famicom), Secret of Mana (1993, SNES), Final Fantasy VI (1994, SNES), Live A Live (1994, Super Famicom), Front Mission (1995, Super Famicom), Chrono Trigger (1995, SNES) and Seiken Densetsu 3 / Trials of Mana (1995, Super Famicom). These games established Square's reputation for large worlds, strong music, character drama and advanced presentation.
+
+Its PlayStation period made the company globally central to console RPGs, led by Final Fantasy VII (1997, PS1), Final Fantasy Tactics (1997, PS1), Xenogears (1998, PS1), Parasite Eve (1998, PS1), Brave Fencer Musashi (1998, PS1), SaGa Frontier 2 (1999, PS1), Chrono Cross (1999, PS1), Vagrant Story (2000, PS1) and Final Fantasy IX (2000, PS1). Final Fantasy VIII (1999, PS1) and Final Fantasy X (2001, PS2) pushed the series further into cinematic production.
+
+Square also experimented outside traditional RPGs with Einhänder (1997, PS1), Bushido Blade (1997, PS1), Racing Lagoon (1999, PS1), The Bouncer (2000, PS2) and Kingdom Hearts (2002, PS2), co-developed with Disney. Before the Enix merger, Square's identity mixed ambitious RPG design, high-end audiovisual production, risk-taking projects and some of the most influential Japanese console games of the 1990s.</CustomColDescription>
+
+<CustomColDescription lang="fr">Square est une entreprise japonaise de jeux vidéo fondée en 1983, surtout connue pour ses RPG, sa narration cinématique et ses grands titres console avant sa fusion avec Enix en 2003. Son premier catalogue inclut The Death Trap (1984, PC-8801), King's Knight (1986, NES) et Rad Racer (1987, NES), mais son identité change avec Final Fantasy (1987, NES), devenu l'une des séries RPG majeures du Japon.
+
+Durant l'ère 16-bit, Square construit un solide catalogue RPG avec Final Fantasy IV (1991, SNES), Final Fantasy V (1992, Super Famicom), Secret of Mana (1993, SNES), Final Fantasy VI (1994, SNES), Live A Live (1994, Super Famicom), Front Mission (1995, Super Famicom), Chrono Trigger (1995, SNES) et Seiken Densetsu 3 / Trials of Mana (1995, Super Famicom). Ces jeux établissent la réputation de Square pour ses grands mondes, sa musique forte, ses drames de personnages et sa présentation avancée.
+
+Sa période PlayStation rend l'entreprise centrale dans les RPG console à l'échelle mondiale, portée par Final Fantasy VII (1997, PS1), Final Fantasy Tactics (1997, PS1), Xenogears (1998, PS1), Parasite Eve (1998, PS1), Brave Fencer Musashi (1998, PS1), SaGa Frontier 2 (1999, PS1), Chrono Cross (1999, PS1), Vagrant Story (2000, PS1) et Final Fantasy IX (2000, PS1). Final Fantasy VIII (1999, PS1) et Final Fantasy X (2001, PS2) poussent encore la série vers la production cinématique.
+
+Square expérimente aussi hors des RPG traditionnels avec Einhänder (1997, PS1), Bushido Blade (1997, PS1), Racing Lagoon (1999, PS1), The Bouncer (2000, PS2) et Kingdom Hearts (2002, PS2), co-développé avec Disney. Avant la fusion avec Enix, l'identité de Square mélange design RPG ambitieux, production audiovisuelle haut de gamme, projets risqués et certains des jeux console japonais les plus influents des années 1990.</CustomColDescription>
+
+<CustomColDescription lang="es">Square es una empresa japonesa de videojuegos fundada en 1983, conocida sobre todo por RPGs, narrativa cinematográfica y grandes títulos de consola antes de fusionarse con Enix en 2003. Su primer catálogo incluyó The Death Trap (1984, PC-8801), King's Knight (1986, NES) y Rad Racer (1987, NES), pero su identidad cambió con Final Fantasy (1987, NES), que se convirtió en una de las series RPG definitorias de Japón.
+
+Durante la era 16-bit, Square construyó un fuerte catálogo RPG con Final Fantasy IV (1991, SNES), Final Fantasy V (1992, Super Famicom), Secret of Mana (1993, SNES), Final Fantasy VI (1994, SNES), Live A Live (1994, Super Famicom), Front Mission (1995, Super Famicom), Chrono Trigger (1995, SNES) y Seiken Densetsu 3 / Trials of Mana (1995, Super Famicom). Estos juegos establecieron la reputación de Square por grandes mundos, música fuerte, drama de personajes y presentación avanzada.
+
+Su periodo PlayStation hizo que la compañía fuera central a nivel mundial en los RPG de consola, liderada por Final Fantasy VII (1997, PS1), Final Fantasy Tactics (1997, PS1), Xenogears (1998, PS1), Parasite Eve (1998, PS1), Brave Fencer Musashi (1998, PS1), SaGa Frontier 2 (1999, PS1), Chrono Cross (1999, PS1), Vagrant Story (2000, PS1) y Final Fantasy IX (2000, PS1). Final Fantasy VIII (1999, PS1) y Final Fantasy X (2001, PS2) empujaron la serie aún más hacia la producción cinematográfica.
+
+Square también experimentó fuera de los RPG tradicionales con Einhänder (1997, PS1), Bushido Blade (1997, PS1), Racing Lagoon (1999, PS1), The Bouncer (2000, PS2) y Kingdom Hearts (2002, PS2), co-desarrollado con Disney. Antes de la fusión con Enix, la identidad de Square mezclaba diseño RPG ambicioso, producción audiovisual de alto nivel, proyectos arriesgados y algunos de los juegos japoneses de consola más influyentes de los años 1990.</CustomColDescription>
+
+<CustomColDescription lang="it">Square è un'azienda giapponese di videogiochi fondata nel 1983, nota soprattutto per RPG, narrazione cinematografica e grandi titoli console prima della fusione con Enix nel 2003. Il suo primo catalogo include The Death Trap (1984, PC-8801), King's Knight (1986, NES) e Rad Racer (1987, NES), ma la sua identità cambia con Final Fantasy (1987, NES), diventato una delle serie RPG fondamentali del Giappone.
+
+Durante l'era 16-bit, Square costruisce un forte catalogo RPG con Final Fantasy IV (1991, SNES), Final Fantasy V (1992, Super Famicom), Secret of Mana (1993, SNES), Final Fantasy VI (1994, SNES), Live A Live (1994, Super Famicom), Front Mission (1995, Super Famicom), Chrono Trigger (1995, SNES) e Seiken Densetsu 3 / Trials of Mana (1995, Super Famicom). Questi giochi stabiliscono la reputazione di Square per grandi mondi, musica forte, drammi dei personaggi e presentazione avanzata.
+
+Il periodo PlayStation rende l'azienda centrale a livello globale per i RPG console, guidata da Final Fantasy VII (1997, PS1), Final Fantasy Tactics (1997, PS1), Xenogears (1998, PS1), Parasite Eve (1998, PS1), Brave Fencer Musashi (1998, PS1), SaGa Frontier 2 (1999, PS1), Chrono Cross (1999, PS1), Vagrant Story (2000, PS1) e Final Fantasy IX (2000, PS1). Final Fantasy VIII (1999, PS1) e Final Fantasy X (2001, PS2) spingono la serie ancora più verso la produzione cinematografica.
+
+Square sperimenta anche fuori dai RPG tradizionali con Einhänder (1997, PS1), Bushido Blade (1997, PS1), Racing Lagoon (1999, PS1), The Bouncer (2000, PS2) e Kingdom Hearts (2002, PS2), co-sviluppato con Disney. Prima della fusione con Enix, l'identità di Square mescolava design RPG ambizioso, produzione audiovisiva di alto livello, progetti rischiosi e alcuni dei giochi console giapponesi più influenti degli anni 1990.</CustomColDescription>
+
+<CustomColDescription lang="pt">Square é uma empresa japonesa de videojogos fundada em 1983, mais conhecida por RPGs, narrativa cinematográfica e grandes títulos de consola antes da fusão com a Enix em 2003. O seu primeiro catálogo incluiu The Death Trap (1984, PC-8801), King's Knight (1986, NES) e Rad Racer (1987, NES), mas a sua identidade mudou com Final Fantasy (1987, NES), que se tornou uma das séries RPG definidoras do Japão.
+
+Durante a era 16-bit, a Square construiu um forte catálogo RPG com Final Fantasy IV (1991, SNES), Final Fantasy V (1992, Super Famicom), Secret of Mana (1993, SNES), Final Fantasy VI (1994, SNES), Live A Live (1994, Super Famicom), Front Mission (1995, Super Famicom), Chrono Trigger (1995, SNES) e Seiken Densetsu 3 / Trials of Mana (1995, Super Famicom). Estes jogos estabeleceram a reputação da Square por grandes mundos, música forte, drama de personagens e apresentação avançada.
+
+O seu período PlayStation tornou a empresa central nos RPGs de consola a nível mundial, liderada por Final Fantasy VII (1997, PS1), Final Fantasy Tactics (1997, PS1), Xenogears (1998, PS1), Parasite Eve (1998, PS1), Brave Fencer Musashi (1998, PS1), SaGa Frontier 2 (1999, PS1), Chrono Cross (1999, PS1), Vagrant Story (2000, PS1) e Final Fantasy IX (2000, PS1). Final Fantasy VIII (1999, PS1) e Final Fantasy X (2001, PS2) levaram a série ainda mais para a produção cinematográfica.
+
+A Square também experimentou fora dos RPGs tradicionais com Einhänder (1997, PS1), Bushido Blade (1997, PS1), Racing Lagoon (1999, PS1), The Bouncer (2000, PS2) e Kingdom Hearts (2002, PS2), co-desenvolvido com a Disney. Antes da fusão com a Enix, a identidade da Square misturava design RPG ambicioso, produção audiovisual de alto nível, projetos arriscados e alguns dos jogos japoneses de consola mais influentes dos anos 1990.</CustomColDescription>
+
+<CustomColDescription lang="de">Square ist ein japanisches Spieleunternehmen, gegründet 1983, vor allem bekannt für RPGs, filmische Erzählung und große Konsolentitel vor der Fusion mit Enix im Jahr 2003. Der frühe Katalog umfasste The Death Trap (1984, PC-8801), King's Knight (1986, NES) und Rad Racer (1987, NES), doch die Identität änderte sich mit Final Fantasy (1987, NES), das zu einer der prägenden RPG-Serien Japans wurde.
+
+Während der 16-bit-Ära baute Square einen starken RPG-Katalog mit Final Fantasy IV (1991, SNES), Final Fantasy V (1992, Super Famicom), Secret of Mana (1993, SNES), Final Fantasy VI (1994, SNES), Live A Live (1994, Super Famicom), Front Mission (1995, Super Famicom), Chrono Trigger (1995, SNES) und Seiken Densetsu 3 / Trials of Mana (1995, Super Famicom) auf. Diese Spiele begründeten Squares Ruf für große Welten, starke Musik, Charakterdrama und fortschrittliche Präsentation.
+
+Die PlayStation-Periode machte das Unternehmen weltweit zentral für Konsolen-RPGs, angeführt von Final Fantasy VII (1997, PS1), Final Fantasy Tactics (1997, PS1), Xenogears (1998, PS1), Parasite Eve (1998, PS1), Brave Fencer Musashi (1998, PS1), SaGa Frontier 2 (1999, PS1), Chrono Cross (1999, PS1), Vagrant Story (2000, PS1) und Final Fantasy IX (2000, PS1). Final Fantasy VIII (1999, PS1) und Final Fantasy X (2001, PS2) führten die Serie weiter in Richtung filmischer Produktion.
+
+Square experimentierte auch außerhalb traditioneller RPGs mit Einhänder (1997, PS1), Bushido Blade (1997, PS1), Racing Lagoon (1999, PS1), The Bouncer (2000, PS2) und Kingdom Hearts (2002, PS2), gemeinsam mit Disney entwickelt. Vor der Enix-Fusion verband Squares Identität ambitioniertes RPG-Design, hochwertige audiovisuelle Produktion, riskante Projekte und einige der einflussreichsten japanischen Konsolenspiele der 1990er Jahre.</CustomColDescription>
+
+<CustomColDescription lang="ru">Square - это японская игровая компания, основанная в 1983 году, наиболее известная RPG, cinematic storytelling и крупными console titles до слияния с Enix в 2003 году. Ее ранний каталог включал The Death Trap (1984, PC-8801), King's Knight (1986, NES) и Rad Racer (1987, NES), но ее идентичность изменилась с Final Fantasy (1987, NES), ставшей одной из определяющих RPG-серий Японии.
+
+В 16-bit era Square построила сильный RPG catalog с Final Fantasy IV (1991, SNES), Final Fantasy V (1992, Super Famicom), Secret of Mana (1993, SNES), Final Fantasy VI (1994, SNES), Live A Live (1994, Super Famicom), Front Mission (1995, Super Famicom), Chrono Trigger (1995, SNES) и Seiken Densetsu 3 / Trials of Mana (1995, Super Famicom). Эти игры закрепили репутацию Square благодаря большим мирам, сильной музыке, character drama и advanced presentation.
+
+Период PlayStation сделал компанию глобально центральной для console RPGs, во главе с Final Fantasy VII (1997, PS1), Final Fantasy Tactics (1997, PS1), Xenogears (1998, PS1), Parasite Eve (1998, PS1), Brave Fencer Musashi (1998, PS1), SaGa Frontier 2 (1999, PS1), Chrono Cross (1999, PS1), Vagrant Story (2000, PS1) и Final Fantasy IX (2000, PS1). Final Fantasy VIII (1999, PS1) и Final Fantasy X (2001, PS2) еще сильнее продвинули серию к cinematic production.
+
+Square также экспериментировала вне традиционных RPG с Einhänder (1997, PS1), Bushido Blade (1997, PS1), Racing Lagoon (1999, PS1), The Bouncer (2000, PS2) и Kingdom Hearts (2002, PS2), созданной совместно с Disney. До слияния с Enix идентичность Square смешивала ambitious RPG design, high-end audiovisual production, risk-taking projects и некоторые из самых влиятельных японских console games 1990-х.</CustomColDescription>
+
+<CustomColDescription lang="pl">Square to japońska firma gier założona w 1983 roku, najbardziej znana z RPGs, cinematic storytelling i dużych console titles przed fuzją z Enix w 2003 roku. Jej wczesny katalog obejmował The Death Trap (1984, PC-8801), King's Knight (1986, NES) i Rad Racer (1987, NES), ale jej tożsamość zmieniła się wraz z Final Fantasy (1987, NES), które stało się jedną z definiujących japońskich serii RPG.
+
+W erze 16-bit Square zbudowało silny RPG catalog z Final Fantasy IV (1991, SNES), Final Fantasy V (1992, Super Famicom), Secret of Mana (1993, SNES), Final Fantasy VI (1994, SNES), Live A Live (1994, Super Famicom), Front Mission (1995, Super Famicom), Chrono Trigger (1995, SNES) i Seiken Densetsu 3 / Trials of Mana (1995, Super Famicom). Te gry ugruntowały reputację Square dzięki dużym światom, mocnej muzyce, character drama i advanced presentation.
+
+Okres PlayStation uczynił firmę globalnie centralną dla console RPGs, na czele z Final Fantasy VII (1997, PS1), Final Fantasy Tactics (1997, PS1), Xenogears (1998, PS1), Parasite Eve (1998, PS1), Brave Fencer Musashi (1998, PS1), SaGa Frontier 2 (1999, PS1), Chrono Cross (1999, PS1), Vagrant Story (2000, PS1) i Final Fantasy IX (2000, PS1). Final Fantasy VIII (1999, PS1) i Final Fantasy X (2001, PS2) popchnęły serię dalej w stronę cinematic production.
+
+Square eksperymentowało także poza tradycyjnymi RPGs z Einhänder (1997, PS1), Bushido Blade (1997, PS1), Racing Lagoon (1999, PS1), The Bouncer (2000, PS2) i Kingdom Hearts (2002, PS2), współtworzonym z Disney. Przed fuzją z Enix tożsamość Square łączyła ambitious RPG design, high-end audiovisual production, risk-taking projects i niektóre z najbardziej wpływowych japońskich console games lat 1990.</CustomColDescription>
+
+<CustomColDescription lang="ja">Squareは、1983年に設立された日本のゲーム会社で、2003年にEnixと合併する前はRPG、cinematic storytelling、大型コンソール作品で最も知られていた。初期のカタログにはThe Death Trap (1984, PC-8801)、King's Knight (1986, NES)、Rad Racer (1987, NES)があったが、Final Fantasy (1987, NES)によってその個性が変わり、日本を代表するRPGシリーズの一つとなった。
+
+16-bit時代には、SquareはFinal Fantasy IV (1991, SNES)、Final Fantasy V (1992, Super Famicom)、Secret of Mana (1993, SNES)、Final Fantasy VI (1994, SNES)、Live A Live (1994, Super Famicom)、Front Mission (1995, Super Famicom)、Chrono Trigger (1995, SNES)、Seiken Densetsu 3 / Trials of Mana (1995, Super Famicom)で強力なRPG catalogを築いた。これらのゲームは、大きな世界、強い音楽、character drama、advanced presentationによってSquareの評価を確立した。
+
+PlayStation期には、Final Fantasy VII (1997, PS1)、Final Fantasy Tactics (1997, PS1)、Xenogears (1998, PS1)、Parasite Eve (1998, PS1)、Brave Fencer Musashi (1998, PS1)、SaGa Frontier 2 (1999, PS1)、Chrono Cross (1999, PS1)、Vagrant Story (2000, PS1)、Final Fantasy IX (2000, PS1)を中心に、同社はconsole RPGsで世界的に重要な存在となった。Final Fantasy VIII (1999, PS1)とFinal Fantasy X (2001, PS2)は、シリーズをさらにcinematic productionへ押し進めた。
+
+Squareは伝統的なRPG以外でもEinhänder (1997, PS1)、Bushido Blade (1997, PS1)、Racing Lagoon (1999, PS1)、The Bouncer (2000, PS2)、Disneyと共同開発したKingdom Hearts (2002, PS2)で実験を行った。Enixとの合併前、Squareの個性はambitious RPG design、high-end audiovisual production、risk-taking projects、そして1990年代で最も影響力のある日本のconsole gamesの一部を組み合わせていた。</CustomColDescription>
+
+</variables>
+</theme>

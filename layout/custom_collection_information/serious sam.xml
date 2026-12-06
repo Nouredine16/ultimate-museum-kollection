@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Serious Sam</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Croteam</CustomColManufacturer>
+
+<CustomColRegion>hr</CustomColRegion>
+
+<CustomColDescription>Serious Sam is Croteam's fast-paced FPS series, built around huge enemy waves, oversized weapons, open arenas and a deliberately old-school arcade shooter style. Its main entries are Serious Sam: The First Encounter (2001, Windows; later Xbox), Serious Sam: The Second Encounter (2002, Windows) and Serious Sam 2 (2005, Windows, Xbox).
+
+Later episodes include Serious Sam 3: BFE (2011, Windows, PS3, Xbox 360) and Serious Sam 4 (2020, Windows, Stadia; later PS5, Xbox Series X/S). The series is especially known for its frantic gunplay, large-scale battles and Sam "Serious" Stone as one of Croteam's defining creations.</CustomColDescription>
+
+<CustomColDescription lang="fr">Serious Sam est la série de FPS nerveux de Croteam, construite autour de vagues massives d'ennemis, d'armes surdimensionnées, d'arènes ouvertes et d'un style volontairement hérité des arcade shooters classiques. Ses principaux épisodes sont Serious Sam: The First Encounter (2001, Windows ; puis Xbox), Serious Sam: The Second Encounter (2002, Windows) et Serious Sam 2 (2005, Windows, Xbox).
+
+Les épisodes suivants incluent Serious Sam 3: BFE (2011, Windows, PS3, Xbox 360) et Serious Sam 4 (2020, Windows, Stadia ; puis PS5, Xbox Series X/S). La série est surtout connue pour ses fusillades frénétiques, ses combats à grande échelle et Sam "Serious" Stone, l'une des créations emblématiques de Croteam.</CustomColDescription>
+
+<CustomColDescription lang="es">Serious Sam es la serie de FPS frenéticos de Croteam, construida en torno a enormes oleadas de enemigos, armas sobredimensionadas, arenas abiertas y un estilo de arcade shooter deliberadamente clásico. Sus entregas principales son Serious Sam: The First Encounter (2001, Windows; más tarde Xbox), Serious Sam: The Second Encounter (2002, Windows) y Serious Sam 2 (2005, Windows, Xbox).
+
+Las entregas posteriores incluyen Serious Sam 3: BFE (2011, Windows, PS3, Xbox 360) y Serious Sam 4 (2020, Windows, Stadia; más tarde PS5, Xbox Series X/S). La serie es especialmente conocida por sus tiroteos frenéticos, sus combates a gran escala y Sam "Serious" Stone como una de las creaciones más representativas de Croteam.</CustomColDescription>
+
+<CustomColDescription lang="it">Serious Sam è la serie di FPS frenetici di Croteam, costruita attorno a enormi ondate di nemici, armi sovradimensionate, arene aperte e uno stile da arcade shooter volutamente old-school. I suoi capitoli principali sono Serious Sam: The First Encounter (2001, Windows; poi Xbox), Serious Sam: The Second Encounter (2002, Windows) e Serious Sam 2 (2005, Windows, Xbox).
+
+Gli episodi successivi includono Serious Sam 3: BFE (2011, Windows, PS3, Xbox 360) e Serious Sam 4 (2020, Windows, Stadia; poi PS5, Xbox Series X/S). La serie è soprattutto nota per i suoi scontri frenetici, le battaglie su larga scala e Sam "Serious" Stone come una delle creazioni simbolo di Croteam.</CustomColDescription>
+
+<CustomColDescription lang="pt">Serious Sam é a série de FPS frenéticos da Croteam, construída em torno de enormes vagas de inimigos, armas sobredimensionadas, arenas abertas e um estilo de arcade shooter deliberadamente clássico. As suas principais entradas são Serious Sam: The First Encounter (2001, Windows; depois Xbox), Serious Sam: The Second Encounter (2002, Windows) e Serious Sam 2 (2005, Windows, Xbox).
+
+As entradas posteriores incluem Serious Sam 3: BFE (2011, Windows, PS3, Xbox 360) e Serious Sam 4 (2020, Windows, Stadia; depois PS5, Xbox Series X/S). A série é especialmente conhecida pelos seus tiroteios frenéticos, pelas batalhas em larga escala e por Sam "Serious" Stone como uma das criações mais marcantes da Croteam.</CustomColDescription>
+
+<CustomColDescription lang="de">Serious Sam ist Croteams schnelle FPS-Reihe, aufgebaut um riesige Gegnerwellen, überdimensionierte Waffen, offene Arenen und einen bewusst altmodischen Arcade-Shooter-Stil. Zu den Hauptteilen gehören Serious Sam: The First Encounter (2001, Windows; später Xbox), Serious Sam: The Second Encounter (2002, Windows) und Serious Sam 2 (2005, Windows, Xbox).
+
+Spätere Teile umfassen Serious Sam 3: BFE (2011, Windows, PS3, Xbox 360) und Serious Sam 4 (2020, Windows, Stadia; später PS5, Xbox Series X/S). Die Reihe ist besonders für ihr hektisches Gunplay, ihre groß angelegten Schlachten und Sam "Serious" Stone als eine der prägenden Schöpfungen von Croteam bekannt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Serious Sam - это динамичная серия FPS от Croteam, построенная вокруг огромных волн врагов, oversized-оружия, открытых арен и намеренно олдскульного стиля arcade shooter. К основным частям относятся Serious Sam: The First Encounter (2001, Windows; позже Xbox), Serious Sam: The Second Encounter (2002, Windows) и Serious Sam 2 (2005, Windows, Xbox).
+
+К более поздним играм относятся Serious Sam 3: BFE (2011, Windows, PS3, Xbox 360) и Serious Sam 4 (2020, Windows, Stadia; позже PS5, Xbox Series X/S). Серия особенно известна своим бешеным gunplay, масштабными сражениями и Сэмом "Serious" Стоуном как одним из главных персонажей, созданных Croteam.</CustomColDescription>
+
+<CustomColDescription lang="pl">Serious Sam to szybka seria FPS studia Croteam, oparta na ogromnych falach przeciwników, przesadnie wielkich broniach, otwartych arenach i celowo oldschoolowym stylu arcade shootera. Główne odsłony to Serious Sam: The First Encounter (2001, Windows; później Xbox), Serious Sam: The Second Encounter (2002, Windows) oraz Serious Sam 2 (2005, Windows, Xbox).
+
+Późniejsze części to Serious Sam 3: BFE (2011, Windows, PS3, Xbox 360) i Serious Sam 4 (2020, Windows, Stadia; później PS5, Xbox Series X/S). Seria jest szczególnie znana z frenetycznej strzelaniny, bitew na dużą skalę i Sama "Serious" Stone'a jako jednej z najbardziej charakterystycznych kreacji Croteam.</CustomColDescription>
+
+<CustomColDescription lang="ja">Serious Sam は、巨大な enemy wave、巨大な weapon、open arena、そして意図的に old-school な arcade shooter スタイルを特徴とする Croteam の高速 FPS シリーズです。主な作品は Serious Sam: The First Encounter (2001, Windows; のちに Xbox)、Serious Sam: The Second Encounter (2002, Windows)、Serious Sam 2 (2005, Windows, Xbox) です。
+
+その後の作品には Serious Sam 3: BFE (2011, Windows, PS3, Xbox 360) と Serious Sam 4 (2020, Windows, Stadia; のちに PS5, Xbox Series X/S) があります。このシリーズは、frantic な gunplay、大規模 battle、そして Croteam を代表する存在のひとつである Sam "Serious" Stone で特に知られています。</CustomColDescription>
+
+</variables>
+</theme>

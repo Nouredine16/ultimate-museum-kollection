@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Trap Door</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>CMTB Animation</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>The Trap Door games adapt the British clay-animated TV series by Terry Brain and Charlie Mills, centered on Berk, Boni and the monsters beneath the castle trap door. The Trap Door (1986, Commodore 64, ZX Spectrum, Amstrad CPC) turned the show into a puzzle-adventure built around rooms, objects and creature interactions.
+
+The license continued with Through the Trap Door (1987, Commodore 64, ZX Spectrum, Amstrad CPC), which expanded the format with more exploration and new hazards below the castle. Both games kept the show's dark comedy, strange creatures and problem-solving focus.</CustomColDescription>
+
+<CustomColDescription lang="fr">Les jeux The Trap Door adaptent la série télévisée britannique en pâte à modeler de Terry Brain et Charlie Mills, centrée sur Berk, Boni et les monstres sous la trappe du château. The Trap Door (1986, Commodore 64, ZX Spectrum, Amstrad CPC) transformait la série en puzzle-aventure autour des pièces, objets et interactions avec les créatures.
+
+La licence a continué avec Through the Trap Door (1987, Commodore 64, ZX Spectrum, Amstrad CPC), qui développait le format avec plus d'exploration et de nouveaux dangers sous le château. Les deux jeux gardaient la comédie sombre, les créatures étranges et l'accent mis sur la résolution de problèmes.</CustomColDescription>
+
+<CustomColDescription lang="es">Los juegos de The Trap Door adaptan la serie de televisión británica de animación con plastilina de Terry Brain y Charlie Mills, centrada en Berk, Boni y los monstruos bajo la trampilla del castillo. The Trap Door (1986, Commodore 64, ZX Spectrum, Amstrad CPC) convirtió la serie en una puzzle-adventure basada en habitaciones, objetos e interacciones con criaturas.
+
+La licencia continuó con Through the Trap Door (1987, Commodore 64, ZX Spectrum, Amstrad CPC), que amplió el formato con más exploración y nuevos peligros bajo el castillo. Ambos juegos conservaron la comedia oscura, las criaturas extrañas y el enfoque en la resolución de problemas.</CustomColDescription>
+
+<CustomColDescription lang="it">I giochi di The Trap Door adattano la serie televisiva britannica in clay animation di Terry Brain e Charlie Mills, incentrata su Berk, Boni e sui mostri sotto la botola del castello. The Trap Door (1986, Commodore 64, ZX Spectrum, Amstrad CPC) trasformava la serie in una puzzle-adventure basata su stanze, oggetti e interazioni con creature.
+
+La licenza continuò con Through the Trap Door (1987, Commodore 64, ZX Spectrum, Amstrad CPC), che ampliò il formato con più esplorazione e nuovi pericoli sotto il castello. Entrambi i giochi conservarono la commedia nera, le creature strane e l'attenzione alla risoluzione di problemi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Os jogos de The Trap Door adaptam a série televisiva britânica em clay animation de Terry Brain e Charlie Mills, centrada em Berk, Boni e nos monstros por baixo da porta-armadilha do castelo. The Trap Door (1986, Commodore 64, ZX Spectrum, Amstrad CPC) transformava a série numa puzzle-adventure baseada em salas, objetos e interações com criaturas.
+
+A licença continuou com Through the Trap Door (1987, Commodore 64, ZX Spectrum, Amstrad CPC), que expandiu o formato com mais exploração e novos perigos sob o castelo. Ambos os jogos mantiveram a comédia sombria, as criaturas estranhas e o foco na resolução de problemas.</CustomColDescription>
+
+<CustomColDescription lang="de">Die Spiele zu The Trap Door adaptieren die britische Clay-Animation-TV-Serie von Terry Brain und Charlie Mills, rund um Berk, Boni und die Monster unter der Falltür des Schlosses. The Trap Door (1986, Commodore 64, ZX Spectrum, Amstrad CPC) machte die Serie zu einer Puzzle-Adventure-Erfahrung mit Räumen, Objekten und Kreatureninteraktionen.
+
+Die Lizenz wurde mit Through the Trap Door (1987, Commodore 64, ZX Spectrum, Amstrad CPC) fortgesetzt, das das Format mit mehr Erkundung und neuen Gefahren unter dem Schloss erweiterte. Beide Spiele behielten die dunkle Komik, seltsamen Kreaturen und den Problemlösungsfokus der Serie bei.</CustomColDescription>
+
+<CustomColDescription lang="ru">Игры The Trap Door адаптируют британский clay-animated телесериал Terry Brain и Charlie Mills, сосредоточенный на Berk, Boni и монстрах под люком замка. The Trap Door (1986, Commodore 64, ZX Spectrum, Amstrad CPC) превратила сериал в puzzle-adventure, построенную вокруг комнат, предметов и взаимодействий с существами.
+
+Лицензия продолжилась игрой Through the Trap Door (1987, Commodore 64, ZX Spectrum, Amstrad CPC), которая расширила формат большим исследованием и новыми опасностями под замком. Обе игры сохранили мрачную комедию, странных существ и акцент на решении задач.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gry The Trap Door adaptują brytyjski serial telewizyjny w clay animation Terry Brain i Charlie Mills, skupiony na Berk, Boni i potworach pod klapą w zamku. The Trap Door (1986, Commodore 64, ZX Spectrum, Amstrad CPC) zamieniło serial w puzzle-adventure opartą na pokojach, przedmiotach i interakcjach ze stworami.
+
+Licencja była kontynuowana przez Through the Trap Door (1987, Commodore 64, ZX Spectrum, Amstrad CPC), które rozszerzyło format o więcej eksploracji i nowe zagrożenia pod zamkiem. Obie gry zachowały czarny humor, dziwne stwory i nacisk na rozwiązywanie problemów.</CustomColDescription>
+
+<CustomColDescription lang="ja">The Trap Doorのゲームは、Terry BrainとCharlie Millsによるイギリスのclay-animatedテレビシリーズを原作とし、Berk、Boni、城のtrap doorの下にいる怪物たちを中心にしている。The Trap Door (1986, Commodore 64, ZX Spectrum, Amstrad CPC)は、部屋、アイテム、クリーチャーとのやり取りを軸にしたpuzzle-adventureへシリーズを変えた。
+
+ライセンスはThrough the Trap Door (1987, Commodore 64, ZX Spectrum, Amstrad CPC)へ続き、城の地下での探索と新しい危険を増やして形式を広げた。どちらのゲームも、原作の暗いコメディ、奇妙なクリーチャー、問題解決中心の作りを保っていた。</CustomColDescription>
+
+</variables>
+</theme>

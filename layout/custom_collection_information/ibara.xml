@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Ibara</CustomColName>
+
+<CustomColReleaseDate>2005</CustomColReleaseDate>
+
+<CustomColManufacturer>CAVE</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Ibara is a vertical shoot'em up line by CAVE, known for its steampunk war setting, rank-heavy difficulty, and scoring inspired by Battle Garegga. It began with Ibara (2005) on CAVE CV1000-B arcade hardware, later ported to PS2, then continued with Ibara Kuro: Black Label (2006) in arcades and the sequel Pink Sweets: Ibara Sorekara (2006) on arcade.
+
+The line is mainly known for medal chaining, aggressive rank management, and Shinobu Yagawa's dense arcade design. Ibara and Kuro: Black Label are the key titles.</CustomColDescription>
+
+<CustomColDescription lang="fr">Ibara est une lignée de shoot'em up verticaux par CAVE, connue pour son univers de guerre steampunk, sa difficulté très marquée par le rank, et son scoring inspiré de Battle Garegga. Elle débute avec Ibara (2005) sur hardware arcade CAVE CV1000-B, puis arrive plus tard sur PS2, avant de continuer avec Ibara Kuro: Black Label (2006) en arcade et la suite Pink Sweets: Ibara Sorekara (2006) en arcade.
+
+La lignée est surtout connue pour le chaînage de médailles, sa gestion agressive du rank et le game design arcade dense de Shinobu Yagawa. Ibara et Kuro: Black Label en sont les titres clés.</CustomColDescription>
+
+<CustomColDescription lang="es">Ibara es una línea de shoot'em up verticales de CAVE, conocida por su ambientación bélica steampunk, su dificultad fuertemente marcada por el rank y su sistema de puntuación inspirado en Battle Garegga. Comenzó con Ibara (2005) en hardware arcade CAVE CV1000-B, luego fue adaptado a PS2, y continuó con Ibara Kuro: Black Label (2006) en arcades y la secuela Pink Sweets: Ibara Sorekara (2006) en arcade.
+
+La línea es conocida sobre todo por el encadenado de medallas, la gestión agresiva del rank y el denso diseño arcade de Shinobu Yagawa. Ibara y Kuro: Black Label son los títulos clave.</CustomColDescription>
+
+<CustomColDescription lang="it">Ibara è una linea di shoot'em up verticali di CAVE, nota per la sua ambientazione bellica steampunk, la difficoltà fortemente legata al rank e il sistema di punteggio ispirato a Battle Garegga. Iniziò con Ibara (2005) su hardware arcade CAVE CV1000-B, poi arrivò su PS2, e continuò con Ibara Kuro: Black Label (2006) nelle sale giochi e il seguito Pink Sweets: Ibara Sorekara (2006) in arcade.
+
+La linea è ricordata soprattutto per il chaining delle medaglie, la gestione aggressiva del rank e il denso game design arcade di Shinobu Yagawa. Ibara e Kuro: Black Label sono i titoli chiave.</CustomColDescription>
+
+<CustomColDescription lang="pt">Ibara é uma linha de shoot'em up verticais da CAVE, conhecida por sua ambientação de guerra steampunk, dificuldade fortemente ligada ao rank e sistema de pontuação inspirado em Battle Garegga. Começou com Ibara (2005) no hardware arcade CAVE CV1000-B, depois chegou ao PS2, e continuou com Ibara Kuro: Black Label (2006) nos arcades e a sequência Pink Sweets: Ibara Sorekara (2006) no arcade.
+
+A linha é mais conhecida pelo encadeamento de medalhas, pela gestão agressiva do rank e pelo denso game design arcade de Shinobu Yagawa. Ibara e Kuro: Black Label são os títulos principais.</CustomColDescription>
+
+<CustomColDescription lang="de">Ibara ist eine Reihe vertikaler Shoot'em ups von CAVE, bekannt für ihr Steampunk-Kriegsszenario, ihren stark rankbasierten Schwierigkeitsgrad und ihr von Battle Garegga inspiriertes Scoring. Sie begann mit Ibara (2005) auf CAVE CV1000-B-Arcade-Hardware, wurde später auf PS2 umgesetzt und mit Ibara Kuro: Black Label (2006) in den Arcades sowie dem Nachfolger Pink Sweets: Ibara Sorekara (2006) in Arcade fortgesetzt.
+
+Die Reihe ist vor allem für Medal Chaining, aggressives Rank-Management und Shinobu Yagawas dichtes Arcade-Design bekannt. Ibara und Kuro: Black Label sind die wichtigsten Titel.</CustomColDescription>
+
+<CustomColDescription lang="ru">Ibara - это линейка вертикальных shoot'em up от CAVE, известная своим стимпанк-военным сеттингом, сложностью с сильной зависимостью от rank и системой набора очков, вдохновленной Battle Garegga. Серия началась с Ibara (2005) на arcade hardware CAVE CV1000-B, позже вышла на PS2, а затем была продолжена в Ibara Kuro: Black Label (2006) в аркадах и сиквеле Pink Sweets: Ibara Sorekara (2006) для arcade.
+
+Линейка больше всего известна chaining'ом медалей, агрессивным управлением rank и плотным arcade-дизайном Shinobu Yagawa. Ключевыми играми считаются Ibara и Kuro: Black Label.</CustomColDescription>
+
+<CustomColDescription lang="pl">Ibara to linia pionowych shoot'em upów od CAVE, znana ze steampunkowej wojennej oprawy, trudności mocno związanej z rankiem i systemu punktacji inspirowanego Battle Garegga. Zaczęła się od Ibara (2005) na arcade hardware CAVE CV1000-B, później trafiła na PS2, a następnie była kontynuowana przez Ibara Kuro: Black Label (2006) w arcade oraz sequel Pink Sweets: Ibara Sorekara (2006) na arcade.
+
+Linia jest najbardziej znana z chainowania medali, agresywnego zarządzania rankiem i gęstego arcade'owego projektu Shinobu Yagawy. Ibara i Kuro: Black Label to kluczowe tytuły.</CustomColDescription>
+
+<CustomColDescription lang="ja">Ibara は、Steampunk War Setting、Rank Heavy Difficulty、そして Battle Garegga に影響を受けた Scoring で知られる CAVE の縦スクロール Shoot'em Up ラインである。始まりは CAVE CV1000-B 基板の Ibara (2005) で、その後 PS2 に移植され、さらに Arcade の Ibara Kuro: Black Label (2006) と、続編の Pink Sweets: Ibara Sorekara (2006) へと続いた。
+
+このラインは、Medal Chaining、攻撃的な Rank Management、そして Shinobu Yagawa による密度の高い Arcade Design で主に知られている。中心となる作品は Ibara と Kuro: Black Label である。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>GuitarFreaks</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>KONAMI</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>GuitarFreaks is a BEMANI rhythm game series published by Konami, beginning with GuitarFreaks (1999, Arcade – Konami Bemani System 573 Analog). Using a guitar-shaped controller with fret buttons and a strum lever, players perform rock, J-pop and original BEMANI music by following scrolling notes.
+
+GuitarFreaks 2ndMix (1999, Arcade – Konami Bemani System 573 Analog) introduced expanded music and compatibility with DrumMania. GuitarFreaks 3rdMix (2000, Arcade – Konami Bemani System 573 Digital) continued the linked band format, followed by regular updates through GuitarFreaks 11thMix (2004, Arcade – Konami Bemani System 573 Digital).
+
+GuitarFreaks (1999, PS1) brought the series to home consoles, followed by GuitarFreaks Append 2ndMix (2000, PS1). Several later GuitarFreaks and DrumMania combinations appeared on PS2, culminating in GuitarFreaks &amp; DrumMania V3 (2007, PS2).
+
+GuitarFreaks V (2005, Arcade – Konami Bemani Python 2) began a new generation, followed by V2 and V3 on the same hardware. The V series later moved to BEMANI PC hardware and continued through GuitarFreaks V8 (2011, Arcade).
+
+GuitarFreaks XG (2010, Arcade – BEMANI PC) introduced a five-fret guitar controller and a redesigned cabinet. After GuitarFreaks XG3 (2012, Arcade – BEMANI PC), the series became part of GITADORA (2013, Arcade – BEMANI PC), continuing alongside DrumMania through releases such as GITADORA GALAXY WAVE DELTA (2025, Arcade).</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">GuitarFreaks est une série de jeux de rythme BEMANI éditée par Konami, débutant avec GuitarFreaks (1999, Arcade – Konami Bemani System 573 Analog). À l'aide d'un contrôleur en forme de guitare équipé de boutons de frettes et d'un levier de médiator, les joueurs interprètent du rock, de la J-pop et des morceaux BEMANI originaux en suivant les notes qui défilent.
+
+GuitarFreaks 2ndMix (1999, Arcade – Konami Bemani System 573 Analog) a introduit davantage de morceaux et la compatibilité avec DrumMania. GuitarFreaks 3rdMix (2000, Arcade – Konami Bemani System 573 Digital) a poursuivi le format de groupe connecté, suivi de mises à jour régulières jusqu'à GuitarFreaks 11thMix (2004, Arcade – Konami Bemani System 573 Digital).
+
+GuitarFreaks (1999, PS1) a porté la série sur consoles de salon, suivi de GuitarFreaks Append 2ndMix (2000, PS1). Plusieurs associations ultérieures de GuitarFreaks et DrumMania sont sorties sur PS2, culminant avec GuitarFreaks &amp; DrumMania V3 (2007, PS2).
+
+GuitarFreaks V (2005, Arcade – Konami Bemani Python 2) a inauguré une nouvelle génération, suivie de V2 et V3 sur le même matériel. La série V est ensuite passée sur le matériel BEMANI PC et s'est poursuivie jusqu'à GuitarFreaks V8 (2011, Arcade).
+
+GuitarFreaks XG (2010, Arcade – BEMANI PC) a introduit un contrôleur de guitare à cinq frettes et une borne repensée. Après GuitarFreaks XG3 (2012, Arcade – BEMANI PC), la série a intégré GITADORA (2013, Arcade – BEMANI PC), poursuivant son évolution aux côtés de DrumMania avec des épisodes tels que GITADORA GALAXY WAVE DELTA (2025, Arcade).</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">GuitarFreaks es una serie de juegos de ritmo BEMANI publicada por Konami, que comenzó con GuitarFreaks (1999, Arcade – Konami Bemani System 573 Analog). Utilizando un controlador con forma de guitarra, botones de trastes y una palanca de rasgueo, los jugadores interpretan rock, J-pop y música original de BEMANI siguiendo las notas que se desplazan por la pantalla.
+
+GuitarFreaks 2ndMix (1999, Arcade – Konami Bemani System 573 Analog) introdujo más música y compatibilidad con DrumMania. GuitarFreaks 3rdMix (2000, Arcade – Konami Bemani System 573 Digital) continuó el formato de banda conectada, seguido de actualizaciones regulares hasta GuitarFreaks 11thMix (2004, Arcade – Konami Bemani System 573 Digital).
+
+GuitarFreaks (1999, PS1) llevó la serie a las consolas domésticas, seguido de GuitarFreaks Append 2ndMix (2000, PS1). Varias combinaciones posteriores de GuitarFreaks y DrumMania aparecieron en PS2, culminando con GuitarFreaks &amp; DrumMania V3 (2007, PS2).
+
+GuitarFreaks V (2005, Arcade – Konami Bemani Python 2) inició una nueva generación, seguida de V2 y V3 en el mismo hardware. La serie V pasó posteriormente al hardware BEMANI PC y continuó hasta GuitarFreaks V8 (2011, Arcade).
+
+GuitarFreaks XG (2010, Arcade – BEMANI PC) introdujo un controlador de guitarra de cinco trastes y una cabina rediseñada. Tras GuitarFreaks XG3 (2012, Arcade – BEMANI PC), la serie pasó a formar parte de GITADORA (2013, Arcade – BEMANI PC), continuando junto a DrumMania con entregas como GITADORA GALAXY WAVE DELTA (2025, Arcade).</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">GuitarFreaks è una serie di giochi ritmici BEMANI pubblicata da Konami, iniziata con GuitarFreaks (1999, Arcade – Konami Bemani System 573 Analog). Utilizzando un controller a forma di chitarra con pulsanti dei tasti e una leva per la pennata, i giocatori eseguono brani rock, J-pop e musica originale BEMANI seguendo le note che scorrono sullo schermo.
+
+GuitarFreaks 2ndMix (1999, Arcade – Konami Bemani System 573 Analog) introdusse più musica e la compatibilità con DrumMania. GuitarFreaks 3rdMix (2000, Arcade – Konami Bemani System 573 Digital) continuò il formato della band collegata, seguito da aggiornamenti regolari fino a GuitarFreaks 11thMix (2004, Arcade – Konami Bemani System 573 Digital).
+
+GuitarFreaks (1999, PS1) portò la serie sulle console domestiche, seguito da GuitarFreaks Append 2ndMix (2000, PS1). Diverse successive combinazioni di GuitarFreaks e DrumMania apparvero su PS2, culminando con GuitarFreaks &amp; DrumMania V3 (2007, PS2).
+
+GuitarFreaks V (2005, Arcade – Konami Bemani Python 2) inaugurò una nuova generazione, seguita da V2 e V3 sullo stesso hardware. La serie V passò successivamente all'hardware BEMANI PC e continuò fino a GuitarFreaks V8 (2011, Arcade).
+
+GuitarFreaks XG (2010, Arcade – BEMANI PC) introdusse un controller per chitarra a cinque tasti e un cabinato ridisegnato. Dopo GuitarFreaks XG3 (2012, Arcade – BEMANI PC), la serie entrò a far parte di GITADORA (2013, Arcade – BEMANI PC), continuando insieme a DrumMania con titoli come GITADORA GALAXY WAVE DELTA (2025, Arcade).</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">GuitarFreaks é uma série de jogos de ritmo BEMANI publicada pela Konami, iniciada com GuitarFreaks (1999, Arcade – Konami Bemani System 573 Analog). Utilizando um controlador em forma de guitarra com botões de trastes e uma alavanca de palhetada, os jogadores interpretam rock, J-pop e música original BEMANI seguindo as notas que percorrem o ecrã.
+
+GuitarFreaks 2ndMix (1999, Arcade – Konami Bemani System 573 Analog) introduziu mais músicas e compatibilidade com DrumMania. GuitarFreaks 3rdMix (2000, Arcade – Konami Bemani System 573 Digital) continuou o formato de banda interligada, seguido por atualizações regulares até GuitarFreaks 11thMix (2004, Arcade – Konami Bemani System 573 Digital).
+
+GuitarFreaks (1999, PS1) levou a série às consolas domésticas, seguido por GuitarFreaks Append 2ndMix (2000, PS1). Várias combinações posteriores de GuitarFreaks e DrumMania surgiram na PS2, culminando em GuitarFreaks &amp; DrumMania V3 (2007, PS2).
+
+GuitarFreaks V (2005, Arcade – Konami Bemani Python 2) iniciou uma nova geração, seguida por V2 e V3 no mesmo hardware. A série V passou posteriormente para hardware BEMANI PC e continuou até GuitarFreaks V8 (2011, Arcade).
+
+GuitarFreaks XG (2010, Arcade – BEMANI PC) introduziu um controlador de guitarra com cinco trastes e uma máquina redesenhada. Depois de GuitarFreaks XG3 (2012, Arcade – BEMANI PC), a série passou a fazer parte de GITADORA (2013, Arcade – BEMANI PC), continuando ao lado de DrumMania com lançamentos como GITADORA GALAXY WAVE DELTA (2025, Arcade).</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">GuitarFreaks ist eine von Konami veröffentlichte BEMANI-Rhythmusspielserie, die mit GuitarFreaks (1999, Arcade – Konami Bemani System 573 Analog) begann. Mit einem gitarrenförmigen Controller mit Bundtasten und Anschlaghebel spielen die Spieler Rock, J-Pop und originale BEMANI-Musik, indem sie den vorbeilaufenden Noten folgen.
+
+GuitarFreaks 2ndMix (1999, Arcade – Konami Bemani System 573 Analog) führte mehr Musik und Kompatibilität mit DrumMania ein. GuitarFreaks 3rdMix (2000, Arcade – Konami Bemani System 573 Digital) setzte das verknüpfte Bandformat fort, gefolgt von regelmäßigen Aktualisierungen bis GuitarFreaks 11thMix (2004, Arcade – Konami Bemani System 573 Digital).
+
+GuitarFreaks (1999, PS1) brachte die Serie auf Heimkonsolen, gefolgt von GuitarFreaks Append 2ndMix (2000, PS1). Mehrere spätere Kombinationen aus GuitarFreaks und DrumMania erschienen auf PS2 und gipfelten in GuitarFreaks &amp; DrumMania V3 (2007, PS2).
+
+GuitarFreaks V (2005, Arcade – Konami Bemani Python 2) leitete eine neue Generation ein, gefolgt von V2 und V3 auf derselben Hardware. Die V-Serie wechselte später auf BEMANI-PC-Hardware und wurde bis GuitarFreaks V8 (2011, Arcade) fortgesetzt.
+
+GuitarFreaks XG (2010, Arcade – BEMANI PC) führte einen Gitarrencontroller mit fünf Bundtasten und ein neu gestaltetes Gehäuse ein. Nach GuitarFreaks XG3 (2012, Arcade – BEMANI PC) wurde die Serie Teil von GITADORA (2013, Arcade – BEMANI PC) und wurde neben DrumMania mit Veröffentlichungen wie GITADORA GALAXY WAVE DELTA (2025, Arcade) fortgeführt.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">GuitarFreaks — серия ритм-игр BEMANI, издаваемая Konami и начавшаяся с GuitarFreaks (1999, Arcade – Konami Bemani System 573 Analog). Используя контроллер в форме гитары с кнопками ладов и рычагом для ударов по струнам, игроки исполняют рок, J-pop и оригинальную музыку BEMANI, следуя за движущимися нотами.
+
+GuitarFreaks 2ndMix (1999, Arcade – Konami Bemani System 573 Analog) добавила больше музыки и совместимость с DrumMania. GuitarFreaks 3rdMix (2000, Arcade – Konami Bemani System 573 Digital) продолжила формат объединённой группы, после чего серия регулярно обновлялась вплоть до GuitarFreaks 11thMix (2004, Arcade – Konami Bemani System 573 Digital).
+
+GuitarFreaks (1999, PS1) перенесла серию на домашние консоли, после чего вышла GuitarFreaks Append 2ndMix (2000, PS1). Позднее на PS2 появилось несколько совместных выпусков GuitarFreaks и DrumMania, завершившихся GuitarFreaks &amp; DrumMania V3 (2007, PS2).
+
+GuitarFreaks V (2005, Arcade – Konami Bemani Python 2) открыла новое поколение, за ней последовали V2 и V3 на том же оборудовании. Позднее серия V перешла на аппаратную платформу BEMANI PC и продолжалась до GuitarFreaks V8 (2011, Arcade).
+
+GuitarFreaks XG (2010, Arcade – BEMANI PC) представила гитарный контроллер с пятью ладами и переработанный аркадный автомат. После GuitarFreaks XG3 (2012, Arcade – BEMANI PC) серия стала частью GITADORA (2013, Arcade – BEMANI PC), продолжившись вместе с DrumMania такими выпусками, как GITADORA GALAXY WAVE DELTA (2025, Arcade).</CustomColDescription>
+
+
+</variables>
+</theme>

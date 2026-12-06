@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Fly!</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Terminal Reality</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Fly! is a civilian flight simulation series from Terminal Reality that began with Fly! (1999) on Windows and Mac, then continued with Fly! 2K (2000) and Fly! II (2001). Rather than a large franchise, it is better treated as a short late-1990s and early-2000s simulation line built around detailed cockpits, realistic aircraft systems and general aviation.
+
+The series is mainly remembered as one of the clearer alternatives to Microsoft Flight Simulator of its era, with the first game praised for realism and Fly! II expanding the formula with more aircraft and helicopters.</CustomColDescription>
+
+<CustomColDescription lang="fr">Fly! est une série de simulation de vol civil de Terminal Reality commencée avec Fly! (1999) sur Windows et Mac, puis poursuivie avec Fly! 2K (2000) et Fly! II (2001). Plutôt qu'une grande franchise, il s'agit surtout d'une courte lignée de simulation de la fin des années 1990 et du début des années 2000, construite autour de cockpits détaillés, de systèmes d'avions réalistes et de l'aviation générale.
+
+La série est surtout retenue comme l'une des alternatives les plus nettes à Microsoft Flight Simulator de son époque, le premier jeu étant salué pour son réalisme et Fly! II élargissant la formule avec davantage d'appareils et des hélicoptères.</CustomColDescription>
+
+<CustomColDescription lang="es">Fly! es una serie de simulación de vuelo civil de Terminal Reality iniciada con Fly! (1999) en Windows y Mac, y continuada con Fly! 2K (2000) y Fly! II (2001). Más que una gran franquicia, se entiende mejor como una corta línea de simulación de finales de los años 1990 y comienzos de los 2000, construida alrededor de cabinas detalladas, sistemas de aeronaves realistas y aviación general.
+
+La serie se recuerda sobre todo como una de las alternativas más claras a Microsoft Flight Simulator de su época, con el primer juego elogiado por su realismo y Fly! II ampliando la fórmula con más aeronaves y helicópteros.</CustomColDescription>
+
+<CustomColDescription lang="it">Fly! è una serie di simulazione di volo civile di Terminal Reality iniziata con Fly! (1999) su Windows e Mac, poi proseguita con Fly! 2K (2000) e Fly! II (2001). Più che una grande franchise, è meglio considerarla come una breve linea di simulazione tra la fine degli anni 1990 e l'inizio degli anni 2000, costruita attorno a cockpit dettagliati, sistemi di volo realistici e aviazione generale.
+
+La serie è ricordata soprattutto come una delle alternative più evidenti a Microsoft Flight Simulator della sua epoca, con il primo gioco lodato per il realismo e Fly! II che ampliò la formula con più velivoli ed elicotteri.</CustomColDescription>
+
+<CustomColDescription lang="pt">Fly! é uma série de simulação de voo civil da Terminal Reality iniciada com Fly! (1999) em Windows e Mac, e continuada com Fly! 2K (2000) e Fly! II (2001). Mais do que uma grande franquia, deve ser vista como uma curta linha de simulação do final dos anos 1990 e início dos anos 2000, construída em torno de cockpits detalhados, sistemas de aeronaves realistas e aviação geral.
+
+A série é sobretudo lembrada como uma das alternativas mais claras ao Microsoft Flight Simulator da sua época, com o primeiro jogo elogiado pelo realismo e Fly! II a expandir a fórmula com mais aeronaves e helicópteros.</CustomColDescription>
+
+<CustomColDescription lang="de">Fly! ist eine zivile Flugsimulationsreihe von Terminal Reality, die mit Fly! (1999) auf Windows und Mac begann und später mit Fly! 2K (2000) und Fly! II (2001) fortgesetzt wurde. Statt einer großen Franchise ist sie eher als kurze Simulationsreihe der späten 1990er und frühen 2000er Jahre zu sehen, die auf detaillierten Cockpits, realistischen Flugzeugsystemen und allgemeiner Luftfahrt aufbaut.
+
+Die Reihe ist vor allem als eine der deutlichsten Alternativen zu Microsoft Flight Simulator ihrer Zeit in Erinnerung geblieben, wobei das erste Spiel für seinen Realismus gelobt wurde und Fly! II die Formel mit mehr Flugzeugen und Hubschraubern erweiterte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Fly! - это серия симуляторов гражданской авиации от Terminal Reality, начавшаяся с Fly! (1999) на Windows и Mac, а затем продолженная в Fly! 2K (2000) и Fly! II (2001). Это скорее не большая франшиза, а короткая линия симуляторов конца 1990-х и начала 2000-х, построенная вокруг детализированных кокпитов, реалистичных систем самолётов и общей авиации.
+
+Серия прежде всего запомнилась как одна из наиболее заметных альтернатив Microsoft Flight Simulator своего времени: первую игру хвалили за реализм, а Fly! II расширила формулу за счёт большего числа самолётов и вертолётов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Fly! to seria symulatorów lotnictwa cywilnego od Terminal Reality, zapoczątkowana przez Fly! (1999) na Windows i Mac, a następnie rozwinięta w Fly! 2K (2000) i Fly! II (2001). Zamiast dużej franczyzy lepiej traktować ją jako krótką linię symulatorów z końca lat 1990 i początku lat 2000, zbudowaną wokół szczegółowych kokpitów, realistycznych systemów samolotów i lotnictwa ogólnego.
+
+Seria jest przede wszystkim pamiętana jako jedna z wyraźniejszych alternatyw dla Microsoft Flight Simulator swoich czasów, przy czym pierwsza gra była chwalona za realizm, a Fly! II rozszerzyło formułę o więcej samolotów i śmigłowców.</CustomColDescription>
+
+<CustomColDescription lang="nl">Fly! is een civiele vluchtsimulatiereeks van Terminal Reality die begon met Fly! (1999) op Windows en Mac en later werd voortgezet met Fly! 2K (2000) en Fly! II (2001). In plaats van een grote franchise is het beter te zien als een korte simulatielijn uit de late jaren 1990 en vroege jaren 2000, opgebouwd rond gedetailleerde cockpits, realistische vliegtuigsystemen en algemene luchtvaart.
+
+De reeks wordt vooral herinnerd als een van de duidelijkere alternatieven voor Microsoft Flight Simulator van zijn tijd, waarbij de eerste game werd geprezen om zijn realisme en Fly! II de formule uitbreidde met meer vliegtuigen en helikopters.</CustomColDescription>
+
+<CustomColDescription lang="ja">Fly!は、Terminal Realityによる民間飛行シミュレーションシリーズで、WindowsとMacのFly! (1999) から始まり、その後Fly! 2K (2000) とFly! II (2001) へと続きました。大きなフランチャイズというよりは、詳細なコックピット、リアルな航空機システム、そして一般航空を軸にした、1990年代末から2000年代初頭の短いシミュレーション系統として見るのが適切です。
+
+このシリーズは、当時のMicrosoft Flight Simulatorに対する代表的な代替作のひとつとして主に知られており、第1作はリアリズムで評価され、Fly! IIでは機体数やヘリコプターの追加によって内容が広がりました。</CustomColDescription>
+
+</variables>
+</theme>

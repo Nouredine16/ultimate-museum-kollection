@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Bishoujo Shashinkan</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Hard</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Bishoujo Shashinkan is a Japanese adventure game series developed by Hard, first released in 1987 on Japanese computer platforms and the Famicom Disk System. :contentReference[oaicite:0]{index=0}
+
+The series includes Bishoujo Shashinkan I: Studio Cut and Bishoujo Shashinkan II: Moving School, released in 1987 on platforms such as the FM-7, PC-8801, PC-9801, and Famicom Disk System. These games belong to the niche Japanese computer game scene of the late 1980s, with anime-style presentation and adventure-oriented gameplay. :contentReference[oaicite:1]{index=1}</CustomColDescription>
+
+<CustomColDescription lang="pl">Bishoujo Shashinkan to japońska seria gier przygodowych stworzona przez Hard, wydana po raz pierwszy w 1987 roku na japońskich komputerach i Famicom Disk System.
+
+Seria obejmuje Bishoujo Shashinkan I: Studio Cut oraz Bishoujo Shashinkan II: Moving School, wydane w 1987 roku na platformach takich jak FM-7, PC-8801, PC-9801 i Famicom Disk System. Gry te należą do niszowej japońskiej sceny komputerowej końca lat 80.</CustomColDescription>
+
+<CustomColDescription lang="ru">Bishoujo Shashinkan - это японская серия приключенческих игр, разработанная Hard и впервые выпущенная в 1987 году для японских компьютеров и Famicom Disk System.
+
+В серию входят Bishoujo Shashinkan I: Studio Cut и Bishoujo Shashinkan II: Moving School, вышедшие в 1987 году на таких платформах, как FM-7, PC-8801, PC-9801 и Famicom Disk System. Эти игры относятся к нишевой японской компьютерной сцене конца 1980-х годов.</CustomColDescription>
+
+<CustomColDescription lang="es">Bishoujo Shashinkan es una serie japonesa de juegos de aventura desarrollada por Hard, lanzada por primera vez en 1987 en ordenadores japoneses y en Famicom Disk System.
+
+La serie incluye Bishoujo Shashinkan I: Studio Cut y Bishoujo Shashinkan II: Moving School, lanzados en 1987 en plataformas como FM-7, PC-8801, PC-9801 y Famicom Disk System. Estos juegos pertenecen a la escena japonesa de ordenadores de nicho de finales de los años 80.</CustomColDescription>
+
+<CustomColDescription lang="de">Bishoujo Shashinkan ist eine japanische Adventure-Spielreihe von Hard, die 1987 erstmals für japanische Computer und das Famicom Disk System erschien.
+
+Zur Serie gehören Bishoujo Shashinkan I: Studio Cut und Bishoujo Shashinkan II: Moving School, die 1987 für Plattformen wie FM-7, PC-8801, PC-9801 und Famicom Disk System veröffentlicht wurden. Die Spiele gehören zur japanischen Computer-Nischenszene der späten 1980er Jahre.</CustomColDescription>
+
+<CustomColDescription lang="fr">Bishoujo Shashinkan est une série japonaise de jeux d’aventure développée par Hard, sortie pour la première fois en 1987 sur ordinateurs japonais et sur Famicom Disk System.
+
+La série comprend Bishoujo Shashinkan I: Studio Cut et Bishoujo Shashinkan II: Moving School, sortis en 1987 sur des plateformes comme le FM-7, le PC-8801, le PC-9801 et le Famicom Disk System. Ces jeux appartiennent à la scène informatique japonaise de niche de la fin des années 1980.</CustomColDescription>
+
+<CustomColDescription lang="it">Bishoujo Shashinkan è una serie giapponese di giochi d’avventura sviluppata da Hard, pubblicata per la prima volta nel 1987 su computer giapponesi e su Famicom Disk System.
+
+La serie include Bishoujo Shashinkan I: Studio Cut e Bishoujo Shashinkan II: Moving School, usciti nel 1987 su piattaforme come FM-7, PC-8801, PC-9801 e Famicom Disk System. Questi giochi appartengono alla scena videoludica giapponese di nicchia della fine degli anni 80.</CustomColDescription>
+
+<CustomColDescription lang="pt">Bishoujo Shashinkan é uma série japonesa de jogos de aventura desenvolvida pela Hard, lançada pela primeira vez em 1987 em computadores japoneses e no Famicom Disk System.
+
+A série inclui Bishoujo Shashinkan I: Studio Cut e Bishoujo Shashinkan II: Moving School, lançados em 1987 para plataformas como FM-7, PC-8801, PC-9801 e Famicom Disk System. Esses jogos pertencem à cena japonesa de computadores de nicho do final dos anos 80.</CustomColDescription>
+
+<CustomColDescription lang="nl">Bishoujo Shashinkan is een Japanse avonturenspelreeks ontwikkeld door Hard, voor het eerst uitgebracht in 1987 op Japanse computers en het Famicom Disk System.
+
+De serie omvat Bishoujo Shashinkan I: Studio Cut en Bishoujo Shashinkan II: Moving School, uitgebracht in 1987 op platforms zoals de FM-7, PC-8801, PC-9801 en Famicom Disk System. Deze spellen horen bij de Japanse nichecomputerscene van de late jaren 80.</CustomColDescription>
+
+<CustomColDescription lang="ja">Bishoujo Shashinkanは、Hardが開発した日本のアドベンチャーゲームシリーズで、1987年に日本のパソコンやファミコンディスクシステムで初めて発売されました。
+
+シリーズにはBishoujo Shashinkan I: Studio CutとBishoujo Shashinkan II: Moving Schoolがあり、FM-7、PC-8801、PC-9801、ファミコンディスクシステムなどで展開されました。これらの作品は、1980年代後半の日本のニッチなパソコンゲーム文化を代表するタイトルのひとつです。</CustomColDescription>
+
+</variables>
+</theme>

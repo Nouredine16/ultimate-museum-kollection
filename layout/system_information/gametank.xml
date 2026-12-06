@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>The GameTank is an original open-source 8-bit home console created by independent developer Clyde Shaffer. Its Developer Kit was priced at approximately 310 € in 2026.
+
+Unlike software-based fantasy consoles such as PICO-8 and TIC-80, the GameTank is physical hardware. It outputs NTSC composite video, uses removable cartridges, and provides open-source hardware designs and development tools for creating new games.
+
+Technical specifications:
+&#160;&#160;&#160;&#160; - Main processor: WDC W65C02S, 8-bit, running at 3.5 MHz
+&#160;&#160;&#160;&#160; - Graphics: dual 128 × 128 framebuffers, 200 colors, and a hardware blitter
+&#160;&#160;&#160;&#160; - Memory: 32 KB general-purpose RAM, 512 KB graphics RAM, and 4 KB audio RAM
+&#160;&#160;&#160;&#160; - Audio processor: W65C02S running at 14 MHz
+&#160;&#160;&#160;&#160; - Video output: NTSC composite video via RCA
+&#160;&#160;&#160;&#160; - Cartridge: custom 36-pin connector; standard cartridges contain 2 MB of flash memory
+&#160;&#160;&#160;&#160; - Controllers: two ports compatible with Genesis-style controllers
+
+Notable games:
+&#160;&#160;&#160;&#160; - Cubicle Knight (2022)
+&#160;&#160;&#160;&#160; - Accursed Fiend (2022)
+&#160;&#160;&#160;&#160; - A Very Hard Game (2024)
+
+The GameTank began as a homebrew project and received crowdfunding support. Soldered Electronics in Croatia assembled its production run, while the open design allows developers to contribute games to its library.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">La GameTank est une console de salon 8 bits originale et open source, créée par le développeur indépendant Clyde Shaffer. Son kit de développement était proposé à environ 310 € en 2026.
+
+Contrairement aux consoles fantaisie logicielles comme PICO-8 et TIC-80, la GameTank est un système matériel. Elle produit un signal vidéo composite NTSC, utilise des cartouches amovibles et fournit des plans matériels ainsi que des outils de développement open source pour créer de nouveaux jeux.
+
+Caractéristiques techniques :
+&#160;&#160;&#160;&#160; - Processeur principal : WDC W65C02S 8 bits, cadencé à 3,5 MHz
+&#160;&#160;&#160;&#160; - Graphismes : deux framebuffers de 128 × 128 pixels, 200 couleurs et un blitter matériel
+&#160;&#160;&#160;&#160; - Mémoire : 32 Ko de RAM générale, 512 Ko de RAM graphique et 4 Ko de RAM audio
+&#160;&#160;&#160;&#160; - Processeur audio : W65C02S cadencé à 14 MHz
+&#160;&#160;&#160;&#160; - Sortie vidéo : vidéo composite NTSC via RCA
+&#160;&#160;&#160;&#160; - Cartouche : connecteur personnalisé à 36 broches ; les cartouches standard contiennent 2 Mo de mémoire flash
+&#160;&#160;&#160;&#160; - Manettes : deux ports compatibles avec les manettes Genesis
+
+Jeux notables :
+&#160;&#160;&#160;&#160; - Cubicle Knight (2022)
+&#160;&#160;&#160;&#160; - Accursed Fiend (2022)
+&#160;&#160;&#160;&#160; - A Very Hard Game (2024)
+
+La GameTank a débuté comme projet homebrew et a reçu un financement participatif. Soldered Electronics, en Croatie, a assemblé sa série de production, tandis que sa conception ouverte permet aux développeurs de contribuer à sa ludothèque.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Die GameTank ist eine eigenständige Open-Source-8-Bit-Heimkonsole, die vom unabhängigen Entwickler Clyde Shaffer geschaffen wurde. Das Developer Kit kostete 2026 umgerechnet etwa 310 €.
+
+Im Gegensatz zu softwarebasierten Fantasy-Konsolen wie PICO-8 und TIC-80 ist die GameTank ein physisches Gerät. Sie gibt NTSC-Composite-Video aus, verwendet austauschbare Module und bietet offene Hardwarepläne sowie Entwicklungswerkzeuge zur Erstellung neuer Spiele.
+
+Technische Daten:
+&#160;&#160;&#160;&#160; - Hauptprozessor: 8-Bit-WDC-W65C02S mit 3,5 MHz
+&#160;&#160;&#160;&#160; - Grafik: zwei Framebuffer mit 128 × 128 Pixeln, 200 Farben und ein Hardware-Blitter
+&#160;&#160;&#160;&#160; - Speicher: 32 KB allgemeiner RAM, 512 KB Grafik-RAM und 4 KB Audio-RAM
+&#160;&#160;&#160;&#160; - Audioprozessor: W65C02S mit 14 MHz
+&#160;&#160;&#160;&#160; - Videoausgang: NTSC-Composite-Video über RCA
+&#160;&#160;&#160;&#160; - Modul: proprietärer 36-poliger Anschluss; Standardmodule enthalten 2 MB Flash-Speicher
+&#160;&#160;&#160;&#160; - Controller: zwei Anschlüsse, kompatibel mit Genesis-Controllern
+
+Bemerkenswerte Spiele:
+&#160;&#160;&#160;&#160; - Cubicle Knight (2022)
+&#160;&#160;&#160;&#160; - Accursed Fiend (2022)
+&#160;&#160;&#160;&#160; - A Very Hard Game (2024)
+
+Die GameTank begann als Homebrew-Projekt und wurde durch Crowdfunding finanziert. Soldered Electronics in Kroatien hat die erste Produktionsserie montiert; dank des offenen Designs können Entwickler zur Spielebibliothek beitragen.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">La GameTank es una consola doméstica de 8 bits original y de código abierto, creada por el desarrollador independiente Clyde Shaffer. Su kit de desarrollo tenía un precio aproximado de 310 € en 2026.
+
+A diferencia de las consolas de fantasía basadas en software, como PICO-8 y TIC-80, la GameTank es un sistema físico. Produce vídeo compuesto NTSC, utiliza cartuchos extraíbles y ofrece diseños de hardware y herramientas de desarrollo de código abierto para crear nuevos juegos.
+
+Especificaciones técnicas:
+&#160;&#160;&#160;&#160; - Procesador principal: WDC W65C02S de 8 bits a 3,5 MHz
+&#160;&#160;&#160;&#160; - Gráficos: dos framebuffers de 128 × 128 píxeles, 200 colores y un blitter por hardware
+&#160;&#160;&#160;&#160; - Memoria: 32 KB de RAM general, 512 KB de RAM gráfica y 4 KB de RAM de audio
+&#160;&#160;&#160;&#160; - Procesador de audio: W65C02S a 14 MHz
+&#160;&#160;&#160;&#160; - Salida de vídeo: vídeo compuesto NTSC mediante RCA
+&#160;&#160;&#160;&#160; - Cartucho: conector propio de 36 pines; los cartuchos estándar contienen 2 MB de memoria flash
+&#160;&#160;&#160;&#160; - Mandos: dos puertos compatibles con mandos de Genesis
+
+Juegos destacados:
+&#160;&#160;&#160;&#160; - Cubicle Knight (2022)
+&#160;&#160;&#160;&#160; - Accursed Fiend (2022)
+&#160;&#160;&#160;&#160; - A Very Hard Game (2024)
+
+La GameTank comenzó como un proyecto homebrew y recibió financiación colectiva. Soldered Electronics, en Croacia, ensambló su primera serie de producción; su diseño abierto permite que los desarrolladores contribuyan a su catálogo de juegos.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">GameTank è una console domestica a 8 bit originale e open source, creata dallo sviluppatore indipendente Clyde Shaffer. Il suo Developer Kit aveva un prezzo di circa 310 € nel 2026.
+
+A differenza delle console fantasy basate su software, come PICO-8 e TIC-80, GameTank è un sistema hardware. Trasmette video composito NTSC, utilizza cartucce rimovibili e mette a disposizione progetti hardware e strumenti di sviluppo open source per creare nuovi giochi.
+
+Specifiche tecniche:
+&#160;&#160;&#160;&#160; - Processore principale: WDC W65C02S a 8 bit, con frequenza di 3,5 MHz
+&#160;&#160;&#160;&#160; - Grafica: due framebuffer da 128 × 128 pixel, 200 colori e un blitter hardware
+&#160;&#160;&#160;&#160; - Memoria: 32 KB di RAM generale, 512 KB di RAM grafica e 4 KB di RAM audio
+&#160;&#160;&#160;&#160; - Processore audio: W65C02S a 14 MHz
+&#160;&#160;&#160;&#160; - Uscita video: video composito NTSC tramite RCA
+&#160;&#160;&#160;&#160; - Cartuccia: connettore proprietario a 36 pin; le cartucce standard contengono 2 MB di memoria flash
+&#160;&#160;&#160;&#160; - Controller: due porte compatibili con i controller Genesis
+
+Giochi notevoli:
+&#160;&#160;&#160;&#160; - Cubicle Knight (2022)
+&#160;&#160;&#160;&#160; - Accursed Fiend (2022)
+&#160;&#160;&#160;&#160; - A Very Hard Game (2024)
+
+GameTank è nata come progetto homebrew e ha ricevuto finanziamenti tramite crowdfunding. Soldered Electronics, in Croazia, ha assemblato la prima serie di produzione; il design aperto permette agli sviluppatori di contribuire alla libreria di giochi.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">O GameTank é um console doméstico de 8 bits original e de código aberto, criado pelo desenvolvedor independente Clyde Shaffer. Seu kit de desenvolvimento custava aproximadamente 310 € em 2026.
+
+Ao contrário dos consoles de fantasia baseados em software, como PICO-8 e TIC-80, o GameTank é um sistema físico. Ele produz vídeo composto NTSC, usa cartuchos removíveis e oferece projetos de hardware e ferramentas de desenvolvimento de código aberto para a criação de novos jogos.
+
+Especificações técnicas:
+&#160;&#160;&#160;&#160; - Processador principal: WDC W65C02S de 8 bits, a 3,5 MHz
+&#160;&#160;&#160;&#160; - Gráficos: dois framebuffers de 128 × 128 pixels, 200 cores e um blitter por hardware
+&#160;&#160;&#160;&#160; - Memória: 32 KB de RAM geral, 512 KB de RAM gráfica e 4 KB de RAM de áudio
+&#160;&#160;&#160;&#160; - Processador de áudio: W65C02S a 14 MHz
+&#160;&#160;&#160;&#160; - Saída de vídeo: vídeo composto NTSC por RCA
+&#160;&#160;&#160;&#160; - Cartucho: conector próprio de 36 pinos; os cartuchos padrão contêm 2 MB de memória flash
+&#160;&#160;&#160;&#160; - Controles: duas portas compatíveis com controles Genesis
+
+Jogos notáveis:
+&#160;&#160;&#160;&#160; - Cubicle Knight (2022)
+&#160;&#160;&#160;&#160; - Accursed Fiend (2022)
+&#160;&#160;&#160;&#160; - A Very Hard Game (2024)
+
+O GameTank começou como um projeto homebrew e recebeu financiamento coletivo. A Soldered Electronics, na Croácia, montou sua primeira série de produção; seu projeto aberto permite que desenvolvedores contribuam com a biblioteca de jogos.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">GameTank — оригинальная домашняя 8-битная консоль с открытым исходным кодом, созданная независимым разработчиком Клайдом Шаффером. В 2026 году комплект разработчика стоил примерно 310 €.
+
+В отличие от программных фантазийных консолей, таких как PICO-8 и TIC-80, GameTank представляет собой физическое устройство. Она выводит композитный видеосигнал NTSC, использует сменные картриджи и предоставляет открытые аппаратные схемы и инструменты разработки для создания новых игр.
+
+Технические характеристики:
+&#160;&#160;&#160;&#160; - Основной процессор: 8-разрядный WDC W65C02S с частотой 3,5 МГц
+&#160;&#160;&#160;&#160; - Графика: два кадровых буфера 128 × 128 пикселей, 200 цветов и аппаратный блиттер
+&#160;&#160;&#160;&#160; - Память: 32 КБ оперативной памяти общего назначения, 512 КБ графической памяти и 4 КБ аудиопамяти
+&#160;&#160;&#160;&#160; - Аудиопроцессор: W65C02S с частотой 14 МГц
+&#160;&#160;&#160;&#160; - Видеовыход: композитный сигнал NTSC через RCA
+&#160;&#160;&#160;&#160; - Картридж: собственный 36-контактный разъём; стандартные картриджи содержат 2 МБ флеш-памяти
+&#160;&#160;&#160;&#160; - Контроллеры: два порта, совместимых с контроллерами Genesis
+
+Заметные игры:
+&#160;&#160;&#160;&#160; - Cubicle Knight (2022)
+&#160;&#160;&#160;&#160; - Accursed Fiend (2022)
+&#160;&#160;&#160;&#160; - A Very Hard Game (2024)
+
+GameTank началась как домашний проект и получила финансирование через краудфандинг. Первую серию собрала хорватская компания Soldered Electronics; открытая конструкция позволяет разработчикам пополнять библиотеку игр.</SystemDescription>
+
+
+</variables>
+</theme>

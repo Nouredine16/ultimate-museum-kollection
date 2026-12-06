@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>SNK</CustomColName>
+
+<CustomColReleaseDate>1978</CustomColReleaseDate>
+
+<CustomColManufacturer>SNK</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>SNK was founded in Japan in 1978 as Shin Nihon Kikaku, first developing arcade games such as Ozma Wars (1979, arcade), Sasuke vs. Commander (1980, arcade) and Vanguard (1981, arcade), before expanding into console publishing on NES and home computers.
+
+The company became a major arcade name through Ikari Warriors (1986, arcade), Athena (1986, arcade), Psycho Soldier (1987, arcade), Guerrilla War (1987, arcade) and P.O.W.: Prisoners of War (1988, arcade), with many ports across NES, Master System, Commodore 64 and other systems.
+
+SNK's identity changed with the Neo-Geo in 1990, built around arcade and home versions of the same hardware. Key releases included Fatal Fury (1991, Neo-Geo), Art of Fighting (1992, Neo-Geo), Samurai Shodown (1993, Neo-Geo) and The King of Fighters '94 (1994, Neo-Geo).
+
+The company also produced action, sports and run-and-gun games such as Baseball Stars Professional (1990, Neo-Geo), Metal Slug (1996, Neo-Geo), The Last Blade (1997, Neo-Geo) and Garou: Mark of the Wolves (1999, Neo-Geo), while the Neo Geo Pocket Color supported portable entries.
+
+SNK went bankrupt in 2001, with founder Eikichi Kawasaki later restoring the brand through Playmore, renamed SNK Playmore, then SNK again in 2016. Later releases included The King of Fighters XIV (2016, PS4), Samurai Shodown (2019, PS4, Xbox One, Switch) and The King of Fighters XV (2022, PS4, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="fr">SNK a été fondé au Japon en 1978 sous le nom Shin Nihon Kikaku, développant d'abord des jeux d'arcade comme Ozma Wars (1979, arcade), Sasuke vs. Commander (1980, arcade) et Vanguard (1981, arcade), avant de s'étendre à l'édition console sur NES et ordinateurs familiaux.
+
+La société est devenue un nom important de l'arcade avec Ikari Warriors (1986, arcade), Athena (1986, arcade), Psycho Soldier (1987, arcade), Guerrilla War (1987, arcade) et P.O.W.: Prisoners of War (1988, arcade), avec de nombreux portages sur NES, Master System, Commodore 64 et autres systèmes.
+
+L'identité de SNK a changé avec la Neo-Geo en 1990, construite autour de versions arcade et salon du même hardware. Les sorties clés incluent Fatal Fury (1991, Neo-Geo), Art of Fighting (1992, Neo-Geo), Samurai Shodown (1993, Neo-Geo) et The King of Fighters '94 (1994, Neo-Geo).
+
+La société a aussi produit des jeux d'action, de sport et de run-and-gun comme Baseball Stars Professional (1990, Neo-Geo), Metal Slug (1996, Neo-Geo), The Last Blade (1997, Neo-Geo) et Garou: Mark of the Wolves (1999, Neo-Geo), tandis que la Neo Geo Pocket Color a accueilli des épisodes portables.
+
+SNK a fait faillite en 2001, puis son fondateur Eikichi Kawasaki a restauré la marque via Playmore, renommé SNK Playmore, puis de nouveau SNK en 2016. Les sorties ultérieures incluent The King of Fighters XIV (2016, PS4), Samurai Shodown (2019, PS4, Xbox One, Switch) et The King of Fighters XV (2022, PS4, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="es">SNK fue fundada en Japón en 1978 como Shin Nihon Kikaku, desarrollando primero juegos arcade como Ozma Wars (1979, arcade), Sasuke vs. Commander (1980, arcade) y Vanguard (1981, arcade), antes de expandirse a la publicación en consola para NES y ordenadores domésticos.
+
+La compañía se convirtió en un nombre importante del arcade con Ikari Warriors (1986, arcade), Athena (1986, arcade), Psycho Soldier (1987, arcade), Guerrilla War (1987, arcade) y P.O.W.: Prisoners of War (1988, arcade), con muchos ports en NES, Master System, Commodore 64 y otros sistemas.
+
+La identidad de SNK cambió con Neo-Geo en 1990, construida alrededor de versiones arcade y domésticas del mismo hardware. Los lanzamientos clave incluyeron Fatal Fury (1991, Neo-Geo), Art of Fighting (1992, Neo-Geo), Samurai Shodown (1993, Neo-Geo) y The King of Fighters '94 (1994, Neo-Geo).
+
+La compañía también produjo juegos de acción, deporte y run-and-gun como Baseball Stars Professional (1990, Neo-Geo), Metal Slug (1996, Neo-Geo), The Last Blade (1997, Neo-Geo) y Garou: Mark of the Wolves (1999, Neo-Geo), mientras Neo Geo Pocket Color recibió entregas portátiles.
+
+SNK quebró en 2001, y su fundador Eikichi Kawasaki restauró después la marca a través de Playmore, renombrada SNK Playmore, y luego SNK otra vez en 2016. Lanzamientos posteriores incluyeron The King of Fighters XIV (2016, PS4), Samurai Shodown (2019, PS4, Xbox One, Switch) y The King of Fighters XV (2022, PS4, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="it">SNK fu fondata in Giappone nel 1978 come Shin Nihon Kikaku, sviluppando inizialmente giochi arcade come Ozma Wars (1979, arcade), Sasuke vs. Commander (1980, arcade) e Vanguard (1981, arcade), prima di espandersi nella pubblicazione console su NES e home computer.
+
+La compagnia divenne un nome importante dell'arcade con Ikari Warriors (1986, arcade), Athena (1986, arcade), Psycho Soldier (1987, arcade), Guerrilla War (1987, arcade) e P.O.W.: Prisoners of War (1988, arcade), con molti port su NES, Master System, Commodore 64 e altri sistemi.
+
+L'identità di SNK cambiò con il Neo-Geo nel 1990, costruito intorno a versioni arcade e domestiche dello stesso hardware. Le uscite chiave inclusero Fatal Fury (1991, Neo-Geo), Art of Fighting (1992, Neo-Geo), Samurai Shodown (1993, Neo-Geo) e The King of Fighters '94 (1994, Neo-Geo).
+
+La compagnia produsse anche giochi d'azione, sportivi e run-and-gun come Baseball Stars Professional (1990, Neo-Geo), Metal Slug (1996, Neo-Geo), The Last Blade (1997, Neo-Geo) e Garou: Mark of the Wolves (1999, Neo-Geo), mentre il Neo Geo Pocket Color supportò capitoli portatili.
+
+SNK fallì nel 2001, con il fondatore Eikichi Kawasaki che in seguito ripristinò il marchio tramite Playmore, rinominata SNK Playmore, poi di nuovo SNK nel 2016. Le uscite successive inclusero The King of Fighters XIV (2016, PS4), Samurai Shodown (2019, PS4, Xbox One, Switch) e The King of Fighters XV (2022, PS4, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="pt">A SNK foi fundada no Japão em 1978 como Shin Nihon Kikaku, desenvolvendo primeiro jogos arcade como Ozma Wars (1979, arcade), Sasuke vs. Commander (1980, arcade) e Vanguard (1981, arcade), antes de se expandir para publicação em consola na NES e computadores domésticos.
+
+A empresa tornou-se um nome importante do arcade com Ikari Warriors (1986, arcade), Athena (1986, arcade), Psycho Soldier (1987, arcade), Guerrilla War (1987, arcade) e P.O.W.: Prisoners of War (1988, arcade), com muitos ports para NES, Master System, Commodore 64 e outros sistemas.
+
+A identidade da SNK mudou com o Neo-Geo em 1990, construído em torno de versões arcade e domésticas do mesmo hardware. Os lançamentos principais incluíram Fatal Fury (1991, Neo-Geo), Art of Fighting (1992, Neo-Geo), Samurai Shodown (1993, Neo-Geo) e The King of Fighters '94 (1994, Neo-Geo).
+
+A empresa também produziu jogos de ação, desporto e run-and-gun como Baseball Stars Professional (1990, Neo-Geo), Metal Slug (1996, Neo-Geo), The Last Blade (1997, Neo-Geo) e Garou: Mark of the Wolves (1999, Neo-Geo), enquanto a Neo Geo Pocket Color recebeu entradas portáteis.
+
+A SNK declarou falência em 2001, com o fundador Eikichi Kawasaki a restaurar depois a marca através da Playmore, renomeada SNK Playmore, e depois SNK novamente em 2016. Lançamentos posteriores incluíram The King of Fighters XIV (2016, PS4), Samurai Shodown (2019, PS4, Xbox One, Switch) e The King of Fighters XV (2022, PS4, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="de">SNK wurde 1978 in Japan als Shin Nihon Kikaku gegründet und entwickelte zunächst Arcade-Spiele wie Ozma Wars (1979, arcade), Sasuke vs. Commander (1980, arcade) und Vanguard (1981, arcade), bevor das Unternehmen ins Konsolen-Publishing auf NES und Heimcomputern expandierte.
+
+Das Unternehmen wurde mit Ikari Warriors (1986, arcade), Athena (1986, arcade), Psycho Soldier (1987, arcade), Guerrilla War (1987, arcade) und P.O.W.: Prisoners of War (1988, arcade) zu einem großen Arcade-Namen, mit vielen Ports für NES, Master System, Commodore 64 und andere Systeme.
+
+SNKs Identität veränderte sich 1990 mit dem Neo-Geo, aufgebaut rund um Arcade- und Heimversionen derselben Hardware. Wichtige Veröffentlichungen waren Fatal Fury (1991, Neo-Geo), Art of Fighting (1992, Neo-Geo), Samurai Shodown (1993, Neo-Geo) und The King of Fighters '94 (1994, Neo-Geo).
+
+Das Unternehmen produzierte auch Action-, Sport- und Run-and-gun-Spiele wie Baseball Stars Professional (1990, Neo-Geo), Metal Slug (1996, Neo-Geo), The Last Blade (1997, Neo-Geo) und Garou: Mark of the Wolves (1999, Neo-Geo), während der Neo Geo Pocket Color portable Ableger unterstützte.
+
+SNK ging 2001 bankrott, wobei Gründer Eikichi Kawasaki die Marke später über Playmore wiederherstellte, das in SNK Playmore und 2016 wieder in SNK umbenannt wurde. Spätere Veröffentlichungen umfassten The King of Fighters XIV (2016, PS4), Samurai Shodown (2019, PS4, Xbox One, Switch) und The King of Fighters XV (2022, PS4, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="ru">SNK была основана в Японии в 1978 году как Shin Nihon Kikaku, сначала разрабатывая аркадные игры, такие как Ozma Wars (1979, arcade), Sasuke vs. Commander (1980, arcade) и Vanguard (1981, arcade), прежде чем расшириться в консольное издание на NES и домашних компьютерах.
+
+Компания стала крупным аркадным именем благодаря Ikari Warriors (1986, arcade), Athena (1986, arcade), Psycho Soldier (1987, arcade), Guerrilla War (1987, arcade) и P.O.W.: Prisoners of War (1988, arcade), с множеством портов на NES, Master System, Commodore 64 и другие системы.
+
+Идентичность SNK изменилась с Neo-Geo в 1990 году, построенной вокруг аркадных и домашних версий одного и того же hardware. Ключевые релизы включали Fatal Fury (1991, Neo-Geo), Art of Fighting (1992, Neo-Geo), Samurai Shodown (1993, Neo-Geo) и The King of Fighters '94 (1994, Neo-Geo).
+
+Компания также выпускала action, sports и run-and-gun игры, такие как Baseball Stars Professional (1990, Neo-Geo), Metal Slug (1996, Neo-Geo), The Last Blade (1997, Neo-Geo) и Garou: Mark of the Wolves (1999, Neo-Geo), а Neo Geo Pocket Color поддерживала портативные выпуски.
+
+SNK обанкротилась в 2001 году, а основатель Эйкичи Кавасаки позже восстановил бренд через Playmore, переименованную в SNK Playmore, затем снова в SNK в 2016 году. Более поздние релизы включали The King of Fighters XIV (2016, PS4), Samurai Shodown (2019, PS4, Xbox One, Switch) и The King of Fighters XV (2022, PS4, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="pl">SNK zostało założone w Japonii w 1978 roku jako Shin Nihon Kikaku, początkowo tworząc gry arcade, takie jak Ozma Wars (1979, arcade), Sasuke vs. Commander (1980, arcade) i Vanguard (1981, arcade), zanim rozszerzyło się na wydawanie konsolowe na NES i komputerach domowych.
+
+Firma stała się dużą nazwą arcade dzięki Ikari Warriors (1986, arcade), Athena (1986, arcade), Psycho Soldier (1987, arcade), Guerrilla War (1987, arcade) i P.O.W.: Prisoners of War (1988, arcade), z wieloma portami na NES, Master System, Commodore 64 i inne systemy.
+
+Tożsamość SNK zmieniła się wraz z Neo-Geo w 1990 roku, zbudowanym wokół arcade i domowych wersji tego samego hardware. Ważne wydania obejmowały Fatal Fury (1991, Neo-Geo), Art of Fighting (1992, Neo-Geo), Samurai Shodown (1993, Neo-Geo) i The King of Fighters '94 (1994, Neo-Geo).
+
+Firma produkowała też gry akcji, sportowe i run-and-gun, takie jak Baseball Stars Professional (1990, Neo-Geo), Metal Slug (1996, Neo-Geo), The Last Blade (1997, Neo-Geo) i Garou: Mark of the Wolves (1999, Neo-Geo), a Neo Geo Pocket Color wspierał przenośne odsłony.
+
+SNK zbankrutowało w 2001 roku, a założyciel Eikichi Kawasaki później przywrócił markę przez Playmore, przemianowaną na SNK Playmore, a potem znów na SNK w 2016 roku. Późniejsze wydania obejmowały The King of Fighters XIV (2016, PS4), Samurai Shodown (2019, PS4, Xbox One, Switch) i The King of Fighters XV (2022, PS4, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="ja">SNKは1978年に日本でShin Nihon Kikakuとして設立され、当初は Ozma Wars (1979, arcade)、Sasuke vs. Commander (1980, arcade)、Vanguard (1981, arcade) などのアーケードゲームを開発し、その後NESや家庭用コンピューターでのコンソール出版へ広がった。
+
+同社は Ikari Warriors (1986, arcade)、Athena (1986, arcade)、Psycho Soldier (1987, arcade)、Guerrilla War (1987, arcade)、P.O.W.: Prisoners of War (1988, arcade) によって大きなアーケードメーカーとなり、NES、Master System、Commodore 64など多くのシステムへ移植された。
+
+SNKの個性は1990年のNeo-Geoで変化し、同じhardwareのアーケード版と家庭用版を軸に作られた。主要作には Fatal Fury (1991, Neo-Geo)、Art of Fighting (1992, Neo-Geo)、Samurai Shodown (1993, Neo-Geo)、The King of Fighters '94 (1994, Neo-Geo) がある。
+
+同社は Baseball Stars Professional (1990, Neo-Geo)、Metal Slug (1996, Neo-Geo)、The Last Blade (1997, Neo-Geo)、Garou: Mark of the Wolves (1999, Neo-Geo) などのアクション、スポーツ、run-and-gunゲームも制作し、Neo Geo Pocket Colorでは携帯作品も展開した。
+
+SNKは2001年に破産し、創業者Eikichi Kawasakiが後にPlaymoreを通じてブランドを復活させ、SNK Playmore、そして2016年に再びSNKとなった。後年のリリースには The King of Fighters XIV (2016, PS4)、Samurai Shodown (2019, PS4, Xbox One, Switch)、The King of Fighters XV (2022, PS4, PS5, Xbox Series X|S) が含まれる。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Clockwork Knight</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Sega</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Clockwork Knight is a platform game family launched by Sega in 1994. It is known for its toy-themed world, side-scrolling action, and early use of 3D-rendered visuals on Sega Saturn.
+
+The series includes Clockwork Knight on Sega Saturn, followed by Clockwork Knight 2 on Sega Saturn, with the Japanese compilation Clockwork Knight: Pepperouchau no Fukubukuro bringing both games together. The original remains the key entry, while the sequel is often seen as the more polished follow-up.</CustomColDescription>
+
+<CustomColDescription lang="pl">Clockwork Knight to rodzina gier platformowych zapoczątkowana przez Segę w 1994 roku. Jest znana z zabawkowego świata, akcji z przewijaniem bocznym i wczesnego wykorzystania renderowanej grafiki 3D na Sega Saturn.
+
+Seria obejmuje Clockwork Knight na Sega Saturn, a następnie Clockwork Knight 2 również na Sega Saturn, przy czym japońska kompilacja Clockwork Knight: Pepperouchau no Fukubukuro zebrała obie gry razem. Oryginał pozostaje najważniejszą odsłoną, podczas gdy sequel jest często uznawany za bardziej dopracowaną kontynuację.</CustomColDescription>
+
+<CustomColDescription lang="ru">Clockwork Knight - это семейство платформенных игр, начатое Sega в 1994 году. Серия известна своим игрушечным миром, сайд-скроллинговым экшеном и ранним использованием предварительно рендеренной 3D-графики на Sega Saturn.
+
+В серию входят Clockwork Knight на Sega Saturn, а затем Clockwork Knight 2 также на Sega Saturn, при этом японская компиляция Clockwork Knight: Pepperouchau no Fukubukuro объединяла обе игры. Оригинальная игра остаётся ключевой частью серии, тогда как продолжение часто считается более отполированной версией формулы.</CustomColDescription>
+
+<CustomColDescription lang="es">Clockwork Knight es una familia de juegos de plataformas lanzada por Sega en 1994. Es conocida por su mundo temático de juguetes, su acción de desplazamiento lateral y su temprano uso de gráficos prerenderizados en 3D en Sega Saturn.
+
+La serie incluye Clockwork Knight en Sega Saturn, seguida por Clockwork Knight 2 también en Sega Saturn, mientras que la recopilación japonesa Clockwork Knight: Pepperouchau no Fukubukuro reunió ambos juegos. El original sigue siendo la entrega clave, mientras que la secuela suele considerarse la continuación más pulida.</CustomColDescription>
+
+<CustomColDescription lang="de">Clockwork Knight ist eine Plattformspiel-Reihe, die 1994 von Sega gestartet wurde. Sie ist bekannt für ihre spielzeugartige Welt, seitlich scrollende Action und den frühen Einsatz vorgerenderter 3D-Grafik auf dem Sega Saturn.
+
+Zur Reihe gehören Clockwork Knight für Sega Saturn sowie Clockwork Knight 2 ebenfalls für Sega Saturn, während die japanische Kompilation Clockwork Knight: Pepperouchau no Fukubukuro beide Spiele zusammenfasste. Das Original bleibt der wichtigste Teil, während die Fortsetzung oft als die ausgereiftere Weiterentwicklung gilt.</CustomColDescription>
+
+<CustomColDescription lang="fr">Clockwork Knight est une famille de jeux de plateforme lancée par Sega en 1994. Elle est connue pour son univers de jouets, son action à défilement horizontal et son usage précoce de visuels pré-rendus en 3D sur Sega Saturn.
+
+La série comprend Clockwork Knight sur Sega Saturn, puis Clockwork Knight 2 également sur Sega Saturn, tandis que la compilation japonaise Clockwork Knight: Pepperouchau no Fukubukuro réunit les deux jeux. L’original reste l’épisode clé, tandis que la suite est souvent considérée comme la version la plus aboutie.</CustomColDescription>
+
+<CustomColDescription lang="it">Clockwork Knight è una famiglia di giochi platform lanciata da Sega nel 1994. È nota per il suo mondo ispirato ai giocattoli, per l’azione a scorrimento laterale e per l’uso precoce di grafica 3D prerenderizzata su Sega Saturn.
+
+La serie comprende Clockwork Knight su Sega Saturn, seguito da Clockwork Knight 2 sempre su Sega Saturn, mentre la raccolta giapponese Clockwork Knight: Pepperouchau no Fukubukuro riunì entrambi i giochi. L’originale resta il capitolo chiave, mentre il seguito è spesso considerato la versione più rifinita.</CustomColDescription>
+
+<CustomColDescription lang="pt">Clockwork Knight é uma família de jogos de plataformas lançada pela Sega em 1994. É conhecida pelo seu mundo inspirado em brinquedos, pela ação de deslocação lateral e pelo uso precoce de visuais 3D pré-renderizados na Sega Saturn.
+
+A série inclui Clockwork Knight na Sega Saturn, seguido por Clockwork Knight 2 também na Sega Saturn, enquanto a compilação japonesa Clockwork Knight: Pepperouchau no Fukubukuro juntou ambos os jogos. O original continua a ser a entrada-chave, enquanto a sequela é muitas vezes vista como a continuação mais polida.</CustomColDescription>
+
+<CustomColDescription lang="nl">Clockwork Knight is een platformgamereeks die in 1994 door Sega werd gelanceerd. De reeks staat bekend om haar speelgoedachtige wereld, side-scrolling actie en vroege gebruik van vooraf gerenderde 3D-beelden op de Sega Saturn.
+
+De reeks omvat Clockwork Knight op Sega Saturn, gevolgd door Clockwork Knight 2 eveneens op Sega Saturn, terwijl de Japanse compilatie Clockwork Knight: Pepperouchau no Fukubukuro beide spellen samenbracht. Het origineel blijft de belangrijkste titel, terwijl het vervolg vaak wordt gezien als de meer uitgewerkte opvolger.</CustomColDescription>
+
+<CustomColDescription lang="ja">Clockwork Knightは、1994年にSegaが始めたプラットフォームゲームシリーズです。おもちゃを題材にした世界観、横スクロールアクション、そしてSega Saturnにおける初期のプリレンダリング3D表現で知られています。
+
+シリーズはSega SaturnのClockwork Knightから始まり、その後同じくSega SaturnでClockwork Knight 2が発売されました。日本ではClockwork Knight: Pepperouchau no Fukubukuroという形で両作品をまとめたコンピレーションも登場しています。初代作品はいまもシリーズの中心作であり、続編はより完成度の高い発展形として見られることが多いです。</CustomColDescription>
+
+</variables>
+</theme>

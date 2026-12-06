@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>beatmania</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>beatmania is a rhythm game series developed and published by Konami, debuting in 1997 in arcades.
+
+The series includes beatmania (1997) and numerous sequels such as beatmania IIDX, which expanded the formula with more keys and advanced gameplay. Released on arcade systems and later on platforms like the PlayStation and PlayStation 2, the games are known for their DJ-style interface, requiring players to hit notes in time with music using buttons and a turntable controller, helping define the rhythm game genre.</CustomColDescription>
+
+<CustomColDescription lang="pl">beatmania to seria gier rytmicznych opracowana i wydana przez Konami, która zadebiutowała w 1997 roku w salonach arcade.
+
+Seria obejmuje beatmania (1997) oraz wiele sequeli, takich jak beatmania IIDX, rozwijających rozgrywkę. Gry znane są z interfejsu DJ i kontrolera z talerzem.</CustomColDescription>
+
+<CustomColDescription lang="ru">beatmania — это серия ритм-игр, разработанная и изданная Konami, дебютировавшая в 1997 году в аркадных автоматах.
+
+В серию входят beatmania (1997) и многочисленные продолжения, такие как beatmania IIDX. Игры известны DJ-интерфейсом и использованием контроллера с вертушкой.</CustomColDescription>
+
+<CustomColDescription lang="es">beatmania es una serie de juegos rítmicos desarrollada y publicada por Konami, que debutó en 1997 en recreativas.
+
+La serie incluye beatmania (1997) y numerosas secuelas como beatmania IIDX. Los juegos destacan por su interfaz de DJ y control con plato giratorio.</CustomColDescription>
+
+<CustomColDescription lang="de">beatmania ist eine Rhythmusspielreihe, die von Konami entwickelt und veröffentlicht wurde und 1997 in Arcades debütierte.
+
+Zur Serie gehören beatmania (1997) und zahlreiche Fortsetzungen wie beatmania IIDX. Die Spiele sind bekannt für ihr DJ-Interface und Turntable-Controller.</CustomColDescription>
+
+<CustomColDescription lang="fr">beatmania est une série de jeux de rythme développée et éditée par Konami, lancée en 1997 en arcade.
+
+La série comprend beatmania (1997) ainsi que de nombreuses suites comme beatmania IIDX. Les jeux sont connus pour leur interface de DJ et leur contrôleur avec platine.</CustomColDescription>
+
+<CustomColDescription lang="it">beatmania è una serie di giochi ritmici sviluppata e pubblicata da Konami, che ha debuttato nel 1997 nelle sale giochi.
+
+La serie include beatmania (1997) e numerosi seguiti come beatmania IIDX. I giochi sono noti per l’interfaccia da DJ e il controller con giradischi.</CustomColDescription>
+
+<CustomColDescription lang="pt">beatmania é uma série de jogos rítmicos desenvolvida e publicada pela Konami, que estreou em 1997 nos arcades.
+
+A série inclui beatmania (1997) e várias sequelas como beatmania IIDX. Os jogos destacam-se pela interface de DJ e controlo com prato giratório.</CustomColDescription>
+
+<CustomColDescription lang="nl">beatmania is een ritmegame-reeks ontwikkeld en uitgegeven door Konami, die in 1997 debuteerde in arcades.
+
+De serie omvat beatmania (1997) en vele vervolgen zoals beatmania IIDX. De games staan bekend om hun DJ-interface en draaitafelcontroller.</CustomColDescription>
+
+<CustomColDescription lang="ja">ビートマニアは、コナミが開発・発売した音楽ゲームシリーズで、1997年にアーケードで登場しました。
+
+シリーズにはbeatmania（1997年）やbeatmania IIDXなどがあり、ターンテーブル型コントローラーとDJ風の操作が特徴です。</CustomColDescription>
+
+</variables>
+</theme>

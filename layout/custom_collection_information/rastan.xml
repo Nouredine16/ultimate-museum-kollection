@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rastan / Rastan Saga</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>TAITO</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Rastan is TAITO’s barbarian action series, launched with Rastan / Rastan Saga (1987, arcade) and built around side-scrolling hack-and-slash combat, climbing, traps and a strong sword-and-sorcery atmosphere. The first game was widely ported to Master System, Game Gear, Amstrad CPC, C64, ZX Spectrum, MSX2, IBM PC and Apple IIGS, helping make it one of TAITO’s best-known fantasy action names of the late 1980s.
+
+The main follow-ups were Rastan Saga II / Nastar / Nastar Warrior (1988, arcade on Taito B System, PC Engine, Mega Drive) and Warrior Blade: Rastan Saga Episode III (1991, arcade). Warrior Blade is especially notable for its dual-screen arcade cabinet, while Rastan Saga II changed title outside Japan.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rastan est la série d’action barbare de TAITO, lancée avec Rastan / Rastan Saga (1987, arcade) et construite autour d’un hack-and-slash à défilement horizontal, avec escalade, pièges et une forte ambiance sword-and-sorcery. Le premier jeu a été largement porté sur Master System, Game Gear, Amstrad CPC, C64, ZX Spectrum, MSX2, IBM PC et Apple IIGS, ce qui en a fait l’un des noms fantasy les plus connus de TAITO à la fin des années 1980.
+
+Les principaux épisodes suivants sont Rastan Saga II / Nastar / Nastar Warrior (1988, arcade sur Taito B System, PC Engine, Mega Drive) et Warrior Blade: Rastan Saga Episode III (1991, arcade). Warrior Blade est surtout connu pour sa borne d’arcade à double écran, tandis que Rastan Saga II a changé de titre hors du Japon.</CustomColDescription>
+
+<CustomColDescription lang="es">Rastan es la serie de acción bárbara de TAITO, iniciada con Rastan / Rastan Saga (1987, arcade) y construida alrededor de combates hack-and-slash de desplazamiento lateral, escalada, trampas y una marcada atmósfera de sword-and-sorcery. El primer juego fue adaptado ampliamente a Master System, Game Gear, Amstrad CPC, C64, ZX Spectrum, MSX2, IBM PC y Apple IIGS, lo que ayudó a convertirlo en uno de los nombres de fantasía más conocidos de TAITO a finales de los años 1980.
+
+Las principales secuelas fueron Rastan Saga II / Nastar / Nastar Warrior (1988, arcade sobre Taito B System, PC Engine, Mega Drive) y Warrior Blade: Rastan Saga Episode III (1991, arcade). Warrior Blade destaca especialmente por su cabina arcade de doble pantalla, mientras que Rastan Saga II cambió de título fuera de Japón.</CustomColDescription>
+
+<CustomColDescription lang="it">Rastan è la serie action barbarica di TAITO, lanciata con Rastan / Rastan Saga (1987, arcade) e costruita attorno a combattimenti hack-and-slash a scorrimento laterale, arrampicata, trappole e una forte atmosfera sword-and-sorcery. Il primo gioco fu convertito su Master System, Game Gear, Amstrad CPC, C64, ZX Spectrum, MSX2, IBM PC e Apple IIGS, contribuendo a renderlo uno dei nomi fantasy più noti di TAITO alla fine degli anni 1980.
+
+I principali seguiti furono Rastan Saga II / Nastar / Nastar Warrior (1988, arcade su Taito B System, PC Engine, Mega Drive) e Warrior Blade: Rastan Saga Episode III (1991, arcade). Warrior Blade è particolarmente noto per il suo cabinato arcade a doppio schermo, mentre Rastan Saga II cambiò titolo fuori dal Giappone.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rastan é a série de ação bárbara da TAITO, lançada com Rastan / Rastan Saga (1987, arcade) e construída em torno de combate hack-and-slash com deslocamento lateral, escalada, armadilhas e uma forte atmosfera sword-and-sorcery. O primeiro jogo recebeu conversões para Master System, Game Gear, Amstrad CPC, C64, ZX Spectrum, MSX2, IBM PC e Apple IIGS, ajudando a torná-lo um dos nomes de fantasia mais conhecidos da TAITO no fim dos anos 1980.
+
+As principais sequências foram Rastan Saga II / Nastar / Nastar Warrior (1988, arcade em Taito B System, PC Engine, Mega Drive) e Warrior Blade: Rastan Saga Episode III (1991, arcade). Warrior Blade é especialmente conhecido pelo seu gabinete arcade de tela dupla, enquanto Rastan Saga II mudou de título fora do Japão.</CustomColDescription>
+
+<CustomColDescription lang="de">Rastan ist TAITOs Barbaren-Actionreihe, gestartet mit Rastan / Rastan Saga (1987, Arcade) und aufgebaut auf seitlich scrollendem Hack-and-Slash-Kampf, Kletterpassagen, Fallen und einer ausgeprägten Sword-and-Sorcery-Atmosphäre. Das erste Spiel wurde auf Master System, Game Gear, Amstrad CPC, C64, ZX Spectrum, MSX2, IBM PC und Apple IIGS umgesetzt und machte die Reihe zu einem der bekanntesten Fantasy-Namen von TAITO am Ende der 1980er Jahre.
+
+Die wichtigsten Nachfolger waren Rastan Saga II / Nastar / Nastar Warrior (1988, Arcade auf Taito B System, PC Engine, Mega Drive) und Warrior Blade: Rastan Saga Episode III (1991, Arcade). Warrior Blade ist besonders für seinen Arcade-Automaten mit zwei Bildschirmen bekannt, während Rastan Saga II außerhalb Japans einen anderen Titel erhielt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rastan - это варварская экшен-серия TAITO, начавшаяся с Rastan / Rastan Saga (1987, arcade) и построенная на боковом hack-and-slash-геймплее, лазании, ловушках и ярко выраженной атмосфере sword-and-sorcery. Первая игра получила порты на Master System, Game Gear, Amstrad CPC, C64, ZX Spectrum, MSX2, IBM PC и Apple IIGS, что помогло сделать её одним из самых известных фэнтезийных брендов TAITO конца 1980-х.
+
+Основными продолжениями стали Rastan Saga II / Nastar / Nastar Warrior (1988, arcade на Taito B System, PC Engine, Mega Drive) и Warrior Blade: Rastan Saga Episode III (1991, arcade). Warrior Blade особенно известна своим аркадным кабинетом с двумя экранами, а Rastan Saga II выходила за пределами Японии под другим названием.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rastan to barbarzyńska seria akcji TAITO, zapoczątkowana przez Rastan / Rastan Saga (1987, arcade), oparta na bocznie przewijanej walce hack-and-slash, wspinaczce, pułapkach i wyraźnym klimacie sword-and-sorcery. Pierwsza gra została przeniesiona na Master System, Game Gear, Amstrad CPC, C64, ZX Spectrum, MSX2, IBM PC i Apple IIGS, co pomogło uczynić ją jedną z najbardziej rozpoznawalnych fantasy marek TAITO pod koniec lat 1980.
+
+Główne kontynuacje to Rastan Saga II / Nastar / Nastar Warrior (1988, arcade na Taito B System, PC Engine, Mega Drive) oraz Warrior Blade: Rastan Saga Episode III (1991, arcade). Warrior Blade jest szczególnie znane z dwuekranowego automatu arcade, a Rastan Saga II ukazało się poza Japonią pod zmienionym tytułem.</CustomColDescription>
+
+<CustomColDescription lang="ja">Rastanは、TAITOによるバーバリアン系アクションシリーズで、Rastan / Rastan Saga (1987, arcade) から始まった。横スクロールのhack-and-slash、よじ登り、トラップ、そして濃いsword-and-sorcery色が特徴で、初代はMaster System、Game Gear、Amstrad CPC、C64、ZX Spectrum、MSX2、IBM PC、Apple IIGSにも移植され、1980年代後半のTAITOを代表するファンタジーアクションのひとつとなった。
+
+主な続編は、Rastan Saga II / Nastar / Nastar Warrior (1988, arcade on Taito B System, PC Engine, Mega Drive) と、Warrior Blade: Rastan Saga Episode III (1991, arcade) である。Warrior Bladeは二画面筐体で特に知られ、Rastan Saga IIは日本国外でタイトルが変更された。</CustomColDescription>
+
+</variables>
+</theme>

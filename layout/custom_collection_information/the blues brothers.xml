@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Blues Brothers</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Titus France</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>The Blues Brothers is a platform game series developed and published by Titus France, first released in 1991 on home computer platforms including MS-DOS, Amiga, Commodore 64, and Atari ST. The original game was later adapted to Game Boy and NES, extending the series to consoles.
+
+The series is centered on The Blues Brothers (1991), followed by The Blues Brothers: Jukebox Adventure, released on Super Nintendo in 1993 and later on MS-DOS and Game Boy in 1994. The games are side-scrolling platformers based on the Blues Brothers license, with the original computer versions and later NES, Game Boy, and Super Nintendo releases remaining the key entries.</CustomColDescription>
+
+<CustomColDescription lang="pl">The Blues Brothers to seria gier platformowych stworzona i wydana przez Titus France, zapoczątkowana w 1991 roku na komputerach domowych, takich jak MS-DOS, Amiga, Commodore 64 i Atari ST. Oryginalna gra została później przeniesiona także na Game Boya i NES, rozszerzając serię na konsole.
+
+Seria koncentruje się wokół The Blues Brothers (1991), a następnie The Blues Brothers: Jukebox Adventure, wydanego na Super Nintendo w 1993 roku oraz później na MS-DOS i Game Boya w 1994 roku. Są to side-scrollowe platformówki oparte na licencji Blues Brothers, a najważniejsze pozostają komputerowe wersje oryginału oraz późniejsze wydania na NES, Game Boya i Super Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="ru">The Blues Brothers - это серия платформеров, разработанная и изданная Titus France, впервые выпущенная в 1991 году на домашних компьютерах, включая MS-DOS, Amiga, Commodore 64 и Atari ST. Позже оригинальная игра была перенесена на Game Boy и NES, расширив серию на консоли.
+
+Серия сосредоточена вокруг The Blues Brothers (1991), за которой последовала The Blues Brothers: Jukebox Adventure, вышедшая на Super Nintendo в 1993 году, а затем на MS-DOS и Game Boy в 1994 году. Это сайд-скроллинговые платформеры по лицензии Blues Brothers, и именно компьютерные версии оригинала, а также более поздние релизы на NES, Game Boy и Super Nintendo остаются ключевыми играми серии.</CustomColDescription>
+
+<CustomColDescription lang="es">The Blues Brothers es una serie de juegos de plataformas desarrollada y publicada por Titus France, lanzada por primera vez en 1991 en ordenadores domésticos como MS-DOS, Amiga, Commodore 64 y Atari ST. El juego original fue adaptado después a Game Boy y NES, llevando la serie también a consolas.
+
+La serie se centra en The Blues Brothers (1991), seguida por The Blues Brothers: Jukebox Adventure, lanzado en Super Nintendo en 1993 y después en MS-DOS y Game Boy en 1994. Son plataformas de desplazamiento lateral basados en la licencia de Blues Brothers, y las versiones originales de ordenador junto con los lanzamientos posteriores en NES, Game Boy y Super Nintendo siguen siendo las entregas clave.</CustomColDescription>
+
+<CustomColDescription lang="de">The Blues Brothers ist eine Plattformspielreihe, die von Titus France entwickelt und veröffentlicht wurde und 1991 erstmals auf Heimcomputern wie MS-DOS, Amiga, Commodore 64 und Atari ST erschien. Das Originalspiel wurde später auch für Game Boy und NES umgesetzt und brachte die Reihe damit auf Konsolen.
+
+Die Reihe konzentriert sich auf The Blues Brothers (1991), gefolgt von The Blues Brothers: Jukebox Adventure, das 1993 für Super Nintendo und später 1994 für MS-DOS und Game Boy erschien. Es handelt sich um seitlich scrollende Plattformspiele auf Basis der Blues-Brothers-Lizenz, wobei die ursprünglichen Computerversionen sowie die späteren NES-, Game-Boy- und Super-Nintendo-Veröffentlichungen die wichtigsten Teile bleiben.</CustomColDescription>
+
+<CustomColDescription lang="fr">The Blues Brothers est une série de jeux de plateforme développée et publiée par Titus France, sortie pour la première fois en 1991 sur micro-ordinateurs comme MS-DOS, Amiga, Commodore 64 et Atari ST. Le jeu original a ensuite été adapté sur Game Boy et NES, étendant la série aux consoles.
+
+La série est centrée sur The Blues Brothers (1991), suivi de The Blues Brothers: Jukebox Adventure, sorti sur Super Nintendo en 1993 puis sur MS-DOS et Game Boy en 1994. Ce sont des jeux de plateforme en défilement horizontal basés sur la licence Blues Brothers, et les versions micro d’origine ainsi que les sorties ultérieures sur NES, Game Boy et Super Nintendo restent les épisodes les plus marquants.</CustomColDescription>
+
+<CustomColDescription lang="it">The Blues Brothers è una serie di giochi platform sviluppata e pubblicata da Titus France, uscita per la prima volta nel 1991 su computer domestici come MS-DOS, Amiga, Commodore 64 e Atari ST. Il gioco originale fu poi adattato anche per Game Boy e NES, portando la serie sulle console.
+
+La serie ruota attorno a The Blues Brothers (1991), seguita da The Blues Brothers: Jukebox Adventure, pubblicata su Super Nintendo nel 1993 e successivamente su MS-DOS e Game Boy nel 1994. Si tratta di platform a scorrimento laterale basati sulla licenza Blues Brothers, e le versioni originali per computer insieme alle successive uscite su NES, Game Boy e Super Nintendo restano le più importanti.</CustomColDescription>
+
+<CustomColDescription lang="pt">The Blues Brothers é uma série de jogos de plataformas desenvolvida e publicada pela Titus France, lançada pela primeira vez em 1991 para computadores domésticos como MS-DOS, Amiga, Commodore 64 e Atari ST. O jogo original foi depois adaptado para Game Boy e NES, levando a série também para os consoles.
+
+A série é centrada em The Blues Brothers (1991), seguida por The Blues Brothers: Jukebox Adventure, lançada para Super Nintendo em 1993 e mais tarde para MS-DOS e Game Boy em 1994. São jogos de plataformas com rolagem lateral baseados na licença Blues Brothers, e as versões originais para computador, junto com os lançamentos posteriores para NES, Game Boy e Super Nintendo, continuam sendo as entradas principais.</CustomColDescription>
+
+<CustomColDescription lang="nl">The Blues Brothers is een platformspelreeks ontwikkeld en uitgegeven door Titus France, voor het eerst uitgebracht in 1991 op homecomputers zoals MS-DOS, Amiga, Commodore 64 en Atari ST. De originele game werd later ook aangepast voor Game Boy en NES, waardoor de reeks ook op consoles verscheen.
+
+De reeks draait om The Blues Brothers (1991), gevolgd door The Blues Brothers: Jukebox Adventure, uitgebracht op Super Nintendo in 1993 en later op MS-DOS en Game Boy in 1994. Het gaat om side-scrolling platformgames gebaseerd op de Blues Brothers-licentie, waarbij de oorspronkelijke computerversies en de latere NES-, Game-Boy- en Super-Nintendo-releases de belangrijkste delen blijven.</CustomColDescription>
+
+<CustomColDescription lang="ja">The Blues Brothersは、Titus Franceが開発・発売したプラットフォームゲームシリーズで、1991年にMS-DOS、Amiga、Commodore 64、Atari STなどの家庭用コンピュータで初めて登場しました。その後、オリジナル作品はGame BoyやNESにも移植され、シリーズは家庭用ゲーム機にも広がりました。
+
+シリーズの中心となるのはThe Blues Brothers（1991年）で、その後にThe Blues Brothers: Jukebox Adventureが続き、1993年にSuper Nintendo、さらに1994年にMS-DOSとGame Boyで発売されました。作品はいずれもBlues Brothersのライセンスをもとにした横スクロール型プラットフォームゲームで、初期のコンピュータ版とその後のNES、Game Boy、Super Nintendo版が代表的な存在です。</CustomColDescription>
+
+</variables>
+</theme>

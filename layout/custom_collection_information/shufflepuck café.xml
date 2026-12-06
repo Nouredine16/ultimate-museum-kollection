@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Shufflepuck Café</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Brøderbund</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Shufflepuck Café is a futuristic air hockey game set in a sci-fi bar, created by Christopher Gross and first released by Brøderbund. It debuted on Macintosh in 1988, then reached Amiga, Atari ST, DOS, Amstrad CPC, PC-98, Sharp X68000, and later the Famicom.
+
+Rather than a broad series, Shufflepuck Café is mainly known through its original game and its computer ports, with regional publishers including Brøderbund, Rainbow Arts, Pony Canyon, and Infogrames. Its appeal comes from its distinctive alien opponents, first-person view, and mouse-driven paddle control.</CustomColDescription>
+
+<CustomColDescription lang="fr">Shufflepuck Café est un jeu de air hockey futuriste situé dans un bar de science-fiction, créé par Christopher Gross et d'abord publié par Brøderbund. Il débute sur Macintosh en 1988, puis arrive sur Amiga, Atari ST, DOS, Amstrad CPC, PC-98, Sharp X68000, et plus tard sur Famicom.
+
+Plutôt qu'une véritable série étendue, Shufflepuck Café reste surtout connu pour son jeu d'origine et ses portages micro, avec des éditeurs régionaux comme Brøderbund, Rainbow Arts, Pony Canyon et Infogrames. Son identité repose sur ses adversaires extraterrestres, sa vue à la première personne et son contrôle à la souris.</CustomColDescription>
+
+<CustomColDescription lang="es">Shufflepuck Café es un juego futurista de air hockey ambientado en un bar de ciencia ficción, creado por Christopher Gross y publicado primero por Brøderbund. Debutó en Macintosh en 1988, y después llegó a Amiga, Atari ST, DOS, Amstrad CPC, PC-98, Sharp X68000 y más tarde a Famicom.
+
+Más que una serie amplia, Shufflepuck Café es conocido sobre todo por su juego original y sus conversiones para ordenadores, con editores regionales como Brøderbund, Rainbow Arts, Pony Canyon e Infogrames. Su atractivo viene de sus rivales alienígenas, su vista en primera persona y su control de pala con ratón.</CustomColDescription>
+
+<CustomColDescription lang="it">Shufflepuck Café è un gioco futuristico di air hockey ambientato in un bar fantascientifico, creato da Christopher Gross e pubblicato inizialmente da Brøderbund. Debuttò su Macintosh nel 1988, poi arrivò su Amiga, Atari ST, DOS, Amstrad CPC, PC-98, Sharp X68000 e successivamente su Famicom.
+
+Più che una vera serie estesa, Shufflepuck Café è noto soprattutto per il gioco originale e per i suoi porting su computer, con editori regionali come Brøderbund, Rainbow Arts, Pony Canyon e Infogrames. Il suo fascino deriva dagli avversari alieni, dalla visuale in prima persona e dal controllo della racchetta tramite mouse.</CustomColDescription>
+
+<CustomColDescription lang="pt">Shufflepuck Café é um jogo futurista de air hockey ambientado num bar de ficção científica, criado por Christopher Gross e lançado primeiro pela Brøderbund. Estreou-se no Macintosh em 1988, chegando depois a Amiga, Atari ST, DOS, Amstrad CPC, PC-98, Sharp X68000 e mais tarde à Famicom.
+
+Mais do que uma série extensa, Shufflepuck Café é lembrado sobretudo pelo jogo original e pelas suas versões para computador, com editoras regionais como Brøderbund, Rainbow Arts, Pony Canyon e Infogrames. O seu apelo vem dos adversários alienígenas, da perspetiva na primeira pessoa e do controlo da raquete com rato.</CustomColDescription>
+
+<CustomColDescription lang="de">Shufflepuck Café ist ein futuristisches Air-Hockey-Spiel in einer Science-Fiction-Bar, erschaffen von Christopher Gross und zuerst von Brøderbund veröffentlicht. Es erschien 1988 zunächst für Macintosh und kam danach für Amiga, Atari ST, DOS, Amstrad CPC, PC-98, Sharp X68000 und später für Famicom.
+
+Statt einer großen Reihe ist Shufflepuck Café vor allem durch das Originalspiel und seine Computer-Portierungen bekannt, mit regionalen Publishern wie Brøderbund, Rainbow Arts, Pony Canyon und Infogrames. Sein Reiz liegt in den markanten Alien-Gegnern, der Ego-Perspektive und der mausgesteuerten Schlägersteuerung.</CustomColDescription>
+
+<CustomColDescription lang="ru">Shufflepuck Café - футуристическая игра в air hockey, действие которой происходит в научно-фантастическом баре. Она создана Christopher Gross и впервые выпущена Brøderbund. Игра дебютировала на Macintosh в 1988 году, затем вышла на Amiga, Atari ST, DOS, Amstrad CPC, PC-98, Sharp X68000 и позже на Famicom.
+
+Shufflepuck Café известна скорее как одиночная классика с компьютерными портами, чем как широкая серия, а среди региональных издателей были Brøderbund, Rainbow Arts, Pony Canyon и Infogrames. Ее узнаваемость строится на необычных инопланетных соперниках, виде от первого лица и управлении ракеткой мышью.</CustomColDescription>
+
+<CustomColDescription lang="pl">Shufflepuck Café to futurystyczna gra w air hockey osadzona w barze science fiction, stworzona przez Christophera Grossa i pierwotnie wydana przez Brøderbund. Zadebiutowała na Macintoshu w 1988 roku, a potem trafiła na Amigę, Atari ST, DOS, Amstrad CPC, PC-98, Sharp X68000 i później na Famicom.
+
+Zamiast rozbudowanej serii, Shufflepuck Café jest znane głównie z oryginalnej gry i jej komputerowych portów, z regionalnymi wydawcami takimi jak Brøderbund, Rainbow Arts, Pony Canyon i Infogrames. Jej charakter budują wyraziści kosmiczni przeciwnicy, widok z pierwszej osoby i sterowanie paletką za pomocą myszy.</CustomColDescription>
+
+<CustomColDescription lang="ja">Shufflepuck Caféは、Christopher Grossが手がけ、Brøderbundから最初に発売された、sfバーを舞台にした未来的なair hockeyゲームである。1988年にMacintoshで登場し、その後Amiga、Atari ST、DOS、Amstrad CPC、PC-98、Sharp X68000、さらに後年Famicomへ移植された。
+
+大きなシリーズ作品というより、Shufflepuck Caféはオリジナル版と各種コンピュータ移植で知られており、地域ごとの発売元にはBrøderbund、Rainbow Arts、Pony Canyon、Infogramesが含まれる。個性的な異星人の対戦相手、一人称視点、マウス操作のパドルが大きな特徴となっている。</CustomColDescription>
+
+</variables>
+</theme>

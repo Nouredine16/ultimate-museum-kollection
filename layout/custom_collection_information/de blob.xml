@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>de Blob</CustomColName>
+
+<CustomColReleaseDate>2008</CustomColReleaseDate>
+
+<CustomColManufacturer>THQ</CustomColManufacturer>
+
+<CustomColRegion>nl</CustomColRegion>
+
+<CustomColDescription>de Blob is a colorful platform series about restoring black-and-white cities with paint, music, and movement. It is mainly known for de Blob and de Blob 2, first released on Wii and later brought to platforms such as Nintendo DS, PlayStation 3, Xbox 360, PC, PlayStation 4, Xbox One, and Nintendo Switch.
+
+The series stands out for turning color into gameplay, as repainting each area also rebuilds its soundtrack and atmosphere. It is also notable for starting life as a student project in the Netherlands before becoming a commercial series.</CustomColDescription>
+
+<CustomColDescription lang="pl">de Blob to barwna seria gier platformowych oparta na przywracaniu czarno-białym miastom koloru, muzyki i życia. Najbardziej znana jest z gier de Blob i de Blob 2, które najpierw ukazały się na Wii, a później trafiły także na Nintendo DS, PlayStation 3, Xbox 360, PC, PlayStation 4, Xbox One i Nintendo Switch.
+
+Seria wyróżnia się tym, że zamienia kolor w element rozgrywki, ponieważ odnawianie kolejnych obszarów odbudowuje również ich ścieżkę dźwiękową i atmosferę. Warto też wspomnieć, że zaczęła się jako projekt studencki w Holandii, zanim stała się komercyjną serią.</CustomColDescription>
+
+<CustomColDescription lang="ru">de Blob - это яркая платформенная серия о возвращении цвета, музыки и жизни в черно-белые города. Наиболее известна она по играм de Blob и de Blob 2, которые сначала вышли на Wii, а позже появились и на Nintendo DS, PlayStation 3, Xbox 360, PC, PlayStation 4, Xbox One и Nintendo Switch.
+
+Серия выделяется тем, что превращает цвет в основу игрового процесса, поскольку перекрашивание уровней одновременно восстанавливает их музыку и атмосферу. Также она примечательна тем, что началась как студенческий проект в Нидерландах, прежде чем превратиться в коммерческую серию.</CustomColDescription>
+
+<CustomColDescription lang="es">de Blob es una colorida serie de plataformas centrada en devolver color, música y vida a ciudades en blanco y negro. Es conocida sobre todo por de Blob y de Blob 2, lanzados primero en Wii y más tarde adaptados a plataformas como Nintendo DS, PlayStation 3, Xbox 360, PC, PlayStation 4, Xbox One y Nintendo Switch.
+
+La serie destaca por convertir el color en parte esencial de la jugabilidad, ya que repintar cada zona también reconstruye su banda sonora y su ambiente. También es notable por haber comenzado como un proyecto estudiantil en los Países Bajos antes de convertirse en una serie comercial.</CustomColDescription>
+
+<CustomColDescription lang="de">de Blob ist eine farbenfrohe Jump-’n’-Run-Reihe, in der schwarz-weiße Städte mit Farbe, Musik und Bewegung wieder zum Leben erweckt werden. Bekannt ist sie vor allem durch de Blob und de Blob 2, die zuerst auf der Wii erschienen und später auch für Nintendo DS, PlayStation 3, Xbox 360, PC, PlayStation 4, Xbox One und Nintendo Switch umgesetzt wurden.
+
+Die Reihe zeichnet sich dadurch aus, dass sie Farbe direkt zum Spielelement macht, denn das Zurückbringen der Farben baut zugleich Soundtrack und Atmosphäre jeder Umgebung wieder auf. Außerdem ist sie bemerkenswert, weil sie als Studentenprojekt in den Niederlanden begann, bevor daraus eine kommerzielle Serie wurde.</CustomColDescription>
+
+<CustomColDescription lang="fr">de Blob est une série de jeux de plateforme colorée fondée sur l’idée de redonner vie à des villes en noir et blanc grâce à la peinture, à la musique et au mouvement. Elle est surtout connue pour de Blob et de Blob 2, d’abord sortis sur Wii avant d’arriver sur Nintendo DS, PlayStation 3, Xbox 360, PC, PlayStation 4, Xbox One et Nintendo Switch.
+
+La série se distingue par sa manière de faire de la couleur un élément central du gameplay, puisque repeindre les zones restaure aussi leur bande-son et leur atmosphère. Elle est également notable pour avoir commencé comme un projet étudiant aux Pays-Bas avant de devenir une série commerciale.</CustomColDescription>
+
+<CustomColDescription lang="it">de Blob è una colorata serie platform incentrata sul riportare colore, musica e vita in città in bianco e nero. È conosciuta soprattutto per de Blob e de Blob 2, usciti inizialmente su Wii e poi arrivati anche su Nintendo DS, PlayStation 3, Xbox 360, PC, PlayStation 4, Xbox One e Nintendo Switch.
+
+La serie si distingue per il fatto di trasformare il colore in una parte centrale del gameplay, dato che ridipingere ogni area ricostruisce anche la sua colonna sonora e la sua atmosfera. È inoltre notevole per essere nata come progetto studentesco nei Paesi Bassi prima di diventare una serie commerciale.</CustomColDescription>
+
+<CustomColDescription lang="pt">de Blob é uma série de plataformas colorida sobre devolver cor, música e vida a cidades a preto e branco. É principalmente conhecida por de Blob e de Blob 2, lançados primeiro na Wii e depois adaptados para plataformas como Nintendo DS, PlayStation 3, Xbox 360, PC, PlayStation 4, Xbox One e Nintendo Switch.
+
+A série destaca-se por transformar a cor num elemento central da jogabilidade, já que repintar cada área também reconstrói a sua banda sonora e atmosfera. Também é notável por ter começado como um projeto estudantil nos Países Baixos antes de se tornar uma série comercial.</CustomColDescription>
+
+<CustomColDescription lang="nl">de Blob is een kleurrijke platformreeks over het herstellen van zwart-witte steden met verf, muziek en beweging. De reeks is vooral bekend van de Blob en de Blob 2, die eerst op de Wii verschenen en later ook uitkwamen voor Nintendo DS, PlayStation 3, Xbox 360, pc, PlayStation 4, Xbox One en Nintendo Switch.
+
+De serie valt op doordat kleur een centraal onderdeel van de gameplay wordt, aangezien het opnieuw inkleuren van gebieden ook hun soundtrack en sfeer herstelt. Daarnaast is de reeks opmerkelijk omdat ze begon als een studentenproject in Nederland voordat ze uitgroeide tot een commerciële serie.</CustomColDescription>
+
+<CustomColDescription lang="ja">de Blobは、白黒の街に色と音楽、そして活気を取り戻していくことをテーマにした、カラフルなプラットフォームゲームシリーズです。代表作はde Blobとde Blob 2で、最初はWiiで発売され、その後Nintendo DS、PlayStation 3、Xbox 360、PC、PlayStation 4、Xbox One、Nintendo Switchにも展開されました。
+
+このシリーズの大きな特徴は、色そのものをゲームプレイの中心にしている点で、エリアを塗り直すことで音楽や雰囲気も同時によみがえります。また、オランダで生まれた学生プロジェクトが商業シリーズへ発展した作品としても知られています。</CustomColDescription>
+
+</variables>
+</theme>

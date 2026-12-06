@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>Mega Play (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1993</AutoColReleaseDate>
+
+<AutoColManufacturer>SEGA Enterprises, Ltd.</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>Mega Play (Arcade) was a SEGA arcade system introduced in 1993, designed to bring selected Mega Drive games into timed coin-op play. Its library includes around 12 official games, including Sonic the Hedgehog (1993), Sonic the Hedgehog 2 (1993), Golden Axe II (1993), Streets of Rage II (1993) and Shinobi III: Return of the Ninja Master (1993).
+
+The system adapted home-console games with arcade-specific settings, time limits and operator menus rather than creating original coin-op titles. Other supported games included Alien Storm (1993), Bio-Hazard Battle (1993), Columns III (1993), Grand Slam (1993), Mazin Saga: Mutant Fighter (1993), Tecmo World Cup (1993) and Virtua Racing (1993).
+
+Technically, Mega Play was based on Mega Drive / Genesis hardware, using a Motorola 68000 main CPU, Zilog Z80 sound CPU, Yamaha YM2612 FM audio and VDP graphics derived from SEGA’s 16-bit console. Its cartridge-based design allowed operators to swap compatible games while keeping arcade-style credit and timer controls.
+
+Mega Play remained a short-lived arcade platform compared with SEGA’s dedicated systems such as System 16, System 32, Model 1 and Model 2. Its legacy is mainly tied to the unusual bridge between home Mega Drive software and operator-focused arcade distribution.</AutoColDescription>
+
+<AutoColDescription lang="fr">Mega Play (Arcade) était un système arcade de SEGA introduit en 1993, conçu pour amener certains jeux Mega Drive dans un format coin-op chronométré. Sa ludothèque comprend environ 12 jeux officiels, dont Sonic the Hedgehog (1993), Sonic the Hedgehog 2 (1993), Golden Axe II (1993), Streets of Rage II (1993) et Shinobi III: Return of the Ninja Master (1993).
+
+Le système adaptait des jeux de console avec des réglages propres à l’arcade, des limites de temps et des menus opérateur plutôt que de créer des titres coin-op originaux. Les autres jeux compatibles incluent Alien Storm (1993), Bio-Hazard Battle (1993), Columns III (1993), Grand Slam (1993), Mazin Saga: Mutant Fighter (1993), Tecmo World Cup (1993) et Virtua Racing (1993).
+
+Techniquement, Mega Play était basé sur le hardware Mega Drive / Genesis, avec un CPU principal Motorola 68000, un CPU sonore Zilog Z80, l’audio FM Yamaha YM2612 et des graphismes VDP dérivés de la console 16-bit de SEGA. Son design à cartouches permettait aux exploitants de changer les jeux compatibles tout en conservant les crédits et timers de style arcade.
+
+Mega Play resta une plateforme arcade de courte durée face aux systèmes dédiés de SEGA comme System 16, System 32, Model 1 et Model 2. Son héritage est surtout lié au pont inhabituel entre les logiciels domestiques Mega Drive et la distribution arcade pensée pour les exploitants.</AutoColDescription>
+
+<AutoColDescription lang="es">Mega Play (Arcade) fue un sistema arcade de SEGA introducido en 1993, diseñado para llevar juegos seleccionados de Mega Drive a un formato coin-op cronometrado. Su catálogo incluye alrededor de 12 juegos oficiales, incluidos Sonic the Hedgehog (1993), Sonic the Hedgehog 2 (1993), Golden Axe II (1993), Streets of Rage II (1993) y Shinobi III: Return of the Ninja Master (1993).
+
+El sistema adaptaba juegos de consola doméstica con ajustes específicos de arcade, límites de tiempo y menús de operador, en lugar de crear títulos coin-op originales. Otros juegos compatibles incluyeron Alien Storm (1993), Bio-Hazard Battle (1993), Columns III (1993), Grand Slam (1993), Mazin Saga: Mutant Fighter (1993), Tecmo World Cup (1993) y Virtua Racing (1993).
+
+Técnicamente, Mega Play estaba basado en hardware Mega Drive / Genesis, usando una CPU principal Motorola 68000, CPU de sonido Zilog Z80, audio FM Yamaha YM2612 y gráficos VDP derivados de la consola de 16-bit de SEGA. Su diseño basado en cartuchos permitía a los operadores cambiar juegos compatibles manteniendo créditos y temporizadores de estilo arcade.
+
+Mega Play siguió siendo una plataforma arcade de corta vida frente a sistemas dedicados de SEGA como System 16, System 32, Model 1 y Model 2. Su legado está ligado sobre todo al puente inusual entre software doméstico de Mega Drive y distribución arcade orientada a operadores.</AutoColDescription>
+
+<AutoColDescription lang="it">Mega Play (Arcade) era un sistema arcade SEGA introdotto nel 1993, progettato per portare alcuni giochi Mega Drive in un formato coin-op a tempo. La sua libreria include circa 12 giochi ufficiali, tra cui Sonic the Hedgehog (1993), Sonic the Hedgehog 2 (1993), Golden Axe II (1993), Streets of Rage II (1993) e Shinobi III: Return of the Ninja Master (1993).
+
+Il sistema adattava giochi da console domestica con impostazioni specifiche per arcade, limiti di tempo e menu operatore, invece di creare titoli coin-op originali. Altri giochi supportati includevano Alien Storm (1993), Bio-Hazard Battle (1993), Columns III (1993), Grand Slam (1993), Mazin Saga: Mutant Fighter (1993), Tecmo World Cup (1993) e Virtua Racing (1993).
+
+Tecnicamente, Mega Play era basato su hardware Mega Drive / Genesis, usando una CPU principale Motorola 68000, una CPU audio Zilog Z80, audio FM Yamaha YM2612 e grafica VDP derivata dalla console 16-bit di SEGA. Il design a cartucce permetteva agli operatori di cambiare giochi compatibili mantenendo crediti e timer in stile arcade.
+
+Mega Play rimase una piattaforma arcade di breve durata rispetto ai sistemi dedicati SEGA come System 16, System 32, Model 1 e Model 2. La sua eredità è legata soprattutto al ponte insolito tra software domestico Mega Drive e distribuzione arcade orientata agli operatori.</AutoColDescription>
+
+<AutoColDescription lang="pt">Mega Play (Arcade) foi um sistema arcade da SEGA introduzido em 1993, criado para levar jogos selecionados de Mega Drive a um formato coin-op com tempo limitado. Sua biblioteca inclui cerca de 12 jogos oficiais, incluindo Sonic the Hedgehog (1993), Sonic the Hedgehog 2 (1993), Golden Axe II (1993), Streets of Rage II (1993) e Shinobi III: Return of the Ninja Master (1993).
+
+O sistema adaptava jogos de console doméstico com ajustes específicos de arcade, limites de tempo e menus de operador, em vez de criar títulos coin-op originais. Outros jogos compatíveis incluíram Alien Storm (1993), Bio-Hazard Battle (1993), Columns III (1993), Grand Slam (1993), Mazin Saga: Mutant Fighter (1993), Tecmo World Cup (1993) e Virtua Racing (1993).
+
+Tecnicamente, o Mega Play era baseado no hardware Mega Drive / Genesis, usando CPU principal Motorola 68000, CPU de som Zilog Z80, áudio FM Yamaha YM2612 e gráficos VDP derivados do console 16-bit da SEGA. Seu design baseado em cartuchos permitia aos operadores trocar jogos compatíveis mantendo créditos e temporizadores de estilo arcade.
+
+Mega Play permaneceu uma plataforma arcade de vida curta em comparação com sistemas dedicados da SEGA como System 16, System 32, Model 1 e Model 2. Seu legado está ligado principalmente à ponte incomum entre software doméstico de Mega Drive e distribuição arcade voltada para operadores.</AutoColDescription>
+
+<AutoColDescription lang="de">Mega Play (Arcade) war ein SEGA-Arcade-System, das 1993 eingeführt wurde, um ausgewählte Mega Drive-Spiele in zeitbegrenztes Coin-op-Spiel zu bringen. Die Bibliothek umfasst rund 12 offizielle Spiele, darunter Sonic the Hedgehog (1993), Sonic the Hedgehog 2 (1993), Golden Axe II (1993), Streets of Rage II (1993) und Shinobi III: Return of the Ninja Master (1993).
+
+Das System passte Heimkonsolenspiele mit arcade-spezifischen Einstellungen, Zeitlimits und Operator-Menüs an, statt originale Coin-op-Titel zu schaffen. Weitere unterstützte Spiele waren Alien Storm (1993), Bio-Hazard Battle (1993), Columns III (1993), Grand Slam (1993), Mazin Saga: Mutant Fighter (1993), Tecmo World Cup (1993) und Virtua Racing (1993).
+
+Technisch basierte Mega Play auf Mega Drive / Genesis-Hardware, mit einer Motorola 68000-Haupt-CPU, Zilog Z80-Sound-CPU, Yamaha YM2612-FM-Audio und VDP-Grafik aus SEGAs 16-bit-Konsole. Das cartridge-basierte Design erlaubte Betreibern, kompatible Spiele zu wechseln und dabei arcadeartige Credits und Timer zu behalten.
+
+Mega Play blieb im Vergleich zu SEGAs dedizierten Systemen wie System 16, System 32, Model 1 und Model 2 eine kurzlebige Arcade-Plattform. Sein Erbe ist vor allem mit der ungewöhnlichen Verbindung zwischen Mega Drive-Heimsoftware und operatororientierter Arcade-Distribution verbunden.</AutoColDescription>
+
+<AutoColDescription lang="ru">Mega Play (Arcade) - аркадная система SEGA, представленная в 1993 году и созданная для переноса избранных игр Mega Drive в timed coin-op play. Ее библиотека включает около 12 официальных игр, включая Sonic the Hedgehog (1993), Sonic the Hedgehog 2 (1993), Golden Axe II (1993), Streets of Rage II (1993) и Shinobi III: Return of the Ninja Master (1993).
+
+Система адаптировала игры с домашней консоли с arcade-specific settings, time limits и operator menus, а не создавала оригинальные coin-op titles. Среди других поддерживаемых игр были Alien Storm (1993), Bio-Hazard Battle (1993), Columns III (1993), Grand Slam (1993), Mazin Saga: Mutant Fighter (1993), Tecmo World Cup (1993) и Virtua Racing (1993).
+
+Технически Mega Play была основана на hardware Mega Drive / Genesis, используя основной CPU Motorola 68000, sound CPU Zilog Z80, Yamaha YM2612 FM audio и VDP graphics, производные от 16-bit консоли SEGA. Cartridge-based design позволял операторам менять совместимые игры, сохраняя arcade-style credit и timer controls.
+
+Mega Play осталась недолговечной arcade-платформой по сравнению с dedicated systems SEGA, такими как System 16, System 32, Model 1 и Model 2. Ее наследие в основном связано с необычным мостом между домашним Mega Drive software и operator-focused arcade distribution.</AutoColDescription>
+
+<AutoColDescription lang="pl">Mega Play (Arcade) było systemem arcade SEGA wprowadzonym w 1993 roku, zaprojektowanym do przeniesienia wybranych gier Mega Drive do czasowego coin-op play. Biblioteka obejmuje około 12 oficjalnych gier, w tym Sonic the Hedgehog (1993), Sonic the Hedgehog 2 (1993), Golden Axe II (1993), Streets of Rage II (1993) i Shinobi III: Return of the Ninja Master (1993).
+
+System adaptował gry z konsoli domowej z arcade-specific settings, limitami czasu i menu operatora, zamiast tworzyć oryginalne coin-op titles. Inne obsługiwane gry obejmowały Alien Storm (1993), Bio-Hazard Battle (1993), Columns III (1993), Grand Slam (1993), Mazin Saga: Mutant Fighter (1993), Tecmo World Cup (1993) i Virtua Racing (1993).
+
+Technicznie Mega Play opierał się na hardware Mega Drive / Genesis, używając głównego CPU Motorola 68000, sound CPU Zilog Z80, Yamaha YM2612 FM audio i grafiki VDP wywodzącej się z 16-bitowej konsoli SEGA. Cartridge-based design pozwalał operatorom zmieniać kompatybilne gry, zachowując arcade-style credit i timer controls.
+
+Mega Play pozostało krótkotrwałą platformą arcade w porównaniu z dedykowanymi systemami SEGA, takimi jak System 16, System 32, Model 1 i Model 2. Jego dziedzictwo wiąże się głównie z nietypowym mostem między domowym Mega Drive software a operator-focused arcade distribution.</AutoColDescription>
+
+<AutoColDescription lang="ja">Mega Play (Arcade)は、選ばれたMega Driveゲームを時間制限付きcoin-op playへ持ち込むため、1993年に導入されたSEGAのアーケードシステムです。ライブラリは約12本の公式ゲームを含み、Sonic the Hedgehog (1993)、Sonic the Hedgehog 2 (1993)、Golden Axe II (1993)、Streets of Rage II (1993)、Shinobi III: Return of the Ninja Master (1993)があります。
+
+このシステムは、オリジナルのcoin-opタイトルを作るのではなく、家庭用ゲームをarcade-specific settings、time limits、operator menusで調整しました。他の対応ゲームにはAlien Storm (1993)、Bio-Hazard Battle (1993)、Columns III (1993)、Grand Slam (1993)、Mazin Saga: Mutant Fighter (1993)、Tecmo World Cup (1993)、Virtua Racing (1993)があります。
+
+技術的には、Mega PlayはMega Drive / Genesis hardwareを基にしており、Motorola 68000メインCPU、Zilog Z80サウンドCPU、Yamaha YM2612 FM audio、SEGAの16-bitコンソール由来のVDP graphicsを使用しました。カートリッジ方式の設計により、オペレーターはarcade-style creditとtimer controlsを保ったまま対応ゲームを交換できました。
+
+Mega Playは、System 16、System 32、Model 1、Model 2などのSEGA専用システムに比べると短命なアーケードプラットフォームでした。その遺産は主に、家庭用Mega Drive softwareとoperator-focused arcade distributionの間に作られた珍しい橋渡しに結びついています。</AutoColDescription>
+
+</variables>
+</theme>

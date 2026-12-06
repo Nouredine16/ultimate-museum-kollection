@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Don Doko Don</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Taito</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Don Doko Don is a Taito fixed-screen platform series built around hammer-based action and co-op play. Don Doko Don (1989, arcade Taito F2 Expanded System, Famicom, PC Engine) follows Bob and Jim as they stun enemies, throw them across the screen and clear compact single-screen stages.
+
+The series stayed small, with Don Doko Don 2 (1992, Famicom) changing into a more traditional side-scrolling platform game developed by Natsume. Its arcade roots place it close to Taito’s cute-action style seen in The Fairyland Story, Bubble Bobble and The NewZealand Story.</CustomColDescription>
+
+<CustomColDescription lang="fr">Don Doko Don est une série de jeux de plateformes à écran fixe de Taito, construite autour de l’action au marteau et du jeu en coopération. Don Doko Don (1989, arcade Taito F2 Expanded System, Famicom, PC Engine) suit Bob et Jim, qui étourdissent les ennemis, les projettent à travers l’écran et nettoient de petits niveaux en écran unique.
+
+La série est restée limitée, avec Don Doko Don 2 (1992, Famicom), qui adopte une forme plus traditionnelle de jeu de plateformes à défilement horizontal, développé par Natsume. Ses racines arcade la rapprochent du style d’action mignon de Taito, vu dans The Fairyland Story, Bubble Bobble et The NewZealand Story.</CustomColDescription>
+
+<CustomColDescription lang="es">Don Doko Don es una serie de plataformas de pantalla fija de Taito, construida alrededor de la acción con martillo y el juego cooperativo. Don Doko Don (1989, arcade Taito F2 Expanded System, Famicom, PC Engine) sigue a Bob y Jim mientras aturden enemigos, los lanzan por la pantalla y limpian fases compactas de una sola pantalla.
+
+La serie se mantuvo pequeña, con Don Doko Don 2 (1992, Famicom), que cambió hacia un juego de plataformas de desplazamiento lateral más tradicional desarrollado por Natsume. Sus raíces arcade la acercan al estilo de acción adorable de Taito visto en The Fairyland Story, Bubble Bobble y The NewZealand Story.</CustomColDescription>
+
+<CustomColDescription lang="it">Don Doko Don è una serie platform a schermata fissa di Taito, costruita attorno all’azione con il martello e al gioco cooperativo. Don Doko Don (1989, arcade Taito F2 Expanded System, Famicom, PC Engine) segue Bob e Jim mentre stordiscono i nemici, li lanciano attraverso lo schermo e completano livelli compatti a schermata singola.
+
+La serie è rimasta piccola, con Don Doko Don 2 (1992, Famicom), che passa a un platform a scorrimento laterale più tradizionale sviluppato da Natsume. Le sue radici arcade la avvicinano allo stile d’azione tenero di Taito visto in The Fairyland Story, Bubble Bobble e The NewZealand Story.</CustomColDescription>
+
+<CustomColDescription lang="pt">Don Doko Don é uma série de plataformas de tela fixa da Taito, construída em torno da ação com martelo e do jogo cooperativo. Don Doko Don (1989, arcade Taito F2 Expanded System, Famicom, PC Engine) acompanha Bob e Jim enquanto atordoam inimigos, os arremessam pela tela e limpam fases compactas de tela única.
+
+A série permaneceu pequena, com Don Doko Don 2 (1992, Famicom), que mudou para um jogo de plataformas com rolagem lateral mais tradicional desenvolvido pela Natsume. Suas raízes arcade a aproximam do estilo de ação fofo da Taito visto em The Fairyland Story, Bubble Bobble e The NewZealand Story.</CustomColDescription>
+
+<CustomColDescription lang="de">Don Doko Don ist eine Fixed-Screen-Plattformreihe von Taito, aufgebaut um Hammer-Action und Koop-Spiel. Don Doko Don (1989, arcade Taito F2 Expanded System, Famicom, PC Engine) folgt Bob und Jim, die Gegner betäuben, über den Bildschirm werfen und kompakte Einzelbildschirm-Level räumen.
+
+Die Reihe blieb klein, wobei Don Doko Don 2 (1992, Famicom) zu einem traditionelleren Side-Scrolling-Plattformspiel wechselte, entwickelt von Natsume. Ihre Arcade-Wurzeln rücken sie nahe an Taitos niedlichen Action-Stil aus The Fairyland Story, Bubble Bobble und The NewZealand Story.</CustomColDescription>
+
+<CustomColDescription lang="ru">Don Doko Don - серия платформеров Taito с фиксированным экраном, построенная вокруг действия с молотом и кооперативной игры. Don Doko Don (1989, arcade Taito F2 Expanded System, Famicom, PC Engine) рассказывает о Бобе и Джиме, которые оглушают врагов, бросают их через экран и очищают компактные одноэкранные уровни.
+
+Серия осталась небольшой: Don Doko Don 2 (1992, Famicom), разработанная Natsume, перешла к более традиционному платформеру с боковой прокруткой. Ее аркадные корни сближают ее с милым экшен-стилем Taito, знакомым по The Fairyland Story, Bubble Bobble и The NewZealand Story.</CustomColDescription>
+
+<CustomColDescription lang="pl">Don Doko Don to seria platformówek Taito z nieruchomym ekranem, oparta na akcji z młotem i grze kooperacyjnej. Don Doko Don (1989, arcade Taito F2 Expanded System, Famicom, PC Engine) przedstawia Boba i Jima, którzy ogłuszają wrogów, rzucają nimi po ekranie i oczyszczają zwarte plansze jednoekranowe.
+
+Seria pozostała niewielka, a Don Doko Don 2 (1992, Famicom) zmieniło formułę na bardziej tradycyjną platformówkę z przewijaniem bocznym, opracowaną przez Natsume. Jej arcade’owe korzenie zbliżają ją do uroczego stylu akcji Taito znanego z The Fairyland Story, Bubble Bobble i The NewZealand Story.</CustomColDescription>
+
+<CustomColDescription lang="ja">Don Doko Donは、ハンマーを使ったアクションと協力プレイを軸にした、Taitoの固定画面型プラットフォームシリーズです。Don Doko Don (1989, arcade Taito F2 Expanded System, Famicom, PC Engine)では、BobとJimが敵を気絶させ、画面内に投げ飛ばし、コンパクトな一画面ステージをクリアしていきます。
+
+シリーズは小規模に留まり、Natsumeが開発したDon Doko Don 2 (1992, Famicom)では、より伝統的な横スクロール型プラットフォームゲームへと変化しました。アーケード由来の作風は、The Fairyland Story、Bubble Bobble、The NewZealand Storyに見られるTaitoのかわいいアクション路線に近いものです。</CustomColDescription>
+
+</variables>
+</theme>

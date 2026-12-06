@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Popeye</CustomColName>
+
+<CustomColReleaseDate>1929</CustomColReleaseDate>
+
+<CustomColManufacturer>King Features Syndicate</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Popeye is a broad licensed game line based on the classic comic and cartoon sailor created by E. C. Segar, spanning arcade action, platform games and later smaller handheld spin-offs rather than one continuous game franchise. Its video game history is mainly anchored by Nintendo’s Popeye (1982, arcade, NES), one of the best-known early arcade adaptations of the character.
+
+Later games were more scattered, including Popeye: Ijiwaru Majo Seahag no Maki (1994, Super Famicom), a Japan-only action title, and Popeye Beach Volleyball (1994, Game Gear). More than a long-running unified series, Popeye in video games is defined by recurring adaptations of the wider license across different periods, with the 1982 Nintendo game remaining the clearest landmark entry.</CustomColDescription>
+
+<CustomColDescription lang="fr">Popeye est une vaste ligne de jeux sous licence basée sur le marin classique de comic strip et de dessin animé créé par E. C. Segar, couvrant l’action arcade, les jeux de plateforme et plus tard de plus petits spin-offs portables plutôt qu’une franchise vidéoludique continue. Son histoire dans le jeu vidéo reste surtout ancrée par Popeye de Nintendo (1982, arcade, NES), l’une des adaptations arcade les plus connues du personnage au début des années 1980.
+
+Les jeux suivants sont restés plus dispersés, avec notamment Popeye: Ijiwaru Majo Seahag no Maki (1994, Super Famicom), un jeu d’action sorti uniquement au Japon, et Popeye Beach Volleyball (1994, Game Gear). Plus qu’une série unifiée sur la durée, Popeye dans le jeu vidéo se définit par des adaptations récurrentes de la licence au fil des périodes, le jeu Nintendo de 1982 restant l’épisode le plus emblématique.</CustomColDescription>
+
+<CustomColDescription lang="es">Popeye es una amplia línea de juegos con licencia basada en el clásico marinero de cómic y dibujos animados creado por E. C. Segar, abarcando acción arcade, juegos de plataformas y más tarde pequeños spin-offs portátiles en lugar de una franquicia de videojuegos continua. Su historia en los videojuegos está anclada sobre todo por Popeye de Nintendo (1982, arcade, NES), una de las adaptaciones arcade tempranas más conocidas del personaje.
+
+Los juegos posteriores fueron más dispersos, incluyendo Popeye: Ijiwaru Majo Seahag no Maki (1994, Super Famicom), un juego de acción exclusivo de Japón, y Popeye Beach Volleyball (1994, Game Gear). Más que una serie unificada de larga duración, Popeye en los videojuegos se define por adaptaciones recurrentes de la licencia en distintas épocas, con el juego de Nintendo de 1982 como la entrada más emblemática.</CustomColDescription>
+
+<CustomColDescription lang="it">Popeye è un’ampia linea di giochi su licenza basata sul classico marinaio dei fumetti e dei cartoni animati creato da E. C. Segar, comprendendo azione arcade, giochi platform e più tardi piccoli spin-off portatili invece di una franchise videoludica continua. La sua storia nei videogiochi resta soprattutto ancorata al Popeye di Nintendo (1982, arcade, NES), una delle più note prime adattazioni arcade del personaggio.
+
+I giochi successivi sono rimasti più sparsi, tra cui Popeye: Ijiwaru Majo Seahag no Maki (1994, Super Famicom), un titolo action uscito solo in Giappone, e Popeye Beach Volleyball (1994, Game Gear). Più che una lunga serie unificata, Popeye nei videogiochi si definisce attraverso adattamenti ricorrenti della licenza in periodi diversi, con il gioco Nintendo del 1982 che resta l’episodio più emblematico.</CustomColDescription>
+
+<CustomColDescription lang="pt">Popeye é uma ampla linha de jogos licenciados baseada no clássico marinheiro de banda desenhada e animação criado por E. C. Segar, cobrindo ação arcade, jogos de plataformas e mais tarde pequenos spin-offs portáteis em vez de uma franquia de videojogos contínua. A sua história nos videojogos fica sobretudo ancorada em Popeye da Nintendo (1982, arcade, NES), uma das adaptações arcade iniciais mais conhecidas da personagem.
+
+Os jogos posteriores foram mais dispersos, incluindo Popeye: Ijiwaru Majo Seahag no Maki (1994, Super Famicom), um jogo de ação exclusivo do Japão, e Popeye Beach Volleyball (1994, Game Gear). Mais do que uma série unificada de longa duração, Popeye nos videojogos define-se por adaptações recorrentes da licença em diferentes épocas, com o jogo da Nintendo de 1982 a permanecer como a entrada mais emblemática.</CustomColDescription>
+
+<CustomColDescription lang="de">Popeye ist eine breite lizenzierte Spielelinie auf Basis des klassischen Comic- und Zeichentrick-Seemanns von E. C. Segar und umfasst Arcade-Action, Plattformspiele und später kleinere Handheld-Spin-offs statt einer durchgehenden Videospiel-Franchise. Die Videospielgeschichte der Figur ist vor allem durch Nintendos Popeye (1982, arcade, NES) geprägt, eine der bekanntesten frühen Arcade-Adaptionen des Charakters.
+
+Spätere Spiele blieben verstreuter, darunter Popeye: Ijiwaru Majo Seahag no Maki (1994, Super Famicom), ein nur in Japan erschienenes Actionspiel, sowie Popeye Beach Volleyball (1994, Game Gear). Mehr als eine langlebige einheitliche Serie wird Popeye in Videospielen durch wiederkehrende Adaptionen der größeren Lizenz über verschiedene Zeiträume hinweg definiert, wobei das Nintendo-Spiel von 1982 der deutlichste Meilenstein bleibt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Popeye - это широкая линия лицензированных игр по классическому моряку из комиксов и мультфильмов, созданному E. C. Segar, охватывающая arcade-экшен, платформеры и более поздние небольшие портативные spin-off, а не одну непрерывную игровую франшизу. История Popeye в видеоиграх прежде всего связана с Nintendo’s Popeye (1982, arcade, NES), одной из самых известных ранних arcade-адаптаций персонажа.
+
+Более поздние игры были уже более разрозненными, включая Popeye: Ijiwaru Majo Seahag no Maki (1994, Super Famicom), action-игру только для Японии, и Popeye Beach Volleyball (1994, Game Gear). Больше чем единая долгая серия, Popeye в видеоиграх определяется повторяющимися адаптациями более широкой лицензии в разные периоды, а игра Nintendo 1982 года остаётся самым знаковым выпуском.</CustomColDescription>
+
+<CustomColDescription lang="pl">Popeye to szeroka linia gier licencyjnych oparta na klasycznym marynarzu z komiksów i kreskówek stworzonym przez E. C. Segara, obejmująca arcade’ową akcję, platformówki i późniejsze mniejsze spin-offy przenośne zamiast jednej ciągłej franczyzy growej. Historia Popeye w grach wideo jest przede wszystkim zakotwiczona przez Popeye od Nintendo (1982, arcade, NES), jedną z najbardziej znanych wczesnych arcade’owych adaptacji tej postaci.
+
+Późniejsze gry były już bardziej rozproszone, w tym Popeye: Ijiwaru Majo Seahag no Maki (1994, Super Famicom), japońska gra akcji, oraz Popeye Beach Volleyball (1994, Game Gear). Bardziej niż długą jednolitą serię, Popeye w grach wideo definiują powracające adaptacje szerszej licencji w różnych okresach, a gra Nintendo z 1982 roku pozostaje najbardziej symboliczną odsłoną.</CustomColDescription>
+
+<CustomColDescription lang="ja">Popeyeは、E. C. Segarによって生み出されたclassic comic / cartoon sailorを原作とする幅広いgame license群で、連続したひとつのgame franchiseというより、arcade action、platform game、そして後年の小規模なhandheld spin-offにまたがって展開されています。Video game史においては、とくにNintendoのPopeye (1982, arcade, NES) が中心的な存在で、初期arcade adaptationの中でももっともよく知られた作品のひとつです。
+
+その後のgame展開はより散発的で、Popeye: Ijiwaru Majo Seahag no Maki (1994, Super Famicom) のような日本のみのaction titleや、Popeye Beach Volleyball (1994, Game Gear) などが登場しました。長く続く統一seriesというより、Popeyeのgame展開は広いlicenseの反復的なadaptationとして特徴づけられ、1982年のNintendo作品が今もなおもっとも象徴的なentryになっています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Discworld</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Colin Smythe</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Discworld is a fantasy adventure game family tied to Terry Pratchett’s world of Ankh-Morpork, eccentric magic, and puzzle-driven storytelling. It is mainly known for Discworld on MS-DOS, Mac, PS1, and Saturn, Discworld II: Missing Presumed...!? on MS-DOS, Windows, PS1, and Saturn, and Discworld Noir on Windows and PS1.
+
+The games are built around point-and-click exploration, humor, and the setting’s best-known characters, with the first two centered on Rincewind and the later noir entry shifting to a darker detective style.</CustomColDescription>
+
+<CustomColDescription lang="pl">Discworld to rodzina fantasy adventure związana ze światem Ankh-Morpork Terry’ego Pratchetta, ekscentryczną magią i narracją opartą na zagadkach. Najbardziej znana jest z Discworld na MS-DOS, Mac, PS1 i Saturnie, Discworld II: Missing Presumed...!? na MS-DOS, Windows, PS1 i Saturnie oraz Discworld Noir na Windows i PS1.
+
+Gry opierają się na eksploracji point-and-click, humorze i najbardziej znanych postaciach tego uniwersum, przy czym dwie pierwsze skupiają się na Rincewindzie, a późniejszy odcinek noir przechodzi w mroczniejszy styl detektywistyczny.</CustomColDescription>
+
+<CustomColDescription lang="ru">Discworld - это семейство fantasy adventure-игр, связанное с миром Анк-Морпорка Терри Пратчетта, эксцентричной магией и повествованием, построенным на головоломках. Оно прежде всего известно по Discworld на MS-DOS, Mac, PS1 и Saturn, Discworld II: Missing Presumed...!? на MS-DOS, Windows, PS1 и Saturn, а также Discworld Noir на Windows и PS1.
+
+Игры построены вокруг point-and-click-исследования, юмора и самых известных персонажей этой вселенной, при этом первые две части сосредоточены на Ринсвинде, а более поздняя noir-игра переходит к более мрачному детективному стилю.</CustomColDescription>
+
+<CustomColDescription lang="es">Discworld es una familia de fantasy adventure ligada al mundo de Ankh-Morpork de Terry Pratchett, la magia excéntrica y una narrativa basada en puzles. Se conoce principalmente por Discworld en MS-DOS, Mac, PS1 y Saturn, Discworld II: Missing Presumed...!? en MS-DOS, Windows, PS1 y Saturn, y Discworld Noir en Windows y PS1.
+
+Los juegos se construyen alrededor de la exploración point-and-click, el humor y los personajes más conocidos del universo, con los dos primeros centrados en Rincewind y la entrega noir posterior cambiando hacia un estilo detectivesco más oscuro.</CustomColDescription>
+
+<CustomColDescription lang="de">Discworld ist eine Fantasy-Adventure-Spielefamilie, die mit Terry Pratchetts Welt von Ankh-Morpork, exzentrischer Magie und rätselgetriebenem Erzählen verbunden ist. Bekannt ist sie vor allem durch Discworld für MS-DOS, Mac, PS1 und Saturn, Discworld II: Missing Presumed...!? für MS-DOS, Windows, PS1 und Saturn sowie Discworld Noir für Windows und PS1.
+
+Die Spiele basieren auf Point-and-Click-Erkundung, Humor und den bekanntesten Figuren des Settings, wobei sich die ersten beiden auf Rincewind konzentrieren und der spätere Noir-Teil zu einem dunkleren Detektivstil wechselt.</CustomColDescription>
+
+<CustomColDescription lang="fr">Discworld est une famille de fantasy adventure liée à l’univers d’Ankh-Morpork de Terry Pratchett, à sa magie excentrique et à sa narration fondée sur les énigmes. Elle est surtout connue pour Discworld sur MS-DOS, Mac, PS1 et Saturn, Discworld II: Missing Presumed...!? sur MS-DOS, Windows, PS1 et Saturn, et Discworld Noir sur Windows et PS1.
+
+Les jeux reposent sur l’exploration en point-and-click, l’humour et les personnages les plus connus de cet univers, les deux premiers étant centrés sur Rincewind tandis que l’épisode noir adopte un style détective plus sombre.</CustomColDescription>
+
+<CustomColDescription lang="it">Discworld è una famiglia di fantasy adventure legata al mondo di Ankh-Morpork di Terry Pratchett, alla magia eccentrica e a una narrazione costruita sugli enigmi. È conosciuta soprattutto per Discworld su MS-DOS, Mac, PS1 e Saturn, Discworld II: Missing Presumed...!? su MS-DOS, Windows, PS1 e Saturn, e Discworld Noir su Windows e PS1.
+
+I giochi si basano su esplorazione point-and-click, umorismo e i personaggi più noti dell’ambientazione, con i primi due incentrati su Rincewind e l’episodio noir successivo orientato verso uno stile investigativo più cupo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Discworld é uma família de fantasy adventure ligada ao mundo de Ankh-Morpork de Terry Pratchett, à magia excêntrica e a uma narrativa assente em puzzles. É principalmente conhecida por Discworld em MS-DOS, Mac, PS1 e Saturn, Discworld II: Missing Presumed...!? em MS-DOS, Windows, PS1 e Saturn, e Discworld Noir em Windows e PS1.
+
+Os jogos são construídos em torno de exploração point-and-click, humor e das personagens mais conhecidas deste universo, com os dois primeiros centrados em Rincewind e a entrada noir posterior a mudar para um estilo de detetive mais sombrio.</CustomColDescription>
+
+<CustomColDescription lang="nl">Discworld is een fantasy adventure-spelfamilie die verbonden is met Terry Pratchetts wereld van Ankh-Morpork, excentrieke magie en puzzelgedreven vertelkunst. De familie is vooral bekend van Discworld op MS-DOS, Mac, PS1 en Saturn, Discworld II: Missing Presumed...!? op MS-DOS, Windows, PS1 en Saturn, en Discworld Noir op Windows en PS1.
+
+De spellen draaien om point-and-click-verkenning, humor en de bekendste personages van de setting, waarbij de eerste twee rond Rincewind zijn opgebouwd en de latere noir-titel verschuift naar een donkerdere detective-stijl.</CustomColDescription>
+
+<CustomColDescription lang="ja">Discworldは、Terry PratchettのAnkh-Morporkの世界観、風変わりな魔法、そして謎解き中心の物語性と結びついたfantasy adventure系統です。代表作はMS-DOS、Mac、PS1、SaturnのDiscworld、MS-DOS、Windows、PS1、SaturnのDiscworld II: Missing Presumed...!?、そしてWindowsとPS1のDiscworld Noirです。
+
+作品はpoint-and-click型の探索、ユーモア、そして原作世界の代表的なキャラクターを軸にしており、最初の2作はRincewindが中心で、後のnoir作品はより暗い探偵調へと移っています。</CustomColDescription>
+
+</variables>
+</theme>

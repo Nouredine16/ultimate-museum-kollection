@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Elder Scrolls</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Bethesda Softworks</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>The Elder Scrolls is Bethesda's open-world RPG series, built around Tamriel, free exploration, faction quests and character progression. It began with The Elder Scrolls: Arena (1994, PC) and The Elder Scrolls II: Daggerfall (1996, PC), both defining the series' large-scale fantasy role-playing style.
+
+The series reached a wider audience with The Elder Scrolls III: Morrowind (2002, PC, Xbox), The Elder Scrolls IV: Oblivion (2006, PC, Xbox 360, PS3) and The Elder Scrolls V: Skyrim (2011, PC, Xbox 360, PS3), each expanding exploration, modding and player freedom.
+
+Other major entries include An Elder Scrolls Legend: Battlespire (1997, PC), The Elder Scrolls Adventures: Redguard (1998, PC), The Elder Scrolls Online (2014, PC, PS4, Xbox One) and The Elder Scrolls: Blades (2019, mobile, Switch), covering spin-offs and online play.</CustomColDescription>
+
+<CustomColDescription lang="fr">The Elder Scrolls est la série RPG en monde ouvert de Bethesda, construite autour de Tamriel, de l'exploration libre, des quêtes de factions et de la progression du personnage. Elle commence avec The Elder Scrolls: Arena (1994, PC) et The Elder Scrolls II: Daggerfall (1996, PC), qui définissent tous deux le style fantasy à grande échelle de la série.
+
+La série a touché un public plus large avec The Elder Scrolls III: Morrowind (2002, PC, Xbox), The Elder Scrolls IV: Oblivion (2006, PC, Xbox 360, PS3) et The Elder Scrolls V: Skyrim (2011, PC, Xbox 360, PS3), chacun développant l'exploration, le modding et la liberté du joueur.
+
+Les autres épisodes majeurs incluent An Elder Scrolls Legend: Battlespire (1997, PC), The Elder Scrolls Adventures: Redguard (1998, PC), The Elder Scrolls Online (2014, PC, PS4, Xbox One) et The Elder Scrolls: Blades (2019, mobile, Switch), couvrant les spin-offs et le jeu en ligne.</CustomColDescription>
+
+<CustomColDescription lang="es">The Elder Scrolls es la serie RPG de mundo abierto de Bethesda, construida alrededor de Tamriel, la exploración libre, las misiones de facciones y la progresión del personaje. Comenzó con The Elder Scrolls: Arena (1994, PC) y The Elder Scrolls II: Daggerfall (1996, PC), que definieron el estilo de rol fantástico a gran escala de la serie.
+
+La serie llegó a un público más amplio con The Elder Scrolls III: Morrowind (2002, PC, Xbox), The Elder Scrolls IV: Oblivion (2006, PC, Xbox 360, PS3) y The Elder Scrolls V: Skyrim (2011, PC, Xbox 360, PS3), cada uno ampliando la exploración, el modding y la libertad del jugador.
+
+Otras entregas importantes incluyen An Elder Scrolls Legend: Battlespire (1997, PC), The Elder Scrolls Adventures: Redguard (1998, PC), The Elder Scrolls Online (2014, PC, PS4, Xbox One) y The Elder Scrolls: Blades (2019, mobile, Switch), cubriendo spin-offs y juego en línea.</CustomColDescription>
+
+<CustomColDescription lang="it">The Elder Scrolls è la serie RPG open-world di Bethesda, costruita attorno a Tamriel, all'esplorazione libera, alle missioni di fazione e alla progressione del personaggio. Iniziò con The Elder Scrolls: Arena (1994, PC) e The Elder Scrolls II: Daggerfall (1996, PC), entrambi fondamentali per lo stile fantasy ruolistico su larga scala della serie.
+
+La serie raggiunse un pubblico più ampio con The Elder Scrolls III: Morrowind (2002, PC, Xbox), The Elder Scrolls IV: Oblivion (2006, PC, Xbox 360, PS3) e The Elder Scrolls V: Skyrim (2011, PC, Xbox 360, PS3), ognuno ampliando esplorazione, modding e libertà del giocatore.
+
+Altri episodi importanti includono An Elder Scrolls Legend: Battlespire (1997, PC), The Elder Scrolls Adventures: Redguard (1998, PC), The Elder Scrolls Online (2014, PC, PS4, Xbox One) e The Elder Scrolls: Blades (2019, mobile, Switch), coprendo spin-off e gioco online.</CustomColDescription>
+
+<CustomColDescription lang="pt">The Elder Scrolls é a série RPG de mundo aberto da Bethesda, construída em torno de Tamriel, exploração livre, missões de fações e progressão de personagem. Começou com The Elder Scrolls: Arena (1994, PC) e The Elder Scrolls II: Daggerfall (1996, PC), ambos definindo o estilo de fantasia RPG em grande escala da série.
+
+A série alcançou um público mais amplo com The Elder Scrolls III: Morrowind (2002, PC, Xbox), The Elder Scrolls IV: Oblivion (2006, PC, Xbox 360, PS3) e The Elder Scrolls V: Skyrim (2011, PC, Xbox 360, PS3), cada um expandindo exploração, modding e liberdade do jogador.
+
+Outras entradas importantes incluem An Elder Scrolls Legend: Battlespire (1997, PC), The Elder Scrolls Adventures: Redguard (1998, PC), The Elder Scrolls Online (2014, PC, PS4, Xbox One) e The Elder Scrolls: Blades (2019, mobile, Switch), cobrindo spin-offs e jogo online.</CustomColDescription>
+
+<CustomColDescription lang="de">The Elder Scrolls ist Bethesdas Open-World-RPG-Serie, aufgebaut rund um Tamriel, freie Erkundung, Fraktionsquests und Charakterentwicklung. Sie begann mit The Elder Scrolls: Arena (1994, PC) und The Elder Scrolls II: Daggerfall (1996, PC), die beide den groß angelegten Fantasy-Rollenspielstil der Serie prägten.
+
+Die Serie erreichte mit The Elder Scrolls III: Morrowind (2002, PC, Xbox), The Elder Scrolls IV: Oblivion (2006, PC, Xbox 360, PS3) und The Elder Scrolls V: Skyrim (2011, PC, Xbox 360, PS3) ein größeres Publikum, wobei jeder Teil Erkundung, Modding und Spielerfreiheit ausbaute.
+
+Weitere wichtige Einträge sind An Elder Scrolls Legend: Battlespire (1997, PC), The Elder Scrolls Adventures: Redguard (1998, PC), The Elder Scrolls Online (2014, PC, PS4, Xbox One) und The Elder Scrolls: Blades (2019, mobile, Switch), mit Spin-offs und Online-Spiel.</CustomColDescription>
+
+<CustomColDescription lang="ru">The Elder Scrolls - серия RPG с открытым миром от Bethesda, построенная вокруг Тамриэля, свободного исследования, фракционных заданий и развития персонажа. Она началась с The Elder Scrolls: Arena (1994, PC) и The Elder Scrolls II: Daggerfall (1996, PC), обе игры задали масштабный фэнтезийный ролевой стиль серии.
+
+Серия вышла на более широкую аудиторию с The Elder Scrolls III: Morrowind (2002, PC, Xbox), The Elder Scrolls IV: Oblivion (2006, PC, Xbox 360, PS3) и The Elder Scrolls V: Skyrim (2011, PC, Xbox 360, PS3), каждая из которых расширяла исследование, моддинг и свободу игрока.
+
+Среди других важных игр - An Elder Scrolls Legend: Battlespire (1997, PC), The Elder Scrolls Adventures: Redguard (1998, PC), The Elder Scrolls Online (2014, PC, PS4, Xbox One) и The Elder Scrolls: Blades (2019, mobile, Switch), охватывающие спин-оффы и онлайн-игру.</CustomColDescription>
+
+<CustomColDescription lang="pl">The Elder Scrolls to seria RPG z otwartym światem od Bethesda, zbudowana wokół Tamriel, swobodnej eksploracji, zadań frakcyjnych i rozwoju postaci. Zaczęła się od The Elder Scrolls: Arena (1994, PC) i The Elder Scrolls II: Daggerfall (1996, PC), które określiły wielkoskalowy styl fantasy RPG serii.
+
+Seria dotarła do szerszej publiczności dzięki The Elder Scrolls III: Morrowind (2002, PC, Xbox), The Elder Scrolls IV: Oblivion (2006, PC, Xbox 360, PS3) i The Elder Scrolls V: Skyrim (2011, PC, Xbox 360, PS3), rozwijając eksplorację, modding i swobodę gracza.
+
+Inne ważne odsłony to An Elder Scrolls Legend: Battlespire (1997, PC), The Elder Scrolls Adventures: Redguard (1998, PC), The Elder Scrolls Online (2014, PC, PS4, Xbox One) i The Elder Scrolls: Blades (2019, mobile, Switch), obejmujące spin-offy i grę online.</CustomColDescription>
+
+<CustomColDescription lang="ja">The Elder ScrollsはBethesdaのオープンワールドRPGシリーズで、Tamriel、自由な探索、派閥クエスト、キャラクター成長を中心にしている。The Elder Scrolls: Arena (1994, PC)とThe Elder Scrolls II: Daggerfall (1996, PC)から始まり、どちらもシリーズの大規模なファンタジーRPGスタイルを形作った。
+
+シリーズはThe Elder Scrolls III: Morrowind (2002, PC, Xbox)、The Elder Scrolls IV: Oblivion (2006, PC, Xbox 360, PS3)、The Elder Scrolls V: Skyrim (2011, PC, Xbox 360, PS3)でより広い層に広がり、それぞれ探索、modding、プレイヤーの自由度を拡張した。
+
+そのほかの主要作にはAn Elder Scrolls Legend: Battlespire (1997, PC)、The Elder Scrolls Adventures: Redguard (1998, PC)、The Elder Scrolls Online (2014, PC, PS4, Xbox One)、The Elder Scrolls: Blades (2019, mobile, Switch)があり、スピンオフやオンラインプレイを含んでいる。</CustomColDescription>
+
+</variables>
+</theme>

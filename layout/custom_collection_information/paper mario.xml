@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Paper Mario</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Paper Mario is Nintendo’s Mario RPG sub-series, built around a papercraft visual style, turn-based battles, partner characters and a lighter, more comedic tone than most mainline Mario games. It began with Paper Mario (2000, Nintendo 64), followed by Paper Mario: The Thousand-Year Door (2004, GameCube), often seen as the series’ defining entry.
+
+Later games pushed the formula in different directions, from the platforming-heavy Super Paper Mario (2007, Wii) to Paper Mario: Sticker Star (2012, Nintendo 3DS), Paper Mario: Color Splash (2016, Wii U) and Paper Mario: The Origami King (2020, Switch). Paper Mario: The Thousand-Year Door returned in remake form on Switch (2024, Switch).</CustomColDescription>
+
+<CustomColDescription lang="fr">Paper Mario est la sous-série RPG de Mario par Nintendo, construite autour d’un style visuel en papier, de combats au tour par tour, de personnages partenaires et d’un ton plus léger et plus comique que la plupart des jeux Mario principaux. Elle débute avec Paper Mario (2000, Nintendo 64), suivi de Paper Mario: The Thousand-Year Door (2004, GameCube), souvent considéré comme l’épisode le plus emblématique de la série.
+
+Les jeux suivants ont fait évoluer la formule dans différentes directions, de l’orientation plus plateforme de Super Paper Mario (2007, Wii) à Paper Mario: Sticker Star (2012, Nintendo 3DS), Paper Mario: Color Splash (2016, Wii U) et Paper Mario: The Origami King (2020, Switch). Paper Mario: The Thousand-Year Door est revenu sous la forme d’un remake sur Switch (2024, Switch).</CustomColDescription>
+
+<CustomColDescription lang="es">Paper Mario es la subserie RPG de Mario de Nintendo, construida en torno a una estética de papel, combates por turnos, compañeros de aventura y un tono más ligero y cómico que la mayoría de los Mario principales. Comenzó con Paper Mario (2000, Nintendo 64), seguido por Paper Mario: The Thousand-Year Door (2004, GameCube), a menudo considerado el episodio más representativo de la serie.
+
+Los juegos posteriores llevaron la fórmula en distintas direcciones, desde el enfoque más plataformero de Super Paper Mario (2007, Wii) hasta Paper Mario: Sticker Star (2012, Nintendo 3DS), Paper Mario: Color Splash (2016, Wii U) y Paper Mario: The Origami King (2020, Switch). Paper Mario: The Thousand-Year Door regresó en forma de remake en Switch (2024, Switch).</CustomColDescription>
+
+<CustomColDescription lang="it">Paper Mario è la sotto-serie RPG di Mario di Nintendo, costruita attorno a uno stile visivo di carta, combattimenti a turni, personaggi partner e un tono più leggero e comico rispetto alla maggior parte dei Mario principali. Debuttò con Paper Mario (2000, Nintendo 64), seguito da Paper Mario: The Thousand-Year Door (2004, GameCube), spesso considerato l’episodio simbolo della serie.
+
+I giochi successivi hanno portato la formula in direzioni diverse, dal taglio più platform di Super Paper Mario (2007, Wii) a Paper Mario: Sticker Star (2012, Nintendo 3DS), Paper Mario: Color Splash (2016, Wii U) e Paper Mario: The Origami King (2020, Switch). Paper Mario: The Thousand-Year Door è tornato in forma di remake su Switch (2024, Switch).</CustomColDescription>
+
+<CustomColDescription lang="pt">Paper Mario é a sub-série RPG de Mario da Nintendo, construída em torno de um estilo visual de papel, batalhas por turnos, personagens parceiros e um tom mais leve e mais cómico do que a maioria dos jogos principais de Mario. Começou com Paper Mario (2000, Nintendo 64), seguido por Paper Mario: The Thousand-Year Door (2004, GameCube), muitas vezes visto como a entrada mais marcante da série.
+
+Os jogos seguintes levaram a fórmula em diferentes direções, desde a abordagem mais focada em plataformas de Super Paper Mario (2007, Wii) até Paper Mario: Sticker Star (2012, Nintendo 3DS), Paper Mario: Color Splash (2016, Wii U) e Paper Mario: The Origami King (2020, Switch). Paper Mario: The Thousand-Year Door regressou em forma de remake na Switch (2024, Switch).</CustomColDescription>
+
+<CustomColDescription lang="de">Paper Mario ist Nintendos Mario-RPG-Subreihe, geprägt von einem Papier-Look, rundenbasierten Kämpfen, Partnerfiguren und einem leichteren, humorvolleren Ton als die meisten Hauptspiele der Mario-Reihe. Sie begann mit Paper Mario (2000, Nintendo 64), gefolgt von Paper Mario: The Thousand-Year Door (2004, GameCube), das oft als prägendster Teil der Reihe gilt.
+
+Spätere Spiele entwickelten die Formel in unterschiedliche Richtungen weiter, vom stärker auf Plattform-Action ausgerichteten Super Paper Mario (2007, Wii) bis zu Paper Mario: Sticker Star (2012, Nintendo 3DS), Paper Mario: Color Splash (2016, Wii U) und Paper Mario: The Origami King (2020, Switch). Paper Mario: The Thousand-Year Door kehrte als Remake auf Switch zurück (2024, Switch).</CustomColDescription>
+
+<CustomColDescription lang="ru">Paper Mario - это RPG-подсерия Mario от Nintendo, построенная вокруг бумажного визуального стиля, пошаговых сражений, спутников-персонажей и более лёгкого, комедийного тона, чем у большинства основных игр Mario. Она началась с Paper Mario (2000, Nintendo 64), за которой последовала Paper Mario: The Thousand-Year Door (2004, GameCube), часто считающаяся ключевой частью серии.
+
+Поздние игры развивали формулу в разных направлениях: от более платформенного Super Paper Mario (2007, Wii) до Paper Mario: Sticker Star (2012, Nintendo 3DS), Paper Mario: Color Splash (2016, Wii U) и Paper Mario: The Origami King (2020, Switch). Paper Mario: The Thousand-Year Door вернулась в виде ремейка на Switch (2024, Switch).</CustomColDescription>
+
+<CustomColDescription lang="pl">Paper Mario to podseria RPG o Mario od Nintendo, zbudowana wokół papierowej oprawy, turowych walk, partnerskich postaci i lżejszego, bardziej komediowego tonu niż w większości głównych gier z Mario. Zaczęła się od Paper Mario (2000, Nintendo 64), po którym ukazało się Paper Mario: The Thousand-Year Door (2004, GameCube), często uznawane za najważniejszą odsłonę serii.
+
+Późniejsze gry rozwijały tę formułę w różnych kierunkach, od bardziej platformowego Super Paper Mario (2007, Wii) po Paper Mario: Sticker Star (2012, Nintendo 3DS), Paper Mario: Color Splash (2016, Wii U) i Paper Mario: The Origami King (2020, Switch). Paper Mario: The Thousand-Year Door powróciło jako remake na Switch (2024, Switch).</CustomColDescription>
+
+<CustomColDescription lang="ja">Paper Marioは、ペーパークラフト風のビジュアル、ターン制バトル、仲間キャラクター、そしてメインラインのMario作品よりも軽快でコミカルな雰囲気を特徴とする、NintendoのMario RPGサブシリーズです。シリーズはPaper Mario (2000, Nintendo 64)で始まり、続くPaper Mario: The Thousand-Year Door (2004, GameCube)は代表作としてよく挙げられます。
+
+その後の作品では方向性が少しずつ変化し、アクション性を強めたSuper Paper Mario (2007, Wii)から、Paper Mario: Sticker Star (2012, Nintendo 3DS)、Paper Mario: Color Splash (2016, Wii U)、Paper Mario: The Origami King (2020, Switch)へと続きました。Paper Mario: The Thousand-Year DoorはSwitchでリメイクとして復活しました (2024, Switch)。</CustomColDescription>
+
+</variables>
+</theme>

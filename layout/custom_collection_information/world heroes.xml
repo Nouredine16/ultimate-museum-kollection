@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>World Heroes</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>ADK</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>World Heroes is an ADK fighting game series published by SNK, built around historical and fictional warriors gathered through time travel. It began with World Heroes (1992, Neo-Geo), followed by World Heroes 2 (1993, Neo-Geo), which expanded the roster and refined its weapon-based Death Match mode.
+
+The series continued with World Heroes 2 Jet (1994, Neo-Geo) and World Heroes Perfect (1995, Neo-Geo), adding faster play, more characters and stronger competitive balance. Its identity stayed close to early Neo-Geo fighting games, with exaggerated fighters, simple inputs and arcade-focused versus play.</CustomColDescription>
+
+<CustomColDescription lang="fr">World Heroes est une série de jeux de combat d'ADK publiée par SNK, construite autour de guerriers historiques et fictifs réunis par le voyage temporel. Elle débute avec World Heroes (1992, Neo-Geo), suivi de World Heroes 2 (1993, Neo-Geo), qui élargit le roster et affine son mode Death Match basé sur les armes.
+
+La série continue avec World Heroes 2 Jet (1994, Neo-Geo) et World Heroes Perfect (1995, Neo-Geo), ajoutant un jeu plus rapide, plus de personnages et un meilleur équilibre compétitif. Son identité reste proche des premiers jeux de combat Neo-Geo, avec combattants exagérés, commandes simples et versus arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">World Heroes es una serie de juegos de lucha de ADK publicada por SNK, construida alrededor de guerreros históricos y ficticios reunidos mediante viajes en el tiempo. Comenzó con World Heroes (1992, Neo-Geo), seguido de World Heroes 2 (1993, Neo-Geo), que amplió el roster y refinó su modo Death Match basado en armas.
+
+La serie continuó con World Heroes 2 Jet (1994, Neo-Geo) y World Heroes Perfect (1995, Neo-Geo), añadiendo juego más rápido, más personajes y mejor equilibrio competitivo. Su identidad se mantuvo cercana a los primeros juegos de lucha de Neo-Geo, con luchadores exagerados, controles simples y versus centrado en arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">World Heroes è una serie di picchiaduro di ADK pubblicata da SNK, costruita attorno a guerrieri storici e fittizi riuniti tramite viaggi nel tempo. Inizia con World Heroes (1992, Neo-Geo), seguito da World Heroes 2 (1993, Neo-Geo), che amplia il roster e rifinisce la modalità Death Match basata sulle armi.
+
+La serie continua con World Heroes 2 Jet (1994, Neo-Geo) e World Heroes Perfect (1995, Neo-Geo), aggiungendo gioco più veloce, più personaggi e un migliore equilibrio competitivo. La sua identità resta vicina ai primi picchiaduro Neo-Geo, con combattenti esagerati, comandi semplici e versus arcade.</CustomColDescription>
+
+<CustomColDescription lang="pt">World Heroes é uma série de jogos de luta da ADK publicada pela SNK, construída em torno de guerreiros históricos e fictícios reunidos por viagens no tempo. Começou com World Heroes (1992, Neo-Geo), seguido por World Heroes 2 (1993, Neo-Geo), que expandiu o roster e refinou o modo Death Match baseado em armas.
+
+A série continuou com World Heroes 2 Jet (1994, Neo-Geo) e World Heroes Perfect (1995, Neo-Geo), adicionando jogo mais rápido, mais personagens e melhor equilíbrio competitivo. A sua identidade permaneceu próxima dos primeiros jogos de luta Neo-Geo, com lutadores exagerados, comandos simples e versus focado em arcade.</CustomColDescription>
+
+<CustomColDescription lang="de">World Heroes ist eine Kampfspielserie von ADK, veröffentlicht von SNK, aufgebaut um historische und fiktive Krieger, die durch Zeitreisen zusammengeführt werden. Sie begann mit World Heroes (1992, Neo-Geo), gefolgt von World Heroes 2 (1993, Neo-Geo), das die Kämpferriege erweiterte und den waffenbasierten Death-Match-Modus verfeinerte.
+
+Die Serie wurde mit World Heroes 2 Jet (1994, Neo-Geo) und World Heroes Perfect (1995, Neo-Geo) fortgesetzt, mit schnellerem Spiel, mehr Figuren und besserer kompetitiver Balance. Ihre Identität blieb nah an frühen Neo-Geo-Kampfspielen, mit überzeichneten Kämpfern, einfachen Eingaben und arcade-orientiertem Versus-Spiel.</CustomColDescription>
+
+<CustomColDescription lang="ru">World Heroes - это серия файтингов ADK, изданная SNK и построенная вокруг исторических и вымышленных воинов, собранных через путешествия во времени. Она началась с World Heroes (1992, Neo-Geo), за которой последовала World Heroes 2 (1993, Neo-Geo), расширившая roster и улучшившая оружейный режим Death Match.
+
+Серия продолжилась World Heroes 2 Jet (1994, Neo-Geo) и World Heroes Perfect (1995, Neo-Geo), добавив более быструю игру, больше персонажей и более сильный соревновательный баланс. Ее идентичность осталась близкой к ранним файтингам Neo-Geo, с преувеличенными бойцами, простыми вводами и arcade-focused versus play.</CustomColDescription>
+
+<CustomColDescription lang="pl">World Heroes to seria bijatyk od ADK, wydawana przez SNK, zbudowana wokół historycznych i fikcyjnych wojowników zebranych dzięki podróżom w czasie. Rozpoczęła się od World Heroes (1992, Neo-Geo), po którym ukazało się World Heroes 2 (1993, Neo-Geo), rozszerzające roster i dopracowujące oparty na broni tryb Death Match.
+
+Seria była kontynuowana przez World Heroes 2 Jet (1994, Neo-Geo) i World Heroes Perfect (1995, Neo-Geo), dodając szybszą grę, więcej postaci i lepszy balans rywalizacji. Jej tożsamość pozostała bliska wczesnym bijatykom Neo-Geo, z przerysowanymi wojownikami, prostymi komendami i arcade-focused versus play.</CustomColDescription>
+
+<CustomColDescription lang="ja">World Heroesは、SNKが発売したADKの対戦格闘シリーズで、時間旅行によって集められた歴史上および架空の戦士たちを軸にしている。World Heroes (1992, Neo-Geo)から始まり、World Heroes 2 (1993, Neo-Geo)ではrosterを拡大し、武器を使うDeath Matchモードを洗練させた。
+
+シリーズはWorld Heroes 2 Jet (1994, Neo-Geo)とWorld Heroes Perfect (1995, Neo-Geo)へ続き、より速いプレイ、追加キャラクター、強化された対戦バランスを加えた。その個性は、誇張された格闘家、シンプルな入力、arcade-focused versus playを備えた初期Neo-Geo格闘ゲームに近い。</CustomColDescription>
+
+</variables>
+</theme>

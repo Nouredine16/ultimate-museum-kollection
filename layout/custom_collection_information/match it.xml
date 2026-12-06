@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Match It</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Match It is a small puzzle collection name most often associated with the Shisen-Sho style, where identical tiles are cleared if they can be linked by a line with limited turns. Rather than one major long-running franchise, it mostly covers standalone releases and variants built on the same formula, with the style popularized by the 1989 arcade Shisen-Sho and later adapted under the Match It name on home systems.</CustomColDescription>
+
+<CustomColDescription lang="fr">Match It est un nom de petite collection de puzzle le plus souvent associé au style Shisen-Sho, où des tuiles identiques sont retirées si elles peuvent être reliées par une ligne avec un nombre limité de virages. Plutôt qu’une grande franchise continue, cela regroupe surtout des sorties indépendantes et des variantes basées sur la même formule, avec un style popularisé par l’arcade Shisen-Sho de 1989 puis adapté sur consoles et micros sous le nom Match It.</CustomColDescription>
+
+<CustomColDescription lang="es">Match It es un pequeño nombre de colección de puzles asociado sobre todo al estilo Shisen-Sho, donde se eliminan fichas idénticas si pueden unirse con una línea con un número limitado de giros. Más que una gran franquicia continua, reúne sobre todo lanzamientos independientes y variantes basadas en la misma fórmula, con un estilo popularizado por el arcade Shisen-Sho de 1989 y adaptado después a sistemas domésticos bajo el nombre Match It.</CustomColDescription>
+
+<CustomColDescription lang="it">Match It è un piccolo nome di raccolta puzzle associato soprattutto allo stile Shisen-Sho, in cui tessere identiche vengono eliminate se possono essere collegate da una linea con un numero limitato di svolte. Più che una grande franchise continua, comprende soprattutto uscite indipendenti e varianti basate sulla stessa formula, con uno stile reso popolare dall’arcade Shisen-Sho del 1989 e poi adattato ai sistemi domestici con il nome Match It.</CustomColDescription>
+
+<CustomColDescription lang="pt">Match It é um pequeno nome de coleção de puzzle mais associado ao estilo Shisen-Sho, em que peças idênticas são removidas se puderem ser ligadas por uma linha com um número limitado de curvas. Em vez de uma grande franquia contínua, reúne sobretudo lançamentos independentes e variantes baseadas na mesma fórmula, com um estilo popularizado pelo arcade Shisen-Sho de 1989 e depois adaptado a sistemas domésticos sob o nome Match It.</CustomColDescription>
+
+<CustomColDescription lang="de">Match It ist ein kleiner Puzzle-Sammlungsname, der meist mit dem Shisen-Sho-Stil verbunden ist, bei dem gleiche Steine entfernt werden, wenn sie mit einer Linie mit begrenzter Anzahl an Richtungswechseln verbunden werden können. Statt einer großen fortlaufenden Franchise umfasst er vor allem eigenständige Veröffentlichungen und Varianten auf Basis derselben Formel, deren Stil durch das Arcade-Spiel Shisen-Sho von 1989 geprägt und später unter dem Namen Match It auf Heimsysteme übertragen wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Match It - это небольшое название для puzzle-коллекции, чаще всего связанное со стилем Shisen-Sho, где одинаковые плитки убираются, если их можно соединить линией с ограниченным числом поворотов. Это не крупная непрерывная франшиза, а скорее набор отдельных релизов и вариантов на одной и той же формуле, со стилем, который был популяризирован аркадной Shisen-Sho 1989 года и позже выходил на домашних системах под названием Match It.</CustomColDescription>
+
+<CustomColDescription lang="pl">Match It to niewielka nazwa kolekcji gier logicznych najczęściej kojarzona ze stylem Shisen-Sho, w którym identyczne kafelki usuwa się, jeśli można połączyć je linią z ograniczoną liczbą zakrętów. Zamiast dużej ciągłej franczyzy obejmuje głównie samodzielne wydania i warianty oparte na tej samej formule, ze stylem spopularyzowanym przez arcade’owe Shisen-Sho z 1989 roku i później przenoszonym na systemy domowe pod nazwą Match It.</CustomColDescription>
+
+<CustomColDescription lang="ja">Match Itは、同じ牌を限られた回数の折れ曲がりで線につなげられる場合に消していくShisen-Sho系スタイルと結び付けられることが多い、小規模なパズル系コレクション名です。大きな連続シリーズというよりは、同じ基本ルールを使った単独作品や派生版をまとめる呼び名に近く、その系統は1989年のアーケードShisen-Shoによって広まり、のちに家庭用環境でMatch Itの名でも展開されました。</CustomColDescription>
+
+</variables>
+</theme>

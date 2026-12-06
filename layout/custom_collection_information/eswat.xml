@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>E-SWAT / Cyber Police E-SWAT</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>E-SWAT is a small SEGA action series that began with Cyber Police E-SWAT (1989) in arcades on Sega System 16B. It later continued with E-SWAT: City Under Siege (1990) on Mega Drive/Genesis and Master System, with the 16-bit version becoming a largely original game rather than a straight arcade conversion. Its identity comes from its cyber-police theme, armored power suit and mix of run-and-gun action with a futuristic crime setting.</CustomColDescription>
+
+<CustomColDescription lang="fr">E-SWAT est une petite série d'action de SEGA commencée avec Cyber Police E-SWAT (1989) en arcade sur Sega System 16B. Elle s'est ensuite poursuivie avec E-SWAT: City Under Siege (1990) sur Mega Drive/Genesis et Master System, la version 16-bit devenant en grande partie un jeu original plutôt qu'une simple conversion de l'arcade. Son identité repose sur son thème de cyber-police, son armure de combat et son mélange d'action run-and-gun dans un univers criminel futuriste.</CustomColDescription>
+
+<CustomColDescription lang="es">E-SWAT es una pequeña serie de acción de SEGA iniciada con Cyber Police E-SWAT (1989) en arcades sobre Sega System 16B. Más tarde continuó con E-SWAT: City Under Siege (1990) en Mega Drive/Genesis y Master System, y la versión de 16-bit se convirtió en un juego en gran parte original en lugar de una conversión directa del arcade. Su identidad viene de su temática de ciberpolicía, su armadura de combate y su mezcla de acción run-and-gun con un entorno criminal futurista.</CustomColDescription>
+
+<CustomColDescription lang="it">E-SWAT è una piccola serie action di SEGA iniziata con Cyber Police E-SWAT (1989) nelle sale giochi su Sega System 16B. Proseguì poi con E-SWAT: City Under Siege (1990) su Mega Drive/Genesis e Master System, con la versione 16-bit diventata in gran parte un gioco originale invece di una semplice conversione arcade. La sua identità deriva dal tema della cyber-polizia, dall'armatura potenziata e dal mix di azione run-and-gun in un'ambientazione criminale futuristica.</CustomColDescription>
+
+<CustomColDescription lang="pt">E-SWAT é uma pequena série de ação da SEGA iniciada com Cyber Police E-SWAT (1989) nos arcades em Sega System 16B. Mais tarde continuou com E-SWAT: City Under Siege (1990) na Mega Drive/Genesis e Master System, com a versão 16-bit a tornar-se em grande parte um jogo original em vez de uma conversão direta do arcade. A sua identidade vem do tema de ciberpolícia, da armadura motorizada e da mistura de ação run-and-gun com um cenário criminal futurista.</CustomColDescription>
+
+<CustomColDescription lang="de">E-SWAT ist eine kleine Action-Reihe von SEGA, die mit Cyber Police E-SWAT (1989) in den Arcades auf Sega System 16B begann. Später wurde sie mit E-SWAT: City Under Siege (1990) für Mega Drive/Genesis und Master System fortgesetzt, wobei die 16-Bit-Version weitgehend zu einem eigenständigen Spiel statt zu einer direkten Arcade-Umsetzung wurde. Ihre Identität kommt von ihrem Cyber-Polizei-Thema, dem gepanzerten Kampfanzug und der Mischung aus Run-and-Gun-Action und futuristischem Krimi-Setting.</CustomColDescription>
+
+<CustomColDescription lang="ru">E-SWAT - это небольшая action-серия SEGA, начавшаяся с Cyber Police E-SWAT (1989) в аркадах на Sega System 16B. Позже она продолжилась в E-SWAT: City Under Siege (1990) на Mega Drive/Genesis и Master System, причём 16-bit версия стала в значительной степени самостоятельной игрой, а не прямым переносом аркадного оригинала. Её индивидуальность строится на теме киберполиции, бронированном силовом костюме и сочетании run-and-gun-экшена с футуристическим криминальным антуражем.</CustomColDescription>
+
+<CustomColDescription lang="pl">E-SWAT to mała seria action od SEGA, rozpoczęta przez Cyber Police E-SWAT (1989) w salonach arcade na Sega System 16B. Później była kontynuowana przez E-SWAT: City Under Siege (1990) na Mega Drive/Genesis i Master System, a wersja 16-bit stała się w dużej mierze osobną grą zamiast prostego portu arcade. Jej tożsamość opiera się na motywie cyberpolicji, opancerzonym kombinezonie bojowym i połączeniu akcji run-and-gun z futurystycznym kryminalnym światem.</CustomColDescription>
+
+<CustomColDescription lang="nl">E-SWAT is een kleine actionreeks van SEGA die begon met Cyber Police E-SWAT (1989) in de arcades op Sega System 16B. Daarna kreeg de reeks een vervolg met E-SWAT: City Under Siege (1990) op Mega Drive/Genesis en Master System, waarbij de 16-bit-versie grotendeels een originele game werd in plaats van een rechtstreekse arcadeconversie. De identiteit van de reeks komt van het cyberpolitie-thema, het gepantserde power suit en de mix van run-and-gun-actie met een futuristische misdaadsetting.</CustomColDescription>
+
+<CustomColDescription lang="ja">E-SWATは、1989年にSega System 16Bのアーケードで登場したCyber Police E-SWATから始まった、SEGAの小規模なアクションシリーズです。その後、Mega Drive/GenesisとMaster SystemのE-SWAT: City Under Siege (1990) へと続き、16-bit版は単なるアーケード移植ではなく、大きく独自内容を持つ作品になりました。サイバーポリス題材、強化アーマースーツ、そして近未来の犯罪世界を舞台にしたrun-and-gunアクションが、このシリーズの個性です。</CustomColDescription>
+
+</variables>
+</theme>

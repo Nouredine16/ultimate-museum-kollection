@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Ganbare Goemon / Mystical Ninja</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Ganbare Goemon is Konami's long-running action-adventure series built around a comic take on Japanese folklore, mixing platforming, exploration and light RPG elements. It began with Ganbare Goemon! Karakuri Dōchū (1986) on Famicom, then became best known through its Super Famicom and Nintendo 64 entries, including The Legend of the Mystical Ninja / Ganbare Goemon: Yukihime Kyūshutsu Emaki (1991) and Mystical Ninja Starring Goemon (1997).
+
+Known as Mystical Ninja in the west, the series stood out for its mix of traditional Japanese settings, absurd humor, giant robot battles and memorable music. Much of the catalog stayed Japan-only, which helped make the Super Famicom and Nintendo 64 games the most familiar entries outside Japan.</CustomColDescription>
+
+<CustomColDescription lang="fr">Ganbare Goemon est la longue série d'action-aventure de Konami construite autour d'une version comique du folklore japonais, mêlant plateforme, exploration et légers éléments de RPG. Elle débute avec Ganbare Goemon! Karakuri Dōchū (1986) sur Famicom, puis devient surtout connue grâce à ses épisodes Super Famicom et Nintendo 64, dont The Legend of the Mystical Ninja / Ganbare Goemon: Yukihime Kyūshutsu Emaki (1991) et Mystical Ninja Starring Goemon (1997).
+
+Connue sous le nom de Mystical Ninja en occident, la série se distingue par son mélange de décors japonais traditionnels, d'humour absurde, de combats de robots géants et de musiques marquantes. Une grande partie du catalogue est restée exclusive au Japon, ce qui a contribué à faire des jeux Super Famicom et Nintendo 64 les épisodes les plus connus hors du Japon.</CustomColDescription>
+
+<CustomColDescription lang="es">Ganbare Goemon es la larga serie de acción y aventura de Konami construida alrededor de una visión cómica del folclore japonés, mezclando plataformas, exploración y ligeros elementos de RPG. Comenzó con Ganbare Goemon! Karakuri Dōchū (1986) en Famicom, y luego se hizo más conocida por sus entregas de Super Famicom y Nintendo 64, entre ellas The Legend of the Mystical Ninja / Ganbare Goemon: Yukihime Kyūshutsu Emaki (1991) y Mystical Ninja Starring Goemon (1997).
+
+Conocida como Mystical Ninja en occidente, la serie destacó por su mezcla de escenarios japoneses tradicionales, humor absurdo, batallas de robots gigantes y música memorable. Gran parte del catálogo permaneció exclusivo de Japón, lo que ayudó a que los juegos de Super Famicom y Nintendo 64 fueran las entregas más conocidas fuera de Japón.</CustomColDescription>
+
+<CustomColDescription lang="it">Ganbare Goemon è la lunga serie action-adventure di Konami costruita attorno a una rilettura comica del folklore giapponese, che mescola piattaforme, esplorazione e leggeri elementi RPG. Iniziò con Ganbare Goemon! Karakuri Dōchū (1986) su Famicom, poi divenne soprattutto nota grazie ai capitoli per Super Famicom e Nintendo 64, tra cui The Legend of the Mystical Ninja / Ganbare Goemon: Yukihime Kyūshutsu Emaki (1991) e Mystical Ninja Starring Goemon (1997).
+
+Conosciuta in occidente come Mystical Ninja, la serie si distinse per il suo mix di ambientazioni giapponesi tradizionali, umorismo assurdo, battaglie tra robot giganti e musiche memorabili. Gran parte del catalogo rimase esclusiva del Giappone, contribuendo a rendere i giochi Super Famicom e Nintendo 64 gli episodi più noti fuori dal Giappone.</CustomColDescription>
+
+<CustomColDescription lang="pt">Ganbare Goemon é a longa série de ação-aventura da Konami construída em torno de uma abordagem cómica do folclore japonês, misturando plataformas, exploração e leves elementos de RPG. Começou com Ganbare Goemon! Karakuri Dōchū (1986) na Famicom, e depois tornou-se mais conhecida pelas suas entradas na Super Famicom e Nintendo 64, incluindo The Legend of the Mystical Ninja / Ganbare Goemon: Yukihime Kyūshutsu Emaki (1991) e Mystical Ninja Starring Goemon (1997).
+
+Conhecida no ocidente como Mystical Ninja, a série destacou-se pela sua mistura de cenários japoneses tradicionais, humor absurdo, batalhas de robôs gigantes e música memorável. Grande parte do catálogo permaneceu exclusiva do Japão, o que ajudou a tornar os jogos de Super Famicom e Nintendo 64 as entradas mais conhecidas fora do Japão.</CustomColDescription>
+
+<CustomColDescription lang="de">Ganbare Goemon ist Konamis langlebige Action-Adventure-Reihe, die auf einer komischen Auslegung japanischer Folklore basiert und Plattform-Action, Erkundung und leichte RPG-Elemente mischt. Sie begann mit Ganbare Goemon! Karakuri Dōchū (1986) auf dem Famicom und wurde später vor allem durch ihre Super-Famicom- und Nintendo-64-Teile bekannt, darunter The Legend of the Mystical Ninja / Ganbare Goemon: Yukihime Kyūshutsu Emaki (1991) und Mystical Ninja Starring Goemon (1997).
+
+Im Westen als Mystical Ninja bekannt, fiel die Reihe durch ihre Mischung aus traditionellen japanischen Schauplätzen, absurdem Humor, Kämpfen mit riesigen Robotern und eingängiger Musik auf. Ein großer Teil des Katalogs blieb Japan-exklusiv, wodurch gerade die Super-Famicom- und Nintendo-64-Spiele außerhalb Japans am bekanntesten wurden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Ganbare Goemon - это долгоиграющая серия action-adventure от Konami, построенная на комическом переосмыслении японского фольклора и сочетающая платформинг, исследование и лёгкие элементы RPG. Она началась с Ganbare Goemon! Karakuri Dōchū (1986) на Famicom, а затем стала наиболее известна благодаря играм для Super Famicom и Nintendo 64, включая The Legend of the Mystical Ninja / Ganbare Goemon: Yukihime Kyūshutsu Emaki (1991) и Mystical Ninja Starring Goemon (1997).
+
+На западе серия была известна как Mystical Ninja и выделялась сочетанием традиционных японских декораций, абсурдного юмора, битв гигантских роботов и запоминающейся музыки. Значительная часть каталога осталась эксклюзивной для Японии, что помогло играм для Super Famicom и Nintendo 64 стать самыми узнаваемыми за пределами страны.</CustomColDescription>
+
+<CustomColDescription lang="pl">Ganbare Goemon to długa seria action-adventure od Konami oparta na komediowym ujęciu japońskiego folkloru, łącząca platformówkę, eksplorację i lekkie elementy RPG. Zaczęła się od Ganbare Goemon! Karakuri Dōchū (1986) na Famicomie, a największą rozpoznawalność zdobyła dzięki odsłonom na Super Famicom i Nintendo 64, w tym The Legend of the Mystical Ninja / Ganbare Goemon: Yukihime Kyūshutsu Emaki (1991) oraz Mystical Ninja Starring Goemon (1997).
+
+Na zachodzie znana jako Mystical Ninja, seria wyróżniała się połączeniem tradycyjnych japońskich scenerii, absurdalnego humoru, walk gigantycznych robotów i pamiętnej muzyki. Duża część katalogu pozostała dostępna tylko w Japonii, co sprawiło, że gry z Super Famicom i Nintendo 64 stały się najbardziej znane poza Japonią.</CustomColDescription>
+
+<CustomColDescription lang="nl">Ganbare Goemon is Konami's langlopende action-adventurereeks, opgebouwd rond een komische kijk op Japanse folklore en met een mix van platformactie, verkenning en lichte RPG-elementen. De reeks begon met Ganbare Goemon! Karakuri Dōchū (1986) op Famicom en werd later vooral bekend door de delen op Super Famicom en Nintendo 64, waaronder The Legend of the Mystical Ninja / Ganbare Goemon: Yukihime Kyūshutsu Emaki (1991) en Mystical Ninja Starring Goemon (1997).
+
+In het westen bekend als Mystical Ninja viel de serie op door haar mix van traditionele Japanse omgevingen, absurde humor, gevechten met reuzenrobots en memorabele muziek. Een groot deel van de catalogus bleef exclusief voor Japan, waardoor juist de Super Famicom- en Nintendo 64-games buiten Japan het bekendst werden.</CustomColDescription>
+
+<CustomColDescription lang="ja">Ganbare Goemonは、日本の民話や時代劇をコミカルに取り入れたKonamiの長寿action-adventureシリーズで、platforming、exploration、軽いRPG要素を組み合わせているのが特徴です。1986年にFamicomで発売されたGanbare Goemon! Karakuri Dōchūから始まり、その後はThe Legend of the Mystical Ninja / Ganbare Goemon: Yukihime Kyūshutsu Emaki (1991) やMystical Ninja Starring Goemon (1997) など、Super FamicomとNintendo 64の作品群で特によく知られるようになりました。
+
+欧米ではMystical Ninjaの名でも知られ、伝統的な日本風の世界観、不条理なユーモア、巨大ロボット戦、そして印象に残る音楽で強い個性を持っていました。シリーズの大半は日本国内中心の展開だったため、Super FamicomとNintendo 64の作品が海外で最も知られる存在になりました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Legend of Kage</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Taito</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>The Legend of Kage is a ninja action series by Taito, known for fast vertical movement, sword attacks and shuriken combat. The Legend of Kage (1985, arcade, Taito SJ System, NES, Commodore 64, ZX Spectrum, MSX) sent Kage through forests, walls and temples to rescue Princess Kiri.
+
+The series later returned with The Legend of Kage 2 (2008, Nintendo DS), which kept the side-scrolling ninja action while adding selectable characters and more structured stages. Kage also appeared in Taito compilations, keeping the original arcade game available across later collections.</CustomColDescription>
+
+<CustomColDescription lang="fr">The Legend of Kage est une série d'action ninja de Taito, connue pour ses déplacements verticaux rapides, ses attaques au sabre et ses combats au shuriken. The Legend of Kage (1985, arcade, Taito SJ System, NES, Commodore 64, ZX Spectrum, MSX) envoyait Kage à travers forêts, murs et temples pour sauver la princesse Kiri.
+
+La série est revenue plus tard avec The Legend of Kage 2 (2008, Nintendo DS), qui gardait l'action ninja à défilement horizontal tout en ajoutant des personnages sélectionnables et des niveaux plus structurés. Kage est aussi apparu dans des compilations Taito, maintenant le jeu d'arcade original disponible dans des collections ultérieures.</CustomColDescription>
+
+<CustomColDescription lang="es">The Legend of Kage es una serie de acción ninja de Taito, conocida por el movimiento vertical rápido, los ataques con espada y el combate con shuriken. The Legend of Kage (1985, arcade, Taito SJ System, NES, Commodore 64, ZX Spectrum, MSX) llevaba a Kage por bosques, muros y templos para rescatar a la princesa Kiri.
+
+La serie regresó más tarde con The Legend of Kage 2 (2008, Nintendo DS), que mantuvo la acción ninja de desplazamiento lateral añadiendo personajes seleccionables y fases más estructuradas. Kage también apareció en recopilaciones de Taito, manteniendo el arcade original disponible en colecciones posteriores.</CustomColDescription>
+
+<CustomColDescription lang="it">The Legend of Kage è una serie d'azione ninja di Taito, nota per il movimento verticale rapido, gli attacchi con la spada e il combattimento con shuriken. The Legend of Kage (1985, arcade, Taito SJ System, NES, Commodore 64, ZX Spectrum, MSX) portava Kage attraverso foreste, mura e templi per salvare la principessa Kiri.
+
+La serie tornò più tardi con The Legend of Kage 2 (2008, Nintendo DS), che mantenne l'azione ninja a scorrimento laterale aggiungendo personaggi selezionabili e livelli più strutturati. Kage apparve anche in compilation Taito, mantenendo l'arcade originale disponibile in raccolte successive.</CustomColDescription>
+
+<CustomColDescription lang="pt">The Legend of Kage é uma série de ação ninja da Taito, conhecida pelo movimento vertical rápido, ataques de espada e combate com shuriken. The Legend of Kage (1985, arcade, Taito SJ System, NES, Commodore 64, ZX Spectrum, MSX) levava Kage por florestas, muralhas e templos para salvar a princesa Kiri.
+
+A série regressou mais tarde com The Legend of Kage 2 (2008, Nintendo DS), que manteve a ação ninja de deslocamento lateral enquanto adicionava personagens selecionáveis e fases mais estruturadas. Kage também apareceu em compilações da Taito, mantendo o arcade original disponível em coleções posteriores.</CustomColDescription>
+
+<CustomColDescription lang="de">The Legend of Kage ist eine Ninja-Action-Serie von Taito, bekannt für schnelle vertikale Bewegung, Schwertangriffe und Shuriken-Kämpfe. The Legend of Kage (1985, arcade, Taito SJ System, NES, Commodore 64, ZX Spectrum, MSX) schickte Kage durch Wälder, Mauern und Tempel, um Prinzessin Kiri zu retten.
+
+Die Serie kehrte später mit The Legend of Kage 2 (2008, Nintendo DS) zurück, das die seitlich scrollende Ninja-Action beibehielt und auswählbare Figuren sowie stärker strukturierte Stufen hinzufügte. Kage erschien auch in Taito-Compilations, wodurch das originale Arcade-Spiel in späteren Sammlungen verfügbar blieb.</CustomColDescription>
+
+<CustomColDescription lang="ru">The Legend of Kage - серия ninja action от Taito, известная быстрым вертикальным перемещением, атаками мечом и боем с сюрикенами. The Legend of Kage (1985, arcade, Taito SJ System, NES, Commodore 64, ZX Spectrum, MSX) отправляла Kage через леса, стены и храмы, чтобы спасти принцессу Kiri.
+
+Позже серия вернулась с The Legend of Kage 2 (2008, Nintendo DS), сохранив боковую ninja action и добавив выбираемых персонажей и более структурированные уровни. Kage также появлялся в сборниках Taito, благодаря чему оригинальная arcade-игра оставалась доступной в более поздних коллекциях.</CustomColDescription>
+
+<CustomColDescription lang="pl">The Legend of Kage to seria ninja action od Taito, znana z szybkiego ruchu pionowego, ataków mieczem i walki shurikenami. The Legend of Kage (1985, arcade, Taito SJ System, NES, Commodore 64, ZX Spectrum, MSX) prowadziło Kage przez lasy, mury i świątynie, aby uratować księżniczkę Kiri.
+
+Seria powróciła później z The Legend of Kage 2 (2008, Nintendo DS), zachowując boczną ninja action, a dodając wybieralne postacie i bardziej uporządkowane etapy. Kage pojawił się także w kompilacjach Taito, dzięki czemu oryginalna gra arcade pozostała dostępna w późniejszych kolekcjach.</CustomColDescription>
+
+<CustomColDescription lang="ja">The Legend of KageはTaitoによる忍者アクションシリーズで、素早い縦方向の移動、刀攻撃、手裏剣での戦闘で知られている。The Legend of Kage (1985, arcade, Taito SJ System, NES, Commodore 64, ZX Spectrum, MSX)では、KageがKiri姫を救うために森、城壁、寺院を駆け抜ける。
+
+シリーズは後にThe Legend of Kage 2 (2008, Nintendo DS)で戻り、横スクロールの忍者アクションを保ちながら、選択可能なキャラクターとより構造化されたステージを追加した。KageはTaitoのコンピレーションにも登場し、オリジナルのarcade版が後のコレクションでも遊べるようになった。</CustomColDescription>
+
+</variables>
+</theme>

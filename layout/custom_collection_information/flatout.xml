@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>FlatOut</CustomColName>
+
+<CustomColReleaseDate>2004</CustomColReleaseDate>
+
+<CustomColManufacturer>Bugbear Entertainment</CustomColManufacturer>
+
+<CustomColRegion>eu</CustomColRegion>
+
+<CustomColDescription>FlatOut is a demolition derby racing series created by Bugbear Entertainment that began with FlatOut (2004) on PC, PS2 and Xbox. Its main entries include FlatOut 2 (2006), FlatOut: Ultimate Carnage (2007), FlatOut: Head On (2008), FlatOut 3: Chaos &amp; Destruction (2011) and FlatOut 4: Total Insanity (2017), with the first two Bugbear games remaining the core of the series.
+
+The series is mainly remembered for destructive racing, demolition derby events, heavy crash physics and the stunt modes that launch drivers through the windshield. FlatOut 2 is usually seen as the peak of the line, while later entries changed developers and never matched the reputation of the early games.</CustomColDescription>
+
+<CustomColDescription lang="fr">FlatOut est une série de course demolition derby créée par Bugbear Entertainment, commencée avec FlatOut (2004) sur PC, PS2 et Xbox. Ses principaux épisodes incluent FlatOut 2 (2006), FlatOut: Ultimate Carnage (2007), FlatOut: Head On (2008), FlatOut 3: Chaos &amp; Destruction (2011) et FlatOut 4: Total Insanity (2017), les deux premiers jeux Bugbear restant le coeur de la série.
+
+La série est surtout retenue pour ses courses destructrices, ses épreuves de demolition derby, sa physique des crashes très marquée et ses modes de stunt où les pilotes sont projetés à travers le pare-brise. FlatOut 2 est généralement vu comme le sommet de la lignée, tandis que les épisodes plus tardifs ont changé de développeur sans retrouver la réputation des premiers jeux.</CustomColDescription>
+
+<CustomColDescription lang="es">FlatOut es una serie de carreras demolition derby creada por Bugbear Entertainment, iniciada con FlatOut (2004) en PC, PS2 y Xbox. Sus principales entregas incluyen FlatOut 2 (2006), FlatOut: Ultimate Carnage (2007), FlatOut: Head On (2008), FlatOut 3: Chaos &amp; Destruction (2011) y FlatOut 4: Total Insanity (2017), y los dos primeros juegos de Bugbear siguen siendo el núcleo de la serie.
+
+La serie se recuerda sobre todo por sus carreras destructivas, sus pruebas de demolition derby, su fuerte física de choques y sus modos de stunt en los que los pilotos salen disparados a través del parabrisas. FlatOut 2 suele considerarse el punto más alto de la línea, mientras que las entregas posteriores cambiaron de desarrollador y nunca igualaron la reputación de los primeros juegos.</CustomColDescription>
+
+<CustomColDescription lang="it">FlatOut è una serie di corse demolition derby creata da Bugbear Entertainment, iniziata con FlatOut (2004) su PC, PS2 e Xbox. I suoi capitoli principali includono FlatOut 2 (2006), FlatOut: Ultimate Carnage (2007), FlatOut: Head On (2008), FlatOut 3: Chaos &amp; Destruction (2011) e FlatOut 4: Total Insanity (2017), con i primi due giochi di Bugbear che restano il nucleo della serie.
+
+La serie è ricordata soprattutto per le corse distruttive, gli eventi demolition derby, la forte fisica degli incidenti e le modalità stunt che lanciano i piloti attraverso il parabrezza. FlatOut 2 è di solito visto come il punto più alto della linea, mentre i capitoli successivi cambiarono sviluppatore senza mai eguagliare la reputazione dei primi giochi.</CustomColDescription>
+
+<CustomColDescription lang="pt">FlatOut é uma série de corridas demolition derby criada pela Bugbear Entertainment, iniciada com FlatOut (2004) no PC, PS2 e Xbox. Os seus principais jogos incluem FlatOut 2 (2006), FlatOut: Ultimate Carnage (2007), FlatOut: Head On (2008), FlatOut 3: Chaos &amp; Destruction (2011) e FlatOut 4: Total Insanity (2017), com os dois primeiros jogos da Bugbear a permanecerem o núcleo da série.
+
+A série é sobretudo lembrada pelas corridas destrutivas, pelos eventos de demolition derby, pela forte física dos acidentes e pelos modos de stunt em que os pilotos são lançados pelo para-brisas. FlatOut 2 é geralmente visto como o auge da linha, enquanto as entradas posteriores mudaram de produtor e nunca igualaram a reputação dos primeiros jogos.</CustomColDescription>
+
+<CustomColDescription lang="de">FlatOut ist eine Demolition-Derby-Rennspielreihe von Bugbear Entertainment, die mit FlatOut (2004) auf PC, PS2 und Xbox begann. Zu den wichtigsten Teilen gehören FlatOut 2 (2006), FlatOut: Ultimate Carnage (2007), FlatOut: Head On (2008), FlatOut 3: Chaos &amp; Destruction (2011) und FlatOut 4: Total Insanity (2017), wobei die ersten beiden Bugbear-Spiele den Kern der Reihe bilden.
+
+Die Reihe ist vor allem für destruktive Rennen, Demolition-Derby-Events, ausgeprägte Crash-Physik und ihre Stunt-Modi bekannt, in denen Fahrer durch die Windschutzscheibe geschleudert werden. FlatOut 2 gilt meist als Höhepunkt der Reihe, während spätere Teile den Entwickler wechselten und nie den Ruf der frühen Spiele erreichten.</CustomColDescription>
+
+<CustomColDescription lang="ru">FlatOut - это серия гоночных demolition derby-игр, созданная Bugbear Entertainment и начавшаяся с FlatOut (2004) на PC, PS2 и Xbox. К её основным играм относятся FlatOut 2 (2006), FlatOut: Ultimate Carnage (2007), FlatOut: Head On (2008), FlatOut 3: Chaos &amp; Destruction (2011) и FlatOut 4: Total Insanity (2017), при этом первые две игры Bugbear остаются ядром серии.
+
+Серия прежде всего запомнилась разрушительными гонками, demolition derby-событиями, мощной физикой аварий и stunt-режимами, в которых водители вылетают через лобовое стекло. FlatOut 2 обычно считается вершиной серии, тогда как более поздние части сменили разработчиков и уже не смогли повторить репутацию ранних игр.</CustomColDescription>
+
+<CustomColDescription lang="pl">FlatOut to seria wyścigów demolition derby stworzona przez Bugbear Entertainment, zapoczątkowana przez FlatOut (2004) na PC, PS2 i Xbox. Jej główne odsłony to FlatOut 2 (2006), FlatOut: Ultimate Carnage (2007), FlatOut: Head On (2008), FlatOut 3: Chaos &amp; Destruction (2011) oraz FlatOut 4: Total Insanity (2017), przy czym dwa pierwsze gry Bugbear pozostają rdzeniem serii.
+
+Seria jest przede wszystkim pamiętana za destrukcyjne wyścigi, wydarzenia demolition derby, mocną fizykę kraks i tryby stunt, w których kierowcy wylatują przez przednią szybę. FlatOut 2 jest zazwyczaj uznawane za szczyt całej linii, podczas gdy późniejsze odsłony zmieniły dewelopera i nigdy nie dorównały reputacji pierwszych gier.</CustomColDescription>
+
+<CustomColDescription lang="nl">FlatOut is een demolition derby-racereeks van Bugbear Entertainment die begon met FlatOut (2004) op PC, PS2 en Xbox. De belangrijkste games zijn FlatOut 2 (2006), FlatOut: Ultimate Carnage (2007), FlatOut: Head On (2008), FlatOut 3: Chaos &amp; Destruction (2011) en FlatOut 4: Total Insanity (2017), waarbij de eerste twee Bugbear-games de kern van de reeks blijven.
+
+De reeks wordt vooral herinnerd om haar destructieve races, demolition derby-evenementen, zware crashfysica en stuntmodi waarin bestuurders door de voorruit worden gelanceerd. FlatOut 2 wordt meestal gezien als het hoogtepunt van de lijn, terwijl latere delen van ontwikkelaar wisselden en nooit de reputatie van de vroege games evenaarden.</CustomColDescription>
+
+<CustomColDescription lang="ja">FlatOutは、Bugbear Entertainmentが手がけたdemolition derby系レースシリーズで、PC、PS2、XboxのFlatOut (2004) から始まりました。主な作品にはFlatOut 2 (2006)、FlatOut: Ultimate Carnage (2007)、FlatOut: Head On (2008)、FlatOut 3: Chaos &amp; Destruction (2011)、FlatOut 4: Total Insanity (2017) があり、シリーズの中心と見なされているのはBugbearが開発した最初の2作です。
+
+このシリーズは、破壊的なレース、demolition derbyイベント、強いクラッシュ物理表現、そしてドライバーがフロントガラスを突き破って飛んでいくstuntモードで主に知られています。FlatOut 2はシリーズ最高作と見なされることが多く、その後の作品は開発元が変わり、初期作品ほどの評価には届きませんでした。</CustomColDescription>
+
+</variables>
+</theme>

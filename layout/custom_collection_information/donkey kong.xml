@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Donkey Kong</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Donkey Kong is a Nintendo platform name built around arcade origins, jungle settings, mine carts, barrels, and the long-running rivalry between the Kong family and their enemies. It is mainly known for Donkey Kong (1981) in arcade and on NES, Donkey Kong Country (1994) on SNES, Donkey Kong Land (1995) on GB, Donkey Kong 64 (1999) on N64, Donkey Kong Country Returns (2010) on Wii and 3DS, and Donkey Kong Country: Tropical Freeze (2014) on Wii U and Switch.
+
+The name also covers early follow-ups like Donkey Kong Jr. (1982) and Donkey Kong 3 (1983), before later shifting from the original arcade style to the Rare-developed Country games and the Retro Studios revival.</CustomColDescription>
+
+<CustomColDescription lang="pl">Donkey Kong to nazwa platformówek Nintendo oparta na arcade’owych początkach, dżunglowych sceneriach, wagonikach kopalnianych, beczkach i długiej rywalizacji między rodziną Kongów a ich przeciwnikami. Najbardziej znana jest z Donkey Kong (1981) w arcade i na NES, Donkey Kong Country (1994) na SNES, Donkey Kong Land (1995) na GB, Donkey Kong 64 (1999) na N64, Donkey Kong Country Returns (2010) na Wii i 3DS oraz Donkey Kong Country: Tropical Freeze (2014) na Wii U i Switch.
+
+Nazwa obejmuje też wczesne kontynuacje, takie jak Donkey Kong Jr. (1982) i Donkey Kong 3 (1983), zanim później przeszła od pierwotnego stylu arcade do gier Country tworzonych przez Rare i odrodzenia od Retro Studios.</CustomColDescription>
+
+<CustomColDescription lang="ru">Donkey Kong - это платформенное имя Nintendo, построенное вокруг аркадных истоков, джунглевых декораций, вагонеток, бочек и долгого соперничества семьи Kong с их врагами. Оно прежде всего известно по Donkey Kong (1981) в arcade и на NES, Donkey Kong Country (1994) на SNES, Donkey Kong Land (1995) на GB, Donkey Kong 64 (1999) на N64, Donkey Kong Country Returns (2010) на Wii и 3DS, а также Donkey Kong Country: Tropical Freeze (2014) на Wii U и Switch.
+
+Это имя также охватывает ранние продолжения, такие как Donkey Kong Jr. (1982) и Donkey Kong 3 (1983), прежде чем позже сместиться от исходного arcade-стиля к играм Country от Rare и возрождению от Retro Studios.</CustomColDescription>
+
+<CustomColDescription lang="es">Donkey Kong es un nombre de plataformas de Nintendo construido alrededor de orígenes arcade, escenarios selváticos, vagonetas mineras, barriles y la larga rivalidad entre la familia Kong y sus enemigos. Es conocido sobre todo por Donkey Kong (1981) en arcade y NES, Donkey Kong Country (1994) en SNES, Donkey Kong Land (1995) en GB, Donkey Kong 64 (1999) en N64, Donkey Kong Country Returns (2010) en Wii y 3DS, y Donkey Kong Country: Tropical Freeze (2014) en Wii U y Switch.
+
+El nombre también cubre continuaciones tempranas como Donkey Kong Jr. (1982) y Donkey Kong 3 (1983), antes de pasar más tarde del estilo arcade original a los juegos Country desarrollados por Rare y al resurgimiento de Retro Studios.</CustomColDescription>
+
+<CustomColDescription lang="de">Donkey Kong ist ein Plattform-Name von Nintendo, der auf Arcade-Ursprüngen, Dschungelkulissen, Minenwagen, Fässern und der langjährigen Rivalität zwischen der Kong-Familie und ihren Gegnern aufbaut. Bekannt ist er vor allem durch Donkey Kong (1981) in Arcade und auf NES, Donkey Kong Country (1994) für SNES, Donkey Kong Land (1995) für GB, Donkey Kong 64 (1999) für N64, Donkey Kong Country Returns (2010) für Wii und 3DS sowie Donkey Kong Country: Tropical Freeze (2014) für Wii U und Switch.
+
+Der Name umfasst auch frühe Fortsetzungen wie Donkey Kong Jr. (1982) und Donkey Kong 3 (1983), bevor er sich später vom ursprünglichen Arcade-Stil zu den von Rare entwickelten Country-Spielen und der Wiederbelebung durch Retro Studios verlagerte.</CustomColDescription>
+
+<CustomColDescription lang="fr">Donkey Kong est un nom de plateforme Nintendo fondé sur des origines arcade, des décors de jungle, des wagonnets de mine, des tonneaux et la longue rivalité entre la famille Kong et ses ennemis. Il est surtout connu pour Donkey Kong (1981) en arcade et sur NES, Donkey Kong Country (1994) sur SNES, Donkey Kong Land (1995) sur GB, Donkey Kong 64 (1999) sur N64, Donkey Kong Country Returns (2010) sur Wii et 3DS, et Donkey Kong Country: Tropical Freeze (2014) sur Wii U et Switch.
+
+Le nom couvre aussi des suites précoces comme Donkey Kong Jr. (1982) et Donkey Kong 3 (1983), avant de passer plus tard du style arcade d’origine aux jeux Country développés par Rare puis au renouveau signé Retro Studios.</CustomColDescription>
+
+<CustomColDescription lang="it">Donkey Kong è un nome platform di Nintendo costruito attorno a origini arcade, ambientazioni nella giungla, carrelli da miniera, barili e alla lunga rivalità tra la famiglia Kong e i suoi nemici. È conosciuto soprattutto per Donkey Kong (1981) in arcade e su NES, Donkey Kong Country (1994) su SNES, Donkey Kong Land (1995) su GB, Donkey Kong 64 (1999) su N64, Donkey Kong Country Returns (2010) su Wii e 3DS, e Donkey Kong Country: Tropical Freeze (2014) su Wii U e Switch.
+
+Il nome comprende anche seguiti iniziali come Donkey Kong Jr. (1982) e Donkey Kong 3 (1983), prima di spostarsi più tardi dallo stile arcade originale ai giochi Country sviluppati da Rare e al rilancio di Retro Studios.</CustomColDescription>
+
+<CustomColDescription lang="pt">Donkey Kong é um nome de plataformas da Nintendo construído em torno de origens arcade, cenários de selva, vagonetas de mina, barris e da longa rivalidade entre a família Kong e os seus inimigos. É principalmente conhecido por Donkey Kong (1981) em arcade e NES, Donkey Kong Country (1994) na SNES, Donkey Kong Land (1995) na GB, Donkey Kong 64 (1999) na N64, Donkey Kong Country Returns (2010) na Wii e 3DS, e Donkey Kong Country: Tropical Freeze (2014) na Wii U e Switch.
+
+O nome também cobre sequelas iniciais como Donkey Kong Jr. (1982) e Donkey Kong 3 (1983), antes de mais tarde passar do estilo arcade original para os jogos Country desenvolvidos pela Rare e para o renascimento da Retro Studios.</CustomColDescription>
+
+<CustomColDescription lang="nl">Donkey Kong is een Nintendo-platformnaam die draait om arcade-oorsprong, junglesettings, mijnkarretjes, tonnen en de langdurige rivaliteit tussen de Kong-familie en hun vijanden. De naam is vooral bekend van Donkey Kong (1981) in arcade en op NES, Donkey Kong Country (1994) op SNES, Donkey Kong Land (1995) op GB, Donkey Kong 64 (1999) op N64, Donkey Kong Country Returns (2010) op Wii en 3DS, en Donkey Kong Country: Tropical Freeze (2014) op Wii U en Switch.
+
+De naam omvat ook vroege vervolgen zoals Donkey Kong Jr. (1982) en Donkey Kong 3 (1983), voordat hij later verschoof van de oorspronkelijke arcade-stijl naar de door Rare ontwikkelde Country-spellen en de heropleving door Retro Studios.</CustomColDescription>
+
+<CustomColDescription lang="ja">Donkey Kongは、arcadeでの始まり、ジャングルの舞台、トロッコ、タル、そしてKongファミリーと敵たちの長い対立を軸にしたNintendoのプラットフォーム名義です。代表作はarcadeとNESのDonkey Kong (1981)、SNESのDonkey Kong Country (1994)、GBのDonkey Kong Land (1995)、N64のDonkey Kong 64 (1999)、Wiiと3DSのDonkey Kong Country Returns (2010)、そしてWii UとSwitchのDonkey Kong Country: Tropical Freeze (2014)です。
+
+この名前にはDonkey Kong Jr. (1982)やDonkey Kong 3 (1983)のような初期続編も含まれており、その後は初期arcadeスタイルから、RareによるCountry作品群、さらにRetro Studiosによる再興へとつながっていきました。</CustomColDescription>
+
+</variables>
+</theme>

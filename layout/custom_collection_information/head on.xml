@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Head On</CustomColName>
+
+<CustomColReleaseDate>1979</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Head On is an early maze-driving series by SEGA, built around collecting dots while avoiding head-on crashes. It began with Head On (1979) in arcades, followed the same year by Head On 2 / Head On Part II, with later related variants and ports on home computers. It is best known as one of SEGA's earliest arcade hits and as a precursor to later maze and dot-collection games.</CustomColDescription>
+
+<CustomColDescription lang="fr">Head On est une série précoce de conduite en labyrinthe par SEGA, construite autour de la collecte de points tout en évitant les collisions frontales. Elle débute avec Head On (1979) en arcade, suivi la même année par Head On 2 / Head On Part II, avec plus tard des variantes liées et des portages sur micro-ordinateurs. Elle reste surtout connue comme l'un des premiers succès arcade de SEGA et comme un précurseur des jeux de labyrinthe et de collecte de points plus tardifs.</CustomColDescription>
+
+<CustomColDescription lang="es">Head On es una temprana serie de conducción en laberinto de SEGA, construida alrededor de recoger puntos mientras se evitan choques frontales. Comenzó con Head On (1979) en arcades, seguida ese mismo año por Head On 2 / Head On Part II, con variantes relacionadas y conversiones posteriores a ordenadores domésticos. Se recuerda sobre todo como uno de los primeros éxitos arcade de SEGA y como precursor de juegos posteriores de laberinto y recolección de puntos.</CustomColDescription>
+
+<CustomColDescription lang="it">Head On è una prima serie di guida in labirinto di SEGA, costruita attorno alla raccolta di punti evitando collisioni frontali. Iniziò con Head On (1979) nelle sale giochi, seguito nello stesso anno da Head On 2 / Head On Part II, con successive varianti correlate e conversioni su home computer. È ricordata soprattutto come uno dei primi successi arcade di SEGA e come precursore dei successivi giochi di labirinto e raccolta punti.</CustomColDescription>
+
+<CustomColDescription lang="pt">Head On é uma série inicial de direção em labirinto da SEGA, construída em torno de coletar pontos enquanto evita colisões frontais. Começou com Head On (1979) nos arcades, seguida no mesmo ano por Head On 2 / Head On Part II, com variantes relacionadas e ports posteriores para computadores domésticos. É mais lembrada como um dos primeiros sucessos arcade da SEGA e como precursora de jogos posteriores de labirinto e coleta de pontos.</CustomColDescription>
+
+<CustomColDescription lang="de">Head On ist eine frühe Maze-Driving-Reihe von SEGA, die darauf basiert, Punkte einzusammeln und dabei Frontalzusammenstöße zu vermeiden. Sie begann mit Head On (1979) in den Arcades, noch im selben Jahr gefolgt von Head On 2 / Head On Part II, später ergänzt durch verwandte Varianten und Umsetzungen für Heimcomputer. Die Reihe ist vor allem als einer der frühesten Arcade-Erfolge von SEGA und als Vorläufer späterer Labyrinth- und Punktesammelspiele bekannt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Head On - это ранняя серия лабиринтных гоночных игр от SEGA, построенная вокруг сбора точек и уклонения от лобовых столкновений. Серия началась с Head On (1979) в аркадах, в том же году за ней последовала Head On 2 / Head On Part II, а позже появились связанные варианты и порты для домашних компьютеров. Она больше всего известна как один из самых ранних аркадных хитов SEGA и как предшественник более поздних игр про лабиринты и сбор точек.</CustomColDescription>
+
+<CustomColDescription lang="pl">Head On to wczesna seria gier o jeździe po labiryncie od SEGA, oparta na zbieraniu punktów i unikaniu czołowych zderzeń. Zaczęła się od Head On (1979) w arcade, jeszcze w tym samym roku kontynuowana przez Head On 2 / Head On Part II, a później doczekała się powiązanych wariantów i portów na komputery domowe. Jest pamiętana przede wszystkim jako jeden z najwcześniejszych arcade'owych hitów SEGA i prekursor późniejszych gier labiryntowych oraz o zbieraniu punktów.</CustomColDescription>
+
+<CustomColDescription lang="ja">Head On は、正面衝突を避けながらドットを集めていくことを軸にした、SEGA の初期 Maze-Driving Series である。始まりは Arcade の Head On (1979) で、その同年に Head On 2 / Head On Part II が続き、その後には関連バリエーションや Home Computer 版も登場した。SEGA 最初期の Arcade Hit のひとつであり、後の Maze Game や Dot-Collection Game の先駆けとして主に知られている。</CustomColDescription>
+
+</variables>
+</theme>

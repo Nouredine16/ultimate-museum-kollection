@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Robotron</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>Williams</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Robotron is best treated as a small arcade line centered on Robotron: 2084 (1982, arcade), Williams’ landmark twin-stick shooter about rescuing humans from endless waves of robots in a dystopian future. Its identity comes from intense two-joystick action, score attack design and the influence it had on later arena shooters.
+
+The main follow-ups are Blaster (1983, arcade), a loose sequel that shifts the action into a pseudo-3D rail shooter, and the later reimagining Robotron X / Robotron 64 (1996, PlayStation; 1997, Windows; 1998, N64). One useful anecdote is that Robotron: 2084 became far more iconic than the rest of the line, so the “series” is really built around one arcade classic and a small number of later follow-ups.</CustomColDescription>
+
+<CustomColDescription lang="fr">Robotron doit plutôt être vu comme une petite lignée arcade centrée sur Robotron: 2084 (1982, arcade), le twin-stick shooter majeur de Williams, où il faut sauver des humains face à des vagues infinies de robots dans un futur dystopique. Son identité repose sur une action intense à deux joysticks, une logique de score attack et son influence sur les arena shooters arrivés plus tard.
+
+Les principales suites sont Blaster (1983, arcade), une suite assez libre qui transforme l’action en rail shooter pseudo-3D, ainsi que la réinvention plus tardive Robotron X / Robotron 64 (1996, PlayStation ; 1997, Windows ; 1998, N64). Une anecdote utile est que Robotron: 2084 est devenu bien plus emblématique que le reste de la lignée, si bien que la “série” repose surtout sur un seul grand classique arcade et quelques suites plus tardives.</CustomColDescription>
+
+<CustomColDescription lang="es">Robotron se entiende mejor como una pequeña línea arcade centrada en Robotron: 2084 (1982, arcade), el influyente twin-stick shooter de Williams sobre rescatar humanos de oleadas interminables de robots en un futuro distópico. Su identidad procede de la intensa acción con dos joysticks, el diseño orientado al score attack y la influencia que tuvo sobre los arena shooters posteriores.
+
+Las principales continuaciones son Blaster (1983, arcade), una secuela bastante libre que convierte la acción en un rail shooter pseudo-3D, y la reinterpretación posterior Robotron X / Robotron 64 (1996, PlayStation; 1997, Windows; 1998, N64). Una anécdota útil es que Robotron: 2084 se volvió mucho más icónico que el resto de la línea, por lo que la “serie” se sostiene en realidad sobre un único gran clásico arcade y unas pocas continuaciones tardías.</CustomColDescription>
+
+<CustomColDescription lang="it">Robotron va considerato soprattutto come una piccola linea arcade centrata su Robotron: 2084 (1982, arcade), il celebre twin-stick shooter di Williams incentrato sul salvataggio di esseri umani da ondate infinite di robot in un futuro distopico. La sua identità deriva dall’intensa azione a due joystick, dalla struttura orientata al punteggio e dall’influenza esercitata sui successivi arena shooter.
+
+I principali seguiti sono Blaster (1983, arcade), un seguito piuttosto libero che trasforma l’azione in un rail shooter pseudo-3D, e la reinterpretazione più tarda Robotron X / Robotron 64 (1996, PlayStation; 1997, Windows; 1998, N64). Un aneddoto utile è che Robotron: 2084 è diventato molto più iconico del resto della linea, per cui la “serie” è in pratica costruita attorno a un solo classico arcade e a un piccolo numero di seguiti successivi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Robotron deve ser visto sobretudo como uma pequena linha arcade centrada em Robotron: 2084 (1982, arcade), o marcante twin-stick shooter da Williams sobre resgatar humanos de vagas intermináveis de robôs num futuro distópico. A sua identidade vem da intensa ação com dois joysticks, da lógica de score attack e da influência que exerceu sobre os arena shooters posteriores.
+
+As principais continuações são Blaster (1983, arcade), uma sequela bastante livre que transforma a ação num rail shooter pseudo-3D, e a reinterpretação posterior Robotron X / Robotron 64 (1996, PlayStation; 1997, Windows; 1998, N64). Uma curiosidade útil é que Robotron: 2084 se tornou muito mais icónico do que o resto da linha, pelo que a “série” está na verdade construída em torno de um único grande clássico arcade e de um pequeno número de sequelas posteriores.</CustomColDescription>
+
+<CustomColDescription lang="de">Robotron ist am besten als kleine Arcade-Reihe zu verstehen, die sich um Robotron: 2084 (1982, Arcade) dreht, Williams’ prägendem Twin-Stick-Shooter über die Rettung von Menschen vor endlosen Roboterwellen in einer dystopischen Zukunft. Ihre Identität beruht auf intensiver Zwei-Joystick-Action, Score-Attack-Design und dem Einfluss, den sie auf spätere Arena-Shooter ausübte.
+
+Die wichtigsten Nachfolger sind Blaster (1983, Arcade), eine lose Fortsetzung, die das Spiel in einen pseudo-3D-Rail-Shooter verlagert, sowie die spätere Neuinterpretation Robotron X / Robotron 64 (1996, PlayStation; 1997, Windows; 1998, N64). Eine nützliche Anekdote ist, dass Robotron: 2084 deutlich ikonischer wurde als der Rest der Reihe, sodass die “Serie” im Grunde auf einem einzigen großen Arcade-Klassiker und wenigen späteren Nachfolgern aufbaut.</CustomColDescription>
+
+<CustomColDescription lang="ru">Robotron правильнее рассматривать как небольшую аркадную линию, сосредоточенную вокруг Robotron: 2084 (1982, arcade), знакового twin-stick shooter от Williams о спасении людей от бесконечных волн роботов в антиутопическом будущем. Её идентичность строится на интенсивном управлении двумя джойстиками, score attack-структуре и влиянии, которое игра оказала на более поздние arena shooter.
+
+Основные продолжения - Blaster (1983, arcade), свободное продолжение, переводящее действие в псевдо-3D rail shooter, и более поздняя переработка Robotron X / Robotron 64 (1996, PlayStation; 1997, Windows; 1998, N64). Полезный факт в том, что Robotron: 2084 стала намного более культовой, чем остальная часть линии, поэтому “серия” по сути держится на одном аркадном классике и небольшом числе поздних продолжений.</CustomColDescription>
+
+<CustomColDescription lang="pl">Robotron najlepiej traktować jako niewielką linię arcade skupioną wokół Robotron: 2084 (1982, arcade), przełomowego twin-stick shootera Williams o ratowaniu ludzi przed niekończącymi się falami robotów w dystopijnej przyszłości. Jej tożsamość wynika z intensywnej akcji obsługiwanej dwoma joystickami, konstrukcji score attack i wpływu, jaki wywarła na późniejsze arena shootery.
+
+Najważniejsze kontynuacje to Blaster (1983, arcade), dość luźna kontynuacja przenosząca akcję w stronę pseudo-3D rail shootera, oraz późniejsza reinterpretacja Robotron X / Robotron 64 (1996, PlayStation; 1997, Windows; 1998, N64). Przydatną ciekawostką jest to, że Robotron: 2084 stało się znacznie bardziej ikoniczne niż reszta linii, więc “seria” opiera się w praktyce na jednym wielkim klasyku arcade i kilku późniejszych kontynuacjach.</CustomColDescription>
+
+<CustomColDescription lang="ja">Robotronは、Robotron: 2084 (1982, arcade) を中心とした小規模なarcade作品群として捉えるのが最も自然である。これは、dystopianな未来で無数のrobotの波からhumanを救い出すことをテーマにした、Williamsの代表的なtwin-stick shooterであり、2本のjoystickによる激しい操作感、score attack的な設計、そして後のarena shooterに与えた影響によって個性が形作られている。
+
+主な続編は、pseudo-3Dのrail shooterへと方向転換したBlaster (1983, arcade) と、後年の再構成版である Robotron X / Robotron 64 (1996, PlayStation; 1997, Windows; 1998, N64) である。役立つ逸話として、Robotron: 2084はシリーズ中で圧倒的に象徴的な存在となったため、この“シリーズ”は実質的にひとつのarcade名作と少数の後続作によって成り立っている。</CustomColDescription>
+
+</variables>
+</theme>

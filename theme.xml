@@ -1,0 +1,933 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+Theme  : ULTIMATE-MUSEUM-KOLLECTION
+Author : Nouredine ALLOU
+github : https://github.com/Nouredine16/ultimate-museum-kollection
+-->
+
+<theme defaultView="detailed">
+	<formatVersion>7</formatVersion>
+
+	<!-- ====== -->
+	<!-- SUSSET -->
+	<!-- ====== -->
+	
+	<!-- THEME/BACKGROUND -->
+	<subset name="background" displayName="Theme">
+		<include name="windowsxp" displayName="Windows XP"/>
+		<include name="bluecardboard" displayName="Blue Cardboard"/>
+		<include name="whitemarble"   displayName="White Marble"/>
+		<include name="graywood" displayName="Gray Wood"/>
+		<include name="greengrass" displayName="Green Grass"/>
+		<include name="carbonfiber" displayName="Carbon Fiber"/>
+		<include name="bluehexagons" displayName="Blue Hexagons"/>
+	</subset>
+
+
+	<!-- SYSTEM VIEW -->
+	<subset name="systemview"                 displayName="System View">
+		<include name="system_vertical"       displayName="Vertical">${themePath}/view/system_vertical.xml</include>
+		<include name="system_vertical_r"     displayName="Vertical  (Right)">${themePath}/view/system_vertical_right.xml</include>
+		<include name="system_horizontal"     displayName="Horizontal">${themePath}/view/system_horizontal.xml</include>
+		<include name="system_horizontal_d_h" displayName="Horizontal  (Logo + hardware)">${themePath}/view/system_horizontal_double.xml</include>
+		<include name="system_horizontal_d_f" displayName="Horizontal  (Logo + Figurine)">${themePath}/view/system_horizontal_double_f.xml</include>
+		<include name="system_horizontal_d_c" displayName="Horizontal  (Logo + Controller)">${themePath}/view/system_horizontal_double.xml</include>
+		<include name="system_horizontal_d_m" displayName="Horizontal  (Logo + Media)">${themePath}/view/system_horizontal_double.xml</include>
+		<include name="system_grid_15"        displayName="Grid 15">${themePath}/view/system_grid_15.xml</include>
+		<include name="system_grid_12"        displayName="Grid 12" >${themePath}/view/system_grid_12.xml</include>
+		<include name="system_grid_12_r"      displayName="Grid 12  (Right)">${themePath}/view/system_grid_12_right.xml</include>
+		<include name="system_carousel"       displayName="Carousel">${themePath}/view/system_carousel.xml</include>
+		<include name="system_carousel_r"     displayName="Carousel  (Right)">${themePath}/view/system_carousel_right.xml</include>
+		<include name="system_single_v"       displayName="Single  (Vertical)">${themePath}/view/system_single.xml</include>
+		<include name="system_single_h"       displayName="Single  (Horizontal)">${themePath}/view/system_single.xml</include>
+	</subset>
+
+	<subset name="DisplayHardware" displayName="Display : Hardware">
+		<include name="yes" displayName="Yes"/>
+		<include name="no"  displayName="No"/>
+	</subset>
+
+	<subset name="displaydescription" displayName="Display : Description">
+		<include name="yes" displayName="Yes"/>
+		<include name="no"  displayName="No"/>
+	</subset>
+
+	<subset name="DisplayFigurine" displayName="Display : Figurine">
+		<include name="yes" displayName="Yes"/>
+		<include name="no"  displayName="No"/>
+	</subset>
+
+	<subset name="systemvideo" displayName="Display : Video">
+		<include name="no"  displayName="No"/>
+		<include name="yes" displayName="Yes"/>
+	</subset>
+
+	<subset name="sysimage" displayName="Hardware Representation">
+		<include name="illustration" displayName="Illustration"/>
+		<include name="device" displayName="Device"/>
+	</subset>
+
+	<subset name="museum" displayName="Museum Mode  (Device Only)">
+		<include name="yes" displayName="Yes"/>
+		<include name="no" displayName="No"/>
+	</subset>
+	
+	<subset name="figurine" displayName="Figurine">
+		<include name="default" displayName="Default" />
+		<include name="waifu" displayName="Waifu" />
+	</subset>
+
+	<subset name="VideoShader" displayName="Video  :  Effect">
+		<include name="auto" displayName="Auto"/>
+		<include name="dot" displayName="LCD Pixel Grid"/>
+		<include name="crt_soft" displayName="CRT  (Soft Mask)"/>
+		<include name="crt_rgb" displayName="CRT  (RGB Mask)"/>
+		<include name="crt_Scanline" displayName="CRT  (Scanline)"/>
+		<include name="crt_soft_s" displayName="CRT  (Scanline + Soft Mask)"/>
+		<include name="crt_rgb_s" displayName="CRT  (Scanline + RGB Mask)"/>
+		<include name="off"  displayName="OFF"/>
+	</subset>
+
+	<subset name="VideoCurvature" displayName="Video  :  Curvature">
+		<include name="auto" displayName="Auto"/>
+		<include name="no" displayName="No"/>
+		<include name="yes" displayName="Yes"/>
+	</subset>
+
+	<subset name="VideoReflection" displayName="Video  :  Reflection">
+		<include name="auto" displayName="Auto"/>
+		<include name="no" displayName="No"/>
+		<include name="yes" displayName="Yes"/>
+	</subset>
+
+	<subset name="region" displayName="Region">
+		<include name="eu" displayName="EU"/>
+		<include name="us" displayName="US"/>
+		<include name="jp" displayName="JP"/>
+	</subset>
+
+	<subset name="neogeostyle" displayName="Neo-Geo Style">
+		<include name="aes" displayName="AES (Console)"/>
+		<include name="mvs" displayName="MVS (Arcade)"/>
+	</subset>
+
+	<subset name="SS_ButtonStyle" displayName="Button Style">
+		<include name="position"           displayName="Position"/>
+		<include name="psx_grayscale"      displayName="PSX GrayScale"/>
+		<include name="psx"                displayName="PSX"/>
+		<include name="ps5"                displayName="PS5"/>
+		<include name="oculus"             displayName="Oculus Touch"/>
+		<include name="xbox"               displayName="Xbox"/>
+		<include name="xboxone"            displayName="Xbox One"/>
+		<include name="switch_full_solid"  displayName="Switch Full Solid"/>
+		<include name="switch_solid"       displayName="Switch Solid"/>
+		<include name="switch_outline"     displayName="Switch Outline"/>
+		<include name="snes"               displayName="SNES"/>
+		<include name="6buttons"           displayName="Arcade 6 Buttons"/>
+		<include name="8buttons"           displayName="Arcade 8 Buttons"/>
+	</subset>
+
+
+	<subset name="InterfaceLineColor" displayName="Color : Interface Line">
+		<include name="red_l" displayName="Red  (Light)"/>
+		<include name="red_b" displayName="Red  (Bright)"/>
+		<include name="blue_l" displayName="Blue  (Light)"/>
+		<include name="blue_b" displayName="Blue  (Bright)"/>
+		<include name="green_l" displayName="Green  (Light)"/>
+		<include name="green_b" displayName="Green  (Bright)"/>
+		<include name="yellow_l" displayName="Yellow  (Light)"/>
+		<include name="yellow_b" displayName="Yellow  (Bright)"/>
+		<include name="orange_l" displayName="Orange  (Light)"/>
+		<include name="orange_b" displayName="Orange  (Bright)"/>
+	</subset> 
+
+	<subset name="FrameActivateColor" displayName="Color : Activate Logo">
+		<include name="gold_l" displayName="Gold  (Light)"/>
+		<include name="gold_b" displayName="Gold  (Bright)"/>
+		<include name="blue" displayName="Blue"/>
+		<include name="red" displayName="Red"/>
+		<include name="green" displayName="Green"/>
+		<include name="orange" displayName="Orange"/>
+	</subset> 
+
+	<subset name="ClockColor" displayName="Color : Clock">
+		<include name="blue" displayName="Blue"/>
+		<include name="green" displayName="Green"/>
+		<include name="red" displayName="Red"/>
+		<include name="orange" displayName="Orange"/>
+		<include name="yellow" displayName="Yellow"/>
+	</subset> 
+
+	<subset name="SystemStatColor" displayName="Color : System Statistical Icon">
+		<include name="green" displayName="Green"/>
+		<include name="blue" displayName="Blue"/>
+		<include name="red" displayName="Red"/>
+		<include name="orange" displayName="Orange"/>
+		<include name="yellow" displayName="Yellow"/>
+	</subset> 
+
+	<subset name="GameStatColor" displayName="Color : Game Statistical Icon">
+		<include name="blue" displayName="Blue"/>
+		<include name="green" displayName="Green"/>
+		<include name="red" displayName="Red"/>
+		<include name="orange" displayName="Orange"/>
+		<include name="yellow" displayName="Yellow"/>
+	</subset> 
+
+
+	<!-- ====================== -->
+	<!--    GAME LIST OPTIONS   -->
+	<!-- ====================== -->
+ 	<subset name="gl_GridViewSizeBox" displayName="Size Box" appliesTo="grid,grid_d">
+		<include name="big" displayName="Big"/>
+		<include name="medium" displayName="Medium"/>
+		<include name="small" displayName="Small"/>
+	</subset>
+
+	<subset name="gl_GridViewCursorStyle" displayName="Selector  :  Style" appliesTo="grid,grid_d">
+		<include name="style1" displayName="Cursor Style 1"/>
+		<include name="style2" displayName="Cursor Style 2"/>
+		<include name="style3" displayName="Finger"/>
+	</subset>
+
+	<subset name="gl_GridViewCursorColor" displayName="Selector  :  Color" appliesTo="grid,grid_d">
+		<include name="default" displayName="Default"/>
+		<include name="gold_l" displayName="Gold  (Light)"/>
+		<include name="gold_b" displayName="Gold  (Bright)"/>
+		<include name="blue" displayName="Blue"/>
+		<include name="red" displayName="Red"/>
+		<include name="green" displayName="Green"/>
+		<include name="orange" displayName="Orange"/>
+	</subset>
+
+
+	<subset name="gamevideo" displayName="Display Game Video" appliesTo="detailed,detailed_fig,detailed_b_f,grid_d">
+		<include name="yes" displayName="Yes"/>
+		<include name="no"  displayName="No"/>
+	</subset>
+
+	<subset name="gamevideoloop" displayName="Loop Game Video" appliesTo="detailed,detailed_fig,detailed_b_f,grid_d">
+		<include name="no"  displayName="No"/>
+		<include name="yes" displayName="Yes"/>
+	</subset>
+
+	<subset name="gl_sip" displayName="Information : System Group" appliesTo="detailed,detailed_fig,detailed_b_f,detailed_fa,grid,grid_d">
+		<include name="no"        displayName="Disabled"/>
+		<include name="essential" displayName="Essential Systems (may slightly slow navigation)"/>
+		<include name="all"       displayName="All Systems (may slow navigation)"/>
+	</subset>
+
+	<subset name="gl_acip" displayName="Information : Auto Collection Group" appliesTo="detailed,detailed_fig,detailed_b_f,detailed_fa,grid,grid_d">
+		<include name="no"  displayName="Disabled"/>
+		<include name="yes" displayName="Yes (may slow navigation)"/>
+	</subset>
+
+	<subset name="gl_cip" displayName="Information : Custom Collection Group" appliesTo="detailed,detailed_fig,detailed_b_f,detailed_fa,grid,grid_d">
+		<include name="none" displayName="Disabled"/>
+		<include name="popular" displayName="Popular (≈ 200 collections, may slow navigation)"/>
+		<include name="extended" displayName="Extended (≈ 470 collections, may moderately slow navigation)"/>
+	</subset>
+
+
+
+	<!-- GameList View -->
+	<include>${themePath}/view/gamelist_detailed.xml</include>
+	<include>${themePath}/view/gamelist_detailed_fig.xml</include>
+	<include>${themePath}/view/gamelist_detailed_b_f.xml</include>
+	<include>${themePath}/view/gamelist_detailed_family.xml</include>
+	<include>${themePath}/view/gamelist_grid.xml</include>
+	<include>${themePath}/view/gamelist_grid_d.xml</include>
+
+
+	<!-- System and Auto/Custom Collection Information -->
+	<include>${themePath}/layout/system_information/${SystemThemeLower}.xml</include>
+	<include>${themePath}/layout/auto_collection_information/${SystemThemeLower}.xml</include>
+	<include>${themePath}/layout/custom_collection_information/${SystemThemeLower}.xml</include>
+
+	<!-- GameList System Inforamtion Group and Auto/Custom Collection Inforamtion Group -->
+	<include ifSubset="gl_sip:essential">${themePath}/layout/system_information/_gamelist_group_system_essential.xml</include>
+	<include ifSubset="gl_sip:all">${themePath}/layout/system_information/_gamelist_group_system_all.xml</include>
+	<include ifSubset="gl_acip:yes">${themePath}/layout/auto_collection_information/_gamelist_group_auto_collection.xml</include>
+	<include ifSubset="gl_cip:popular">${themePath}/layout/custom_collection_information/_gamelist_group_custom_collection_popular.xml</include>
+	<include ifSubset="gl_cip:extended">${themePath}/layout/custom_collection_information/_gamelist_group_custom_collection_extended.xml</include>
+
+	<!-- Layout -->
+	<include>${themePath}/view/system_common.xml</include>
+	<include>${themePath}/view/gamelist_common.xml</include>
+	<include>${themePath}/layout/game_region.xml</include>
+
+
+
+	<!-- ========== -->
+	<!--  VARIABLE  -->
+	<!-- ========== -->
+	<variables>
+		<var_InterfaceLineColor ifSubset="InterfaceLineColor:red_l">FF1A1A</var_InterfaceLineColor>
+		<var_InterfaceLineColor ifSubset="InterfaceLineColor:red_b">F20A00</var_InterfaceLineColor>
+		<var_InterfaceLineColor ifSubset="InterfaceLineColor:blue_l">2F5FD0</var_InterfaceLineColor>
+		<var_InterfaceLineColor ifSubset="InterfaceLineColor:blue_b">005BEA</var_InterfaceLineColor>
+		<var_InterfaceLineColor ifSubset="InterfaceLineColor:green_l">00D030</var_InterfaceLineColor>
+		<var_InterfaceLineColor ifSubset="InterfaceLineColor:green_b">00FF00</var_InterfaceLineColor>
+		<var_InterfaceLineColor ifSubset="InterfaceLineColor:yellow_l">BF9F1C</var_InterfaceLineColor>
+		<var_InterfaceLineColor ifSubset="InterfaceLineColor:yellow_b">FFD700</var_InterfaceLineColor>
+		<var_InterfaceLineColor ifSubset="InterfaceLineColor:orange_l">F05000</var_InterfaceLineColor>
+		<var_InterfaceLineColor ifSubset="InterfaceLineColor:orange_b">FF4500</var_InterfaceLineColor>
+
+		<var_FrameActivateColor ifSubset="FrameActivateColor:gold_l">FBE482</var_FrameActivateColor>
+		<var_FrameActivateColor ifSubset="FrameActivateColor:gold_b">D8C844</var_FrameActivateColor>
+		<var_FrameActivateColor ifSubset="FrameActivateColor:blue">3082CE</var_FrameActivateColor>
+		<var_FrameActivateColor ifSubset="FrameActivateColor:red">FF4444</var_FrameActivateColor>
+		<var_FrameActivateColor ifSubset="FrameActivateColor:green">43A85B</var_FrameActivateColor>
+		<var_FrameActivateColor ifSubset="FrameActivateColor:orange">F4A340</var_FrameActivateColor>
+
+		<var_ClockColor ifSubset="ClockColor:blue">5B9CEA</var_ClockColor>
+		<var_ClockColor ifSubset="ClockColor:green">2FAF42</var_ClockColor>
+		<var_ClockColor ifSubset="ClockColor:red">F44336</var_ClockColor>
+		<var_ClockColor ifSubset="ClockColor:orange">FF6A00</var_ClockColor>
+		<var_ClockColor ifSubset="ClockColor:yellow">F0D94C</var_ClockColor>
+
+		<var_SystemStatColor ifSubset="SystemStatColor:green">6AA974</var_SystemStatColor>
+		<var_SystemStatColor ifSubset="SystemStatColor:blue">5B9CEA</var_SystemStatColor>
+		<var_SystemStatColor ifSubset="SystemStatColor:red">FF4444</var_SystemStatColor>
+		<var_SystemStatColor ifSubset="SystemStatColor:orange">F4A340</var_SystemStatColor>
+		<var_SystemStatColor ifSubset="SystemStatColor:yellow">FBE482</var_SystemStatColor>
+
+		<var_GameStatColor ifSubset="GameStatColor:blue">5B9CEA</var_GameStatColor>
+		<var_GameStatColor ifSubset="GameStatColor:green">6AA974</var_GameStatColor>
+		<var_GameStatColor ifSubset="GameStatColor:red">FF4444</var_GameStatColor>
+		<var_GameStatColor ifSubset="GameStatColor:orange">F4A340</var_GameStatColor>
+		<var_GameStatColor ifSubset="GameStatColor:yellow">FBE482</var_GameStatColor>
+
+		<textColour ifSubset="listcolour:black">000000</textColour>
+		<textColour ifSubset="listcolour:white">969696</textColour>
+
+		<NeoGeoMVS ifSubset="neogeostyle:mvs">mvs</NeoGeoMVS>
+		<NeoGeoMVS ifSubset="neogeostyle:aes">aes</NeoGeoMVS>
+
+		<VarFigurineStyle ifSubset="figurine:default">default</VarFigurineStyle>
+		<VarFigurineStyle ifSubset="figurine:waifu">waifu</VarFigurineStyle>
+
+
+	<Var_SysGrpEssential ifSubset="gl_sip:essential">abuse;amiga1200;amiga500;atari800;atarijaguarcd;bstone;cannonball;catacomb;cavestory;cdogs;cgenius;corsixth;cplus4;devilutionx;
+doom3;dxx-rebirth;easyrpg;ecwolf;eduke32;etlegacy;fallout1-ce;fallout2-ce;fds;fury;gameandwatch;gong;halflife;hcl;hurrican;jazz2;jkdf2;jknight;lutro;megadrive-msu;megadrive;mohaa;mrboom;odcommander;opengoal;
+openjazz;pico;prboom;quake;quake2;quake3;raze;reminiscence;rott;rtcw;satellaview;sdlpop;sega32x;sgb-msu1;sgb;solarus;sonic-mania;sonic3-air;sonicretro;snes-msu1;sufami;superbroswar;theforceengine;
+thextech;traider;tyrian;uqm;uzdoom;windows_installers;xegs;xrick;zeldac</Var_SysGrpEssential>
+
+	<Var_Popular ifSubset="gl_cip:popular || gl_cip:extended">ace attorney;ace combat;air combat;activision;after burner;animal crossing;dōbutsu no mori;arc system;arc system works;arkanoid;aof;art of fighting;ryūko no ken;
+assassin's creed;assassins creed;assassin creed;assassin s creed;asterix;astérix;atari;atlus;b.c. kid;bc kid;b c kid;bc. kid;bonk;b.c.;back to the future;bandai namco;bandai namco entertainment;banjo kazooie;banjo-kazooie;
+banjokazooie;bare knuckle;streets of rage;bat man;batman;battleship;battletoads;bayonetta;blazblue;blizzard;blizzard entertainment;bloody roar;bomberman;breath of fire;bubble bobble;burnout;call of duty;cannon fodder;capcom;
+captain tsubasa;castlevania;chrono trigger;commander keen;conker;contra;probotector;cotton;crash bandicoot;crazy taxi;crysis;darius;dark souls;data east;daytona usa;dead or alive;deadpool;deathsmiles;devil may cry;dmc;diablo;
+digimon;digital monster;disney;donkey kong;dodonpachi;donpachi;doom;double dragon;dr mario;dr. mario;dragon ball;dragonball;dragon ball z;dragonball z;dragon quest;duck tales;ducktales;duke nukem;dynasty warriors;
+shin sangokumusou;earthworm;earthworm jim;eidos interactive;eidos;ea;electronic arts;enix;epic games;epic megagames;esp ra.de.;esp rade;esp ra de;espgaluda;f1;f zero;f-zero;fzero;fable;fallout;far cry;fatal fury;
+garou densetsu;garou - mark of the wolves;fifa;final fantasy;final fight;fire emblem;fist of the north star;hokuto no ken;forza;frogger;fullmetal alchemist;hagane no renkinjutsushi;galaga;galaxian;game and watch gallery;
+game & watch gallery;game boy gallery;gauntlet;ghost'n goblins;ghostn goblins;ghost n goblins;ghosts & goblins;ghosts and goblins;ghosts n goblins;ghosts'n goblins;ghostsn goblins;ghosts 'n goblins;ghouls 'n ghosts;
+ghouls n ghosts;ghouls and ghosts;ghouls & ghosts;god of war;gradius;salamander;life force;nemesis;gran turismo;grand theft auto;gta;guilty gear;half-life;halo;hang-on;harvest moon;story of seasons;hello kitty;hudson;
+hudson soft;hulk;incredible hulk;the incredible hulk;incredible hulk, the;inazuma eleven;indiana jones;infogrames;jak & daxter;jak and daxter;jet set radio;jet grind radio;jojo's bizarre adventure;killer instinct;kirby;koei;
+konami;kunio-kun;kunio kun;kuniokun;river city;renegade;lego;lucky luke;mario;mario & luigi;mario and luigi;mario kart;mario party;mario strikers;mario tennis;marvel vs capcom;marvel vs. capcom;marvel versus capcom;megaman;
+rock man;rockman;mega man;metal gear;metal slug;metroid;microprose;midway games inc.;midway games inc;midway games;midway;monster hunter;mortal kombat;mk;namco;nba jam;need for speed;ninja gaiden;ninja ryukenden;nintendo;
+oddworld;out run;outrun;pac man;pac-man;pacman;panzer dragoon;paper mario;parodius;persona;pokemon;pokémon;pocket monsters;prince of persia;psygnosis;puyo puyo;quake;r type;r-type;rtype;raiden;rayman;red dead;
+red dead redemption;resident evil;biohazard;ridge racer;sailor moon;bishoujo senshi sailor moon;saint seiya;samurai shodown;samurai spirits;sd gundam;sega;sega rally;shinobi;silent hill;simcity;simpsons;the simpsons;
+simpsons, the;snk;snk vs capcom;snk vs. capcom;snk versus capcom;sonic the hedgehog;sonic;soul edge;soulcalibur;soul blade;space invaders;spider man;spider-man;spiderman;square;squaresoft;square enix;ssx;star fox;starwing;
+lylat wars;star ocean;star wars;starcraft;street fighter;suikoden;sunsoft;super mario bros;super mario bros.;super smash bros;super smash bros.;taito;tecmo;teenage mutant ninja turtles;the teenage mutant ninja turtles;tmnt;
+teenage mutant ninja turtles, the;tekken;tetris;avengers;the avengers;avengers, the;the elder scrolls;king of fighters;kof;the king of fighters;king of fighters, the;last blade;the last blade;last blade, the;legend of zelda;
+the legend of zelda;legend of zelda, the;zelda;time crisis;tomb raider;ubisoft;valis;virgin;virgin games;virgin interactive;virgin interactive entertainment;virtua fighter;virtua tennis;power smash;warcraft;wario;wipeout;
+wolfenstein;wonder boy;the x men;the x-men;the xmen;x men;x-men;xmen;x men, the;x-men, the;xmen, the;xenoblade;xenoblade chronicles;xenosaga;yakuza;like a dragon;yoshi;ys;yu-gi-oh!</Var_Popular>
+
+	<Var_Extended ifSubset="gl_cip:extended">1080;1080°;2k;2k games;3x3 eyes;505 games;acclaim entertainment;acclaim;accolade;actraiser;advance wars;adventure island;aero fighters;sonic wings;age of empires;aladdin;aleste;
+power strike;musha;alex kidd;alice in wonderland;alien;alone in the dark;altered beast;jūōki;amiga;angry birds;animaniacs;anno;aoki okami to shiroki mejika;ōkami;okami;ōkamiden;aoki ōkami to shiroki mejika;ape escape;
+saru getchu;area 51;armored core;army men;ashita no joe;asteroids;astro boy;avatar - the last airbender;avatar the last airbender;baldur gate;baldur's gate;baldurs gate;baldur s gate;barbie;battle arena toshinden;
+battlefield;battletech;battletech-mechwarrior;battletech mechwarrior;battletechmechwarrior;battletech - mechwarrior;mechwarrior;ben 10;berserk;beyblade;bishi bashi;blade runner;blaster master;bleach;bloodrayne;
+board games;boktai;borderlands;boulder dash;broderbund;broderbund software;brøderbund;brøderbund software;brandish;breakout;broken sword;bubble ghost;bubsy;bugs bunny;burger time;burgertime;buzz!;buzz;call of juarez;
+captain america;carmen sandiego;cars;cartoon network;cave story;cd projekt;centipede;chase h q;chase h.q.;chase hq;chibi-robo;chibi robo;chibirobo;chibi-robo!;chibi robo!;chibirobo!;choplifter;civilization;codemasters;
+commandos;counter strike;counter-strike;counterstrike;croc;cruis n;cruis'n;cruisn;crystal dynamics;crystaldynamics;cybernoid;daffy duck;dance dance revolution;darksiders;darkstalkers;dave mirra;dead cells;dead island;
+dead space;delta force;descent;desperados;destroy all humans;destroy all humans!;destruction derby;detective conan;case closed;deus ex;dig dug;dino crisis;dirt;discworld;disgaea;doctor who;donald duck;dora;
+dora the explorer;doraemon;dracula;dragon slayer;dragonlance;driver;dune;dungeons & dragons;dungeons and dragons;earth defense force;chikyū bōeigun;elevator action;elvira;everquest;excitebike;extreme-g;extreme g;extremeg;
+xgra - extreme-g racing association;xgra - extreme g racing association;xgra - extremeg racing association;farming simulator;fast and furious;fast & furious;the fast and the furious;the fast & the furious;
+fast and the furious;fast and the furious, the;fast & the furious;fast & the furious, the;fight night;fire pro wrestling;flashback;flashback - the quest for identity;flatout;football manager;forgotten worlds;lost worlds;
+frankenstein;front mission;gex;ghost in the shell;kōkaku kidōtai;ghostbusters;godzilla;golden axe;golden sun;gremlin;gremlin graphics;gremlin industries;gremlin interactive;growlanser;guitar hero;gundam;hannah montana;
+harry potter;hitman;house of the dead;the house of the dead;house of the dead, the;hunter x hunter;hunter × hunter;ibara;initial d;inuyasha;iron man;iron-man;ironman;jaleco;007;007 james bond;james bond 007;james pond;
+joe & mac;joe and mac;caveman ninja;judge dredd;jurassic park;kid icarus;klonoa;legacy of kain;lemmings;level 5;level-5;level5;lode runner;lucasarts;lucasfilm games;luigi's mansion;marvel;medal of honor;micro machines;
+microsoft gaming;microsoft studios;microsoft game studios;microsoft;might & magic;might and magic;minecraft;mobile suit gundam;monkey island;naruto;nba 2k;nights;nis america;one piece;onimusha;operation wolf;
+rainbow islands;parasol stars;perfect dark;phantasy star;pikmin;pinball fx;pinballfx;pirates of the caribbean;pixar;point blank;gun bullet;popeye;portal;postal;power rangers;power stone;prehistorik;primal rage;
+pro evolution soccer;winning eleven;professor layton;project diva;project zero;project zero - fatal frame;project zero fatal frame;fatal frame;punch out;punch out!;punch out!!;punch-out;punchout;punch-out!;punchout!;
+punch-out!!;punchout!!;rambo;rampage;ranma;ranma 1,2;ranma 12;ranma 1-2;ranma 1 2;ranma ½;ratchet and clank;ratchet & clank;record of lodoss war;rival schools;justice gakuen;robocop;rock band;rockstar;rockstar games;
+rocky balboa;rocky;romancing saga;rugrats;rune factory;rush;sakura wars;sakura taisen;sam & max;sam and max;samba de amigo;scooby doo;scooby doo!;scooby-doo;scoobydoo;scooby-doo!;scoobydoo!;scrabble;scribblenauts;serious sam;
+sesame street;shadowrun;shaman king;shantae;shenmue;shikigami no shiro;castle of shikigami;shining force;shrek;silent scope;singstar;skylanders;sly cooper;sly raccoon;snoopy;sokoban;solomon key;solomon's key;solomons key;
+solomon s key;fire 'n ice;fire n ice;south park;space ace;space adventure cobra;cobra;space harrier;space quest;spawn;speedball;spelunky;spirou;splatterhouse;spongebob squarepants;spongebob;spy hunter;spyro;star soldier;
+star trek;street fighter ex;strider;strikers 1945;strikers 1999;stronghold;sudoku;summon night;super monkey ball;super puzzle fighter;super robot wars;super man;superman;swat;syberia;syphon filter;blues brothers;
+the blues brothers;blues brothers, the;flintstones;the flintstones;flintstones, the;sims;the sims;sims, the;thunder force;lightening force;toy story;the transformers;transformers;transformers, the;ufo;x-com;x com;xcom;
+ufo - enemy unknown;x-com - ufo defense;x com - ufo defense;xcom - ufo defense;uncharted;valve;valve corporation;warner bros;warner bros games;warner bros.;warner bros. games;worms</Var_Extended>
+
+		<SystemThemeLower>${system.theme}.lower()</SystemThemeLower>
+
+		<!-- Screen Background -->
+		<var_Background ifSubset="background:whitemarble"  >${themePath}/art/ui/element/bg_white_marble.png</var_Background>
+		<var_Background ifSubset="background:bluecardboard">${themePath}/art/ui/element/bg_blue_cardboard.png</var_Background>
+		<var_Background ifSubset="background:greengrass"   >${themePath}/art/ui/element/bg_green_grass.png</var_Background>
+		<var_Background ifSubset="background:graywood"     >${themePath}/art/ui/element/bg_gray_wood.png</var_Background>
+		<var_Background ifSubset="background:carbonfiber"  >${themePath}/art/ui/element/bg_carbon_fiber.png</var_Background>
+		<var_Background ifSubset="background:bluehexagons" >${themePath}/art/ui/element/bg_blue_hexagons.png</var_Background>
+		<var_Background ifSubset="background:windowsxp"    >${themePath}/art/ui/element/bg_windows_xp.png</var_Background>
+
+		<!-- Landscape Frame -->
+		<var_Frame ifSubset="background:whitemarble"  >${themePath}/art/ui/element/frame_white_marble.png</var_Frame>
+		<var_Frame ifSubset="background:bluecardboard">${themePath}/art/ui/element/frame_blue_cardboard.png</var_Frame>
+		<var_Frame ifSubset="background:greengrass"   >${themePath}/art/ui/element/frame_green_grass.png</var_Frame>
+		<var_Frame ifSubset="background:graywood"     >${themePath}/art/ui/element/frame_gray_wood.png</var_Frame>
+		<var_Frame ifSubset="background:carbonfiber"  >${themePath}/art/ui/element/frame_carbon_fiber.png</var_Frame>
+		<var_Frame ifSubset="background:bluehexagons" >${themePath}/art/ui/element/frame_blue_hexagons.png</var_Frame>
+		<var_Frame ifSubset="background:windowsxp"    >${themePath}/art/ui/element/frame_windows_xp.png</var_Frame>
+
+		<!-- Portrait Frame -->
+		<var_FrameV ifSubset="background:whitemarble"  >${themePath}/art/ui/element/frame_white_marble_v.png</var_FrameV>
+		<var_FrameV ifSubset="background:bluecardboard">${themePath}/art/ui/element/frame_blue_cardboard_v.png</var_FrameV>
+		<var_FrameV ifSubset="background:greengrass"   >${themePath}/art/ui/element/frame_green_grass_v.png</var_FrameV>
+		<var_FrameV ifSubset="background:graywood"     >${themePath}/art/ui/element/frame_gray_wood_v.png</var_FrameV>
+		<var_FrameV ifSubset="background:carbonfiber"  >${themePath}/art/ui/element/frame_carbon_fiber_v.png</var_FrameV>
+		<var_FrameV ifSubset="background:bluehexagons" >${themePath}/art/ui/element/frame_blue_hexagons_v.png</var_FrameV>
+		<var_FrameV ifSubset="background:windowsxp"    >${themePath}/art/ui/element/frame_windows_xp_v.png</var_FrameV>
+
+		<!-- Logo Background Opacity : Deactivate -->
+		<var_LogoBackgroundOpaDeactivate ifSubset="background:whitemarble"  >0.6</var_LogoBackgroundOpaDeactivate>
+		<var_LogoBackgroundOpaDeactivate ifSubset="background:bluecardboard">0.3</var_LogoBackgroundOpaDeactivate>
+		<var_LogoBackgroundOpaDeactivate ifSubset="background:greengrass"   >0.5</var_LogoBackgroundOpaDeactivate>
+		<var_LogoBackgroundOpaDeactivate ifSubset="background:graywood"     >0.5</var_LogoBackgroundOpaDeactivate>
+		<var_LogoBackgroundOpaDeactivate ifSubset="background:carbonfiber"  >0.4</var_LogoBackgroundOpaDeactivate>
+		<var_LogoBackgroundOpaDeactivate ifSubset="background:bluehexagons" >0.4</var_LogoBackgroundOpaDeactivate>
+		<var_LogoBackgroundOpaDeactivate ifSubset="background:windowsxp"    >0.6</var_LogoBackgroundOpaDeactivate>
+
+		<!-- Logo Background Opacity : Activate -->
+		<var_LogoBackgroundOpaActivate ifSubset="background:whitemarble"  >0.8</var_LogoBackgroundOpaActivate>
+		<var_LogoBackgroundOpaActivate ifSubset="background:bluecardboard">0.5</var_LogoBackgroundOpaActivate>
+		<var_LogoBackgroundOpaActivate ifSubset="background:greengrass"   >0.7</var_LogoBackgroundOpaActivate>
+		<var_LogoBackgroundOpaActivate ifSubset="background:graywood"     >0.7</var_LogoBackgroundOpaActivate>
+		<var_LogoBackgroundOpaActivate ifSubset="background:carbonfiber"  >0.6</var_LogoBackgroundOpaActivate>
+		<var_LogoBackgroundOpaActivate ifSubset="background:bluehexagons" >0.6</var_LogoBackgroundOpaActivate>
+		<var_LogoBackgroundOpaActivate ifSubset="background:windowsxp"    >0.8</var_LogoBackgroundOpaActivate>
+
+
+		<!-- System Video Reflection -->
+		<var_SysViewReflEnabled>false</var_SysViewReflEnabled>
+		<var_SysViewReflEnabled ifSubset="VideoReflection:yes">true</var_SysViewReflEnabled>
+		<var_SysViewReflEnabled ifSubset="VideoReflection:auto,DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes,
+										systemview:system_horizontal">true</var_SysViewReflEnabled>
+
+		<var_SysViewReflEnabled ifSubset="VideoReflection:auto,DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no,
+										systemview:system_vertical|system_vertical_r|system_carousel|system_carousel_r|system_horizontal|system_single_v|system_single_h">true</var_SysViewReflEnabled>
+
+		<var_SysViewReflEnabled ifSubset="VideoReflection:auto,DisplayHardware:yes,displaydescription:no,DisplayFigurine:no,
+										systemview:system_horizontal|system_single_v|system_single_h">true</var_SysViewReflEnabled>
+
+		<var_SysViewReflEnabled ifSubset="VideoReflection:auto,DisplayHardware:no,displaydescription:yes,DisplayFigurine:yes,
+										systemview:system_vertical|system_vertical_r|system_carousel|system_carousel_r|system_horizontal|system_horizontal_d_h|system_horizontal_d_c|system_horizontal_d_m|system_single_v|system_single_h">true</var_SysViewReflEnabled>
+
+		<var_SysViewReflEnabled ifSubset="VideoReflection:auto,DisplayHardware:no,displaydescription:yes,DisplayFigurine:no,
+										systemview:system_vertical|system_vertical_r|system_carousel|system_carousel_r|system_horizontal|system_horizontal_d_h|system_horizontal_d_c|system_horizontal_d_m|system_single_v|system_single_h">true</var_SysViewReflEnabled>
+
+		<var_SysViewReflEnabled ifSubset="VideoReflection:auto,DisplayHardware:no,displaydescription:no,DisplayFigurine:yes,
+										systemview:system_vertical|system_vertical_r|system_carousel|system_carousel_r|system_horizontal|system_horizontal_d_h|system_horizontal_d_c|system_horizontal_d_m|system_single_v|system_single_h">true</var_SysViewReflEnabled>
+
+		<var_SysViewReflEnabled ifSubset="VideoReflection:auto,DisplayHardware:no,displaydescription:no,DisplayFigurine:no,
+										systemview:system_vertical|system_vertical_r|system_carousel|system_carousel_r|system_horizontal|system_horizontal_d_h|system_horizontal_d_c|system_horizontal_d_m|system_single_v|system_single_h">true</var_SysViewReflEnabled>
+
+		<var_SysViewReflEnabled ifSubset="VideoReflection:auto,DisplayHardware:no,
+										systemview:system_horizontal_d_f">true</var_SysViewReflEnabled>
+
+		<!-- GameList Grid View Boxart -->
+		<var_GameListViewBoxart>portrait</var_GameListViewBoxart>
+		<var_GameListViewBoxart if="${system.theme}=='3do' || ${system.theme}=='3ds' || ${system.theme}=='amigacd32' || ${system.theme}=='cdi' || ${system.theme}=='coco' || ${system.theme}=='dreamcast' ||
+									${system.theme}=='fds' || ${system.theme}=='gb' || ${system.theme}=='gb2players' || ${system.theme}=='gba' || ${system.theme}=='gbc' || ${system.theme}=='gbc2players' ||
+									${system.theme}=='n64dd' || ${system.theme}=='nds' || ${system.theme}=='neogeocd' || ${system.theme}=='ngp' || ${system.theme}=='ngpc' || ${system.theme}=='pcengine' ||
+									${system.theme}=='pce-cd' || ${system.theme}=='pico' ||	${system.theme}=='pokemini' || ${system.theme}=='psx' || ${system.theme}=='sgb' || ${system.theme}=='sgb-msu1' ||
+									${system.theme}=='snes-msu1' || ${system.theme}=='supergrafx' || ${system.theme}=='virtualboy'">square</var_GameListViewBoxart>
+
+		<var_GameListViewBoxart if="${system.theme}=='3dsen' || ${system.theme}=='apfm1000' || ${system.theme}=='atom' || ${system.theme}=='cgenie' || ${system.theme}=='loopy' || ${system.theme}=='psp' ||
+									${system.theme}=='psvita' || ${system.theme}=='pv1000' || ${system.theme}=='satellaview' || ${system.theme}=='saturn' || ${system.theme}=='sufami' ||
+									${system.theme}=='switch'">portrait_slim</var_GameListViewBoxart>
+
+		<var_GameListViewBoxart if="${system.theme}=='gameandwatch' || ${system.theme}=='gamepock' || ${system.theme}=='gp32' || ${system.theme}=='screenshots' || ${system.theme}=='megaduck' ||${system.theme}=='scv' ||
+									${system.theme}=='vgmplay' || ${system.theme}=='vircon32'">landscape</var_GameListViewBoxart>
+
+		<!-- GameList Grid View Cursor Style -->
+		<var_GridViewCursorStyle ifSubset="gl_GridViewCursorStyle:style1">selector_style_1</var_GridViewCursorStyle>
+		<var_GridViewCursorStyle ifSubset="gl_GridViewCursorStyle:style2">selector_style_2</var_GridViewCursorStyle>
+		<var_GridViewCursorStyle ifSubset="gl_GridViewCursorStyle:style3">selector_style_3</var_GridViewCursorStyle>
+
+		<!-- GameList Grid View Cursor Color -->
+		<var_GridViewCursorColor ifSubset="gl_GridViewCursorColor:default">FFFFFF</var_GridViewCursorColor>
+		<var_GridViewCursorColor ifSubset="gl_GridViewCursorColor:gold_l">FBE482</var_GridViewCursorColor>
+		<var_GridViewCursorColor ifSubset="gl_GridViewCursorColor:gold_b">D8C844</var_GridViewCursorColor>
+		<var_GridViewCursorColor ifSubset="gl_GridViewCursorColor:blue">3082CE</var_GridViewCursorColor>
+		<var_GridViewCursorColor ifSubset="gl_GridViewCursorColor:red">FF4444</var_GridViewCursorColor>
+		<var_GridViewCursorColor ifSubset="gl_GridViewCursorColor:green">43A85B</var_GridViewCursorColor>
+		<var_GridViewCursorColor ifSubset="gl_GridViewCursorColor:orange">F4A340</var_GridViewCursorColor>
+	</variables>
+
+
+
+
+	<!-- ============================ -->
+	<!-- SCREEN BACKGROUND AND FOOTER -->
+	<!-- ============================ -->
+	<customView name="detailed,detailed_fig,detailed_b_f,detailed_fa,grid,grid_d,system">
+
+		<!-- Background Image -->
+		<image name="ScreenBackground" extra="true">
+			<origin>0 0</origin>
+			<pos>0 0</pos>
+			<maxSize>1 1</maxSize>
+			<path>${var_Background}</path>
+			<zIndex>1</zIndex>
+		</image>
+		
+		<!-- Background opacity -->
+		<image name="ScreenBackgroundOpacity" extra="true">
+			<origin>0 0</origin>
+			<pos>0 0</pos>
+			<size>1 0.938</size>
+			<path>${themePath}/art/ui/element/black.png</path>
+			<opacity>0.4</opacity>
+			<opacity ifSubset="background:whitemarble">0.4</opacity>
+			<opacity ifSubset="background:bluecardboard">0.3</opacity>
+			<opacity ifSubset="background:greengrass">0.4</opacity>
+			<opacity ifSubset="background:graywood">0.1</opacity>
+			<opacity ifSubset="background:carbonfiber">0.1</opacity>
+			<opacity ifSubset="background:bluehexagons">0.5</opacity>
+			<opacity ifSubset="background:windowsxp">0.1</opacity>
+			<opacity ifSubset="background:test">0.0</opacity>
+			<zIndex>2</zIndex>
+		</image>
+
+		<!-- Footer opacity -->
+		<image name="FooterOpacity" extra="true">
+			<path>${themePath}/art/ui/element/black.png</path>
+			<origin>0 0</origin>
+			<pos>0 0.94</pos>
+			<size>1 0.06</size>
+			<opacity>0.9</opacity>
+			<zIndex>3</zIndex>
+		</image>
+	
+		<!-- Footer line -->
+		<image name="FooterLine" extra="true">
+			<path>${themePath}/art/ui/element/space.png</path>
+			<color>${var_InterfaceLineColor}</color>
+			<origin>0 0</origin>
+			<pos>0 0.938</pos>
+			<size>1 0.005</size>
+			<zIndex>4</zIndex>
+		</image>
+	</customView>
+
+
+
+
+
+	<view name="screen">
+	
+		<!-- Controller -->
+		<controllerActivity name="controllerActivity">
+			<imagePath>${themePath}/art/ui/button/position/controller.png</imagePath>
+			<pos>0.905 0.956</pos>
+			<pos if="!${global.clock}">0.945 0.956</pos>
+			<size>0.030 0.030</size>
+			<color>FFFFFF90</color>
+			<activityColor>A0A0FFC0</activityColor>
+			<hotkeyColor>F44336</hotkeyColor>
+			<horizontalAlignment>right</horizontalAlignment>
+			<zIndex>4</zIndex>
+		</controllerActivity>
+
+		<controllerActivity name="controllerActivity" ifSubset="SS_ButtonStyle:psx_grayscale">
+			<imagePath>${themePath}/art/ui/button/psx_grayscale/controller.svg</imagePath>
+			<size>0.028 0.028</size>
+			<itemSpacing>0.004</itemSpacing>
+		</controllerActivity>
+
+		<controllerActivity name="controllerActivity" ifSubset="SS_ButtonStyle:psx">
+			<imagePath>${themePath}/art/ui/button/psx/controller.svg</imagePath>
+			<size>0.028 0.028</size>
+			<itemSpacing>0.004</itemSpacing>
+		</controllerActivity>
+
+		<controllerActivity name="controllerActivity" ifSubset="SS_ButtonStyle:ps5">
+			<imagePath>${themePath}/art/ui/button/ps5/controller.svg</imagePath>
+			<size>0.028 0.028</size>
+			<itemSpacing>0.004</itemSpacing>
+		</controllerActivity>
+
+		<controllerActivity name="controllerActivity" ifSubset="SS_ButtonStyle:oculus">
+			<imagePath>${themePath}/art/ui/button/oculus/controller.svg</imagePath>
+			<size>0.028 0.028</size>
+			<itemSpacing>0.004</itemSpacing>
+		</controllerActivity>
+
+		<controllerActivity name="controllerActivity" ifSubset="SS_ButtonStyle:xbox">
+			<imagePath>${themePath}/art/ui/button/xbox/controller.svg</imagePath>
+			<size>0.028 0.028</size>
+			<itemSpacing>0.004</itemSpacing>
+		</controllerActivity>
+
+		<controllerActivity name="controllerActivity" ifSubset="SS_ButtonStyle:xboxone">
+			<imagePath>${themePath}/art/ui/button/xboxone/controller.svg</imagePath>
+			<size>0.028 0.028</size>
+			<itemSpacing>0.004</itemSpacing>
+		</controllerActivity>
+
+		<controllerActivity name="controllerActivity" ifSubset="SS_ButtonStyle:switch_full_solid">
+			<imagePath>${themePath}/art/ui/button/switch_full_solid/controller.png</imagePath>
+			<size>0.028 0.028</size>
+			<itemSpacing>0.004</itemSpacing>
+		</controllerActivity>
+
+		<controllerActivity name="controllerActivity" ifSubset="SS_ButtonStyle:switch_solid">
+			<imagePath>${themePath}/art/ui/button/switch_solid/controller.png</imagePath>
+			<size>0.028 0.028</size>
+			<itemSpacing>0.004</itemSpacing>
+		</controllerActivity>
+
+		<controllerActivity name="controllerActivity" ifSubset="SS_ButtonStyle:switch_outline">
+			<imagePath>${themePath}/art/ui/button/switch_outline/controller.png</imagePath>
+			<size>0.028 0.028</size>
+			<itemSpacing>0.004</itemSpacing>
+		</controllerActivity>
+
+		<controllerActivity name="controllerActivity" ifSubset="SS_ButtonStyle:snes">
+			<imagePath>${themePath}/art/ui/button/snes/controller.svg</imagePath>
+			<pos>0.906 0.956</pos>
+			<pos if="!${global.clock}">0.946 0.956</pos>
+			<size>0.027 0.027</size>
+			<itemSpacing>0.005</itemSpacing>
+		</controllerActivity>
+
+		<controllerActivity name="controllerActivity" ifSubset="SS_ButtonStyle:6buttons">
+			<pos>0.900 0.956</pos>
+			<pos if="!${global.clock}">0.940 0.956</pos>
+			<imagePath>${themePath}/art/ui/button/6buttons/controller.svg</imagePath>
+			<itemSpacing>-0.001</itemSpacing>
+		</controllerActivity>
+
+		<controllerActivity name="controllerActivity" ifSubset="SS_ButtonStyle:8buttons">
+			<pos>0.900 0.956</pos>
+			<pos if="!${global.clock}">0.940 0.956</pos>
+			<imagePath>${themePath}/art/ui/button/8buttons/controller.svg</imagePath>
+			<itemSpacing>-0.001</itemSpacing>
+		</controllerActivity>
+
+
+
+		<!-- Network -->
+		<batteryIndicator name="batteryIndicator">
+			<pos>0.922 0.953</pos>
+			<pos if="!${global.clock}">0.963 0.953</pos>
+		</batteryIndicator>
+
+        <text name="clock">
+            <pos>1 1</pos>
+        </text>
+	</view>
+
+
+
+	<!-- BUTTON STYLE -->
+	<customView name="system">
+		<helpsystem name="help">
+			<origin>0.5 0</origin>
+			<pos>0.44 0.958</pos>
+			<textColor>FFFFFF</textColor>
+			<iconColor>FFFFFF</iconColor>
+			<fontSize>0.030</fontSize>
+		</helpsystem>
+	</customView>
+
+	<customView name="detailed,detailed_fig,detailed_b_f,detailed_fa,grid,grid_d">
+		<helpsystem name="help">
+			<textColor>FFFFFF</textColor>
+			<iconColor>FFFFFF</iconColor>
+			<pos>0.008 0.959</pos>
+			<fontSize>0.024</fontSize>
+			<fontSize ifSubset="SS_ButtonStyle:snes">0.023</fontSize>
+			</helpsystem>
+	</customView>
+
+
+	<customView name="system,detailed,detailed_fig,detailed_b_f,detailed_fa,grid,grid_d">
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:position">
+			<iconA>${themePath}/art/ui/button/position/a.svg</iconA>
+			<iconB>${themePath}/art/ui/button/position/b.svg</iconB>
+			<iconX>${themePath}/art/ui/button/position/x.svg</iconX>
+			<iconY>${themePath}/art/ui/button/position/y.svg</iconY>
+		</helpsystem>
+
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:psx_grayscale">
+			<iconA>${themePath}/art/ui/button/psx_grayscale/a.svg</iconA>
+			<iconB>${themePath}/art/ui/button/psx_grayscale/b.svg</iconB>
+			<iconX>${themePath}/art/ui/button/psx_grayscale/x.svg</iconX>
+			<iconY>${themePath}/art/ui/button/psx_grayscale/y.svg</iconY>
+			<iconStart>${themePath}/art/ui/button/psx_grayscale/start.svg</iconStart>
+			<iconSelect>${themePath}/art/ui/button/psx_grayscale/select.svg</iconSelect>
+			<iconUpDown>${themePath}/art/ui/button/psx_grayscale/updown.svg</iconUpDown>
+			<iconLeftRight>${themePath}/art/ui/button/psx_grayscale/leftright.svg</iconLeftRight>
+			<iconUpDownLeftRight>${themePath}/art/ui/button/psx_grayscale/all.svg</iconUpDownLeftRight>
+		</helpsystem>
+
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:psx">
+			<iconA>${themePath}/art/ui/button/psx/a.svg</iconA>
+			<iconB>${themePath}/art/ui/button/psx/b.svg</iconB>
+			<iconX>${themePath}/art/ui/button/psx/x.svg</iconX>
+			<iconY>${themePath}/art/ui/button/psx/y.svg</iconY>
+			<iconStart>${themePath}/art/ui/button/psx/start.svg</iconStart>
+			<iconSelect>${themePath}/art/ui/button/psx/select.svg</iconSelect>
+			<iconUpDown>${themePath}/art/ui/button/psx/updown.svg</iconUpDown>
+			<iconLeftRight>${themePath}/art/ui/button/psx/leftright.svg</iconLeftRight>
+			<iconUpDownLeftRight>${themePath}/art/ui/button/psx/all.svg</iconUpDownLeftRight>
+		</helpsystem>
+
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:ps5">
+			<iconA>${themePath}/art/ui/button/ps5/a.svg</iconA>
+			<iconB>${themePath}/art/ui/button/ps5/b.svg</iconB>
+			<iconX>${themePath}/art/ui/button/ps5/x.svg</iconX>
+			<iconY>${themePath}/art/ui/button/ps5/y.svg</iconY>
+			<iconStart>${themePath}/art/ui/button/ps5/start.svg</iconStart>
+			<iconSelect>${themePath}/art/ui/button/ps5/select.svg</iconSelect>
+			<iconUpDown>${themePath}/art/ui/button/ps5/updown.svg</iconUpDown>
+			<iconLeftRight>${themePath}/art/ui/button/ps5/leftright.svg</iconLeftRight>
+			<iconUpDownLeftRight>${themePath}/art/ui/button/ps5/all.svg</iconUpDownLeftRight>
+		</helpsystem>
+
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:oculus">
+			<iconA>${themePath}/art/ui/button/oculus/a.svg</iconA>
+			<iconB>${themePath}/art/ui/button/oculus/b.svg</iconB>
+			<iconX>${themePath}/art/ui/button/oculus/x.svg</iconX>
+			<iconY>${themePath}/art/ui/button/oculus/y.svg</iconY>
+			<iconStart>${themePath}/art/ui/button/oculus/start.svg</iconStart>
+			<iconSelect>${themePath}/art/ui/button/oculus/select.svg</iconSelect>
+			<iconUpDown>${themePath}/art/ui/button/oculus/updown.svg</iconUpDown>
+			<iconLeftRight>${themePath}/art/ui/button/oculus/leftright.svg</iconLeftRight>
+			<iconUpDownLeftRight>${themePath}/art/ui/button/oculus/all.svg</iconUpDownLeftRight>
+		</helpsystem>
+
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:xbox">
+			<iconA>${themePath}/art/ui/button/xbox/a.png</iconA>
+			<iconB>${themePath}/art/ui/button/xbox/b.png</iconB>
+			<iconX>${themePath}/art/ui/button/xbox/x.png</iconX>
+			<iconY>${themePath}/art/ui/button/xbox/y.png</iconY>
+			<iconStart>${themePath}/art/ui/button/xbox/start.png</iconStart>
+			<iconSelect>${themePath}/art/ui/button/xbox/select.png</iconSelect>
+			<iconUpDown>${themePath}/art/ui/button/xbox/updown.png</iconUpDown>
+			<iconLeftRight>${themePath}/art/ui/button/xbox/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>${themePath}/art/ui/button/xbox/all.png</iconUpDownLeftRight>
+		</helpsystem>
+
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:xboxone">
+			<iconA>${themePath}/art/ui/button/xboxone/a.png</iconA>
+			<iconB>${themePath}/art/ui/button/xboxone/b.png</iconB>
+			<iconX>${themePath}/art/ui/button/xboxone/x.png</iconX>
+			<iconY>${themePath}/art/ui/button/xboxone/y.png</iconY>
+			<iconStart>${themePath}/art/ui/button/xboxone/start.png</iconStart>
+			<iconSelect>${themePath}/art/ui/button/xboxone/select.png</iconSelect>
+			<iconUpDown>${themePath}/art/ui/button/xboxone/updown.png</iconUpDown>
+			<iconLeftRight>${themePath}/art/ui/button/xboxone/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>${themePath}/art/ui/button/xboxone/all.png</iconUpDownLeftRight>
+		</helpsystem>
+
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:switch_full_solid">
+			<iconA>${themePath}/art/ui/button/switch_full_solid/a.png</iconA>
+			<iconB>${themePath}/art/ui/button/switch_full_solid/b.png</iconB>
+			<iconX>${themePath}/art/ui/button/switch_full_solid/x.png</iconX>
+			<iconY>${themePath}/art/ui/button/switch_full_solid/y.png</iconY>
+			<iconStart>${themePath}/art/ui/button/switch_full_solid/start.png</iconStart>
+			<iconSelect>${themePath}/art/ui/button/switch_full_solid/select.png</iconSelect>
+			<iconUpDown>${themePath}/art/ui/button/switch_full_solid/updown.png</iconUpDown>
+			<iconLeftRight>${themePath}/art/ui/button/switch_full_solid/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>${themePath}/art/ui/button/switch_full_solid/all.png</iconUpDownLeftRight>
+		</helpsystem>
+
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:switch_solid">
+			<iconA>${themePath}/art/ui/button/switch_solid/a.png</iconA>
+			<iconB>${themePath}/art/ui/button/switch_solid/b.png</iconB>
+			<iconX>${themePath}/art/ui/button/switch_solid/x.png</iconX>
+			<iconY>${themePath}/art/ui/button/switch_solid/y.png</iconY>
+			<iconStart>${themePath}/art/ui/button/switch_solid/start.png</iconStart>
+			<iconSelect>${themePath}/art/ui/button/switch_solid/select.png</iconSelect>
+			<iconUpDown>${themePath}/art/ui/button/switch_solid/updown.png</iconUpDown>
+			<iconLeftRight>${themePath}/art/ui/button/switch_solid/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>${themePath}/art/ui/button/switch_solid/all.png</iconUpDownLeftRight>
+		</helpsystem>
+
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:switch_outline">
+			<iconA>${themePath}/art/ui/button/switch_outline/a.png</iconA>
+			<iconB>${themePath}/art/ui/button/switch_outline/b.png</iconB>
+			<iconX>${themePath}/art/ui/button/switch_outline/x.png</iconX>
+			<iconY>${themePath}/art/ui/button/switch_outline/y.png</iconY>
+			<iconStart>${themePath}/art/ui/button/switch_outline/start.png</iconStart>
+			<iconSelect>${themePath}/art/ui/button/switch_outline/select.png</iconSelect>
+			<iconUpDown>${themePath}/art/ui/button/switch_outline/updown.png</iconUpDown>
+			<iconLeftRight>${themePath}/art/ui/button/switch_outline/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>${themePath}/art/ui/button/switch_outline/all.png</iconUpDownLeftRight>
+		</helpsystem>
+
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:snes">
+			<iconA>${themePath}/art/ui/button/snes/a.png</iconA>
+			<iconB>${themePath}/art/ui/button/snes/b.png</iconB>
+			<iconX>${themePath}/art/ui/button/snes/x.png</iconX>
+			<iconY>${themePath}/art/ui/button/snes/y.png</iconY>
+			<iconL>${themePath}/art/ui/button/snes/l.png</iconL>
+			<iconR>${themePath}/art/ui/button/snes/r.png</iconR>
+			<iconStart>${themePath}/art/ui/button/snes/start.png</iconStart>
+			<iconSelect>${themePath}/art/ui/button/snes/select.png</iconSelect>
+			<iconUpDown>${themePath}/art/ui/button/snes/updown.png</iconUpDown>
+			<iconLeftRight>${themePath}/art/ui/button/snes/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>${themePath}/art/ui/button/snes/all.png</iconUpDownLeftRight>
+		</helpsystem>
+
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:6buttons">
+			<iconA>${themePath}/art/ui/button/6buttons/a.png</iconA>
+			<iconB>${themePath}/art/ui/button/6buttons/b.png</iconB>
+			<iconX>${themePath}/art/ui/button/6buttons/x.png</iconX>
+			<iconY>${themePath}/art/ui/button/6buttons/y.png</iconY>
+			<iconStart>${themePath}/art/ui/button/6buttons/start.png</iconStart>
+			<iconSelect>${themePath}/art/ui/button/6buttons/select.png</iconSelect>
+			<iconUpDown>${themePath}/art/ui/button/6buttons/updown.png</iconUpDown>
+			<iconLeftRight>${themePath}/art/ui/button/6buttons/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>${themePath}/art/ui/button/6buttons/all.png</iconUpDownLeftRight>
+		</helpsystem>
+
+		<helpsystem name="help" ifSubset="SS_ButtonStyle:8buttons">>
+			<iconA>${themePath}/art/ui/button/8buttons/a.svg</iconA>
+			<iconB>${themePath}/art/ui/button/8buttons/b.svg</iconB>
+			<iconX>${themePath}/art/ui/button/8buttons/x.svg</iconX>
+			<iconY>${themePath}/art/ui/button/8buttons/y.svg</iconY>
+			<iconStart>${themePath}/art/ui/button/8buttons/start.png</iconStart>
+			<iconSelect>${themePath}/art/ui/button/8buttons/select.png</iconSelect>
+			<iconUpDown>${themePath}/art/ui/button/8buttons/updown.png</iconUpDown>
+			<iconLeftRight>${themePath}/art/ui/button/8buttons/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>${themePath}/art/ui/button/8buttons/all.png</iconUpDownLeftRight>
+		</helpsystem>
+	</customView>
+
+
+	<customView name="detailed,detailed_fig,detailed_b_f,detailed_fa,grid,grid_d" ifSubset="SS_ButtonStyle:6buttons|8buttons">
+		<helpsystem name="help">
+			<fontSize>0.026</fontSize>
+		</helpsystem>
+	</customView>
+
+
+
+	<!-- ===== -->
+	<!-- CLOCK -->
+	<!-- ===== -->
+	<view name="system,detailed,detailed_fig,detailed_b_f,detailed_fa,grid,grid_d">
+		<stackpanel name="container-activity">
+			<pos>0.958 0.957</pos>
+			<size>0.04 0.025</size> 
+			<separator>0.012</separator>
+			<orientation>horizontal</orientation>
+			<zIndex>4</zIndex>
+			<clock name="clock">
+				<fontPath>./font/DigitalDisplayRegular-ODEO.ttf</fontPath>
+				<color>${var_ClockColor}</color>
+				<fontSize>0.030</fontSize>
+				<lineSpacing>1</lineSpacing>
+			</clock>
+			<visible>${global.clock}</visible>
+		</stackpanel>
+	</view>	
+
+
+
+	<view name="menu">
+		<menuBackground name="menubg">
+			<color>191d27D0</color>
+			<cornerSize>32 32</cornerSize>
+			<path>${themePath}/art/ui/element/frame_menu.png</path>
+			<scrollbarColor>96969680</scrollbarColor>
+			<scrollbarCorner>0.5</scrollbarCorner>
+			<scrollbarSize>0.002</scrollbarSize>
+			<scrollbarAlignment>inner right</scrollbarAlignment>
+			<fadeShader>
+				<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+				<shaderSaturation>0.8</shaderSaturation>
+				<blur>5</blur>
+			</fadeShader>		
+			<menuShader>
+				<path>${themePath}/art/ui/shader/gaussianblur.glsl</path>
+			</menuShader>
+		</menuBackground>
+
+		<menuIcons name="menuicons">
+			<iconKodi>${themePath}/art/ui/icon-menu/Kodi.png</iconKodi>
+			<iconSystem>${themePath}/art/ui/icon-menu/System.png</iconSystem>
+			<iconUpdates>${themePath}/art/ui/icon-menu/Updates.png</iconUpdates>
+			<iconGames>${themePath}/art/ui/icon-menu/Games.png</iconGames>
+			<iconControllers>${themePath}/art/ui/icon-menu/Controllers.png</iconControllers>
+			<iconUI>${themePath}/art/ui/icon-menu/UI.png</iconUI>
+			<iconSound>${themePath}/art/ui/icon-menu/Sound.png</iconSound>
+			<iconNetwork>${themePath}/art/ui/icon-menu/Network.png</iconNetwork>
+			<iconPlanemode>${themePath}/art/ui/icon-menu/Planemode.png</iconPlanemode>
+			<iconScraper>${themePath}/art/ui/icon-menu/Scraper.png</iconScraper>
+			<iconAdvanced>${themePath}/art/ui/icon-menu/Advanced.png</iconAdvanced>
+			<iconQuit>${themePath}/art/ui/icon-menu/Quit.png</iconQuit>
+			<iconRestart>${themePath}/art/ui/icon-menu/Restart.png</iconRestart>
+			<iconShutdown>${themePath}/art/ui/icon-menu/Shutdown.png</iconShutdown>
+			<iconFastShutdown>${themePath}/art/ui/icon-menu/Fastshutdown.png</iconFastShutdown>
+			<iconRetroachievements>${themePath}/art/ui/icon-menu/Contest.png</iconRetroachievements>
+			<iconManual>${themePath}/art/ui/icon-menu/Manual.png</iconManual>
+		</menuIcons>
+
+		<menuText name="menutitle">
+			<fontPath>${themePath}/font/Gilroy-Bold.ttf</fontPath>
+			<fontSize>0.031</fontSize>
+			<color>FFFFFF</color>
+		</menuText>
+
+		<menuGroup name="menugroup">
+			<fontPath>${themePath}/font/Gilroy-Bold.ttf</fontPath>
+			<fontSize>0.025</fontSize>
+			<color>FFFFFF99</color>
+			<backgroundColor>00000060</backgroundColor>
+			<lineSpacing>1.6</lineSpacing>
+			<alignment>center</alignment>
+		</menuGroup>
+
+		<menuText name="menutext">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<fontSize>0.023</fontSize>
+			<color>FFFFFF90</color>
+			<separatorColor>191d2700</separatorColor>
+			<selectorColor>3070FF40</selectorColor>
+			<selectedColor>FFFFFF</selectedColor>
+		</menuText>
+
+		<menuTextSmall name="menutextsmall">
+			<fontPath>${themePath}/font/ubuntu.ttf</fontPath>
+			<fontSize>0.019</fontSize>
+			<color>FFFFFF</color>
+		</menuTextSmall>
+
+		<menuText name="menufooter">
+			<fontPath>${themePath}/font/ubuntu.ttf</fontPath>
+			<fontSize>0.014</fontSize>
+			<color>FFFFFF40</color>
+			<visible>0</visible>
+		</menuText>
+
+		<menuTextEdit name="menutextedit">
+			<inactive>${themePath}/art/ui/element/textinput_ninepatch.png</inactive>
+			<active>${themePath}/art/ui/element/textinput_ninepatch_active.png</active>
+		</menuTextEdit>
+
+		<menuButton name="menubutton">
+			<path>${themePath}/art/ui/element/button.png</path>
+			<filledPath>${themePath}/art/ui/element/button_filled.png</filledPath>
+			<cornerSize>1 1</cornerSize>
+		</menuButton>
+
+		<menuGrid name="menugrid">
+			<separatorColor>${var_InterfaceLineColor}</separatorColor>
+		</menuGrid>
+ 
+	</view>
+</theme>

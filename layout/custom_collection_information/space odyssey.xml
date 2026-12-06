@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Space Odyssey</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>wr</CustomColRegion>
+
+<CustomColDescription>Space Odyssey gathers science-fiction games built around space travel, exploration and interstellar combat, rather than a single publisher or series. It covers early arcade titles such as Space Odyssey (1981, arcade G80, SEGA) and broader space-themed works released by different companies.
+
+The collection can include games focused on ships, planets and deep-space missions, from arcade shooting to adventure and strategy. Notable examples include Starflight (1986, Amiga, Mega Drive, Electronic Arts), Out There (2014, PC, Mi-Clos Studio) and Elite Dangerous (2014, PC, Frontier Developments).</CustomColDescription>
+
+<CustomColDescription lang="fr">Space Odyssey rassemble des jeux de science-fiction construits autour du voyage spatial, de l’exploration et du combat interstellaire, plutôt qu’un seul éditeur ou une seule série. Elle couvre des titres d’arcade anciens comme Space Odyssey (1981, arcade G80, SEGA) et des œuvres spatiales plus larges sorties chez différentes sociétés.
+
+La collection peut inclure des jeux centrés sur les vaisseaux, les planètes et les missions en espace profond, du tir arcade à l’aventure et à la stratégie. Les exemples notables incluent Starflight (1986, Amiga, Mega Drive, Electronic Arts), Out There (2014, PC, Mi-Clos Studio) et Elite Dangerous (2014, PC, Frontier Developments).</CustomColDescription>
+
+<CustomColDescription lang="es">Space Odyssey reúne juegos de ciencia ficción construidos alrededor del viaje espacial, la exploración y el combate interestelar, más que de un solo editor o una sola serie. Cubre títulos arcade tempranos como Space Odyssey (1981, arcade G80, SEGA) y obras espaciales más amplias publicadas por diferentes compañías.
+
+La colección puede incluir juegos centrados en naves, planetas y misiones de espacio profundo, desde disparos arcade hasta aventura y estrategia. Entre los ejemplos destacados están Starflight (1986, Amiga, Mega Drive, Electronic Arts), Out There (2014, PC, Mi-Clos Studio) y Elite Dangerous (2014, PC, Frontier Developments).</CustomColDescription>
+
+<CustomColDescription lang="it">Space Odyssey raccoglie giochi di fantascienza costruiti attorno ai viaggi spaziali, all’esplorazione e al combattimento interstellare, più che a un singolo editore o a una singola serie. Copre primi titoli arcade come Space Odyssey (1981, arcade G80, SEGA) e opere spaziali più ampie pubblicate da compagnie diverse.
+
+La collezione può includere giochi incentrati su astronavi, pianeti e missioni nello spazio profondo, dallo sparatutto arcade all’avventura e alla strategia. Esempi notevoli includono Starflight (1986, Amiga, Mega Drive, Electronic Arts), Out There (2014, PC, Mi-Clos Studio) ed Elite Dangerous (2014, PC, Frontier Developments).</CustomColDescription>
+
+<CustomColDescription lang="pt">Space Odyssey reúne jogos de ficção científica construídos em torno de viagens espaciais, exploração e combate interestelar, em vez de um único editor ou série. Cobre títulos arcade antigos como Space Odyssey (1981, arcade G80, SEGA) e obras espaciais mais amplas lançadas por diferentes empresas.
+
+A coleção pode incluir jogos focados em naves, planetas e missões no espaço profundo, do tiro arcade à aventura e à estratégia. Exemplos notáveis incluem Starflight (1986, Amiga, Mega Drive, Electronic Arts), Out There (2014, PC, Mi-Clos Studio) e Elite Dangerous (2014, PC, Frontier Developments).</CustomColDescription>
+
+<CustomColDescription lang="de">Space Odyssey sammelt Science-Fiction-Spiele rund um Raumfahrt, Erkundung und interstellare Kämpfe, statt einen einzelnen Publisher oder eine einzelne Reihe abzudecken. Die Sammlung umfasst frühe Arcade-Titel wie Space Odyssey (1981, arcade G80, SEGA) und breiter angelegte Weltraumwerke verschiedener Firmen.
+
+Die Collection kann Spiele über Raumschiffe, Planeten und Missionen im tiefen Weltraum enthalten, von Arcade-Shootern bis zu Adventure und Strategie. Bemerkenswerte Beispiele sind Starflight (1986, Amiga, Mega Drive, Electronic Arts), Out There (2014, PC, Mi-Clos Studio) und Elite Dangerous (2014, PC, Frontier Developments).</CustomColDescription>
+
+<CustomColDescription lang="ru">Space Odyssey объединяет научно-фантастические игры о космических путешествиях, исследовании и межзвёздных боях, а не одного издателя или одну серию. Она охватывает ранние аркадные игры вроде Space Odyssey (1981, arcade G80, SEGA) и более широкие космические проекты разных компаний.
+
+Коллекция может включать игры о кораблях, планетах и миссиях в дальнем космосе, от аркадных шутеров до приключений и стратегии. Среди заметных примеров Starflight (1986, Amiga, Mega Drive, Electronic Arts), Out There (2014, PC, Mi-Clos Studio) и Elite Dangerous (2014, PC, Frontier Developments).</CustomColDescription>
+
+<CustomColDescription lang="pl">Space Odyssey gromadzi gry science-fiction o podróżach kosmicznych, eksploracji i międzygwiezdnej walce, zamiast jednej serii lub jednego wydawcy. Obejmuje wczesne tytuły arcade, takie jak Space Odyssey (1981, arcade G80, SEGA), oraz szersze gry kosmiczne wydane przez różne firmy.
+
+Kolekcja może zawierać gry skupione na statkach, planetach i misjach w głębokim kosmosie, od strzelanek arcade po przygodę i strategię. Ważne przykłady to Starflight (1986, Amiga, Mega Drive, Electronic Arts), Out There (2014, PC, Mi-Clos Studio) i Elite Dangerous (2014, PC, Frontier Developments).</CustomColDescription>
+
+<CustomColDescription lang="ja">Space Odysseyは、単一のパブリッシャーやシリーズではなく、宇宙旅行、探索、星間戦闘を軸にしたサイエンスフィクションゲームを集めたコレクションです。Space Odyssey (1981, arcade G80, SEGA)のような初期アーケード作品から、複数の会社による幅広い宇宙テーマの作品までを含みます。
+
+このコレクションには、宇宙船、惑星、深宇宙ミッションを中心にしたゲームを収録でき、アーケードシューティングからアドベンチャー、ストラテジーまでを扱います。代表例にはStarflight (1986, Amiga, Mega Drive, Electronic Arts)、Out There (2014, PC, Mi-Clos Studio)、Elite Dangerous (2014, PC, Frontier Developments)があります。</CustomColDescription>
+
+</variables>
+</theme>

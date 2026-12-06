@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Godzilla</CustomColName>
+
+<CustomColReleaseDate>1954</CustomColReleaseDate>
+
+<CustomColManufacturer>Toho</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Godzilla is a game collection based on Toho's long-running kaiju franchise, spanning action, fighting and monster battle games across several eras. The best-known entries include Godzilla (1997) on PlayStation, Godzilla: Destroy All Monsters Melee (2002) on GameCube and Xbox, Godzilla: Save the Earth (2004) on PS2 and Xbox, Godzilla: Unleashed (2007) on Wii and PS2, and Godzilla (2014) on PS3 and PS4.
+
+Like many film-based lines, the collection changed style and publishers often, but its core identity stayed tied to giant monster combat, destructible cities and playable Toho kaiju. Outside Japan, the Destroy All Monsters Melee / Save the Earth period remains the best-known part of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Godzilla est une collection de jeux basée sur la longue franchise de kaiju de Toho, couvrant l'action, le combat et les affrontements de monstres à travers plusieurs périodes. Les titres les plus connus incluent Godzilla (1997) sur PlayStation, Godzilla: Destroy All Monsters Melee (2002) sur GameCube et Xbox, Godzilla: Save the Earth (2004) sur PS2 et Xbox, Godzilla: Unleashed (2007) sur Wii et PS2, ainsi que Godzilla (2014) sur PS3 et PS4.
+
+Comme beaucoup de collections tirées du cinéma, l'ensemble a souvent changé de style et d'éditeurs, mais son identité centrale est restée liée aux combats entre monstres géants, aux villes destructibles et aux kaiju de Toho jouables. Hors du Japon, la période Destroy All Monsters Melee / Save the Earth reste la plus connue de la lignée.</CustomColDescription>
+
+<CustomColDescription lang="es">Godzilla es una colección de juegos basada en la larga franquicia de kaiju de Toho, que abarca acción, lucha y combates de monstruos a lo largo de varias épocas. Las entregas más conocidas incluyen Godzilla (1997) en PlayStation, Godzilla: Destroy All Monsters Melee (2002) en GameCube y Xbox, Godzilla: Save the Earth (2004) en PS2 y Xbox, Godzilla: Unleashed (2007) en Wii y PS2, y Godzilla (2014) en PS3 y PS4.
+
+Como muchas colecciones basadas en el cine, la línea cambió a menudo de estilo y de editoras, pero su identidad central siguió ligada al combate entre monstruos gigantes, las ciudades destructibles y los kaiju jugables de Toho. Fuera de Japón, la etapa Destroy All Monsters Melee / Save the Earth sigue siendo la parte más conocida de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">Godzilla è una raccolta di giochi basata sulla lunga franchise kaiju di Toho, che attraversa azione, combattimento e battaglie tra mostri in diverse epoche. I titoli più noti includono Godzilla (1997) su PlayStation, Godzilla: Destroy All Monsters Melee (2002) su GameCube e Xbox, Godzilla: Save the Earth (2004) su PS2 e Xbox, Godzilla: Unleashed (2007) su Wii e PS2, e Godzilla (2014) su PS3 e PS4.
+
+Come molte raccolte tratte dal cinema, la linea ha cambiato spesso stile ed editori, ma la sua identità centrale è rimasta legata ai combattimenti tra mostri giganti, alle città distruttibili e ai kaiju di Toho giocabili. Fuori dal Giappone, il periodo Destroy All Monsters Melee / Save the Earth resta la parte più conosciuta della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Godzilla é uma coleção de jogos baseada na longa franquia kaiju da Toho, abrangendo ação, luta e batalhas de monstros ao longo de várias eras. Os títulos mais conhecidos incluem Godzilla (1997) na PlayStation, Godzilla: Destroy All Monsters Melee (2002) na GameCube e Xbox, Godzilla: Save the Earth (2004) na PS2 e Xbox, Godzilla: Unleashed (2007) na Wii e PS2, e Godzilla (2014) na PS3 e PS4.
+
+Como muitas coleções baseadas no cinema, a linha mudou frequentemente de estilo e de editoras, mas a sua identidade central manteve-se ligada ao combate entre monstros gigantes, cidades destrutíveis e kaiju jogáveis da Toho. Fora do Japão, o período Destroy All Monsters Melee / Save the Earth continua a ser a parte mais conhecida da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Godzilla ist eine Spielesammlung auf Basis von Tohos langlebiger Kaiju-Franchise, die Action, Fighting und Monsterkämpfe über mehrere Epochen hinweg umfasst. Zu den bekanntesten Titeln zählen Godzilla (1997) auf PlayStation, Godzilla: Destroy All Monsters Melee (2002) auf GameCube und Xbox, Godzilla: Save the Earth (2004) auf PS2 und Xbox, Godzilla: Unleashed (2007) auf Wii und PS2 sowie Godzilla (2014) auf PS3 und PS4.
+
+Wie viele filmbezogene Sammlungen wechselte die Reihe häufig Stil und Publisher, doch ihre Kernidentität blieb mit Kämpfen riesiger Monster, zerstörbaren Städten und spielbaren Toho-Kaiju verbunden. Außerhalb Japans bleibt die Destroy All Monsters Melee / Save the Earth-Ära der bekannteste Teil der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="ru">Godzilla - это игровая коллекция, основанная на долгой kaiju-франшизе Toho, охватывающая action, fighting и битвы монстров в разные эпохи. К наиболее известным играм относятся Godzilla (1997) на PlayStation, Godzilla: Destroy All Monsters Melee (2002) на GameCube и Xbox, Godzilla: Save the Earth (2004) на PS2 и Xbox, Godzilla: Unleashed (2007) на Wii и PS2, а также Godzilla (2014) на PS3 и PS4.
+
+Как и многие игровые линии по кино, эта коллекция часто меняла стиль и издателей, но её основная идентичность оставалась связанной с битвами гигантских монстров, разрушаемыми городами и играбельными kaiju от Toho. За пределами Японии период Destroy All Monsters Melee / Save the Earth остаётся самой известной частью этой линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Godzilla to kolekcja gier oparta na długiej kaiju-franczyzie Toho, obejmująca action, bijatyki i walki potworów w różnych okresach. Najbardziej znane tytuły to Godzilla (1997) na PlayStation, Godzilla: Destroy All Monsters Melee (2002) na GameCube i Xbox, Godzilla: Save the Earth (2004) na PS2 i Xbox, Godzilla: Unleashed (2007) na Wii i PS2 oraz Godzilla (2014) na PS3 i PS4.
+
+Jak wiele kolekcji opartych na filmach, linia często zmieniała styl i wydawców, ale jej główna tożsamość pozostawała związana z walką gigantycznych potworów, zniszczalnymi miastami i grywalnymi kaiju Toho. Poza Japonią okres Destroy All Monsters Melee / Save the Earth pozostaje najbardziej znaną częścią tej linii.</CustomColDescription>
+
+<CustomColDescription lang="nl">Godzilla is een gamecollectie gebaseerd op Toho's langlopende kaiju-franchise, met actie, vechtgames en monstergevechten over meerdere tijdperken heen. De bekendste titels zijn Godzilla (1997) op PlayStation, Godzilla: Destroy All Monsters Melee (2002) op GameCube en Xbox, Godzilla: Save the Earth (2004) op PS2 en Xbox, Godzilla: Unleashed (2007) op Wii en PS2, en Godzilla (2014) op PS3 en PS4.
+
+Zoals veel op films gebaseerde collecties veranderde de lijn vaak van stijl en uitgevers, maar haar kernidentiteit bleef verbonden met gevechten tussen reuzenmonsters, vernietigbare steden en speelbare Toho-kaiju. Buiten Japan blijft de Destroy All Monsters Melee / Save the Earth-periode het bekendste deel van de lijn.</CustomColDescription>
+
+<CustomColDescription lang="ja">Godzillaは、Tohoの長寿kaijuフランチャイズをもとにしたゲームコレクションで、複数の時代にわたってaction、fighting、そして怪獣バトル作品が展開されてきました。代表的なタイトルには、PlayStationのGodzilla (1997)、GameCubeとXboxのGodzilla: Destroy All Monsters Melee (2002)、PS2とXboxのGodzilla: Save the Earth (2004)、WiiとPS2のGodzilla: Unleashed (2007)、そしてPS3とPS4のGodzilla (2014) があります。
+
+映画原作ゲームによくあるように、このラインは時代ごとに作風や発売元を変えてきましたが、その核にあるのは巨大怪獣同士の戦い、破壊できる都市、そして操作可能なToho怪獣たちです。日本国外では、Destroy All Monsters Melee / Save the Earth期がもっともよく知られている部分になっています。</CustomColDescription>
+
+</variables>
+</theme>

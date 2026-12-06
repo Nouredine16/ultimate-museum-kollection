@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Real Life Career</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>SEGA's Real Life Career Series is a collection of arcade games built around simulated real-world professions. Brave Firefighters (1999, Sega Hikaru) puts players in the role of firefighters, while Emergency Call Ambulance (1999, Sega Model 3) focuses on driving an ambulance through emergency situations.
+
+Jambo! Safari (1999, Sega Naomi) casts players as wildlife rangers pursuing and capturing animals across African environments. The three games were once considered for a Real Life Career Series compilation on Dreamcast, but the project was never released.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">La Real Life Career Series de SEGA est une collection de jeux d'arcade basée sur la simulation de professions réelles. Brave Firefighters (1999, Sega Hikaru) place les joueurs dans le rôle de pompiers, tandis qu'Emergency Call Ambulance (1999, Sega Model 3) se concentre sur la conduite d'une ambulance lors de situations d'urgence.
+
+Jambo! Safari (1999, Sega Naomi) place les joueurs dans le rôle de gardes animaliers poursuivant et capturant des animaux dans des environnements africains. Les trois jeux ont un temps été envisagés pour une compilation Real Life Career Series sur Dreamcast, mais le projet n'est jamais sorti.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">La Real Life Career Series de SEGA es una colección de juegos arcade basada en la simulación de profesiones del mundo real. Brave Firefighters (1999, Sega Hikaru) pone a los jugadores en el papel de bomberos, mientras que Emergency Call Ambulance (1999, Sega Model 3) se centra en conducir una ambulancia durante situaciones de emergencia.
+
+Jambo! Safari (1999, Sega Naomi) pone a los jugadores en el papel de guardabosques que persiguen y capturan animales en entornos africanos. Los tres juegos llegaron a ser considerados para una recopilación Real Life Career Series en Dreamcast, pero el proyecto nunca fue publicado.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">La Real Life Career Series di SEGA è una collezione di giochi arcade basata sulla simulazione di professioni del mondo reale. Brave Firefighters (1999, Sega Hikaru) mette i giocatori nei panni dei vigili del fuoco, mentre Emergency Call Ambulance (1999, Sega Model 3) è incentrato sulla guida di un'ambulanza durante situazioni di emergenza.
+
+Jambo! Safari (1999, Sega Naomi) mette i giocatori nei panni di guardiani della fauna selvatica che inseguono e catturano animali in ambienti africani. I tre giochi furono presi in considerazione per una raccolta Real Life Career Series su Dreamcast, ma il progetto non fu mai pubblicato.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">A Real Life Career Series da SEGA é uma coleção de jogos de arcade baseada na simulação de profissões do mundo real. Brave Firefighters (1999, Sega Hikaru) coloca os jogadores no papel de bombeiros, enquanto Emergency Call Ambulance (1999, Sega Model 3) se concentra na condução de uma ambulância durante situações de emergência.
+
+Jambo! Safari (1999, Sega Naomi) coloca os jogadores no papel de guardas da vida selvagem que perseguem e capturam animais em ambientes africanos. Os três jogos chegaram a ser considerados para uma compilação Real Life Career Series na Dreamcast, mas o projeto nunca foi lançado.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">SEGAs Real Life Career Series ist eine Sammlung von Arcade-Spielen, die auf der Simulation realer Berufe basiert. Brave Firefighters (1999, Sega Hikaru) versetzt die Spieler in die Rolle von Feuerwehrleuten, während sich Emergency Call Ambulance (1999, Sega Model 3) auf das Fahren eines Krankenwagens in Notfallsituationen konzentriert.
+
+Jambo! Safari (1999, Sega Naomi) lässt die Spieler als Wildhüter Tiere in afrikanischen Umgebungen verfolgen und einfangen. Die drei Spiele waren einst für eine Real Life Career Series-Sammlung auf Dreamcast vorgesehen, das Projekt wurde jedoch nie veröffentlicht.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Real Life Career Series от SEGA — коллекция аркадных игр, построенных вокруг симуляции реальных профессий. Brave Firefighters (1999, Sega Hikaru) предлагает игрокам роль пожарных, а Emergency Call Ambulance (1999, Sega Model 3) сосредоточена на управлении машиной скорой помощи в чрезвычайных ситуациях.
+
+Jambo! Safari (1999, Sega Naomi) предлагает игрокам роль смотрителей дикой природы, преследующих и отлавливающих животных в африканских условиях. Эти три игры рассматривались для выпуска в составе сборника Real Life Career Series на Dreamcast, однако проект так и не был выпущен.</CustomColDescription>
+
+
+</variables>
+</theme>

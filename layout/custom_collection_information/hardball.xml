@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>HardBall!</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Accolade</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>HardBall! is a baseball game series by Accolade, built around fast on-field play and progressively deeper simulation. It began with HardBall! (1985) on Commodore 64 and Apple II, then expanded across home computers and Mega Drive / Genesis, followed by HardBall II (1989), HardBall III (1992), HardBall 4 (1994), HardBall 5 (1995), and HardBall 6 (1998).
+
+The series is mainly remembered as one of Accolade's key sports lines, mixing arcade accessibility with more advanced baseball features as it evolved. The early computer entries and the later HardBall 4 to HardBall 6 period are the main titles.</CustomColDescription>
+
+<CustomColDescription lang="fr">HardBall! est une série de jeux de baseball par Accolade, construite autour d'une action rapide sur le terrain et d'une simulation de plus en plus poussée. Elle débute avec HardBall! (1985) sur Commodore 64 et Apple II, puis s'étend aux micro-ordinateurs et à Mega Drive / Genesis, suivie par HardBall II (1989), HardBall III (1992), HardBall 4 (1994), HardBall 5 (1995) et HardBall 6 (1998).
+
+La série reste surtout connue comme l'une des principales lignes sportives d'Accolade, mêlant accessibilité arcade et fonctions de baseball plus avancées au fil du temps. Les premiers épisodes sur ordinateur et la période HardBall 4 à HardBall 6 en sont les titres principaux.</CustomColDescription>
+
+<CustomColDescription lang="es">HardBall! es una serie de juegos de béisbol de Accolade, construida alrededor de una acción rápida en el campo y una simulación cada vez más profunda. Comenzó con HardBall! (1985) en Commodore 64 y Apple II, luego se expandió a ordenadores domésticos y Mega Drive / Genesis, seguida por HardBall II (1989), HardBall III (1992), HardBall 4 (1994), HardBall 5 (1995) y HardBall 6 (1998).
+
+La serie se recuerda sobre todo como una de las principales líneas deportivas de Accolade, mezclando accesibilidad arcade con funciones de béisbol más avanzadas a medida que evolucionó. Las primeras entregas para ordenador y el periodo de HardBall 4 a HardBall 6 son los títulos principales.</CustomColDescription>
+
+<CustomColDescription lang="it">HardBall! è una serie di giochi di baseball di Accolade, costruita attorno a un'azione veloce sul campo e a una simulazione progressivamente più profonda. Iniziò con HardBall! (1985) su Commodore 64 e Apple II, poi si espanse sui computer domestici e su Mega Drive / Genesis, seguita da HardBall II (1989), HardBall III (1992), HardBall 4 (1994), HardBall 5 (1995) e HardBall 6 (1998).
+
+La serie è ricordata soprattutto come una delle principali linee sportive di Accolade, mescolando accessibilità arcade e caratteristiche di baseball più avanzate con il passare del tempo. I primi episodi su computer e il periodo da HardBall 4 a HardBall 6 sono i titoli principali.</CustomColDescription>
+
+<CustomColDescription lang="pt">HardBall! é uma série de jogos de beisebol da Accolade, construída em torno de ação rápida em campo e simulação cada vez mais profunda. Começou com HardBall! (1985) no Commodore 64 e Apple II, depois se expandiu pelos computadores domésticos e Mega Drive / Genesis, seguida por HardBall II (1989), HardBall III (1992), HardBall 4 (1994), HardBall 5 (1995) e HardBall 6 (1998).
+
+A série é lembrada principalmente como uma das principais linhas esportivas da Accolade, misturando acessibilidade arcade com recursos de beisebol mais avançados conforme evoluiu. As primeiras entradas nos computadores e o período de HardBall 4 a HardBall 6 são os títulos principais.</CustomColDescription>
+
+<CustomColDescription lang="de">HardBall! ist eine Baseballspiel-Reihe von Accolade, bekannt für schnelles Spiel auf dem Feld und eine zunehmend tiefere Simulation. Sie begann mit HardBall! (1985) auf Commodore 64 und Apple II, wurde dann auf Heimcomputer und Mega Drive / Genesis ausgeweitet und mit HardBall II (1989), HardBall III (1992), HardBall 4 (1994), HardBall 5 (1995) und HardBall 6 (1998) fortgesetzt.
+
+Die Reihe wird vor allem als eine der wichtigsten Sportlinien von Accolade erinnert und verbindet Arcade-Zugänglichkeit mit immer fortschrittlicheren Baseball-Funktionen. Die frühen Computerteile und die spätere Phase von HardBall 4 bis HardBall 6 sind die wichtigsten Titel.</CustomColDescription>
+
+<CustomColDescription lang="ru">HardBall! - это серия бейсбольных игр от Accolade, построенная вокруг быстрого игрового процесса на поле и постепенно углубляющейся симуляции. Серия началась с HardBall! (1985) на Commodore 64 и Apple II, затем распространилась на домашние компьютеры и Mega Drive / Genesis, после чего вышли HardBall II (1989), HardBall III (1992), HardBall 4 (1994), HardBall 5 (1995) и HardBall 6 (1998).
+
+Серия в основном запомнилась как одна из ключевых спортивных линеек Accolade, сочетавшая аркадную доступность с более продвинутыми бейсбольными возможностями по мере развития. Главными считаются ранние компьютерные выпуски и поздний период HardBall 4 - HardBall 6.</CustomColDescription>
+
+<CustomColDescription lang="pl">HardBall! to seria gier baseballowych od Accolade, oparta na szybkiej akcji na boisku i coraz głębszej symulacji. Zaczęła się od HardBall! (1985) na Commodore 64 i Apple II, potem rozwinęła się na komputerach domowych i Mega Drive / Genesis, a następnie pojawiły się HardBall II (1989), HardBall III (1992), HardBall 4 (1994), HardBall 5 (1995) i HardBall 6 (1998).
+
+Seria jest pamiętana głównie jako jedna z kluczowych sportowych marek Accolade, łącząca arcade'ową przystępność z coraz bardziej rozbudowanymi elementami baseballu. Najważniejsze są wczesne odsłony komputerowe oraz późniejszy okres HardBall 4 do HardBall 6.</CustomColDescription>
+
+<CustomColDescription lang="ja">HardBall! は、素早いフィールド上の展開と、作品を追うごとに深くなる Simulation を特徴とする Accolade の Baseball Game Series である。始まりは Commodore 64 と Apple II の HardBall! (1985) で、その後 Home Computer や Mega Drive / Genesis へ広がり、続いて HardBall II (1989)、HardBall III (1992)、HardBall 4 (1994)、HardBall 5 (1995)、HardBall 6 (1998) へと続いた。
+
+このシリーズは、Arcade 的な遊びやすさと、進化するにつれて増していく本格的な Baseball 要素を組み合わせた、Accolade の代表的な Sports Line のひとつとして主に記憶されている。中心となるのは初期の Computer 版と、後期の HardBall 4 から HardBall 6 の時期である。</CustomColDescription>
+
+</variables>
+</theme>

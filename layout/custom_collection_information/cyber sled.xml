@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Cyber Sled</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Cyber Sled is a Namco arcade combat series built around one-on-one battles between armed hover tanks in enclosed 3D arenas. Cyber Sled (1993, arcade on Namco System 21, PS1) introduced dual-stick movement, selectable pilots and fast arena duels with machine guns, missiles and destructible cover.
+
+Cyber Commando (1994, arcade on Namco System 22) followed as a more advanced successor, adding stronger 3D visuals, new machines and larger arenas. The series stayed short, but its tank-based arena combat made it one of Namco’s distinctive early 3D arcade experiments.</CustomColDescription>
+
+<CustomColDescription lang="fr">Cyber Sled est une série de combat arcade de Namco construite autour de duels en un contre un entre chars hover armés dans des arènes 3D fermées. Cyber Sled (1993, arcade sur Namco System 21, PS1) a introduit les déplacements à double stick, des pilotes sélectionnables et des combats rapides avec mitrailleuses, missiles et couvertures destructibles.
+
+Cyber Commando (1994, arcade sur Namco System 22) a suivi comme successeur plus avancé, avec une 3D plus solide, de nouvelles machines et des arènes plus vastes. La série est restée courte, mais son combat d’arène basé sur des chars en fait l’une des expériences arcade 3D marquantes de Namco.</CustomColDescription>
+
+<CustomColDescription lang="es">Cyber Sled es una serie arcade de combate de Namco construida alrededor de duelos uno contra uno entre tanques hover armados en arenas 3D cerradas. Cyber Sled (1993, arcade en Namco System 21, PS1) introdujo movimiento con doble palanca, pilotos seleccionables y duelos rápidos con ametralladoras, misiles y coberturas destructibles.
+
+Cyber Commando (1994, arcade en Namco System 22) siguió como un sucesor más avanzado, añadiendo mejores gráficos 3D, nuevas máquinas y arenas más grandes. La serie fue breve, pero su combate de arena basado en tanques la convirtió en uno de los experimentos arcade 3D distintivos de Namco.</CustomColDescription>
+
+<CustomColDescription lang="it">Cyber Sled è una serie arcade di combattimento di Namco costruita attorno a duelli uno contro uno tra hover tank armati in arene 3D chiuse. Cyber Sled (1993, arcade su Namco System 21, PS1) introdusse il movimento a doppio stick, piloti selezionabili e duelli rapidi con mitragliatrici, missili e coperture distruttibili.
+
+Cyber Commando (1994, arcade su Namco System 22) seguì come successore più avanzato, aggiungendo una grafica 3D più solida, nuove macchine e arene più grandi. La serie rimase breve, ma il combattimento in arena basato sui carri la rese uno degli esperimenti arcade 3D più distintivi di Namco.</CustomColDescription>
+
+<CustomColDescription lang="pt">Cyber Sled é uma série arcade de combate da Namco construída em torno de duelos um contra um entre hover tanks armados em arenas 3D fechadas. Cyber Sled (1993, arcade em Namco System 21, PS1) introduziu movimento com dois sticks, pilotos selecionáveis e duelos rápidos com metralhadoras, mísseis e coberturas destrutíveis.
+
+Cyber Commando (1994, arcade em Namco System 22) veio como um sucessor mais avançado, adicionando visuais 3D mais fortes, novas máquinas e arenas maiores. A série permaneceu curta, mas seu combate de arena baseado em tanques fez dela um dos experimentos arcade 3D marcantes da Namco.</CustomColDescription>
+
+<CustomColDescription lang="de">Cyber Sled ist eine Arcade-Kampfspielreihe von Namco, aufgebaut um Eins-gegen-eins-Duelle zwischen bewaffneten Hover-Panzern in geschlossenen 3D-Arenen. Cyber Sled (1993, arcade auf Namco System 21, PS1) führte Twin-Stick-Bewegung, wählbare Piloten und schnelle Arenaduelle mit Maschinengewehren, Raketen und zerstörbarer Deckung ein.
+
+Cyber Commando (1994, arcade auf Namco System 22) folgte als fortschrittlicherer Nachfolger, mit stärkerer 3D-Grafik, neuen Maschinen und größeren Arenen. Die Reihe blieb kurz, doch ihr panzergestützter Arenakampf machte sie zu einem der markanten frühen 3D-Arcade-Experimente von Namco.</CustomColDescription>
+
+<CustomColDescription lang="ru">Cyber Sled - аркадная боевая серия Namco, построенная вокруг дуэлей один на один между вооруженными hover tank в закрытых 3D-аренах. Cyber Sled (1993, arcade on Namco System 21, PS1) ввела управление двумя стиками, выбираемых пилотов и быстрые аренные бои с пулеметами, ракетами и разрушаемыми укрытиями.
+
+Cyber Commando (1994, arcade on Namco System 22) стала более продвинутым продолжением, добавив более сильную 3D-графику, новые машины и большие арены. Серия осталась короткой, но ее танковые аренные бои сделали ее одним из характерных ранних 3D-экспериментов Namco в аркадах.</CustomColDescription>
+
+<CustomColDescription lang="pl">Cyber Sled to arcade’owa seria walk od Namco, zbudowana wokół pojedynków jeden na jednego między uzbrojonymi hover tankami w zamkniętych arenach 3D. Cyber Sled (1993, arcade na Namco System 21, PS1) wprowadziło sterowanie dwoma drążkami, wybieralnych pilotów i szybkie pojedynki z karabinami maszynowymi, rakietami oraz zniszczalnymi osłonami.
+
+Cyber Commando (1994, arcade na Namco System 22) było bardziej zaawansowanym następcą, dodając mocniejszą grafikę 3D, nowe maszyny i większe areny. Seria pozostała krótka, ale jej czołgowa walka arenowa uczyniła ją jednym z wyróżniających się wczesnych eksperymentów 3D Namco w arcade.</CustomColDescription>
+
+<CustomColDescription lang="ja">Cyber Sledは、Namcoによるアーケード戦闘シリーズで、閉じた3Dアリーナの中で武装したhover tank同士が1対1で戦う内容になっている。Cyber Sled (1993, arcade on Namco System 21, PS1)は、デュアルスティック移動、選択可能なパイロット、機関銃、ミサイル、破壊可能な遮蔽物を使う高速なアリーナ戦を導入した。
+
+Cyber Commando (1994, arcade on Namco System 22)は、より高度な後継作として登場し、強化された3D表現、新しい機体、広いアリーナを追加した。シリーズは短命だったが、戦車型のアリーナ戦闘によって、Namco初期3Dアーケード実験作の中でも個性的な存在となった。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rune Factory</CustomColName>
+
+<CustomColReleaseDate>2006</CustomColReleaseDate>
+
+<CustomColManufacturer>Marvelous</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Rune Factory is Marvelous' fantasy farming action-RPG series, created as a spin-off from Story of Seasons and built around crop growing, town life, relationships and dungeon combat. Its main entries are Rune Factory: A Fantasy Harvest Moon (2006, Nintendo DS), Rune Factory 2 (2008, Nintendo DS), Rune Factory 3 (2009, Nintendo DS), Rune Factory 4 (2012, Nintendo 3DS; later Switch, PS4, Xbox One, Windows) and Rune Factory 5 (2021, Switch; later Windows, PS4, Xbox One).
+
+Major side entries include Rune Factory Frontier (2008, Wii), Rune Factory: Tides of Destiny / Oceans (2011, Wii, PS3) and Rune Factory: Guardians of Azuma (2025, Switch, Switch 2, Windows). The series is known for mixing life sim routines with real-time combat in a lighter fantasy style than most farming sims.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rune Factory est la série d'action-RPG et de simulation de ferme fantasy de Marvelous, née comme spin-off de Story of Seasons et construite autour de la culture, de la vie en ville, des relations et du combat dans des donjons. Ses épisodes principaux sont Rune Factory: A Fantasy Harvest Moon (2006, Nintendo DS), Rune Factory 2 (2008, Nintendo DS), Rune Factory 3 (2009, Nintendo DS), Rune Factory 4 (2012, Nintendo 3DS ; puis Switch, PS4, Xbox One, Windows) et Rune Factory 5 (2021, Switch ; puis Windows, PS4, Xbox One).
+
+Parmi les épisodes parallèles les plus importants figurent Rune Factory Frontier (2008, Wii), Rune Factory: Tides of Destiny / Oceans (2011, Wii, PS3) et Rune Factory: Guardians of Azuma (2025, Switch, Switch 2, Windows). La série est surtout connue pour son mélange de routines de simulation de vie et de combats en temps réel dans un registre fantasy plus léger que la plupart des farming sims.</CustomColDescription>
+
+<CustomColDescription lang="es">Rune Factory es la serie de action-RPG y simulación agrícola fantástica de Marvelous, creada como un spin-off de Story of Seasons y construida en torno al cultivo, la vida en el pueblo, las relaciones y el combate en mazmorras. Sus entregas principales son Rune Factory: A Fantasy Harvest Moon (2006, Nintendo DS), Rune Factory 2 (2008, Nintendo DS), Rune Factory 3 (2009, Nintendo DS), Rune Factory 4 (2012, Nintendo 3DS; más tarde Switch, PS4, Xbox One, Windows) y Rune Factory 5 (2021, Switch; más tarde Windows, PS4, Xbox One).
+
+Entre las entregas paralelas más importantes están Rune Factory Frontier (2008, Wii), Rune Factory: Tides of Destiny / Oceans (2011, Wii, PS3) y Rune Factory: Guardians of Azuma (2025, Switch, Switch 2, Windows). La serie es conocida sobre todo por mezclar rutinas de simulación de vida con combates en tiempo real dentro de un estilo fantasy más ligero que el de la mayoría de los farming sims.</CustomColDescription>
+
+<CustomColDescription lang="it">Rune Factory è la serie fantasy di action-RPG e simulazione agricola di Marvelous, nata come spin-off di Story of Seasons e costruita attorno alla coltivazione, alla vita in città, alle relazioni e al combattimento nei dungeon. I suoi capitoli principali sono Rune Factory: A Fantasy Harvest Moon (2006, Nintendo DS), Rune Factory 2 (2008, Nintendo DS), Rune Factory 3 (2009, Nintendo DS), Rune Factory 4 (2012, Nintendo 3DS; poi Switch, PS4, Xbox One, Windows) e Rune Factory 5 (2021, Switch; poi Windows, PS4, Xbox One).
+
+Tra gli spin-off più importanti figurano Rune Factory Frontier (2008, Wii), Rune Factory: Tides of Destiny / Oceans (2011, Wii, PS3) e Rune Factory: Guardians of Azuma (2025, Switch, Switch 2, Windows). La serie è nota soprattutto per il modo in cui unisce routine da life sim e combattimenti in tempo reale in un fantasy più leggero rispetto alla maggior parte dei farming sim.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rune Factory é a série fantasy de action-RPG e simulação agrícola da Marvelous, criada como um spin-off de Story of Seasons e construída em torno do cultivo, da vida na vila, das relações e do combate em masmorras. As suas entradas principais são Rune Factory: A Fantasy Harvest Moon (2006, Nintendo DS), Rune Factory 2 (2008, Nintendo DS), Rune Factory 3 (2009, Nintendo DS), Rune Factory 4 (2012, Nintendo 3DS; depois Switch, PS4, Xbox One, Windows) e Rune Factory 5 (2021, Switch; depois Windows, PS4, Xbox One).
+
+Entre as entradas paralelas mais importantes estão Rune Factory Frontier (2008, Wii), Rune Factory: Tides of Destiny / Oceans (2011, Wii, PS3) e Rune Factory: Guardians of Azuma (2025, Switch, Switch 2, Windows). A série é sobretudo conhecida por misturar rotinas de life sim com combate em tempo real num registo fantasy mais leve do que a maioria dos farming sims.</CustomColDescription>
+
+<CustomColDescription lang="de">Rune Factory ist Marvelous' Fantasy-Reihe aus Action-RPG und Farming-Simulation, entstanden als Spin-off von Story of Seasons und aufgebaut um Ackerbau, Stadtleben, Beziehungen und Dungeon-Kämpfe. Die Hauptteile sind Rune Factory: A Fantasy Harvest Moon (2006, Nintendo DS), Rune Factory 2 (2008, Nintendo DS), Rune Factory 3 (2009, Nintendo DS), Rune Factory 4 (2012, Nintendo 3DS; später Switch, PS4, Xbox One, Windows) und Rune Factory 5 (2021, Switch; später Windows, PS4, Xbox One).
+
+Zu den wichtigsten Nebenteilen gehören Rune Factory Frontier (2008, Wii), Rune Factory: Tides of Destiny / Oceans (2011, Wii, PS3) und Rune Factory: Guardians of Azuma (2025, Switch, Switch 2, Windows). Die Reihe ist vor allem dafür bekannt, Life-Sim-Abläufe mit Echtzeitkämpfen in einem leichteren Fantasy-Stil als die meisten Farming-Sims zu verbinden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rune Factory - это фэнтезийная серия Marvelous, сочетающая action-RPG и симулятор фермы, созданная как spin-off Story of Seasons и построенная вокруг выращивания урожая, жизни в городе, отношений и сражений в подземельях. К её основным играм относятся Rune Factory: A Fantasy Harvest Moon (2006, Nintendo DS), Rune Factory 2 (2008, Nintendo DS), Rune Factory 3 (2009, Nintendo DS), Rune Factory 4 (2012, Nintendo 3DS; позже Switch, PS4, Xbox One, Windows) и Rune Factory 5 (2021, Switch; позже Windows, PS4, Xbox One).
+
+К наиболее важным ответвлениям относятся Rune Factory Frontier (2008, Wii), Rune Factory: Tides of Destiny / Oceans (2011, Wii, PS3) и Rune Factory: Guardians of Azuma (2025, Switch, Switch 2, Windows). Серия особенно известна тем, что сочетает повседневные life sim-механики с боями в реальном времени в более лёгком фэнтезийном стиле, чем у большинства farming sims.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rune Factory to fantastyczna seria Marvelous łącząca action-RPG i symulację farmy, stworzona jako spin-off Story of Seasons i zbudowana wokół uprawy roli, życia w miasteczku, relacji oraz walki w lochach. Jej główne odsłony to Rune Factory: A Fantasy Harvest Moon (2006, Nintendo DS), Rune Factory 2 (2008, Nintendo DS), Rune Factory 3 (2009, Nintendo DS), Rune Factory 4 (2012, Nintendo 3DS; później Switch, PS4, Xbox One, Windows) oraz Rune Factory 5 (2021, Switch; później Windows, PS4, Xbox One).
+
+Do najważniejszych pobocznych odsłon należą Rune Factory Frontier (2008, Wii), Rune Factory: Tides of Destiny / Oceans (2011, Wii, PS3) oraz Rune Factory: Guardians of Azuma (2025, Switch, Switch 2, Windows). Seria jest szczególnie znana z łączenia codziennych mechanik life sim z walką w czasie rzeczywistym w lżejszym fantasy niż w większości farming simów.</CustomColDescription>
+
+<CustomColDescription lang="ja">Rune Factory は、Story of Seasons から派生した Marvelous のファンタジー農業 action-RPG シリーズで、作物作り、町での生活、人間関係、そしてダンジョンでの戦闘を軸にしています。主な作品は Rune Factory: A Fantasy Harvest Moon (2006, Nintendo DS)、Rune Factory 2 (2008, Nintendo DS)、Rune Factory 3 (2009, Nintendo DS)、Rune Factory 4 (2012, Nintendo 3DS; のちに Switch, PS4, Xbox One, Windows)、Rune Factory 5 (2021, Switch; のちに Windows, PS4, Xbox One) です。
+
+主要な外伝作品には Rune Factory Frontier (2008, Wii)、Rune Factory: Tides of Destiny / Oceans (2011, Wii, PS3)、Rune Factory: Guardians of Azuma (2025, Switch, Switch 2, Windows) があります。このシリーズは、多くの farming sim よりも軽めのファンタジー路線で、life sim 的な日常要素とリアルタイム戦闘を組み合わせている点で特に知られています。</CustomColDescription>
+
+</variables>
+</theme>

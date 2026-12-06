@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Centipede</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Atari</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Centipede is an arcade shooter family launched by Atari in 1981. It became one of the company’s defining early hits, known for fast trackball play, insect enemies, and broad appeal during the arcade boom.
+
+The series began with Centipede in arcades before major ports to Atari 2600, Atari 5200, Atari 7800, and home computers, followed by Millipede and later revivals such as Centipede: Infestation on Wii and Nintendo 3DS, and Centipede: Recharged on modern platforms. The original remains the landmark title and is also noted as one of the first arcade games with a significant female player base.</CustomColDescription>
+
+<CustomColDescription lang="pl">Centipede to rodzina arcade shooterów zapoczątkowana przez Atari w 1981 roku. Stała się jednym z najważniejszych wczesnych hitów firmy, znanym z szybkiej rozgrywki z użyciem trackballa, owadzich przeciwników i szerokiej popularności w czasach boomu arcade.
+
+Seria zaczęła się od Centipede w salonach arcade, zanim doczekała się ważnych portów na Atari 2600, Atari 5200, Atari 7800 i komputery domowe, a następnie kontynuacji Millipede oraz późniejszych powrotów, takich jak Centipede: Infestation na Wii i Nintendo 3DS oraz Centipede: Recharged na współczesnych platformach. Oryginał pozostaje najważniejszym tytułem serii i jest również znany jako jedna z pierwszych gier arcade z wyraźnie znaczącą kobiecą publicznością.</CustomColDescription>
+
+<CustomColDescription lang="ru">Centipede - это семейство аркадных шутеров, начавшееся у Atari в 1981 году. Серия стала одним из первых знаковых хитов компании и запомнилась быстрой игрой с трекболом, насекомыми-врагами и широкой популярностью во времена расцвета аркад.
+
+Серия началась с Centipede в аркадных автоматах, затем получила крупные порты на Atari 2600, Atari 5200, Atari 7800 и домашние компьютеры, после чего последовали Millipede и более поздние возвращения, такие как Centipede: Infestation на Wii и Nintendo 3DS, а также Centipede: Recharged на современных платформах. Оригинал остаётся ключевой игрой серии и также известен как одна из первых аркадных игр с заметной женской аудиторией.</CustomColDescription>
+
+<CustomColDescription lang="es">Centipede es una familia de arcade shooters lanzada por Atari en 1981. Se convirtió en uno de los primeros grandes éxitos de la compañía, conocido por su rápida jugabilidad con trackball, sus enemigos insecto y su amplio atractivo durante el auge de los recreativos.
+
+La serie comenzó con Centipede en arcades antes de recibir conversiones importantes para Atari 2600, Atari 5200, Atari 7800 y ordenadores domésticos, seguida por Millipede y regresos posteriores como Centipede: Infestation en Wii y Nintendo 3DS, y Centipede: Recharged en plataformas modernas. El original sigue siendo el título de referencia y también es recordado como uno de los primeros juegos arcade con una base de jugadoras significativa.</CustomColDescription>
+
+<CustomColDescription lang="de">Centipede ist eine Arcade-Shooter-Reihe, die 1981 von Atari gestartet wurde. Sie wurde zu einem der prägenden frühen Hits des Unternehmens und ist für ihr schnelles Trackball-Gameplay, ihre Insektengegner und ihre breite Anziehungskraft während des Arcade-Booms bekannt.
+
+Die Reihe begann mit Centipede in Spielhallen und erhielt anschließend wichtige Umsetzungen für Atari 2600, Atari 5200, Atari 7800 und Heimcomputer, gefolgt von Millipede und späteren Wiederbelebungen wie Centipede: Infestation für Wii und Nintendo 3DS sowie Centipede: Recharged für moderne Plattformen. Das Original bleibt der Schlüsseltitel der Reihe und gilt außerdem als eines der ersten Arcade-Spiele mit einer bedeutenden weiblichen Spielerschaft.</CustomColDescription>
+
+<CustomColDescription lang="fr">Centipede est une famille de shooters arcade lancée par Atari en 1981. Elle est devenue l’un des premiers grands succès de la société, connue pour son gameplay rapide au trackball, ses ennemis insectes et son large attrait pendant l’âge d’or de l’arcade.
+
+La série débute avec Centipede en arcade avant de connaître d’importants portages sur Atari 2600, Atari 5200, Atari 7800 et micro-ordinateurs, suivis de Millipede puis de retours plus tardifs comme Centipede: Infestation sur Wii et Nintendo 3DS, et Centipede: Recharged sur plateformes modernes. L’original reste le titre repère et est aussi connu comme l’un des premiers jeux d’arcade à avoir attiré un public féminin important.</CustomColDescription>
+
+<CustomColDescription lang="it">Centipede è una famiglia di arcade shooter lanciata da Atari nel 1981. Divenne uno dei primi grandi successi della compagnia, nota per il gameplay rapido con trackball, per i nemici insetto e per il suo ampio richiamo durante il boom delle sale giochi.
+
+La serie iniziò con Centipede nelle sale arcade prima di ricevere importanti conversioni per Atari 2600, Atari 5200, Atari 7800 e computer domestici, seguita da Millipede e da ritorni più tardi come Centipede: Infestation su Wii e Nintendo 3DS, e Centipede: Recharged su piattaforme moderne. L’originale resta il titolo di riferimento ed è anche ricordato come uno dei primi giochi arcade con una significativa presenza di pubblico femminile.</CustomColDescription>
+
+<CustomColDescription lang="pt">Centipede é uma família de arcade shooters lançada pela Atari em 1981. Tornou-se um dos primeiros grandes êxitos da empresa, conhecida pela jogabilidade rápida com trackball, pelos inimigos inseto e pelo seu amplo apelo durante o boom dos arcades.
+
+A série começou com Centipede nos arcades antes de receber conversões importantes para Atari 2600, Atari 5200, Atari 7800 e computadores domésticos, seguida por Millipede e por regressos posteriores como Centipede: Infestation na Wii e Nintendo 3DS, e Centipede: Recharged em plataformas modernas. O original continua a ser o título de referência e também é lembrado como um dos primeiros jogos de arcade com uma base feminina significativa.</CustomColDescription>
+
+<CustomColDescription lang="nl">Centipede is een arcade-shooterreeks die in 1981 door Atari werd gelanceerd. De reeks groeide uit tot een van de eerste grote hits van het bedrijf en staat bekend om de snelle trackballbesturing, insectachtige vijanden en brede aantrekkingskracht tijdens de arcadehausse.
+
+De reeks begon met Centipede in de arcadehallen en kreeg daarna belangrijke ports voor Atari 2600, Atari 5200, Atari 7800 en homecomputers, gevolgd door Millipede en latere heroplevingen zoals Centipede: Infestation op Wii en Nintendo 3DS, en Centipede: Recharged op moderne platforms. Het origineel blijft de belangrijkste titel en staat ook bekend als een van de eerste arcadespellen met een duidelijke vrouwelijke spelersbasis.</CustomColDescription>
+
+<CustomColDescription lang="ja">Centipedeは、1981年にAtariが始めたアーケードシューティングゲームシリーズです。素早いトラックボール操作、昆虫型の敵、そしてアーケードブーム期における幅広い人気によって、同社初期の代表的なヒット作のひとつとなりました。
+
+シリーズはアーケードのCentipedeから始まり、その後Atari 2600、Atari 5200、Atari 7800、そして各種ホームコンピュータへ重要な移植が行われました。続いてMillipedeが登場し、のちにはWiiとNintendo 3DSのCentipede: Infestationや、現代機向けのCentipede: Rechargedといった復活作も登場しました。初代は今もシリーズの代表作であり、女性プレイヤー層を大きく引きつけた初期アーケード作品のひとつとしても知られています。</CustomColDescription>
+
+</variables>
+</theme>

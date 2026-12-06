@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>System Shock</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>LookingGlass Technologies</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>System Shock is an immersive sim line built around hacking, exploration, audio logs, cyberpunk horror and SHODAN’s control over collapsing space stations. Its foundation is System Shock (1994, DOS, PC-98) and System Shock 2 (1999, Windows), the two games that established the series’ identity and influence.
+
+The name returned much later with System Shock (2023, Windows, PS4, PS5, Xbox One, Xbox Series X|S), a full remake of the original rather than a direct new sequel. The collection is still mainly defined by the 1994 original, System Shock 2 and the 2023 remake.</CustomColDescription>
+
+<CustomColDescription lang="fr">System Shock est une série d’immersive sim construite autour du piratage, de l’exploration, des journaux audio, de l’horreur cyberpunk et du contrôle de SHODAN sur des stations spatiales en plein effondrement. Sa base repose sur System Shock (1994, DOS, PC-98) et System Shock 2 (1999, Windows), les deux jeux qui ont établi l’identité et l’influence de la série.
+
+Le nom est revenu bien plus tard avec System Shock (2023, Windows, PS4, PS5, Xbox One, Xbox Series X|S), un remake complet du jeu original plutôt qu’une nouvelle suite directe. La collection reste surtout définie par l’original de 1994, System Shock 2 et le remake de 2023.</CustomColDescription>
+
+<CustomColDescription lang="es">System Shock es una serie de immersive sim construida alrededor del pirateo, la exploración, los registros de audio, el horror cyberpunk y el control de SHODAN sobre estaciones espaciales en colapso. Su base la forman System Shock (1994, DOS, PC-98) y System Shock 2 (1999, Windows), los dos juegos que establecieron la identidad y la influencia de la serie.
+
+El nombre regresó mucho más tarde con System Shock (2023, Windows, PS4, PS5, Xbox One, Xbox Series X|S), un remake completo del original en lugar de una nueva secuela directa. La colección sigue estando definida sobre todo por el original de 1994, System Shock 2 y el remake de 2023.</CustomColDescription>
+
+<CustomColDescription lang="it">System Shock è una serie di immersive sim costruita attorno a hacking, esplorazione, audio log, orrore cyberpunk e al controllo di SHODAN su stazioni spaziali in collasso. Le sue basi sono System Shock (1994, DOS, PC-98) e System Shock 2 (1999, Windows), i due giochi che hanno stabilito l’identità e l’influenza della serie.
+
+Il nome è tornato molto più tardi con System Shock (2023, Windows, PS4, PS5, Xbox One, Xbox Series X|S), un remake completo dell’originale piuttosto che un nuovo seguito diretto. La collezione resta definita soprattutto dall’originale del 1994, da System Shock 2 e dal remake del 2023.</CustomColDescription>
+
+<CustomColDescription lang="pt">System Shock é uma série de immersive sim construída em torno de hacking, exploração, registos áudio, horror cyberpunk e do controlo de SHODAN sobre estações espaciais em colapso. A sua base é formada por System Shock (1994, DOS, PC-98) e System Shock 2 (1999, Windows), os dois jogos que estabeleceram a identidade e a influência da série.
+
+O nome regressou muito mais tarde com System Shock (2023, Windows, PS4, PS5, Xbox One, Xbox Series X|S), um remake completo do original em vez de uma nova sequela direta. A coleção continua a ser definida sobretudo pelo original de 1994, por System Shock 2 e pelo remake de 2023.</CustomColDescription>
+
+<CustomColDescription lang="de">System Shock ist eine immersive-sim-Reihe, die auf Hacking, Erkundung, Audio-Logs, Cyberpunk-Horror und SHODANs Kontrolle über zusammenbrechende Raumstationen aufbaut. Ihr Fundament bilden System Shock (1994, DOS, PC-98) und System Shock 2 (1999, Windows), die beiden Spiele, die Identität und Einfluss der Reihe begründeten.
+
+Der Name kehrte viel später mit System Shock (2023, Windows, PS4, PS5, Xbox One, Xbox Series X|S) zurück, einem vollständigen Remake des Originals statt einer direkten neuen Fortsetzung. Die Sammlung wird weiterhin vor allem durch das Original von 1994, System Shock 2 und das Remake von 2023 definiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">System Shock - это серия immersive sim, построенная вокруг взлома, исследования, аудиодневников, киберпанк-хоррора и контроля SHODAN над разрушающимися космическими станциями. Её основу составляют System Shock (1994, DOS, PC-98) и System Shock 2 (1999, Windows), две игры, которые сформировали идентичность и влияние серии.
+
+Название вернулось гораздо позже с System Shock (2023, Windows, PS4, PS5, Xbox One, Xbox Series X|S), полноценным ремейком оригинала, а не новой прямой частью. Коллекция по-прежнему определяется прежде всего оригиналом 1994 года, System Shock 2 и ремейком 2023 года.</CustomColDescription>
+
+<CustomColDescription lang="pl">System Shock to seria immersive sim zbudowana wokół hakowania, eksploracji, dzienników audio, cyberpunkowego horroru i kontroli SHODAN nad rozpadającymi się stacjami kosmicznymi. Jej fundament stanowią System Shock (1994, DOS, PC-98) oraz System Shock 2 (1999, Windows), czyli dwie gry, które ustanowiły tożsamość i wpływ serii.
+
+Nazwa powróciła znacznie później wraz z System Shock (2023, Windows, PS4, PS5, Xbox One, Xbox Series X|S), pełnym remakiem oryginału zamiast nowej bezpośredniej kontynuacji. Kolekcję nadal definiują przede wszystkim oryginał z 1994 roku, System Shock 2 oraz remake z 2023 roku.</CustomColDescription>
+
+<CustomColDescription lang="ja">System Shockは、hacking、exploration、audio log、cyberpunk horror、そして崩壊していくspace stationを支配するSHODANを軸にしたimmersive simシリーズです。その基盤となるのはSystem Shock (1994, DOS, PC-98) と System Shock 2 (1999, Windows) で、この2作がシリーズの個性と影響力を確立しました。
+
+この名前はかなり後になってSystem Shock (2023, Windows, PS4, PS5, Xbox One, Xbox Series X|S) で戻ってきましたが、これは新しい直接の続編ではなく、オリジナルの完全なremakeです。コレクションは今も主に1994年の原作、System Shock 2、そして2023年のremakeによって定義されています。</CustomColDescription>
+
+</variables>
+</theme>

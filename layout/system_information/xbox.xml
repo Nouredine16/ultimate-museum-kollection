@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>Xbox is a video gaming brand created and owned by Microsoft. It represents a series of video game consoles developed by Microsoft, with three consoles released in the sixth, seventh, and eighth generations, respectively. The brand also represents applications (games), streaming services, an online service by the name of Xbox Live, and the development arm by the name of Xbox Game Studios.
+
+The brand was first introduced in the United States in November 2001, with the launch of the original Xbox console.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Xbox (wym. [ˈɛksbɒks]) – konsola gier wideo wyprodukowana przez amerykańskie przedsiębiorstwo Microsoft.
+Sprzedaż konsoli rozpoczęto w listopadzie 2001 roku. Xbox był pierwszą konsolą wyprodukowaną przez Microsoft, który wprowadził sprzęt na rynek po premierze konkurencyjnej konsoli Sony PlayStation 2, a przed premierą GameCube’a zaprojektowanego przez Nintendo. Oba te przedsiębiorstwa miały już pewne doświadczenie na rynku konsol i przywiązanych do nich użytkowników, lecz głównymi rynkami odbiorczymi dla produktu Microsoftu stały się Stany Zjednoczone i Europa, które dotychczas zdominowane były przez urządzenia z Japonii. W listopadzie 2005 na rynku pojawił się następca Xboksa – Xbox 360. W 2009 roku przedstawiciele Microsoftu oświadczyli, że wsparcie dla konsoli Xbox zostanie zakończone. 15 kwietnia 2010 wyłączono usługę Xbox Live dla pierwszego Xboksa.
+
+Według danych z 2012 roku na całym świecie sprzedano ok. 24 miliony egzemplarzy konsoli.
+
+Jest to pierwsza konsola, w której zastosowano dysk twardy do zapisywania stanów gier, zamiast kosztownych kart pamięci o niewielkiej pojemności. Dysk twardy jest wykorzystywany również do kopiowania danych z płyty DVD w celu przyspieszenia dostępu do danych. Konsola obsługiwała również tradycyjne karty pamięci. Wbudowany port ethernet oraz sieciowa usługa Xbox Live pozwala na łatwą grę wieloosobową.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Игровая приставка, разработанная и производившаяся компанией Microsoft. Впервые поступила в продажу 15 ноября 2001 года. Это первое самостоятельное выступление компании Microsoft на рынке игровых приставок после совместного с компанией SEGA проекта по разработке версии операционной системы Windows CE для игровой приставки Dreamcast. Microsoft Xbox напрямую конкурировала с Sony PlayStation 2 и Nintendo GameCube. Наследницей Xbox стала приставка Xbox 360 и позднее Xbox One. Изначально консоль имела название DirectXbox, чтобы подчеркнуть использование в консоли API DirectX. Когда консоль впервые была анонсирована, название не понравилось компании, выкупившей права на продажу. С помощью интернет-опроса среди пользователей было сформировано 20 вариантов нового имени, среди которых победил «Xbox».
+
+Операционная система для игровой приставки Xbox — это очень сильно изменённая Windows 2000. Во время адаптирования к игровой приставке в Windows 2000 было изменено много кода (в части, отвечающей за работу с файловыми системами), поэтому операционную систему этой игровой приставки нельзя назвать принадлежащей к линейке Microsoft Windows. Специалисты называют её «Xbox OS». Однако член команды разработчиков консоли Garry Trinder в своём посте в соответствующем блоге вкратце дал разъяснение, что операционная система Xbox разработана «с нуля» и в неё внедрены лишь некоторые API из Win32.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Xbox es una marca de videojuegos creada y propiedad de Microsoft. Representa una serie de consolas de videojuegos desarrolladas por Microsoft, con tres consolas lanzadas en las generaciones sexta, séptima y octava, respectivamente. La marca también representa aplicaciones (juegos), servicios de streaming, un servicio en línea con el nombre de Xbox Live, y el brazo de desarrollo con el nombre de Xbox Game Studios.
+
+La marca se introdujo por primera vez en Estados Unidos en noviembre de 2001, con el lanzamiento de la consola Xbox original.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Xbox ist eine Videospielmarke, die von Microsoft entwickelt wurde und sich im Besitz von Microsoft befindet. Sie steht für eine Reihe von Videospielkonsolen, die von Microsoft entwickelt wurden, wobei drei Konsolen in der sechsten, siebten bzw. achten Generation veröffentlicht wurden. Die Marke steht auch für Anwendungen (Spiele), Streaming-Dienste, einen Online-Dienst namens Xbox Live und die Entwicklungsabteilung Xbox Game Studios.
+
+Die Marke wurde in den Vereinigten Staaten erstmals im November 2001 mit der Einführung der ursprünglichen Xbox-Konsole eingeführt.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Xbox est une marque de jeux vidéo créée et détenue par Microsoft. Elle représente une série de consoles de jeux vidéo développées par Microsoft, avec trois consoles sorties respectivement dans les sixième, septième et huitième générations. La marque représente également des applications (jeux), des services de streaming, un service en ligne appelé Xbox Live et la branche de développement appelée Xbox Game Studios.
+
+La marque a été introduite pour la première fois aux États-Unis en novembre 2001, avec le lancement de la console Xbox originale.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Xbox è un marchio di videogiochi creato e di proprietà di Microsoft. Rappresenta una serie di console per videogiochi sviluppate da Microsoft, con tre console rilasciate rispettivamente nella sesta, settima e ottava generazione. Il marchio rappresenta anche applicazioni (giochi), servizi di streaming, un servizio online chiamato Xbox Live e il braccio di sviluppo chiamato Xbox Game Studios.
+
+Il marchio è stato introdotto per la prima volta negli Stati Uniti nel novembre 2001, con il lancio della console Xbox originale.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Xbox (pronúncia [ˈɛksbɒks]) – um console de videogame produzido pela empresa americana Microsoft.
+
+A venda do console começou em novembro de 2001. O Xbox foi o primeiro console produzido pela Microsoft, que lançou o hardware no mercado após o lançamento do console concorrente Sony PlayStation 2 e antes do lançamento do GameCube, projetado pela Nintendo. Ambas as empresas já tinham alguma experiência no mercado de consoles e usuários dedicados, mas os principais mercados para o produto da Microsoft tornaram-se os Estados Unidos e a Europa, que até então eram dominados por dispositivos do Japão. Em novembro de 2005, o sucessor do Xbox, o Xbox 360, foi lançado no mercado. Em 2009, representantes da Microsoft declararam que o suporte para o console Xbox seria encerrado. Em 15 de abril de 2010, o serviço Xbox Live para o primeiro Xbox foi desativado.
+
+De acordo com dados de 2012, cerca de 24 milhões de unidades do console foram vendidas em todo o mundo.
+
+Este é o primeiro console a usar um disco rígido para salvar o progresso do jogo, em vez de caros cartões de memória com pouca capacidade. O disco rígido também é usado para copiar dados do DVD para acelerar o acesso a dados. O console também era compatível com cartões de memória tradicionais. A porta Ethernet integrada e o serviço de rede Xbox Live permitem jogos multijogador fáceis.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De eerste stappen van Microsoft op het gebied van videogameconsoles. Hij maakt deel uit van de zesde generatie waarvan de belangrijkste concurrenten de PlayStation 2 van Sony, de Gamecube van Nintendo en de Dreamcast van Sega zijn. De console heeft een catalogus van meer dan 825 spellen, met series als Halo, Star Wars en Fable.</SystemDescription>
+
+<!-- ca -->
+<SystemDescription lang="ca">La Xbox és una consola de videojocs de sisena generació llançada al novembre de 2001. Va ser la primera consola de videojocs produïda per Microsoft i dissenyada per competir amb la PlayStation 2 de Sony i la GameCube de Nintendo.
+
+La Xbox va ser la primera consola en incorporar un disc dur intern com a estàndard, el que va permetre als usuaris emmagatzemar jocs i contingut multimèdia. Alguns dels jocs més populars de Xbox inclouen Halo: Combat Evolved, Fable, Forza Motorsport i Project Gotham Racing. Va vendre més de 24 milions d'unitats durant la seva vida útil, la qual cosa la va convertir en un èxit comercial per a Microsoft.</SystemDescription>
+
+<!-- eu -->
+<SystemDescription lang="eu">Xbox-en hirugarren belauneko bideo-konsola da, 2001eko azaroan bikoitza. Microsoft-ek sortutako lehen bideo-konsola da eta Sonyren PlayStation 2 eta Nintendoren GameCubearekin lehian aritu zen diseinatu zen.
+
+Xbox-en lehen bideo-konsola izan zen, estandar gisa barneko disku gogorrez hornituta, erabiltzaileek jokoen eta multimedia edukien biltegia gordetzeko aukera emanez. Xbox-en joko ezagunenetako batzuk Halo: Combat Evolved, Fable, Forza Motorsport eta Project Gotham Racing dira. 24 milioi baino gehiago saltzea lortu zuen bere bizitza zikloaren zehar, Microsoft-entzako arrakasta komertziala bihurtu zuen.</SystemDescription>
+
+<!-- Chinese -->
+<SystemDescription lang="zh">Xbox是第六代视频游戏机，于2001年11月发布。它是由微软制造的第一款视频游戏机，旨在与索尼的PlayStation 2和任天堂的GameCube竞争。
+
+Xbox是第一款标配内置硬盘的游戏机，这使得用户可以存储游戏和多媒体内容。一些最受欢迎的Xbox游戏包括《光环：战斗进化》、《寓言》、《极限竞速》和《疯狂出租车》。它在寿命期内销售了超过2400万台，成为微软的商业成功。</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Xboxは、2001年11月に発売された第6世代のビデオゲーム機です。マイクロソフトが生産した最初のビデオゲーム機であり、ソニーのPlayStation 2や任天堂のGameCubeと競合するために設計されました。
+
+Xboxは、内蔵ハードドライブを標準装備した最初のコンソールであり、ユーザーがゲームやマルチメディアコンテンツを保存することができました。Xboxの中でも最も人気のあるゲームには、「Halo: Combat Evolved」、「Fable」、「Forza Motorsport」、「Project Gotham Racing」などがあります。Xboxは寿命中に2400万台以上を販売し、マイクロソフトにとって商業的な成功を収めました。</SystemDescription>
+
+</variables>
+</theme>

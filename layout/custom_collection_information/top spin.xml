@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Top Spin</CustomColName>
+
+<CustomColReleaseDate>2003</CustomColReleaseDate>
+
+<CustomColManufacturer>Microsoft Game Studios</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Top Spin is a tennis simulation series by PAM Development, Indie Built and later 2K Czech, focused on realistic rallies, timing-based shots and licensed professional players. Top Spin (2003, Xbox, PC, PS2) introduced the series with career play, online matches and a more simulation-oriented approach than arcade tennis games.
+
+The series continued with Top Spin 2 (2006, Xbox 360, Game Boy Advance, Nintendo DS, PC), Top Spin 3 (2008, PS3, Xbox 360, Wii, Nintendo DS) and Top Spin 4 (2011, PS3, Xbox 360, Wii), refining player movement and shot control. TopSpin 2K25 (2024, PS4, PS5, Xbox One, Xbox Series, PC) later revived the license under 2K.</CustomColDescription>
+
+<CustomColDescription lang="fr">Top Spin est une série de simulation de tennis par PAM Development, Indie Built puis 2K Czech, centrée sur des échanges réalistes, des frappes basées sur le timing et des joueurs professionnels sous licence. Top Spin (2003, Xbox, PC, PS2) a introduit la série avec carrière, matchs en ligne et une approche plus simulation que les jeux de tennis arcade.
+
+La série a continué avec Top Spin 2 (2006, Xbox 360, Game Boy Advance, Nintendo DS, PC), Top Spin 3 (2008, PS3, Xbox 360, Wii, Nintendo DS) et Top Spin 4 (2011, PS3, Xbox 360, Wii), affinant le déplacement des joueurs et le contrôle des frappes. TopSpin 2K25 (2024, PS4, PS5, Xbox One, Xbox Series, PC) a ensuite relancé la licence sous 2K.</CustomColDescription>
+
+<CustomColDescription lang="es">Top Spin es una serie de simulación de tenis de PAM Development, Indie Built y más tarde 2K Czech, centrada en intercambios realistas, golpes basados en timing y jugadores profesionales con licencia. Top Spin (2003, Xbox, PC, PS2) introdujo la serie con carrera, partidas online y un enfoque más orientado a la simulación que los juegos de tenis arcade.
+
+La serie continuó con Top Spin 2 (2006, Xbox 360, Game Boy Advance, Nintendo DS, PC), Top Spin 3 (2008, PS3, Xbox 360, Wii, Nintendo DS) y Top Spin 4 (2011, PS3, Xbox 360, Wii), refinando el movimiento de los jugadores y el control de los golpes. TopSpin 2K25 (2024, PS4, PS5, Xbox One, Xbox Series, PC) revivió más tarde la licencia bajo 2K.</CustomColDescription>
+
+<CustomColDescription lang="it">Top Spin è una serie di simulazione tennistica di PAM Development, Indie Built e poi 2K Czech, incentrata su scambi realistici, colpi basati sul tempismo e giocatori professionisti con licenza. Top Spin (2003, Xbox, PC, PS2) introdusse la serie con carriera, partite online e un approccio più simulativo rispetto ai giochi di tennis arcade.
+
+La serie continuò con Top Spin 2 (2006, Xbox 360, Game Boy Advance, Nintendo DS, PC), Top Spin 3 (2008, PS3, Xbox 360, Wii, Nintendo DS) e Top Spin 4 (2011, PS3, Xbox 360, Wii), affinando movimento dei giocatori e controllo dei colpi. TopSpin 2K25 (2024, PS4, PS5, Xbox One, Xbox Series, PC) rilanciò poi la licenza sotto 2K.</CustomColDescription>
+
+<CustomColDescription lang="pt">Top Spin é uma série de simulação de ténis da PAM Development, Indie Built e mais tarde 2K Czech, focada em trocas realistas, batidas baseadas em timing e jogadores profissionais licenciados. Top Spin (2003, Xbox, PC, PS2) introduziu a série com carreira, jogos online e uma abordagem mais orientada para simulação do que os jogos de ténis arcade.
+
+A série continuou com Top Spin 2 (2006, Xbox 360, Game Boy Advance, Nintendo DS, PC), Top Spin 3 (2008, PS3, Xbox 360, Wii, Nintendo DS) e Top Spin 4 (2011, PS3, Xbox 360, Wii), refinando movimento dos jogadores e controlo dos golpes. TopSpin 2K25 (2024, PS4, PS5, Xbox One, Xbox Series, PC) reviveu mais tarde a licença sob a 2K.</CustomColDescription>
+
+<CustomColDescription lang="de">Top Spin ist eine Tennissimulation-Serie von PAM Development, Indie Built und später 2K Czech, fokussiert auf realistische Ballwechsel, timingbasierte Schläge und lizenzierte Profispieler. Top Spin (2003, Xbox, PC, PS2) führte die Serie mit Karriere, Online-Matches und einem stärker simulationsorientierten Ansatz als Arcade-Tennisspiele ein.
+
+Die Serie wurde mit Top Spin 2 (2006, Xbox 360, Game Boy Advance, Nintendo DS, PC), Top Spin 3 (2008, PS3, Xbox 360, Wii, Nintendo DS) und Top Spin 4 (2011, PS3, Xbox 360, Wii) fortgesetzt und verfeinerte Spielerbewegung sowie Schlagkontrolle. TopSpin 2K25 (2024, PS4, PS5, Xbox One, Xbox Series, PC) belebte die Lizenz später unter 2K neu.</CustomColDescription>
+
+<CustomColDescription lang="ru">Top Spin - серия tennis simulation от PAM Development, Indie Built и позже 2K Czech, сосредоточенная на реалистичных розыгрышах, timing-based shots и лицензированных профессиональных игроках. Top Spin (2003, Xbox, PC, PS2) представила серию с карьерой, online matches и более simulation-oriented подходом, чем arcade tennis games.
+
+Серия продолжилась Top Spin 2 (2006, Xbox 360, Game Boy Advance, Nintendo DS, PC), Top Spin 3 (2008, PS3, Xbox 360, Wii, Nintendo DS) и Top Spin 4 (2011, PS3, Xbox 360, Wii), улучшая движение игроков и shot control. TopSpin 2K25 (2024, PS4, PS5, Xbox One, Xbox Series, PC) позже возродила лицензию под 2K.</CustomColDescription>
+
+<CustomColDescription lang="pl">Top Spin to seria tennis simulation od PAM Development, Indie Built i później 2K Czech, skupiona na realistycznych wymianach, timing-based shots i licencjonowanych profesjonalnych graczach. Top Spin (2003, Xbox, PC, PS2) wprowadziło serię z karierą, online matches i bardziej simulation-oriented podejściem niż arcade tennis games.
+
+Seria była kontynuowana przez Top Spin 2 (2006, Xbox 360, Game Boy Advance, Nintendo DS, PC), Top Spin 3 (2008, PS3, Xbox 360, Wii, Nintendo DS) i Top Spin 4 (2011, PS3, Xbox 360, Wii), dopracowując ruch graczy i shot control. TopSpin 2K25 (2024, PS4, PS5, Xbox One, Xbox Series, PC) później ożywiło licencję pod 2K.</CustomColDescription>
+
+<CustomColDescription lang="ja">Top SpinはPAM Development、Indie Built、後に2K Czechによるtennis simulationシリーズで、リアルなラリー、timing-based shots、ライセンスされたプロ選手を中心にしている。Top Spin (2003, Xbox, PC, PS2)は、キャリア、online matches、arcade tennis gamesよりシミュレーション寄りの approachでシリーズを導入した。
+
+シリーズはTop Spin 2 (2006, Xbox 360, Game Boy Advance, Nintendo DS, PC)、Top Spin 3 (2008, PS3, Xbox 360, Wii, Nintendo DS)、Top Spin 4 (2011, PS3, Xbox 360, Wii)へ続き、選手の動きとshot controlを洗練させた。TopSpin 2K25 (2024, PS4, PS5, Xbox One, Xbox Series, PC)は後に2Kの下でライセンスを復活させた。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>wr</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>SNES MSU-1 is a collection of enhanced Super Nintendo games built around the Media Streaming Unit revision 1, an expansion specification created by Near, formerly known as byuu. It allows compatible games to access up to 4 GB of external data and stream CD-quality stereo audio while preserving the original SNES gameplay and graphics.
+
+Through community-made patches, classics such as The Legend of Zelda: A Link to the Past, Chrono Trigger, and Super Metroid can feature orchestrated soundtracks, voice clips, and even full-motion video. These enhancements retain the distinctive feel of the original 16-bit releases while adding audiovisual features comparable to CD-based systems of the 1990s.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">SNES MSU-1 est une collection de jeux Super Nintendo améliorés reposant sur la Media Streaming Unit revision 1, une spécification d’extension créée par Near, anciennement connu sous le nom de byuu. Elle permet aux jeux compatibles d’accéder à jusqu’à 4 Go de données externes et de diffuser un son stéréo de qualité CD, tout en conservant le gameplay et les graphismes d’origine de la SNES.
+
+Grâce à des correctifs créés par la communauté, des classiques comme The Legend of Zelda: A Link to the Past, Chrono Trigger et Super Metroid peuvent bénéficier de bandes-son orchestrales, de voix numérisées et même de séquences vidéo. Ces améliorations préservent l’identité des versions 16 bits originales tout en ajoutant des fonctions audiovisuelles comparables à celles des consoles CD des années 1990.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">SNES MSU-1 ist eine Sammlung erweiterter Super-Nintendo-Spiele, die auf der Media Streaming Unit revision 1 basiert, einer von Near, früher bekannt als byuu, entwickelten Erweiterungsspezifikation. Sie ermöglicht kompatiblen Spielen den Zugriff auf bis zu 4 GB externe Daten sowie die Wiedergabe von Stereo-Audio in CD-Qualität, während das ursprüngliche SNES-Gameplay und die Grafik erhalten bleiben.
+
+Durch von der Community erstellte Patches können Klassiker wie The Legend of Zelda: A Link to the Past, Chrono Trigger und Super Metroid orchestrierte Soundtracks, Sprachausgabe und sogar Videosequenzen erhalten. Diese Erweiterungen bewahren das typische Spielgefühl der ursprünglichen 16-Bit-Versionen und ergänzen audiovisuelle Funktionen, die mit CD-basierten Systemen der 1990er-Jahre vergleichbar sind.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">SNES MSU-1 es una colección de juegos mejorados de Super Nintendo basada en Media Streaming Unit revision 1, una especificación de expansión creada por Near, anteriormente conocido como byuu. Permite que los juegos compatibles accedan a hasta 4 GB de datos externos y reproduzcan audio estéreo con calidad de CD, conservando al mismo tiempo la jugabilidad y los gráficos originales de SNES.
+
+Mediante parches creados por la comunidad, clásicos como The Legend of Zelda: A Link to the Past, Chrono Trigger y Super Metroid pueden incluir bandas sonoras orquestadas, voces digitalizadas e incluso secuencias de vídeo. Estas mejoras mantienen la esencia de las versiones originales de 16 bits y añaden funciones audiovisuales comparables a las de los sistemas basados en CD de la década de 1990.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">SNES MSU-1 è una raccolta di giochi Super Nintendo migliorati basata sulla Media Streaming Unit revision 1, una specifica di espansione creata da Near, precedentemente conosciuto come byuu. Consente ai giochi compatibili di accedere a un massimo di 4 GB di dati esterni e di riprodurre audio stereo di qualità CD, mantenendo intatti il gameplay e la grafica originali di SNES.
+
+Grazie alle patch create dalla comunità, classici come The Legend of Zelda: A Link to the Past, Chrono Trigger e Super Metroid possono includere colonne sonore orchestrali, voci digitalizzate e persino sequenze video. Questi miglioramenti conservano l’identità delle versioni originali a 16 bit, aggiungendo funzionalità audiovisive paragonabili a quelle dei sistemi basati su CD degli anni 1990.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">SNES MSU-1 é uma coleção de jogos Super Nintendo aprimorados baseada na Media Streaming Unit revision 1, uma especificação de expansão criada por Near, anteriormente conhecido como byuu. Ela permite que jogos compatíveis acessem até 4 GB de dados externos e reproduzam áudio estéreo com qualidade de CD, preservando a jogabilidade e os gráficos originais do SNES.
+
+Por meio de patches criados pela comunidade, clássicos como The Legend of Zelda: A Link to the Past, Chrono Trigger e Super Metroid podem receber trilhas sonoras orquestradas, vozes digitalizadas e até sequências de vídeo. Esses aprimoramentos mantêm a identidade das versões originais de 16 bits e acrescentam recursos audiovisuais comparáveis aos dos sistemas baseados em CD da década de 1990.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">SNES MSU-1 — это коллекция улучшенных игр для Super Nintendo, использующих Media Streaming Unit revision 1, спецификацию расширения, созданную Near, ранее известным как byuu. Она позволяет совместимым играм обращаться к внешним данным объёмом до 4 ГБ и воспроизводить стереозвук CD-качества, сохраняя оригинальный игровой процесс и графику SNES.
+
+Благодаря патчам, созданным сообществом, такие классические игры, как The Legend of Zelda: A Link to the Past, Chrono Trigger и Super Metroid, могут получить оркестровые саундтреки, оцифрованную речь и даже видеовставки. Эти улучшения сохраняют характер оригинальных 16-битных версий и добавляют аудиовизуальные возможности, сопоставимые с CD-системами 1990-х годов.</SystemDescription>
+
+
+</variables>
+</theme>

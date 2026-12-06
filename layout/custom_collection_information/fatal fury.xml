@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Fatal Fury / Garou Densetsu / Garou: Mark of the Wolves</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>SNK</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Fatal Fury is an SNK fighting series that began with Fatal Fury: King of Fighters (1991) on Neo Geo, then continued with Fatal Fury 2 (1992), Fatal Fury Special (1993), Fatal Fury 3: Road to the Final Victory (1995), the Real Bout games, Garou: Mark of the Wolves (1999) and the later revival Fatal Fury: City of the Wolves (2025). It became one of SNK's defining arcade series alongside Art of Fighting and The King of Fighters, and stayed closely tied to Neo Geo hardware and South Town.
+
+The series is mainly remembered for Terry Bogard, Geese Howard, its early two-plane battle system, and its major role in shaping SNK's fighting game identity in the 1990s.</CustomColDescription>
+
+<CustomColDescription lang="fr">Fatal Fury est une série de jeux de combat de SNK commencée avec Fatal Fury: King of Fighters (1991) sur Neo Geo, puis poursuivie avec Fatal Fury 2 (1992), Fatal Fury Special (1993), Fatal Fury 3: Road to the Final Victory (1995), les jeux Real Bout, Garou: Mark of the Wolves (1999) et la relance plus récente Fatal Fury: City of the Wolves (2025). Elle est devenue l'une des grandes séries arcade de SNK aux côtés de Art of Fighting et The King of Fighters, tout en restant étroitement liée au hardware Neo Geo et à South Town.
+
+La série est surtout retenue pour Terry Bogard, Geese Howard, son premier système de combat sur deux plans, et son rôle majeur dans la construction de l'identité des jeux de combat SNK dans les années 1990.</CustomColDescription>
+
+<CustomColDescription lang="es">Fatal Fury es una serie de lucha de SNK iniciada con Fatal Fury: King of Fighters (1991) en Neo Geo, y continuada con Fatal Fury 2 (1992), Fatal Fury Special (1993), Fatal Fury 3: Road to the Final Victory (1995), los juegos Real Bout, Garou: Mark of the Wolves (1999) y el regreso posterior Fatal Fury: City of the Wolves (2025). Se convirtió en una de las series arcade más representativas de SNK junto a Art of Fighting y The King of Fighters, y permaneció estrechamente ligada al hardware Neo Geo y a South Town.
+
+La serie se recuerda sobre todo por Terry Bogard, Geese Howard, su temprano sistema de combate en dos planos y su papel importante en la construcción de la identidad de los juegos de lucha de SNK en los años 1990.</CustomColDescription>
+
+<CustomColDescription lang="it">Fatal Fury è una serie di picchiaduro di SNK iniziata con Fatal Fury: King of Fighters (1991) su Neo Geo, poi proseguita con Fatal Fury 2 (1992), Fatal Fury Special (1993), Fatal Fury 3: Road to the Final Victory (1995), i giochi Real Bout, Garou: Mark of the Wolves (1999) e il ritorno più recente Fatal Fury: City of the Wolves (2025). È diventata una delle serie arcade più rappresentative di SNK accanto a Art of Fighting e The King of Fighters, restando strettamente legata all'hardware Neo Geo e a South Town.
+
+La serie è ricordata soprattutto per Terry Bogard, Geese Howard, il suo iniziale sistema di combattimento su due piani e il suo ruolo fondamentale nel definire l'identità dei picchiaduro SNK negli anni 1990.</CustomColDescription>
+
+<CustomColDescription lang="pt">Fatal Fury é uma série de luta da SNK iniciada com Fatal Fury: King of Fighters (1991) na Neo Geo, e depois continuada com Fatal Fury 2 (1992), Fatal Fury Special (1993), Fatal Fury 3: Road to the Final Victory (1995), os jogos Real Bout, Garou: Mark of the Wolves (1999) e o regresso mais recente Fatal Fury: City of the Wolves (2025). Tornou-se uma das séries arcade mais marcantes da SNK ao lado de Art of Fighting e The King of Fighters, mantendo-se fortemente ligada ao hardware Neo Geo e a South Town.
+
+A série é sobretudo lembrada por Terry Bogard, Geese Howard, pelo seu sistema inicial de combate em dois planos e pelo seu papel importante na definição da identidade dos jogos de luta da SNK nos anos 1990.</CustomColDescription>
+
+<CustomColDescription lang="de">Fatal Fury ist eine Fighting-Reihe von SNK, die mit Fatal Fury: King of Fighters (1991) auf Neo Geo begann und später mit Fatal Fury 2 (1992), Fatal Fury Special (1993), Fatal Fury 3: Road to the Final Victory (1995), den Real Bout-Spielen, Garou: Mark of the Wolves (1999) und der späteren Rückkehr Fatal Fury: City of the Wolves (2025) fortgesetzt wurde. Sie wurde neben Art of Fighting und The King of Fighters zu einer der prägenden Arcade-Reihen von SNK und blieb eng mit der Neo-Geo-Hardware und South Town verbunden.
+
+Die Reihe ist vor allem für Terry Bogard, Geese Howard, ihr frühes Zwei-Ebenen-Kampfsystem und ihre große Rolle bei der Prägung von SNKs Fighting-Game-Identität in den 1990er Jahren bekannt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Fatal Fury - это серия файтингов SNK, начавшаяся с Fatal Fury: King of Fighters (1991) на Neo Geo, а затем продолженная в Fatal Fury 2 (1992), Fatal Fury Special (1993), Fatal Fury 3: Road to the Final Victory (1995), играх Real Bout, Garou: Mark of the Wolves (1999) и более позднем возвращении Fatal Fury: City of the Wolves (2025). Она стала одной из определяющих аркадных серий SNK наряду с Art of Fighting и The King of Fighters и оставалась тесно связанной с Neo Geo и South Town.
+
+Серия прежде всего запомнилась Terry Bogard, Geese Howard, своей ранней двухплоскостной системой боя и важной ролью в формировании идентичности файтингов SNK в 1990-х.</CustomColDescription>
+
+<CustomColDescription lang="pl">Fatal Fury to seria bijatyk od SNK, zapoczątkowana przez Fatal Fury: King of Fighters (1991) na Neo Geo, a następnie rozwinięta w Fatal Fury 2 (1992), Fatal Fury Special (1993), Fatal Fury 3: Road to the Final Victory (1995), gry Real Bout, Garou: Mark of the Wolves (1999) oraz późniejszy powrót Fatal Fury: City of the Wolves (2025). Stała się jedną z najważniejszych arcade'owych serii SNK obok Art of Fighting i The King of Fighters, pozostając silnie związana z hardware Neo Geo i South Town.
+
+Seria jest przede wszystkim pamiętana za Terry'ego Bogarda, Geese'a Howarda, wczesny system walki na dwóch planach oraz dużą rolę w kształtowaniu tożsamości bijatyk SNK w latach 1990.</CustomColDescription>
+
+<CustomColDescription lang="nl">Fatal Fury is een vechtreeks van SNK die begon met Fatal Fury: King of Fighters (1991) op Neo Geo en later werd voortgezet met Fatal Fury 2 (1992), Fatal Fury Special (1993), Fatal Fury 3: Road to the Final Victory (1995), de Real Bout-games, Garou: Mark of the Wolves (1999) en de latere terugkeer Fatal Fury: City of the Wolves (2025). De reeks werd samen met Art of Fighting en The King of Fighters een van de bepalende arcadeseries van SNK en bleef nauw verbonden met Neo Geo-hardware en South Town.
+
+De reeks wordt vooral herinnerd om Terry Bogard, Geese Howard, het vroege gevechtssysteem op twee vlakken en haar grote rol in het vormen van SNK's vechtspelidentiteit in de jaren 1990.</CustomColDescription>
+
+<CustomColDescription lang="ja">Fatal Furyは、Neo GeoのFatal Fury: King of Fighters (1991) から始まり、その後Fatal Fury 2 (1992)、Fatal Fury Special (1993)、Fatal Fury 3: Road to the Final Victory (1995)、Real Bout作品群、Garou: Mark of the Wolves (1999)、そして後年の復活作Fatal Fury: City of the Wolves (2025) へと続いたSNKの対戦格闘シリーズです。Art of FightingやThe King of Fightersと並ぶSNKを代表するアーケードシリーズのひとつとなり、Neo GeoハードウェアとSouth Townに強く結び付いていました。
+
+このシリーズは、Terry Bogard、Geese Howard、初期の2ラインバトルシステム、そして1990年代のSNK格闘ゲームの個性を形作った大きな役割で主に知られています。</CustomColDescription>
+
+</variables>
+</theme>

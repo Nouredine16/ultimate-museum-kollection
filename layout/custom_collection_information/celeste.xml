@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Celeste</CustomColName>
+
+<CustomColReleaseDate>2018</CustomColReleaseDate>
+
+<CustomColManufacturer>Maddy Makes Games</CustomColManufacturer>
+
+<CustomColRegion>ca</CustomColRegion>
+
+<CustomColDescription>Celeste is a platform game family created by Maddy Makes Games in 2018. It became one of the standout indie releases of its era through its precise movement, challenging climbing, and emotional story around Madeline’s ascent of Celeste Mountain.
+
+The main releases are Celeste on Windows, macOS, Linux, Nintendo Switch, PlayStation 4, and Xbox One, later followed by the free Farewell chapter and the 2024 follow-up Celeste 64: Fragments of the Mountain on Windows, macOS, and Linux. The original remains the landmark title, while Celeste 64 revisited its world in a short 3D format.</CustomColDescription>
+
+<CustomColDescription lang="pl">Celeste to rodzina gier platformowych stworzona przez Maddy Makes Games w 2018 roku. Stała się jedną z wyróżniających się niezależnych produkcji swojej epoki dzięki precyzyjnemu sterowaniu, wymagającej wspinaczce i emocjonalnej historii o wejściu Madeline na Celeste Mountain.
+
+Główne wydania to Celeste na Windows, macOS, Linux, Nintendo Switch, PlayStation 4 i Xbox One, a później darmowy rozdział Farewell oraz kontynuacja z 2024 roku, Celeste 64: Fragments of the Mountain, na Windows, macOS i Linux. Oryginał pozostaje najważniejszym tytułem, a Celeste 64 wróciło do tego świata w krótkiej formie 3D.</CustomColDescription>
+
+<CustomColDescription lang="ru">Celeste - это семейство платформенных игр, созданное Maddy Makes Games в 2018 году. Серия стала одной из самых заметных инди-игр своего времени благодаря точному управлению, сложному восхождению и эмоциональной истории о подъёме Madeline на Celeste Mountain.
+
+Основные релизы - это Celeste на Windows, macOS, Linux, Nintendo Switch, PlayStation 4 и Xbox One, а позже бесплатная глава Farewell и продолжение 2024 года Celeste 64: Fragments of the Mountain на Windows, macOS и Linux. Оригинальная игра остаётся главным ориентиром серии, а Celeste 64 вернула её мир в коротком 3D-формате.</CustomColDescription>
+
+<CustomColDescription lang="es">Celeste es una familia de juegos de plataformas creada por Maddy Makes Games en 2018. Se convirtió en uno de los lanzamientos indie más destacados de su época gracias a su movimiento preciso, su exigente escalada y su historia emocional sobre el ascenso de Madeline a Celeste Mountain.
+
+Los lanzamientos principales son Celeste en Windows, macOS, Linux, Nintendo Switch, PlayStation 4 y Xbox One, seguidos más tarde por el capítulo gratuito Farewell y la continuación de 2024 Celeste 64: Fragments of the Mountain en Windows, macOS y Linux. El original sigue siendo el título de referencia, mientras que Celeste 64 retomó su mundo en un formato 3D breve.</CustomColDescription>
+
+<CustomColDescription lang="de">Celeste ist eine Plattformspielreihe, die 2018 von Maddy Makes Games geschaffen wurde. Sie wurde dank ihrer präzisen Steuerung, ihres fordernden Kletterns und ihrer emotionalen Geschichte um Madelines Aufstieg auf den Celeste Mountain zu einer der herausragenden Indie-Veröffentlichungen ihrer Zeit.
+
+Zu den wichtigsten Veröffentlichungen gehören Celeste für Windows, macOS, Linux, Nintendo Switch, PlayStation 4 und Xbox One, später gefolgt vom kostenlosen Farewell-Kapitel und der Fortsetzung von 2024, Celeste 64: Fragments of the Mountain, für Windows, macOS und Linux. Das Original bleibt der maßgebliche Titel, während Celeste 64 seine Welt in einer kurzen 3D-Form neu aufgriff.</CustomColDescription>
+
+<CustomColDescription lang="fr">Celeste est une famille de jeux de plateforme créée par Maddy Makes Games en 2018. Elle est devenue l’une des sorties indépendantes marquantes de son époque grâce à ses mouvements précis, son escalade exigeante et son histoire émotive autour de l’ascension de Madeline sur Celeste Mountain.
+
+Les principales sorties sont Celeste sur Windows, macOS, Linux, Nintendo Switch, PlayStation 4 et Xbox One, puis le chapitre gratuit Farewell et la suite de 2024 Celeste 64: Fragments of the Mountain sur Windows, macOS et Linux. L’original reste le titre repère, tandis que Celeste 64 a revisité son univers dans un court format 3D.</CustomColDescription>
+
+<CustomColDescription lang="it">Celeste è una famiglia di giochi platform creata da Maddy Makes Games nel 2018. È diventata una delle uscite indie più importanti della sua epoca grazie ai suoi movimenti precisi, alla scalata impegnativa e alla storia emotiva sull’ascesa di Madeline sul Celeste Mountain.
+
+Le pubblicazioni principali sono Celeste su Windows, macOS, Linux, Nintendo Switch, PlayStation 4 e Xbox One, seguite più tardi dal capitolo gratuito Farewell e dal seguito del 2024 Celeste 64: Fragments of the Mountain su Windows, macOS e Linux. L’originale resta il titolo di riferimento, mentre Celeste 64 ne ha ripreso il mondo in un breve formato 3D.</CustomColDescription>
+
+<CustomColDescription lang="pt">Celeste é uma família de jogos de plataformas criada pela Maddy Makes Games em 2018. Tornou-se um dos lançamentos indie mais marcantes da sua época graças ao seu movimento preciso, à escalada exigente e à história emocional sobre a subida de Madeline à Celeste Mountain.
+
+Os principais lançamentos são Celeste em Windows, macOS, Linux, Nintendo Switch, PlayStation 4 e Xbox One, seguidos mais tarde pelo capítulo gratuito Farewell e pela continuação de 2024 Celeste 64: Fragments of the Mountain em Windows, macOS e Linux. O original continua a ser o título de referência, enquanto Celeste 64 revisitou o seu mundo num formato 3D curto.</CustomColDescription>
+
+<CustomColDescription lang="nl">Celeste is een platformgamereeks die in 2018 door Maddy Makes Games werd gemaakt. De reeks werd een van de opvallendste indie-uitgaven van haar tijd dankzij de precieze besturing, het uitdagende klimmen en het emotionele verhaal rond Madelines beklimming van Celeste Mountain.
+
+De belangrijkste uitgaven zijn Celeste op Windows, macOS, Linux, Nintendo Switch, PlayStation 4 en Xbox One, later gevolgd door het gratis Farewell-hoofdstuk en het vervolg uit 2024, Celeste 64: Fragments of the Mountain, op Windows, macOS en Linux. Het origineel blijft de ijktitel, terwijl Celeste 64 de wereld ervan in een korte 3D-vorm opnieuw bezocht.</CustomColDescription>
+
+<CustomColDescription lang="ja">Celesteは、2018年にMaddy Makes Gamesが制作したプラットフォームゲームシリーズです。正確な操作性、手ごわい登攀アクション、そしてMadelineがCeleste Mountainを登る感情的な物語によって、その時代を代表するインディー作品のひとつになりました。
+
+主な作品は、Windows、macOS、Linux、Nintendo Switch、PlayStation 4、Xbox OneのCelesteで、その後に無料追加章Farewell、さらに2024年の続編Celeste 64: Fragments of the MountainがWindows、macOS、Linuxで登場しました。オリジナルはいまもシリーズの代表作であり、Celeste 64はその世界を短い3D形式で再訪した作品です。</CustomColDescription>
+
+</variables>
+</theme>

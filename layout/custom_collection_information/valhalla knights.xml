@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Valhalla Knights</CustomColName>
+
+<CustomColReleaseDate>2006</CustomColReleaseDate>
+
+<CustomColManufacturer>Marvelous</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Valhalla Knights is a Japanese action-RPG series by K2 and Marvelous, built around party creation, class changes, real-time dungeon battles and fantasy exploration. Valhalla Knights (2006, PSP) introduced customizable characters, quests, loot and multi-character combat in compact dungeon areas.
+
+The series continued with Valhalla Knights 2 (2008, PSP), Valhalla Knights 2: Battle Stance (2009, PSP) and Valhalla Knights: Eldar Saga (2009, Wii), expanding races, jobs and world structure. Valhalla Knights 3 (2013, PS Vita) added a larger hub, more character options and a darker fantasy setting.</CustomColDescription>
+
+<CustomColDescription lang="fr">Valhalla Knights est une série action-RPG japonaise de K2 et Marvelous, construite autour de la création d'équipe, des changements de classes, des combats de donjon en temps réel et de l'exploration fantasy. Valhalla Knights (2006, PSP) a introduit personnages personnalisables, quêtes, butin et combats à plusieurs personnages dans des zones de donjon compactes.
+
+La série a continué avec Valhalla Knights 2 (2008, PSP), Valhalla Knights 2: Battle Stance (2009, PSP) et Valhalla Knights: Eldar Saga (2009, Wii), élargissant races, jobs et structure du monde. Valhalla Knights 3 (2013, PS Vita) a ajouté un hub plus grand, plus d'options de personnages et un cadre fantasy plus sombre.</CustomColDescription>
+
+<CustomColDescription lang="es">Valhalla Knights es una serie japonesa action-RPG de K2 y Marvelous, construida alrededor de creación de grupo, cambios de clase, combates de mazmorra en tiempo real y exploración fantasy. Valhalla Knights (2006, PSP) introdujo personajes personalizables, misiones, botín y combate con varios personajes en zonas de mazmorra compactas.
+
+La serie continuó con Valhalla Knights 2 (2008, PSP), Valhalla Knights 2: Battle Stance (2009, PSP) y Valhalla Knights: Eldar Saga (2009, Wii), ampliando razas, jobs y estructura del mundo. Valhalla Knights 3 (2013, PS Vita) añadió un hub más grande, más opciones de personajes y un escenario fantasy más oscuro.</CustomColDescription>
+
+<CustomColDescription lang="it">Valhalla Knights è una serie action-RPG giapponese di K2 e Marvelous, costruita attorno a creazione del party, cambi di classe, battaglie dungeon in tempo reale ed esplorazione fantasy. Valhalla Knights (2006, PSP) introdusse personaggi personalizzabili, missioni, loot e combattimenti con più personaggi in aree dungeon compatte.
+
+La serie continuò con Valhalla Knights 2 (2008, PSP), Valhalla Knights 2: Battle Stance (2009, PSP) e Valhalla Knights: Eldar Saga (2009, Wii), espandendo razze, jobs e struttura del mondo. Valhalla Knights 3 (2013, PS Vita) aggiunse un hub più grande, più opzioni per i personaggi e un'ambientazione fantasy più oscura.</CustomColDescription>
+
+<CustomColDescription lang="pt">Valhalla Knights é uma série action-RPG japonesa da K2 e da Marvelous, construída em torno de criação de grupo, mudanças de classe, batalhas de masmorra em tempo real e exploração fantasy. Valhalla Knights (2006, PSP) introduziu personagens personalizáveis, missões, loot e combate com várias personagens em áreas de masmorra compactas.
+
+A série continuou com Valhalla Knights 2 (2008, PSP), Valhalla Knights 2: Battle Stance (2009, PSP) e Valhalla Knights: Eldar Saga (2009, Wii), expandindo raças, jobs e estrutura do mundo. Valhalla Knights 3 (2013, PS Vita) adicionou um hub maior, mais opções de personagens e um cenário fantasy mais sombrio.</CustomColDescription>
+
+<CustomColDescription lang="de">Valhalla Knights ist eine japanische Action-RPG-Serie von K2 und Marvelous, aufgebaut rund um Gruppenerstellung, Klassenwechsel, Echtzeit-Dungeonkämpfe und Fantasy-Erkundung. Valhalla Knights (2006, PSP) führte anpassbare Figuren, Quests, Beute und Kämpfe mit mehreren Charakteren in kompakten Dungeonbereichen ein.
+
+Die Serie wurde mit Valhalla Knights 2 (2008, PSP), Valhalla Knights 2: Battle Stance (2009, PSP) und Valhalla Knights: Eldar Saga (2009, Wii) fortgesetzt und erweiterte Rassen, Jobs und Weltstruktur. Valhalla Knights 3 (2013, PS Vita) fügte einen größeren Hub, mehr Charakteroptionen und ein dunkleres Fantasy-Setting hinzu.</CustomColDescription>
+
+<CustomColDescription lang="ru">Valhalla Knights - японская action-RPG series от K2 и Marvelous, построенная вокруг party creation, class changes, real-time dungeon battles и fantasy exploration. Valhalla Knights (2006, PSP) представила customizable characters, quests, loot и multi-character combat в компактных dungeon areas.
+
+Серия продолжилась Valhalla Knights 2 (2008, PSP), Valhalla Knights 2: Battle Stance (2009, PSP) и Valhalla Knights: Eldar Saga (2009, Wii), расширив races, jobs и world structure. Valhalla Knights 3 (2013, PS Vita) добавила larger hub, больше character options и более темный fantasy setting.</CustomColDescription>
+
+<CustomColDescription lang="pl">Valhalla Knights to japońska action-RPG series od K2 i Marvelous, zbudowana wokół party creation, class changes, real-time dungeon battles i fantasy exploration. Valhalla Knights (2006, PSP) wprowadziło customizable characters, quests, loot i multi-character combat w kompaktowych dungeon areas.
+
+Seria była kontynuowana przez Valhalla Knights 2 (2008, PSP), Valhalla Knights 2: Battle Stance (2009, PSP) i Valhalla Knights: Eldar Saga (2009, Wii), rozszerzając races, jobs i world structure. Valhalla Knights 3 (2013, PS Vita) dodało larger hub, więcej character options i mroczniejszy fantasy setting.</CustomColDescription>
+
+<CustomColDescription lang="ja">Valhalla KnightsはK2とMarvelousによる日本のaction-RPG seriesで、party creation、class changes、real-time dungeon battles、fantasy explorationを中心にしている。Valhalla Knights (2006, PSP)は、customizable characters、quests、loot、コンパクトなdungeon areasでのmulti-character combatを導入した。
+
+シリーズはValhalla Knights 2 (2008, PSP)、Valhalla Knights 2: Battle Stance (2009, PSP)、Valhalla Knights: Eldar Saga (2009, Wii)へ続き、races、jobs、world structureを拡張した。Valhalla Knights 3 (2013, PS Vita)はlarger hub、より多くのcharacter options、より暗いfantasy settingを追加した。</CustomColDescription>
+
+</variables>
+</theme>

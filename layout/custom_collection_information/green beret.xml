@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Green Beret / Rush'n Attack</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Green Beret is Konami's military run-and-gun line, built around knife-led commando action, side-scrolling infiltration and a Cold War tone. It began with Green Beret / Rush'n Attack (1985) in arcades, then reached home systems such as Famicom Disk System, NES, MSX, ZX Spectrum and Commodore 64, before later continuing in arcades with M.I.A.: Missing in Action (1989).
+
+The series is especially known for its brutal difficulty, its emphasis on close-range combat, and its place among Konami's key 1980s arcade action games.</CustomColDescription>
+
+<CustomColDescription lang="fr">Green Beret est la lignée militaire run-and-gun de Konami, construite autour d'une action commando centrée sur le couteau, de l'infiltration à défilement horizontal et d'un ton de Guerre froide. Elle débute avec Green Beret / Rush'n Attack (1985) en arcade, puis arrive sur des supports domestiques comme le Famicom Disk System, la NES, le MSX, le ZX Spectrum et le Commodore 64, avant de continuer plus tard en arcade avec M.I.A.: Missing in Action (1989).
+
+La série est surtout connue pour sa difficulté brutale, son accent mis sur le combat à courte portée, et sa place parmi les grands jeux d'action arcade de Konami des années 1980.</CustomColDescription>
+
+<CustomColDescription lang="es">Green Beret es la línea militar run-and-gun de Konami, construida alrededor de una acción de comando centrada en el cuchillo, infiltración con desplazamiento lateral y un tono de Guerra Fría. Comenzó con Green Beret / Rush'n Attack (1985) en arcades, y luego llegó a sistemas domésticos como Famicom Disk System, NES, MSX, ZX Spectrum y Commodore 64, antes de continuar más tarde en arcades con M.I.A.: Missing in Action (1989).
+
+La serie es especialmente conocida por su dificultad brutal, su énfasis en el combate a corta distancia y su lugar entre los juegos de acción arcade clave de Konami en los años 1980.</CustomColDescription>
+
+<CustomColDescription lang="it">Green Beret è la linea militare run-and-gun di Konami, costruita attorno ad azione da commando basata sul coltello, infiltrazione a scorrimento laterale e un tono da Guerra Fredda. Iniziò con Green Beret / Rush'n Attack (1985) nelle sale giochi, poi arrivò su sistemi domestici come Famicom Disk System, NES, MSX, ZX Spectrum e Commodore 64, prima di continuare più tardi in arcade con M.I.A.: Missing in Action (1989).
+
+La serie è conosciuta soprattutto per la sua difficoltà brutale, per l'enfasi sul combattimento a corta distanza e per il suo posto tra i principali giochi arcade d'azione di Konami degli anni 1980.</CustomColDescription>
+
+<CustomColDescription lang="pt">Green Beret é a linha militar run-and-gun da Konami, construída em torno de ação commando centrada na faca, infiltração de deslocamento lateral e um tom de Guerra Fria. Começou com Green Beret / Rush'n Attack (1985) nos arcades, e depois chegou a sistemas domésticos como Famicom Disk System, NES, MSX, ZX Spectrum e Commodore 64, antes de continuar mais tarde nos arcades com M.I.A.: Missing in Action (1989).
+
+A série é especialmente conhecida pela sua dificuldade brutal, pela ênfase no combate a curta distância e pelo seu lugar entre os principais jogos de ação arcade da Konami dos anos 1980.</CustomColDescription>
+
+<CustomColDescription lang="de">Green Beret ist Konamis militärische Run-and-Gun-Linie, aufgebaut um Kommando-Action mit Messer, seitlich scrollende Infiltration und einen Kalter-Krieg-Ton. Sie begann mit Green Beret / Rush'n Attack (1985) in den Arcades, erschien dann auf Heimplattformen wie Famicom Disk System, NES, MSX, ZX Spectrum und Commodore 64 und wurde später in den Arcades mit M.I.A.: Missing in Action (1989) fortgesetzt.
+
+Die Reihe ist besonders für ihren brutalen Schwierigkeitsgrad, ihren Schwerpunkt auf Nahkampf und ihren Platz unter Konamis wichtigen Arcade-Actionspielen der 1980er bekannt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Green Beret - это военная run-and-gun-линия Konami, построенная вокруг коммандос-экшена с ножом, сайд-скроллингового проникновения и атмосферы холодной войны. Она началась с Green Beret / Rush'n Attack (1985) в аркадах, затем вышла на домашних системах, таких как Famicom Disk System, NES, MSX, ZX Spectrum и Commodore 64, а позже продолжилась в аркадах с M.I.A.: Missing in Action (1989).
+
+Серия особенно известна своей жестокой сложностью, акцентом на ближний бой и своим местом среди ключевых аркадных экшенов Konami 1980-х годов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Green Beret to militarna linia run-and-gun od Konami, zbudowana wokół komandosowej akcji z nożem, bocznie przewijanej infiltracji i klimatu zimnej wojny. Zaczęła się od Green Beret / Rush'n Attack (1985) w salonach arcade, potem trafiła na domowe systemy takie jak Famicom Disk System, NES, MSX, ZX Spectrum i Commodore 64, a później była kontynuowana w arcade przez M.I.A.: Missing in Action (1989).
+
+Seria jest szczególnie znana z brutalnego poziomu trudności, nacisku na walkę w zwarciu i swojego miejsca wśród kluczowych arcade'owych gier akcji Konami lat 1980.</CustomColDescription>
+
+<CustomColDescription lang="nl">Green Beret is Konami's militaire run-and-gun-lijn, opgebouwd rond commandoactie met een mes, zijwaarts scrollende infiltratie en een Koude Oorlog-sfeer. De reeks begon met Green Beret / Rush'n Attack (1985) in de arcades, bereikte daarna thuissystemen zoals Famicom Disk System, NES, MSX, ZX Spectrum en Commodore 64, en werd later in de arcades voortgezet met M.I.A.: Missing in Action (1989).
+
+De serie staat vooral bekend om haar brute moeilijkheidsgraad, haar nadruk op gevechten van dichtbij en haar plaats tussen Konami's belangrijkste arcade-actiegames van de jaren 1980.</CustomColDescription>
+
+<CustomColDescription lang="ja">Green Beretは、ナイフ主体のコマンドアクション、横スクロールの潜入、そして冷戦風の雰囲気を軸にしたKonamiのmilitary run-and-gun系統です。1985年にアーケード版Green Beret / Rush'n Attackから始まり、その後はFamicom Disk System、NES、MSX、ZX Spectrum、Commodore 64などの家庭用機にも展開され、のちにアーケードではM.I.A.: Missing in Action (1989) へと続きました。
+
+このシリーズは、非常に高い難度、近接戦闘への強い比重、そして1980年代のKonamiを代表するアーケードアクション作品群のひとつとして特によく知られています。</CustomColDescription>
+
+</variables>
+</theme>

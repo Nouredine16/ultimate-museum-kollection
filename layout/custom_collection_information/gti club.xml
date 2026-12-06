@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>GTI Club</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>KONAMI</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<!-- English, by default -->
+<CustomColDescription>GTI Club is a racing series developed and published by Konami, focused on compact European cars, narrow city streets, and arcade-style drifting. It debuted with GTI Club: Rally Côte d'Azur (1996, Konami GTI Club arcade hardware), later ported to PlayStation.
+
+The series expanded with GTI Club: Corso Italiano (2000, PlayStation), GTI Club: Supermini Festa! (2008, Wii), and GTI Club+ Rally Côte d'Azur (2008, PS3). Its lively European settings, licensed hatchbacks, and accessible multiplayer distinguished it from traditional arcade racers.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">GTI Club est une série de jeux de course développée et éditée par Konami, centrée sur les compactes européennes, les rues étroites et les dérapages typés arcade. Elle débute avec GTI Club: Rally Côte d'Azur (1996, Konami GTI Club), avant d'être portée sur PlayStation.
+
+La série se poursuit avec GTI Club: Corso Italiano (2000, PlayStation), GTI Club: Supermini Festa! (2008, Wii) et GTI Club+ Rally Côte d'Azur (2008, PS3). Ses décors européens, ses voitures sous licence et son multijoueur accessible la distinguent des autres jeux de course arcade.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">GTI Club es una serie de juegos de carreras desarrollada y publicada por Konami, centrada en coches compactos europeos, calles estrechas y derrapes de estilo arcade. Debutó con GTI Club: Rally Côte d'Azur (1996, hardware arcade Konami GTI Club), antes de llegar a PlayStation.
+
+La serie continuó con GTI Club: Corso Italiano (2000, PlayStation), GTI Club: Supermini Festa! (2008, Wii) y GTI Club+ Rally Côte d'Azur (2008, PS3). Sus escenarios europeos, sus vehículos con licencia y su accesible modo multijugador la diferenciaron de otros juegos de conducción arcade.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">GTI Club è una serie di giochi di guida sviluppata e pubblicata da Konami, incentrata su utilitarie europee, strade cittadine strette e derapate in stile arcade. Ha debuttato con GTI Club: Rally Côte d'Azur (1996, hardware arcade Konami GTI Club), per poi essere convertita su PlayStation.
+
+La serie è proseguita con GTI Club: Corso Italiano (2000, PlayStation), GTI Club: Supermini Festa! (2008, Wii) e GTI Club+ Rally Côte d'Azur (2008, PS3). Le ambientazioni europee, le auto su licenza e il multiplayer accessibile la distinguono dagli altri giochi di guida arcade.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">GTI Club é uma série de jogos de corrida desenvolvida e publicada pela Konami, focada em carros compactos europeus, ruas estreitas e derrapagens em estilo arcade. Estreou com GTI Club: Rally Côte d'Azur (1996, hardware arcade Konami GTI Club), chegando depois à PlayStation.
+
+A série continuou com GTI Club: Corso Italiano (2000, PlayStation), GTI Club: Supermini Festa! (2008, Wii) e GTI Club+ Rally Côte d'Azur (2008, PS3). Os cenários europeus, os automóveis licenciados e o multijogador acessível diferenciaram-na de outros jogos de corrida arcade.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">GTI Club ist eine Rennspielreihe von Konami, die sich auf europäische Kompaktwagen, enge Stadtstraßen und Arcade-Drifts konzentriert. Sie begann mit GTI Club: Rally Côte d'Azur (1996, Konami GTI Club-Arcade-Hardware) und wurde später auf die PlayStation umgesetzt.
+
+Die Reihe wurde mit GTI Club: Corso Italiano (2000, PlayStation), GTI Club: Supermini Festa! (2008, Wii) und GTI Club+ Rally Côte d'Azur (2008, PS3) fortgesetzt. Europäische Schauplätze, lizenzierte Fahrzeuge und ein leicht zugänglicher Mehrspielermodus machten ihren besonderen Reiz aus.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">GTI Club — серия гоночных игр, разработанная и изданная Konami, посвящённая европейским компактным автомобилям, узким городским улицам и аркадным заносам. Она дебютировала с GTI Club: Rally Côte d'Azur (1996, аркадная система Konami GTI Club), а позже была перенесена на PlayStation.
+
+Серия продолжилась играми GTI Club: Corso Italiano (2000, PlayStation), GTI Club: Supermini Festa! (2008, Wii) и GTI Club+ Rally Côte d'Azur (2008, PS3). Европейские локации, лицензированные автомобили и доступный многопользовательский режим выделили её среди других аркадных гонок.</CustomColDescription>
+
+</variables>
+</theme>
+

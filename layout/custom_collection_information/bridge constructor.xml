@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Bridge Constructor</CustomColName>
+
+<CustomColReleaseDate>2011</CustomColReleaseDate>
+
+<CustomColManufacturer>Headup Games</CustomColManufacturer>
+
+<CustomColRegion>de</CustomColRegion>
+
+<CustomColDescription>Bridge Constructor is a physics-based puzzle series developed by ClockStone and first published by Headup Games, first released in 2011 on Windows before expanding widely to mobile, console, and later VR platforms. It became known for bridge-building challenges based on structural physics, budget limits, and test vehicles crossing player-built constructions.
+
+The series includes Bridge Constructor (2011), Bridge Constructor Playground (2012), Bridge Constructor Medieval (2013), Bridge Constructor Stunts (2015), Bridge Constructor Portal (2017), Bridge Constructor: The Walking Dead (2020), and Bridge Constructor Studio (2024). The core identity of the collection comes from the original game and later themed spin-offs, especially Bridge Constructor Portal, which became one of the best-known entries across PC, mobile, and consoles.</CustomColDescription>
+
+<CustomColDescription lang="pl">Bridge Constructor to seria logicznych gier opartych na fizyce, stworzona przez ClockStone i początkowo wydana przez Headup Games, zapoczątkowana w 2011 roku na Windows, a następnie rozwinięta na urządzenia mobilne, konsole i później także platformy VR. Seria zasłynęła z budowania mostów w oparciu o fizykę konstrukcji, limity budżetowe i testowe przejazdy pojazdów po konstrukcjach gracza.
+
+Seria obejmuje Bridge Constructor (2011), Bridge Constructor Playground (2012), Bridge Constructor Medieval (2013), Bridge Constructor Stunts (2015), Bridge Constructor Portal (2017), Bridge Constructor: The Walking Dead (2020) oraz Bridge Constructor Studio (2024). Tożsamość kolekcji opiera się na oryginalnej grze i późniejszych spin-offach tematycznych, zwłaszcza Bridge Constructor Portal, które stało się jedną z najbardziej rozpoznawalnych odsłon na PC, urządzeniach mobilnych i konsolach.</CustomColDescription>
+
+<CustomColDescription lang="ru">Bridge Constructor - это серия головоломок, основанных на физике, созданная ClockStone и первоначально изданная Headup Games, впервые выпущенная в 2011 году на Windows, а затем широко расширенная на мобильные устройства, консоли и позже VR-платформы. Серия стала известна благодаря задачам по строительству мостов с учетом физики конструкций, ограничений бюджета и тестовых машин, пересекающих постройки игрока.
+
+В серию входят Bridge Constructor (2011), Bridge Constructor Playground (2012), Bridge Constructor Medieval (2013), Bridge Constructor Stunts (2015), Bridge Constructor Portal (2017), Bridge Constructor: The Walking Dead (2020) и Bridge Constructor Studio (2024). Основу коллекции составляют оригинальная игра и последующие тематические ответвления, особенно Bridge Constructor Portal, ставшая одной из самых известных частей на PC, мобильных устройствах и консолях.</CustomColDescription>
+
+<CustomColDescription lang="es">Bridge Constructor es una serie de puzles basados en la física desarrollada por ClockStone y publicada inicialmente por Headup Games, lanzada por primera vez en 2011 para Windows antes de expandirse ampliamente a móviles, consolas y más tarde plataformas de VR. Se hizo conocida por sus desafíos de construcción de puentes basados en física estructural, límites de presupuesto y vehículos de prueba que cruzan las construcciones del jugador.
+
+La serie incluye Bridge Constructor (2011), Bridge Constructor Playground (2012), Bridge Constructor Medieval (2013), Bridge Constructor Stunts (2015), Bridge Constructor Portal (2017), Bridge Constructor: The Walking Dead (2020) y Bridge Constructor Studio (2024). La identidad central de la colección proviene del juego original y de los spin-offs temáticos posteriores, especialmente Bridge Constructor Portal, que se convirtió en una de las entregas más conocidas en PC, móviles y consolas.</CustomColDescription>
+
+<CustomColDescription lang="de">Bridge Constructor ist eine physikbasierte Puzzle-Spielreihe, die von ClockStone entwickelt und zunächst von Headup Games veröffentlicht wurde. Sie erschien erstmals 2011 für Windows und wurde später auf Mobilgeräte, Konsolen und schließlich auch VR-Plattformen ausgeweitet. Bekannt wurde die Reihe durch Brückenbau-Herausforderungen auf Basis von Strukturphysik, Budgetgrenzen und Testfahrzeugen, die die vom Spieler gebauten Konstruktionen überqueren.
+
+Zur Serie gehören Bridge Constructor (2011), Bridge Constructor Playground (2012), Bridge Constructor Medieval (2013), Bridge Constructor Stunts (2015), Bridge Constructor Portal (2017), Bridge Constructor: The Walking Dead (2020) und Bridge Constructor Studio (2024). Die Identität der Sammlung wird vom Originalspiel und den späteren thematischen Ablegern geprägt, insbesondere von Bridge Constructor Portal, das zu einem der bekanntesten Teile auf PC, Mobilgeräten und Konsolen wurde.</CustomColDescription>
+
+<CustomColDescription lang="fr">Bridge Constructor est une série de jeux de puzzle basés sur la physique développée par ClockStone et d’abord publiée par Headup Games, sortie pour la première fois en 2011 sur Windows avant de s’étendre largement aux mobiles, aux consoles et plus tard aux plateformes VR. La série est connue pour ses défis de construction de ponts fondés sur la physique des structures, les limites de budget et les véhicules de test traversant les constructions du joueur.
+
+La série comprend Bridge Constructor (2011), Bridge Constructor Playground (2012), Bridge Constructor Medieval (2013), Bridge Constructor Stunts (2015), Bridge Constructor Portal (2017), Bridge Constructor: The Walking Dead (2020) et Bridge Constructor Studio (2024). L’identité principale de la collection vient du jeu original et de ses spin-offs thématiques ultérieurs, en particulier Bridge Constructor Portal, devenu l’un des épisodes les plus connus sur PC, mobile et consoles.</CustomColDescription>
+
+<CustomColDescription lang="it">Bridge Constructor è una serie di giochi puzzle basati sulla fisica sviluppata da ClockStone e pubblicata inizialmente da Headup Games, uscita per la prima volta nel 2011 su Windows prima di espandersi ampiamente su dispositivi mobili, console e più tardi anche piattaforme VR. La serie è diventata nota per le sfide di costruzione di ponti basate sulla fisica strutturale, i limiti di budget e i veicoli di prova che attraversano le costruzioni create dal giocatore.
+
+La serie include Bridge Constructor (2011), Bridge Constructor Playground (2012), Bridge Constructor Medieval (2013), Bridge Constructor Stunts (2015), Bridge Constructor Portal (2017), Bridge Constructor: The Walking Dead (2020) e Bridge Constructor Studio (2024). L’identità centrale della raccolta deriva dal gioco originale e dagli spin-off tematici successivi, soprattutto Bridge Constructor Portal, che è diventato uno degli episodi più noti su PC, mobile e console.</CustomColDescription>
+
+<CustomColDescription lang="pt">Bridge Constructor é uma série de jogos de puzzle baseados em física desenvolvida pela ClockStone e publicada inicialmente pela Headup Games, lançada pela primeira vez em 2011 para Windows antes de se expandir amplamente para dispositivos móveis, consoles e mais tarde plataformas de VR. Tornou-se conhecida pelos desafios de construção de pontes baseados em física estrutural, limites de orçamento e veículos de teste atravessando as construções feitas pelo jogador.
+
+A série inclui Bridge Constructor (2011), Bridge Constructor Playground (2012), Bridge Constructor Medieval (2013), Bridge Constructor Stunts (2015), Bridge Constructor Portal (2017), Bridge Constructor: The Walking Dead (2020) e Bridge Constructor Studio (2024). A identidade central da coleção vem do jogo original e dos spin-offs temáticos posteriores, especialmente Bridge Constructor Portal, que se tornou uma das entradas mais conhecidas em PC, dispositivos móveis e consoles.</CustomColDescription>
+
+<CustomColDescription lang="nl">Bridge Constructor is een op fysica gebaseerde puzzelreeks ontwikkeld door ClockStone en aanvankelijk uitgegeven door Headup Games, voor het eerst uitgebracht in 2011 op Windows voordat de reeks breed werd uitgebreid naar mobiele apparaten, consoles en later ook VR-platforms. De serie werd bekend door brugbouwuitdagingen op basis van constructiefysica, budgetbeperkingen en testvoertuigen die over de bouwwerken van de speler rijden.
+
+De serie omvat Bridge Constructor (2011), Bridge Constructor Playground (2012), Bridge Constructor Medieval (2013), Bridge Constructor Stunts (2015), Bridge Constructor Portal (2017), Bridge Constructor: The Walking Dead (2020) en Bridge Constructor Studio (2024). De kernidentiteit van de collectie komt van de originele game en latere thematische spin-offs, vooral Bridge Constructor Portal, dat een van de bekendste delen werd op PC, mobiele apparaten en consoles.</CustomColDescription>
+
+<CustomColDescription lang="ja">Bridge Constructorは、ClockStoneが開発し、Headup Gamesが最初に発売した物理ベースのパズルゲームシリーズで、2011年にWindowsで初めて登場し、その後はモバイル機器、家庭用ゲーム機、さらにvrプラットフォームにも広く展開されました。構造物の物理法則、予算制限、そしてプレイヤーが作った橋を渡るテスト車両を題材にした橋作りパズルで知られています。
+
+シリーズにはBridge Constructor（2011年）、Bridge Constructor Playground（2012年）、Bridge Constructor Medieval（2013年）、Bridge Constructor Stunts（2015年）、Bridge Constructor Portal（2017年）、Bridge Constructor: The Walking Dead（2020年）、Bridge Constructor Studio（2024年）が含まれます。コレクションの中心となるのは初代作品とその後のテーマ性の強いスピンオフであり、特にBridge Constructor Portalはpc、モバイル、家庭用ゲーム機で最もよく知られた作品のひとつになりました。</CustomColDescription>
+
+</variables>
+</theme>

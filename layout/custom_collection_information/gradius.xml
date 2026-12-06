@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gradius / Salamander / Life Force</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Gradius is Konami's long-running side-scrolling shooter series, built around the Vic Viper, the capsule-based power meter and a style that helped define the genre. It began with Gradius (1985) in arcades, then continued with major entries like Salamander / Life Force (1986), Gradius II: Gofer no Yabou (1988) and Gradius III (1989), which form the core of its arcade era.
+
+The series is especially known for its Moai, biomechanical stages and the "shoot the core" identity that became closely tied to Konami shooters. While later games and spin-offs expanded the line, the original arcade run remains its main foundation.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gradius est la longue série de shoot'em up à défilement horizontal de Konami, construite autour du Vic Viper, de la jauge de puissance à capsules et d'un style qui a contribué à définir le genre. Elle débute avec Gradius (1985) en arcade, puis continue avec des épisodes majeurs comme Salamander / Life Force (1986), Gradius II: Gofer no Yabou (1988) et Gradius III (1989), qui forment le cœur de son époque arcade.
+
+La série est surtout connue pour ses Moai, ses stages biomécaniques et son identité du "shoot the core", devenue très liée aux shooters de Konami. Même si des jeux plus tardifs et des spin-offs ont élargi la lignée, la période arcade d'origine reste sa base principale.</CustomColDescription>
+
+<CustomColDescription lang="es">Gradius es la longeva serie de shooters de desplazamiento horizontal de Konami, construida alrededor del Vic Viper, la barra de poder por cápsulas y un estilo que ayudó a definir el género. Comenzó con Gradius (1985) en arcades, y luego continuó con entregas importantes como Salamander / Life Force (1986), Gradius II: Gofer no Yabou (1988) y Gradius III (1989), que forman el núcleo de su era arcade.
+
+La serie es especialmente conocida por sus Moai, sus escenarios biomecánicos y la identidad de "shoot the core" que quedó muy ligada a los shooters de Konami. Aunque juegos posteriores y spin-offs ampliaron la línea, la etapa arcade original sigue siendo su base principal.</CustomColDescription>
+
+<CustomColDescription lang="it">Gradius è la longeva serie di shooter a scorrimento orizzontale di Konami, costruita attorno al Vic Viper, al misuratore di potenza a capsule e a uno stile che ha contribuito a definire il genere. Iniziò con Gradius (1985) nelle sale giochi, poi continuò con capitoli importanti come Salamander / Life Force (1986), Gradius II: Gofer no Yabou (1988) e Gradius III (1989), che formano il cuore della sua era arcade.
+
+La serie è conosciuta soprattutto per i suoi Moai, per gli stage biomeccanici e per l'identità del "shoot the core", diventata strettamente legata agli shooter di Konami. Anche se giochi successivi e spin-off hanno ampliato la linea, la fase arcade originale resta la sua base principale.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gradius é a longa série de shooters de deslocamento horizontal da Konami, construída em torno da Vic Viper, do medidor de poder por cápsulas e de um estilo que ajudou a definir o género. Começou com Gradius (1985) nos arcades, e depois continuou com entradas importantes como Salamander / Life Force (1986), Gradius II: Gofer no Yabou (1988) e Gradius III (1989), que formam o núcleo da sua era arcade.
+
+A série é especialmente conhecida pelos seus Moai, pelos cenários biomecânicos e pela identidade do "shoot the core", que ficou fortemente ligada aos shooters da Konami. Embora jogos posteriores e spin-offs tenham expandido a linha, a fase arcade original continua a ser a sua principal base.</CustomColDescription>
+
+<CustomColDescription lang="de">Gradius ist Konamis langlebige Side-Scrolling-Shooter-Reihe, aufgebaut um die Vic Viper, die kapselbasierte Power-Leiste und einen Stil, der half, das Genre zu definieren. Sie begann mit Gradius (1985) in den Arcades und wurde dann mit wichtigen Teilen wie Salamander / Life Force (1986), Gradius II: Gofer no Yabou (1988) und Gradius III (1989) fortgesetzt, die den Kern ihrer Arcade-Ära bilden.
+
+Die Reihe ist besonders für ihre Moai, ihre biomechanischen Stages und die "shoot the core"-Identität bekannt, die eng mit Konamis Shootern verbunden wurde. Auch wenn spätere Spiele und Spin-offs die Linie erweiterten, bleibt der ursprüngliche Arcade-Lauf ihr wichtigstes Fundament.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gradius - это долгоиграющая серия горизонтальных shooter'ов от Konami, построенная вокруг Vic Viper, капсульной шкалы усилений и стиля, который помог определить жанр. Она началась с Gradius (1985) в аркадах, а затем продолжилась такими важными частями, как Salamander / Life Force (1986), Gradius II: Gofer no Yabou (1988) и Gradius III (1989), которые составляют ядро её аркадной эпохи.
+
+Серия особенно известна своими Moai, биомеханическими этапами и принципом "shoot the core", который стал тесно ассоциироваться со shooter'ами Konami. Хотя более поздние игры и spin-off'ы расширили эту линию, оригинальный аркадный период остаётся её главным фундаментом.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gradius to długowieczna seria side-scrolling shooterów od Konami, zbudowana wokół Vic Viper, kapsułowego paska mocy i stylu, który pomógł zdefiniować ten gatunek. Zaczęła się od Gradius (1985) w salonach arcade, a następnie była kontynuowana przez ważne odsłony takie jak Salamander / Life Force (1986), Gradius II: Gofer no Yabou (1988) i Gradius III (1989), które tworzą trzon jej ery arcade.
+
+Seria jest szczególnie znana z Moai, biomechanicznych etapów i tożsamości "shoot the core", która mocno związała się ze shooterami Konami. Choć późniejsze gry i spin-offy rozszerzyły tę linię, oryginalny okres arcade pozostaje jej głównym fundamentem.</CustomColDescription>
+
+<CustomColDescription lang="nl">Gradius is Konami's langlopende side-scrolling shooterserie, opgebouwd rond de Vic Viper, de op capsules gebaseerde powermeter en een stijl die hielp het genre te definiëren. De reeks begon met Gradius (1985) in de arcades en ging daarna verder met belangrijke delen zoals Salamander / Life Force (1986), Gradius II: Gofer no Yabou (1988) en Gradius III (1989), die de kern van het arcade-tijdperk vormen.
+
+De serie staat vooral bekend om haar Moai, biomechanische stages en de "shoot the core"-identiteit die nauw verbonden raakte met Konami-shooters. Hoewel latere games en spin-offs de lijn uitbreidden, blijft de oorspronkelijke arcade-reeks haar belangrijkste fundament.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gradiusは、Vic Viper、カプセル式のパワーメーター、そしてジャンルを定義する一助となった作風を軸にしたKonamiの長寿横スクロールshooterシリーズです。1985年のアーケード版Gradiusから始まり、その後はSalamander / Life Force (1986)、Gradius II: Gofer no Yabou (1988)、Gradius III (1989) といった主要作へと続き、これらがアーケード期の中核を形作りました。
+
+このシリーズは、Moai、バイオメカニカルなステージ、そしてKonami製shooterと強く結びついた"shoot the core"の個性で特によく知られています。のちの作品やspin-offによってラインは広がりましたが、シリーズの土台として今も中心にあるのはオリジナルのアーケード路線です。</CustomColDescription>
+
+</variables>
+</theme>

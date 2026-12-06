@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Arc the Lad</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Sony Computer Entertainment</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Arc the Lad is a tactical role-playing game series developed by G-Craft and published by Sony Computer Entertainment, debuting in 1995 on the PlayStation.
+
+The series includes Arc the Lad (1995), Arc the Lad II (1996), Arc the Lad III (1999), and later titles such as Arc the Lad: Twilight of the Spirits (2003) on PlayStation 2. The early games are known for their grid-based tactical combat and interconnected storylines forming a continuous narrative.
+
+The franchise is considered one of the early tactical RPG series on PlayStation, helping establish the genre alongside other titles of the era.</CustomColDescription>
+
+<CustomColDescription lang="pl">Arc the Lad to seria taktycznych gier RPG opracowana przez G-Craft i wydana przez Sony Computer Entertainment, która zadebiutowała w 1995 roku na PlayStation.
+
+Seria obejmuje Arc the Lad (1995), Arc the Lad II (1996), Arc the Lad III (1999) oraz późniejsze tytuły, takie jak Arc the Lad: Twilight of the Spirits (2003) na PlayStation 2. Wczesne gry są znane z turowych walk na siatce oraz powiązanej fabuły tworzącej spójną historię.
+
+Seria jest uznawana za jedną z pierwszych taktycznych gier RPG na PlayStation, pomagając ukształtować ten gatunek.</CustomColDescription>
+
+<CustomColDescription lang="ru">Arc the Lad — это серия тактических ролевых игр, разработанная G-Craft и изданная Sony Computer Entertainment, дебютировавшая в 1995 году на PlayStation.
+
+В серию входят Arc the Lad (1995), Arc the Lad II (1996), Arc the Lad III (1999), а также более поздняя игра Arc the Lad: Twilight of the Spirits (2003) для PlayStation 2. Ранние игры известны пошаговыми боями на сетке и связанным сюжетом.
+
+Серия считается одной из первых тактических RPG на PlayStation и сыграла важную роль в становлении жанра.</CustomColDescription>
+
+<CustomColDescription lang="es">Arc the Lad es una serie de juegos de rol táctico desarrollada por G-Craft y publicada por Sony Computer Entertainment, que debutó en 1995 en PlayStation.
+
+La serie incluye Arc the Lad (1995), Arc the Lad II (1996), Arc the Lad III (1999) y títulos posteriores como Arc the Lad: Twilight of the Spirits (2003) en PlayStation 2. Los primeros juegos destacan por su combate táctico en cuadrícula y una historia interconectada.
+
+La franquicia es considerada una de las primeras series de RPG táctico en PlayStation, ayudando a establecer el género.</CustomColDescription>
+
+<CustomColDescription lang="de">Arc the Lad ist eine taktische Rollenspielreihe, die von G-Craft entwickelt und von Sony Computer Entertainment veröffentlicht wurde und 1995 auf der PlayStation debütierte.
+
+Zur Serie gehören Arc the Lad (1995), Arc the Lad II (1996), Arc the Lad III (1999) sowie spätere Titel wie Arc the Lad: Twilight of the Spirits (2003) für PlayStation 2. Die frühen Spiele sind bekannt für rundenbasierte Kämpfe auf einem Raster und miteinander verbundene Handlungsstränge.
+
+Die Reihe gilt als eine der frühen taktischen RPG-Serien auf der PlayStation und trug zur Etablierung des Genres bei.</CustomColDescription>
+
+<CustomColDescription lang="fr">Arc the Lad est une série de jeux de rôle tactiques développée par G-Craft et éditée par Sony Computer Entertainment, lancée en 1995 sur PlayStation.
+
+La série comprend Arc the Lad (1995), Arc the Lad II (1996), Arc the Lad III (1999) ainsi que des titres plus récents comme Arc the Lad: Twilight of the Spirits (2003) sur PlayStation 2. Les premiers jeux sont connus pour leur système de combat tactique sur grille et leurs scénarios interconnectés.
+
+La franchise est considérée comme l’une des premières séries de RPG tactiques sur PlayStation, ayant contribué à définir le genre.</CustomColDescription>
+
+<CustomColDescription lang="it">Arc the Lad è una serie di giochi di ruolo tattici sviluppata da G-Craft e pubblicata da Sony Computer Entertainment, che ha debuttato nel 1995 su PlayStation.
+
+La serie include Arc the Lad (1995), Arc the Lad II (1996), Arc the Lad III (1999) e titoli successivi come Arc the Lad: Twilight of the Spirits (2003) su PlayStation 2. I primi giochi sono noti per il combattimento tattico su griglia e una trama interconnessa.
+
+La serie è considerata una delle prime serie RPG tattiche su PlayStation, contribuendo allo sviluppo del genere.</CustomColDescription>
+
+<CustomColDescription lang="pt">Arc the Lad é uma série de jogos de RPG tático desenvolvida pela G-Craft e publicada pela Sony Computer Entertainment, que estreou em 1995 na PlayStation.
+
+A série inclui Arc the Lad (1995), Arc the Lad II (1996), Arc the Lad III (1999) e títulos posteriores como Arc the Lad: Twilight of the Spirits (2003) na PlayStation 2. Os primeiros jogos destacam-se pelo combate tático em grelha e narrativa interligada.
+
+A franquia é considerada uma das primeiras séries de RPG tático na PlayStation, ajudando a estabelecer o género.</CustomColDescription>
+
+<CustomColDescription lang="nl">Arc the Lad is een tactische rollenspelreeks ontwikkeld door G-Craft en uitgegeven door Sony Computer Entertainment, die in 1995 debuteerde op de PlayStation.
+
+De serie omvat Arc the Lad (1995), Arc the Lad II (1996), Arc the Lad III (1999) en latere titels zoals Arc the Lad: Twilight of the Spirits (2003) voor de PlayStation 2. De vroege games staan bekend om hun rastergebaseerde gevechten en onderling verbonden verhaallijnen.
+
+De reeks wordt beschouwd als een van de eerste tactische RPG-series op PlayStation en hielp het genre vorm te geven.</CustomColDescription>
+
+<CustomColDescription lang="ja">アークザラッドは、G-Craftによって開発され、Sony Computer Entertainmentから発売された戦略シミュレーションRPGシリーズで、1995年にPlayStationで登場しました。
+
+シリーズにはアークザラッド（1995年）、アークザラッドII（1996年）、アークザラッドIII（1999年）などがあり、後にPlayStation 2向けにアークザラッド 精霊の黄昏（2003年）も登場しました。初期作品はグリッドベースの戦闘と連続したストーリーで知られています。
+
+本シリーズはPlayStation初期のタクティカルRPGの一つとして、ジャンルの確立に貢献しました。</CustomColDescription>
+
+</variables>
+</theme>

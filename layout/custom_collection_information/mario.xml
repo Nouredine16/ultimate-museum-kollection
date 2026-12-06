@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mario</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Mario is Nintendo’s flagship platform series, beginning with Super Mario Bros. (1985) on NES and expanding through both 2D and 3D branches across nearly every major Nintendo system. The main titles include Super Mario Bros. (1985), Super Mario Bros. 2 (1988), Super Mario Bros. 3 (1990), Super Mario World (1991), Super Mario 64 (1996), Super Mario Sunshine (2002), New Super Mario Bros. (2006), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), New Super Mario Bros. U (2012), Super Mario 3D World (2013), Super Mario Odyssey (2017), and Super Mario Bros. Wonder (2023).
+
+The collection is defined by Mario’s core platforming formula, Bowser as the recurring main rival, and the long evolution from side-scrolling stages to sandbox-style 3D exploration. Super Mario Bros. (1985), Super Mario 64 (1996), Super Mario Galaxy (2007), Super Mario Odyssey (2017) and Super Mario Bros. Wonder (2023) are the main pillars of the series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mario est la série de plateforme phare de Nintendo, commencée avec Super Mario Bros. (1985) sur NES avant de s’étendre en branches 2D et 3D sur presque toutes les grandes consoles Nintendo. Les titres principaux incluent Super Mario Bros. (1985), Super Mario Bros. 2 (1988), Super Mario Bros. 3 (1990), Super Mario World (1991), Super Mario 64 (1996), Super Mario Sunshine (2002), New Super Mario Bros. (2006), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), New Super Mario Bros. U (2012), Super Mario 3D World (2013), Super Mario Odyssey (2017), et Super Mario Bros. Wonder (2023).
+
+La collection se définit par la formule centrale de plateforme de Mario, Bowser comme rival principal récurrent, et la longue évolution entre stages à défilement horizontal et exploration 3D plus ouverte. Super Mario Bros. (1985), Super Mario 64 (1996), Super Mario Galaxy (2007), Super Mario Odyssey (2017) et Super Mario Bros. Wonder (2023) en sont les piliers majeurs.</CustomColDescription>
+
+<CustomColDescription lang="es">Mario es la serie de plataformas emblemática de Nintendo, iniciada con Super Mario Bros. (1985) en NES y desarrollada después en ramas 2D y 3D a través de casi todos los sistemas importantes de Nintendo. Los títulos principales incluyen Super Mario Bros. (1985), Super Mario Bros. 2 (1988), Super Mario Bros. 3 (1990), Super Mario World (1991), Super Mario 64 (1996), Super Mario Sunshine (2002), New Super Mario Bros. (2006), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), New Super Mario Bros. U (2012), Super Mario 3D World (2013), Super Mario Odyssey (2017), y Super Mario Bros. Wonder (2023).
+
+La colección se define por la fórmula central de plataformas de Mario, Bowser como rival principal recurrente y la larga evolución desde fases de desplazamiento lateral hasta la exploración 3D de estilo más abierto. Super Mario Bros. (1985), Super Mario 64 (1996), Super Mario Galaxy (2007), Super Mario Odyssey (2017) y Super Mario Bros. Wonder (2023) son sus pilares principales.</CustomColDescription>
+
+<CustomColDescription lang="it">Mario è la serie platform principale di Nintendo, iniziata con Super Mario Bros. (1985) su NES e poi sviluppata in rami 2D e 3D su quasi tutti i principali sistemi Nintendo. I titoli principali includono Super Mario Bros. (1985), Super Mario Bros. 2 (1988), Super Mario Bros. 3 (1990), Super Mario World (1991), Super Mario 64 (1996), Super Mario Sunshine (2002), New Super Mario Bros. (2006), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), New Super Mario Bros. U (2012), Super Mario 3D World (2013), Super Mario Odyssey (2017), e Super Mario Bros. Wonder (2023).
+
+La raccolta si definisce per la formula platform centrale di Mario, Bowser come rivale principale ricorrente e la lunga evoluzione dai livelli a scorrimento laterale all’esplorazione 3D più aperta. Super Mario Bros. (1985), Super Mario 64 (1996), Super Mario Galaxy (2007), Super Mario Odyssey (2017) e Super Mario Bros. Wonder (2023) sono i pilastri principali della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mario é a série principal de plataformas da Nintendo, iniciada com Super Mario Bros. (1985) na NES e depois expandida em ramos 2D e 3D por quase todos os grandes sistemas da Nintendo. Os títulos principais incluem Super Mario Bros. (1985), Super Mario Bros. 2 (1988), Super Mario Bros. 3 (1990), Super Mario World (1991), Super Mario 64 (1996), Super Mario Sunshine (2002), New Super Mario Bros. (2006), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), New Super Mario Bros. U (2012), Super Mario 3D World (2013), Super Mario Odyssey (2017), e Super Mario Bros. Wonder (2023).
+
+A coleção define-se pela fórmula central de plataformas de Mario, Bowser como rival principal recorrente e pela longa evolução desde fases de deslocação lateral até à exploração 3D mais aberta. Super Mario Bros. (1985), Super Mario 64 (1996), Super Mario Galaxy (2007), Super Mario Odyssey (2017) e Super Mario Bros. Wonder (2023) são os principais pilares da série.</CustomColDescription>
+
+<CustomColDescription lang="de">Mario ist Nintendos wichtigste Jump'n'Run-Reihe, die mit Super Mario Bros. (1985) auf NES begann und sich später in 2D- und 3D-Zweige über fast alle großen Nintendo-Systeme hinweg ausdehnte. Zu den wichtigsten Titeln gehören Super Mario Bros. (1985), Super Mario Bros. 2 (1988), Super Mario Bros. 3 (1990), Super Mario World (1991), Super Mario 64 (1996), Super Mario Sunshine (2002), New Super Mario Bros. (2006), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), New Super Mario Bros. U (2012), Super Mario 3D World (2013), Super Mario Odyssey (2017) und Super Mario Bros. Wonder (2023).
+
+Die Sammlung wird durch Marios zentrales Jump'n'Run-Prinzip, Bowser als wiederkehrenden Hauptgegner und die lange Entwicklung von seitlich scrollenden Levels hin zu offenerer 3D-Erkundung geprägt. Super Mario Bros. (1985), Super Mario 64 (1996), Super Mario Galaxy (2007), Super Mario Odyssey (2017) und Super Mario Bros. Wonder (2023) sind die wichtigsten Pfeiler der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mario - это флагманская платформенная серия Nintendo, начавшаяся с Super Mario Bros. (1985) на NES и затем разросшаяся в 2D- и 3D-ветви почти на всех крупных системах Nintendo. К основным играм относятся Super Mario Bros. (1985), Super Mario Bros. 2 (1988), Super Mario Bros. 3 (1990), Super Mario World (1991), Super Mario 64 (1996), Super Mario Sunshine (2002), New Super Mario Bros. (2006), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), New Super Mario Bros. U (2012), Super Mario 3D World (2013), Super Mario Odyssey (2017) и Super Mario Bros. Wonder (2023).
+
+Коллекцию определяют основная платформенная формула Mario, Bowser как постоянный главный соперник и длительная эволюция от уровней с боковой прокруткой к более открытой 3D-структуре. Super Mario Bros. (1985), Super Mario 64 (1996), Super Mario Galaxy (2007), Super Mario Odyssey (2017) и Super Mario Bros. Wonder (2023) остаются главными опорами серии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mario to flagowa seria platformowa Nintendo, zapoczątkowana przez Super Mario Bros. (1985) na NES i później rozwinięta w gałęzie 2D oraz 3D na niemal wszystkich głównych systemach Nintendo. Najważniejsze tytuły to Super Mario Bros. (1985), Super Mario Bros. 2 (1988), Super Mario Bros. 3 (1990), Super Mario World (1991), Super Mario 64 (1996), Super Mario Sunshine (2002), New Super Mario Bros. (2006), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), New Super Mario Bros. U (2012), Super Mario 3D World (2013), Super Mario Odyssey (2017) oraz Super Mario Bros. Wonder (2023).
+
+Kolekcję definiują podstawowa platformowa formuła Mario, Bowser jako powracający główny rywal oraz długa ewolucja od etapów z przewijaniem bocznym do bardziej otwartej eksploracji 3D. Super Mario Bros. (1985), Super Mario 64 (1996), Super Mario Galaxy (2007), Super Mario Odyssey (2017) i Super Mario Bros. Wonder (2023) są głównymi filarami serii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Marioは、NESのSuper Mario Bros. (1985) から始まり、その後ほぼすべての主要なNintendoハードで2Dと3Dの両系統へ広がっていったNintendoの代表的なプラットフォームシリーズです。主要作品には、Super Mario Bros. (1985)、Super Mario Bros. 2 (1988)、Super Mario Bros. 3 (1990)、Super Mario World (1991)、Super Mario 64 (1996)、Super Mario Sunshine (2002)、New Super Mario Bros. (2006)、Super Mario Galaxy (2007)、Super Mario Galaxy 2 (2010)、Super Mario 3D Land (2011)、New Super Mario Bros. U (2012)、Super Mario 3D World (2013)、Super Mario Odyssey (2017)、Super Mario Bros. Wonder (2023) があります。
+
+このコレクションは、Marioの中核となるプラットフォーム性、繰り返し登場する主なライバルとしてのBowser、そして横スクロール型ステージからより自由度の高い3D探索への長い進化によって特徴づけられます。Super Mario Bros. (1985)、Super Mario 64 (1996)、Super Mario Galaxy (2007)、Super Mario Odyssey (2017)、Super Mario Bros. Wonder (2023) はシリーズの主要な柱です。</CustomColDescription>
+
+</variables>
+</theme>

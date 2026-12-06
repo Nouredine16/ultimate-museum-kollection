@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rally Championship</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Europress</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Rally Championship is Europress’s rally racing series, later continued under Actualize and SCI, built around licensed rally events, long stages and a style that moved between simulation-minded PC rally design and broader arcade-influenced entries. Launched in 1988, it became one of Britain’s more recognizable rally game lines through its ties to the RAC Rally and its long run across home computers and later consoles.
+
+Its best-known entries include Lombard RAC Rally / Network Q RAC Rally Championship (1988-1996, Amiga, Atari ST, PC), Mobil 1 Rally Championship (1999, PC), Rally Championship Xtreme (2001, PC) and Rally Championship (2002-2003, PS2, GameCube). The original rally-themed PC lineage remains the core reference point of the collection, while Rally Championship Xtreme and the final console game marked the series’ later shift away from its earlier licensed RAC identity.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rally Championship est la série de course de rallye d’Europress, poursuivie plus tard sous Actualize et SCI, construite autour d’épreuves de rallye sous licence, de longues spéciales et d’un style oscillant entre une approche PC orientée simulation et des épisodes plus influencés par l’arcade. Lancée en 1988, elle est devenue l’une des séries de rallye les plus reconnaissables au Royaume-Uni grâce à ses liens avec le RAC Rally et à sa longue présence sur micro-ordinateurs puis sur consoles.
+
+Ses épisodes les plus connus incluent Lombard RAC Rally / Network Q RAC Rally Championship (1988-1996, Amiga, Atari ST, PC), Mobil 1 Rally Championship (1999, PC), Rally Championship Xtreme (2001, PC) et Rally Championship (2002-2003, PS2, GameCube). La lignée PC originale liée au rallye reste le principal point de référence de la collection, tandis que Rally Championship Xtreme et le dernier épisode console ont marqué l’éloignement progressif de la série par rapport à son identité RAC sous licence.</CustomColDescription>
+
+<CustomColDescription lang="es">Rally Championship es la serie de rally de Europress, continuada más tarde bajo Actualize y SCI, construida en torno a eventos de rally con licencia, tramos largos y un estilo que oscilaba entre un diseño de rally para PC más orientado a la simulación y entregas más influidas por lo arcade. Lanzada en 1988, se convirtió en una de las líneas de juegos de rally más reconocibles de Gran Bretaña gracias a sus vínculos con el RAC Rally y a su larga trayectoria en ordenadores domésticos y más tarde en consolas.
+
+Entre sus entregas más conocidas se encuentran Lombard RAC Rally / Network Q RAC Rally Championship (1988-1996, Amiga, Atari ST, PC), Mobil 1 Rally Championship (1999, PC), Rally Championship Xtreme (2001, PC) y Rally Championship (2002-2003, PS2, GameCube). La línea original de PC vinculada al rally sigue siendo el principal punto de referencia de la colección, mientras que Rally Championship Xtreme y el juego final para consolas marcaron el posterior alejamiento de la serie respecto a su anterior identidad RAC bajo licencia.</CustomColDescription>
+
+<CustomColDescription lang="it">Rally Championship è la serie di corse rally di Europress, proseguita in seguito sotto Actualize e SCI, costruita attorno a eventi rally su licenza, lunghe prove speciali e a uno stile che oscillava tra un design rally per PC più orientato alla simulazione e capitoli più influenzati dall’arcade. Lanciata nel 1988, è diventata una delle linee di giochi di rally più riconoscibili della Gran Bretagna grazie ai suoi legami con il RAC Rally e alla sua lunga presenza su home computer e, più tardi, su console.
+
+Tra le sue uscite più note ci sono Lombard RAC Rally / Network Q RAC Rally Championship (1988-1996, Amiga, Atari ST, PC), Mobil 1 Rally Championship (1999, PC), Rally Championship Xtreme (2001, PC) e Rally Championship (2002-2003, PS2, GameCube). La linea PC originale a tema rally resta il punto di riferimento centrale della collection, mentre Rally Championship Xtreme e l’ultimo episodio su console hanno segnato il successivo allontanamento della serie dalla sua precedente identità RAC su licenza.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rally Championship é a série de corridas de rally da Europress, continuada mais tarde sob a Actualize e a SCI, construída em torno de eventos de rally licenciados, longas etapas e um estilo que oscilava entre um design de rally para PC mais virado para a simulação e entradas mais influenciadas pelo arcade. Lançada em 1988, tornou-se uma das linhas de jogos de rally mais reconhecíveis da Grã-Bretanha graças à sua ligação ao RAC Rally e à sua longa presença em computadores domésticos e, mais tarde, em consolas.
+
+As suas entradas mais conhecidas incluem Lombard RAC Rally / Network Q RAC Rally Championship (1988-1996, Amiga, Atari ST, PC), Mobil 1 Rally Championship (1999, PC), Rally Championship Xtreme (2001, PC) e Rally Championship (2002-2003, PS2, GameCube). A linhagem original de PC ligada ao rally continua a ser o ponto de referência central da coleção, enquanto Rally Championship Xtreme e o último jogo para consolas marcaram o afastamento posterior da série em relação à sua antiga identidade RAC licenciada.</CustomColDescription>
+
+<CustomColDescription lang="de">Rally Championship ist Europress’ Rallye-Rennspielreihe, die später unter Actualize und SCI fortgeführt wurde und auf lizenzierten Rallye-Veranstaltungen, langen Etappen und einem Stil basiert, der zwischen simulationsorientiertem PC-Rallye-Design und breiter arcadebeeinflussten Teilen wechselte. Die Reihe startete 1988 und wurde durch ihre Verbindung zur RAC Rally sowie ihre lange Präsenz auf Heimcomputern und später Konsolen zu einer der bekannteren britischen Rallye-Spielreihen.
+
+Zu ihren bekanntesten Teilen gehören Lombard RAC Rally / Network Q RAC Rally Championship (1988-1996, Amiga, Atari ST, PC), Mobil 1 Rally Championship (1999, PC), Rally Championship Xtreme (2001, PC) und Rally Championship (2002-2003, PS2, GameCube). Die ursprüngliche rallyebezogene PC-Linie bleibt der zentrale Bezugspunkt der Sammlung, während Rally Championship Xtreme und das letzte Konsolenspiel den späteren Abstand der Reihe von ihrer früheren lizenzierten RAC-Identität markierten.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rally Championship - это раллийная гоночная серия Europress, позднее продолженная под именами Actualize и SCI, построенная вокруг лицензированных раллийных событий, длинных спецучастков и стиля, который колебался между более симуляционным раллийным дизайном для PC и более аркадно-ориентированными выпусками. Запущенная в 1988 году, она стала одной из самых узнаваемых британских раллийных игровых линий благодаря связи с RAC Rally и долгому присутствию на домашних компьютерах, а позднее и на консолях.
+
+К наиболее известным частям относятся Lombard RAC Rally / Network Q RAC Rally Championship (1988-1996, Amiga, Atari ST, PC), Mobil 1 Rally Championship (1999, PC), Rally Championship Xtreme (2001, PC) и Rally Championship (2002-2003, PS2, GameCube). Оригинальная PC-линия, связанная с ралли, остаётся центральной точкой отсчёта этой коллекции, тогда как Rally Championship Xtreme и последняя консольная игра обозначили более поздний отход серии от её ранней лицензированной RAC-идентичности.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rally Championship to rajdowa seria wyścigowa Europress, później kontynuowana pod szyldami Actualize i SCI, zbudowana wokół licencjonowanych wydarzeń rajdowych, długich odcinków specjalnych i stylu, który przechodził między bardziej symulacyjnym projektem rajdowym na PC a odsłonami silniej inspirowanymi arcade. Uruchomiona w 1988 roku, stała się jedną z bardziej rozpoznawalnych brytyjskich linii gier rajdowych dzięki powiązaniom z RAC Rally oraz długiej obecności na komputerach domowych, a później także na konsolach.
+
+Do najbardziej znanych odsłon należą Lombard RAC Rally / Network Q RAC Rally Championship (1988-1996, Amiga, Atari ST, PC), Mobil 1 Rally Championship (1999, PC), Rally Championship Xtreme (2001, PC) oraz Rally Championship (2002-2003, PS2, GameCube). Oryginalna komputerowa linia rajdowa pozostaje centralnym punktem odniesienia tej kolekcji, podczas gdy Rally Championship Xtreme i ostatnia odsłona konsolowa zaznaczyły późniejsze odejście serii od jej wcześniejszej licencjonowanej tożsamości RAC.</CustomColDescription>
+
+<CustomColDescription lang="ja">Rally Championshipは、のちにActualizeやSCIのもとでも続いたEuropressのラリーゲームシリーズで、ライセンスを受けたラリーイベント、長いステージ、そしてsimulation寄りのPCラリーデザインと、よりarcade的な作品のあいだを行き来する作風を軸にしています。1988年に始まり、RAC Rallyとの結び付きと、ホームコンピュータから後の家庭用機まで長く展開されたことで、イギリスでもっとも認知されたラリーゲーム系統のひとつになりました。
+
+代表的な作品には、Lombard RAC Rally / Network Q RAC Rally Championship (1988-1996, Amiga, Atari ST, PC)、Mobil 1 Rally Championship (1999, PC)、Rally Championship Xtreme (2001, PC)、Rally Championship (2002-2003, PS2, GameCube) があります。オリジナルのラリー系PCラインが今もこのコレクションの中心的な基準であり、Rally Championship Xtremeと最後の家庭用機版は、シリーズが初期のライセンスRAC色から離れていく後期の変化を示しました。</CustomColDescription>
+
+</variables>
+</theme>

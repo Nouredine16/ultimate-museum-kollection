@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>California Games</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Epyx</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>California Games is a sports game series launched by Epyx in 1987, inspired by California’s beach and street culture. Its events include surfing, skateboarding, BMX, footbag, roller skating, and flying disc.
+
+The original California Games appeared on systems such as the Commodore 64, Apple II, Atari 2600, Atari Lynx, NES, and Sega Master System, while California Games II followed later on platforms including the Amiga and MS-DOS. The series is remembered for its colorful style and accessible multiplayer competition.</CustomColDescription>
+
+<CustomColDescription lang="pl">California Games to seria gier sportowych zapoczątkowana przez Epyx w 1987 roku, inspirowana kalifornijską kulturą plażową i uliczną. Konkurencje obejmują surfing, jazdę na deskorolce, BMX, footbag, jazdę na wrotkach i frisbee.
+
+Pierwsze California Games ukazało się na takich systemach jak Commodore 64, Apple II, Atari 2600, Atari Lynx, NES i Sega Master System, a California Games II trafiło później między innymi na Amigę i MS-DOS. Seria jest pamiętana za kolorowy styl i przystępną rywalizację wieloosobową.</CustomColDescription>
+
+<CustomColDescription lang="ru">California Games - это спортивная игровая серия, запущенная Epyx в 1987 году и вдохновлённая пляжной и уличной культурой Калифорнии. В неё входят такие дисциплины, как сёрфинг, скейтбординг, BMX, футбэг, роликовые коньки и летающий диск.
+
+Первая California Games вышла на Commodore 64, Apple II, Atari 2600, Atari Lynx, NES и Sega Master System, а California Games II позже появилась в том числе на Amiga и MS-DOS. Серия запомнилась своим ярким стилем и доступным соревновательным мультиплеером.</CustomColDescription>
+
+<CustomColDescription lang="es">California Games es una serie de juegos deportivos lanzada por Epyx en 1987, inspirada en la cultura playera y urbana de California. Sus pruebas incluyen surf, monopatín, BMX, footbag, patinaje sobre ruedas y disco volador.
+
+El California Games original apareció en sistemas como Commodore 64, Apple II, Atari 2600, Atari Lynx, NES y Sega Master System, mientras que California Games II llegó después a plataformas como Amiga y MS-DOS. La serie es recordada por su estilo colorido y su competición multijugador accesible.</CustomColDescription>
+
+<CustomColDescription lang="de">California Games ist eine Sportspielreihe, die 1987 von Epyx gestartet wurde und von der kalifornischen Strand- und Straßenkultur inspiriert ist. Zu den Disziplinen gehören Surfen, Skateboarden, BMX, Footbag, Rollschuhlaufen und Frisbee.
+
+Das ursprüngliche California Games erschien auf Systemen wie dem Commodore 64, Apple II, Atari 2600, Atari Lynx, NES und Sega Master System, während California Games II später unter anderem für Amiga und MS-DOS veröffentlicht wurde. Die Reihe ist für ihren farbenfrohen Stil und ihren zugänglichen Mehrspieler-Wettkampf bekannt.</CustomColDescription>
+
+<CustomColDescription lang="fr">California Games est une série de jeux de sport lancée par Epyx en 1987, inspirée de la culture balnéaire et urbaine de la Californie. Ses épreuves comprennent le surf, le skateboard, le BMX, le footbag, le patin à roulettes et le frisbee.
+
+Le premier California Games est sorti sur des systèmes comme le Commodore 64, l’Apple II, l’Atari 2600, l’Atari Lynx, la NES et la Sega Master System, tandis que California Games II est arrivé plus tard sur des plateformes comme l’Amiga et le MS-DOS. La série est surtout connue pour son style coloré et sa compétition multijoueur accessible.</CustomColDescription>
+
+<CustomColDescription lang="it">California Games è una serie di giochi sportivi lanciata da Epyx nel 1987, ispirata alla cultura balneare e di strada della California. Le discipline includono surf, skateboard, BMX, footbag, pattinaggio a rotelle e frisbee.
+
+Il primo California Games uscì su sistemi come Commodore 64, Apple II, Atari 2600, Atari Lynx, NES e Sega Master System, mentre California Games II arrivò successivamente anche su Amiga e MS-DOS. La serie è ricordata per il suo stile colorato e per la competizione multigiocatore accessibile.</CustomColDescription>
+
+<CustomColDescription lang="pt">California Games é uma série de jogos de desporto lançada pela Epyx em 1987, inspirada na cultura de praia e de rua da Califórnia. As modalidades incluem surf, skate, BMX, footbag, patinagem sobre rodas e frisbee.
+
+O California Games original apareceu em sistemas como Commodore 64, Apple II, Atari 2600, Atari Lynx, NES e Sega Master System, enquanto California Games II chegou depois a plataformas como Amiga e MS-DOS. A série é lembrada pelo seu estilo colorido e pela competição multijogador acessível.</CustomColDescription>
+
+<CustomColDescription lang="nl">California Games is een sportspelreeks die in 1987 door Epyx werd gelanceerd, geïnspireerd door de strand- en straatcultuur van Californië. De onderdelen omvatten surfen, skateboarden, BMX, footbag, rolschaatsen en frisbee.
+
+Het oorspronkelijke California Games verscheen op systemen zoals de Commodore 64, Apple II, Atari 2600, Atari Lynx, NES en Sega Master System, terwijl California Games II later volgde op onder meer de Amiga en MS-DOS. De serie wordt herinnerd om haar kleurrijke stijl en toegankelijke multiplayercompetitie.</CustomColDescription>
+
+<CustomColDescription lang="ja">California Gamesは、1987年にEpyxが開始したスポーツゲームシリーズで、カリフォルニアのビーチ文化やストリート文化に着想を得ています。種目には、サーフィン、スケートボード、BMX、フットバッグ、ローラースケート、フライングディスクが含まれます。
+
+初代California Gamesは、Commodore 64、Apple II、Atari 2600、Atari Lynx、NES、Sega Master Systemなどで発売され、その後California Games IIはAmigaやMS-DOSなどにも登場しました。シリーズは、カラフルな作風と親しみやすいマルチプレイヤー対戦で知られています。</CustomColDescription>
+
+</variables>
+</theme>

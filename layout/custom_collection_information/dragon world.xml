@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dragon World</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>IGS</CustomColManufacturer>
+
+<CustomColRegion>tw</CustomColRegion>
+
+<CustomColDescription>Dragon World is an arcade puzzle name tied to IGS, built around mahjong-style tile matching and a line of coin-op releases focused on Asian arcades. It is mainly known for Dragon World (1995) in arcade, followed by Dragon World II (1997), Dragon World 3 (1998), Dragon World 3 EX (1998), Dragon World 3 Special (2000), and Dragon World 2001 (2001), largely on IGS arcade hardware.
+
+The name stayed closely linked to arcade-only play and later PGM-era entries, rather than home-console releases.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dragon World to nazwa arcade puzzle związana z IGS, oparta na dopasowywaniu kafelków w stylu mahjonga i serii automatowych wydań skupionych na azjatyckich salonach arcade. Najbardziej znana jest z Dragon World (1995) w arcade, a następnie Dragon World II (1997), Dragon World 3 (1998), Dragon World 3 EX (1998), Dragon World 3 Special (2000) i Dragon World 2001 (2001), głównie na sprzęcie arcade IGS.
+
+Nazwa pozostała mocno związana z rozgrywką wyłącznie arcade i późniejszymi odsłonami ery PGM, a nie z wydaniami na konsole domowe.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dragon World - это название arcade puzzle, связанное с IGS и построенное вокруг сопоставления плиток в стиле маджонга и линейки автоматных релизов, ориентированных на азиатские аркады. Оно прежде всего известно по Dragon World (1995) в arcade, а затем по Dragon World II (1997), Dragon World 3 (1998), Dragon World 3 EX (1998), Dragon World 3 Special (2000) и Dragon World 2001 (2001), в основном на arcade-оборудовании IGS.
+
+Это имя осталось тесно связано с чисто аркадной игрой и более поздними частями эпохи PGM, а не с домашними консольными релизами.</CustomColDescription>
+
+<CustomColDescription lang="es">Dragon World es un nombre de arcade puzzle ligado a IGS, construido alrededor de emparejar fichas al estilo mahjong y una línea de lanzamientos coin-op centrados en arcades asiáticas. Es conocido sobre todo por Dragon World (1995) en arcade, seguido por Dragon World II (1997), Dragon World 3 (1998), Dragon World 3 EX (1998), Dragon World 3 Special (2000) y Dragon World 2001 (2001), en gran parte sobre hardware arcade de IGS.
+
+El nombre siguió muy ligado al juego exclusivo de arcade y a las entregas posteriores de la era PGM, más que a lanzamientos para consolas domésticas.</CustomColDescription>
+
+<CustomColDescription lang="de">Dragon World ist ein Arcade-Puzzle-Name von IGS, der auf Mahjong-artigem Stein-Matching und einer Reihe von Coin-op-Veröffentlichungen für asiatische Arcades aufbaut. Bekannt ist er vor allem durch Dragon World (1995) in Arcade, gefolgt von Dragon World II (1997), Dragon World 3 (1998), Dragon World 3 EX (1998), Dragon World 3 Special (2000) und Dragon World 2001 (2001), größtenteils auf IGS-Arcade-Hardware.
+
+Der Name blieb eng mit reinem Arcade-Spiel und späteren Einträgen der PGM-Ära verbunden, statt mit Heimkonsolen-Veröffentlichungen.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dragon World est un nom de arcade puzzle lié à IGS, fondé sur l’association de tuiles dans un style proche du mahjong et sur une lignée de sorties coin-op surtout tournée vers les salles d’arcade asiatiques. Il est surtout connu pour Dragon World (1995) en arcade, suivi de Dragon World II (1997), Dragon World 3 (1998), Dragon World 3 EX (1998), Dragon World 3 Special (2000) et Dragon World 2001 (2001), principalement sur hardware arcade IGS.
+
+Le nom est resté étroitement lié au jeu en arcade uniquement et aux épisodes plus tardifs de l’ère PGM, plutôt qu’aux sorties sur consoles de salon.</CustomColDescription>
+
+<CustomColDescription lang="it">Dragon World è un nome arcade puzzle legato a IGS, costruito attorno all’abbinamento di tessere in stile mahjong e a una linea di uscite coin-op concentrate sulle sale giochi asiatiche. È conosciuto soprattutto per Dragon World (1995) in arcade, seguito da Dragon World II (1997), Dragon World 3 (1998), Dragon World 3 EX (1998), Dragon World 3 Special (2000) e Dragon World 2001 (2001), in gran parte su hardware arcade IGS.
+
+Il nome è rimasto strettamente legato al gioco esclusivamente arcade e ai capitoli successivi dell’era PGM, piuttosto che a uscite per console domestiche.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dragon World é um nome de arcade puzzle ligado à IGS, construído em torno de combinação de peças ao estilo mahjong e de uma linha de lançamentos coin-op voltados para arcades asiáticas. É principalmente conhecido por Dragon World (1995) em arcade, seguido por Dragon World II (1997), Dragon World 3 (1998), Dragon World 3 EX (1998), Dragon World 3 Special (2000) e Dragon World 2001 (2001), em grande parte sobre hardware arcade da IGS.
+
+O nome manteve-se fortemente ligado ao jogo exclusivo de arcade e às entradas posteriores da era PGM, em vez de lançamentos para consolas domésticas.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dragon World is een arcade puzzle-naam van IGS die draait om tegelmatching in mahjong-stijl en een reeks coin-op-uitgaven gericht op Aziatische arcadehallen. De naam is vooral bekend van Dragon World (1995) in arcade, gevolgd door Dragon World II (1997), Dragon World 3 (1998), Dragon World 3 EX (1998), Dragon World 3 Special (2000) en Dragon World 2001 (2001), grotendeels op IGS-arcadehardware.
+
+De naam bleef sterk verbonden met puur arcadespel en latere delen uit het PGM-tijdperk, in plaats van met thuisconsole-uitgaven.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dragon Worldは、mahjong風の牌合わせと、アジアのアーケードを中心に展開されたcoin-op作品群を軸にした、IGSのarcade puzzle名義です。代表作はアーケードのDragon World (1995)で、その後にDragon World II (1997)、Dragon World 3 (1998)、Dragon World 3 EX (1998)、Dragon World 3 Special (2000)、Dragon World 2001 (2001)が続き、主にIGSのアーケード基板で展開されました。
+
+この名前は家庭用ではなく、あくまでアーケード専用の遊びと、後期のPGM時代の作品群と強く結びついています。</CustomColDescription>
+
+</variables>
+</theme>

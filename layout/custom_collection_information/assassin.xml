@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Assassin</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Gremlin Graphics</CustomColManufacturer>
+
+<CustomColRegion>eu</CustomColRegion>
+
+<CustomColDescription>Assassin is a stealth-action game series originating from early European computer systems, most notably associated with titles released on platforms such as the Commodore 64, ZX Spectrum, and Amstrad CPC during the late 1980s.
+
+The series includes games like Assassin (1986), which feature side-scrolling gameplay focused on infiltration, combat, and navigating enemy territory. Players typically take control of a lone operative tasked with eliminating targets while avoiding or confronting guards.</CustomColDescription>
+
+<CustomColDescription lang="pl">Assassin to seria gier akcji ze skradaniem wywodząca się z wczesnych europejskich komputerów, najbardziej kojarzona z tytułami wydawanymi pod koniec lat 80. na platformach takich jak Commodore 64, ZX Spectrum i Amstrad CPC.
+
+Seria obejmuje gry takie jak Assassin (1986), które oferują rozgrywkę z przewijaniem bocznym skupioną na infiltracji, walce i poruszaniu się po terytorium wroga. Gracz wciela się w samotnego agenta wykonującego zadania eliminacji celów, unikając lub pokonując przeciwników.</CustomColDescription>
+
+<CustomColDescription lang="ru">Assassin — это серия экшен-игр со стелс-элементами, происходящая с ранних европейских компьютерных систем и наиболее известная по играм конца 1980-х годов для платформ Commodore 64, ZX Spectrum и Amstrad CPC.
+
+В серию входят такие игры, как Assassin (1986), предлагающие сайд-скроллинговый геймплей с упором на скрытность, сражения и перемещение по вражеской территории. Игрок управляет одиночным оперативником, выполняющим задания по устранению целей.</CustomColDescription>
+
+<CustomColDescription lang="es">Assassin es una serie de juegos de acción con sigilo originada en los primeros ordenadores europeos, asociada principalmente a títulos lanzados a finales de los años 80 en plataformas como Commodore 64, ZX Spectrum y Amstrad CPC.
+
+La serie incluye juegos como Assassin (1986), que presentan jugabilidad de desplazamiento lateral centrada en la infiltración, el combate y la exploración de territorio enemigo. El jugador controla a un agente solitario encargado de eliminar objetivos.</CustomColDescription>
+
+<CustomColDescription lang="de">Assassin ist eine Stealth-Action-Spielreihe, die ihren Ursprung auf frühen europäischen Computersystemen hat und vor allem mit Titeln verbunden ist, die Ende der 1980er Jahre für Plattformen wie Commodore 64, ZX Spectrum und Amstrad CPC erschienen.
+
+Zur Serie gehören Spiele wie Assassin (1986), die ein Side-Scrolling-Gameplay mit Fokus auf Infiltration, Kampf und das Navigieren durch feindliches Gebiet bieten. Der Spieler steuert einen einzelnen Agenten mit Eliminierungsaufträgen.</CustomColDescription>
+
+<CustomColDescription lang="fr">Assassin est une série de jeux d’action et d’infiltration issue des premiers micro-ordinateurs européens, principalement associée à des titres sortis à la fin des années 1980 sur des plateformes comme le Commodore 64, le ZX Spectrum et l’Amstrad CPC.
+
+La série comprend des jeux comme Assassin (1986), proposant un gameplay en défilement horizontal axé sur l’infiltration, le combat et l’exploration de zones ennemies. Le joueur incarne un agent solitaire chargé d’éliminer des cibles.</CustomColDescription>
+
+<CustomColDescription lang="it">Assassin è una serie di giochi d’azione con elementi stealth originata sui primi computer europei, associata principalmente a titoli usciti alla fine degli anni '80 su piattaforme come Commodore 64, ZX Spectrum e Amstrad CPC.
+
+La serie include giochi come Assassin (1986), con gameplay a scorrimento laterale incentrato su infiltrazione, combattimento ed esplorazione di territori nemici. Il giocatore controlla un agente solitario incaricato di eliminare obiettivi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Assassin é uma série de jogos de ação com elementos de furtividade originada nos primeiros computadores europeus, associada principalmente a títulos lançados no final dos anos 80 em plataformas como Commodore 64, ZX Spectrum e Amstrad CPC.
+
+A série inclui jogos como Assassin (1986), com jogabilidade de deslocamento lateral focada em infiltração, combate e navegação em território inimigo. O jogador controla um agente solitário encarregado de eliminar alvos.</CustomColDescription>
+
+<CustomColDescription lang="nl">Assassin is een reeks stealth-actiegames die hun oorsprong vinden op vroege Europese computersystemen en vooral bekend zijn van titels uit de late jaren 80 voor platforms zoals de Commodore 64, ZX Spectrum en Amstrad CPC.
+
+De serie omvat spellen zoals Assassin (1986), met side-scrolling gameplay gericht op infiltratie, gevechten en het navigeren door vijandelijk gebied. De speler bestuurt een eenzame agent die doelen moet uitschakelen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Assassinは、ヨーロッパの初期パソコン向けに登場したステルス要素を持つアクションゲームシリーズで、1980年代後半にCommodore 64、ZX Spectrum、Amstrad CPCなどで展開されました。
+
+代表作であるAssassin（1986年）は、横スクロール形式で潜入や戦闘を行いながら敵地を進むゲームプレイが特徴です。プレイヤーは単独のエージェントとなり、ターゲットの排除を任務とします。</CustomColDescription>
+
+</variables>
+</theme>

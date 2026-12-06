@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Zone of the Enders</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Zone of the Enders is a Konami mecha action series produced by Hideo Kojima, centered on high-speed Orbital Frame combat, space colonies and anime-style science-fiction drama. It began with Zone of the Enders (2001, PS2), introducing Jehuty, Anubis and the conflict around Mars and orbital colonies.
+
+The series continued with Zone of the Enders: The 2nd Runner / Anubis: Zone of the Enders (2003, PS2), later reissued through HD and M∀RS versions on PS3, Xbox 360, PS4 and PC. Related releases include Zone of the Enders: The Fist of Mars (2001, Game Boy Advance), a tactical spin-off.</CustomColDescription>
+
+<CustomColDescription lang="fr">Zone of the Enders est une série d'action mecha de Konami produite par Hideo Kojima, centrée sur des combats rapides d'Orbital Frames, des colonies spatiales et un drame de science-fiction au style anime. Elle débute avec Zone of the Enders (2001, PS2), introduisant Jehuty, Anubis et le conflit autour de Mars et des colonies orbitales.
+
+La série continue avec Zone of the Enders: The 2nd Runner / Anubis: Zone of the Enders (2003, PS2), ensuite réédité via des versions HD et M∀RS sur PS3, Xbox 360, PS4 et PC. Les sorties liées incluent Zone of the Enders: The Fist of Mars (2001, Game Boy Advance), un spin-off tactique.</CustomColDescription>
+
+<CustomColDescription lang="es">Zone of the Enders es una serie de acción mecha de Konami producida por Hideo Kojima, centrada en combates rápidos de Orbital Frames, colonias espaciales y drama de ciencia ficción con estilo anime. Comenzó con Zone of the Enders (2001, PS2), introduciendo a Jehuty, Anubis y el conflicto alrededor de Marte y las colonias orbitales.
+
+La serie continuó con Zone of the Enders: The 2nd Runner / Anubis: Zone of the Enders (2003, PS2), reeditado después mediante versiones HD y M∀RS en PS3, Xbox 360, PS4 y PC. Los lanzamientos relacionados incluyen Zone of the Enders: The Fist of Mars (2001, Game Boy Advance), un spin-off táctico.</CustomColDescription>
+
+<CustomColDescription lang="it">Zone of the Enders è una serie action mecha di Konami prodotta da Hideo Kojima, centrata su combattimenti rapidi tra Orbital Frame, colonie spaziali e drama fantascientifico in stile anime. Inizia con Zone of the Enders (2001, PS2), introducendo Jehuty, Anubis e il conflitto attorno a Marte e alle colonie orbitali.
+
+La serie continua con Zone of the Enders: The 2nd Runner / Anubis: Zone of the Enders (2003, PS2), poi ripubblicato tramite versioni HD e M∀RS su PS3, Xbox 360, PS4 e PC. Le uscite collegate includono Zone of the Enders: The Fist of Mars (2001, Game Boy Advance), uno spin-off tattico.</CustomColDescription>
+
+<CustomColDescription lang="pt">Zone of the Enders é uma série de ação mecha da Konami produzida por Hideo Kojima, centrada em combates rápidos de Orbital Frames, colónias espaciais e drama de ficção científica ao estilo anime. Começou com Zone of the Enders (2001, PS2), introduzindo Jehuty, Anubis e o conflito em torno de Marte e das colónias orbitais.
+
+A série continuou com Zone of the Enders: The 2nd Runner / Anubis: Zone of the Enders (2003, PS2), mais tarde relançado através de versões HD e M∀RS na PS3, Xbox 360, PS4 e PC. Os lançamentos relacionados incluem Zone of the Enders: The Fist of Mars (2001, Game Boy Advance), um spin-off tático.</CustomColDescription>
+
+<CustomColDescription lang="de">Zone of the Enders ist eine Mecha-Actionserie von Konami, produziert von Hideo Kojima, zentriert auf schnelle Orbital-Frame-Kämpfe, Weltraumkolonien und Science-Fiction-Drama im Anime-Stil. Sie begann mit Zone of the Enders (2001, PS2), das Jehuty, Anubis und den Konflikt um Mars und orbitale Kolonien einführte.
+
+Die Serie wurde mit Zone of the Enders: The 2nd Runner / Anubis: Zone of the Enders (2003, PS2) fortgesetzt, später über HD- und M∀RS-Versionen auf PS3, Xbox 360, PS4 und PC neu veröffentlicht. Verwandte Veröffentlichungen umfassen Zone of the Enders: The Fist of Mars (2001, Game Boy Advance), ein taktisches Spin-off.</CustomColDescription>
+
+<CustomColDescription lang="ru">Zone of the Enders - это mecha action серия Konami, спродюсированная Hideo Kojima и сосредоточенная на скоростных боях Orbital Frame, космических колониях и science-fiction drama в anime-style. Она началась с Zone of the Enders (2001, PS2), представив Jehuty, Anubis и конфликт вокруг Марса и орбитальных колоний.
+
+Серия продолжилась Zone of the Enders: The 2nd Runner / Anubis: Zone of the Enders (2003, PS2), позже переизданной в версиях HD и M∀RS на PS3, Xbox 360, PS4 и PC. Связанные релизы включают Zone of the Enders: The Fist of Mars (2001, Game Boy Advance), тактический spin-off.</CustomColDescription>
+
+<CustomColDescription lang="pl">Zone of the Enders to mecha action seria Konami, wyprodukowana przez Hideo Kojimę, skupiona na szybkiej walce Orbital Frame, koloniach kosmicznych i science-fiction drama w anime-style. Rozpoczęła się od Zone of the Enders (2001, PS2), wprowadzając Jehuty, Anubisa oraz konflikt wokół Marsa i kolonii orbitalnych.
+
+Seria była kontynuowana przez Zone of the Enders: The 2nd Runner / Anubis: Zone of the Enders (2003, PS2), później ponownie wydane w wersjach HD i M∀RS na PS3, Xbox 360, PS4 i PC. Powiązane wydania obejmują Zone of the Enders: The Fist of Mars (2001, Game Boy Advance), taktyczny spin-off.</CustomColDescription>
+
+<CustomColDescription lang="ja">Zone of the Endersは、Hideo KojimaがプロデュースしたKonamiのmecha actionシリーズで、高速なOrbital Frame戦闘、宇宙コロニー、anime-styleのscience-fiction dramaを中心にしている。Zone of the Enders (2001, PS2)から始まり、Jehuty、Anubis、火星と軌道コロニーをめぐる争いを導入した。
+
+シリーズはZone of the Enders: The 2nd Runner / Anubis: Zone of the Enders (2003, PS2)へ続き、後にPS3、Xbox 360、PS4、PCでHD版とM∀RS版として再発売された。関連作には、戦術spin-offのZone of the Enders: The Fist of Mars (2001, Game Boy Advance)が含まれる。</CustomColDescription>
+
+</variables>
+</theme>

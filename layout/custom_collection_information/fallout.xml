@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Fallout</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Fallout is a post-apocalyptic RPG series that began with Fallout (1997) on PC, then grew through Fallout 2 (1998), Fallout 3 (2008), Fallout: New Vegas (2010), Fallout 4 (2015) and Fallout 76 (2018). First created by Interplay and later carried forward by Bethesda, the series became one of the major western RPG lines across PC, PlayStation and Xbox.
+
+The series is mainly remembered for its retro-futuristic wasteland setting, Vaults, Power Armor, dark humor and player choice, with the first two games defining the original isometric formula and the later Bethesda-era entries shifting it toward open-world first-person action-RPG design.</CustomColDescription>
+
+<CustomColDescription lang="fr">Fallout est une série de RPG post-apocalyptiques commencée avec Fallout (1997) sur PC, puis développée à travers Fallout 2 (1998), Fallout 3 (2008), Fallout: New Vegas (2010), Fallout 4 (2015) et Fallout 76 (2018). D'abord créée par Interplay puis reprise par Bethesda, la série est devenue l'une des grandes lignées du RPG occidental sur PC, PlayStation et Xbox.
+
+La série est surtout retenue pour son univers de terres dévastées rétro-futuristes, ses Vaults, sa Power Armor, son humour noir et ses choix laissés au joueur, les deux premiers jeux définissant la formule isométrique d'origine, tandis que les épisodes de l'ère Bethesda l'ont déplacée vers un action-RPG en vue subjective et en monde ouvert.</CustomColDescription>
+
+<CustomColDescription lang="es">Fallout es una serie de RPG postapocalípticos iniciada con Fallout (1997) en PC, y ampliada después con Fallout 2 (1998), Fallout 3 (2008), Fallout: New Vegas (2010), Fallout 4 (2015) y Fallout 76 (2018). Creada primero por Interplay y continuada más tarde por Bethesda, la serie se convirtió en una de las grandes líneas de RPG occidental en PC, PlayStation y Xbox.
+
+La serie se recuerda sobre todo por su ambientación retrofuturista de tierras devastadas, sus Vaults, la Power Armor, el humor negro y las decisiones del jugador, con los dos primeros juegos definiendo la fórmula isométrica original y las entregas de la era Bethesda desplazándola hacia un action-RPG en primera persona y de mundo abierto.</CustomColDescription>
+
+<CustomColDescription lang="it">Fallout è una serie di RPG post-apocalittici iniziata con Fallout (1997) su PC, poi cresciuta con Fallout 2 (1998), Fallout 3 (2008), Fallout: New Vegas (2010), Fallout 4 (2015) e Fallout 76 (2018). Creata inizialmente da Interplay e poi portata avanti da Bethesda, la serie è diventata una delle grandi linee del RPG occidentale su PC, PlayStation e Xbox.
+
+La serie è ricordata soprattutto per la sua ambientazione retro-futuristica nelle terre devastate, i Vaults, la Power Armor, l'umorismo nero e la libertà di scelta del giocatore, con i primi due giochi a definire la formula isometrica originale e gli episodi dell'era Bethesda a spostarla verso un action-RPG open world in prima persona.</CustomColDescription>
+
+<CustomColDescription lang="pt">Fallout é uma série de RPG pós-apocalípticos iniciada com Fallout (1997) no PC, depois expandida com Fallout 2 (1998), Fallout 3 (2008), Fallout: New Vegas (2010), Fallout 4 (2015) e Fallout 76 (2018). Criada primeiro pela Interplay e mais tarde continuada pela Bethesda, a série tornou-se uma das grandes linhas de RPG ocidental em PC, PlayStation e Xbox.
+
+A série é sobretudo lembrada pelo seu cenário retrofuturista de terras devastadas, pelos Vaults, pela Power Armor, pelo humor negro e pelas escolhas do jogador, com os dois primeiros jogos a definirem a fórmula isométrica original e os episódios da era Bethesda a levarem-na para um action-RPG de mundo aberto na primeira pessoa.</CustomColDescription>
+
+<CustomColDescription lang="de">Fallout ist eine postapokalyptische RPG-Reihe, die mit Fallout (1997) auf dem PC begann und später mit Fallout 2 (1998), Fallout 3 (2008), Fallout: New Vegas (2010), Fallout 4 (2015) und Fallout 76 (2018) ausgebaut wurde. Zunächst von Interplay geschaffen und später von Bethesda weitergeführt, wurde die Reihe zu einer der wichtigsten westlichen RPG-Linien auf PC, PlayStation und Xbox.
+
+Die Reihe ist vor allem für ihr retrofuturistisches Ödland-Setting, ihre Vaults, die Power Armor, ihren schwarzen Humor und die Spielerfreiheit bekannt. Die ersten beiden Spiele prägten die ursprüngliche isometrische Formel, während die späteren Titel der Bethesda-Ära sie stärker in Richtung Open-World-Action-RPG aus der Ego-Perspektive verschoben.</CustomColDescription>
+
+<CustomColDescription lang="ru">Fallout - это серия постапокалиптических RPG, начавшаяся с Fallout (1997) на PC, а затем продолженная в Fallout 2 (1998), Fallout 3 (2008), Fallout: New Vegas (2010), Fallout 4 (2015) и Fallout 76 (2018). Сначала созданная Interplay, а позже продолженная Bethesda, серия стала одной из главных линий западных RPG на PC, PlayStation и Xbox.
+
+Серию прежде всего помнят за её ретрофутуристический мир пустошей, Vaults, Power Armor, чёрный юмор и свободу выбора, при этом первые две игры определили оригинальную изометрическую формулу, а более поздние части эпохи Bethesda сместили её в сторону open-world action-RPG от первого лица.</CustomColDescription>
+
+<CustomColDescription lang="pl">Fallout to seria postapokaliptycznych RPG zapoczątkowana przez Fallout (1997) na PC, a następnie rozwinięta w Fallout 2 (1998), Fallout 3 (2008), Fallout: New Vegas (2010), Fallout 4 (2015) i Fallout 76 (2018). Najpierw stworzona przez Interplay, a później rozwijana przez Bethesdę, seria stała się jedną z najważniejszych linii zachodnich RPG na PC, PlayStation i Xbox.
+
+Seria jest przede wszystkim pamiętana za retrofuturystyczne pustkowia, Vaults, Power Armor, czarny humor i wybory gracza, przy czym dwie pierwsze części zdefiniowały oryginalną formułę izometryczną, a późniejsze gry ery Bethesdy przesunęły ją w stronę first-person open-world action-RPG.</CustomColDescription>
+
+<CustomColDescription lang="nl">Fallout is een post-apocalyptische RPG-reeks die begon met Fallout (1997) op PC en later werd uitgebreid met Fallout 2 (1998), Fallout 3 (2008), Fallout: New Vegas (2010), Fallout 4 (2015) en Fallout 76 (2018). Eerst gecreëerd door Interplay en later voortgezet door Bethesda, groeide de reeks uit tot een van de grote westerse RPG-lijnen op PC, PlayStation en Xbox.
+
+De reeks wordt vooral herinnerd om haar retrofuturistische woestenijsetting, Vaults, Power Armor, zwarte humor en spelerskeuzes, waarbij de eerste twee games de oorspronkelijke isometrische formule vastlegden en de latere Bethesda-games die verschoven naar een first-person open-world action-RPG-ontwerp.</CustomColDescription>
+
+<CustomColDescription lang="ja">Falloutは、PCのFallout (1997) から始まり、その後Fallout 2 (1998)、Fallout 3 (2008)、Fallout: New Vegas (2010)、Fallout 4 (2015)、Fallout 76 (2018) へと広がったポストアポカリプスRPGシリーズです。最初はInterplayが生み出し、その後Bethesdaが引き継いだことで、PC、PlayStation、Xboxにおける西洋RPGの代表的な系統のひとつになりました。
+
+このシリーズは、レトロフューチャー調の荒廃世界、Vaults、Power Armor、ブラックユーモア、そしてプレイヤーの選択で主に知られています。最初の2作はオリジナルの見下ろし型RPGの形を定め、その後のBethesda時代の作品はそれを一人称視点のオープンワールドaction-RPGへと発展させました。</CustomColDescription>
+
+</variables>
+</theme>

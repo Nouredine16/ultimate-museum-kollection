@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mana</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Square</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Mana is a Japanese action-RPG series created by Koichi Ishii, beginning with Final Fantasy Adventure (1991) on Game Boy before becoming its own line with Secret of Mana (1993) on SNES. The key titles are Final Fantasy Adventure (1991), Secret of Mana (1993), Trials of Mana (1995), Legend of Mana (1999), Children of Mana (2006), Dawn of Mana (2006), and Visions of Mana (2024), across Game Boy, SNES, PlayStation, Nintendo DS, PS2 and modern platforms.
+
+The series is built around real-time combat, elemental spirits, the Mana Tree and a fantasy style distinct from Final Fantasy after the first game. Secret of Mana (1993), Trials of Mana (1995) and Legend of Mana (1999) are the main pillars of the collection.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mana est une série japonaise d’action-RPG créée par Koichi Ishii, commencée avec Final Fantasy Adventure (1991) sur Game Boy avant de devenir sa propre lignée avec Secret of Mana (1993) sur SNES. Les titres principaux sont Final Fantasy Adventure (1991), Secret of Mana (1993), Trials of Mana (1995), Legend of Mana (1999), Children of Mana (2006), Dawn of Mana (2006), et Visions of Mana (2024), sur Game Boy, SNES, PlayStation, Nintendo DS, PS2 et plateformes modernes.
+
+La série s’articule autour du combat en temps réel, des esprits élémentaires, de l’Arbre Mana et d’un style fantasy distinct de Final Fantasy après le premier jeu. Secret of Mana (1993), Trials of Mana (1995) et Legend of Mana (1999) restent les piliers principaux de la collection.</CustomColDescription>
+
+<CustomColDescription lang="es">Mana es una serie japonesa de action-RPG creada por Koichi Ishii, iniciada con Final Fantasy Adventure (1991) en Game Boy antes de convertirse en su propia línea con Secret of Mana (1993) en SNES. Los títulos principales son Final Fantasy Adventure (1991), Secret of Mana (1993), Trials of Mana (1995), Legend of Mana (1999), Children of Mana (2006), Dawn of Mana (2006), y Visions of Mana (2024), en Game Boy, SNES, PlayStation, Nintendo DS, PS2 y plataformas modernas.
+
+La serie se construye en torno al combate en tiempo real, los espíritus elementales, el Árbol de Mana y un estilo de fantasía distinto de Final Fantasy después del primer juego. Secret of Mana (1993), Trials of Mana (1995) y Legend of Mana (1999) son los pilares principales de la colección.</CustomColDescription>
+
+<CustomColDescription lang="it">Mana è una serie giapponese di action-RPG creata da Koichi Ishii, iniziata con Final Fantasy Adventure (1991) su Game Boy prima di diventare una linea autonoma con Secret of Mana (1993) su SNES. I titoli principali sono Final Fantasy Adventure (1991), Secret of Mana (1993), Trials of Mana (1995), Legend of Mana (1999), Children of Mana (2006), Dawn of Mana (2006), e Visions of Mana (2024), tra Game Boy, SNES, PlayStation, Nintendo DS, PS2 e piattaforme moderne.
+
+La serie si basa su combattimento in tempo reale, spiriti elementali, Mana Tree e uno stile fantasy distinto da Final Fantasy dopo il primo gioco. Secret of Mana (1993), Trials of Mana (1995) e Legend of Mana (1999) restano i pilastri principali della raccolta.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mana é uma série japonesa de action-RPG criada por Koichi Ishii, iniciada com Final Fantasy Adventure (1991) na Game Boy antes de se tornar uma linha própria com Secret of Mana (1993) na SNES. Os títulos principais são Final Fantasy Adventure (1991), Secret of Mana (1993), Trials of Mana (1995), Legend of Mana (1999), Children of Mana (2006), Dawn of Mana (2006), e Visions of Mana (2024), em Game Boy, SNES, PlayStation, Nintendo DS, PS2 e plataformas modernas.
+
+A série é construída em torno de combate em tempo real, espíritos elementais, a Mana Tree e um estilo fantasy distinto de Final Fantasy depois do primeiro jogo. Secret of Mana (1993), Trials of Mana (1995) e Legend of Mana (1999) são os principais pilares da coleção.</CustomColDescription>
+
+<CustomColDescription lang="de">Mana ist eine japanische Action-RPG-Reihe von Koichi Ishii, die mit Final Fantasy Adventure (1991) auf Game Boy begann, bevor sie mit Secret of Mana (1993) auf SNES zu einer eigenen Linie wurde. Die wichtigsten Titel sind Final Fantasy Adventure (1991), Secret of Mana (1993), Trials of Mana (1995), Legend of Mana (1999), Children of Mana (2006), Dawn of Mana (2006) und Visions of Mana (2024) auf Game Boy, SNES, PlayStation, Nintendo DS, PS2 und modernen Plattformen.
+
+Die Reihe basiert auf Echtzeitkämpfen, Elementargeistern, dem Mana-Baum und einem Fantasy-Stil, der sich nach dem ersten Spiel von Final Fantasy absetzt. Secret of Mana (1993), Trials of Mana (1995) und Legend of Mana (1999) sind die wichtigsten Pfeiler der Sammlung.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mana - это японская серия action-RPG, созданная Коити Исии, начавшаяся с Final Fantasy Adventure (1991) на Game Boy, а затем ставшая самостоятельной линейкой с Secret of Mana (1993) на SNES. Основные игры серии - Final Fantasy Adventure (1991), Secret of Mana (1993), Trials of Mana (1995), Legend of Mana (1999), Children of Mana (2006), Dawn of Mana (2006) и Visions of Mana (2024), вышедшие на Game Boy, SNES, PlayStation, Nintendo DS, PS2 и современных платформах.
+
+Серия строится вокруг сражений в реальном времени, элементальных духов, Древа Mana и фэнтезийного стиля, который после первой игры стал отдельным от Final Fantasy. Secret of Mana (1993), Trials of Mana (1995) и Legend of Mana (1999) остаются главными опорами этой коллекции.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mana to japońska seria action-RPG stworzona przez Koichiego Ishiiego, zapoczątkowana przez Final Fantasy Adventure (1991) na Game Boya, zanim stała się własną linią wraz z Secret of Mana (1993) na SNES. Najważniejsze tytuły to Final Fantasy Adventure (1991), Secret of Mana (1993), Trials of Mana (1995), Legend of Mana (1999), Children of Mana (2006), Dawn of Mana (2006) oraz Visions of Mana (2024), wydane na Game Boya, SNES, PlayStation, Nintendo DS, PS2 i współczesne platformy.
+
+Seria opiera się na walce w czasie rzeczywistym, duchach żywiołów, Mana Tree oraz stylistyce fantasy odrębnej od Final Fantasy po pierwszej grze. Secret of Mana (1993), Trials of Mana (1995) i Legend of Mana (1999) pozostają głównymi filarami kolekcji.</CustomColDescription>
+
+<CustomColDescription lang="ja">Manaは、Koichi Ishiiが手がけた日本のaction-RPGシリーズで、Game BoyのFinal Fantasy Adventure (1991) から始まり、SNESのSecret of Mana (1993) で独自シリーズとして確立されました。主要作品は、Final Fantasy Adventure (1991)、Secret of Mana (1993)、Trials of Mana (1995)、Legend of Mana (1999)、Children of Mana (2006)、Dawn of Mana (2006)、そしてVisions of Mana (2024) で、Game Boy、SNES、PlayStation、Nintendo DS、PS2、そして現代機で展開されています。
+
+このシリーズは、リアルタイム戦闘、精霊、Mana Tree、そして初代以降にFinal Fantasyとは異なる独自のファンタジー色を軸にしています。中心となるのは、Secret of Mana (1993)、Trials of Mana (1995)、Legend of Mana (1999) です。</CustomColDescription>
+
+</variables>
+</theme>

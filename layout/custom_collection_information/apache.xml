@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Apache</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Digital Integration</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Apache is a series of combat flight simulation games focused on attack helicopters, most notably developed by Digital Integration and published by MicroProse, beginning in the late 1980s.
+
+The series includes titles such as Apache (1987), Apache Strike (1995), and later entries like Apache Air Assault (2010). These games emphasize realistic helicopter controls, combat missions, and military simulation, often featuring the Boeing AH-64 Apache attack helicopter.
+
+Known for their technical depth and realism, the games are part of the broader tradition of military flight simulators popular on PC and consoles.</CustomColDescription>
+
+<CustomColDescription lang="pl">Apache to seria symulatorów lotniczych skupiających się na śmigłowcach bojowych, opracowana głównie przez Digital Integration i wydana przez MicroProse, której początki sięgają końca lat 80.
+
+Seria obejmuje tytuły takie jak Apache (1987), Apache Strike (1995) oraz późniejsze produkcje jak Apache Air Assault (2010). Gry kładą nacisk na realistyczne sterowanie śmigłowcem, misje bojowe i symulację militarną, często przedstawiając śmigłowiec Boeing AH-64 Apache.
+
+Seria znana jest z wysokiego poziomu realizmu i należy do klasycznych symulatorów wojskowych na PC i konsole.</CustomColDescription>
+
+<CustomColDescription lang="ru">Apache — это серия авиационных симуляторов, посвящённых боевым вертолётам, разработанная в основном Digital Integration и изданная MicroProse, начиная с конца 1980-х годов.
+
+В серию входят Apache (1987), Apache Strike (1995) и более поздние игры, такие как Apache Air Assault (2010). Игры делают упор на реалистичное управление вертолётом, боевые миссии и военную симуляцию, часто с участием вертолёта Boeing AH-64 Apache.
+
+Серия известна своей глубиной и реализмом и относится к классическим военным симуляторам для ПК и консолей.</CustomColDescription>
+
+<CustomColDescription lang="es">Apache es una serie de simuladores de vuelo de combate centrados en helicópteros de ataque, desarrollada principalmente por Digital Integration y publicada por MicroProse, con origen a finales de los años 80.
+
+La serie incluye títulos como Apache (1987), Apache Strike (1995) y juegos posteriores como Apache Air Assault (2010). Estos juegos destacan por sus controles realistas, misiones de combate y simulación militar, con frecuencia protagonizados por el helicóptero Boeing AH-64 Apache.
+
+La serie es conocida por su profundidad técnica y realismo, formando parte de la tradición de los simuladores militares en PC y consolas.</CustomColDescription>
+
+<CustomColDescription lang="de">Apache ist eine Reihe von Kampf-Flugsimulatoren mit Fokus auf Kampfhubschrauber, die hauptsächlich von Digital Integration entwickelt und von MicroProse veröffentlicht wurde und Ende der 1980er Jahre begann.
+
+Zur Serie gehören Titel wie Apache (1987), Apache Strike (1995) sowie spätere Spiele wie Apache Air Assault (2010). Die Spiele legen Wert auf realistische Steuerung, Kampfeinsätze und militärische Simulation und zeigen häufig den Boeing AH-64 Apache.
+
+Die Reihe ist bekannt für ihre technische Tiefe und ihren Realismus und gehört zur Tradition militärischer Flugsimulatoren auf PC und Konsolen.</CustomColDescription>
+
+<CustomColDescription lang="fr">Apache est une série de simulateurs de vol de combat centrée sur les hélicoptères d’attaque, développée principalement par Digital Integration et éditée par MicroProse, apparue à la fin des années 1980.
+
+La série comprend des titres comme Apache (1987), Apache Strike (1995) et des jeux plus récents comme Apache Air Assault (2010). Ces jeux mettent l’accent sur le réalisme des commandes, les missions de combat et la simulation militaire, mettant souvent en scène l’hélicoptère Boeing AH-64 Apache.
+
+La série est connue pour sa profondeur technique et son réalisme, et s’inscrit dans la tradition des simulateurs militaires sur PC et consoles.</CustomColDescription>
+
+<CustomColDescription lang="it">Apache è una serie di simulatori di volo da combattimento incentrata sugli elicotteri d’attacco, sviluppata principalmente da Digital Integration e pubblicata da MicroProse a partire dalla fine degli anni '80.
+
+La serie include titoli come Apache (1987), Apache Strike (1995) e produzioni più recenti come Apache Air Assault (2010). I giochi enfatizzano controlli realistici, missioni di combattimento e simulazione militare, spesso con l’elicottero Boeing AH-64 Apache.
+
+La serie è nota per la sua profondità tecnica e il realismo, facendo parte della tradizione dei simulatori militari su PC e console.</CustomColDescription>
+
+<CustomColDescription lang="pt">Apache é uma série de simuladores de voo de combate centrados em helicópteros de ataque, desenvolvida principalmente pela Digital Integration e publicada pela MicroProse, com origem no final dos anos 80.
+
+A série inclui títulos como Apache (1987), Apache Strike (1995) e jogos posteriores como Apache Air Assault (2010). Estes jogos destacam-se pelos controlos realistas, missões de combate e simulação militar, frequentemente com o helicóptero Boeing AH-64 Apache.
+
+A série é conhecida pela sua profundidade técnica e realismo, fazendo parte da tradição dos simuladores militares em PC e consolas.</CustomColDescription>
+
+<CustomColDescription lang="nl">Apache is een reeks gevechtsvluchtsimulators gericht op aanvalshelicopters, voornamelijk ontwikkeld door Digital Integration en uitgegeven door MicroProse, die eind jaren 80 begon.
+
+De serie omvat titels zoals Apache (1987), Apache Strike (1995) en latere games zoals Apache Air Assault (2010). Deze spellen leggen de nadruk op realistische besturing, gevechtsmissies en militaire simulatie, vaak met de Boeing AH-64 Apache.
+
+De reeks staat bekend om zijn technische diepgang en realisme en maakt deel uit van de traditie van militaire simulators op pc en consoles.</CustomColDescription>
+
+<CustomColDescription lang="ja">Apacheは、攻撃ヘリコプターをテーマにした戦闘フライトシミュレーションゲームシリーズで、主にDigital Integrationによって開発され、MicroProseから発売され、1980年代後半に登場しました。
+
+シリーズにはApache（1987年）、Apache Strike（1995年）、Apache Air Assault（2010年）などが含まれます。これらのゲームはリアルな操縦や戦闘任務、軍事シミュレーションを重視しており、Boeing AH-64 Apacheが登場することが多いです。
+
+高度なリアリズムと技術的な深さで知られ、PCやコンソール向けの軍事フライトシミュレーターの代表的なシリーズの一つです。</CustomColDescription>
+
+</variables>
+</theme>

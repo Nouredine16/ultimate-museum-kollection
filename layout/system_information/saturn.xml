@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Sega Saturn is a home video game console developed by Sega and released on November 22, 1994 in Japan, May 11, 1995 in North America, and July 8, 1995 in Europe. Part of the fifth generation of video game consoles, it was the successor to the successful Sega Genesis. The Saturn has a dual-CPU architecture and eight processors. Its games are in CD-ROM format, and its game library contains several ports of arcade games as well as original games.
+
+Development of the Saturn began in 1992, the same year Sega's groundbreaking 3D Model 1 arcade hardware debuted. The Saturn was designed around a new CPU from Japanese electronics company Hitachi. Sega added another video display processor in early 1994 to better compete with Sony's forthcoming PlayStation.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Sega Saturn (jap. セガサターン) – 32-bitowa konsola do gier wideo firmy Sega wydana 22 listopada 1994. W dniu premiery konsoli w Japonii sprzedano ok. 170 000 egzemplarzy. Przez pewien czas była konkurentem dla Sony PlayStation. Ponieważ konstrukcja została mocno zmodyfikowana tuż przed wprowadzeniem konsoli na rynek, Sega nie potrafiła tak usprawnić produkcji (tj. zmniejszyć jej kosztów), by nawiązać cenową walkę z firmą Sony. W momencie premiery cena konsoli w Japonii wynosiła 44 800 jenów (ok. 490 dolarów), a w USA 399 dolarów, gdy produkt Sony był tańszy o około 100 dolarów. W ciągu pierwszych 2 tygodni sprzedano 2,5 mln egzemplarzy. Wzrastająca popularność konsoli Sony PlayStation zmieniła jednak wysoką sprzedaż urządzenia. Konsola była wspierana do 1998 roku w USA i do 1999 w Japonii.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Домашняя игровая приставка, разработанная компанией Sega и выпущенная 22 ноября 1994 года в Японии, 11 мая 1995 года в Северной Америке и 8 июля 1995 года в Европе. Являясь частью пятого поколения игровых видео консолей, она стала преемницей успешной игровой приставки Sega Genesis. Saturn имеет двухпроцессорную архитектуру. Игры выпускались в формате CD-ROM, а библиотека игр состоит как из оригинальных игр, так и из портов игр с аркадных автоматов.
+
+Разработка Saturn началась в 1992 году, а в том же году состоялся дебют Sega Model 1, новой системы для аркадных автоматов с поддержкой трехмерной графики. Аппаратное обеспечение Saturn было спроектировано на базе нового процессора SuperH-2 японской компании Hitachi. В начале 1994 года Sega добавила еще один графический процессор, чтобы лучше конкурировать с грядущей игровой приставкой Sony PlayStation.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">La Sega Saturn es una videoconsola doméstica desarrollada por Sega y lanzada el 22 de noviembre de 1994 en Japón, el 11 de mayo de 1995 en Norteamérica y el 8 de julio de 1995 en Europa. Perteneciente a la quinta generación de consolas de videojuegos, fue la sucesora de la exitosa Sega Genesis. La Saturn tiene una arquitectura de doble CPU y ocho procesadores. Sus juegos están en formato CD-ROM, y su biblioteca contiene varios ports de juegos arcade, así como juegos originales.
+
+El desarrollo de la Saturn comenzó en 1992, el mismo año en que debutó la innovadora máquina recreativa 3D Model 1 de Sega. La Saturn se diseñó en torno a una nueva CPU de la empresa electrónica japonesa Hitachi. Sega añadió otro procesador de visualización de vídeo a principios de 1994 para competir mejor con la futura PlayStation de Sony.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der Sega Saturn ist eine von Sega entwickelte Videospielkonsole für den Heimgebrauch, die am 22. November 1994 in Japan, am 11. Mai 1995 in Nordamerika und am 8. Juli 1995 in Europa veröffentlicht wurde. Er gehörte zur fünften Generation von Videospielkonsolen und war der Nachfolger des erfolgreichen Sega Genesis. Der Saturn hat eine Dual-CPU-Architektur und acht Prozessoren. Seine Spiele sind im CD-ROM-Format, und seine Spielebibliothek enthält mehrere Portierungen von Arcade-Spielen sowie Originalspiele.
+
+Die Entwicklung des Saturn begann 1992, im selben Jahr, in dem Segas bahnbrechende 3D Model 1 Arcade-Hardware auf den Markt kam. Der Saturn wurde mit einer neuen CPU des japanischen Elektronikunternehmens Hitachi entwickelt. Anfang 1994 fügte Sega einen weiteren Videoprozessor hinzu, um besser mit Sonys kommender PlayStation konkurrieren zu können.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">La Sega Saturn est une console de jeux vidéo de salon développée par Sega et commercialisée le 22 novembre 1994 au Japon, le 11 mai 1995 en Amérique du Nord et le 8 juillet 1995 en Europe. Faisant partie de la cinquième génération de consoles de jeux vidéo, elle a succédé à la Sega Genesis. La Saturn est dotée d'une architecture à double CPU et de huit processeurs. Ses jeux sont au format CD-ROM et sa ludothèque contient plusieurs portages de jeux d'arcade ainsi que des jeux originaux.
+
+Le développement de la Saturn a commencé en 1992, l'année même où le matériel d'arcade 3D Model 1 de Sega a fait ses débuts. La Saturn a été conçue autour d'un nouveau processeur de la société japonaise d'électronique Hitachi. Sega a ajouté un autre processeur d'affichage vidéo au début de l'année 1994 pour mieux concurrencer la future PlayStation de Sony.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Sega Saturn è una console per videogiochi domestica sviluppata da Sega e rilasciata il 22 novembre 1994 in Giappone, l'11 maggio 1995 in Nord America e l'8 luglio 1995 in Europa. Appartenente alla quinta generazione di console per videogiochi, è il successore della fortunata Sega Genesis. Il Saturn ha un'architettura dual-CPU e otto processori. I suoi giochi sono in formato CD-ROM e la sua libreria di giochi contiene diversi porting di giochi arcade e giochi originali.
+
+Lo sviluppo del Saturn iniziò nel 1992, lo stesso anno in cui debuttò l'innovativo hardware arcade 3D Model 1 di Sega. Il Saturn fu progettato con una nuova CPU dell'azienda elettronica giapponese Hitachi. All'inizio del 1994 Sega aggiunse un altro processore di visualizzazione video per competere meglio con l'imminente PlayStation di Sony.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Sega Saturn (jap. セガサターン) – console de videogame de 32 bits da Sega lançada em 22 de novembro de 1994. No dia do lançamento da console no Japão, foram vendidas cerca de 170.000 unidades. Por um tempo, foi concorrente do Sony PlayStation. Como o design foi modificado drasticamente pouco antes do lançamento da console no mercado, a Sega não conseguiu otimizar a produção (ou seja, reduzir seus custos) para competir em preço com a Sony. No lançamento, o preço da console no Japão era de 44.800 ienes (cerca de 490 dólares), e nos EUA era de 399 dólares, enquanto o produto da Sony era mais barato em cerca de 100 dólares. Nas primeiras duas semanas, foram vendidas 2,5 milhões de unidades. No entanto, a crescente popularidade do console Sony PlayStation mudou as altas vendas do dispositivo. O console foi suportado até 1998 nos EUA e até 1999 no Japão.</SystemDescription>
+
+<!-- ca -->
+<SystemDescription lang="ca">SEGA Saturn és la cinquena videoconsola de sobretaula produïda per SEGA. Va ser desenvolupada per a succeir la Mega Drive i competir contra la 3DO Interactive Multiplayer, Atari Jaguar, Neo Geo CD, PlayStation i més endavant la Nintendo 64, entre d'altres.
+
+Va ser llançada al mercat al novembre de 1994 al Japó i al maig de 1995 a Nord-amèrica. Es van vendre 170.000 màquines el primer dia de venda al Japó, en un intent d'imposar-se a la PlayStation de Sony. Això va propiciar que hi hagués molt pocs jocs desenvolupats per al dia del seu llançament i que la qualitat d'aquests no reflectís les veritables capacitats de la màquina.</SystemDescription>
+
+<!-- eu -->
+<SystemDescription lang="eu">SEGA Saturn SEGA-ren laugarren etxea da, eta SEGA-k sortutako udaberriko bideo-joko konsoletan. Mega Drive-a ordeztea eta 3DO Interactive Multiplayer, Atari Jaguar, Neo Geo CD, PlayStation eta gero Nintendo 64-ren kontra lehiatzeko garatu zen.
+
+1994ko azaroan Japonian eta 1995eko maiatzean Iparraldean merkatuan jarri zen. Japonian, salmenta egunean 170.000 makinak saldu ziren, Sony-ren PlayStation-a gainditzea asmakizun bat izateko aurretik jaurtiketa egin zen. Honek eragingo zuen jaiotzeneko eguneko joko gutxi izatea eta horien kalitateak ez ziren makinaaren benetako gaitasunak adierazten.</SystemDescription>
+
+<!-- Chinese -->
+<SystemDescription lang="zh">世嘉土星是由世嘉公司生产的第五代家用游戏机。它作为Mega Drive的继任者，与3DO Interactive Multiplayer、Atari Jaguar、Neo Geo CD、PlayStation和后来的Nintendo 64等竞争。
+
+它于1994年11月在日本上市，1995年5月在北美上市。在日本首日销售量达到17万台，旨在提前超越索尼的PlayStation。这导致首发日可供游戏非常有限，并且这些游戏的质量并未完全展现出该游戏机的真正能力。</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">セガサターンはセガによって生産された家庭用ゲーム機の第5世代です。Mega Driveの後継機として開発され、3DO Interactive MultiplayerやAtari Jaguar、Neo Geo CD、PlayStation、そして後にNintendo 64などと競合しました。
+
+セガサターンは1994年11月に日本で、1995年5月に北米で発売されました。日本では発売初日に17万台以上が販売され、ソニーのPlayStationに先行することを目指しました。しかし、発売日にはほとんどのゲームが開発されず、これらのゲームの品質は機器の真の能力を完全に反映していませんでした。</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Saturn (セガサターン) heeft een architectuur met acht processors, waaronder twee microprocessors, twee grafische processors en twee voor audio. Hij krijgt een zeer gemengde ontvangst van waarnemers en gamers. De complexe architectuur waardoor hij moeilijk te programmeren is, is een van de factoren van de slechte resultaten van de console.</SystemDescription>
+
+</variables>
+</theme>

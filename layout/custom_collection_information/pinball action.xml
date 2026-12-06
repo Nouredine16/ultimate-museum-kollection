@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pinball Action</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Tecmo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Pinball Action is a small arcade action line from Tecmo that blends standard platform movement with pinball table mechanics, letting players run, jump and flip through vertically stacked playfields instead of controlling only the ball. It began with Pinball Action (1985, arcade, NES), a distinctive early hybrid that stood apart from both pure video pinball and traditional platform games.
+
+The series stayed very limited and is essentially defined by that original game and its home version rather than by a long multi-entry franchise. Its main legacy is the unusual idea of treating the player character, the ball and the pinball table as part of the same arcade platform challenge.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pinball Action est une petite lignée d’action arcade de Tecmo qui mêle déplacements de plateforme classiques et mécaniques de table de flipper, en laissant le joueur courir, sauter et progresser à travers des écrans verticaux empilés au lieu de ne contrôler que la bille. Elle débute avec Pinball Action (1985, arcade, NES), un hybride précoce et distinctif qui se démarquait autant du flipper vidéo pur que du platformer traditionnel.
+
+La série est restée très limitée et se définit essentiellement par ce jeu d’origine et sa version domestique plutôt que par une longue franchise à plusieurs épisodes. Son principal héritage reste cette idée inhabituelle de faire du personnage, de la bille et de la table de flipper les éléments d’un même défi d’arcade et de plateforme.</CustomColDescription>
+
+<CustomColDescription lang="es">Pinball Action es una pequeña línea de acción arcade de Tecmo que mezcla movimiento clásico de plataformas con mecánicas de mesa de pinball, permitiendo al jugador correr, saltar y avanzar por escenarios verticales apilados en lugar de controlar solo la bola. Comenzó con Pinball Action (1985, arcade, NES), un híbrido temprano y distintivo que se apartaba tanto del pinball de vídeo puro como de los juegos de plataformas tradicionales.
+
+La serie siguió siendo muy limitada y queda definida básicamente por ese juego original y su versión doméstica, más que por una larga franquicia con múltiples entregas. Su principal legado es la idea inusual de tratar al personaje, la bola y la mesa de pinball como partes de un mismo desafío arcade de plataformas.</CustomColDescription>
+
+<CustomColDescription lang="it">Pinball Action è una piccola linea arcade d’azione di Tecmo che unisce il classico movimento da platform alle meccaniche del flipper, permettendo al giocatore di correre, saltare e salire attraverso campi di gioco verticali sovrapposti invece di controllare soltanto la pallina. Debuttò con Pinball Action (1985, arcade, NES), un ibrido precoce e distintivo che si distingueva sia dal videopinball puro sia dai platform tradizionali.
+
+La serie è rimasta molto limitata ed è definita essenzialmente da quel gioco originale e dalla sua versione domestica più che da una lunga franchise con molti episodi. Il suo lascito principale è l’idea insolita di trattare il personaggio, la pallina e il tavolo da flipper come parti dello stesso arcade platform challenge.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pinball Action é uma pequena linha de ação arcade da Tecmo que mistura movimento clássico de plataformas com mecânicas de mesa de pinball, permitindo ao jogador correr, saltar e avançar por áreas de jogo verticais empilhadas em vez de controlar apenas a bola. Começou com Pinball Action (1985, arcade, NES), um híbrido inicial e distintivo que se destacava tanto do pinball de vídeo puro como dos jogos de plataformas tradicionais.
+
+A série manteve-se muito limitada e é essencialmente definida por esse jogo original e pela sua versão doméstica, mais do que por uma longa franquia com várias entradas. O seu principal legado é a ideia invulgar de tratar a personagem, a bola e a mesa de pinball como partes do mesmo desafio arcade de plataformas.</CustomColDescription>
+
+<CustomColDescription lang="de">Pinball Action ist eine kleine Arcade-Action-Reihe von Tecmo, die klassische Plattformbewegung mit Flippertisch-Mechaniken verbindet und Spieler laufen, springen und sich durch vertikal gestapelte Spielfelder bewegen lässt, anstatt nur die Kugel zu steuern. Sie begann mit Pinball Action (1985, Arcade, NES), einem markanten frühen Hybrid, der sich sowohl von reinem Video-Flipper als auch von traditionellen Plattformspielen abhob.
+
+Die Reihe blieb sehr klein und wird im Wesentlichen durch dieses Originalspiel und seine Heimversion definiert, nicht durch eine lange mehrteilige Franchise. Ihr wichtigstes Vermächtnis ist die ungewöhnliche Idee, Spielfigur, Kugel und Flippertisch als Teil derselben Arcade-Plattform-Herausforderung zu behandeln.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pinball Action - это небольшая аркадная линия экшен-игр от Tecmo, сочетающая классическое платформенное передвижение с механиками стола для пинбола, позволяя игроку бегать, прыгать и продвигаться по вертикально расположенным игровым экранам вместо управления только шариком. Она началась с Pinball Action (1985, arcade, NES), раннего и необычного гибрида, который заметно отличался и от чистого видеопинбола, и от традиционных платформеров.
+
+Серия осталась очень маленькой и по сути определяется этой оригинальной игрой и её домашней версией, а не длинной франшизой с множеством выпусков. Её главное наследие - необычная идея объединить персонажа, шарик и стол для пинбола в одном аркадном платформенном испытании.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pinball Action to niewielka arcade’owa seria akcji od Tecmo, łącząca klasyczne poruszanie się jak w platformówkach z mechaniką stołu pinballowego, pozwalając graczowi biegać, skakać i przemieszczać się po pionowo ułożonych planszach zamiast sterować wyłącznie kulką. Zaczęła się od Pinball Action (1985, arcade, NES), wczesnego i charakterystycznego hybrydowego tytułu, który wyróżniał się zarówno na tle czystego wideo-pinballa, jak i tradycyjnych platformówek.
+
+Seria pozostała bardzo mała i jest zasadniczo definiowana przez tę oryginalną grę oraz jej wersję domową, a nie przez długą franczyzę z wieloma odsłonami. Jej głównym dziedzictwem jest nietypowy pomysł potraktowania postaci, kulki i stołu pinballowego jako części tego samego arcade’owego wyzwania platformowego.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pinball Actionは、Tecmoによる小規模なarcade action系統で、通常のplatform movementとpinball tableの仕組みを組み合わせ、プレイヤーはボールだけを操作するのではなく、走り、跳び、縦に積み重なったプレイフィールドを進んでいきます。シリーズはPinball Action (1985, arcade, NES)から始まり、純粋なvideo pinballとも従来のplatform gameとも異なる、初期の個性的なハイブリッド作品として知られています。
+
+この系統は非常に小規模なままで、長い多作フランチャイズというより、基本的にはこの原作と家庭用版によって特徴づけられます。最大の特徴は、プレイヤーキャラクター、ボール、そしてpinball tableをひとつのarcade platform challengeの要素としてまとめた、その珍しい発想にあります。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Premier Manager</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Gremlin Graphics</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Premier Manager is a football management series created by Realms of Fantasy and Gremlin Graphics, focused on squad building, transfers, tactics and financial control. Premier Manager (1992, Amiga, Atari ST, DOS) established the formula, followed by Premier Manager 2 (1993, Amiga, Atari ST, DOS) and Premier Manager 3 (1994, Amiga, DOS).
+
+The series became one of the key British football management lines of the 1990s, later continuing under Gremlin and Zoo Digital with entries such as Premier Manager 97 (1996, DOS, PS1), Premier Manager 98 (1997, PS1, Windows) and Premier Manager 2003-04 (2003, PS2, Windows).</CustomColDescription>
+
+<CustomColDescription lang="fr">Premier Manager est une série de gestion de football créée par Realms of Fantasy et Gremlin Graphics, centrée sur la construction d’équipe, les transferts, la tactique et le contrôle financier. Premier Manager (1992, Amiga, Atari ST, DOS) a établi la formule, suivi de Premier Manager 2 (1993, Amiga, Atari ST, DOS) et Premier Manager 3 (1994, Amiga, DOS).
+
+La série est devenue l’une des grandes lignes britanniques de gestion de football des années 1990, poursuivie ensuite sous Gremlin et Zoo Digital avec des épisodes comme Premier Manager 97 (1996, DOS, PS1), Premier Manager 98 (1997, PS1, Windows) et Premier Manager 2003-04 (2003, PS2, Windows).</CustomColDescription>
+
+<CustomColDescription lang="es">Premier Manager es una serie de gestión futbolística creada por Realms of Fantasy y Gremlin Graphics, centrada en la construcción de plantillas, fichajes, tácticas y control financiero. Premier Manager (1992, Amiga, Atari ST, DOS) estableció la fórmula, seguido por Premier Manager 2 (1993, Amiga, Atari ST, DOS) y Premier Manager 3 (1994, Amiga, DOS).
+
+La serie se convirtió en una de las principales líneas británicas de gestión futbolística de los años 1990, continuando después bajo Gremlin y Zoo Digital con entregas como Premier Manager 97 (1996, DOS, PS1), Premier Manager 98 (1997, PS1, Windows) y Premier Manager 2003-04 (2003, PS2, Windows).</CustomColDescription>
+
+<CustomColDescription lang="it">Premier Manager è una serie di gestione calcistica creata da Realms of Fantasy e Gremlin Graphics, incentrata su costruzione della squadra, trasferimenti, tattiche e controllo finanziario. Premier Manager (1992, Amiga, Atari ST, DOS) stabilì la formula, seguito da Premier Manager 2 (1993, Amiga, Atari ST, DOS) e Premier Manager 3 (1994, Amiga, DOS).
+
+La serie divenne una delle principali linee britanniche di gestione calcistica degli anni 1990, continuando poi sotto Gremlin e Zoo Digital con episodi come Premier Manager 97 (1996, DOS, PS1), Premier Manager 98 (1997, PS1, Windows) e Premier Manager 2003-04 (2003, PS2, Windows).</CustomColDescription>
+
+<CustomColDescription lang="pt">Premier Manager é uma série de gestão de futebol criada pela Realms of Fantasy e pela Gremlin Graphics, focada na montagem do elenco, transferências, táticas e controle financeiro. Premier Manager (1992, Amiga, Atari ST, DOS) estabeleceu a fórmula, seguido por Premier Manager 2 (1993, Amiga, Atari ST, DOS) e Premier Manager 3 (1994, Amiga, DOS).
+
+A série se tornou uma das principais linhas britânicas de gestão de futebol dos anos 1990, continuando depois sob a Gremlin e a Zoo Digital com entradas como Premier Manager 97 (1996, DOS, PS1), Premier Manager 98 (1997, PS1, Windows) e Premier Manager 2003-04 (2003, PS2, Windows).</CustomColDescription>
+
+<CustomColDescription lang="de">Premier Manager ist eine Fußballmanagement-Reihe von Realms of Fantasy und Gremlin Graphics, ausgerichtet auf Kaderaufbau, Transfers, Taktik und Finanzkontrolle. Premier Manager (1992, Amiga, Atari ST, DOS) legte die Formel fest, gefolgt von Premier Manager 2 (1993, Amiga, Atari ST, DOS) und Premier Manager 3 (1994, Amiga, DOS).
+
+Die Reihe wurde zu einer der wichtigen britischen Fußballmanagement-Linien der 1990er, später fortgeführt unter Gremlin und Zoo Digital mit Einträgen wie Premier Manager 97 (1996, DOS, PS1), Premier Manager 98 (1997, PS1, Windows) und Premier Manager 2003-04 (2003, PS2, Windows).</CustomColDescription>
+
+<CustomColDescription lang="ru">Premier Manager - серия футбольных менеджеров, созданная Realms of Fantasy и Gremlin Graphics, с акцентом на построение состава, трансферы, тактику и финансовый контроль. Premier Manager (1992, Amiga, Atari ST, DOS) заложила формулу, за ней последовали Premier Manager 2 (1993, Amiga, Atari ST, DOS) и Premier Manager 3 (1994, Amiga, DOS).
+
+Серия стала одной из ключевых британских линий футбольного менеджмента 1990-х, позднее продолжившись под Gremlin и Zoo Digital с такими выпусками, как Premier Manager 97 (1996, DOS, PS1), Premier Manager 98 (1997, PS1, Windows) и Premier Manager 2003-04 (2003, PS2, Windows).</CustomColDescription>
+
+<CustomColDescription lang="pl">Premier Manager to seria menedżerów piłkarskich stworzona przez Realms of Fantasy i Gremlin Graphics, skupiona na budowaniu składu, transferach, taktyce i kontroli finansów. Premier Manager (1992, Amiga, Atari ST, DOS) ustanowił formułę, po nim ukazały się Premier Manager 2 (1993, Amiga, Atari ST, DOS) i Premier Manager 3 (1994, Amiga, DOS).
+
+Seria stała się jedną z kluczowych brytyjskich linii menedżerów piłkarskich lat 1990, później kontynuowaną pod Gremlin i Zoo Digital w odsłonach takich jak Premier Manager 97 (1996, DOS, PS1), Premier Manager 98 (1997, PS1, Windows) oraz Premier Manager 2003-04 (2003, PS2, Windows).</CustomColDescription>
+
+<CustomColDescription lang="ja">Premier Managerは、Realms of FantasyとGremlin Graphicsが制作したサッカーマネジメントシリーズで、チーム編成、移籍、戦術、資金管理を中心にしている。Premier Manager (1992, Amiga, Atari ST, DOS)が基本形を確立し、Premier Manager 2 (1993, Amiga, Atari ST, DOS)とPremier Manager 3 (1994, Amiga, DOS)が続いた。
+
+このシリーズは1990年代の英国サッカーマネジメント作品の重要な流れの一つとなり、その後GremlinとZoo Digitalの下でPremier Manager 97 (1996, DOS, PS1)、Premier Manager 98 (1997, PS1, Windows)、Premier Manager 2003-04 (2003, PS2, Windows)などへ続いた。</CustomColDescription>
+
+</variables>
+</theme>

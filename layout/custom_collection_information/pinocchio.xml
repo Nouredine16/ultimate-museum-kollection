@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pinocchio</CustomColName>
+
+<CustomColReleaseDate>1883</CustomColReleaseDate>
+
+<CustomColManufacturer>Giunti Editore</CustomColManufacturer>
+
+<CustomColRegion>it</CustomColRegion>
+
+<CustomColDescription>Pinocchio is a broad licensed game line based on Carlo Collodi’s Italian story and, in game form, most often tied to Disney’s adaptation rather than to one continuous standalone franchise. Its best-known titles include Pinocchio (1991, Game Boy), Disney’s Pinocchio (1995, Mega Drive, SNES, Game Boy) and Pinocchio (1996, Windows), with the games usually focusing on platform action or child-oriented adventure rather than forming a stable series identity.
+
+More than a long-running game franchise, Pinocchio in video games is defined by scattered adaptations across different eras, with Disney’s 1995 release standing out as the clearest major console entry. As with Peter Pan, the collection is better understood as a recurring literary and film license in games than as one unified game line with many direct sequels.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pinocchio est une vaste ligne de jeux sous licence basée sur le récit italien de Carlo Collodi et, dans le jeu vidéo, le plus souvent liée à l’adaptation Disney plutôt qu’à une franchise autonome continue. Parmi les titres les plus connus figurent Pinocchio (1991, Game Boy), Disney’s Pinocchio (1995, Mega Drive, SNES, Game Boy) et Pinocchio (1996, Windows), les jeux s’orientant généralement vers l’action-plateforme ou l’aventure pour jeune public plutôt que vers une identité de série stable.
+
+Plus qu’une franchise vidéoludique durable, Pinocchio dans le jeu vidéo se définit par des adaptations dispersées selon les époques, avec la sortie Disney de 1995 comme principal grand épisode console. Comme pour Peter Pan, cette collection se comprend mieux comme une licence littéraire et cinématographique récurrente dans le jeu vidéo que comme une ligne unifiée avec de nombreuses suites directes.</CustomColDescription>
+
+<CustomColDescription lang="es">Pinocchio es una amplia línea de juegos con licencia basada en la historia italiana de Carlo Collodi y, en los videojuegos, más a menudo vinculada a la adaptación de Disney que a una franquicia autónoma continua. Entre los títulos más conocidos están Pinocchio (1991, Game Boy), Disney’s Pinocchio (1995, Mega Drive, SNES, Game Boy) y Pinocchio (1996, Windows), con juegos generalmente centrados en la acción de plataformas o en la aventura orientada al público infantil más que en una identidad de serie estable.
+
+Más que una franquicia de videojuegos de larga duración, Pinocchio en los videojuegos se define por adaptaciones dispersas en distintas épocas, destacando el lanzamiento de Disney de 1995 como la entrada principal más clara en consola. Al igual que Peter Pan, esta colección se entiende mejor como una licencia literaria y cinematográfica recurrente en los videojuegos que como una línea unificada con muchas secuelas directas.</CustomColDescription>
+
+<CustomColDescription lang="it">Pinocchio è un’ampia linea di giochi su licenza basata sul racconto italiano di Carlo Collodi e, nei videogiochi, più spesso legata all’adattamento Disney che a una franchise autonoma continua. Tra i titoli più noti figurano Pinocchio (1991, Game Boy), Disney’s Pinocchio (1995, Mega Drive, SNES, Game Boy) e Pinocchio (1996, Windows), con giochi generalmente orientati verso l’azione platform o l’avventura per un pubblico giovane più che verso un’identità di serie stabile.
+
+Più che una lunga franchise videoludica, Pinocchio nei videogiochi si definisce attraverso adattamenti sparsi in epoche diverse, con l’uscita Disney del 1995 che rappresenta l’episodio console principale più riconoscibile. Come nel caso di Peter Pan, questa raccolta si comprende meglio come una licenza letteraria e cinematografica ricorrente nei videogiochi che come una linea unificata con molte seguiti diretti.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pinocchio é uma ampla linha de jogos licenciados baseada na história italiana de Carlo Collodi e, nos videojogos, mais frequentemente ligada à adaptação da Disney do que a uma franquia autónoma contínua. Entre os títulos mais conhecidos estão Pinocchio (1991, Game Boy), Disney’s Pinocchio (1995, Mega Drive, SNES, Game Boy) e Pinocchio (1996, Windows), com jogos geralmente focados em ação de plataformas ou aventura voltada para o público infantil, em vez de uma identidade de série estável.
+
+Mais do que uma franquia de videojogos de longa duração, Pinocchio nos videojogos define-se por adaptações dispersas ao longo de diferentes épocas, com o lançamento da Disney de 1995 a destacar-se como a entrada principal mais clara em consola. Tal como em Peter Pan, esta coleção é melhor entendida como uma licença literária e cinematográfica recorrente nos videojogos do que como uma linha unificada com muitas sequelas diretas.</CustomColDescription>
+
+<CustomColDescription lang="de">Pinocchio ist eine breite lizenzierte Spielelinie auf Basis von Carlo Collodis italienischer Geschichte und wird in Videospielen häufiger mit Disneys Adaption als mit einer eigenständigen durchgehenden Franchise verbunden. Zu den bekanntesten Titeln zählen Pinocchio (1991, Game Boy), Disney’s Pinocchio (1995, Mega Drive, SNES, Game Boy) und Pinocchio (1996, Windows), wobei die Spiele meist auf Plattform-Action oder kindgerechtes Abenteuer setzen, statt eine feste Serienidentität zu bilden.
+
+Mehr als eine langlebige Videospiel-Franchise wird Pinocchio in Spielen durch verstreute Adaptionen über verschiedene Epochen hinweg definiert, wobei Disneys Veröffentlichung von 1995 als klarster großer Konsoleneintrag heraussticht. Wie bei Peter Pan lässt sich diese Sammlung besser als wiederkehrende literarische und filmische Lizenz in Videospielen verstehen als als eine einheitliche Spielelinie mit vielen direkten Fortsetzungen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pinocchio - это широкая линия лицензированных игр по итальянской истории Карло Коллоди и в играх чаще связана с адаптацией Disney, чем с одной непрерывной самостоятельной франшизой. К наиболее известным играм относятся Pinocchio (1991, Game Boy), Disney’s Pinocchio (1995, Mega Drive, SNES, Game Boy) и Pinocchio (1996, Windows), при этом сами игры обычно делают упор на платформенный экшен или детское приключение, а не на устойчивую серийную идентичность.
+
+Больше чем долгоживущая игровая франшиза, Pinocchio в видеоиграх определяется разрозненными адаптациями разных эпох, при этом релиз Disney 1995 года выделяется как наиболее явная крупная консольная игра. Как и в случае с Peter Pan, эту коллекцию лучше понимать как повторяющуюся литературную и кинолицензию в играх, а не как единую игровую линию с большим числом прямых продолжений.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pinocchio to szeroka linia gier licencyjnych oparta na włoskiej historii Carla Collodiego i w grach częściej związana z adaptacją Disneya niż z jedną ciągłą samodzielną franczyzą. Do najbardziej znanych tytułów należą Pinocchio (1991, Game Boy), Disney’s Pinocchio (1995, Mega Drive, SNES, Game Boy) oraz Pinocchio (1996, Windows), a same gry zwykle skupiają się na platformowej akcji albo przygodzie dla młodszych odbiorców, zamiast tworzyć stabilną tożsamość serii.
+
+Bardziej niż długowieczną franczyzą grową, Pinocchio w grach wideo definiują rozproszone adaptacje z różnych epok, przy czym wydanie Disney z 1995 roku wyróżnia się jako najbardziej wyraźna duża odsłona konsolowa. Podobnie jak w przypadku Peter Pan, tę kolekcję lepiej rozumieć jako powracającą licencję literacką i filmową w grach niż jako jednolitą linię z wieloma bezpośrednimi sequelami.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pinocchioは、Carlo Collodiによるイタリアの物語を原作とした幅広いゲームライセンス群で、ゲーム化においては独立した連続フランチャイズというより、Disney版との結びつきが強い作品群として展開されてきました。よく知られた作品にはPinocchio (1991, Game Boy)、Disney’s Pinocchio (1995, Mega Drive, SNES, Game Boy)、Pinocchio (1996, Windows) があり、作品傾向としては安定したシリーズ性よりも、platform actionや子ども向けadventureに寄ることが多くなっています。
+
+長期的なゲームフランチャイズというより、Pinocchioのゲーム展開は時代ごとに散発的に作られたadaptationによって特徴づけられます。その中では1995年のDisney版がもっとも分かりやすい主要console作品です。Peter Panと同様に、このコレクションは多数の直接続編を持つ統一シリーズというより、文学作品と映画版ライセンスが繰り返しゲーム化された系統として捉えるのが適切です。</CustomColDescription>
+
+</variables>
+</theme>

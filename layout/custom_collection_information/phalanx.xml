@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Phalanx</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>ZOOM</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Phalanx is a small science-fiction shoot 'em up line built around the Enforce Fighter A-144, known for precise horizontal action and for the strange contrast between its serious in-game style and the infamous banjo-playing cover used for the North American SNES release. It began with Phalanx: The Enforce Fighter A-144 (1991, X68000), then reached a wider audience with Phalanx (1992, SNES) and later returned on Game Boy Advance in 2001.
+
+The series is essentially centered on that single game and its ports rather than a long multi-entry franchise. That gives Phalanx a smaller profile than many 16-bit shooters, but it remains memorable through its X68000 origins, its Kemco SNES version and its unusually famous western box art.</CustomColDescription>
+
+<CustomColDescription lang="fr">Phalanx est une petite lignée de shoot 'em up de science-fiction construite autour du Enforce Fighter A-144, connue pour son action horizontale précise et pour le contraste étrange entre son style sérieux en jeu et la célèbre jaquette nord-américaine sur SNES avec le joueur de banjo. Elle débute avec Phalanx: The Enforce Fighter A-144 (1991, X68000), puis touche un public plus large avec Phalanx (1992, SNES) avant de revenir plus tard sur Game Boy Advance en 2001.
+
+La série repose essentiellement sur ce seul jeu et ses portages plutôt que sur une longue franchise à multiples épisodes. Cela donne à Phalanx un profil plus modeste que beaucoup de shooters 16-bit, mais le jeu reste mémorable pour ses origines sur X68000, sa version SNES signée Kemco et son box art occidental devenu célèbre.</CustomColDescription>
+
+<CustomColDescription lang="es">Phalanx es una pequeña línea de shoot 'em up de ciencia ficción construida alrededor del Enforce Fighter A-144, conocida por su precisa acción horizontal y por el extraño contraste entre su estilo serio dentro del juego y la famosa portada con banjo usada en la versión norteamericana de SNES. Comenzó con Phalanx: The Enforce Fighter A-144 (1991, X68000), luego llegó a un público más amplio con Phalanx (1992, SNES) y más tarde regresó en Game Boy Advance en 2001.
+
+La serie se centra básicamente en ese único juego y sus conversiones, más que en una franquicia larga con muchas entregas. Eso da a Phalanx un perfil más pequeño que el de muchos shooters de 16-bit, pero sigue siendo recordado por sus orígenes en X68000, su versión de SNES publicada por Kemco y su muy famosa portada occidental.</CustomColDescription>
+
+<CustomColDescription lang="it">Phalanx è una piccola linea di shoot 'em up fantascientifici costruita attorno all'Enforce Fighter A-144, nota per la sua precisa azione orizzontale e per lo strano contrasto tra il tono serio del gioco e la celebre copertina con il suonatore di banjo usata per la versione nordamericana su SNES. Debuttò con Phalanx: The Enforce Fighter A-144 (1991, X68000), per poi raggiungere un pubblico più ampio con Phalanx (1992, SNES) e tornare successivamente su Game Boy Advance nel 2001.
+
+La serie ruota essenzialmente attorno a quel solo gioco e ai suoi porting, più che a una lunga franchise con molti episodi. Questo dà a Phalanx un profilo più ridotto rispetto a molti shooter 16-bit, ma resta memorabile per le sue origini su X68000, per la versione SNES pubblicata da Kemco e per la sua famosissima box art occidentale.</CustomColDescription>
+
+<CustomColDescription lang="pt">Phalanx é uma pequena linha de shoot 'em up de ficção científica construída em torno do Enforce Fighter A-144, conhecida pela sua ação horizontal precisa e pelo estranho contraste entre o estilo sério dentro do jogo e a famosa capa com tocador de banjo usada na versão norte-americana de SNES. Começou com Phalanx: The Enforce Fighter A-144 (1991, X68000), depois chegou a um público mais amplo com Phalanx (1992, SNES) e regressou mais tarde na Game Boy Advance em 2001.
+
+A série está essencialmente centrada nesse único jogo e nos seus ports, mais do que numa longa franquia com muitos episódios. Isso dá a Phalanx um perfil mais pequeno do que o de muitos shooters 16-bit, mas continua memorável pelas suas origens no X68000, pela sua versão SNES publicada pela Kemco e pela sua box art ocidental invulgarmente famosa.</CustomColDescription>
+
+<CustomColDescription lang="de">Phalanx ist eine kleine science-fiction shoot 'em up-reihe rund um den Enforce Fighter A-144, bekannt für präzise horizontale action und für den seltsamen kontrast zwischen seinem ernsten spielstil und dem berüchtigten banjospieler-cover der nordamerikanischen snes-version. sie begann mit phalanx: the enforce fighter a-144 (1991, x68000), erreichte dann mit phalanx (1992, snes) ein größeres publikum und kehrte später 2001 auf dem game boy advance zurück.
+
+die reihe konzentriert sich im wesentlichen auf dieses eine spiel und seine portierungen statt auf eine lange mehrteilige franchise. dadurch hat phalanx ein kleineres profil als viele 16-bit-shooter, bleibt aber durch seine x68000-ursprünge, die snes-version von kemco und das ungewöhnlich berühmte westliche cover in erinnerung.</CustomColDescription>
+
+<CustomColDescription lang="ru">Phalanx - это небольшая линия научно-фантастических shoot 'em up, построенная вокруг Enforce Fighter A-144, известная точным горизонтальным экшеном и странным контрастом между серьёзным стилем самой игры и знаменитой обложкой с банджо для североамериканской версии SNES. Серия началась с Phalanx: The Enforce Fighter A-144 (1991, X68000), затем вышла на более широкую аудиторию с Phalanx (1992, SNES) и позже вернулась на Game Boy Advance в 2001 году.
+
+Серия по сути сосредоточена на этой одной игре и её портах, а не на длинной многочастной франшизе. Поэтому у Phalanx профиль скромнее, чем у многих 16-bit shooters, но она всё равно запомнилась своими корнями на X68000, версией SNES от Kemco и необычно знаменитой западной обложкой.</CustomColDescription>
+
+<CustomColDescription lang="pl">Phalanx to niewielka linia science fiction shoot 'em up zbudowana wokół Enforce Fighter A-144, znana z precyzyjnej poziomej akcji i dziwnego kontrastu między poważnym stylem samej gry a słynną okładką z banjo wykorzystaną w północnoamerykańskiej wersji na SNES. Zaczęła się od Phalanx: The Enforce Fighter A-144 (1991, X68000), potem dotarła do szerszej publiczności dzięki Phalanx (1992, SNES), a później wróciła na Game Boy Advance w 2001 roku.
+
+Seria w praktyce skupia się na tej jednej grze i jej portach, a nie na długiej wieloczęściowej franczyzie. To daje Phalanx mniejszy profil niż wielu shooterom 16-bit, ale gra nadal jest pamiętana dzięki swoim korzeniom na X68000, wersji SNES od Kemco i niezwykle słynnej zachodniej okładce.</CustomColDescription>
+
+<CustomColDescription lang="ja">Phalanxは、Enforce Fighter A-144を中心にした小規模なsf shoot 'em up系統で、精密な横スクロールアクションと、ゲーム本編の真面目な雰囲気に対して北米版snesで使われたバンジョー奏者の有名なパッケージ絵が強い対比を生んでいることで知られています。始まりはPhalanx: The Enforce Fighter A-144 (1991, X68000) で、その後Phalanx (1992, SNES) によってより広い層に知られるようになり、さらに2001年にはGame Boy Advanceでも再登場しました。
+
+この系統は長い多作シリーズというより、基本的にはその1作と各機種版を中心に成り立っています。そのためPhalanxは多くの16-bit shooterほど大きな存在ではありませんが、X68000発の出自、KemcoによるSNES版、そして西洋で非常に有名になった独特のボックスアートによって今も印象に残る作品です。</CustomColDescription>
+
+</variables>
+</theme>

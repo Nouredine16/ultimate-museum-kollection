@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Star Soldier</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Hudson Soft</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Star Soldier is Hudson Soft’s vertical shooter series, built around fast enemy waves, score-driven Caravan-style play and a clean arcade structure. It began with Star Soldier (1986, NES, MSX), then found its best-known run on PC Engine with Super Star Soldier (1990, PC Engine), Final Soldier (1991, PC Engine) and Soldier Blade (1992, PC Engine).
+
+The series later returned with Star Soldier: Vanishing Earth (1998, Nintendo 64), which kept the same vertical shooting base in a more modern presentation. Across these games, Star Soldier stayed defined by brisk pacing, simple weapon systems and Hudson’s long-running shooting-game competition culture rather than major changes in formula.</CustomColDescription>
+
+<CustomColDescription lang="fr">Star Soldier est la série de shoot ’em up verticaux de Hudson Soft, construite autour de vagues d’ennemis rapides, d’un scoring lié au style Caravan et d’une structure arcade claire. Elle a commencé avec Star Soldier (1986, NES, MSX), puis a trouvé sa période la plus connue sur PC Engine avec Super Star Soldier (1990, PC Engine), Final Soldier (1991, PC Engine) et Soldier Blade (1992, PC Engine).
+
+La série est revenue plus tard avec Star Soldier: Vanishing Earth (1998, Nintendo 64), qui a conservé la même base de tir vertical dans une présentation plus moderne. À travers ces jeux, Star Soldier est resté défini par son rythme vif, ses systèmes d’armes simples et la longue culture de compétition shmup de Hudson plutôt que par de grands changements de formule.</CustomColDescription>
+
+<CustomColDescription lang="es">Star Soldier es la serie de shooters verticales de Hudson Soft, construida alrededor de oleadas rápidas de enemigos, puntuación al estilo Caravan y una estructura arcade limpia. Comenzó con Star Soldier (1986, NES, MSX), y luego encontró su etapa más conocida en PC Engine con Super Star Soldier (1990, PC Engine), Final Soldier (1991, PC Engine) y Soldier Blade (1992, PC Engine).
+
+La serie regresó más tarde con Star Soldier: Vanishing Earth (1998, Nintendo 64), que mantuvo la misma base de disparo vertical dentro de una presentación más moderna. A través de estos juegos, Star Soldier siguió definido por su ritmo rápido, sus sistemas de armas simples y la larga cultura competitiva de shoot ’em up de Hudson más que por grandes cambios de fórmula.</CustomColDescription>
+
+<CustomColDescription lang="it">Star Soldier è la serie di sparatutto verticali di Hudson Soft, costruita attorno a rapide ondate di nemici, punteggio in stile Caravan e una struttura arcade pulita. Iniziň con Star Soldier (1986, NES, MSX), poi trovò la sua fase più nota su PC Engine con Super Star Soldier (1990, PC Engine), Final Soldier (1991, PC Engine) e Soldier Blade (1992, PC Engine).
+
+La serie tornò più tardi con Star Soldier: Vanishing Earth (1998, Nintendo 64), che mantenne la stessa base di shooting verticale in una presentazione più moderna. Attraverso questi giochi, Star Soldier restò definito da ritmo rapido, sistemi d’arma semplici e dalla lunga cultura competitiva degli shoot ’em up di Hudson più che da grandi cambiamenti di formula.</CustomColDescription>
+
+<CustomColDescription lang="pt">Star Soldier é a série de shoot ’em up verticais da Hudson Soft, construída em torno de vagas rápidas de inimigos, pontuação em estilo Caravan e uma estrutura arcade limpa. Começou com Star Soldier (1986, NES, MSX), e depois encontrou a sua fase mais conhecida na PC Engine com Super Star Soldier (1990, PC Engine), Final Soldier (1991, PC Engine) e Soldier Blade (1992, PC Engine).
+
+A série regressou mais tarde com Star Soldier: Vanishing Earth (1998, Nintendo 64), que manteve a mesma base de tiro vertical numa apresentação mais moderna. Ao longo destes jogos, Star Soldier continuou definido pelo ritmo veloz, pelos sistemas de armas simples e pela longa cultura competitiva de shoot ’em up da Hudson, mais do que por grandes mudanças de fórmula.</CustomColDescription>
+
+<CustomColDescription lang="de">Star Soldier ist die Vertikal-Shooter-Reihe von Hudson Soft, aufgebaut um schnelle Gegnerwellen, punktorientiertes Caravan-Spiel und eine klare Arcade-Struktur. Sie begann mit Star Soldier (1986, NES, MSX) und fand ihre bekannteste Phase auf PC Engine mit Super Star Soldier (1990, PC Engine), Final Soldier (1991, PC Engine) und Soldier Blade (1992, PC Engine).
+
+Später kehrte die Reihe mit Star Soldier: Vanishing Earth (1998, Nintendo 64) zurück, das dieselbe Grundlage des vertikalen Schießens in einer moderneren Präsentation beibehielt. Über diese Spiele hinweg blieb Star Soldier eher durch sein hohes Tempo, seine einfachen Waffensysteme und Hudsons langjährige Shooter-Wettkampfkultur geprägt als durch große Formelwechsel.</CustomColDescription>
+
+<CustomColDescription lang="ru">Star Soldier - это серия вертикальных шутеров от Hudson Soft, построенная вокруг быстрых волн врагов, набора очков в стиле Caravan и чистой аркадной структуры. Она началась с Star Soldier (1986, NES, MSX), а затем пришла к своей самой известной фазе на PC Engine с Super Star Soldier (1990, PC Engine), Final Soldier (1991, PC Engine) и Soldier Blade (1992, PC Engine).
+
+Позже серия вернулась в Star Soldier: Vanishing Earth (1998, Nintendo 64), сохранив ту же основу вертикального шутинга в более современной подаче. Во всех этих играх Star Soldier определялась прежде всего быстрым темпом, простыми оружейными системами и долгой соревновательной культурой shoot ’em up от Hudson, а не крупными изменениями формулы.</CustomColDescription>
+
+<CustomColDescription lang="pl">Star Soldier to seria pionowych shoot ’em upów od Hudson Soft, zbudowana wokół szybkich fal przeciwników, punktacji w stylu Caravan i przejrzystej struktury arcade. Zaczęła się od Star Soldier (1986, NES, MSX), a następnie osiągnęła swoją najbardziej znaną fazę na PC Engine dzięki Super Star Soldier (1990, PC Engine), Final Soldier (1991, PC Engine) i Soldier Blade (1992, PC Engine).
+
+Później seria wróciła wraz z Star Soldier: Vanishing Earth (1998, Nintendo 64), zachowując tę samą podstawę pionowego strzelania w bardziej nowoczesnej prezentacji. We wszystkich tych grach Star Soldier definiowały przede wszystkim szybkie tempo, proste systemy uzbrojenia i długa kultura rywalizacji shoot ’em upów Hudsonu, a nie wielkie zmiany formuły.</CustomColDescription>
+
+<CustomColDescription lang="ja">Star Soldierは、速い敵の波、Caravanスタイルのスコア要素、そして明快なアーケード構造を軸にしたHudson Softの縦スクロールシューティングシリーズです。Star Soldier (1986, NES, MSX) から始まり、その後はSuper Star Soldier (1990, PC Engine)、Final Soldier (1991, PC Engine)、Soldier Blade (1992, PC Engine) によってPC Engine時代にもっともよく知られる流れを築きました。
+
+シリーズはその後、Star Soldier: Vanishing Earth (1998, Nintendo 64) で再登場し、同じ縦シューティングの基本をより現代的な演出で引き継ぎました。これらの作品を通して、Star Soldierは大きな公式変更よりも、テンポの良さ、シンプルな武器システム、そしてHudsonの長く続いたシューティング競技文化によって特徴づけられています。</CustomColDescription>
+
+</variables>
+</theme>

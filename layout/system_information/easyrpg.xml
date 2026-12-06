@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>de</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>EasyRPG is a community project to create a free, open source, role playing game creation tool, compatible with RPG Maker 2000/2003 games.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">EasyRPG jest projektem społecznościowym mającym na celu stworzenie darmowego, otwartego narzędzia do tworzenia gier fabularnych, kompatybilnego z grami RPG Maker 2000/2003.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">EasyRPG позволяет играть в игры, созданные в RPG Maker 2000 и RPG Maker 2003 (более новые RPG-движки, такие как XP, VX, VX Ace, MV, Wolf RPG Editor или какие либо другие не поддерживаются).</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">EasyRPG es un proyecto comunitario para crear una herramienta de creación de juegos de rol gratuita y de código abierto, compatible con los juegos RPG Maker 2000/2003.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">EasyRPG ist ein Gemeinschaftsprojekt zur Erstellung eines freien, quelloffenen Werkzeugs zur Erstellung von Rollenspielen, das mit RPG Maker 2000/2003 kompatibel ist.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">EasyRPG est un projet communautaire visant à créer un outil de création de jeux de rôle libre et gratuit, compatible avec les jeux RPG Maker 2000/2003.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">EasyRPG è un progetto di community per creare uno strumento gratuito e open source per la creazione di giochi di ruolo, compatibile con i giochi RPG Maker 2000/2003.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">EasyRPG é um projeto comunitário que visa criar uma ferramenta gratuita e de código aberto para a criação de jogos de RPG, compatível com os jogos RPG Maker 2000/2003.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">EasyRPG is een gemeenschapsproject met als doel een gratis, open source tool voor het maken van rollenspellen, compatibel met de RPG Maker 2000/2003 spellen. Het project maakt het mogelijk om van deze spellen te genieten op verschillende media.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">EasyRPGは、RPG Maker 2000/2003のゲームに対応した、フリーでオープンソースのロールプレイングゲーム作成ツールを作ることを目的としたコミュニティプロジェクトです。このプロジェクトにより、これらのゲームをさまざまなメディアで楽しむことができるようになります。</SystemDescription>
+
+</variables>
+</theme>

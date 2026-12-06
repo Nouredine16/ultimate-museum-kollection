@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Ikari</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>SNK</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Ikari is a military run and gun series by SNK, known for its rotary-stick shooting, jungle warfare, and heavy arcade action. It began with Ikari Warriors (1986) in arcades, then reached NES, Master System, Atari 2600, Atari 7800, and home computers, followed by Victory Road / Dogosoken (1986) and Ikari III: The Rescue (1989) on arcade, with NES versions for the later games as well.
+
+The series is mainly remembered as one of SNK's defining pre-Neo Geo arcade lines, and as an early showcase for the rotating joystick system that shaped its shooting and movement. Ikari Warriors is the key title, while Ralf and Clark later became recurring SNK characters beyond the series itself.</CustomColDescription>
+
+<CustomColDescription lang="fr">Ikari est une série de run and gun militaire par SNK, connue pour son tir au stick rotatif, sa guerre dans la jungle et son action arcade intense. Elle débute avec Ikari Warriors (1986) en arcade, puis arrive sur NES, Master System, Atari 2600, Atari 7800 et micro-ordinateurs, suivie par Victory Road / Dogosoken (1986) et Ikari III: The Rescue (1989) en arcade, avec aussi des versions NES pour les épisodes suivants.
+
+La série reste surtout connue comme l'une des grandes lignes arcade de SNK avant la Neo Geo, et comme une démonstration précoce du joystick rotatif qui a marqué son tir et ses déplacements. Ikari Warriors en est le titre clé, tandis que Ralf et Clark sont ensuite devenus des personnages récurrents de SNK au-delà de la série elle-même.</CustomColDescription>
+
+<CustomColDescription lang="es">Ikari es una serie militar de run and gun de SNK, conocida por su disparo con stick rotatorio, su guerra en la jungla y su intensa acción arcade. Comenzó con Ikari Warriors (1986) en arcades, luego llegó a NES, Master System, Atari 2600, Atari 7800 y ordenadores domésticos, seguida por Victory Road / Dogosoken (1986) e Ikari III: The Rescue (1989) en arcade, con versiones de NES también para los juegos posteriores.
+
+La serie se recuerda sobre todo como una de las líneas arcade pre-Neo Geo más representativas de SNK, y como una muestra temprana del sistema de joystick rotatorio que definió su disparo y movimiento. Ikari Warriors es el título clave, mientras que Ralf y Clark más tarde se convirtieron en personajes recurrentes de SNK fuera de la propia serie.</CustomColDescription>
+
+<CustomColDescription lang="it">Ikari è una serie militare run and gun di SNK, nota per il tiro con stick rotante, la guerra nella giungla e la sua intensa azione arcade. Iniziò con Ikari Warriors (1986) nelle sale giochi, poi arrivò su NES, Master System, Atari 2600, Atari 7800 e home computer, seguita da Victory Road / Dogosoken (1986) e Ikari III: The Rescue (1989) in arcade, con versioni NES anche per i capitoli successivi.
+
+La serie è ricordata soprattutto come una delle principali linee arcade pre-Neo Geo di SNK, e come una prima vetrina del sistema a joystick rotante che ha definito tiro e movimento. Ikari Warriors è il titolo chiave, mentre Ralf e Clark sono poi diventati personaggi ricorrenti di SNK oltre la serie stessa.</CustomColDescription>
+
+<CustomColDescription lang="pt">Ikari é uma série militar de run and gun da SNK, conhecida por seu tiro com stick rotativo, guerra na selva e ação arcade intensa. Começou com Ikari Warriors (1986) nos arcades, depois chegou ao NES, Master System, Atari 2600, Atari 7800 e computadores domésticos, seguida por Victory Road / Dogosoken (1986) e Ikari III: The Rescue (1989) no arcade, com versões de NES também para os jogos posteriores.
+
+A série é mais lembrada como uma das linhas arcade pre-Neo Geo mais marcantes da SNK, e como uma demonstração inicial do sistema de joystick rotativo que definiu seu tiro e movimento. Ikari Warriors é o título principal, enquanto Ralf e Clark depois se tornaram personagens recorrentes da SNK fora da própria série.</CustomColDescription>
+
+<CustomColDescription lang="de">Ikari ist eine militärische Run-and-Gun-Reihe von SNK, bekannt für ihr Schießen mit Drehstick, Dschungelkrieg und ihre intensive Arcade-Action. Sie begann mit Ikari Warriors (1986) in den Arcades, erschien danach auch für NES, Master System, Atari 2600, Atari 7800 und Heimcomputer und wurde mit Victory Road / Dogosoken (1986) sowie Ikari III: The Rescue (1989) in Arcade fortgesetzt, wobei es für die späteren Teile ebenfalls NES-Versionen gab.
+
+Die Reihe ist vor allem als eine der prägenden Arcade-Linien von SNK vor der Neo Geo bekannt und als frühe Demonstration des rotierenden Joystick-Systems, das ihr Schießen und ihre Bewegung bestimmte. Ikari Warriors ist der Schlüsseltitel, während Ralf und Clark später zu wiederkehrenden SNK-Figuren auch außerhalb der Reihe wurden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Ikari - это военная серия run and gun от SNK, известная стрельбой с вращающимся стиком, войной в джунглях и мощным аркадным экшеном. Серия началась с Ikari Warriors (1986) в аркадах, затем вышла на NES, Master System, Atari 2600, Atari 7800 и домашних компьютерах, после чего последовали Victory Road / Dogosoken (1986) и Ikari III: The Rescue (1989) в arcade, также получившие версии для NES.
+
+Серия прежде всего запомнилась как одна из определяющих аркадных линеек SNK до Neo Geo, а также как ранняя демонстрация системы вращающегося джойстика, определившей стрельбу и движение. Ikari Warriors считается ключевой игрой, а Ralf и Clark позже стали постоянными персонажами SNK и за пределами самой серии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Ikari to militarna seria run and gun od SNK, znana ze strzelania obrotowym stickiem, wojny w dżungli i intensywnej akcji arcade. Zaczęła się od Ikari Warriors (1986) w arcade, potem trafiła na NES, Master System, Atari 2600, Atari 7800 i komputery domowe, a następnie doczekała się kontynuacji Victory Road / Dogosoken (1986) oraz Ikari III: The Rescue (1989) w arcade, z wersjami NES także dla późniejszych odsłon.
+
+Seria jest pamiętana głównie jako jedna z najważniejszych arcade'owych linii SNK sprzed ery Neo Geo oraz jako wczesna prezentacja systemu obrotowego joysticka, który ukształtował jej strzelanie i ruch. Ikari Warriors to kluczowy tytuł, a Ralf i Clark później stali się powracającymi postaciami SNK także poza tą serią.</CustomColDescription>
+
+<CustomColDescription lang="ja">Ikari は、Rotary-Stick Shooting、Jungle Warfare、そして濃い Arcade Action で知られる SNK の Military Run and Gun Series である。始まりは Arcade の Ikari Warriors (1986) で、その後 NES、Master System、Atari 2600、Atari 7800、Home Computer へ展開され、さらに Arcade の Victory Road / Dogosoken (1986) と Ikari III: The Rescue (1989) へと続き、後期作品には NES 版も存在する。
+
+このシリーズは、SNK の Pre-Neo Geo 時代を代表する Arcade Line のひとつであり、射撃と移動を特徴づけた Rotating Joystick System の初期の見本として主に知られている。中心となる作品は Ikari Warriors で、Ralf と Clark はその後シリーズ外でも SNK の常連キャラクターとなった。</CustomColDescription>
+
+</variables>
+</theme>

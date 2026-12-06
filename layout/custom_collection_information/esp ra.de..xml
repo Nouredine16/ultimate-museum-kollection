@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>ESP Ra.De. / ESPGaluda</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>CAVE</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>ESP Ra.De. is a CAVE vertical shooter line centered on the original arcade game ESP Ra.De. (1998), released on CAVE 68000 hardware. Set in a futuristic Tokyo with human espers instead of ships, it stood out through its urban setting, psychic barrier system and character-driven style.
+
+The game later returned as ESP Ra.De. Psi (2019) on Switch and PS4. It also laid the foundation for the later ESPGaluda games, making it one of CAVE's key late-1990s arcade shooters.</CustomColDescription>
+
+<CustomColDescription lang="fr">ESP Ra.De. est une lignée de shoot 'em up verticaux de CAVE centrée sur le jeu d'arcade original ESP Ra.De. (1998), sorti sur hardware CAVE 68000. Situé dans un Tokyo futuriste avec des espers humains à la place des vaisseaux, il s'est distingué par son cadre urbain, son système de barrière psychique et son style centré sur les personnages.
+
+Le jeu est revenu plus tard sous la forme de ESP Ra.De. Psi (2019) sur Switch et PS4. Il a aussi posé les bases des futurs ESPGaluda, ce qui en fait l'un des shoot 'em up arcade majeurs de CAVE à la fin des années 1990.</CustomColDescription>
+
+<CustomColDescription lang="es">ESP Ra.De. es una línea de shoot 'em up vertical de CAVE centrada en el juego arcade original ESP Ra.De. (1998), lanzado sobre hardware CAVE 68000. Ambientado en un Tokio futurista con espers humanos en lugar de naves, destacó por su escenario urbano, su sistema de barrera psíquica y su estilo centrado en los personajes.
+
+El juego regresó más tarde como ESP Ra.De. Psi (2019) en Switch y PS4. También sentó las bases para los posteriores ESPGaluda, lo que lo convierte en uno de los shoot 'em up arcade clave de CAVE a finales de los años 1990.</CustomColDescription>
+
+<CustomColDescription lang="it">ESP Ra.De. è una linea di shoot 'em up verticali di CAVE incentrata sul gioco arcade originale ESP Ra.De. (1998), uscito su hardware CAVE 68000. Ambientato in una Tokyo futuristica con esper umani al posto delle navicelle, si è distinto per l'ambientazione urbana, il sistema di barriera psichica e lo stile incentrato sui personaggi.
+
+Il gioco è poi tornato come ESP Ra.De. Psi (2019) su Switch e PS4. Ha anche posto le basi per i successivi ESPGaluda, rendendolo uno degli shoot 'em up arcade chiave di CAVE della fine degli anni 1990.</CustomColDescription>
+
+<CustomColDescription lang="pt">ESP Ra.De. é uma linha de shoot 'em up vertical da CAVE centrada no jogo arcade original ESP Ra.De. (1998), lançado em hardware CAVE 68000. Passado numa Tóquio futurista com espers humanos em vez de naves, destacou-se pelo cenário urbano, pelo sistema de barreira psíquica e pelo estilo centrado nas personagens.
+
+O jogo regressou mais tarde como ESP Ra.De. Psi (2019) na Switch e PS4. Também lançou as bases para os futuros ESPGaluda, tornando-se um dos shoot 'em up arcade mais importantes da CAVE no final dos anos 1990.</CustomColDescription>
+
+<CustomColDescription lang="de">ESP Ra.De. ist eine vertikale Shoot-'em-up-Reihe von CAVE, die sich um das ursprüngliche Arcade-Spiel ESP Ra.De. (1998) auf CAVE-68000-Hardware dreht. Angesiedelt in einem futuristischen Tokio mit menschlichen Espern statt Raumschiffen hob es sich durch sein urbanes Setting, sein psychisches Barriere-System und seinen charakterorientierten Stil ab.
+
+Später kehrte das Spiel als ESP Ra.De. Psi (2019) für Switch und PS4 zurück. Es legte außerdem die Grundlage für die späteren ESPGaluda-Spiele und zählt damit zu den wichtigsten Arcade-Shoot-'em-ups von CAVE aus den späten 1990er Jahren.</CustomColDescription>
+
+<CustomColDescription lang="ru">ESP Ra.De. - это линия вертикальных shoot 'em up от CAVE, построенная вокруг оригинальной аркадной игры ESP Ra.De. (1998), вышедшей на hardware CAVE 68000. Действие происходит в футуристическом Токио, где вместо кораблей используются люди-эсперы, и игра выделялась городским антуражем, системой психического барьера и стилем с акцентом на персонажей.
+
+Позже игра вернулась в виде ESP Ra.De. Psi (2019) на Switch и PS4. Она также заложила основу для последующих ESPGaluda, став одним из ключевых аркадных shoot 'em up CAVE конца 1990-х.</CustomColDescription>
+
+<CustomColDescription lang="pl">ESP Ra.De. to linia pionowych shoot 'em upów od CAVE, skupiona wokół oryginalnej gry arcade ESP Ra.De. (1998), wydanej na hardware CAVE 68000. Osadzona w futurystycznym Tokio i wykorzystująca ludzkich esperów zamiast statków, wyróżniała się miejskim klimatem, systemem psychicznej bariery i stylem opartym na postaciach.
+
+Gra wróciła później jako ESP Ra.De. Psi (2019) na Switcha i PS4. Stała się też podstawą dla późniejszych gier z serii ESPGaluda, dzięki czemu należy do najważniejszych arcade'owych shoot 'em upów CAVE z końca lat 1990.</CustomColDescription>
+
+<CustomColDescription lang="nl">ESP Ra.De. is een verticale shoot 'em up-lijn van CAVE rond de originele arcadegame ESP Ra.De. (1998), uitgebracht op CAVE 68000-hardware. De game speelt zich af in een futuristisch Tokio met menselijke espers in plaats van schepen en viel op door zijn stedelijke setting, psychische barrièresysteem en karaktergerichte stijl.
+
+Later keerde de game terug als ESP Ra.De. Psi (2019) op Switch en PS4. Het legde ook de basis voor de latere ESPGaluda-games, waardoor het een van CAVE's belangrijkste arcade-shoot 'em ups uit de late jaren 1990 is.</CustomColDescription>
+
+<CustomColDescription lang="ja">ESP Ra.De.は、CAVE 68000ハードウェアで稼働したオリジナルアーケード作品ESP Ra.De. (1998) を中心とする、CAVEの縦スクロールshoot 'em up系統です。未来的な東京を舞台に、機体ではなく人間のエスパーを使う設定で、都市型の世界観、サイキックバリアのシステム、そしてキャラクター重視の作風によって際立っていました。
+
+その後、作品はESP Ra.De. Psi (2019) としてSwitchとPS4で復活しました。また、後のESPGaluda作品群の土台にもなっており、1990年代後半のCAVEを代表するアーケードshoot 'em upのひとつです。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Spyro</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Insomniac Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Spyro is a platform series built around gliding, charging and collectible-driven exploration across colorful fantasy worlds. It began with Spyro the Dragon (1998, PlayStation), then formed its best-known original run with Spyro 2: Ripto’s Rage! / Gateway to Glimmer (1999, PlayStation) and Spyro: Year of the Dragon (2000, PlayStation).
+
+The series later expanded beyond Insomniac’s trilogy with Spyro: Season of Ice (2001, Game Boy Advance), Spyro 2: Season of Flame (2002, Game Boy Advance), Spyro: Enter the Dragonfly (2002, PS2, GameCube) and Spyro: A Hero’s Tail (2004, PS2, GameCube, Xbox), keeping the same fantasy platform identity across handheld and home systems.
+
+A different direction came with The Legend of Spyro line, including A New Beginning (2006, PS2, GameCube, Xbox), The Eternal Night (2007) and Dawn of the Dragon (2008, PS2, PS3, Xbox 360, Wii), which pushed the character toward darker action-adventure storytelling. Later, Spyro Reignited Trilogy (2018, PS4, Xbox One; 2019, Switch) brought the original three PlayStation games back in remade form.</CustomColDescription>
+
+<CustomColDescription lang="fr">Spyro est une série de plates-formes construite autour du vol plané, de la charge et de l’exploration axée sur la collecte dans des mondes fantasy colorés. Elle a commencé avec Spyro the Dragon (1998, PlayStation), puis a formé sa trilogie originale la plus connue avec Spyro 2: Ripto’s Rage! / Gateway to Glimmer (1999, PlayStation) et Spyro: Year of the Dragon (2000, PlayStation).
+
+La série s’est ensuite étendue au-delà de la trilogie d’Insomniac avec Spyro: Season of Ice (2001, Game Boy Advance), Spyro 2: Season of Flame (2002, Game Boy Advance), Spyro: Enter the Dragonfly (2002, PS2, GameCube) et Spyro: A Hero’s Tail (2004, PS2, GameCube, Xbox), en conservant la même identité de plate-forme fantasy sur portables et consoles de salon.
+
+Une autre direction est arrivée avec la lignée The Legend of Spyro, incluant A New Beginning (2006, PS2, GameCube, Xbox), The Eternal Night (2007) et Dawn of the Dragon (2008, PS2, PS3, Xbox 360, Wii), qui ont poussé le personnage vers une narration d’action-aventure plus sombre. Plus tard, Spyro Reignited Trilogy (2018, PS4, Xbox One ; 2019, Switch) a ramené les trois jeux PlayStation d’origine sous forme de remakes.</CustomColDescription>
+
+<CustomColDescription lang="es">Spyro es una serie de plataformas construida alrededor del planeo, la embestida y la exploración basada en coleccionables a través de mundos de fantasía coloridos. Comenzó con Spyro the Dragon (1998, PlayStation), y luego formó su etapa original más conocida con Spyro 2: Ripto’s Rage! / Gateway to Glimmer (1999, PlayStation) y Spyro: Year of the Dragon (2000, PlayStation).
+
+La serie se expandió después más allá de la trilogía de Insomniac con Spyro: Season of Ice (2001, Game Boy Advance), Spyro 2: Season of Flame (2002, Game Boy Advance), Spyro: Enter the Dragonfly (2002, PS2, GameCube) y Spyro: A Hero’s Tail (2004, PS2, GameCube, Xbox), manteniendo la misma identidad de plataformas de fantasía en sistemas portátiles y domésticos.
+
+Una dirección diferente llegó con la línea The Legend of Spyro, que incluye A New Beginning (2006, PS2, GameCube, Xbox), The Eternal Night (2007) y Dawn of the Dragon (2008, PS2, PS3, Xbox 360, Wii), que llevaron al personaje hacia una narrativa de acción-aventura más oscura. Más tarde, Spyro Reignited Trilogy (2018, PS4, Xbox One; 2019, Switch) devolvió los tres juegos originales de PlayStation en forma de remakes.</CustomColDescription>
+
+<CustomColDescription lang="it">Spyro è una serie platform costruita attorno al planare, alla carica e all’esplorazione basata sui collezionabili in mondi fantasy colorati. Iniziň con Spyro the Dragon (1998, PlayStation), poi formò la sua trilogia originale più nota con Spyro 2: Ripto’s Rage! / Gateway to Glimmer (1999, PlayStation) e Spyro: Year of the Dragon (2000, PlayStation).
+
+La serie si espanse poi oltre la trilogia di Insomniac con Spyro: Season of Ice (2001, Game Boy Advance), Spyro 2: Season of Flame (2002, Game Boy Advance), Spyro: Enter the Dragonfly (2002, PS2, GameCube) e Spyro: A Hero’s Tail (2004, PS2, GameCube, Xbox), mantenendo la stessa identità platform fantasy su portatili e sistemi domestici.
+
+Una direzione diversa arrivò con la linea The Legend of Spyro, che include A New Beginning (2006, PS2, GameCube, Xbox), The Eternal Night (2007) e Dawn of the Dragon (2008, PS2, PS3, Xbox 360, Wii), portando il personaggio verso una narrazione action-adventure più cupa. Più tardi, Spyro Reignited Trilogy (2018, PS4, Xbox One; 2019, Switch) riportò i tre giochi originali PlayStation in forma di remake.</CustomColDescription>
+
+<CustomColDescription lang="pt">Spyro é uma série de plataformas construída em torno de planar, investir e explorar mundos de fantasia coloridos com foco em colecionáveis. Começou com Spyro the Dragon (1998, PlayStation), e depois formou a sua fase original mais conhecida com Spyro 2: Ripto’s Rage! / Gateway to Glimmer (1999, PlayStation) e Spyro: Year of the Dragon (2000, PlayStation).
+
+A série expandiu-se depois para além da trilogia da Insomniac com Spyro: Season of Ice (2001, Game Boy Advance), Spyro 2: Season of Flame (2002, Game Boy Advance), Spyro: Enter the Dragonfly (2002, PS2, GameCube) e Spyro: A Hero’s Tail (2004, PS2, GameCube, Xbox), mantendo a mesma identidade de plataformas fantasy em sistemas portáteis e domésticos.
+
+Uma direção diferente surgiu com a linha The Legend of Spyro, incluindo A New Beginning (2006, PS2, GameCube, Xbox), The Eternal Night (2007) e Dawn of the Dragon (2008, PS2, PS3, Xbox 360, Wii), que empurraram a personagem para uma narrativa de ação-aventura mais sombria. Mais tarde, Spyro Reignited Trilogy (2018, PS4, Xbox One; 2019, Switch) trouxe de volta os três jogos originais de PlayStation em forma de remake.</CustomColDescription>
+
+<CustomColDescription lang="de">Spyro ist eine Platform-Reihe, die auf Gleiten, Rammen und sammelorientierter Erkundung farbenfroher Fantasy-Welten aufbaut. Sie begann mit Spyro the Dragon (1998, PlayStation) und bildete dann mit Spyro 2: Ripto’s Rage! / Gateway to Glimmer (1999, PlayStation) sowie Spyro: Year of the Dragon (2000, PlayStation) ihre bekannteste ursprüngliche Phase.
+
+Später wurde die Reihe über Insomniacs Trilogie hinaus mit Spyro: Season of Ice (2001, Game Boy Advance), Spyro 2: Season of Flame (2002, Game Boy Advance), Spyro: Enter the Dragonfly (2002, PS2, GameCube) und Spyro: A Hero’s Tail (2004, PS2, GameCube, Xbox) erweitert und behielt dabei dieselbe Fantasy-Platform-Identität auf Handhelds und Heimkonsolen bei.
+
+Eine andere Richtung kam mit der Reihe The Legend of Spyro, darunter A New Beginning (2006, PS2, GameCube, Xbox), The Eternal Night (2007) und Dawn of the Dragon (2008, PS2, PS3, Xbox 360, Wii), die die Figur stärker in Richtung düsteres Action-Adventure-Erzählen verschoben. Später brachte Spyro Reignited Trilogy (2018, PS4, Xbox One; 2019, Switch) die drei ursprünglichen PlayStation-Spiele als Remakes zurück.</CustomColDescription>
+
+<CustomColDescription lang="ru">Spyro - это платформенная серия, построенная вокруг планирования, тарана и исследования красочных fantasy-миров с упором на коллекционные предметы. Она началась с Spyro the Dragon (1998, PlayStation), а затем оформила свою самую известную оригинальную эпоху в Spyro 2: Ripto’s Rage! / Gateway to Glimmer (1999, PlayStation) и Spyro: Year of the Dragon (2000, PlayStation).
+
+Позже серия расширилась за пределы трилогии Insomniac с играми Spyro: Season of Ice (2001, Game Boy Advance), Spyro 2: Season of Flame (2002, Game Boy Advance), Spyro: Enter the Dragonfly (2002, PS2, GameCube) и Spyro: A Hero’s Tail (2004, PS2, GameCube, Xbox), сохранив ту же fantasy-платформенную идентичность на портативных и домашних системах.
+
+Иное направление появилось с линией The Legend of Spyro, включая A New Beginning (2006, PS2, GameCube, Xbox), The Eternal Night (2007) и Dawn of the Dragon (2008, PS2, PS3, Xbox 360, Wii), которые увели персонажа в сторону более мрачного action-adventure повествования. Позже Spyro Reignited Trilogy (2018, PS4, Xbox One; 2019, Switch) вернула три оригинальные игры PlayStation в виде ремейков.</CustomColDescription>
+
+<CustomColDescription lang="pl">Spyro to seria platformowa zbudowana wokół szybowania, szarżowania i eksploracji kolorowych światów fantasy nastawionej na zbieranie przedmiotów. Zaczęła się od Spyro the Dragon (1998, PlayStation), a następnie stworzyła swój najlepiej znany oryginalny okres dzięki Spyro 2: Ripto’s Rage! / Gateway to Glimmer (1999, PlayStation) i Spyro: Year of the Dragon (2000, PlayStation).
+
+Później seria rozszerzyła się poza trylogię Insomniac o Spyro: Season of Ice (2001, Game Boy Advance), Spyro 2: Season of Flame (2002, Game Boy Advance), Spyro: Enter the Dragonfly (2002, PS2, GameCube) i Spyro: A Hero’s Tail (2004, PS2, GameCube, Xbox), zachowując tę samą fantasy-platformową tożsamość na handheldach i domowych systemach.
+
+Inny kierunek przyniosła linia The Legend of Spyro, obejmująca A New Beginning (2006, PS2, GameCube, Xbox), The Eternal Night (2007) i Dawn of the Dragon (2008, PS2, PS3, Xbox 360, Wii), które przesunęły postać w stronę mroczniejszej narracji action-adventure. Później Spyro Reignited Trilogy (2018, PS4, Xbox One; 2019, Switch) przywróciło trzy oryginalne gry PlayStation w formie remake’ów.</CustomColDescription>
+
+<CustomColDescription lang="ja">Spyroは、滑空、突進、そして色鮮やかなファンタジー世界をコレクション要素とともに探索していくことを軸にしたプラットフォームシリーズです。Spyro the Dragon (1998, PlayStation) から始まり、その後はSpyro 2: Ripto’s Rage! / Gateway to Glimmer (1999, PlayStation) と Spyro: Year of the Dragon (2000, PlayStation) によって、最もよく知られるオリジナル三部作の流れを形作りました。
+
+その後シリーズは、Insomniacの三部作を超えて、Spyro: Season of Ice (2001, Game Boy Advance)、Spyro 2: Season of Flame (2002, Game Boy Advance)、Spyro: Enter the Dragonfly (2002, PS2, GameCube)、Spyro: A Hero’s Tail (2004, PS2, GameCube, Xbox) へと広がり、携帯機と家庭用機の両方で同じファンタジープラットフォームの個性を保ちました。
+
+さらに別方向として、A New Beginning (2006, PS2, GameCube, Xbox)、The Eternal Night (2007)、Dawn of the Dragon (2008, PS2, PS3, Xbox 360, Wii) を含む The Legend of Spyro 路線が登場し、キャラクターをよりダークなアクションアドベンチャー的物語へ押し進めました。その後、Spyro Reignited Trilogy (2018, PS4, Xbox One; 2019, Switch) によって、オリジナルのPlayStation三部作がリメイク版として戻ってきました。</CustomColDescription>
+
+</variables>
+</theme>

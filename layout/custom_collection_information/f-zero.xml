@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>F-Zero</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>F-Zero is Nintendo's futuristic racing series built around anti-gravity machines, extreme speed and track design that pushed each platform hard. It began with F-Zero (1990) on Super Famicom/SNES, then expanded with key entries like F-Zero X (1998) on Nintendo 64, F-Zero: Maximum Velocity (2001) on Game Boy Advance, F-Zero GX (2003) on GameCube and F-Zero Climax (2004) on Game Boy Advance.
+
+More arcade and technical than Mario Kart, the series became known for its demanding handling, boost-based risk system and standout pilots like Captain Falcon. A notable bit of trivia is that F-Zero GX was co-developed with Amusement Vision at SEGA, and that the franchise later returned with F-Zero 99 (2023).</CustomColDescription>
+
+<CustomColDescription lang="fr">F-Zero est la série de course futuriste de Nintendo, construite autour de machines antigravité, d'une vitesse extrême et d'un level design qui poussait chaque support dans ses retranchements. Elle débute avec F-Zero (1990) sur Super Famicom/SNES, puis s'étend avec des épisodes majeurs comme F-Zero X (1998) sur Nintendo 64, F-Zero: Maximum Velocity (2001) sur Game Boy Advance, F-Zero GX (2003) sur GameCube et F-Zero Climax (2004) sur Game Boy Advance.
+
+Plus arcade et plus technique que Mario Kart, la série s'est fait connaître pour sa conduite exigeante, son système de boost basé sur le risque et des pilotes marquants comme Captain Falcon. Anecdote notable, F-Zero GX a été co-développé avec Amusement Vision chez SEGA, et la franchise est ensuite revenue avec F-Zero 99 (2023).</CustomColDescription>
+
+<CustomColDescription lang="es">F-Zero es la serie de carreras futuristas de Nintendo, construida alrededor de máquinas antigravedad, velocidad extrema y circuitos que exigían mucho de cada plataforma. Comenzó con F-Zero (1990) en Super Famicom/SNES, y luego se amplió con entregas importantes como F-Zero X (1998) en Nintendo 64, F-Zero: Maximum Velocity (2001) en Game Boy Advance, F-Zero GX (2003) en GameCube y F-Zero Climax (2004) en Game Boy Advance.
+
+Más arcade y más técnica que Mario Kart, la serie se hizo conocida por su conducción exigente, su sistema de impulso basado en el riesgo y pilotos destacados como Captain Falcon. Como curiosidad notable, F-Zero GX fue codesarrollado con Amusement Vision en SEGA, y la franquicia regresó más tarde con F-Zero 99 (2023).</CustomColDescription>
+
+<CustomColDescription lang="it">F-Zero è la serie di corse futuristiche di Nintendo, costruita attorno a veicoli antigravitazionali, velocità estreme e tracciati che mettevano a dura prova ogni piattaforma. Iniziò con F-Zero (1990) su Super Famicom/SNES, poi si espanse con capitoli chiave come F-Zero X (1998) su Nintendo 64, F-Zero: Maximum Velocity (2001) su Game Boy Advance, F-Zero GX (2003) su GameCube e F-Zero Climax (2004) su Game Boy Advance.
+
+Più arcade e più tecnica di Mario Kart, la serie è diventata nota per la sua guida impegnativa, il sistema di boost basato sul rischio e piloti iconici come Captain Falcon. Una curiosità notevole è che F-Zero GX fu co-sviluppato con Amusement Vision in SEGA, e che la serie è poi tornata con F-Zero 99 (2023).</CustomColDescription>
+
+<CustomColDescription lang="pt">F-Zero é a série futurista de corridas da Nintendo, construída em torno de máquinas antigravidade, velocidade extrema e pistas que puxavam cada plataforma ao limite. Começou com F-Zero (1990) na Super Famicom/SNES, e depois expandiu-se com entradas importantes como F-Zero X (1998) na Nintendo 64, F-Zero: Maximum Velocity (2001) na Game Boy Advance, F-Zero GX (2003) na GameCube e F-Zero Climax (2004) na Game Boy Advance.
+
+Mais arcade e mais técnica do que Mario Kart, a série ficou conhecida pela condução exigente, pelo sistema de boost baseado no risco e por pilotos marcantes como Captain Falcon. Uma curiosidade importante é que F-Zero GX foi co-desenvolvido com a Amusement Vision na SEGA, e a franquia regressou depois com F-Zero 99 (2023).</CustomColDescription>
+
+<CustomColDescription lang="de">F-Zero ist Nintendos futuristische Rennspielserie, aufgebaut um Antigrav-Fahrzeuge, extreme Geschwindigkeit und Streckendesigns, die jede Plattform stark forderten. Sie begann mit F-Zero (1990) auf Super Famicom/SNES und wurde später mit wichtigen Teilen wie F-Zero X (1998) auf Nintendo 64, F-Zero: Maximum Velocity (2001) auf Game Boy Advance, F-Zero GX (2003) auf GameCube und F-Zero Climax (2004) auf Game Boy Advance erweitert.
+
+Arcadiger und technischer als Mario Kart wurde die Reihe für ihr anspruchsvolles Fahrgefühl, ihr risikobasiertes Boost-System und markante Piloten wie Captain Falcon bekannt. Eine bemerkenswerte Anekdote ist, dass F-Zero GX gemeinsam mit Amusement Vision bei SEGA entwickelt wurde und die Reihe später mit F-Zero 99 (2023) zurückkehrte.</CustomColDescription>
+
+<CustomColDescription lang="ru">F-Zero - это футуристическая гоночная серия Nintendo, построенная вокруг антигравитационных машин, экстремальной скорости и трасс, которые сильно нагружали каждую платформу. Она началась с F-Zero (1990) на Super Famicom/SNES, а затем расширилась за счёт ключевых частей, таких как F-Zero X (1998) на Nintendo 64, F-Zero: Maximum Velocity (2001) на Game Boy Advance, F-Zero GX (2003) на GameCube и F-Zero Climax (2004) на Game Boy Advance.
+
+Более аркадная и более техничная, чем Mario Kart, серия стала известна своей требовательной управляемостью, рискованной системой ускорения и заметными пилотами вроде Captain Falcon. Любопытный факт в том, что F-Zero GX была создана совместно с Amusement Vision в SEGA, а позже серия вернулась с F-Zero 99 (2023).</CustomColDescription>
+
+<CustomColDescription lang="pl">F-Zero to futurystyczna seria wyścigowa Nintendo, zbudowana wokół antygrawitacyjnych maszyn, ekstremalnej prędkości i tras, które mocno wykorzystywały możliwości każdej platformy. Zaczęła się od F-Zero (1990) na Super Famicom/SNES, a potem rozwinęła się o ważne odsłony takie jak F-Zero X (1998) na Nintendo 64, F-Zero: Maximum Velocity (2001) na Game Boy Advance, F-Zero GX (2003) na GameCube i F-Zero Climax (2004) na Game Boy Advance.
+
+Bardziej arcade'owa i bardziej techniczna niż Mario Kart, seria zasłynęła z wymagającego modelu jazdy, systemu boostu opartego na ryzyku oraz charakterystycznych pilotów, takich jak Captain Falcon. Ciekawostką jest to, że F-Zero GX współtworzono z Amusement Vision w SEGA, a później seria wróciła wraz z F-Zero 99 (2023).</CustomColDescription>
+
+<CustomColDescription lang="nl">F-Zero is Nintendo's futuristische raceserie, opgebouwd rond anti-zwaartekrachtvoertuigen, extreme snelheid en parcoursontwerpen die elke hardware flink op de proef stelden. De reeks begon met F-Zero (1990) op Super Famicom/SNES en breidde zich daarna uit met belangrijke delen zoals F-Zero X (1998) op Nintendo 64, F-Zero: Maximum Velocity (2001) op Game Boy Advance, F-Zero GX (2003) op GameCube en F-Zero Climax (2004) op Game Boy Advance.
+
+Arcadischer en technischer dan Mario Kart werd de serie bekend om haar veeleisende besturing, het op risico gebaseerde boostsysteem en opvallende piloten zoals Captain Falcon. Een opvallend weetje is dat F-Zero GX samen met Amusement Vision bij SEGA werd ontwikkeld, en dat de franchise later terugkeerde met F-Zero 99 (2023).</CustomColDescription>
+
+<CustomColDescription lang="ja">F-Zeroは、反重力マシン、極端なスピード、そして各ハードの性能を強く引き出すコース設計を軸にしたNintendoの近未来レースシリーズです。1990年にSuper Famicom/SNESのF-Zeroから始まり、その後はNintendo 64のF-Zero X (1998)、Game Boy AdvanceのF-Zero: Maximum Velocity (2001)、GameCubeのF-Zero GX (2003)、Game Boy AdvanceのF-Zero Climax (2004) などの主要作へと広がりました。
+
+Mario Kartよりもアーケード色と技術性が強いシリーズとして知られ、シビアな操作感、リスクと引き換えのブーストシステム、Captain Falconのような印象的なパイロットで人気を集めました。なお、F-Zero GXはSEGAのAmusement Visionとの共同開発であり、その後シリーズはF-Zero 99 (2023) で再び動きを見せました。</CustomColDescription>
+
+</variables>
+</theme>

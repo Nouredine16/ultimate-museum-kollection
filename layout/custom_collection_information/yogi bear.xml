@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Yogi Bear</CustomColName>
+
+<CustomColReleaseDate>1958</CustomColReleaseDate>
+
+<CustomColManufacturer>Hanna-Barbera</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Yogi Bear is a game collection based on Hanna-Barbera's American animated character, centered on Jellystone Park, picnic basket stealing and family-oriented cartoon adventures. Early adaptations include Yogi Bear (1987, Commodore 64, Amstrad CPC, ZX Spectrum) and Yogi's Great Escape (1990, Amiga, Atari ST, Commodore 64, ZX Spectrum).
+
+The license continued with Yogi Bear's Gold Rush (1994, Game Boy) and Yogi Bear: Cartoon Capers (1994, SNES, Mega Drive), mainly built around platforming, simple exploration and slapstick cartoon situations.</CustomColDescription>
+
+<CustomColDescription lang="fr">Yogi Bear est une collection de jeux basée sur le personnage animé américain de Hanna-Barbera, centrée sur Jellystone Park, le vol de paniers de pique-nique et des aventures cartoon familiales. Les premières adaptations incluent Yogi Bear (1987, Commodore 64, Amstrad CPC, ZX Spectrum) et Yogi's Great Escape (1990, Amiga, Atari ST, Commodore 64, ZX Spectrum).
+
+La licence continue avec Yogi Bear's Gold Rush (1994, Game Boy) et Yogi Bear: Cartoon Capers (1994, SNES, Mega Drive), principalement construits autour de la plateforme, de l'exploration simple et de situations cartoon slapstick.</CustomColDescription>
+
+<CustomColDescription lang="es">Yogi Bear es una colección de juegos basada en el personaje animado estadounidense de Hanna-Barbera, centrada en Jellystone Park, el robo de cestas de picnic y aventuras cartoon familiares. Las primeras adaptaciones incluyen Yogi Bear (1987, Commodore 64, Amstrad CPC, ZX Spectrum) y Yogi's Great Escape (1990, Amiga, Atari ST, Commodore 64, ZX Spectrum).
+
+La licencia continuó con Yogi Bear's Gold Rush (1994, Game Boy) y Yogi Bear: Cartoon Capers (1994, SNES, Mega Drive), construidos principalmente alrededor de plataformas, exploración simple y situaciones cartoon slapstick.</CustomColDescription>
+
+<CustomColDescription lang="it">Yogi Bear è una raccolta di giochi basata sul personaggio animato americano di Hanna-Barbera, centrata su Jellystone Park, furti di cestini da picnic e avventure cartoon per famiglie. I primi adattamenti includono Yogi Bear (1987, Commodore 64, Amstrad CPC, ZX Spectrum) e Yogi's Great Escape (1990, Amiga, Atari ST, Commodore 64, ZX Spectrum).
+
+La licenza continua con Yogi Bear's Gold Rush (1994, Game Boy) e Yogi Bear: Cartoon Capers (1994, SNES, Mega Drive), costruiti soprattutto su platform, esplorazione semplice e situazioni cartoon slapstick.</CustomColDescription>
+
+<CustomColDescription lang="pt">Yogi Bear é uma coleção de jogos baseada na personagem animada americana da Hanna-Barbera, centrada em Jellystone Park, roubo de cestos de piquenique e aventuras cartoon familiares. As primeiras adaptações incluem Yogi Bear (1987, Commodore 64, Amstrad CPC, ZX Spectrum) e Yogi's Great Escape (1990, Amiga, Atari ST, Commodore 64, ZX Spectrum).
+
+A licença continuou com Yogi Bear's Gold Rush (1994, Game Boy) e Yogi Bear: Cartoon Capers (1994, SNES, Mega Drive), principalmente construídos em torno de plataforma, exploração simples e situações cartoon slapstick.</CustomColDescription>
+
+<CustomColDescription lang="de">Yogi Bear ist eine Spielesammlung auf Basis der amerikanischen Zeichentrickfigur von Hanna-Barbera, zentriert auf Jellystone Park, das Stehlen von Picknickkörben und familienorientierte Cartoon-Abenteuer. Frühe Umsetzungen umfassen Yogi Bear (1987, Commodore 64, Amstrad CPC, ZX Spectrum) und Yogi's Great Escape (1990, Amiga, Atari ST, Commodore 64, ZX Spectrum).
+
+Die Lizenz wurde mit Yogi Bear's Gold Rush (1994, Game Boy) und Yogi Bear: Cartoon Capers (1994, SNES, Mega Drive) fortgeführt, hauptsächlich aufgebaut auf Plattformspiel, einfacher Erkundung und Slapstick-Cartoon-Situationen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Yogi Bear - это коллекция игр по мотивам американского анимационного персонажа Hanna-Barbera, сосредоточенная на Jellystone Park, краже корзин для пикника и семейных cartoon adventures. Ранние адаптации включают Yogi Bear (1987, Commodore 64, Amstrad CPC, ZX Spectrum) и Yogi's Great Escape (1990, Amiga, Atari ST, Commodore 64, ZX Spectrum).
+
+Лицензия продолжилась Yogi Bear's Gold Rush (1994, Game Boy) и Yogi Bear: Cartoon Capers (1994, SNES, Mega Drive), в основном построенными вокруг platforming, простого исследования и slapstick cartoon situations.</CustomColDescription>
+
+<CustomColDescription lang="pl">Yogi Bear to kolekcja gier oparta na amerykańskiej postaci animowanej Hanna-Barbera, skupiona na Jellystone Park, kradzieży koszy piknikowych i rodzinnych cartoon adventures. Wczesne adaptacje obejmują Yogi Bear (1987, Commodore 64, Amstrad CPC, ZX Spectrum) i Yogi's Great Escape (1990, Amiga, Atari ST, Commodore 64, ZX Spectrum).
+
+Licencja była kontynuowana przez Yogi Bear's Gold Rush (1994, Game Boy) i Yogi Bear: Cartoon Capers (1994, SNES, Mega Drive), głównie zbudowane wokół platformingu, prostej eksploracji i slapstick cartoon situations.</CustomColDescription>
+
+<CustomColDescription lang="ja">Yogi Bearは、Hanna-Barberaのアメリカ製アニメキャラクターを基にしたゲームコレクションで、Jellystone Park、ピクニックバスケットの盗み、家族向けのcartoon adventuresを中心にしている。初期の適応作にはYogi Bear (1987, Commodore 64, Amstrad CPC, ZX Spectrum)とYogi's Great Escape (1990, Amiga, Atari ST, Commodore 64, ZX Spectrum)がある。
+
+ライセンスはYogi Bear's Gold Rush (1994, Game Boy)とYogi Bear: Cartoon Capers (1994, SNES, Mega Drive)へ続き、主にplatforming、シンプルな探索、slapstick cartoon situationsを軸に作られていた。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The 3DO Interactive Multiplayer was originally the name given to the first video game console developed by Panasonic that met the 3DO standard established by The 3DO Company. This model and others that followed are commonly abbreviated as 3DO.
+
+In 1993, Trip Hawkins left Electronic Arts to found 3DO (Three Dimensional Objects). His goal was to create the technology for a 32-bit console and to license it to various manufacturers, thus imposing a standard.
+
+The 3DO technology was conceived on paper by Dave Needle and Robert J. Mical, who had been part of the development teams for the Commodore Amiga and the Atari Lynx: due to the large number of former Commodore engineers, the company was nicknamed The Ex-Commodore West in the early days in the professional computer community.
+
+The first to sign for the license were Matsushita and Goldstar, followed by Samsung, AT&T and Toshiba. The first 3DO to be marketed was the Panasonic FZ-1, in April 1993, followed by the Goldstar GDO and then the Sanyo model. An ISA card for PCs was produced by the Creative company: this card, called 3DO Blaster, made it possible to use 3DO media on a PC running Windows 3.1. Of the AT&T 3DO, only a prototype was shown at the Winter CES at the end of 1993.
+
+Because of the videogame period, when the fashion was for "multimedia", numerous and very varied titles were created for this console. In addition to games, there were educational titles, encyclopaedic CD-ROMs, pornographic titles, etc.
+
+In 1994, the sales of the various models did not reach the objectives and Trip Hawkins sold his shares in the company to Matsushita. The 3DO system was abandoned in 1995. The 64-bit 3DO M2 system, which was supposed to replace the 3DO standard, was not released, despite expectations. The 3DO Company sold all the rights to the M2 standard to Matsushita, who used it for arcade systems and interactive display stands.
+
+After the failure of its hardware, 3DO recycles itself as a game publisher. Despite some successes such as Meridian 59 and Army Men, bad choices impacted production and during 2002, although 3DO's turnover rose to 53.7 million dollars, the company made a loss of 47.3 million and filed for bankruptcy.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">3DO Interactive Multiplayer (najczęściej po prostu 3DO) – konsola gier wideo produkowana od 1993 przez firmy Panasonic, Sanyo i GoldStar na podstawie specyfikacji stworzonej przez firmę The 3DO Company. Pierwszym celem firmy było stworzenie konsoli gier wideo piątej generacji z napędem CD, które byłyby produkowane przez partnerów firmy na podstawie różnych licencji. The 3DO Company zarabiałoby na opłacie licencyjnej od każdej sprzedanej konsoli i każdej wyprodukowanej gry. Firma oferowała lepsze warunki i niższe opłaty licencyjne (3 dolary od każdej wyprodukowanej gry) dla producentów gier niż konkurencja – Nintendo i Sega. Premiera platformy odbyła się w październiku 1993.
+
+W momencie premiery, cena konsoli w USA wynosiła 699.99$ i w porównaniu z konkurencyjnymi konsolami była to cena wysoka. Kiedy pojawiło się Sony PlayStation z ceną 299$ oraz sprzętową obsługą grafiki 3D, gry na konsolę 3DO zostały uznane za gorsze, a dla produktu 3DO nie było już żadnego ratunku. W 1996 roku firma 3DO sprzedała projekt konsoli kolejnej generacji o kodowej nazwie M2 firmie Matsushita Electric Industrial Co., Ltd. i zaczęła produkować oraz wydawać gry na platformę PlayStation.
+
+Dane techniczne:
+- CPU – 32-bitowy procesor RISC 12.5 MHz ARM60, koprocesor matematyczny, 32 kb SRAM
+- Pamięć konsoli – 2 MB RAM, 1 MB Video RAM
+- Procesor graficzny – tryby graficzne 320x240 lub 320x480, 24-bitowa paleta kolorów
+- Dźwięk – 20-bitowy procesor DSP, wsparcie dla dźwięku przestrzennego Dolby Surround
+- Napęd dysków CD-ROM podwójnej prędkości</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Игровая приставка, выпускавшаяся в 1993—1996 гг. компаниями Panasonic, Sanyo, Creative и Goldstar. Консоль производилась в соответствии с набором спецификаций, предложенных The 3DO Company, и изначально разработанных Дэйвом Нидлом и Робертом Дж. Микалом из New Technology Group. Идея создания консоли принадлежит предпринимателю Трипу Хоукинсу, который также является основателем EA Games.
+
+Несмотря на активную рекламу, сопровождавшую запуск системы, и использование передовых технологий, высокая цена системы (на момент выхода она составляла 599,95$) и перенасыщение рынка игровых систем привели к быстрому завершению её жизненного цикла.
+
+В 2009 году сайт IGN в своём списке лучших игровых консолей определил 3DO на 22-е место.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">La 3DO Interactive Multiplayer fue originalmente el nombre dado a la primera videoconsola desarrollada por Panasonic según el estándar 3DO establecido por The 3DO Company. Este modelo y los posteriores se suelen abreviar como 3DO.
+
+En 1993, Trip Hawkins dejó Electronic Arts para fundar 3DO (Three Dimensional Objects). Su objetivo era crear la tecnología para una consola de 32 bits y vender la licencia a diversos fabricantes, imponiendo así un estándar.
+
+La tecnología 3DO fue concebida sobre el papel por Dave Needle y Robert J. Mical, que habían formado parte de los equipos de desarrollo del Commodore Amiga y el Atari Lynx: debido al gran número de antiguos ingenieros de Commodore, la empresa recibió en sus inicios el apodo de The Ex-Commodore West entre los profesionales de la informática.
+
+Los primeros en suscribir la licencia fueron Matsushita y Goldstar, seguidos de Samsung, AT&T y Toshiba. La primera 3DO comercializada fue la Panasonic FZ-1, en abril de 1993, seguida de la Goldstar GDO y del modelo Sanyo. Creative fabricó una tarjeta ISA para PC: esta tarjeta, llamada 3DO Blaster, permitía utilizar medios 3DO en un PC con Windows 3.1. En el CES de invierno, a finales de 1993, sólo se mostró un prototipo de la 3DO de AT&T.
+
+Debido a la época de los videojuegos, en la que lo "multimedia" estaba de moda, se creó una gran variedad de títulos para esta consola. Además de juegos, había títulos educativos, CD-ROM enciclopédicos, títulos pornográficos y mucho más.
+
+En 1994, las ventas de los distintos modelos no alcanzaron los objetivos y Trip Hawkins vendió sus acciones de la empresa a Matsushita. El sistema 3DO se dejó de fabricar en 1995. El sistema 3DO M2 de 64 bits, más avanzado, que debía sustituir al 3DO estándar, no salió al mercado, a pesar de las expectativas. La empresa 3DO vendió todos los derechos del estándar M2 a Matsushita, que lo utilizó en sistemas arcade y expositores interactivos.
+
+Tras el fracaso de su hardware, 3DO se recicló como editora de juegos. A pesar de algunos éxitos, como Meridian 59 y Army Men, las malas decisiones repercutieron en la producción y, en 2002, aunque la facturación de 3DO ascendió a 53,7 millones de dólares, la empresa registró pérdidas de 47,3 millones y se declaró en quiebra.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der 3DO Interactive Multiplayer, oft auch 3DO genannt, ist eine Videospielkonsole für den Heimgebrauch, die von The 3DO Company entwickelt wurde. Der 3DO wurde vom Unternehmer und Electronic Arts-Gründer Trip Hawkins konzipiert und war keine Konsole, die von der Firma selbst hergestellt wurde, sondern eine Reihe von Spezifikationen, die ursprünglich von Dave Needle und R. J. Mical von der New Technologies Group entworfen wurden und von Dritten lizenziert werden konnten. Panasonic produzierte die ersten Modelle 1993, und weitere Versionen der Hardware wurden 1994 von GoldStar (jetzt LG Electronics) und 1995 von Sanyo herausgebracht.
+
+Trotz einer stark beworbenen Markteinführung (u. a. wurde der 3DO vom Time Magazine zum "Produkt des Jahres 1993" gekürt) und einer Vielzahl von Spitzentechnologien konnte das System aufgrund seines hohen Preises und eines übersättigten Konsolenmarktes keinen vergleichbaren Erfolg wie die altgedienten Konkurrenten Sega und Nintendo erzielen. Infolgedessen wurde das System Anfang 1997, kurz nach einer erfolglosen Urlaubssaison, eingestellt.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">La 3DO Interactive Multiplayer est initialement le nom porté par la première console de jeux vidéo développée par la société Panasonic et répondant au standard 3DO établi par The 3DO Company. Ce modèle comme les autres qui suivirent sont couramment abrégés par 3DO.
+
+En 1993, Trip Hawkins quitte Electronic Arts pour fonder 3DO (Three Dimensional Objects). Son but est de créer la technologie d'une console 32 bits et d'en vendre la licence à divers fabricants, imposant ainsi un standard.
+
+La technologie 3DO est conçue sur le papier par Dave Needle et Robert J. Mical, qui ont fait partie des équipes de développement du Commodore Amiga et de l'Atari Lynx : en raison du nombre important d'anciens ingénieurs de chez Commodore, la compagnie est à ses débuts surnommée L'ex-Commodore Ouest dans le milieu des professionnels de l'informatique.
+
+Les premiers à signer pour la licence sont Matsushita et Goldstar, suivis de Samsung, AT&T et Toshiba. La première 3DO commercialisée est la Panasonic FZ-1, en avril 1993, suivie de la Goldstar GDO puis du modèle Sanyo. Une carte ISA pour PC est réalisée par la société Creative : cette carte nommée 3DO Blaster permet d'utiliser les médias 3DO sur un PC équipé de Windows 3.1. De la 3DO AT&T, seul un prototype est montré au Winter CES, fin 1993.
+
+Du fait de la période vidéoludique, alors que la mode est au « multimédia », ont été créés pour cette console des titres nombreux et très variés. On y trouve, outre les jeux, des titres éducatifs, des CD-ROM encyclopédiques, pornographiques, etc.
+
+En 1994, les ventes des divers modèles n'atteignent pas les objectifs et Trip Hawkins vend ses parts de la société à Matsushita. Le système 3DO est abandonné en 1995. Le système 64-bits 3DO M2, plus évolué et censé remplacer le standard 3DO ne sort pas, malgré les attentes. The 3DO Company revend tous les droits concernant le standard M2 à Matsushita qui l'exploite sur des systèmes d'arcade et stands de présentation interactifs.
+
+Après l'échec de son matériel, 3DO se recycle comme éditeur de jeux. Malgré quelques succès comme Meridian 59 et Army Men, de mauvais choix impactent la production et au cours de l'année 2002, si le chiffre d'affaires de 3DO monte à 53,7 millions de dollars, la société marque 47,3 millions de pertes et dépose le bilan.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">La 3DO Interactive Multiplayer, spesso chiamata 3DO, è una console per videogiochi domestici sviluppata da The 3DO Company. Ideata dall'imprenditore e fondatore di Electronic Arts Trip Hawkins, la 3DO non fu una console prodotta dall'azienda stessa, bensì una serie di specifiche, originariamente progettate da Dave Needle e R. J. Mical del New Technologies Group, che potevano essere concesse in licenza da terzi. Panasonic produsse i primi modelli nel 1993, mentre altre versioni dell'hardware furono rilasciate nel 1994 da GoldStar (ora LG Electronics) e nel 1995 da Sanyo.
+
+Nonostante un lancio molto pubblicizzato (tra cui la nomina a "Prodotto dell'anno 1993" da parte della rivista Time) e una serie di tecnologie all'avanguardia, il prezzo elevato del 3DO e l'eccessiva saturazione del mercato delle console impedirono alla console di raggiungere un successo paragonabile a quello dei concorrenti veterani Sega e Nintendo. Di conseguenza, la console fu dismessa all'inizio del 1997, subito dopo una stagione festiva di scarso successo.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">3DO Interactive Multiplayer (geralmente chamado apenas de 3DO) - console de videogame produzida a partir de 1993 pelas empresas Panasonic, Sanyo e GoldStar com base em especificações criadas pela The 3DO Company. O primeiro objetivo da empresa era criar uma console de videogame de quinta geração com unidade de CD que seria produzida por parceiros da empresa sob diferentes licenças. A The 3DO Company lucrava com uma taxa de licença para cada console vendido e cada jogo produzido. A empresa oferecia melhores condições e taxas de licença mais baixas (US$ 3 por cada jogo produzido) para os produtores de jogos do que a concorrência - Nintendo e Sega. O lançamento da plataforma ocorreu em outubro de 1993.
+
+No momento do lançamento, o preço do console nos EUA era de US$ 699,99 e, em comparação com consoles concorrentes, era um preço alto. Quando o Sony PlayStation surgiu com um preço de US$ 299 e suporte de hardware para gráficos 3D, os jogos para o console 3DO foram considerados inferiores, e não havia mais salvação para o produto 3DO. Em 1996, a 3DO vendeu o projeto do console de próxima geração, com o nome de código M2, para a Matsushita Electric Industrial Co., Ltd. e começou a produzir e lançar jogos para a plataforma PlayStation.
+
+Especificações técnicas:
+- CPU - Processador RISC de 32 bits 12,5 MHz ARM60, coprocessador matemático, 32 kB SRAM
+- Memória do console - 2 MB RAM, 1 MB Video RAM
+- Processador gráfico - modos gráficos 320x240 ou 320x480, paleta de cores de 24 bits
+- Som - Processador DSP de 20 bits, suporte para som surround Dolby
+- Unidade de disco CD-ROM de dupla velocidade</SystemDescription>
+
+<!-- Chinese -->
+<SystemDescription lang="zh">3DO Interactive Multiplayer，也称为 3DO System 或简称 3DO，是由 3DO 公司开发的家用视频游戏机。3DO 不是公司自己制造的主机，而是一系列规格，松下于 1993 年生产了第一批型号，1994 年 GoldStar（现为 LG 电子）和三洋公司于 1995 年发布了硬件的进一步版本。</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">3DOカンパニーは、エレクトロニックアーツの共同創設者であるトリップ・ホーキンスによって1991年に設立された、ビデオゲームおよびハードウェアの開発会社です。同社は、1993年に発売された32ビットのビデオゲーム機である3DO Interactive Multiplayerで知られています。コンソールに加えて、3DOは他のプラットフォーム向けのゲームも開発しました。</SystemDescription>
+
+<!-- Traditional Chinese -->
+<SystemDescription lang="tw">3DO Interactive Multiplayer，也稱為 3DO System 或簡稱 3DO，是由 3DO 公司開發的家用視頻遊戲機。3DO 不是公司自己製造的主机，而是一系列規格。松下於 1993 年生產了第一批型號，1994 年 GoldStar（現為 LG 電子）和三洋公司於 1995 年發布了硬件的進一步版本。</SystemDescription>
+
+<!-- Greek -->
+<SystemDescription lang="gr">Die 3DO ist eine Heimkonsole, die von dem Unternehmer und Gründer von Electronic Arts Trip Hawkins entwickelt wurde. Da sie nicht vom Unternehmen selbst hergestellt wurde, wurde sie an Dritte lizenziert. Panasonic produzierte die ersten Modelle 1993, weitere Versionen wurden 1994 von GoldStar (heute LG Electronics) und 1995 von Sanyo veröffentlicht.</SystemDescription>
+
+</variables>
+</theme>

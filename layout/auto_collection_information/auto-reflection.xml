@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Reflection</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Réflexion</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Reflexión</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Riflessione</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Reflexão</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Denkspiel</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Логические Игры</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Logiczne</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">思考ゲーム</AutoColName>
+
+<AutoColDescription>Thinking games are distinguished by the use of abstract mechanisms, where chance has a zero (or limited) part. It can be a puzzle, a solitaire game, a game where you have to solve a riddle, a word game, a simulation game...</AutoColDescription>
+
+<AutoColDescription lang="fr">Les jeux de réflexion se distinguent par l’utilisation de mécanismes abstraits, où le hasard a une part nulle (ou limitée). Il peut s’agir d’un puzzle, d’un jeu de solitaire, d’un jeu où il faut résoudre une énigme, d’un jeu de mots, d’un jeu de simulation...</AutoColDescription>
+
+<AutoColDescription lang="es">Los juegos de reflexión se distinguen por el uso de mecanismos abstractos, donde el azar tiene una parte nula (o limitada). Puede tratarse de un rompecabezas, un juego de solitario, un juego en el que hay que resolver un acertijo, un juego de palabras, un juego de simulación...</AutoColDescription>
+
+<AutoColDescription lang="de">Denkspiele zeichnen sich durch die Verwendung abstrakter Mechanismen aus, bei denen der Zufall keine (oder nur eine begrenzte) Rolle spielt. Es kann sich um ein Puzzle, ein Solitärspiel, ein Rätselspiel, ein Wortspiel oder ein Simulationsspiel handeln...</AutoColDescription>
+
+<AutoColDescription lang="it">I giochi di riflessione si distinguono per l’uso di meccanismi astratti, in cui il caso ha un ruolo nullo (o limitato). Può trattarsi di un puzzle, un solitario, un gioco in cui bisogna risolvere un enigma, un gioco di parole, un gioco di simulazione...</AutoColDescription>
+
+<AutoColDescription lang="pt">Os jogos de raciocínio distinguem-se pelo uso de mecanismos abstratos, onde o acaso tem uma participação nula (ou limitada). Pode ser um puzzle, um jogo de paciência, um jogo em que é preciso resolver um enigma, um jogo de palavras, um jogo de simulação...</AutoColDescription>
+
+<AutoColDescription lang="ru">Игры на размышление отличаются использованием абстрактных механизмов, где случайность отсутствует или играет ограниченную роль. Это могут быть головоломки, пасьянсы, игры с разгадыванием загадок, словесные игры, симуляторы...</AutoColDescription>
+
+<AutoColDescription lang="pl">Gry logiczne wyróżniają się wykorzystaniem abstrakcyjnych mechanizmów, w których przypadek nie odgrywa roli (lub ma ograniczone znaczenie). Mogą to być łamigłówki, pasjanse, gry polegające na rozwiązywaniu zagadek, gry słowne czy symulacje...</AutoColDescription>
+
+<AutoColDescription lang="nl">Denkspellen onderscheiden zich door het gebruik van abstracte mechanismen, waarbij toeval geen (of slechts een beperkte) rol speelt. Het kan gaan om een puzzel, een solitaire spel, een spel waarbij je een raadsel moet oplossen, een woordspel, een simulatiespel...</AutoColDescription>
+
+<AutoColDescription lang="ja">思考型ゲームは、抽象的な仕組みを用いることが特徴であり、運の要素はゼロ（または非常に限定的）です。パズル、ソリティア、謎解きゲーム、言葉遊び、シミュレーションゲームなどが含まれます。</AutoColDescription>
+
+</variables>
+</theme>

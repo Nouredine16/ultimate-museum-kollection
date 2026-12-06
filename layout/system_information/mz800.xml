@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Sharp MZ-800 is a home computer manufactured by Sharp, released in 1984. It was primarily marketed in Japan, Germany, and the United Kingdom, with a particularly strong following in Central Europe, especially Czechoslovakia. It is the successor to the MZ-700 and represents a significant upgrade in graphics and sound capabilities.
+
+The MZ-800 features a Z80A CPU at 3.55 MHz, 64 KB RAM, 16 KB VRAM, expandable, and a Texas Instruments SN76489-compatible sound chip providing 3 tone channels + 1 noise channel. Graphics modes include 320×200 at 4 colors and 640×200 monochrome with standard VRAM, or up to 320×200 at 16 colors / 640×200 at 4 colors with expanded VRAM. Text modes support 40×25 and 80×25 characters. The system includes two Atari-compatible joystick ports.
+
+Like all MZ series computers, the MZ-800 follows the clean computer philosophy, with only a minimal monitor program in ROM. BASIC and other languages must be loaded from cassette or disk. The machine also runs P-CP/M, Sharp's customized CP/M 2.2.
+
+Model variants include the MZ-811, a base unit with no tape drive; the MZ-821, with a built-in 1200-baud cassette tape drive; and the MZ-831, with tape drive and built-in 4-color printer/plotter.
+
+European models could replace the tape drive with a 2.8-inch Quick Disk drive. The MZ-800 is backwards compatible with the MZ-700 through a hardware/software compatibility switch, giving access to the entire MZ-700 software library.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Sharp MZ-800 to komputer domowy produkowany przez firmę Sharp, wydany w 1984 roku. Był sprzedawany głównie w Japonii, Niemczech i Wielkiej Brytanii, z wyjątkowo silną społecznością w Europie Środkowej, zwłaszcza w Czechosłowacji. Jest następcą MZ-700 i stanowi znaczące ulepszenie pod względem możliwości graficznych i dźwiękowych.
+
+MZ-800 ma procesor Z80A taktowany zegarem 3,55 MHz, 64 KB RAM, 16 KB VRAM z możliwością rozszerzenia oraz układ dźwiękowy zgodny z Texas Instruments SN76489, oferujący 3 kanały tonowe + 1 kanał szumu. Tryby graficzne obejmują 320×200 w 4 kolorach i 640×200 monochromatycznie ze standardową VRAM, albo do 320×200 w 16 kolorach / 640×200 w 4 kolorach z rozszerzoną VRAM. Tryby tekstowe obsługują 40×25 i 80×25 znaków. System zawiera dwa porty joysticków zgodne z Atari.
+
+Podobnie jak wszystkie komputery serii MZ, MZ-800 stosuje filozofię clean computer, z jedynie minimalnym programem monitora w ROM. BASIC i inne języki muszą być ładowane z kasety lub dysku. Maszyna uruchamia także P-CP/M, zmodyfikowany przez Sharp system CP/M 2.2.
+
+Warianty modeli obejmują MZ-811, podstawową jednostkę bez napędu taśmowego; MZ-821, z wbudowanym magnetofonem kasetowym 1200 bodów; oraz MZ-831, z napędem taśmowym i wbudowaną 4-kolorową drukarką/ploterem.
+
+Modele europejskie mogły zastępować napęd taśmowy napędem 2,8-calowym Quick Disk. MZ-800 jest wstecznie kompatybilny z MZ-700 dzięki przełącznikowi zgodności sprzętowo-programowej, co daje dostęp do całej biblioteki oprogramowania MZ-700.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Sharp MZ-800 - домашний компьютер, выпускавшийся компанией Sharp и вышедший в 1984 году. Он продавался главным образом в Японии, Германии и Великобритании, а особенно сильную популярность получил в Центральной Европе, особенно в Чехословакии. Это преемник MZ-700, представляющий собой значительное улучшение графических и звуковых возможностей.
+
+MZ-800 оснащен процессором Z80A с частотой 3,55 МГц, 64 КБ RAM, 16 КБ расширяемой VRAM и звуковым чипом, совместимым с Texas Instruments SN76489, обеспечивающим 3 тональных канала + 1 канал шума. Графические режимы включают 320×200 в 4 цветах и 640×200 в монохроме со стандартной VRAM, либо до 320×200 в 16 цветах / 640×200 в 4 цветах с расширенной VRAM. Текстовые режимы поддерживают 40×25 и 80×25 символов. Система имеет два порта джойстиков, совместимых с Atari.
+
+Как и все компьютеры серии MZ, MZ-800 следует философии clean computer, имея в ROM только минимальную мониторную программу. BASIC и другие языки необходимо загружать с кассеты или диска. Машина также запускает P-CP/M, модифицированную Sharp версию CP/M 2.2.
+
+Варианты моделей включают MZ-811, базовый блок без ленточного накопителя; MZ-821, со встроенным кассетным магнитофоном на 1200 бод; и MZ-831, с ленточным накопителем и встроенным 4-цветным принтером/плоттером.
+
+В европейских моделях ленточный накопитель мог заменяться 2,8-дюймовым приводом Quick Disk. MZ-800 обратно совместим с MZ-700 благодаря аппаратно-программному переключателю совместимости, что дает доступ ко всей библиотеке программ MZ-700.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El Sharp MZ-800 es un ordenador doméstico fabricado por Sharp, lanzado en 1984. Se comercializó principalmente en Japón, Alemania y el Reino Unido, con una comunidad especialmente fuerte en Europa Central, sobre todo en Checoslovaquia. Es el sucesor del MZ-700 y representa una mejora importante en capacidades gráficas y sonoras.
+
+El MZ-800 cuenta con una CPU Z80A a 3,55 MHz, 64 KB de RAM, 16 KB de VRAM ampliable y un chip de sonido compatible con Texas Instruments SN76489 que ofrece 3 canales de tono + 1 canal de ruido. Los modos gráficos incluyen 320×200 a 4 colores y 640×200 monocromo con VRAM estándar, o hasta 320×200 a 16 colores / 640×200 a 4 colores con VRAM ampliada. Los modos de texto admiten 40×25 y 80×25 caracteres. El sistema incluye dos puertos de joystick compatibles con Atari.
+
+Como todos los ordenadores de la serie MZ, el MZ-800 sigue la filosofía clean computer, con solo un programa monitor mínimo en ROM. BASIC y otros lenguajes deben cargarse desde casete o disco. La máquina también ejecuta P-CP/M, la versión personalizada por Sharp de CP/M 2.2.
+
+Las variantes del modelo incluyen el MZ-811, una unidad básica sin unidad de cinta; el MZ-821, con una unidad de casete integrada a 1200 baudios; y el MZ-831, con unidad de cinta e impresora/plotter integrada de 4 colores.
+
+Los modelos europeos podían sustituir la unidad de cinta por una unidad Quick Disk de 2,8 pulgadas. El MZ-800 es retrocompatible con el MZ-700 mediante un interruptor de compatibilidad hardware/software, dando acceso a toda la biblioteca de software del MZ-700.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der Sharp MZ-800 ist ein von Sharp hergestellter Heimcomputer, der 1984 erschien. Er wurde hauptsächlich in Japan, Deutschland und dem Vereinigten Königreich vermarktet und hatte eine besonders starke Anhängerschaft in Mitteleuropa, vor allem in der Tschechoslowakei. Er ist der Nachfolger des MZ-700 und stellt eine deutliche Verbesserung der Grafik- und Soundfähigkeiten dar.
+
+Der MZ-800 besitzt eine Z80A CPU mit 3,55 MHz, 64 KB RAM, 16 KB erweiterbares VRAM und einen Texas Instruments SN76489-kompatiblen Soundchip mit 3 Tonkanälen + 1 Rauschkanal. Die Grafikmodi umfassen 320×200 mit 4 Farben und 640×200 monochrom mit Standard-VRAM, oder bis zu 320×200 mit 16 Farben / 640×200 mit 4 Farben bei erweitertem VRAM. Die Textmodi unterstützen 40×25 und 80×25 Zeichen. Das System enthält zwei Atari-kompatible Joystickanschlüsse.
+
+Wie alle Computer der MZ-Serie folgt der MZ-800 der Philosophie des clean computer, mit nur einem minimalen Monitorprogramm im ROM. BASIC und andere Sprachen müssen von Kassette oder Diskette geladen werden. Der Rechner kann außerdem P-CP/M ausführen, Sharps angepasste Version von CP/M 2.2.
+
+Zu den Modellvarianten gehören der MZ-811, eine Basiseinheit ohne Bandlaufwerk; der MZ-821, mit eingebautem 1200-Baud-Kassettenlaufwerk; und der MZ-831, mit Bandlaufwerk und eingebautem 4-Farben-Drucker/Plotter.
+
+Europäische Modelle konnten das Bandlaufwerk durch ein 2,8-Zoll-Quick-Disk-Laufwerk ersetzen. Der MZ-800 ist über einen Hardware/Software-Kompatibilitätsschalter abwärtskompatibel mit dem MZ-700 und bietet Zugriff auf die gesamte MZ-700-Softwarebibliothek.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le Sharp MZ-800 est un ordinateur domestique fabriqué par Sharp, sorti en 1984. Il fut principalement commercialisé au Japon, en Allemagne et au Royaume-Uni, avec une communauté particulièrement forte en Europe centrale, surtout en Tchécoslovaquie. Il succède au MZ-700 et représente une nette amélioration des capacités graphiques et sonores.
+
+Le MZ-800 dispose d’un processeur Z80A à 3,55 MHz, de 64 KB de RAM, de 16 KB de VRAM extensible et d’une puce sonore compatible Texas Instruments SN76489 offrant 3 canaux tonaux + 1 canal de bruit. Les modes graphiques incluent 320×200 en 4 couleurs et 640×200 monochrome avec la VRAM standard, ou jusqu’à 320×200 en 16 couleurs / 640×200 en 4 couleurs avec une VRAM étendue. Les modes texte prennent en charge 40×25 et 80×25 caractères. Le système comprend deux ports joystick compatibles Atari.
+
+Comme tous les ordinateurs de la série MZ, le MZ-800 suit la philosophie du clean computer, avec seulement un programme moniteur minimal en ROM. BASIC et les autres langages doivent être chargés depuis cassette ou disque. La machine exécute aussi P-CP/M, la version personnalisée par Sharp de CP/M 2.2.
+
+Les variantes de modèles incluent le MZ-811, unité de base sans lecteur de bande ; le MZ-821, avec lecteur cassette intégré à 1200 bauds ; et le MZ-831, avec lecteur de bande et imprimante/plotter 4 couleurs intégrée.
+
+Les modèles européens pouvaient remplacer le lecteur de bande par un lecteur Quick Disk 2,8 pouces. Le MZ-800 est rétrocompatible avec le MZ-700 grâce à un commutateur de compatibilité matériel/logiciel, donnant accès à toute la bibliothèque logicielle du MZ-700.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Lo Sharp MZ-800 è un home computer prodotto da Sharp, uscito nel 1984. Fu commercializzato principalmente in Giappone, Germania e Regno Unito, con un seguito particolarmente forte nell’Europa centrale, soprattutto in Cecoslovacchia. È il successore dell’MZ-700 e rappresenta un importante miglioramento nelle capacità grafiche e sonore.
+
+L’MZ-800 è dotato di una CPU Z80A a 3,55 MHz, 64 KB di RAM, 16 KB di VRAM espandibile e un chip audio compatibile con Texas Instruments SN76489 che offre 3 canali tonali + 1 canale di rumore. Le modalità grafiche includono 320×200 a 4 colori e 640×200 monocromatico con VRAM standard, oppure fino a 320×200 a 16 colori / 640×200 a 4 colori con VRAM espansa. Le modalità testo supportano 40×25 e 80×25 caratteri. Il sistema include due porte joystick compatibili Atari.
+
+Come tutti i computer della serie MZ, l’MZ-800 segue la filosofia del clean computer, con solo un programma monitor minimo in ROM. BASIC e altri linguaggi devono essere caricati da cassetta o disco. La macchina esegue anche P-CP/M, la versione personalizzata da Sharp di CP/M 2.2.
+
+Le varianti del modello includono l’MZ-811, unità base senza lettore a nastro; l’MZ-821, con registratore a cassette integrato a 1200 baud; e l’MZ-831, con lettore a nastro e stampante/plotter integrata a 4 colori.
+
+I modelli europei potevano sostituire il lettore a nastro con un’unità Quick Disk da 2,8 pollici. L’MZ-800 è retrocompatibile con l’MZ-700 tramite un interruttore di compatibilità hardware/software, dando accesso all’intera libreria software dell’MZ-700.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O Sharp MZ-800 é um computador doméstico fabricado pela Sharp, lançado em 1984. Foi comercializado principalmente no Japão, na Alemanha e no Reino Unido, com uma comunidade particularmente forte na Europa Central, especialmente na Tchecoslováquia. É o sucessor do MZ-700 e representa uma melhoria significativa nas capacidades gráficas e sonoras.
+
+O MZ-800 possui uma CPU Z80A a 3,55 MHz, 64 KB de RAM, 16 KB de VRAM expansível e um chip de som compatível com Texas Instruments SN76489, oferecendo 3 canais de tom + 1 canal de ruído. Os modos gráficos incluem 320×200 em 4 cores e 640×200 monocromático com VRAM padrão, ou até 320×200 em 16 cores / 640×200 em 4 cores com VRAM expandida. Os modos de texto suportam 40×25 e 80×25 caracteres. O sistema inclui duas portas de joystick compatíveis com Atari.
+
+Como todos os computadores da série MZ, o MZ-800 segue a filosofia clean computer, com apenas um programa monitor mínimo em ROM. BASIC e outras linguagens precisam ser carregados a partir de cassete ou disco. A máquina também executa P-CP/M, a versão personalizada pela Sharp do CP/M 2.2.
+
+As variantes do modelo incluem o MZ-811, uma unidade básica sem unidade de fita; o MZ-821, com gravador de cassete integrado de 1200 bauds; e o MZ-831, com unidade de fita e impressora/plotter integrada de 4 cores.
+
+Os modelos europeus podiam substituir a unidade de fita por uma unidade Quick Disk de 2,8 polegadas. O MZ-800 é retrocompatível com o MZ-700 por meio de um interruptor de compatibilidade hardware/software, dando acesso a toda a biblioteca de software do MZ-700.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Sharp MZ-800 is een homecomputer geproduceerd door Sharp, uitgebracht in 1984. Hij werd vooral verkocht in Japan, Duitsland en het Verenigd Koninkrijk, met een bijzonder sterke aanhang in Centraal-Europa, vooral in Tsjechoslowakije. Hij is de opvolger van de MZ-700 en vormt een grote verbetering op het gebied van graphics en geluid.
+
+De MZ-800 heeft een Z80A CPU op 3,55 MHz, 64 KB RAM, 16 KB uitbreidbaar VRAM en een Texas Instruments SN76489-compatibele geluidschip met 3 toonkanalen + 1 ruiskanaal. Grafische modi omvatten 320×200 in 4 kleuren en 640×200 monochroom met standaard VRAM, of tot 320×200 in 16 kleuren / 640×200 in 4 kleuren met uitgebreid VRAM. Tekstmodi ondersteunen 40×25 en 80×25 tekens. Het systeem bevat twee Atari-compatibele joystickpoorten.
+
+Zoals alle computers uit de MZ-serie volgt de MZ-800 de filosofie van de clean computer, met alleen een minimaal monitorprogramma in ROM. BASIC en andere talen moeten vanaf cassette of diskette worden geladen. De machine draait ook P-CP/M, Sharps aangepaste versie van CP/M 2.2.
+
+De modelvarianten omvatten de MZ-811, een basiseenheid zonder tapedrive; de MZ-821, met ingebouwde 1200-baud cassettedrive; en de MZ-831, met tapedrive en ingebouwde 4-kleuren printer/plotter.
+
+Europese modellen konden de tapedrive vervangen door een 2,8-inch Quick Disk-drive. De MZ-800 is achterwaarts compatibel met de MZ-700 via een hardware/software-compatibiliteitsschakelaar, wat toegang geeft tot de volledige MZ-700-softwarebibliotheek.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Sharp MZ-800は、シャープが製造したホームコンピューターで、1984年に発売されました。主に日本、ドイツ、英国で販売され、中央ヨーロッパ、特にチェコスロバキアで強い支持を得ました。MZ-700の後継機であり、グラフィックとサウンド機能を大きく強化したモデルです。
+
+MZ-800は、3.55 MHzで動作するZ80A CPU、64 KB RAM、拡張可能な16 KB VRAM、3つのトーンチャンネル + 1つのノイズチャンネルを備えるTexas Instruments SN76489互換サウンドチップを搭載しています。グラフィックモードは、標準VRAMで320×200の4色表示と640×200のモノクロ表示に対応し、拡張VRAMでは最大320×200の16色表示 / 640×200の4色表示が可能です。テキストモードは40×25文字と80×25文字に対応します。システムにはAtari互換ジョイスティックポートが2つ搭載されています。
+
+MZシリーズのすべてのコンピューターと同様に、MZ-800はclean computerの思想に従っており、ROMには最小限のモニタープログラムのみが搭載されています。BASICや他の言語は、カセットまたはディスクから読み込む必要があります。このマシンは、シャープがカスタマイズしたCP/M 2.2であるP-CP/Mも動作します。
+
+モデルバリエーションには、テープドライブを持たない基本ユニットのMZ-811、内蔵1200ボーカセットテープドライブを備えたMZ-821、テープドライブと内蔵4色プリンター/プロッターを備えたMZ-831があります。
+
+欧州モデルでは、テープドライブの代わりに2.8インチQuick Diskドライブを搭載することもできました。MZ-800は、ハードウェア/ソフトウェア互換スイッチによりMZ-700との後方互換性を持ち、MZ-700の全ソフトウェアライブラリにアクセスできます。</SystemDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>gb</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>PICO-8 is a fantasy console for making, sharing and playing tiny games and other computer programs. It feels like a regular console, but runs on Windows / Mac / Linux. When you turn it on, the machine greets you with a commandline, a suite of cartridge creation tools, and an online cartridge browser called SPLORE.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">PICO-8 jest fantazyjną konsolą do tworzenia, dzielenia się i grania w małe gry i inne programy komputerowe. Wygląda jak zwykła konsola, ale działa na Windowsie / Macu / Linuksie. Kiedy ją włączasz, wita cię wierszem poleceń, zestawem narzędzi do tworzenia kartridży oraz przeglądarką kartridży online o nazwie SPLORE.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">PICO-8 - это так называемая «фэнтезийная консоль», это не физическое устройство, а программа-эмулятор, которая имитирует поведение настоящего ретро-игровой консоли со строго ограниченными возможностями. Эти ограничения не недостаток, а главное достоинство.
+
+Всё, что вы создаёте в PICO-8, должно укладываться в строгие лимиты:
+• Разрешение экрана: 128x128 пикселей.
+• Цветовая палитра: всего 16 цветов.
+• Звук: 4 канала, звуки создаются в виде кода.
+• Объём картриджа: всего 32 КБ (позже увеличен до 64 КБ, но дух остался).
+
+PICO-8 — это целая экосистема в одной программе. Она включает:
+• Редактор кода (на языке Lua).
+• Редактор спрайтов (пиксель-арт).
+• Редактор карт (для создания уровней).
+• Редактор звука и музыки (с помощью код-трекера).
+• Средство запуска и экспорта.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">PICO-8 es una consola de fantasía para crear, compartir y jugar a pequeños juegos y otros programas informáticos. Parece una consola normal, pero funciona con Windows / Mac / Linux. Al encenderla, la máquina te da la bienvenida con una línea de comandos, un conjunto de herramientas de creación de cartuchos y un navegador de cartuchos en línea llamado SPLORE.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">PICO-8 ist eine fantastische Konsole zum Erstellen, Teilen und Spielen von kleinen Spielen und anderen Computerprogrammen. Sie fühlt sich an wie eine normale Konsole, läuft aber unter Windows/Mac/Linux. Beim Einschalten begrüßt dich das Gerät mit einer Kommandozeile, einer Reihe von Tools zur Erstellung von Cartridges und einem Online-Cartridge-Browser namens SPLORE.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">PICO-8 est une console fantaisiste permettant de créer, de partager et de jouer à des jeux miniatures et à d'autres programmes informatiques. Elle ressemble à une console classique, mais fonctionne sous Windows / Mac / Linux. Lorsque vous l'allumez, la machine vous accueille avec une ligne de commande, une suite d'outils de création de cartouches et un navigateur de cartouches en ligne appelé SPLORE.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">PICO-8 è una console di fantasia per creare, condividere e giocare con piccoli giochi e altri programmi per computer. Sembra una normale console, ma funziona su Windows / Mac / Linux. Quando la si accende, la macchina ci accoglie con una linea di comando, una suite di strumenti per la creazione di cartucce e un browser online per le cartucce chiamato SPLORE.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">PICO-8 é um console imaginativo para criar, compartilhar e jogar pequenos jogos e outros programas de computador. Parece um console comum, mas funciona em Windows/Mac/Linux. Quando você o liga, é recebido por um prompt de comando, um conjunto de ferramentas para criar cartuchos e um navegador de cartuchos online chamado SPLORE.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Pico-8 is een virtuele machine, ontwikkeld door Lexaloffle Games. Via een Lua-omgeving kan de gebruiker de verschillende elementen van een spel creëren (geluiden, sprites, kaarten...). De grafische weergave is beperkt tot 16 kleuren, 128x128 pixels, wat de gecreëerde spellen een minimalistisch en retro aspect geeft.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Pico-8は、Lexaloffle Gamesによって開発された仮想マシンです。Lua環境を通して、ユーザーはゲームの様々な要素（サウンド、スプライト、マップ...）を作成することができます。グラフィック表示は16色、128x128ピクセルに制限されており、作成されるゲームにミニマムでレトロな雰囲気を与えています。</SystemDescription>
+
+</variables>
+</theme>

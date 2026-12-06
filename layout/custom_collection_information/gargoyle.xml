@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gargoyle's Quest / Demon's Crest</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Gargoyle's Quest is Capcom's small action-adventure series built around Firebrand, the Red Arremer from Ghosts 'n Goblins, mixing platforming with light RPG structure and exploration. It began with Gargoyle's Quest (1990) on Game Boy, then continued with Gargoyle's Quest II (1992) on NES and Demon's Crest (1994) on Super Nintendo.
+
+The series stood out for its darker mood, wall-clinging movement and unusual shift from villain to hero. Though short-lived, it remains one of Capcom's best-regarded 8-bit and 16-bit spin-off lines.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gargoyle's Quest est la petite série d'action-aventure de Capcom construite autour de Firebrand, le Red Arremer de Ghosts 'n Goblins, mêlant plateforme, exploration et légers éléments de RPG. Elle débute avec Gargoyle's Quest (1990) sur Game Boy, puis continue avec Gargoyle's Quest II (1992) sur NES et Demon's Crest (1994) sur Super Nintendo.
+
+La série se distingue par son atmosphère plus sombre, son déplacement accroché aux murs et son passage inhabituel du rôle de méchant à celui de héros. Malgré sa courte durée, elle reste l'une des lignes dérivées 8-bit et 16-bit les plus appréciées de Capcom.</CustomColDescription>
+
+<CustomColDescription lang="es">Gargoyle's Quest es la pequeña serie de acción y aventura de Capcom construida alrededor de Firebrand, el Red Arremer de Ghosts 'n Goblins, mezclando plataformas, exploración y ligeros elementos de RPG. Comenzó con Gargoyle's Quest (1990) en Game Boy, y continuó con Gargoyle's Quest II (1992) en NES y Demon's Crest (1994) en Super Nintendo.
+
+La serie destacó por su tono más oscuro, su movimiento pegado a las paredes y su inusual paso de villano a héroe. Aunque fue breve, sigue siendo una de las líneas derivadas de 8-bit y 16-bit más apreciadas de Capcom.</CustomColDescription>
+
+<CustomColDescription lang="it">Gargoyle's Quest è la piccola serie action-adventure di Capcom costruita attorno a Firebrand, il Red Arremer di Ghosts 'n Goblins, che mescola piattaforme, esplorazione e leggeri elementi RPG. Iniziò con Gargoyle's Quest (1990) su Game Boy, poi continuò con Gargoyle's Quest II (1992) su NES e Demon's Crest (1994) su Super Nintendo.
+
+La serie si distinse per il suo tono più cupo, il movimento aggrappato ai muri e l'insolito passaggio da villain a eroe. Pur essendo stata breve, resta una delle linee spin-off 8-bit e 16-bit più apprezzate di Capcom.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gargoyle's Quest é a pequena série de ação-aventura da Capcom construída em torno de Firebrand, o Red Arremer de Ghosts 'n Goblins, misturando plataformas, exploração e leves elementos de RPG. Começou com Gargoyle's Quest (1990) na Game Boy, e continuou com Gargoyle's Quest II (1992) na NES e Demon's Crest (1994) na Super Nintendo.
+
+A série destacou-se pelo seu tom mais sombrio, pelo movimento agarrado às paredes e pela passagem invulgar de vilão a herói. Embora tenha sido curta, continua a ser uma das linhas spin-off 8-bit e 16-bit mais apreciadas da Capcom.</CustomColDescription>
+
+<CustomColDescription lang="de">Gargoyle's Quest ist Capcoms kleine Action-Adventure-Reihe rund um Firebrand, den Red Arremer aus Ghosts 'n Goblins, und mischt Plattform-Action mit leichter RPG-Struktur und Erkundung. Sie begann mit Gargoyle's Quest (1990) auf Game Boy und wurde dann mit Gargoyle's Quest II (1992) auf NES sowie Demon's Crest (1994) auf Super Nintendo fortgesetzt.
+
+Die Reihe fiel durch ihre düsterere Stimmung, ihre an Wänden haftende Fortbewegung und den ungewöhnlichen Wechsel vom Bösewicht zum Helden auf. Trotz ihrer kurzen Laufzeit bleibt sie eine der angesehensten 8-bit- und 16-bit-Spin-off-Reihen von Capcom.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gargoyle's Quest - это небольшая серия action-adventure от Capcom, построенная вокруг Firebrand, Red Arremer из Ghosts 'n Goblins, и сочетающая платформинг, исследование и лёгкую RPG-структуру. Она началась с Gargoyle's Quest (1990) на Game Boy, затем продолжилась Gargoyle's Quest II (1992) на NES и Demon's Crest (1994) на Super Nintendo.
+
+Серия выделялась более мрачной атмосферой, перемещением с цеплянием за стены и необычным переходом от роли злодея к роли героя. Несмотря на короткую жизнь, она остаётся одной из самых уважаемых 8-bit и 16-bit ответвлений Capcom.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gargoyle's Quest to mała seria action-adventure od Capcom zbudowana wokół Firebranda, Red Arremera z Ghosts 'n Goblins, łącząca platformówkę, eksplorację i lekką strukturę RPG. Zaczęła się od Gargoyle's Quest (1990) na Game Boya, a potem była kontynuowana przez Gargoyle's Quest II (1992) na NES i Demon's Crest (1994) na Super Nintendo.
+
+Seria wyróżniała się mroczniejszym klimatem, poruszaniem się z przyczepianiem do ścian i nietypowym przejściem od złoczyńcy do bohatera. Mimo krótkiego życia pozostaje jedną z najlepiej ocenianych linii spin-off 8-bit i 16-bit od Capcom.</CustomColDescription>
+
+<CustomColDescription lang="nl">Gargoyle's Quest is Capcom's kleine action-adventurereeks rond Firebrand, de Red Arremer uit Ghosts 'n Goblins, en combineert platformactie met lichte RPG-structuur en verkenning. De reeks begon met Gargoyle's Quest (1990) op Game Boy en ging daarna verder met Gargoyle's Quest II (1992) op NES en Demon's Crest (1994) op Super Nintendo.
+
+De serie viel op door haar donkerdere sfeer, beweging waarbij je aan muren kleeft en de ongebruikelijke omslag van schurk naar held. Ondanks haar korte looptijd blijft ze een van Capcom's meest gewaardeerde 8-bit- en 16-bit-spin-offreeksen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gargoyle's Questは、Ghosts 'n GoblinsのRed ArremerであるFirebrandを主人公にしたCapcomの小規模なaction-adventureシリーズで、platforming、exploration、軽いRPG要素を組み合わせています。1990年にGame BoyのGargoyle's Questから始まり、その後はNESのGargoyle's Quest II (1992) とSuper NintendoのDemon's Crest (1994) へと続きました。
+
+このシリーズは、よりダークな雰囲気、壁に張りつく移動、そして敵役から主人公への珍しい立場の変化で印象を残しました。短命ではありましたが、Capcomの8-bitと16-bit時代を代表する高評価スピンオフのひとつです。</CustomColDescription>
+
+</variables>
+</theme>

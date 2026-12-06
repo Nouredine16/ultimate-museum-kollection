@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Nintendo Game Link Cable is an accessory for the Game Boy line of handheld video game systems, allowing players to connect Game Boy's of all types for multiplayer play. Depending on the games, the Game Link Cable can be used to connect two games with the same title, such as Tetris, or two compatible games, such as Pokémon Red and Blue. Games can be linked together to compete, cooperate, trade items, unlock hidden features, etc.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Nintendo Game Link Cable jest akcesorium dla linii Game Boy ręcznych systemów gier wideo, umożliwiając graczom połączenie Game Boy'ów wszystkich typów do gry wieloosobowej. W zależności od gier, kabel Game Link może być używany do łączenia dwóch gier o tym samym tytule, takich jak Tetris, lub dwóch kompatybilnych gier, takich jak Pokémon Red i Blue. Gry można łączyć ze sobą w celu rywalizacji, współpracy, handlu przedmiotami, odblokowywania ukrytych funkcji itp.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Линейка портативных игровых устройств, разработанная и производившаяся Nintendo.
+Первый Game Boy был выпущен ещё в 1989 году, как продолжение к известным карманным играм Nintendo Game &amp; Watch. Это была первая популярная портативная игровая система, и многие компании пытались повторить успех Game Boy, но никому сделать этого так и не удалось.
+
+Устройство имело монохромный жидкокристаллический экран с размерами 160×144 пикселей, стереозвук на четыре канала и функцию GameLink, позволяющую соединять две консоли вместе и играть вдвоём в поддерживающие данную технологию игры.
+
+Всякий раз, если по каким-либо причинам продажи Game Boy шли на убыль, Nintendo выпускала новые разновидности Game Boy, чтобы снова увеличить продажи. Таким образом, в ноябре 1996 года появился Game Boy Pocket, который был меньше в размерах на 30 %, чем свой предшественник, но с экраном большего размера и всего с двумя батареями AAA. Позже был выпущен Game Boy Color c цветным экраном, затем — Game Boy Advance.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El cable Game Link de Nintendo es un accesorio para la línea Game Boy de consolas portátiles de videojuegos, que permite a los jugadores conectar Game Boy de todo tipo para jugar en modo multijugador. Dependiendo de los juegos, el cable Game Link puede utilizarse para conectar dos juegos con el mismo título, como Tetris, o dos juegos compatibles, como Pokémon Rojo y Azul. Los juegos pueden conectarse entre sí para competir, cooperar, intercambiar objetos, desbloquear funciones ocultas, etc.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Das Nintendo Game Link Cable ist ein Zubehör für die Game Boy-Reihe von Handheld-Videospielsystemen, mit dem Spieler Game Boy's aller Art für Multiplayer-Spiele verbinden können. Je nach Spiel kann das Game Link Cable verwendet werden, um zwei Spiele mit demselben Titel zu verbinden, wie z. B. Tetris, oder zwei kompatible Spiele, wie z. B. Pokémon Rot und Blau. Die Spiele können miteinander verbunden werden, um zu konkurrieren, zu kooperieren, Gegenstände zu tauschen, versteckte Funktionen freizuschalten usw.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le câble Game Link de Nintendo est un accessoire pour la gamme de consoles de jeux vidéo portables Game Boy, permettant aux joueurs de connecter des Game Boy de tous types pour jouer à plusieurs. Selon les jeux, le câble Game Link peut être utilisé pour connecter deux jeux portant le même titre, comme Tetris, ou deux jeux compatibles, comme Pokémon Rouge et Bleu. Les jeux peuvent être reliés entre eux pour s'affronter, coopérer, échanger des objets, débloquer des fonctions cachées, etc.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il cavo Game Link di Nintendo è un accessorio per la linea di console portatili per videogiochi Game Boy, che consente ai giocatori di collegare Game Boy di ogni tipo per giocare in multiplayer. A seconda dei giochi, il cavo Game Link può essere utilizzato per collegare due giochi con lo stesso titolo, come Tetris, o due giochi compatibili, come Pokémon Rosso e Blu. I giochi possono essere collegati tra loro per competere, cooperare, scambiare oggetti, sbloccare funzioni nascoste, ecc.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O Cabo Game Link da Nintendo é um acessório para a linha de sistemas de jogos de videogame Game Boy, permitindo que os jogadores conectem Game Boys de todos os tipos para jogos multiplayer. Dependendo dos jogos, o cabo Game Link pode ser usado para conectar dois jogos do mesmo título, como Tetris, ou dois jogos compatíveis, como Pokémon Red e Blue. Os jogos podem ser conectados para competir, cooperar, negociar itens, desbloquear funções ocultas etc.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De linkkabel is een eigen kabel waarmee twee of meer draagbare videospelconsoles aan elkaar kunnen worden gekoppeld om inhoud uit te wisselen of spellen op afzonderlijke consoles te spelen. De term werd populair door de Game Boy van Nintendo en het succes van spellen zoals Tetris, die op afzonderlijke consoles werden gespeeld.</SystemDescription>
+
+<!-- ca -->
+<SystemDescription lang="ca">La Game Boy de Nintendo és una consola de jocs portàtil llançada el 1989. Va ser la primera consola portàtil amb una pantalla en escala de grisos i es va convertir en un èxit comercial en oferir una àmplia varietat de jocs, incloent clàssics com Super Mario Land o Tetris.
+
+La consola va tenir diverses actualitzacions, incloent la Game Boy Color i la Game Boy Advance, però la original segueix sent una de les consoles portàtils més icòniques de tots els temps.</SystemDescription>
+
+<!-- eu -->
+<SystemDescription lang="eu">Nintendo Game Boy 1989an jaio zen jokalarien konsola eramangarri gisa. Hau da pantaila gris-urdin batekin lehengoa zen konsola eramangarriena, Super Mario Land edo Tetris bezalako joko klasiko ugari eskainiz.
+
+Konsola horrek bertsio aldaketak izan zituen, hala nola Game Boy Color eta Game Boy Advance, baina originala gaur egun denbora guztietako joko konsolakoenetakoa da.</SystemDescription>
+
+<!-- Chinese -->
+<SystemDescription lang="zh">任天堂Game Boy是一款便携式游戏机，于1989年发布。它是第一款具有灰度屏幕的便携式游戏机，并通过提供广泛的游戏选择（包括经典游戏如超级马里奥或俄罗斯方块）成为商业成功。
+
+该游戏机有多个更新版本，包括Game Boy Color和Game Boy Advance，但原版仍然是有史以来最具标志性的便携式游戏机之一。</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">任天堂のゲームボーイは、1989年に発売された携帯型ゲーム機です。グレースケールの画面を持つ初めての携帯ゲーム機として商業的に成功し、スーパーマリオランドやテトリスなどのクラシックゲームを含む広範なゲームを提供しました。
+
+ゲームボーイカラー、ゲームボーイアドバンスなど、いくつかのバージョンがリリースされましたが、オリジナルは今でも最も象徴的な携帯型ゲーム機の1つです。</SystemDescription>
+
+</variables>
+</theme>

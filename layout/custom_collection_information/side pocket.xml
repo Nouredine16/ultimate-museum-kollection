@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Side Pocket</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>DATA EAST</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Side Pocket is a cue sports collection created by DATA EAST, built around arcade-style pool and trick-shot challenges rather than full simulation. It began with Side Pocket (1986, Arcade), then reached NES, Game Boy, SNES, Mega Drive, Game Gear, and later WonderSwan.
+
+The best-known versions are the original arcade game and its 16-bit console adaptations, which added revised presentation while keeping the fast, score-driven structure. The series later continued in Japan with Side Pocket 3 (1997, PlayStation, Saturn), a more modern billiards follow-up with polygonal visuals.</CustomColDescription>
+
+<CustomColDescription lang="fr">Side Pocket est une collection de jeux de billard créée par DATA EAST, construite autour d’un pool arcade et d’épreuves de trick shots plutôt que d’une simulation complète. Elle débute avec Side Pocket (1986, Arcade), puis arrive sur NES, Game Boy, SNES, Mega Drive, Game Gear, et plus tard WonderSwan.
+
+Les versions les plus connues sont le jeu d’arcade original et ses adaptations 16-bit, qui ajoutent une présentation revue tout en conservant une structure rapide et axée sur le score. La série continue ensuite au Japon avec Side Pocket 3 (1997, PlayStation, Saturn), une suite de billard plus moderne avec des graphismes polygonaux.</CustomColDescription>
+
+<CustomColDescription lang="es">Side Pocket es una colección de juegos de billar creada por DATA EAST, construida en torno a partidas de pool de estilo arcade y desafíos de trick shots más que a una simulación completa. Comenzó con Side Pocket (1986, Arcade), y después llegó a NES, Game Boy, SNES, Mega Drive, Game Gear, y más tarde WonderSwan.
+
+Las versiones más conocidas son el juego arcade original y sus adaptaciones de 16-bit, que añadieron una presentación revisada manteniendo la estructura rápida y centrada en la puntuación. La serie continuó después en Japón con Side Pocket 3 (1997, PlayStation, Saturn), una secuela de billar más moderna con gráficos poligonales.</CustomColDescription>
+
+<CustomColDescription lang="it">Side Pocket è una raccolta di giochi di biliardo creata da DATA EAST, costruita attorno a partite di pool in stile arcade e sfide di trick shot più che a una simulazione completa. Iniziò con Side Pocket (1986, Arcade), poi arrivò su NES, Game Boy, SNES, Mega Drive, Game Gear e più tardi WonderSwan.
+
+Le versioni più note sono il gioco arcade originale e i suoi adattamenti a 16-bit, che aggiunsero una presentazione aggiornata mantenendo la struttura veloce e basata sul punteggio. La serie proseguì poi in Giappone con Side Pocket 3 (1997, PlayStation, Saturn), un seguito biliardistico più moderno con grafica poligonale.</CustomColDescription>
+
+<CustomColDescription lang="pt">Side Pocket é uma coleção de jogos de bilhar criada pela DATA EAST, construída em torno de partidas de pool em estilo arcade e desafios de trick shots, mais do que de uma simulação completa. Começou com Side Pocket (1986, Arcade), depois chegou à NES, Game Boy, SNES, Mega Drive, Game Gear e mais tarde WonderSwan.
+
+As versões mais conhecidas são o jogo arcade original e as suas adaptações 16-bit, que acrescentaram uma apresentação revista mantendo a estrutura rápida e orientada para a pontuação. A série continuou depois no Japão com Side Pocket 3 (1997, PlayStation, Saturn), uma continuação de bilhar mais moderna com gráficos poligonais.</CustomColDescription>
+
+<CustomColDescription lang="de">Side Pocket ist eine Billardspiel-Sammlung von DATA EAST, aufgebaut um Arcade-Pool und Trickstoß-Herausforderungen statt um eine vollständige Simulation. Sie begann mit Side Pocket (1986, Arcade) und erschien danach für NES, Game Boy, SNES, Mega Drive, Game Gear und später WonderSwan.
+
+Die bekanntesten Versionen sind das ursprüngliche Arcade-Spiel und seine 16-Bit-Umsetzungen, die eine überarbeitete Präsentation ergänzten und zugleich die schnelle, punktorientierte Struktur beibehielten. Die Reihe wurde später in Japan mit Side Pocket 3 (1997, PlayStation, Saturn) fortgesetzt, einem moderneren Billard-Nachfolger mit polygonaler Grafik.</CustomColDescription>
+
+<CustomColDescription lang="ru">Side Pocket - это коллекция игр о бильярде, созданная DATA EAST и построенная вокруг аркадного пула и испытаний на trick shots, а не полноценной симуляции. Серия началась с Side Pocket (1986, Arcade), затем вышла на NES, Game Boy, SNES, Mega Drive, Game Gear и позже на WonderSwan.
+
+Самыми известными версиями остаются оригинальная аркадная игра и её 16-bit адаптации, добавившие обновлённую подачу при сохранении быстрого игрового темпа и структуры, завязанной на счёте. Позже серия продолжилась в Японии с Side Pocket 3 (1997, PlayStation, Saturn), более современным бильярдным продолжением с полигональной графикой.</CustomColDescription>
+
+<CustomColDescription lang="pl">Side Pocket to kolekcja gier bilardowych stworzona przez DATA EAST, oparta bardziej na arcade’owym poolu i wyzwaniach trick shot niż na pełnej symulacji. Zaczęła się od Side Pocket (1986, Arcade), a następnie trafiła na NES, Game Boy, SNES, Mega Drive, Game Gear i później WonderSwan.
+
+Najbardziej znane wersje to oryginalna gra arcade oraz jej 16-bit adaptacje, które dodały odświeżoną oprawę, zachowując szybkie tempo i strukturę nastawioną na wynik. Seria była później kontynuowana w Japonii przez Side Pocket 3 (1997, PlayStation, Saturn), nowocześniejszą kontynuację bilardową z grafiką poligonalną.</CustomColDescription>
+
+<CustomColDescription lang="ja">Side Pocketは、DATA EASTが手がけたビリヤードゲームのコレクションで、フルシミュレーションではなく、arcadeスタイルのpoolとtrick shotチャレンジを軸としている。始まりはSide Pocket (1986, Arcade)で、その後NES、Game Boy、SNES、Mega Drive、Game Gear、さらに後年WonderSwanへ展開された。
+
+代表的なのはオリジナルのアーケード版と16-bit世代の家庭用移植版で、テンポの速いスコア重視の構成を保ちながら演出面が強化された。その後シリーズは、日本でSide Pocket 3 (1997, PlayStation, Saturn)へ続き、ポリゴン表現を取り入れたより現代的なビリヤード作品となった。</CustomColDescription>
+
+</variables>
+</theme>

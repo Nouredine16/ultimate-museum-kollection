@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Adventure</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Aventure</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Aventura</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Avventura</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Aventura</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Abenteuer</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Приключение</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Przygodowe</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">アドベンチャー</AutoColName>
+
+
+<AutoColDescription>Here is a collection of all the games of this genre, from all the systems you have on this machine.</AutoColDescription>
+
+<AutoColDescription lang="it">Ecco una raccolta di tutti i giochi di questo genere, da tutti i sistemi presenti su questa macchina.</AutoColDescription>
+
+<AutoColDescription lang="fr">Voici une collection de tous les jeux de ce genre, de tous les systèmes sur cette machine.</AutoColDescription>
+
+<AutoColDescription lang="de">Hier ist eine Sammlung aller Spiele dieses Genres von allen Systemen auf diesem Rechner.</AutoColDescription>
+
+<AutoColDescription lang="es">Aquí tienes una recopilación de todos los juegos de este género, de todos los sistemas de esta máquina.</AutoColDescription>
+
+<AutoColDescription lang="ru">Здесь собраны все игры этого жанра, со всех систем на этой машине.</AutoColDescription>
+
+<AutoColDescription lang="pl">Oto zbiór wszystkich gier z tego gatunku, ze wszystkich systemów na tej maszynie.</AutoColDescription>
+
+<AutoColDescription lang="pt">Esta é a coleção de todos os jogos deste gênero, de todos os sistemas nesta máquina.</AutoColDescription>
+
+<AutoColDescription lang="ca">Aquests jocs es caracteritzen per l'exploració, la investigació, la resolució de puzles, la interacció amb personatges i el progrés de manera lineal i centrada en la trama del joc.</AutoColDescription>
+
+<AutoColDescription lang="eu">Joko hauek esplorazioarekin, ikerketarekin, puzzle-en ebazpenarekin, pertsonaien arteko interakzioarekin eta jokoaren plotan zentratutako progresio linealarekin ezaugarritzen dira.</AutoColDescription>
+
+<AutoColDescription lang="zh">这些游戏以探索、调查、解谜、与角色互动和线性进展为特点，重点关注游戏情节。</AutoColDescription>
+
+<AutoColDescription lang="ja">これらのゲームは、探索、調査、パズルの解決、キャラクターとのインタラクション、プロットに焦点を当てた線形の進行によって特徴付けられています。</AutoColDescription>
+
+<AutoColDescription lang="nl">Auto gamelist. Een avonturenspel is een videospel waarin de speler de rol aanneemt van een hoofdpersoon in een interactief verhaal, gedreven door exploratie en/of het oplossen van puzzels.</AutoColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Goonies</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Warner Bros.</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>The Goonies is a game collection based on the 1985 film, spread across a few distinct adaptations rather than one long standalone series. The best-known titles are The Goonies (1985) on home computers, Konami's The Goonies (1986) on Famicom and MSX, and The Goonies II (1987) on NES, which remains the most familiar entry outside Japan.</CustomColDescription>
+
+<CustomColDescription lang="fr">The Goonies est une collection de jeux basée sur le film de 1985, répartie entre quelques adaptations distinctes plutôt qu'une longue série vidéoludique autonome. Les titres les plus connus sont The Goonies (1985) sur micro-ordinateurs, The Goonies (1986) de Konami sur Famicom et MSX, et The Goonies II (1987) sur NES, qui reste l'épisode le plus familier hors du Japon.</CustomColDescription>
+
+<CustomColDescription lang="es">The Goonies es una colección de juegos basada en la película de 1985, repartida entre varias adaptaciones distintas más que en una larga serie independiente de videojuegos. Las entregas más conocidas son The Goonies (1985) en ordenadores domésticos, The Goonies (1986) de Konami en Famicom y MSX, y The Goonies II (1987) en NES, que sigue siendo la entrada más familiar fuera de Japón.</CustomColDescription>
+
+<CustomColDescription lang="it">The Goonies è una raccolta di giochi basata sul film del 1985, distribuita tra alcuni adattamenti distinti più che in una lunga serie videoludica autonoma. I titoli più noti sono The Goonies (1985) su home computer, The Goonies (1986) di Konami su Famicom e MSX, e The Goonies II (1987) su NES, che resta l'episodio più familiare fuori dal Giappone.</CustomColDescription>
+
+<CustomColDescription lang="pt">The Goonies é uma coleção de jogos baseada no filme de 1985, espalhada por algumas adaptações distintas em vez de uma longa série autónoma de videojogos. Os títulos mais conhecidos são The Goonies (1985) em computadores domésticos, The Goonies (1986) da Konami na Famicom e MSX, e The Goonies II (1987) na NES, que continua a ser a entrada mais familiar fora do Japão.</CustomColDescription>
+
+<CustomColDescription lang="de">The Goonies ist eine Spielesammlung auf Basis des Films von 1985, verteilt auf einige unterschiedliche Adaptionen statt auf eine lange eigenständige Videospielreihe. Die bekanntesten Titel sind The Goonies (1985) auf Heimcomputern, Konamis The Goonies (1986) auf Famicom und MSX sowie The Goonies II (1987) auf NES, das außerhalb Japans am bekanntesten geblieben ist.</CustomColDescription>
+
+<CustomColDescription lang="ru">The Goonies - это игровая коллекция, основанная на фильме 1985 года и состоящая из нескольких отдельных адаптаций, а не одной длинной самостоятельной серии. Самые известные игры - The Goonies (1985) для домашних компьютеров, The Goonies (1986) от Konami для Famicom и MSX, а также The Goonies II (1987) для NES, которая остаётся самой узнаваемой за пределами Японии.</CustomColDescription>
+
+<CustomColDescription lang="pl">The Goonies to kolekcja gier oparta na filmie z 1985 roku, rozłożona na kilka odrębnych adaptacji zamiast jednej długiej, samodzielnej serii gier. Najbardziej znane tytuły to The Goonies (1985) na komputery domowe, The Goonies (1986) od Konami na Famicom i MSX oraz The Goonies II (1987) na NES, które pozostaje najbardziej rozpoznawalną odsłoną poza Japonią.</CustomColDescription>
+
+<CustomColDescription lang="nl">The Goonies is een gamecollectie gebaseerd op de film uit 1985, verspreid over enkele afzonderlijke adaptaties in plaats van één lange zelfstandige gamereeks. De bekendste titels zijn The Goonies (1985) op homecomputers, Konami's The Goonies (1986) op Famicom en MSX, en The Goonies II (1987) op NES, dat buiten Japan het bekendst is gebleven.</CustomColDescription>
+
+<CustomColDescription lang="ja">The Gooniesは、1985年の映画をもとにしたゲームコレクションで、長く続く独立シリーズというより、いくつかの個別Adaptationに分かれて展開された作品群です。代表的なタイトルは、ホームコンピュータ向けのThe Goonies (1985)、FamicomとMSXのKonami版The Goonies (1986)、そしてNESのThe Goonies II (1987) で、日本国外ではとくにThe Goonies IIがもっともよく知られています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Xevious</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Xevious is a Namco vertical shooter series known for dual air-to-air and air-to-ground attacks, hidden bonuses and its early influence on scrolling arcade shooters. It began with Xevious (1983, arcade), later ported to NES, PC Engine, Atari 7800 and many home computers.
+
+The series continued with Super Xevious (1984, arcade), Xevious: Fardraut Saga (1988, MSX2, PC Engine) and Solvalou (1991, arcade), which reworked the setting with polygonal 3D visuals. Xevious 3D/G (1995, arcade, PS1) later updated the formula with 3D graphics while keeping the Solvalou fighter.</CustomColDescription>
+
+<CustomColDescription lang="fr">Xevious est une série de shoot 'em up verticaux de Namco connue pour ses attaques air-air et air-sol séparées, ses bonus cachés et son influence précoce sur les shooters arcade à scrolling. Elle débute avec Xevious (1983, arcade), ensuite porté sur NES, PC Engine, Atari 7800 et de nombreux ordinateurs domestiques.
+
+La série continue avec Super Xevious (1984, arcade), Xevious: Fardraut Saga (1988, MSX2, PC Engine) et Solvalou (1991, arcade), qui retravaille l'univers avec des visuels 3D polygonaux. Xevious 3D/G (1995, arcade, PS1) modernise ensuite la formule avec des graphismes 3D tout en gardant le chasseur Solvalou.</CustomColDescription>
+
+<CustomColDescription lang="es">Xevious es una serie de shooters verticales de Namco conocida por sus ataques separados aire-aire y aire-tierra, bonus ocultos y su influencia temprana en los shooters arcade con scroll. Comenzó con Xevious (1983, arcade), después convertido a NES, PC Engine, Atari 7800 y muchos ordenadores domésticos.
+
+La serie continuó con Super Xevious (1984, arcade), Xevious: Fardraut Saga (1988, MSX2, PC Engine) y Solvalou (1991, arcade), que reelaboró el escenario con visuales 3D poligonales. Xevious 3D/G (1995, arcade, PS1) actualizó después la fórmula con gráficos 3D mientras mantenía el caza Solvalou.</CustomColDescription>
+
+<CustomColDescription lang="it">Xevious è una serie di shooter verticali di Namco nota per attacchi separati aria-aria e aria-terra, bonus nascosti e la sua influenza iniziale sugli shooter arcade a scorrimento. Inizia con Xevious (1983, arcade), poi convertito per NES, PC Engine, Atari 7800 e molti home computer.
+
+La serie continua con Super Xevious (1984, arcade), Xevious: Fardraut Saga (1988, MSX2, PC Engine) e Solvalou (1991, arcade), che rielabora l'ambientazione con visuali 3D poligonali. Xevious 3D/G (1995, arcade, PS1) aggiorna poi la formula con grafica 3D mantenendo il caccia Solvalou.</CustomColDescription>
+
+<CustomColDescription lang="pt">Xevious é uma série de shooters verticais da Namco conhecida pelos ataques separados ar-ar e ar-terra, bónus escondidos e influência inicial nos shooters arcade com scrolling. Começou com Xevious (1983, arcade), depois convertido para NES, PC Engine, Atari 7800 e muitos computadores domésticos.
+
+A série continuou com Super Xevious (1984, arcade), Xevious: Fardraut Saga (1988, MSX2, PC Engine) e Solvalou (1991, arcade), que retrabalhou o cenário com visuais 3D poligonais. Xevious 3D/G (1995, arcade, PS1) atualizou depois a fórmula com gráficos 3D mantendo o caça Solvalou.</CustomColDescription>
+
+<CustomColDescription lang="de">Xevious ist eine vertikale Shooter-Serie von Namco, bekannt für getrennte Luft-Luft- und Luft-Boden-Angriffe, versteckte Boni und ihren frühen Einfluss auf scrollende Arcade-Shooter. Sie begann mit Xevious (1983, Arcade) und wurde später auf NES, PC Engine, Atari 7800 und viele Heimcomputer portiert.
+
+Die Serie wurde mit Super Xevious (1984, Arcade), Xevious: Fardraut Saga (1988, MSX2, PC Engine) und Solvalou (1991, Arcade) fortgesetzt, das die Welt mit polygonaler 3D-Grafik neu auslegte. Xevious 3D/G (1995, Arcade, PS1) modernisierte die Formel später mit 3D-Grafik und behielt den Solvalou-Jäger bei.</CustomColDescription>
+
+<CustomColDescription lang="ru">Xevious - это серия вертикальных shooters от Namco, известная отдельными атаками air-to-air и air-to-ground, скрытыми бонусами и ранним влиянием на scrolling arcade shooters. Она началась с Xevious (1983, arcade), позже перенесенной на NES, PC Engine, Atari 7800 и многие домашние компьютеры.
+
+Серия продолжилась Super Xevious (1984, arcade), Xevious: Fardraut Saga (1988, MSX2, PC Engine) и Solvalou (1991, arcade), где сеттинг был переработан с polygonal 3D visuals. Xevious 3D/G (1995, arcade, PS1) позже обновила формулу 3D-графикой, сохранив истребитель Solvalou.</CustomColDescription>
+
+<CustomColDescription lang="pl">Xevious to seria pionowych shooterów od Namco, znana z oddzielnych ataków air-to-air i air-to-ground, ukrytych bonusów oraz wczesnego wpływu na scrolling arcade shooters. Rozpoczęła się od Xevious (1983, arcade), później przeniesionego na NES, PC Engine, Atari 7800 i wiele komputerów domowych.
+
+Seria była kontynuowana przez Super Xevious (1984, arcade), Xevious: Fardraut Saga (1988, MSX2, PC Engine) i Solvalou (1991, arcade), które przerobiło świat z użyciem polygonal 3D visuals. Xevious 3D/G (1995, arcade, PS1) później odświeżyło formułę grafiką 3D, zachowując myśliwiec Solvalou.</CustomColDescription>
+
+<CustomColDescription lang="ja">Xeviousは、Namcoによる縦スクロールshooterシリーズで、air-to-airとair-to-groundの二重攻撃、隠しボーナス、scrolling arcade shootersへの初期の影響で知られる。Xevious (1983, arcade)から始まり、その後NES、PC Engine、Atari 7800、多くの家庭用コンピューターへ移植された。
+
+シリーズはSuper Xevious (1984, arcade)、Xevious: Fardraut Saga (1988, MSX2, PC Engine)、polygonal 3D visualsで世界観を再構成したSolvalou (1991, arcade)へ続いた。Xevious 3D/G (1995, arcade, PS1)は後に3Dグラフィックで形式を更新しつつ、Solvalou戦闘機を引き継いだ。</CustomColDescription>
+
+</variables>
+</theme>

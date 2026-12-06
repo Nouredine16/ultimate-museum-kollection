@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Guild of Thieves</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Magnetic Scrolls</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>The Guild of Thieves is a text adventure by Magnetic Scrolls, known for its detailed parser, illustrated locations and comic fantasy tone. The Guild of Thieves (1987, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) sends the player through a thieves' guild initiation full of puzzles and traps.
+
+It belongs to Magnetic Scrolls' adventure line alongside The Pawn (1985, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) and later titles such as Jinxter (1987, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC) and Corruption (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC).</CustomColDescription>
+
+<CustomColDescription lang="fr">The Guild of Thieves est une aventure textuelle de Magnetic Scrolls, connue pour son analyseur détaillé, ses lieux illustrés et son ton fantasy comique. The Guild of Thieves (1987, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) entraîne le joueur dans une initiation de guilde de voleurs pleine d'énigmes et de pièges.
+
+Elle appartient à la ligne d'aventures de Magnetic Scrolls aux côtés de The Pawn (1985, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) et de titres ultérieurs comme Jinxter (1987, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC) et Corruption (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC).</CustomColDescription>
+
+<CustomColDescription lang="es">The Guild of Thieves es una aventura de texto de Magnetic Scrolls, conocida por su parser detallado, sus localizaciones ilustradas y su tono de fantasía cómica. The Guild of Thieves (1987, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) lleva al jugador a una iniciación en un gremio de ladrones llena de puzles y trampas.
+
+Pertenece a la línea de aventuras de Magnetic Scrolls junto a The Pawn (1985, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) y títulos posteriores como Jinxter (1987, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC) y Corruption (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC).</CustomColDescription>
+
+<CustomColDescription lang="it">The Guild of Thieves è un'avventura testuale di Magnetic Scrolls, nota per il suo parser dettagliato, le ambientazioni illustrate e il tono fantasy comico. The Guild of Thieves (1987, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) porta il giocatore in un'iniziazione a una gilda di ladri piena di enigmi e trappole.
+
+Appartiene alla linea di avventure di Magnetic Scrolls insieme a The Pawn (1985, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) e a titoli successivi come Jinxter (1987, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC) e Corruption (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC).</CustomColDescription>
+
+<CustomColDescription lang="pt">The Guild of Thieves é uma aventura de texto da Magnetic Scrolls, conhecida pelo seu parser detalhado, locais ilustrados e tom de fantasia cómica. The Guild of Thieves (1987, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) leva o jogador por uma iniciação numa guilda de ladrões cheia de puzzles e armadilhas.
+
+Pertence à linha de aventuras da Magnetic Scrolls ao lado de The Pawn (1985, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) e de títulos posteriores como Jinxter (1987, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC) e Corruption (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC).</CustomColDescription>
+
+<CustomColDescription lang="de">The Guild of Thieves ist ein Textadventure von Magnetic Scrolls, bekannt für seinen detaillierten Parser, illustrierte Schauplätze und komischen Fantasy-Ton. The Guild of Thieves (1987, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) führt den Spieler durch eine Diebesgilden-Initiation voller Rätsel und Fallen.
+
+Es gehört zu Magnetic Scrolls' Adventure-Reihe neben The Pawn (1985, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) und späteren Titeln wie Jinxter (1987, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC) und Corruption (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC).</CustomColDescription>
+
+<CustomColDescription lang="ru">The Guild of Thieves - текстовое приключение от Magnetic Scrolls, известное подробным парсером, иллюстрированными локациями и комедийным фэнтезийным тоном. The Guild of Thieves (1987, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) проводит игрока через посвящение в гильдию воров, полное головоломок и ловушек.
+
+Игра относится к приключенческой линии Magnetic Scrolls вместе с The Pawn (1985, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) и более поздними играми, такими как Jinxter (1987, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC) и Corruption (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC).</CustomColDescription>
+
+<CustomColDescription lang="pl">The Guild of Thieves to tekstowa przygodówka od Magnetic Scrolls, znana ze szczegółowego parsera, ilustrowanych lokacji i komicznego tonu fantasy. The Guild of Thieves (1987, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) prowadzi gracza przez inicjację w gildii złodziei pełną zagadek i pułapek.
+
+Należy do linii przygodówek Magnetic Scrolls obok The Pawn (1985, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC) oraz późniejszych tytułów, takich jak Jinxter (1987, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC) i Corruption (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC).</CustomColDescription>
+
+<CustomColDescription lang="ja">The Guild of ThievesはMagnetic Scrollsによるテキストアドベンチャーで、詳細なパーサー、イラスト付きのロケーション、コミカルなファンタジー調で知られている。The Guild of Thieves (1987, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC)では、プレイヤーが謎解きと罠に満ちた盗賊ギルドの入団試験に挑む。
+
+これはMagnetic Scrollsのアドベンチャー系作品に属し、The Pawn (1985, Amiga, Atari ST, Amstrad CPC, Commodore 64, ZX Spectrum, PC)や、後のJinxter (1987, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC)、Corruption (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, PC)と並ぶ作品である。</CustomColDescription>
+
+</variables>
+</theme>

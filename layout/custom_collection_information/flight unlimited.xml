@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Flight Unlimited</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Looking Glass Studios</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Flight Unlimited is a civilian flight simulation series that began with Flight Unlimited (1995) on DOS, Windows and Mac, then continued with Flight Unlimited II (1997) and Flight Unlimited III (1999) on Windows. The first game focused on aerobatics, while the sequels shifted toward broader general aviation and free flight around detailed real-world regions, making it a short but notable 1990s simulation line rather than a large franchise.
+
+The series is mainly remembered for its advanced flight physics, realistic aircraft handling and its role as one of the clearest alternatives to Microsoft Flight Simulator in the late 1990s. The original game stood out for its aerobatic focus, while the two sequels expanded the formula with civilian flying, air traffic and larger environments.</CustomColDescription>
+
+<CustomColDescription lang="fr">Flight Unlimited est une série de simulation de vol civil commencée avec Flight Unlimited (1995) sur DOS, Windows et Mac, puis poursuivie avec Flight Unlimited II (1997) et Flight Unlimited III (1999) sur Windows. Le premier jeu était centré sur la voltige, tandis que les suites se sont orientées vers une aviation générale plus large et le vol libre au-dessus de régions réelles détaillées, ce qui en fait une courte mais notable lignée de simulation des années 1990 plutôt qu'une grande franchise.
+
+La série est surtout retenue pour sa physique de vol avancée, son pilotage réaliste et son rôle comme l'une des alternatives les plus claires à Microsoft Flight Simulator à la fin des années 1990. Le jeu original se distinguait par son orientation voltige, tandis que les deux suites ont élargi la formule avec le vol civil, le trafic aérien et des environnements plus vastes.</CustomColDescription>
+
+<CustomColDescription lang="es">Flight Unlimited es una serie de simulación de vuelo civil iniciada con Flight Unlimited (1995) en DOS, Windows y Mac, y continuada con Flight Unlimited II (1997) y Flight Unlimited III (1999) en Windows. El primer juego se centraba en la acrobacia aérea, mientras que las secuelas se desplazaron hacia una aviación general más amplia y el vuelo libre sobre regiones reales detalladas, lo que la convierte en una línea breve pero notable de simulación de los años 1990 más que en una gran franquicia.
+
+La serie se recuerda sobre todo por su avanzada física de vuelo, su manejo realista de aeronaves y su papel como una de las alternativas más claras a Microsoft Flight Simulator a finales de los años 1990. El juego original destacó por su enfoque en la acrobacia, mientras que las dos secuelas ampliaron la fórmula con vuelo civil, tráfico aéreo y entornos más grandes.</CustomColDescription>
+
+<CustomColDescription lang="it">Flight Unlimited è una serie di simulazione di volo civile iniziata con Flight Unlimited (1995) su DOS, Windows e Mac, poi proseguita con Flight Unlimited II (1997) e Flight Unlimited III (1999) su Windows. Il primo gioco era incentrato sul volo acrobatico, mentre i seguiti si spostarono verso un'aviazione generale più ampia e il volo libero sopra regioni reali dettagliate, rendendola una linea breve ma notevole della simulazione degli anni 1990 più che una grande franchise.
+
+La serie è ricordata soprattutto per la sua fisica di volo avanzata, la gestione realistica degli aerei e il suo ruolo come una delle alternative più evidenti a Microsoft Flight Simulator alla fine degli anni 1990. Il gioco originale si distingueva per il focus sulla acrobazia, mentre i due seguiti ampliarono la formula con volo civile, traffico aereo e ambienti più estesi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Flight Unlimited é uma série de simulação de voo civil iniciada com Flight Unlimited (1995) em DOS, Windows e Mac, e continuada com Flight Unlimited II (1997) e Flight Unlimited III (1999) em Windows. O primeiro jogo focava-se na acrobacia aérea, enquanto as sequelas se deslocaram para uma aviação geral mais ampla e para o voo livre sobre regiões reais detalhadas, tornando-a uma linha curta mas marcante da simulação dos anos 1990 em vez de uma grande franquia.
+
+A série é sobretudo lembrada pela sua física de voo avançada, pelo manuseamento realista das aeronaves e pelo seu papel como uma das alternativas mais claras a Microsoft Flight Simulator no final dos anos 1990. O jogo original destacou-se pelo foco na acrobacia, enquanto as duas sequelas expandiram a fórmula com voo civil, tráfego aéreo e ambientes mais vastos.</CustomColDescription>
+
+<CustomColDescription lang="de">Flight Unlimited ist eine zivile Flugsimulationsreihe, die mit Flight Unlimited (1995) auf DOS, Windows und Mac begann und später mit Flight Unlimited II (1997) und Flight Unlimited III (1999) auf Windows fortgesetzt wurde. Das erste Spiel konzentrierte sich auf Kunstflug, während sich die Fortsetzungen stärker auf allgemeine zivile Luftfahrt und freies Fliegen über detaillierte reale Regionen ausrichteten, wodurch die Reihe eher zu einer kurzen, aber bemerkenswerten Simulationslinie der 1990er als zu einer großen Franchise wurde.
+
+Die Reihe ist vor allem für ihre fortschrittliche Flugphysik, ihr realistisches Flugverhalten und ihre Rolle als eine der klarsten Alternativen zu Microsoft Flight Simulator in den späten 1990er Jahren bekannt. Das Originalspiel fiel durch seinen Kunstflugfokus auf, während die beiden Fortsetzungen die Formel mit zivilem Flugbetrieb, Luftverkehr und größeren Umgebungen erweiterten.</CustomColDescription>
+
+<CustomColDescription lang="ru">Flight Unlimited - это серия симуляторов гражданской авиации, начавшаяся с Flight Unlimited (1995) на DOS, Windows и Mac, а затем продолженная в Flight Unlimited II (1997) и Flight Unlimited III (1999) на Windows. Первая игра была сосредоточена на пилотаже, тогда как продолжения сместились в сторону более широкой гражданской авиации и свободных полётов над детализированными реальными регионами, так что это скорее короткая, но заметная линия симуляторов 1990-х, чем большая франшиза.
+
+Серия прежде всего запомнилась продвинутой физикой полёта, реалистичным управлением самолётами и своей ролью как одной из самых явных альтернатив Microsoft Flight Simulator в конце 1990-х. Оригинальная игра выделялась акцентом на высший пилотаж, а две последующие части расширили формулу за счёт гражданских полётов, воздушного трафика и более крупных окружений.</CustomColDescription>
+
+<CustomColDescription lang="pl">Flight Unlimited to seria symulatorów lotnictwa cywilnego zapoczątkowana przez Flight Unlimited (1995) na DOS, Windows i Mac, a następnie rozwinięta w Flight Unlimited II (1997) i Flight Unlimited III (1999) na Windows. Pierwsza gra skupiała się na akrobacji lotniczej, podczas gdy kontynuacje przesunęły się w stronę szerszego lotnictwa ogólnego i swobodnego latania nad szczegółowo odwzorowanymi prawdziwymi regionami, co czyni ją raczej krótką, ale znaczącą linią symulatorów lat 1990 niż dużą franczyzą.
+
+Seria jest przede wszystkim pamiętana za zaawansowaną fizykę lotu, realistyczne prowadzenie samolotów i rolę jednej z najwyraźniejszych alternatyw dla Microsoft Flight Simulator pod koniec lat 1990. Oryginalna gra wyróżniała się naciskiem na akrobację, a dwie kolejne części rozszerzyły formułę o lotnictwo cywilne, ruch lotniczy i większe środowiska.</CustomColDescription>
+
+<CustomColDescription lang="nl">Flight Unlimited is een civiele vluchtsimulatiereeks die begon met Flight Unlimited (1995) op DOS, Windows en Mac en later werd voortgezet met Flight Unlimited II (1997) en Flight Unlimited III (1999) op Windows. De eerste game was gericht op kunstvluchten, terwijl de vervolgen meer opschoven naar bredere algemene luchtvaart en vrij vliegen boven gedetailleerde echte regio's, waardoor het eerder een korte maar opvallende simulatielijn uit de jaren 1990 is dan een grote franchise.
+
+De reeks wordt vooral herinnerd om haar geavanceerde vluchtfysica, realistische vliegtuigbesturing en haar rol als een van de duidelijkste alternatieven voor Microsoft Flight Simulator aan het einde van de jaren 1990. De originele game viel op door haar kunstvluchtfocus, terwijl de twee vervolgen de formule uitbreidden met burgerluchtvaart, luchtverkeer en grotere omgevingen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Flight Unlimitedは、DOS、Windows、MacのFlight Unlimited (1995) から始まり、その後WindowsのFlight Unlimited II (1997) とFlight Unlimited III (1999) へと続いた民間飛行シミュレーションシリーズです。第1作は曲技飛行を中心にしていましたが、続編ではより広い一般航空や、実在地域を再現した詳細な空域での自由飛行へと方向が広がり、大規模なフランチャイズというよりは1990年代を代表する短いながらも印象的なシミュレーション系統となりました。
+
+このシリーズは、高度な飛行物理演算、リアルな操縦感覚、そして1990年代後半におけるMicrosoft Flight Simulatorの代表的な対抗作のひとつとして主に知られています。オリジナル作は曲技飛行重視で際立ち、続く2作は民間飛行、航空交通、より大きな環境によってその方式を広げました。</CustomColDescription>
+
+</variables>
+</theme>

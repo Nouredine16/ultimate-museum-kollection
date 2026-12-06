@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>fr</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>Lutro is an experimental lua game framework that follows the LOVE API.
+Lutro games can be played with LibRetro/RetroArch through the Lutro core.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Lutro jest eksperymentalnym frameworkiem gier lua, który podąża za LOVE API. Gry Lutro mogą być odtwarzane z LibRetro/RetroArch poprzez rdzeń Lutro.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Находящаяся в разработке повторная реализация Love 2D, написанная на Lua и реализованная как ядро Libretro. С Lutro можно легко создавать игры на Lua, не зная "C" или необходимости компилировать какой-либо код.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Lutro es un framework experimental de juegos en lua que sigue la API LOVE.
+Los juegos de Lutro se pueden jugar con LibRetro/RetroArch a través del núcleo de Lutro.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Lutro ist ein experimentelles Lua-Spiel-Framework, das der LOVE-API folgt.
+Lutro-Spiele können mit LibRetro/RetroArch über den Lutro-Kern gespielt werden.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Lutro est un cadre de jeu expérimental en Lua qui suit l'API LOVE.
+Les jeux Lutro peuvent être joués avec LibRetro/RetroArch à travers le noyau Lutro.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Lutro è un framework di gioco lua sperimentale che segue le API LOVE.
+I giochi di Lutro possono essere giocati con LibRetro/RetroArch attraverso il core di Lutro.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Lutro é um framework de jogos experimental Lua que segue a API LOVE. Jogos Lutro podem ser jogados com LibRetro/RetroArch através do núcleo Lutro.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Lutro is een experimenteel lua spelkader voor libretro dat de LÖVE API volgt.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">Lutroは、LÖVE APIに従ったlibretro用の実験的なluaゲームフレームワークです。</SystemDescription>
+
+</variables>
+</theme>

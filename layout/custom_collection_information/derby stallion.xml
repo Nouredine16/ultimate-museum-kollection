@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Derby Stallion</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>ASCII</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Derby Stallion is a Japanese horse-racing simulation series by ASCII and ParityBit, focused on breeding, training, race selection and long-term stable management.
+
+Derby Stallion: Zenkoku-ban (1992, Famicom) established the formula after the original Best Keiba Derby Stallion (1991, Famicom). Derby Stallion 96 (1996, Super Famicom), Derby Stallion 64 (2001, Nintendo 64), Derby Stallion Advance (2002, Game Boy Advance), Derby Stallion DS (2008, DS) and Derby Stallion (2020, Switch) continued the series across later systems.
+
+The series became a major name in Japanese management games by turning bloodlines, race schedules and betting-style analysis into a long-form simulation. Its influence also led to related entries and portable versions, while keeping a more statistical style than arcade horse-racing games.</CustomColDescription>
+
+<CustomColDescription lang="fr">Derby Stallion est une série japonaise de simulation de courses hippiques par ASCII et ParityBit, centrée sur l’élevage, l’entraînement, le choix des courses et la gestion d’écurie à long terme.
+
+Derby Stallion: Zenkoku-ban (1992, Famicom) a établi la formule après le Best Keiba Derby Stallion original (1991, Famicom). Derby Stallion 96 (1996, Super Famicom), Derby Stallion 64 (2001, Nintendo 64), Derby Stallion Advance (2002, Game Boy Advance), Derby Stallion DS (2008, DS) et Derby Stallion (2020, Switch) ont poursuivi la série sur les systèmes suivants.
+
+La série est devenue un nom majeur des jeux de gestion japonais en transformant lignées, calendriers de courses et analyse de type pari en simulation longue durée. Son influence a aussi mené à des épisodes liés et à des versions portables, tout en gardant un style plus statistique que les jeux de courses hippiques arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">Derby Stallion es una serie japonesa de simulación de carreras de caballos de ASCII y ParityBit, centrada en la cría, el entrenamiento, la selección de carreras y la gestión de establos a largo plazo.
+
+Derby Stallion: Zenkoku-ban (1992, Famicom) estableció la fórmula después del Best Keiba Derby Stallion original (1991, Famicom). Derby Stallion 96 (1996, Super Famicom), Derby Stallion 64 (2001, Nintendo 64), Derby Stallion Advance (2002, Game Boy Advance), Derby Stallion DS (2008, DS) y Derby Stallion (2020, Switch) continuaron la serie en sistemas posteriores.
+
+La serie se convirtió en un nombre importante dentro de los juegos japoneses de gestión al transformar líneas de sangre, calendarios de carreras y análisis de estilo apuesta en una simulación de largo recorrido. Su influencia también llevó a entregas relacionadas y versiones portátiles, manteniendo un estilo más estadístico que los juegos arcade de carreras de caballos.</CustomColDescription>
+
+<CustomColDescription lang="it">Derby Stallion è una serie giapponese di simulazione di corse ippiche di ASCII e ParityBit, incentrata su allevamento, allenamento, scelta delle gare e gestione a lungo termine della scuderia.
+
+Derby Stallion: Zenkoku-ban (1992, Famicom) stabilì la formula dopo l’originale Best Keiba Derby Stallion (1991, Famicom). Derby Stallion 96 (1996, Super Famicom), Derby Stallion 64 (2001, Nintendo 64), Derby Stallion Advance (2002, Game Boy Advance), Derby Stallion DS (2008, DS) e Derby Stallion (2020, Switch) continuarono la serie sui sistemi successivi.
+
+La serie divenne un nome importante nei giochi di gestione giapponesi trasformando linee di sangue, calendari di corse e analisi in stile scommessa in una simulazione di lungo periodo. La sua influenza portò anche a episodi collegati e versioni portatili, mantenendo uno stile più statistico rispetto ai giochi arcade di corse ippiche.</CustomColDescription>
+
+<CustomColDescription lang="pt">Derby Stallion é uma série japonesa de simulação de corridas de cavalos da ASCII e da ParityBit, focada em criação, treinamento, escolha de corridas e gestão de estábulo a longo prazo.
+
+Derby Stallion: Zenkoku-ban (1992, Famicom) estabeleceu a fórmula após o Best Keiba Derby Stallion original (1991, Famicom). Derby Stallion 96 (1996, Super Famicom), Derby Stallion 64 (2001, Nintendo 64), Derby Stallion Advance (2002, Game Boy Advance), Derby Stallion DS (2008, DS) e Derby Stallion (2020, Switch) continuaram a série em sistemas posteriores.
+
+A série se tornou um nome importante nos jogos japoneses de gestão ao transformar linhagens, calendários de corridas e análise em estilo de aposta em uma simulação de longo prazo. Sua influência também levou a entradas relacionadas e versões portáteis, mantendo um estilo mais estatístico do que os jogos arcade de corrida de cavalos.</CustomColDescription>
+
+<CustomColDescription lang="de">Derby Stallion ist eine japanische Pferderennsimulationsreihe von ASCII und ParityBit, ausgerichtet auf Zucht, Training, Rennauswahl und langfristiges Stallmanagement.
+
+Derby Stallion: Zenkoku-ban (1992, Famicom) legte die Formel nach dem ursprünglichen Best Keiba Derby Stallion (1991, Famicom) fest. Derby Stallion 96 (1996, Super Famicom), Derby Stallion 64 (2001, Nintendo 64), Derby Stallion Advance (2002, Game Boy Advance), Derby Stallion DS (2008, DS) und Derby Stallion (2020, Switch) führten die Reihe auf späteren Systemen fort.
+
+Die Reihe wurde zu einem wichtigen Namen japanischer Managementspiele, indem sie Blutlinien, Rennkalender und wettartige Analyse in eine Langzeitsimulation verwandelte. Ihr Einfluss führte auch zu verwandten Einträgen und Handheld-Versionen, während sie einen stärker statistischen Stil als Arcade-Pferderennspiele beibehielt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Derby Stallion - японская серия симуляторов скачек от ASCII и ParityBit, сосредоточенная на разведении, тренировках, выборе гонок и долгосрочном управлении конюшней.
+
+Derby Stallion: Zenkoku-ban (1992, Famicom) заложила формулу после оригинальной Best Keiba Derby Stallion (1991, Famicom). Derby Stallion 96 (1996, Super Famicom), Derby Stallion 64 (2001, Nintendo 64), Derby Stallion Advance (2002, Game Boy Advance), Derby Stallion DS (2008, DS) и Derby Stallion (2020, Switch) продолжили серию на более поздних системах.
+
+Серия стала важным именем среди японских управленческих игр, превратив родословные, расписания скачек и анализ в стиле ставок в долгосрочную симуляцию. Ее влияние также привело к связанным выпускам и портативным версиям, при этом сохранился более статистический стиль, чем в аркадных играх о скачках.</CustomColDescription>
+
+<CustomColDescription lang="pl">Derby Stallion to japońska seria symulacji wyścigów konnych od ASCII i ParityBit, skupiona na hodowli, treningu, wyborze wyścigów i długoterminowym zarządzaniu stajnią.
+
+Derby Stallion: Zenkoku-ban (1992, Famicom) ustanowiło formułę po oryginalnym Best Keiba Derby Stallion (1991, Famicom). Derby Stallion 96 (1996, Super Famicom), Derby Stallion 64 (2001, Nintendo 64), Derby Stallion Advance (2002, Game Boy Advance), Derby Stallion DS (2008, DS) i Derby Stallion (2020, Switch) kontynuowały serię na późniejszych systemach.
+
+Seria stała się ważną nazwą w japońskich grach menedżerskich, zmieniając rodowody, kalendarze wyścigów i analizę w stylu zakładów w długoterminową symulację. Jej wpływ doprowadził też do powiązanych odsłon i wersji przenośnych, przy zachowaniu bardziej statystycznego stylu niż w arcade’owych grach o wyścigach konnych.</CustomColDescription>
+
+<CustomColDescription lang="ja">Derby Stallionは、ASCIIとParityBitによる日本の競馬シミュレーションシリーズで、配合、調教、レース選択、長期的な厩舎運営を中心にしている。
+
+Derby Stallion: Zenkoku-ban (1992, Famicom)は、最初のBest Keiba Derby Stallion (1991, Famicom)の後に基本形を確立した。Derby Stallion 96 (1996, Super Famicom)、Derby Stallion 64 (2001, Nintendo 64)、Derby Stallion Advance (2002, Game Boy Advance)、Derby Stallion DS (2008, DS)、Derby Stallion (2020, Switch)が後のシステムでシリーズを続けた。
+
+このシリーズは、血統、レース日程、馬券的な分析を長期型シミュレーションに落とし込み、日本の経営ゲームにおける重要な作品となった。その影響は関連作や携帯機版にも広がり、アーケード系の競馬ゲームより統計的な作りを保っている。</CustomColDescription>
+
+</variables>
+</theme>

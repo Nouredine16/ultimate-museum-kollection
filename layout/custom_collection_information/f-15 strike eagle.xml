@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>F-15 Strike Eagle</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>MicroProse</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>F-15 Strike Eagle is a combat flight simulation series from MicroProse that began with F-15 Strike Eagle (1984), then continued with F-15 Strike Eagle II (1989) and F-15 Strike Eagle III (1992). Released across Atari 8-bit, Commodore 64, DOS, Amiga, Atari ST and other home systems, it became one of MicroProse's best-known military flight lines.
+
+The series is mainly remembered for bringing modern jet combat, mission-based progression and accessible cockpit simulation to home computers, with the first game designed by Sid Meier and the later sequels pushing the formula further on DOS and Amiga-era hardware.</CustomColDescription>
+
+<CustomColDescription lang="fr">F-15 Strike Eagle est une série de simulation de vol de combat de MicroProse commencée avec F-15 Strike Eagle (1984), puis poursuivie avec F-15 Strike Eagle II (1989) et F-15 Strike Eagle III (1992). Sortie sur Atari 8-bit, Commodore 64, DOS, Amiga, Atari ST et d'autres systèmes domestiques, elle est devenue l'une des lignes de simulation militaire les plus connues de MicroProse.
+
+La série est surtout retenue pour avoir apporté aux micro-ordinateurs le combat aérien moderne, une progression par missions et une simulation de cockpit accessible, le premier jeu étant conçu par Sid Meier et les suites développant davantage la formule à l'ère du DOS et de l'Amiga.</CustomColDescription>
+
+<CustomColDescription lang="es">F-15 Strike Eagle es una serie de simulación de vuelo de combate de MicroProse iniciada con F-15 Strike Eagle (1984), y continuada con F-15 Strike Eagle II (1989) y F-15 Strike Eagle III (1992). Lanzada en Atari 8-bit, Commodore 64, DOS, Amiga, Atari ST y otros sistemas domésticos, se convirtió en una de las líneas de simulación militar más conocidas de MicroProse.
+
+La serie se recuerda sobre todo por llevar el combate moderno de reactores, la progresión por misiones y una simulación de cabina accesible a los ordenadores domésticos, con el primer juego diseñado por Sid Meier y las secuelas ampliando la fórmula en la era de DOS y Amiga.</CustomColDescription>
+
+<CustomColDescription lang="it">F-15 Strike Eagle è una serie di simulazione di volo da combattimento di MicroProse iniziata con F-15 Strike Eagle (1984), poi proseguita con F-15 Strike Eagle II (1989) e F-15 Strike Eagle III (1992). Uscita su Atari 8-bit, Commodore 64, DOS, Amiga, Atari ST e altri sistemi domestici, è diventata una delle linee di simulazione militare più note di MicroProse.
+
+La serie è ricordata soprattutto per aver portato sui computer domestici il combattimento aereo moderno, la progressione a missioni e una simulazione del cockpit accessibile, con il primo gioco progettato da Sid Meier e i seguiti che ampliarono ulteriormente la formula nell'epoca DOS e Amiga.</CustomColDescription>
+
+<CustomColDescription lang="pt">F-15 Strike Eagle é uma série de simulação de voo de combate da MicroProse iniciada com F-15 Strike Eagle (1984), e continuada com F-15 Strike Eagle II (1989) e F-15 Strike Eagle III (1992). Lançada em Atari 8-bit, Commodore 64, DOS, Amiga, Atari ST e outros sistemas domésticos, tornou-se uma das linhas de simulação militar mais conhecidas da MicroProse.
+
+A série é sobretudo lembrada por ter levado aos computadores domésticos o combate moderno de jatos, a progressão por missões e uma simulação de cockpit acessível, com o primeiro jogo desenhado por Sid Meier e as sequelas a desenvolverem ainda mais a fórmula na era do DOS e do Amiga.</CustomColDescription>
+
+<CustomColDescription lang="de">F-15 Strike Eagle ist eine Kampfflug-Simulationsreihe von MicroProse, die mit F-15 Strike Eagle (1984) begann und später mit F-15 Strike Eagle II (1989) und F-15 Strike Eagle III (1992) fortgesetzt wurde. Sie erschien für Atari 8-bit, Commodore 64, DOS, Amiga, Atari ST und weitere Heimsysteme und wurde zu einer der bekanntesten militärischen Flugsimulationsreihen von MicroProse.
+
+Die Reihe ist vor allem dafür bekannt, modernen Jet-Kampf, missionsbasierten Fortschritt und eine zugängliche Cockpit-Simulation auf Heimcomputer gebracht zu haben. Das erste Spiel wurde von Sid Meier entworfen, und die späteren Fortsetzungen entwickelten die Formel auf DOS- und Amiga-Hardware weiter.</CustomColDescription>
+
+<CustomColDescription lang="ru">F-15 Strike Eagle - это серия боевых авиасимуляторов от MicroProse, начавшаяся с F-15 Strike Eagle (1984), а затем продолженная играми F-15 Strike Eagle II (1989) и F-15 Strike Eagle III (1992). Выходя на Atari 8-bit, Commodore 64, DOS, Amiga, Atari ST и других домашних системах, она стала одной из самых известных военных авиационных линеек MicroProse.
+
+Серия прежде всего запомнилась тем, что принесла на домашние компьютеры современный реактивный бой, прогрессию по миссиям и доступную симуляцию кабины, причём первая игра была создана Sid Meier, а последующие части развивали формулу дальше на железе эпохи DOS и Amiga.</CustomColDescription>
+
+<CustomColDescription lang="pl">F-15 Strike Eagle to seria symulatorów lotu bojowego od MicroProse, zapoczątkowana przez F-15 Strike Eagle (1984), a następnie rozwinięta w F-15 Strike Eagle II (1989) i F-15 Strike Eagle III (1992). Wydana na Atari 8-bit, Commodore 64, DOS, Amiga, Atari ST i inne domowe systemy, stała się jedną z najbardziej znanych wojskowych linii lotniczych MicroProse.
+
+Seria jest przede wszystkim pamiętana za przeniesienie na komputery domowe nowoczesnych walk odrzutowców, progresji opartej na misjach i przystępnej symulacji kokpitu, przy czym pierwszą grę zaprojektował Sid Meier, a późniejsze odsłony dalej rozwijały tę formułę na sprzęcie epoki DOS i Amigi.</CustomColDescription>
+
+<CustomColDescription lang="nl">F-15 Strike Eagle is een gevechtsvliegsimulatiereeks van MicroProse die begon met F-15 Strike Eagle (1984) en later werd voortgezet met F-15 Strike Eagle II (1989) en F-15 Strike Eagle III (1992). De reeks verscheen op Atari 8-bit, Commodore 64, DOS, Amiga, Atari ST en andere thuissystemen en werd een van de bekendste militaire vlieglijnen van MicroProse.
+
+De reeks wordt vooral herinnerd omdat ze moderne straaljagergevechten, missiegebonden voortgang en toegankelijke cockpitsimulatie naar thuiscomputers bracht, met de eerste game ontworpen door Sid Meier en de latere vervolgen die de formule verder uitbouwden op DOS- en Amiga-hardware.</CustomColDescription>
+
+<CustomColDescription lang="ja">F-15 Strike Eagleは、F-15 Strike Eagle (1984) から始まり、その後F-15 Strike Eagle II (1989) とF-15 Strike Eagle III (1992) へと続いたMicroProseの戦闘フライトシミュレーションシリーズです。Atari 8-bit、Commodore 64、DOS、Amiga、Atari STなどの家庭用システムで展開され、MicroProseを代表する軍用フライト系統のひとつになりました。
+
+このシリーズは、現代ジェット戦闘、ミッション制の進行、そして扱いやすいコックピットシミュレーションを家庭用コンピュータにもたらした作品群として主に知られています。第1作はSid Meierが設計し、その後の続編はDOSやAmiga時代のハードでさらにこの方式を発展させました。</CustomColDescription>
+
+</variables>
+</theme>

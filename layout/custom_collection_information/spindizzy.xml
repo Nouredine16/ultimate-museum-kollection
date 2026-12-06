@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Spindizzy</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Electric Dreams Software</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Spindizzy is Paul Shirley’s isometric action-puzzle line, built around guiding the probe Gerald across suspended ramps, narrow platforms and gravity-defying landscapes under time pressure. It began with Spindizzy (1986, Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Apple II), establishing the series’ Marble Madness-like mix of precision movement and exploration.
+
+The main follow-up was Spindizzy Worlds / Spindizzy II (1990, Amiga, Atari ST; later SNES, X68000, PC-98), which expanded the formula into a larger multi-world structure while keeping the same rotating probe and isometric puzzle design. Rather than a long-running franchise, Spindizzy is mainly defined by these two entries and their distinctive computer-era balance of arcade reflexes and spatial puzzle-solving.</CustomColDescription>
+
+<CustomColDescription lang="fr">Spindizzy est la lignée d’action-puzzle isométrique de Paul Shirley, construite autour de la sonde Gerald évoluant sur des rampes suspendues, des plateformes étroites et des paysages défiant la gravité sous contrainte de temps. Elle a commencé avec Spindizzy (1986, Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Apple II), en posant un mélange de déplacement précis et d’exploration proche de Marble Madness.
+
+Sa suite principale est Spindizzy Worlds / Spindizzy II (1990, Amiga, Atari ST ; plus tard SNES, X68000, PC-98), qui a élargi la formule à une structure en plusieurs mondes tout en conservant la même sonde rotative et le même design de puzzle isométrique. Plus qu’une longue franchise, Spindizzy reste surtout défini par ces deux épisodes et par leur équilibre typique de l’ère micro entre réflexes arcade et résolution spatiale.</CustomColDescription>
+
+<CustomColDescription lang="es">Spindizzy es la línea isométrica de acción y puzles de Paul Shirley, construida alrededor de guiar a la sonda Gerald por rampas suspendidas, plataformas estrechas y paisajes que desafían la gravedad bajo presión de tiempo. Comenzó con Spindizzy (1986, Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Apple II), estableciendo una mezcla de movimiento preciso y exploración cercana a Marble Madness.
+
+La secuela principal fue Spindizzy Worlds / Spindizzy II (1990, Amiga, Atari ST; más tarde SNES, X68000, PC-98), que amplió la fórmula hacia una estructura de varios mundos manteniendo la misma sonda giratoria y el mismo diseño de puzles isométricos. Más que una franquicia de largo recorrido, Spindizzy queda definido sobre todo por esas dos entregas y por su equilibrio característico de la era de los microordenadores entre reflejos arcade y resolución espacial.</CustomColDescription>
+
+<CustomColDescription lang="it">Spindizzy è la linea action-puzzle isometrica di Paul Shirley, costruita attorno alla guida della sonda Gerald su rampe sospese, piattaforme strette e paesaggi che sfidano la gravità sotto pressione di tempo. Iniziň con Spindizzy (1986, Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Apple II), fissando una miscela di movimento preciso ed esplorazione vicina a Marble Madness.
+
+Il seguito principale fu Spindizzy Worlds / Spindizzy II (1990, Amiga, Atari ST; più tardi SNES, X68000, PC-98), che ampliò la formula in una struttura a più mondi mantenendo la stessa sonda rotante e lo stesso design puzzle isometrico. Più che una lunga franchise, Spindizzy resta definito soprattutto da questi due episodi e dal loro equilibrio tipico dell’era computer tra riflessi arcade e risoluzione spaziale dei puzzle.</CustomColDescription>
+
+<CustomColDescription lang="pt">Spindizzy é a linha isométrica de ação e puzzles de Paul Shirley, construída em torno de guiar a sonda Gerald por rampas suspensas, plataformas estreitas e paisagens que desafiam a gravidade sob pressão de tempo. Começou com Spindizzy (1986, Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Apple II), estabelecendo uma mistura de movimento preciso e exploração próxima de Marble Madness.
+
+A continuação principal foi Spindizzy Worlds / Spindizzy II (1990, Amiga, Atari ST; mais tarde SNES, X68000, PC-98), que expandiu a fórmula para uma estrutura de vários mundos mantendo a mesma sonda rotativa e o mesmo design de puzzle isométrico. Mais do que uma longa franquia, Spindizzy é sobretudo definido por essas duas entradas e pelo seu equilíbrio característico da era dos computadores entre reflexos arcade e resolução espacial de puzzles.</CustomColDescription>
+
+<CustomColDescription lang="de">Spindizzy ist Paul Shirleys isometrische Action-Puzzle-Reihe, die darauf aufbaut, die Sonde Gerald unter Zeitdruck über schwebende Rampen, schmale Plattformen und schwerkraftwidrige Landschaften zu steuern. Sie begann mit Spindizzy (1986, Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Apple II) und etablierte die für die Reihe typische, an Marble Madness erinnernde Mischung aus präziser Bewegung und Erkundung.
+
+Der wichtigste Nachfolger war Spindizzy Worlds / Spindizzy II (1990, Amiga, Atari ST; später SNES, X68000, PC-98), das die Formel zu einer größeren Mehrwelten-Struktur ausbaute und dabei dieselbe rotierende Sonde und dasselbe isometrische Puzzle-Design beibehielt. Mehr als eine langlebige Franchise wird Spindizzy vor allem durch diese beiden Teile und ihre markante Computer-Ära-Balance aus Arcade-Reflexen und räumlichem Puzzle-Lösen geprägt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Spindizzy - это изометрическая action-puzzle линия Пола Ширли, построенная вокруг управления зондом Gerald по подвешенным рампам, узким платформам и пейзажам, бросающим вызов гравитации, под давлением времени. Она началась с Spindizzy (1986, Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Apple II), заложив характерное для серии сочетание точного движения и исследования в духе Marble Madness.
+
+Главным продолжением стала Spindizzy Worlds / Spindizzy II (1990, Amiga, Atari ST; позже SNES, X68000, PC-98), которая расширила формулу до многомировой структуры, сохранив тот же вращающийся зонд и тот же изометрический puzzle-дизайн. Больше чем длинная франшиза, Spindizzy в основном определяется этими двумя играми и их характерным для компьютерной эпохи балансом между arcade-рефлексами и пространственным решением головоломок.</CustomColDescription>
+
+<CustomColDescription lang="pl">Spindizzy to izometryczna linia action-puzzle Paula Shirleya, zbudowana wokół prowadzenia sondy Gerald po zawieszonych rampach, wąskich platformach i krajobrazach przeczących grawitacji pod presją czasu. Zaczęła się od Spindizzy (1986, Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Apple II), ustanawiając charakterystyczne dla serii połączenie precyzyjnego ruchu i eksploracji w stylu Marble Madness.
+
+Główną kontynuacją było Spindizzy Worlds / Spindizzy II (1990, Amiga, Atari ST; później SNES, X68000, PC-98), które rozszerzyło formułę do większej struktury wielu światów, zachowując tę samą obracającą się sondę i ten sam izometryczny projekt logiczny. Bardziej niż długa franczyza, Spindizzy definiują przede wszystkim te dwie odsłony i ich charakterystyczna dla ery komputerów równowaga między arcade’owymi refleksami a przestrzennym rozwiązywaniem zagadek.</CustomColDescription>
+
+<CustomColDescription lang="ja">Spindizzyは、Paul Shirleyによるアイソメトリック視点のアクションパズル作品群で、時間制限の中、Geraldという探査機を浮遊ランプや細い足場、重力に逆らう地形の上で導いていく内容です。Spindizzy (1986, Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Apple II) から始まり、Marble Madnessに近い精密な移動と探索の組み合わせを打ち立てました。
+
+主な続編はSpindizzy Worlds / Spindizzy II (1990, Amiga, Atari ST; のちにSNES, X68000, PC-98) で、同じ回転する探査機とアイソメトリックなパズル設計を保ちながら、より大きなマルチワールド構造へと広げました。長期シリーズというより、Spindizzyは主にこの2作品と、アーケード的反射神経と空間パズル解法のバランスという、当時のコンピュータゲームらしい個性によって特徴づけられます。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sokoban</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>Thinking Rabbit</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Sokoban is the box-pushing puzzle series created by Hiroyuki Imabayashi and Thinking Rabbit, built around moving crates through tight warehouse layouts without pulling them. It began with Sokoban (1982, NEC PC-8801), then spread widely through Japanese computers and consoles with official versions on Famicom Disk System, Game Boy and Mega Drive.
+
+Rather than changing the core formula, later entries expanded it through new level sets, editors and ports, while western releases such as Soko-Ban and console adaptations like Boxyboy and Shove It! helped make the concept internationally known. More than a single character-driven series, Sokoban became one of the defining templates for the entire box-pushing puzzle genre.</CustomColDescription>
+
+<CustomColDescription lang="fr">Sokoban est la série de puzzle à base de caisses poussées créée par Hiroyuki Imabayashi et Thinking Rabbit, construite autour du déplacement de caisses dans des entrepôts étroits sans pouvoir les tirer. Elle a commencé avec Sokoban (1982, NEC PC-8801), puis s’est largement diffusée sur les ordinateurs et consoles japonais avec des versions officielles sur Famicom Disk System, Game Boy et Mega Drive.
+
+Plutôt que de changer sa formule de base, les épisodes suivants l’ont développée avec de nouveaux ensembles de niveaux, des éditeurs et des portages, tandis que des sorties occidentales comme Soko-Ban et des adaptations console comme Boxyboy et Shove It! ont contribué à faire connaître le concept à l’international. Plus qu’une série centrée sur un personnage, Sokoban est devenu l’un des modèles fondateurs du genre du puzzle à caisses.</CustomColDescription>
+
+<CustomColDescription lang="es">Sokoban es la serie de puzles de empujar cajas creada por Hiroyuki Imabayashi y Thinking Rabbit, construida en torno a mover cajas por estrechos almacenes sin poder arrastrarlas. Comenzó con Sokoban (1982, NEC PC-8801), y luego se extendió ampliamente por ordenadores y consolas japonesas con versiones oficiales en Famicom Disk System, Game Boy y Mega Drive.
+
+En lugar de cambiar la fórmula central, las entregas posteriores la ampliaron con nuevos conjuntos de niveles, editores y conversiones, mientras que lanzamientos occidentales como Soko-Ban y adaptaciones de consola como Boxyboy y Shove It! ayudaron a hacer conocido el concepto a nivel internacional. Más que una serie centrada en un personaje, Sokoban se convirtió en una de las plantillas fundamentales de todo el género de puzles de empujar cajas.</CustomColDescription>
+
+<CustomColDescription lang="it">Sokoban è la serie di puzzle con casse da spingere creata da Hiroyuki Imabayashi e Thinking Rabbit, costruita attorno allo spostamento di casse in magazzini stretti senza possibilità di tirarle. Iniziň con Sokoban (1982, NEC PC-8801), poi si diffuse ampiamente tra computer e console giapponesi con versioni ufficiali su Famicom Disk System, Game Boy e Mega Drive.
+
+Più che cambiare la formula di base, i capitoli successivi la ampliarono con nuovi set di livelli, editor e conversioni, mentre uscite occidentali come Soko-Ban e adattamenti per console come Boxyboy e Shove It! contribuirono a rendere il concetto noto a livello internazionale. Più che una serie legata a un personaggio, Sokoban divenne uno dei modelli fondamentali per l’intero genere dei puzzle con casse da spingere.</CustomColDescription>
+
+<CustomColDescription lang="pt">Sokoban é a série de puzzles de empurrar caixas criada por Hiroyuki Imabayashi e Thinking Rabbit, construída em torno de mover caixotes por armazéns apertados sem os poder puxar. Começou com Sokoban (1982, NEC PC-8801), e depois espalhou-se amplamente pelos computadores e consoles japoneses com versões oficiais em Famicom Disk System, Game Boy e Mega Drive.
+
+Em vez de mudar a fórmula central, as entradas posteriores expandiram-na com novos conjuntos de níveis, editores e conversões, enquanto lançamentos ocidentais como Soko-Ban e adaptações para console como Boxyboy e Shove It! ajudaram a tornar o conceito conhecido internacionalmente. Mais do que uma série centrada numa personagem, Sokoban tornou-se um dos modelos definidores de todo o género de puzzles de empurrar caixas.</CustomColDescription>
+
+<CustomColDescription lang="de">Sokoban ist die von Hiroyuki Imabayashi und Thinking Rabbit geschaffene Kisten-Schiebe-Puzzle-Reihe, die darauf basiert, Kisten durch enge Lagerhaus-Layouts zu bewegen, ohne sie ziehen zu können. Sie begann mit Sokoban (1982, NEC PC-8801) und verbreitete sich dann mit offiziellen Versionen für Famicom Disk System, Game Boy und Mega Drive auf japanischen Computern und Konsolen.
+
+Statt die Grundformel zu verändern, erweiterten spätere Teile sie durch neue Level-Sets, Editoren und Portierungen, während westliche Veröffentlichungen wie Soko-Ban und Konsolenadaptionen wie Boxyboy und Shove It! dazu beitrugen, das Konzept international bekannt zu machen. Mehr als eine charaktergetriebene Reihe wurde Sokoban zu einer der prägenden Vorlagen für das gesamte Kisten-Schiebe-Puzzle-Genre.</CustomColDescription>
+
+<CustomColDescription lang="ru">Sokoban - это серия головоломок о толкании ящиков, созданная Hiroyuki Imabayashi и Thinking Rabbit, построенная вокруг перемещения ящиков по тесным складским лабиринтам без возможности тянуть их на себя. Она началась с Sokoban (1982, NEC PC-8801), а затем широко распространилась на японских компьютерах и консолях с официальными версиями для Famicom Disk System, Game Boy и Mega Drive.
+
+Поздние выпуски не меняли основную формулу, а расширяли её новыми наборами уровней, редакторами и портами, тогда как западные релизы вроде Soko-Ban и консольные адаптации вроде Boxyboy и Shove It! помогли сделать эту концепцию известной во всём мире. Вместо серии, завязанной на одном персонаже, Sokoban стал одним из определяющих шаблонов для всего жанра головоломок с толканием ящиков.</CustomColDescription>
+
+<CustomColDescription lang="pl">Sokoban to seria logiczna o pchaniu skrzyń stworzona przez Hiroyuki Imabayashi i Thinking Rabbit, oparta na przesuwaniu skrzyń przez ciasne magazynowe układy bez możliwości ich ciągnięcia. Zaczęła się od Sokoban (1982, NEC PC-8801), a potem szeroko rozprzestrzeniła się na japońskich komputerach i konsolach dzięki oficjalnym wersjom na Famicom Disk System, Game Boy i Mega Drive.
+
+Zamiast zmieniać podstawową formułę, późniejsze odsłony rozwijały ją przez nowe zestawy poziomów, edytory i porty, a zachodnie wydania takie jak Soko-Ban oraz konsolowe adaptacje jak Boxyboy i Shove It! pomogły rozsławić ten pomysł na świecie. Bardziej niż seria oparta na jednej postaci, Sokoban stał się jednym z najważniejszych wzorców dla całego gatunku gier o pchaniu skrzyń.</CustomColDescription>
+
+<CustomColDescription lang="ja">Sokobanは、Hiroyuki ImabayashiとThinking Rabbitによって生み出された箱押しパズルシリーズで、引くことのできない木箱を狭い倉庫の通路で押していくことを中心にしています。Sokoban (1982, NEC PC-8801) から始まり、その後はFamicom Disk System、Game Boy、Mega Driveなどの公式版を通じて日本のコンピュータや家庭用機へ広く広がりました。
+
+後の作品では基本ルール自体を変えるのではなく、新しいステージセット、エディタ、移植版によって内容が広げられました。また、西洋でのSoko-Banや、Boxyboy、Shove It!のような家庭用版も、この概念を国際的に知られるものにしました。単なるキャラクター中心のシリーズではなく、Sokobanは箱押しパズルというジャンル全体を代表する雛形のひとつになりました。</CustomColDescription>
+
+</variables>
+</theme>

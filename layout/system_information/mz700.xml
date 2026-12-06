@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Sharp MZ-700 is a home computer manufactured by Sharp, released in November 1982 in Japan and 1983 in Europe. It is the successor to the MZ-80K line and the first Sharp MZ computer without a built-in CRT monitor, adopting a flat keyboard-unit design that connected to an external TV or monitor, making it significantly cheaper and more portable than its predecessors.
+
+The MZ-700 features a Sharp LH0080A (Z80A-compatible) CPU at 3.55 MHz, 64 KB RAM, and a 40×25 character text display with 8 colors, introducing color output to the MZ-80K line for the first time. There is no true bitmap graphics mode; all graphics are achieved through block/semigraphic characters in the character generator ROM, giving an effective pseudo-graphics resolution of 80×50 pixels. Sound is a basic 1-bit beeper via an 8253 timer. Storage is via a built-in 1200-baud cassette interface.
+
+Like all MZ series computers, the MZ-700 follows the clean computer philosophy, with only a minimal monitor program (IPL) in ROM. BASIC and other languages must be loaded from cassette or disk.
+
+Model variants include the MZ-711, a base unit with keyboard only, no cassette and no plotter; the MZ-721, with keyboard and built-in cassette deck; and the MZ-731, with keyboard, built-in cassette deck and built-in 4-color plotter printer, a tiny pen plotter using four miniature ballpoint pens and a unique feature for a home computer of this era.
+
+The MZ-700 maintains strong backwards compatibility with the MZ-80K series, sharing the same memory map layout and cassette format. In the UK, the MZ-700 was the 10th best-selling home computer in 1983, praised for its build quality and reliable cassette loading.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Sharp MZ-700 to komputer domowy produkowany przez firmę Sharp, wydany w listopadzie 1982 roku w Japonii i w 1983 roku w Europie. Jest następcą linii MZ-80K i pierwszym komputerem Sharp MZ bez wbudowanego monitora CRT, wykorzystującym płaską konstrukcję jednostki z klawiaturą, podłączaną do zewnętrznego telewizora lub monitora, co czyniło go znacznie tańszym i bardziej przenośnym od poprzedników.
+
+MZ-700 ma procesor Sharp LH0080A zgodny z Z80A, taktowany zegarem 3,55 MHz, 64 KB RAM oraz tekstowy ekran 40×25 znaków w 8 kolorach, po raz pierwszy wprowadzając kolorowy obraz do linii MZ-80K. Nie ma prawdziwego trybu grafiki bitmapowej; cała grafika jest tworzona za pomocą znaków blokowych i semigraficznych z ROM generatora znaków, dając efektywną pseudograficzną rozdzielczość 80×50 pikseli. Dźwięk to podstawowy 1-bitowy beeper przez timer 8253. Nośnikiem danych jest wbudowany interfejs kasetowy 1200 bodów.
+
+Podobnie jak wszystkie komputery serii MZ, MZ-700 stosuje filozofię czystego komputera, z jedynie minimalnym programem monitora (IPL) w ROM. BASIC i inne języki muszą być ładowane z kasety lub dysku.
+
+Warianty modeli obejmują MZ-711, podstawową jednostkę z samą klawiaturą, bez magnetofonu i bez plotera; MZ-721, z klawiaturą i wbudowanym magnetofonem kasetowym; oraz MZ-731, z klawiaturą, wbudowanym magnetofonem i wbudowaną 4-kolorową drukarką ploterową, małym ploterem pisakowym używającym czterech miniaturowych długopisów, co było unikalną cechą komputera domowego tej epoki.
+
+MZ-700 zachowuje silną kompatybilność wsteczną z serią MZ-80K, współdzieląc ten sam układ mapy pamięci i format kaset. W Wielkiej Brytanii MZ-700 był 10. najlepiej sprzedającym się komputerem domowym w 1983 roku, chwalonym za jakość wykonania i niezawodne wczytywanie z kasety.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Sharp MZ-700 - домашний компьютер, выпускавшийся компанией Sharp и вышедший в ноябре 1982 года в Японии и в 1983 году в Европе. Он стал преемником линейки MZ-80K и первым компьютером Sharp MZ без встроенного ЭЛТ-монитора, получив плоский корпус с клавиатурным блоком, подключавшийся к внешнему телевизору или монитору, что делало его значительно дешевле и более портативным, чем предшественники.
+
+MZ-700 оснащен процессором Sharp LH0080A, совместимым с Z80A, с частотой 3,55 МГц, 64 КБ RAM и текстовым экраном 40×25 символов с 8 цветами, впервые добавив цветной вывод в линию MZ-80K. Настоящего растрового графического режима нет; вся графика создается через блочные и полуграфические символы в ROM генератора символов, что дает эффективное псевдографическое разрешение 80×50 пикселей. Звук представляет собой простой 1-битный beeper через таймер 8253. Для хранения данных используется встроенный кассетный интерфейс на 1200 бод.
+
+Как и все компьютеры серии MZ, MZ-700 следует философии чистого компьютера, имея в ROM только минимальную мониторную программу (IPL). BASIC и другие языки необходимо загружать с кассеты или диска.
+
+Варианты моделей включают MZ-711, базовый блок только с клавиатурой, без кассеты и без плоттера; MZ-721, с клавиатурой и встроенным кассетным магнитофоном; и MZ-731, с клавиатурой, встроенным кассетным магнитофоном и встроенным 4-цветным плоттерным принтером, маленьким перьевым плоттером с четырьмя миниатюрными шариковыми ручками, что было уникальной особенностью для домашнего компьютера той эпохи.
+
+MZ-700 сохраняет сильную обратную совместимость с серией MZ-80K, используя ту же схему карты памяти и формат кассет. В Великобритании MZ-700 был 10-м самым продаваемым домашним компьютером 1983 года, получившим похвалу за качество сборки и надежную загрузку с кассеты.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El Sharp MZ-700 es un ordenador doméstico fabricado por Sharp, lanzado en noviembre de 1982 en Japón y en 1983 en Europa. Es el sucesor de la línea MZ-80K y el primer ordenador Sharp MZ sin monitor CRT integrado, adoptando un diseño plano de unidad con teclado que se conectaba a un televisor o monitor externo, lo que lo hacía mucho más barato y portátil que sus predecesores.
+
+El MZ-700 cuenta con una CPU Sharp LH0080A compatible con Z80A a 3,55 MHz, 64 KB de RAM y una pantalla de texto de 40×25 caracteres con 8 colores, introduciendo por primera vez la salida en color en la línea MZ-80K. No existe un modo gráfico bitmap real; todos los gráficos se consiguen mediante caracteres de bloque y semigráficos en la ROM generadora de caracteres, dando una resolución pseudográfica efectiva de 80×50 píxeles. El sonido es un beeper básico de 1 bit mediante un temporizador 8253. El almacenamiento se realiza mediante una interfaz de casete integrada a 1200 baudios.
+
+Como todos los ordenadores de la serie MZ, el MZ-700 sigue la filosofía de ordenador limpio, con solo un programa monitor mínimo (IPL) en ROM. BASIC y otros lenguajes deben cargarse desde casete o disco.
+
+Las variantes del modelo incluyen el MZ-711, una unidad básica solo con teclado, sin casete y sin plotter; el MZ-721, con teclado y pletina de casete integrada; y el MZ-731, con teclado, pletina de casete integrada y una impresora plotter de 4 colores integrada, un pequeño plotter de pluma que utiliza cuatro bolígrafos miniatura y una característica única para un ordenador doméstico de esta época.
+
+El MZ-700 mantiene una fuerte compatibilidad retroactiva con la serie MZ-80K, compartiendo el mismo diseño de mapa de memoria y formato de casete. En el Reino Unido, el MZ-700 fue el 10.º ordenador doméstico más vendido de 1983, elogiado por su calidad de construcción y su carga fiable desde casete.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der Sharp MZ-700 ist ein von Sharp hergestellter Heimcomputer, der im November 1982 in Japan und 1983 in Europa erschien. Er ist der Nachfolger der MZ-80K-Reihe und der erste Sharp MZ Computer ohne eingebauten CRT-Monitor. Stattdessen verwendet er ein flaches Tastatureinheit-Design, das an einen externen Fernseher oder Monitor angeschlossen wurde, wodurch er deutlich günstiger und tragbarer war als seine Vorgänger.
+
+Der MZ-700 besitzt eine Sharp LH0080A CPU, Z80A-kompatibel, mit 3,55 MHz, 64 KB RAM und eine 40×25-Zeichen-Textanzeige mit 8 Farben, womit erstmals Farbausgabe in die MZ-80K-Linie eingeführt wurde. Einen echten Bitmap-Grafikmodus gibt es nicht; alle Grafiken werden über Block- und Semigrafikzeichen im Zeichengenerator-ROM erzeugt, was eine effektive Pseudografik-Auflösung von 80×50 Pixeln ergibt. Der Ton besteht aus einem einfachen 1-Bit-Beeper über einen 8253-Timer. Die Speicherung erfolgt über eine eingebaute 1200-Baud-Kassettenschnittstelle.
+
+Wie alle Computer der MZ-Serie folgt der MZ-700 der Philosophie des sauberen Computers, mit nur einem minimalen Monitorprogramm (IPL) im ROM. BASIC und andere Sprachen müssen von Kassette oder Diskette geladen werden.
+
+Zu den Modellvarianten gehören der MZ-711, eine Basiseinheit nur mit Tastatur, ohne Kassette und ohne Plotter; der MZ-721, mit Tastatur und eingebautem Kassettenlaufwerk; sowie der MZ-731, mit Tastatur, eingebautem Kassettenlaufwerk und eingebautem 4-Farben-Plotterdrucker, einem winzigen Stiftplotter mit vier Miniatur-Kugelschreibern und einer einzigartigen Funktion für einen Heimcomputer dieser Zeit.
+
+Der MZ-700 behält eine starke Abwärtskompatibilität zur MZ-80K-Serie bei und teilt sich denselben Speicherplan und dasselbe Kassettenformat. In Großbritannien war der MZ-700 1983 der zehntmeistverkaufte Heimcomputer und wurde für seine Verarbeitungsqualität und das zuverlässige Laden von Kassette gelobt.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le Sharp MZ-700 est un ordinateur domestique fabriqué par Sharp, sorti en novembre 1982 au Japon et en 1983 en Europe. Il succède à la gamme MZ-80K et devient le premier ordinateur Sharp MZ sans moniteur CRT intégré, adoptant un design plat en unité clavier qui se connecte à un téléviseur ou à un moniteur externe, ce qui le rend nettement moins cher et plus portable que ses prédécesseurs.
+
+Le MZ-700 dispose d’un processeur Sharp LH0080A compatible Z80A à 3,55 MHz, de 64 KB de RAM et d’un affichage texte 40×25 caractères en 8 couleurs, introduisant pour la première fois la sortie couleur dans la gamme MZ-80K. Il n’y a pas de véritable mode graphique bitmap ; tous les graphismes sont obtenus par des caractères blocs et semi-graphiques dans la ROM du générateur de caractères, donnant une résolution pseudo-graphique effective de 80×50 pixels. Le son est un simple beeper 1 bit via un timer 8253. Le stockage passe par une interface cassette intégrée à 1200 bauds.
+
+Comme tous les ordinateurs de la série MZ, le MZ-700 suit la philosophie du clean computer, avec seulement un programme moniteur minimal (IPL) en ROM. BASIC et les autres langages doivent être chargés depuis cassette ou disque.
+
+Les variantes de modèles incluent le MZ-711, unité de base avec clavier seulement, sans cassette et sans plotter ; le MZ-721, avec clavier et lecteur cassette intégré ; et le MZ-731, avec clavier, lecteur cassette intégré et imprimante plotter 4 couleurs intégrée, un minuscule traceur à stylos utilisant quatre mini-stylos à bille, une fonction unique pour un ordinateur domestique de cette époque.
+
+Le MZ-700 conserve une forte rétrocompatibilité avec la série MZ-80K, en partageant la même organisation de carte mémoire et le même format de cassette. Au Royaume-Uni, le MZ-700 fut le 10e ordinateur domestique le plus vendu en 1983, apprécié pour sa qualité de fabrication et la fiabilité de son chargement cassette.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Lo Sharp MZ-700 è un home computer prodotto da Sharp, uscito nel novembre 1982 in Giappone e nel 1983 in Europa. È il successore della linea MZ-80K e il primo computer Sharp MZ senza monitor CRT integrato, adottando un design piatto con unità tastiera collegata a un televisore o monitor esterno, che lo rese molto più economico e portatile dei suoi predecessori.
+
+L’MZ-700 è dotato di una CPU Sharp LH0080A compatibile con Z80A a 3,55 MHz, 64 KB di RAM e un display testuale 40×25 caratteri con 8 colori, introducendo per la prima volta l’uscita a colori nella linea MZ-80K. Non esiste un vero modo grafico bitmap; tutta la grafica è ottenuta tramite caratteri a blocchi e semigrafici nella ROM del generatore di caratteri, offrendo una risoluzione pseudografica effettiva di 80×50 pixel. L’audio è un semplice beeper a 1 bit tramite un timer 8253. L’archiviazione avviene tramite un’interfaccia cassette integrata a 1200 baud.
+
+Come tutti i computer della serie MZ, l’MZ-700 segue la filosofia del clean computer, con solo un programma monitor minimo (IPL) in ROM. BASIC e altri linguaggi devono essere caricati da cassetta o disco.
+
+Le varianti del modello includono l’MZ-711, unità base con sola tastiera, senza cassette e senza plotter; l’MZ-721, con tastiera e registratore a cassette integrato; e l’MZ-731, con tastiera, registratore a cassette integrato e stampante plotter a 4 colori integrata, un minuscolo plotter a penna che usa quattro penne a sfera miniaturizzate, una caratteristica unica per un home computer di quell’epoca.
+
+L’MZ-700 mantiene una forte compatibilità retroattiva con la serie MZ-80K, condividendo la stessa struttura della mappa di memoria e lo stesso formato cassette. Nel Regno Unito, l’MZ-700 fu il 10º home computer più venduto del 1983, apprezzato per la qualità costruttiva e per l’affidabilità del caricamento da cassetta.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O Sharp MZ-700 é um computador doméstico fabricado pela Sharp, lançado em novembro de 1982 no Japão e em 1983 na Europa. É o sucessor da linha MZ-80K e o primeiro computador Sharp MZ sem monitor CRT integrado, adotando um design plano em unidade de teclado que se conectava a uma TV ou monitor externo, tornando-o significativamente mais barato e mais portátil que seus antecessores.
+
+O MZ-700 possui uma CPU Sharp LH0080A compatível com Z80A a 3,55 MHz, 64 KB de RAM e uma tela de texto de 40×25 caracteres com 8 cores, introduzindo pela primeira vez a saída em cores na linha MZ-80K. Não há um modo gráfico bitmap real; todos os gráficos são obtidos por caracteres de bloco e semigráficos na ROM do gerador de caracteres, oferecendo uma resolução pseudográfica efetiva de 80×50 pixels. O som é um beeper básico de 1 bit por meio de um temporizador 8253. O armazenamento é feito por uma interface de cassete integrada de 1200 bauds.
+
+Como todos os computadores da série MZ, o MZ-700 segue a filosofia de computador limpo, com apenas um programa monitor mínimo (IPL) em ROM. BASIC e outras linguagens precisam ser carregados a partir de cassete ou disco.
+
+As variantes do modelo incluem o MZ-711, uma unidade básica apenas com teclado, sem cassete e sem plotter; o MZ-721, com teclado e gravador de cassete integrado; e o MZ-731, com teclado, gravador de cassete integrado e impressora plotter de 4 cores integrada, um pequeno plotter de caneta que usa quatro canetas esferográficas miniatura, um recurso único para um computador doméstico dessa época.
+
+O MZ-700 mantém forte retrocompatibilidade com a série MZ-80K, compartilhando o mesmo layout de mapa de memória e formato de cassete. No Reino Unido, o MZ-700 foi o 10º computador doméstico mais vendido de 1983, elogiado por sua qualidade de construção e pelo carregamento confiável a partir de cassete.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Sharp MZ-700 is een homecomputer geproduceerd door Sharp, uitgebracht in november 1982 in Japan en in 1983 in Europa. Hij is de opvolger van de MZ-80K-lijn en de eerste Sharp MZ-computer zonder ingebouwde CRT-monitor. Hij kreeg een plat toetsenbord-unitontwerp dat werd aangesloten op een externe tv of monitor, waardoor hij aanzienlijk goedkoper en draagbaarder was dan zijn voorgangers.
+
+De MZ-700 heeft een Sharp LH0080A CPU, Z80A-compatibel, op 3,55 MHz, 64 KB RAM en een 40×25 tekenscherm met 8 kleuren, waarmee voor het eerst kleuruitvoer werd geïntroduceerd in de MZ-80K-lijn. Er is geen echte bitmap-grafische modus; alle graphics worden gemaakt met blok- en semigrafische tekens in de character generator ROM, wat een effectieve pseudografische resolutie van 80×50 pixels oplevert. Het geluid is een eenvoudige 1-bit beeper via een 8253-timer. Opslag verloopt via een ingebouwde cassette-interface van 1200 baud.
+
+Zoals alle computers uit de MZ-serie volgt de MZ-700 de filosofie van de clean computer, met alleen een minimaal monitorprogramma (IPL) in ROM. BASIC en andere talen moeten vanaf cassette of diskette worden geladen.
+
+De modelvarianten omvatten de MZ-711, een basiseenheid met alleen toetsenbord, zonder cassette en zonder plotter; de MZ-721, met toetsenbord en ingebouwde cassettedeck; en de MZ-731, met toetsenbord, ingebouwde cassettedeck en ingebouwde 4-kleuren plotterprinter, een kleine penplotter die vier miniatuur balpennen gebruikt, een unieke functie voor een homecomputer uit deze periode.
+
+De MZ-700 behoudt sterke achterwaartse compatibiliteit met de MZ-80K-serie, met dezelfde geheugenindeling en hetzelfde cassetteformaat. In het Verenigd Koninkrijk was de MZ-700 de 10e best verkochte homecomputer van 1983, geprezen om zijn bouwkwaliteit en betrouwbare cassette-lading.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Sharp MZ-700は、シャープが製造したホームコンピューターで、1982年11月に日本で、1983年にヨーロッパで発売されました。MZ-80K系の後継機であり、内蔵CRTモニターを持たない最初のSharp MZコンピューターです。外部テレビやモニターに接続するフラットなキーボード一体型デザインを採用し、従来機より大幅に安価で持ち運びやすくなりました。
+
+MZ-700は、3.55 MHzで動作するZ80A互換のSharp LH0080A CPU、64 KB RAM、8色対応の40×25文字テキスト表示を備え、MZ-80K系に初めてカラー出力を導入しました。真のビットマップグラフィックモードはなく、すべてのグラフィックはキャラクタージェネレーターROM内のブロック文字やセミグラフィック文字で表現され、有効な疑似グラフィック解像度は80×50ピクセルです。サウンドは8253タイマー経由の基本的な1ビットbeeperです。ストレージは内蔵1200ボーのカセットインターフェースを使用します。
+
+MZシリーズのすべてのコンピューターと同様に、MZ-700はclean computerの思想に従っており、ROMには最小限のモニタープログラム（IPL）のみが搭載されています。BASICや他の言語は、カセットまたはディスクから読み込む必要があります。
+
+モデルバリエーションには、キーボードのみでカセットもプロッターもない基本モデルのMZ-711、キーボードと内蔵カセットデッキを備えたMZ-721、キーボード、内蔵カセットデッキ、内蔵4色プロッタープリンターを備えたMZ-731があります。MZ-731のプロッターは、4本の小型ボールペンを使う小さなペンプロッターで、この時代のホームコンピューターとしては珍しい特徴でした。
+
+MZ-700はMZ-80Kシリーズとの強い後方互換性を維持しており、同じメモリーマップ構成とカセットフォーマットを共有しています。英国では、MZ-700は1983年に10番目に売れたホームコンピューターとなり、作りの良さと信頼性の高いカセット読み込みで評価されました。</SystemDescription>
+
+</variables>
+</theme>

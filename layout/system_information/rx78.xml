@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Bandai RX-78 is a home computer manufactured by Bandai and released in Japan in July 1983 for 59,800 yen. Its name comes directly from the RX-78-2 Gundam mecha from the 1979 anime series “Mobile Suit Gundam”, which earned it the nickname “Gundam Computer”.
+
+The RX-78 features a Sharp LH0080A CPU, a Z80A clone running at 4.1 MHz, 30 KB of RAM, 8 KB of IPL ROM, and a Texas Instruments SN76489A PSG sound chip with 3 tone channels and one noise channel. Its graphics use a unique 6-bitplane layered architecture, producing 192×184 pixels with 27 colors through 3 intensity levels per RGB channel. The system includes two cartridge slots, two proprietary joystick ports, a full QWERTY keyboard, and a cassette tape interface.
+
+Only about 20 titles were released, including the flagship Mobile Suit Gundam: Luna Two no Tatakai, the BS-BASIC v1.0 interpreter, a Z80 assembler, and several games. The RX-78 was a commercial failure: at four times the price of the Nintendo Famicom, released the same month, and with a very small software library, it could not compete. Bandai, primarily a toy company, lacked the software ecosystem needed to sustain a computer platform. The machine is now extremely rare and highly sought after by collectors.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le Bandai RX-78 est un ordinateur domestique fabriqué par Bandai et sorti au Japon en juillet 1983 au prix de 59 800 yens. Son nom vient directement du mecha RX-78-2 Gundam de la série animée “Mobile Suit Gundam” de 1979, ce qui lui a valu le surnom de “Gundam Computer”.
+
+Le RX-78 possède un processeur Sharp LH0080A, un clone du Z80A cadencé à 4,1 MHz, 30 Ko de RAM, 8 Ko de ROM IPL, et une puce sonore PSG Texas Instruments SN76489A avec 3 canaux tonaux et un canal de bruit. Ses graphismes utilisent une architecture unique en 6 plans superposés, produisant une résolution de 192×184 pixels avec 27 couleurs grâce à 3 niveaux d’intensité par canal RGB. Le système comprend deux ports cartouche, deux ports joystick propriétaires, un clavier QWERTY complet et une interface cassette.
+
+Seulement une vingtaine de titres sont sortis, dont le jeu phare Mobile Suit Gundam: Luna Two no Tatakai, l’interpréteur BS-BASIC v1.0, un assembleur Z80 et plusieurs jeux. Le RX-78 fut un échec commercial : vendu quatre fois plus cher que la Nintendo Famicom, sortie le même mois, et doté d’une ludothèque très réduite, il ne pouvait pas rivaliser. Bandai, avant tout une société de jouets, ne disposait pas de l’écosystème logiciel nécessaire pour soutenir une plateforme informatique. La machine est aujourd’hui extrêmement rare et très recherchée par les collectionneurs.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der Bandai RX-78 ist ein von Bandai hergestellter Heimcomputer, der im Juli 1983 in Japan für 59.800 Yen veröffentlicht wurde. Sein Name stammt direkt vom RX-78-2 Gundam-Mecha aus der Anime-Serie “Mobile Suit Gundam” von 1979, was ihm den Spitznamen “Gundam Computer” einbrachte.
+
+Der RX-78 besitzt eine Sharp LH0080A CPU, einen Z80A-Klon mit 4,1 MHz, 30 KB RAM, 8 KB IPL-ROM und einen Texas Instruments SN76489A PSG-Soundchip mit 3 Tonkanälen und einem Rauschkanal. Die Grafik nutzt eine einzigartige geschichtete 6-Bitplane-Architektur und erzeugt 192×184 Pixel mit 27 Farben durch 3 Intensitätsstufen pro RGB-Kanal. Das System verfügt über zwei Cartridge-Steckplätze, zwei proprietäre Joystick-Anschlüsse, eine vollständige QWERTY-Tastatur und eine Kassetten-Schnittstelle.
+
+Nur etwa 20 Titel wurden veröffentlicht, darunter das Vorzeigespiel Mobile Suit Gundam: Luna Two no Tatakai, der BS-BASIC v1.0-Interpreter, ein Z80-Assembler und mehrere Spiele. Der RX-78 war ein kommerzieller Misserfolg: Bei einem Preis, der viermal so hoch war wie der der im selben Monat erschienenen Nintendo Famicom, und mit einer sehr kleinen Softwarebibliothek konnte er nicht konkurrieren. Bandai, in erster Linie ein Spielzeugunternehmen, fehlte das Software-Ökosystem, um eine Computerplattform zu tragen. Heute ist die Maschine extrem selten und bei Sammlern sehr begehrt.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El Bandai RX-78 es un ordenador doméstico fabricado por Bandai y lanzado en Japón en julio de 1983 por 59.800 yenes. Su nombre procede directamente del mecha RX-78-2 Gundam de la serie de anime “Mobile Suit Gundam” de 1979, lo que le valió el apodo de “Gundam Computer”.
+
+El RX-78 cuenta con una CPU Sharp LH0080A, un clon del Z80A funcionando a 4,1 MHz, 30 KB de RAM, 8 KB de ROM IPL y un chip de sonido PSG Texas Instruments SN76489A con 3 canales de tono y un canal de ruido. Sus gráficos utilizan una arquitectura única de 6 planos de bits superpuestos, con una resolución de 192×184 píxeles y 27 colores mediante 3 niveles de intensidad por canal RGB. El sistema incluye dos ranuras para cartuchos, dos puertos de joystick propietarios, un teclado QWERTY completo y una interfaz de cinta de casete.
+
+Solo se lanzaron unos 20 títulos, incluido el juego principal Mobile Suit Gundam: Luna Two no Tatakai, el intérprete BS-BASIC v1.0, un ensamblador Z80 y varios juegos. El RX-78 fue un fracaso comercial: costaba cuatro veces más que la Nintendo Famicom, lanzada el mismo mes, y con una biblioteca de software muy pequeña no podía competir. Bandai, principalmente una empresa de juguetes, carecía del ecosistema de software necesario para sostener una plataforma informática. Actualmente la máquina es extremadamente rara y muy buscada por los coleccionistas.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Bandai RX-78 è un home computer prodotto da Bandai e pubblicato in Giappone nel luglio 1983 al prezzo di 59.800 yen. Il suo nome deriva direttamente dal mecha RX-78-2 Gundam della serie anime “Mobile Suit Gundam” del 1979, da cui nacque il soprannome “Gundam Computer”.
+
+L’RX-78 monta una CPU Sharp LH0080A, un clone dello Z80A a 4,1 MHz, 30 KB di RAM, 8 KB di ROM IPL e un chip sonoro PSG Texas Instruments SN76489A con 3 canali tonali e un canale di rumore. La grafica usa una particolare architettura stratificata a 6 bitplane, producendo 192×184 pixel con 27 colori tramite 3 livelli di intensità per canale RGB. Il sistema include due slot per cartucce, due porte joystick proprietarie, una tastiera QWERTY completa e un’interfaccia per cassette.
+
+Furono pubblicati solo circa 20 titoli, tra cui il gioco principale Mobile Suit Gundam: Luna Two no Tatakai, l’interprete BS-BASIC v1.0, un assembler Z80 e vari giochi. L’RX-78 fu un fallimento commerciale: costava quattro volte più del Nintendo Famicom, uscito nello stesso mese, e con una libreria software molto ridotta non poteva competere. Bandai, principalmente un’azienda di giocattoli, non disponeva dell’ecosistema software necessario per sostenere una piattaforma informatica. Oggi la macchina è estremamente rara e molto ricercata dai collezionisti.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O Bandai RX-78 é um computador doméstico fabricado pela Bandai e lançado no Japão em julho de 1983 por 59.800 ienes. Seu nome vem diretamente do mecha RX-78-2 Gundam da série de anime “Mobile Suit Gundam” de 1979, o que lhe rendeu o apelido de “Gundam Computer”.
+
+O RX-78 possui uma CPU Sharp LH0080A, um clone do Z80A operando a 4,1 MHz, 30 KB de RAM, 8 KB de ROM IPL e um chip de som PSG Texas Instruments SN76489A com 3 canais de tom e um canal de ruído. Seus gráficos usam uma arquitetura única em 6 bitplanes sobrepostos, produzindo 192×184 pixels com 27 cores através de 3 níveis de intensidade por canal RGB. O sistema inclui dois slots para cartuchos, duas portas proprietárias para joystick, um teclado QWERTY completo e uma interface de fita cassete.
+
+Apenas cerca de 20 títulos foram lançados, incluindo o principal Mobile Suit Gundam: Luna Two no Tatakai, o interpretador BS-BASIC v1.0, um assembler Z80 e vários jogos. O RX-78 foi um fracasso comercial: custando quatro vezes mais que o Nintendo Famicom, lançado no mesmo mês, e com uma biblioteca de software muito pequena, não conseguiu competir. A Bandai, principalmente uma empresa de brinquedos, não tinha o ecossistema de software necessário para sustentar uma plataforma de computador. Hoje a máquina é extremamente rara e muito procurada por colecionadores.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Bandai RX-78 - домашний компьютер, произведенный Bandai и выпущенный в Японии в июле 1983 года по цене 59 800 иен. Его название напрямую связано с мехой RX-78-2 Gundam из аниме-сериала “Mobile Suit Gundam” 1979 года, из-за чего он получил прозвище “Gundam Computer”.
+
+RX-78 оснащен процессором Sharp LH0080A, клоном Z80A с частотой 4,1 МГц, 30 КБ ОЗУ, 8 КБ IPL-ROM и звуковым чипом PSG Texas Instruments SN76489A с 3 тональными каналами и одним шумовым каналом. Графика использует уникальную многослойную 6-битплановую архитектуру, обеспечивая разрешение 192×184 пикселя и 27 цветов за счет 3 уровней интенсивности на каждый RGB-канал. Система имеет два слота для картриджей, два фирменных порта для джойстиков, полноценную клавиатуру QWERTY и интерфейс для кассетной ленты.
+
+Было выпущено всего около 20 программ, включая главный проект Mobile Suit Gundam: Luna Two no Tatakai, интерпретатор BS-BASIC v1.0, ассемблер Z80 и несколько игр. RX-78 стал коммерческим провалом: он стоил в четыре раза дороже Nintendo Famicom, вышедшей в том же месяце, а очень маленькая библиотека программ не позволяла ему конкурировать. Bandai, в первую очередь компания по производству игрушек, не имела программной экосистемы, необходимой для поддержки компьютерной платформы. Сегодня эта машина крайне редка и высоко ценится коллекционерами.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Bandai RX-78 to komputer domowy wyprodukowany przez Bandai i wydany w Japonii w lipcu 1983 roku w cenie 59 800 jenów. Jego nazwa pochodzi bezpośrednio od mecha RX-78-2 Gundam z serialu anime “Mobile Suit Gundam” z 1979 roku, co przyniosło mu przydomek “Gundam Computer”.
+
+RX-78 ma procesor Sharp LH0080A, klon Z80A taktowany zegarem 4,1 MHz, 30 KB RAM, 8 KB ROM IPL oraz układ dźwiękowy PSG Texas Instruments SN76489A z 3 kanałami tonalnymi i jednym kanałem szumu. Grafika wykorzystuje unikalną warstwową architekturę 6 bitplane, generując obraz 192×184 pikseli w 27 kolorach dzięki 3 poziomom intensywności na kanał RGB. System ma dwa sloty kartridży, dwa firmowe porty joysticków, pełną klawiaturę QWERTY i interfejs kasetowy.
+
+Wydano jedynie około 20 tytułów, w tym flagowe Mobile Suit Gundam: Luna Two no Tatakai, interpreter BS-BASIC v1.0, assembler Z80 oraz kilka gier. RX-78 okazał się porażką komercyjną: kosztował cztery razy więcej niż Nintendo Famicom, wydane w tym samym miesiącu, a bardzo mała biblioteka oprogramowania uniemożliwiała mu rywalizację. Bandai, przede wszystkim firma zabawkarska, nie miała ekosystemu oprogramowania potrzebnego do utrzymania platformy komputerowej. Dziś maszyna jest niezwykle rzadka i bardzo poszukiwana przez kolekcjonerów.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Bandai RX-78 is een homecomputer die door Bandai werd geproduceerd en in juli 1983 in Japan werd uitgebracht voor 59.800 yen. De naam komt rechtstreeks van de RX-78-2 Gundam-mecha uit de animeserie “Mobile Suit Gundam” uit 1979, waardoor hij de bijnaam “Gundam Computer” kreeg.
+
+De RX-78 heeft een Sharp LH0080A CPU, een Z80A-kloon op 4,1 MHz, 30 KB RAM, 8 KB IPL-ROM en een Texas Instruments SN76489A PSG-geluidschip met 3 toonkanalen en één ruiskanaal. De graphics gebruiken een unieke gelaagde 6-bitplane-architectuur, goed voor 192×184 pixels met 27 kleuren via 3 intensiteitsniveaus per RGB-kanaal. Het systeem heeft twee cartridgesleuven, twee eigen joystickpoorten, een volledig QWERTY-toetsenbord en een cassette-interface.
+
+Er verschenen slechts ongeveer 20 titels, waaronder het vlaggenschip Mobile Suit Gundam: Luna Two no Tatakai, de BS-BASIC v1.0-interpreter, een Z80-assembler en verschillende spellen. De RX-78 was een commerciële mislukking: hij kostte vier keer zoveel als de Nintendo Famicom, die in dezelfde maand verscheen, en kon met zijn zeer kleine softwarebibliotheek niet concurreren. Bandai, vooral een speelgoedbedrijf, miste het software-ecosysteem dat nodig was om een computerplatform te ondersteunen. Tegenwoordig is de machine uiterst zeldzaam en zeer gewild bij verzamelaars.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Bandai RX-78は、Bandaiが製造し、1983年7月に日本で59,800円で発売された家庭用コンピューターです。その名称は、1979年のアニメシリーズ“Mobile Suit Gundam”に登場するRX-78-2 Gundamに直接由来しており、“Gundam Computer”という愛称でも知られています。
+
+RX-78は、4.1 MHzで動作するZ80A互換のSharp LH0080A CPU、30 KBのRAM、8 KBのIPL ROM、3つのトーンチャンネルと1つのノイズチャンネルを備えたTexas Instruments SN76489A PSGサウンドチップを搭載しています。グラフィックは独自の6ビットプレーン重ね合わせ構造を採用し、192×184ピクセル、RGB各チャンネル3段階の強度による27色表示に対応しています。本体には2つのカートリッジスロット、2つの独自ジョイスティック端子、フルQWERTYキーボード、カセットテープインターフェースが備わっています。
+
+発売されたタイトルは約20本のみで、代表作のMobile Suit Gundam: Luna Two no Tatakai、BS-BASIC v1.0インタープリター、Z80アセンブラー、いくつかのゲームが含まれます。RX-78は商業的には失敗に終わりました。同じ月に発売されたNintendo Famicomの4倍の価格で、ソフトウェアライブラリも非常に小さかったため、競争することはできませんでした。Bandaiは主に玩具会社であり、コンピュータープラットフォームを維持するためのソフトウェアエコシステムを持っていませんでした。現在、このマシンは極めて希少で、コレクターの間で高く評価されています。</SystemDescription>
+
+</variables>
+</theme>

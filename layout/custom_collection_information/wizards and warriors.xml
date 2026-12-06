@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Wizards &amp; Warriors</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<!-- English, by default -->
+<CustomColDescription>Wizards &amp; Warriors is a fantasy action-platform series created by Rare and published by Acclaim Entertainment. It debuted with Wizards &amp; Warriors (1987, NES), introducing the knight Kuros as he battles the evil wizard Malkil across large side-scrolling stages filled with hidden treasures and magical items.
+
+The NES trilogy continued with Ironsword: Wizards &amp; Warriors II (1989, NES), expanding the adventure with elemental worlds and larger environments, followed by Wizards &amp; Warriors III: Kuros: Visions of Power (1992, NES), which introduced character classes, nonlinear progression, and role-playing elements.
+
+The series later moved into first-person role-playing with Wizards &amp; Warriors (2000, PC) by Volition and Wizards &amp; Warriors (2001, Game Boy Color), both published by Activision. Although unrelated in gameplay to the NES originals, they revived the name with dungeon exploration, character progression, and traditional fantasy settings.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Wizards &amp; Warriors est une série de jeux de plateformes et d'action fantasy créée par Rare et éditée par Acclaim Entertainment. Elle débute avec Wizards &amp; Warriors (1987, NES), qui met en scène le chevalier Kuros affrontant le sorcier maléfique Malkil dans de vastes niveaux remplis de trésors et d'objets magiques.
+
+La trilogie NES se poursuit avec Ironsword: Wizards &amp; Warriors II (1989, NES), qui enrichit l'aventure avec des mondes élémentaires et des environnements plus vastes, puis Wizards &amp; Warriors III: Kuros: Visions of Power (1992, NES), introduisant des classes de personnages, une progression non linéaire et des éléments de jeu de rôle.
+
+La série évolue ensuite vers le jeu de rôle en vue à la première personne avec Wizards &amp; Warriors (2000, PC) de Volition et Wizards &amp; Warriors (2001, Game Boy Color), tous deux publiés par Activision. Bien que leur gameplay diffère des épisodes NES, ils reprennent le nom autour de l'exploration de donjons, de la progression du personnage et d'un univers médiéval-fantastique.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Wizards &amp; Warriors es una serie de plataformas y acción fantástica creada por Rare y publicada por Acclaim Entertainment. Debutó con Wizards &amp; Warriors (1987, NES), protagonizado por el caballero Kuros en su lucha contra el malvado mago Malkil a través de grandes escenarios llenos de tesoros y objetos mágicos.
+
+La trilogía de NES continuó con Ironsword: Wizards &amp; Warriors II (1989, NES), ampliando la aventura con mundos elementales y escenarios más grandes, seguida por Wizards &amp; Warriors III: Kuros: Visions of Power (1992, NES), que introdujo clases de personajes, progresión no lineal y elementos de rol.
+
+Más adelante, la serie pasó al rol en primera persona con Wizards &amp; Warriors (2000, PC) de Volition y Wizards &amp; Warriors (2001, Game Boy Color), ambos publicados por Activision. Aunque su jugabilidad era distinta a la de los originales de NES, recuperaron el nombre con exploración de mazmorras, progresión del personaje y un entorno de fantasía clásica.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Wizards &amp; Warriors è una serie fantasy di piattaforme e azione creata da Rare e pubblicata da Acclaim Entertainment. Ha debuttato con Wizards &amp; Warriors (1987, NES), seguendo il cavaliere Kuros nella sua lotta contro il malvagio mago Malkil attraverso grandi livelli ricchi di tesori e oggetti magici.
+
+La trilogia per NES è proseguita con Ironsword: Wizards &amp; Warriors II (1989, NES), che ha ampliato l'avventura con mondi elementali e ambientazioni più estese, seguita da Wizards &amp; Warriors III: Kuros: Visions of Power (1992, NES), introducendo classi di personaggi, progressione non lineare ed elementi RPG.
+
+La serie si è poi trasformata in un gioco di ruolo in prima persona con Wizards &amp; Warriors (2000, PC) di Volition e Wizards &amp; Warriors (2001, Game Boy Color), entrambi pubblicati da Activision. Pur essendo diversi dagli episodi NES, hanno ripreso il nome con esplorazione di dungeon, crescita del personaggio e ambientazioni fantasy tradizionali.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Wizards &amp; Warriors é uma série de ação e plataformas de fantasia criada pela Rare e publicada pela Acclaim Entertainment. Estreou com Wizards &amp; Warriors (1987, NES), apresentando o cavaleiro Kuros na sua batalha contra o feiticeiro Malkil através de grandes níveis repletos de tesouros e itens mágicos.
+
+A trilogia da NES continuou com Ironsword: Wizards &amp; Warriors II (1989, NES), expandindo a aventura com mundos elementais e cenários maiores, seguida por Wizards &amp; Warriors III: Kuros: Visions of Power (1992, NES), que introduziu classes de personagens, progressão não linear e elementos de RPG.
+
+Mais tarde, a série passou para o RPG em primeira pessoa com Wizards &amp; Warriors (2000, PC) da Volition e Wizards &amp; Warriors (2001, Game Boy Color), ambos publicados pela Activision. Apesar de diferentes dos jogos originais da NES, recuperaram o nome com exploração de masmorras, evolução do personagem e um universo clássico de fantasia.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Wizards &amp; Warriors ist eine Fantasy-Action-Plattformreihe von Rare, die von Acclaim Entertainment veröffentlicht wurde. Sie begann mit Wizards &amp; Warriors (1987, NES), in dem der Ritter Kuros gegen den bösen Zauberer Malkil in weitläufigen Levels voller Schätze und magischer Gegenstände kämpft.
+
+Die NES-Trilogie wurde mit Ironsword: Wizards &amp; Warriors II (1989, NES) fortgesetzt, das elementare Welten und größere Gebiete einführte, gefolgt von Wizards &amp; Warriors III: Kuros: Visions of Power (1992, NES), das Charakterklassen, nichtlinearen Spielverlauf und Rollenspielelemente ergänzte.
+
+Später wechselte die Reihe zum Ego-Rollenspiel mit Wizards &amp; Warriors (2000, PC) von Volition und Wizards &amp; Warriors (2001, Game Boy Color), beide von Activision veröffentlicht. Obwohl sie sich spielerisch von den NES-Titeln unterschieden, griffen sie den Namen mit Dungeon-Erkundung, Charakterentwicklung und klassischer Fantasy wieder auf.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Wizards &amp; Warriors — серия фэнтезийных платформеров с элементами экшена, созданная Rare и изданная Acclaim Entertainment. Она дебютировала с Wizards &amp; Warriors (1987, NES), где рыцарь Курос сражается со злым волшебником Малкилом в больших уровнях, наполненных сокровищами и магическими предметами.
+
+Трилогия для NES продолжилась играми Ironsword: Wizards &amp; Warriors II (1989, NES), расширившей приключение новыми стихиями и большими локациями, и Wizards &amp; Warriors III: Kuros: Visions of Power (1992, NES), представившей классы персонажей, нелинейное прохождение и элементы RPG.
+
+Позже серия превратилась в ролевую игру от первого лица с Wizards &amp; Warriors (2000, PC) от Volition и Wizards &amp; Warriors (2001, Game Boy Color), обе изданные Activision. Несмотря на отличия от оригинальной трилогии, они сохранили название, сделав ставку на исследование подземелий, развитие персонажа и классическое фэнтези.</CustomColDescription>
+
+</variables>
+</theme>
+

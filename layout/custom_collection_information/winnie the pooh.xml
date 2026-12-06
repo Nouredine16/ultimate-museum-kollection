@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Winnie the Pooh</CustomColName>
+
+<CustomColReleaseDate>1926</CustomColReleaseDate>
+
+<CustomColManufacturer>Methuen &amp; Co.</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Winnie the Pooh is a game collection based on A. A. Milne's British children's books and Disney's animated adaptations, centered on gentle adventures in the Hundred Acre Wood. Early games include Winnie the Pooh in the Hundred Acre Wood (1986, PC) and Tigger's Honey Hunt (2000, Nintendo 64, PS1, PC).
+
+Later releases include Winnie the Pooh's Rumbly Tumbly Adventure (2005, GameCube, PS2, Game Boy Advance) and Disney's Winnie the Pooh: Preschool (2001, PC), mostly aimed at young players through exploration, puzzles and educational activities.</CustomColDescription>
+
+<CustomColDescription lang="fr">Winnie the Pooh est une collection de jeux basée sur les livres pour enfants britanniques de A. A. Milne et les adaptations animées de Disney, centrée sur de douces aventures dans la Hundred Acre Wood. Les premiers jeux incluent Winnie the Pooh in the Hundred Acre Wood (1986, PC) et Tigger's Honey Hunt (2000, Nintendo 64, PS1, PC).
+
+Les sorties suivantes incluent Winnie the Pooh's Rumbly Tumbly Adventure (2005, GameCube, PS2, Game Boy Advance) et Disney's Winnie the Pooh: Preschool (2001, PC), principalement destinés aux jeunes joueurs à travers exploration, puzzles et activités éducatives.</CustomColDescription>
+
+<CustomColDescription lang="es">Winnie the Pooh es una colección de juegos basada en los libros infantiles británicos de A. A. Milne y las adaptaciones animadas de Disney, centrada en suaves aventuras en el Hundred Acre Wood. Los primeros juegos incluyen Winnie the Pooh in the Hundred Acre Wood (1986, PC) y Tigger's Honey Hunt (2000, Nintendo 64, PS1, PC).
+
+Los lanzamientos posteriores incluyen Winnie the Pooh's Rumbly Tumbly Adventure (2005, GameCube, PS2, Game Boy Advance) y Disney's Winnie the Pooh: Preschool (2001, PC), orientados principalmente a jóvenes jugadores mediante exploración, puzzles y actividades educativas.</CustomColDescription>
+
+<CustomColDescription lang="it">Winnie the Pooh è una raccolta di giochi basata sui libri per bambini britannici di A. A. Milne e sugli adattamenti animati Disney, centrata su avventure gentili nel Hundred Acre Wood. I primi giochi includono Winnie the Pooh in the Hundred Acre Wood (1986, PC) e Tigger's Honey Hunt (2000, Nintendo 64, PS1, PC).
+
+Le uscite successive includono Winnie the Pooh's Rumbly Tumbly Adventure (2005, GameCube, PS2, Game Boy Advance) e Disney's Winnie the Pooh: Preschool (2001, PC), rivolti soprattutto ai giovani giocatori attraverso esplorazione, puzzles e attività educative.</CustomColDescription>
+
+<CustomColDescription lang="pt">Winnie the Pooh é uma coleção de jogos baseada nos livros infantis britânicos de A. A. Milne e nas adaptações animadas da Disney, centrada em aventuras suaves no Hundred Acre Wood. Os primeiros jogos incluem Winnie the Pooh in the Hundred Acre Wood (1986, PC) e Tigger's Honey Hunt (2000, Nintendo 64, PS1, PC).
+
+Os lançamentos posteriores incluem Winnie the Pooh's Rumbly Tumbly Adventure (2005, GameCube, PS2, Game Boy Advance) e Disney's Winnie the Pooh: Preschool (2001, PC), destinados sobretudo a jogadores jovens através de exploração, puzzles e atividades educativas.</CustomColDescription>
+
+<CustomColDescription lang="de">Winnie the Pooh ist eine Spielesammlung auf Basis der britischen Kinderbücher von A. A. Milne und der animierten Disney-Adaptionen, zentriert auf sanfte Abenteuer im Hundred Acre Wood. Frühe Spiele umfassen Winnie the Pooh in the Hundred Acre Wood (1986, PC) und Tigger's Honey Hunt (2000, Nintendo 64, PS1, PC).
+
+Spätere Veröffentlichungen umfassen Winnie the Pooh's Rumbly Tumbly Adventure (2005, GameCube, PS2, Game Boy Advance) und Disney's Winnie the Pooh: Preschool (2001, PC), meist für junge Spieler gedacht, mit Erkundung, puzzles und Lernaktivitäten.</CustomColDescription>
+
+<CustomColDescription lang="ru">Winnie the Pooh - это коллекция игр по мотивам британских детских книг A. A. Milne и анимационных адаптаций Disney, сосредоточенная на мягких приключениях в Hundred Acre Wood. Ранние игры включают Winnie the Pooh in the Hundred Acre Wood (1986, PC) и Tigger's Honey Hunt (2000, Nintendo 64, PS1, PC).
+
+Более поздние релизы включают Winnie the Pooh's Rumbly Tumbly Adventure (2005, GameCube, PS2, Game Boy Advance) и Disney's Winnie the Pooh: Preschool (2001, PC), в основном ориентированные на маленьких игроков через исследование, puzzles и обучающие занятия.</CustomColDescription>
+
+<CustomColDescription lang="pl">Winnie the Pooh to kolekcja gier oparta na brytyjskich książkach dla dzieci A. A. Milne'a oraz animowanych adaptacjach Disneya, skupiona na łagodnych przygodach w Hundred Acre Wood. Wczesne gry obejmują Winnie the Pooh in the Hundred Acre Wood (1986, PC) i Tigger's Honey Hunt (2000, Nintendo 64, PS1, PC).
+
+Późniejsze wydania obejmują Winnie the Pooh's Rumbly Tumbly Adventure (2005, GameCube, PS2, Game Boy Advance) i Disney's Winnie the Pooh: Preschool (2001, PC), kierowane głównie do młodych graczy poprzez eksplorację, puzzles i aktywności edukacyjne.</CustomColDescription>
+
+<CustomColDescription lang="ja">Winnie the Poohは、A. A. Milneの英国児童書とDisneyのアニメ版を基にしたゲームコレクションで、Hundred Acre Woodでの穏やかな冒険を中心にしている。初期の作品にはWinnie the Pooh in the Hundred Acre Wood (1986, PC)とTigger's Honey Hunt (2000, Nintendo 64, PS1, PC)がある。
+
+後のリリースにはWinnie the Pooh's Rumbly Tumbly Adventure (2005, GameCube, PS2, Game Boy Advance)とDisney's Winnie the Pooh: Preschool (2001, PC)が含まれ、主に若いプレイヤー向けに探索、puzzles、教育的活動を提供している。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Comanche</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>NovaLogic</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Comanche is a combat flight simulation series launched by NovaLogic in 1992. It is best known for putting players in the RAH-66 Comanche helicopter and for its early use of voxel-based terrain, which gave the series a distinctive look in the 1990s.
+
+The series began with Comanche: Maximum Overkill on MS-DOS, later also Mac OS, then continued with Comanche 2, Comanche 3, and Comanche 4 on PC. The original remains the key entry, while Comanche 4 marked the later peak of the classic NovaLogic era before the much newer reboot.</CustomColDescription>
+
+<CustomColDescription lang="pl">Comanche to seria symulatorów śmigłowca bojowego zapoczątkowana przez NovaLogic w 1992 roku. Najbardziej znana jest z osadzenia gracza za sterami śmigłowca RAH-66 Comanche oraz z wczesnego wykorzystania terenu opartego na wokselach, co nadało jej charakterystyczny wygląd w latach 90.
+
+Seria zaczęła się od Comanche: Maximum Overkill na MS-DOS, później także na Mac OS, a następnie była kontynuowana przez Comanche 2, Comanche 3 i Comanche 4 na PC. Oryginał pozostaje najważniejszą odsłoną, podczas gdy Comanche 4 wyznaczyło późniejszy szczyt klasycznej ery NovaLogic przed dużo nowszym rebootem.</CustomColDescription>
+
+<CustomColDescription lang="ru">Comanche - это серия симуляторов боевого вертолёта, начатая NovaLogic в 1992 году. Она больше всего известна тем, что позволяет управлять вертолётом RAH-66 Comanche, а также ранним использованием воксельного рельефа, что придало серии характерный облик в 1990-х годах.
+
+Серия началась с Comanche: Maximum Overkill на MS-DOS, позднее также на Mac OS, а затем продолжилась играми Comanche 2, Comanche 3 и Comanche 4 на PC. Оригинальная игра остаётся ключевой частью серии, тогда как Comanche 4 стала поздним пиком классической эпохи NovaLogic до значительно более позднего перезапуска.</CustomColDescription>
+
+<CustomColDescription lang="es">Comanche es una serie de simulación de vuelo de combate lanzada por NovaLogic en 1992. Es especialmente conocida por poner al jugador al mando del helicóptero RAH-66 Comanche y por su temprano uso de terrenos basados en vóxeles, que dieron a la serie un aspecto muy distintivo en los años 90.
+
+La serie comenzó con Comanche: Maximum Overkill en MS-DOS, más tarde también en Mac OS, y continuó con Comanche 2, Comanche 3 y Comanche 4 en PC. El original sigue siendo la entrega clave, mientras que Comanche 4 marcó el pico tardío de la era clásica de NovaLogic antes del reinicio mucho más reciente.</CustomColDescription>
+
+<CustomColDescription lang="de">Comanche ist eine Reihe von Kampfflugsimulationen, die 1992 von NovaLogic gestartet wurde. Sie ist vor allem dafür bekannt, Spieler in den RAH-66-Comanche-Hubschrauber zu setzen und früh voxelbasiertes Terrain zu nutzen, was der Reihe in den 1990er-Jahren ein markantes Aussehen verlieh.
+
+Die Reihe begann mit Comanche: Maximum Overkill für MS-DOS, später auch für Mac OS, und wurde dann mit Comanche 2, Comanche 3 und Comanche 4 auf dem PC fortgesetzt. Das Original bleibt der wichtigste Teil, während Comanche 4 den späteren Höhepunkt der klassischen NovaLogic-Ära vor dem deutlich neueren Reboot markierte.</CustomColDescription>
+
+<CustomColDescription lang="fr">Comanche est une série de simulations de vol de combat lancée par NovaLogic en 1992. Elle est surtout connue pour placer le joueur aux commandes de l’hélicoptère RAH-66 Comanche et pour son utilisation précoce de terrains en voxels, qui lui a donné un style très distinctif dans les années 1990.
+
+La série débute avec Comanche: Maximum Overkill sur MS-DOS, puis plus tard sur Mac OS, avant de se poursuivre avec Comanche 2, Comanche 3 et Comanche 4 sur PC. L’original reste l’épisode clé, tandis que Comanche 4 marque le sommet tardif de l’ère classique de NovaLogic avant le reboot beaucoup plus récent.</CustomColDescription>
+
+<CustomColDescription lang="it">Comanche è una serie di simulatori di volo da combattimento lanciata da NovaLogic nel 1992. È nota soprattutto per mettere il giocatore ai comandi dell’elicottero RAH-66 Comanche e per il suo precoce uso di terreni basati su voxel, che diedero alla serie un aspetto distintivo negli anni 90.
+
+La serie iniziò con Comanche: Maximum Overkill su MS-DOS, poi anche su Mac OS, e proseguì con Comanche 2, Comanche 3 e Comanche 4 su PC. L’originale resta il capitolo chiave, mentre Comanche 4 segnò il picco tardivo della classica era NovaLogic prima del reboot molto più recente.</CustomColDescription>
+
+<CustomColDescription lang="pt">Comanche é uma série de simuladores de voo de combate lançada pela NovaLogic em 1992. É mais conhecida por colocar o jogador no helicóptero RAH-66 Comanche e pelo seu uso precoce de terreno baseado em voxels, o que deu à série um visual distinto nos anos 90.
+
+A série começou com Comanche: Maximum Overkill em MS-DOS, mais tarde também em Mac OS, e continuou com Comanche 2, Comanche 3 e Comanche 4 no PC. O original continua a ser a entrada-chave, enquanto Comanche 4 marcou o pico tardio da era clássica da NovaLogic antes do reboot muito mais recente.</CustomColDescription>
+
+<CustomColDescription lang="nl">Comanche is een reeks gevechtsvluchtsimulaties die in 1992 door NovaLogic werd gelanceerd. De reeks is vooral bekend omdat ze spelers in de RAH-66 Comanche-helikopter zet en vroeg gebruikmaakte van voxelgebaseerd terrein, wat de serie in de jaren 90 een opvallende uitstraling gaf.
+
+De reeks begon met Comanche: Maximum Overkill op MS-DOS, later ook op Mac OS, en werd daarna voortgezet met Comanche 2, Comanche 3 en Comanche 4 op pc. Het origineel blijft de belangrijkste titel, terwijl Comanche 4 het late hoogtepunt vormde van het klassieke NovaLogic-tijdperk vóór de veel recentere reboot.</CustomColDescription>
+
+<CustomColDescription lang="ja">Comancheは、1992年にNovaLogicが始めた戦闘フライトシミュレーションシリーズです。RAH-66 Comancheヘリコプターを操縦できること、そして初期にボクセル地形を採用したことで、1990年代に独特の見た目を持つシリーズとして知られるようになりました。
+
+シリーズはMS-DOSのComanche: Maximum Overkillから始まり、その後Mac OSにも展開され、さらにPCでComanche 2、Comanche 3、Comanche 4へと続きました。初代作品はいまもシリーズの中心作であり、Comanche 4はずっと後のリブート以前におけるクラシックなNovaLogic時代の後期の頂点と見なされています。</CustomColDescription>
+
+</variables>
+</theme>

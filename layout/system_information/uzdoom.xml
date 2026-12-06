@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>wr</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>UZDoom is a free, open-source source port for games built on the DOOM engine. Developed as a continuation of ZDoom and GZDoom, it extends the original engine with enhanced rendering, scripting, and modding capabilities.
+
+It supports Doom, Doom II, Final Doom, Heretic, Hexen, Strife, Chex Quest, and Freedoom. It can also run standalone games and mods made for UZDoom or compatible engines, although compatibility varies between projects.
+
+Modern OpenGL and Vulkan renderers add features such as dynamic lighting and 3D floors.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">UZDoom est un port source libre et open source pour les jeux conçus avec le moteur DOOM. Développé comme le prolongement de ZDoom et GZDoom, il enrichit le moteur d'origine avec un rendu amélioré ainsi que des fonctionnalités avancées de script et de modding.
+
+Il prend en charge Doom, Doom II, Final Doom, Heretic, Hexen, Strife, Chex Quest et Freedoom. Il peut également exécuter des jeux autonomes et des mods conçus pour UZDoom ou des moteurs compatibles, même si la compatibilité varie selon les projets.
+
+Les moteurs de rendu OpenGL et Vulkan modernes apportent des fonctionnalités comme l'éclairage dynamique et les sols 3D.</SystemDescription>
+
+<!-- German -->
+<SystemDescription lang="de">UZDoom ist ein kostenloser, quelloffener Source-Port für Spiele auf Basis der DOOM-Engine. Als Fortsetzung von ZDoom und GZDoom entwickelt, erweitert es die ursprüngliche Engine um eine verbesserte Darstellung sowie umfangreiche Skript- und Modding-Funktionen.
+
+Es unterstützt Doom, Doom II, Final Doom, Heretic, Hexen, Strife, Chex Quest und Freedoom. Außerdem kann es eigenständige Spiele und Mods ausführen, die für UZDoom oder kompatible Engines entwickelt wurden; die Kompatibilität hängt jedoch vom jeweiligen Projekt ab.
+
+Moderne OpenGL- und Vulkan-Renderer bieten Funktionen wie dynamische Beleuchtung und 3D-Böden.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">UZDoom è un source port gratuito e open source per i giochi basati sul motore DOOM. Sviluppato come continuazione di ZDoom e GZDoom, amplia il motore originale con una resa grafica migliorata e potenti funzionalità di scripting e modding.
+
+Supporta Doom, Doom II, Final Doom, Heretic, Hexen, Strife, Chex Quest e Freedoom. Può inoltre eseguire giochi autonomi e mod realizzati per UZDoom o per motori compatibili, anche se la compatibilità varia da progetto a progetto.
+
+I moderni renderer OpenGL e Vulkan offrono funzionalità come l'illuminazione dinamica e i pavimenti 3D.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">UZDoom es un port de código fuente, gratuito y de código abierto, para juegos basados en el motor DOOM. Desarrollado como continuación de ZDoom y GZDoom, amplía el motor original con gráficos mejorados y potentes funciones de scripting y modding.
+
+Es compatible con Doom, Doom II, Final Doom, Heretic, Hexen, Strife, Chex Quest y Freedoom. También puede ejecutar juegos independientes y mods creados para UZDoom o motores compatibles, aunque la compatibilidad varía según cada proyecto.
+
+Los modernos renderizadores OpenGL y Vulkan incorporan funciones como iluminación dinámica y suelos 3D.</SystemDescription>
+
+<!-- Portuguese -->
+<SystemDescription lang="pt">UZDoom é um source port gratuito e de código aberto para jogos baseados no motor DOOM. Desenvolvido como continuação do ZDoom e do GZDoom, expande o motor original com renderização aprimorada e recursos avançados de scripting e modding.
+
+É compatível com Doom, Doom II, Final Doom, Heretic, Hexen, Strife, Chex Quest e Freedoom. Também pode executar jogos independentes e mods criados para UZDoom ou motores compatíveis, embora a compatibilidade varie conforme o projeto.
+
+Os modernos renderizadores OpenGL e Vulkan oferecem recursos como iluminação dinâmica e pisos 3D.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">UZDoom — это свободный порт с открытым исходным кодом для игр на движке DOOM. Созданный как продолжение ZDoom и GZDoom, он расширяет оригинальный движок, улучшая графику и предоставляя широкие возможности для скриптинга и модификаций.
+
+Он поддерживает Doom, Doom II, Final Doom, Heretic, Hexen, Strife, Chex Quest и Freedoom. Кроме того, он может запускать самостоятельные игры и модификации, созданные для UZDoom или совместимых движков, однако совместимость зависит от конкретного проекта.
+
+Современные рендереры OpenGL и Vulkan обеспечивают такие возможности, как динамическое освещение и 3D-полы.</SystemDescription>
+
+</variables>
+</theme>

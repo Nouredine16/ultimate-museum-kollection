@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Broken Sword</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>Revolution Software</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Broken Sword is a point-and-click adventure series developed by Revolution Software, first released in 1996 on Windows, Mac, and PlayStation. It became one of the best-known European adventure game series, centered on globe-trotting mysteries, historical conspiracies, and the adventures of George Stobbart and Nico Collard.
+
+The series includes Broken Sword: The Shadow of the Templars (1996), Broken Sword II: The Smoking Mirror (1997), Broken Sword: The Sleeping Dragon (2003), Broken Sword: The Angel of Death (2006), and Broken Sword 5: The Serpent's Curse (2013), with later remasters and re-releases including Broken Sword - Shadow of the Templars: Reforged (2024). The first two games on PC and PlayStation remain the defining core of the collection.</CustomColDescription>
+
+<CustomColDescription lang="pl">Broken Sword to seria gier przygodowych point-and-click stworzona przez Revolution Software, zapoczątkowana w 1996 roku na Windows, Mac i PlayStation. Stała się jedną z najbardziej znanych europejskich serii przygodowych, opartą na podróżach po świecie, historycznych spiskach oraz przygodach George'a Stobbara i Nico Collard.
+
+Seria obejmuje Broken Sword: The Shadow of the Templars (1996), Broken Sword II: The Smoking Mirror (1997), Broken Sword: The Sleeping Dragon (2003), Broken Sword: The Angel of Death (2006) oraz Broken Sword 5: The Serpent's Curse (2013), a późniejsze remastery i wznowienia obejmują także Broken Sword - Shadow of the Templars: Reforged (2024). Dwie pierwsze części na PC i PlayStation pozostają najważniejszym rdzeniem kolekcji.</CustomColDescription>
+
+<CustomColDescription lang="ru">Broken Sword - это серия point-and-click приключений, созданная Revolution Software и впервые выпущенная в 1996 году на Windows, Mac и PlayStation. Она стала одной из самых известных европейских приключенческих серий, построенной вокруг путешествий по миру, исторических заговоров и приключений Джорджа Стоббарта и Нико Коллар.
+
+В серию входят Broken Sword: The Shadow of the Templars (1996), Broken Sword II: The Smoking Mirror (1997), Broken Sword: The Sleeping Dragon (2003), Broken Sword: The Angel of Death (2006) и Broken Sword 5: The Serpent's Curse (2013), а поздние ремастеры и переиздания включают также Broken Sword - Shadow of the Templars: Reforged (2024). Первые две игры на PC и PlayStation остаются определяющим ядром этой коллекции.</CustomColDescription>
+
+<CustomColDescription lang="es">Broken Sword es una serie de aventuras point-and-click desarrollada por Revolution Software, lanzada por primera vez en 1996 para Windows, Mac y PlayStation. Se convirtió en una de las series europeas de aventuras más conocidas, centrada en misterios por todo el mundo, conspiraciones históricas y las aventuras de George Stobbart y Nico Collard.
+
+La serie incluye Broken Sword: The Shadow of the Templars (1996), Broken Sword II: The Smoking Mirror (1997), Broken Sword: The Sleeping Dragon (2003), Broken Sword: The Angel of Death (2006) y Broken Sword 5: The Serpent's Curse (2013), con remasterizaciones y reediciones posteriores como Broken Sword - Shadow of the Templars: Reforged (2024). Los dos primeros juegos en PC y PlayStation siguen siendo el núcleo más representativo de la colección.</CustomColDescription>
+
+<CustomColDescription lang="de">Broken Sword ist eine Point-and-Click-Adventure-Reihe von Revolution Software, die 1996 erstmals für Windows, Mac und PlayStation erschien. Sie wurde zu einer der bekanntesten europäischen Adventure-Serien und dreht sich um weltumspannende Mysterien, historische Verschwörungen sowie die Abenteuer von George Stobbart und Nico Collard.
+
+Zur Serie gehören Broken Sword: The Shadow of the Templars (1996), Broken Sword II: The Smoking Mirror (1997), Broken Sword: The Sleeping Dragon (2003), Broken Sword: The Angel of Death (2006) und Broken Sword 5: The Serpent's Curse (2013), dazu spätere Remaster und Neuveröffentlichungen wie Broken Sword - Shadow of the Templars: Reforged (2024). Die ersten beiden Spiele auf PC und PlayStation bleiben der prägende Kern der Sammlung.</CustomColDescription>
+
+<CustomColDescription lang="fr">Broken Sword est une série de jeux d’aventure point-and-click développée par Revolution Software, sortie pour la première fois en 1996 sur Windows, Mac et PlayStation. Elle est devenue l’une des séries européennes d’aventure les plus connues, centrée sur des mystères à travers le monde, des conspirations historiques et les aventures de George Stobbart et Nico Collard.
+
+La série comprend Broken Sword: The Shadow of the Templars (1996), Broken Sword II: The Smoking Mirror (1997), Broken Sword: The Sleeping Dragon (2003), Broken Sword: The Angel of Death (2006) et Broken Sword 5: The Serpent's Curse (2013), avec plus tard des remasters et rééditions comme Broken Sword - Shadow of the Templars: Reforged (2024). Les deux premiers jeux sur PC et PlayStation restent le cœur le plus marquant de la collection.</CustomColDescription>
+
+<CustomColDescription lang="it">Broken Sword è una serie di avventure point-and-click sviluppata da Revolution Software, uscita per la prima volta nel 1996 su Windows, Mac e PlayStation. È diventata una delle serie europee di avventura più conosciute, incentrata su misteri in giro per il mondo, cospirazioni storiche e le avventure di George Stobbart e Nico Collard.
+
+La serie include Broken Sword: The Shadow of the Templars (1996), Broken Sword II: The Smoking Mirror (1997), Broken Sword: The Sleeping Dragon (2003), Broken Sword: The Angel of Death (2006) e Broken Sword 5: The Serpent's Curse (2013), con successivi remaster e riedizioni come Broken Sword - Shadow of the Templars: Reforged (2024). I primi due giochi su PC e PlayStation restano il nucleo più rappresentativo della raccolta.</CustomColDescription>
+
+<CustomColDescription lang="pt">Broken Sword é uma série de aventuras point-and-click desenvolvida pela Revolution Software, lançada pela primeira vez em 1996 para Windows, Mac e PlayStation. Tornou-se uma das séries europeias de aventura mais conhecidas, centrada em mistérios pelo mundo, conspirações históricas e nas aventuras de George Stobbart e Nico Collard.
+
+A série inclui Broken Sword: The Shadow of the Templars (1996), Broken Sword II: The Smoking Mirror (1997), Broken Sword: The Sleeping Dragon (2003), Broken Sword: The Angel of Death (2006) e Broken Sword 5: The Serpent's Curse (2013), com remasters e relançamentos posteriores como Broken Sword - Shadow of the Templars: Reforged (2024). Os dois primeiros jogos em PC e PlayStation continuam a ser o núcleo mais marcante da coleção.</CustomColDescription>
+
+<CustomColDescription lang="nl">Broken Sword is een point-and-click-avonturenreeks ontwikkeld door Revolution Software, voor het eerst uitgebracht in 1996 op Windows, Mac en PlayStation. Het werd een van de bekendste Europese avonturenreeksen, opgebouwd rond wereldwijde mysteries, historische samenzweringen en de avonturen van George Stobbart en Nico Collard.
+
+De serie omvat Broken Sword: The Shadow of the Templars (1996), Broken Sword II: The Smoking Mirror (1997), Broken Sword: The Sleeping Dragon (2003), Broken Sword: The Angel of Death (2006) en Broken Sword 5: The Serpent's Curse (2013), met latere remasters en heruitgaven zoals Broken Sword - Shadow of the Templars: Reforged (2024). De eerste twee games op PC en PlayStation blijven de bepalende kern van de collectie.</CustomColDescription>
+
+<CustomColDescription lang="ja">Broken Swordは、Revolution Softwareが開発したポイントアンドクリック型アドベンチャーゲームシリーズで、1996年にWindows、Mac、PlayStationで初めて発売されました。世界各地を巡る謎解き、歴史的陰謀、そしてGeorge StobbartとNico Collardの冒険を中心にした、ヨーロッパを代表するアドベンチャーシリーズのひとつです。
+
+シリーズにはBroken Sword: The Shadow of the Templars（1996年）、Broken Sword II: The Smoking Mirror（1997年）、Broken Sword: The Sleeping Dragon（2003年）、Broken Sword: The Angel of Death（2006年）、Broken Sword 5: The Serpent's Curse（2013年）が含まれ、さらに後年にはBroken Sword - Shadow of the Templars: Reforged（2024年）のようなリマスターや再発売も行われました。コレクションの中心となるのは、やはりPCとPlayStationで展開された最初の2作品です。</CustomColDescription>
+
+</variables>
+</theme>

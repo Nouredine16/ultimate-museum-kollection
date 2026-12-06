@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Zero Team</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Seibu Kaihatsu</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Zero Team is a Seibu Kaihatsu arcade beat 'em up built around four-player street fighting, rescue missions and colorful enemy gangs. It began with Zero Team (1993, arcade), running on Seibu SPI-era hardware and using fast brawling, weapon pickups and large character sprites.
+
+The game later appeared in revisions such as New Zero Team (1997, arcade) and Zero Team 2000 (2000, arcade), mainly updating balance, presentation and regional distribution. Its identity stays close to early 1990s arcade beat 'em ups, with cooperative play, short stages and direct action.</CustomColDescription>
+
+<CustomColDescription lang="fr">Zero Team est un beat 'em up arcade de Seibu Kaihatsu construit autour de combats de rue à quatre joueurs, de missions de sauvetage et de gangs ennemis colorés. Il débute avec Zero Team (1993, arcade), tournant sur un hardware de l'ère Seibu SPI et utilisant des combats rapides, des armes à ramasser et de grands sprites de personnages.
+
+Le jeu apparaît ensuite dans des révisions comme New Zero Team (1997, arcade) et Zero Team 2000 (2000, arcade), mettant surtout à jour l'équilibre, la présentation et la distribution régionale. Son identité reste proche des beat 'em ups arcade du début des années 1990, avec coopération, stages courts et action directe.</CustomColDescription>
+
+<CustomColDescription lang="es">Zero Team es un beat 'em up arcade de Seibu Kaihatsu construido alrededor de peleas callejeras para cuatro jugadores, misiones de rescate y coloridas bandas enemigas. Comenzó con Zero Team (1993, arcade), funcionando en hardware de la era Seibu SPI y usando peleas rápidas, armas recogibles y grandes sprites de personajes.
+
+El juego apareció después en revisiones como New Zero Team (1997, arcade) y Zero Team 2000 (2000, arcade), actualizando principalmente equilibrio, presentación y distribución regional. Su identidad se mantiene cercana a los beat 'em ups arcade de principios de los años 1990, con juego cooperativo, fases cortas y acción directa.</CustomColDescription>
+
+<CustomColDescription lang="it">Zero Team è un beat 'em up arcade di Seibu Kaihatsu costruito su combattimenti di strada per quattro giocatori, missioni di salvataggio e gang nemiche colorate. Inizia con Zero Team (1993, arcade), su hardware dell'era Seibu SPI, con risse rapide, armi raccoglibili e grandi sprite dei personaggi.
+
+Il gioco appare poi in revisioni come New Zero Team (1997, arcade) e Zero Team 2000 (2000, arcade), aggiornando soprattutto bilanciamento, presentazione e distribuzione regionale. La sua identità resta vicina ai beat 'em ups arcade dei primi anni 1990, con cooperativa, livelli brevi e azione diretta.</CustomColDescription>
+
+<CustomColDescription lang="pt">Zero Team é um beat 'em up arcade da Seibu Kaihatsu construído em torno de lutas de rua para quatro jogadores, missões de resgate e gangues inimigos coloridos. Começou com Zero Team (1993, arcade), correndo em hardware da era Seibu SPI e usando combate rápido, armas recolhíveis e grandes sprites de personagens.
+
+O jogo apareceu depois em revisões como New Zero Team (1997, arcade) e Zero Team 2000 (2000, arcade), atualizando sobretudo equilíbrio, apresentação e distribuição regional. A sua identidade mantém-se próxima dos beat 'em ups arcade do início dos anos 1990, com cooperação, fases curtas e ação direta.</CustomColDescription>
+
+<CustomColDescription lang="de">Zero Team ist ein Arcade-Beat-'em-up von Seibu Kaihatsu, aufgebaut auf Vier-Spieler-Straßenkämpfen, Rettungsmissionen und farbigen Gegnerbanden. Es begann mit Zero Team (1993, Arcade), lief auf Hardware der Seibu-SPI-Ära und nutzte schnelles Prügeln, aufsammelbare Waffen und große Figurensprites.
+
+Das Spiel erschien später in Revisionen wie New Zero Team (1997, Arcade) und Zero Team 2000 (2000, Arcade), die vor allem Balance, Präsentation und regionale Verteilung aktualisierten. Seine Identität bleibt nah an Arcade-Beat-'em-ups der frühen 1990er Jahre, mit kooperativem Spiel, kurzen Stages und direkter Action.</CustomColDescription>
+
+<CustomColDescription lang="ru">Zero Team - это arcade beat 'em up от Seibu Kaihatsu, построенный вокруг уличных боев для четырех игроков, rescue missions и ярких вражеских банд. Он начался с Zero Team (1993, arcade), работал на hardware эпохи Seibu SPI и использовал быстрые драки, weapon pickups и крупные спрайты персонажей.
+
+Позже игра появилась в ревизиях вроде New Zero Team (1997, arcade) и Zero Team 2000 (2000, arcade), в основном обновляя balance, presentation и regional distribution. Ее идентичность остается близкой к arcade beat 'em ups начала 1990-х, с cooperative play, короткими stages и прямым action.</CustomColDescription>
+
+<CustomColDescription lang="pl">Zero Team to arcade'owy beat 'em up od Seibu Kaihatsu, zbudowany wokół czteroosobowych walk ulicznych, rescue missions i kolorowych gangów przeciwników. Rozpoczął się od Zero Team (1993, arcade), działającego na hardware z ery Seibu SPI i używającego szybkich bójek, weapon pickups oraz dużych sprite'ów postaci.
+
+Gra później pojawiła się w rewizjach takich jak New Zero Team (1997, arcade) i Zero Team 2000 (2000, arcade), głównie aktualizując balance, presentation i regional distribution. Jej tożsamość pozostaje bliska arcade beat 'em ups z początku lat 1990., z cooperative play, krótkimi stages i bezpośrednią action.</CustomColDescription>
+
+<CustomColDescription lang="ja">Zero Teamは、Seibu Kaihatsuによるarcade beat 'em upで、4人同時のストリートファイト、rescue missions、カラフルな敵ギャングを軸にしている。Zero Team (1993, arcade)から始まり、Seibu SPI時代のhardwareで動作し、高速な乱闘、weapon pickups、大きなキャラクタースプライトを使用した。
+
+ゲームは後にNew Zero Team (1997, arcade)やZero Team 2000 (2000, arcade)などの改訂版で登場し、主にbalance、presentation、regional distributionを更新した。その個性は、cooperative play、短いstages、直接的なactionを備えた1990年代初期のarcade beat 'em upsに近い。</CustomColDescription>
+
+</variables>
+</theme>

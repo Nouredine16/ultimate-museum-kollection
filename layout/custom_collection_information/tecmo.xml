@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Tecmo</CustomColName>
+
+<CustomColReleaseDate>1967</CustomColReleaseDate>
+
+<CustomColManufacturer>Tecmo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Tecmo was founded in Japan in 1967 as Tehkan, first working in amusement and arcade games before adopting the Tecmo name in 1986. Early arcade releases included Bomb Jack (1984, arcade), Star Force (1984, arcade), Tehkan World Cup (1985, arcade) and Solomon's Key (1986, arcade).
+
+The company became known on NES and arcade systems through action, sports and puzzle games, including Mighty Bomb Jack (1986, NES), Tecmo Bowl (1987, arcade, NES), Rygar (1986, arcade, NES) and Ninja Gaiden (1988, NES).
+
+Tecmo expanded in the 1990s and 2000s with Captain Tsubasa (1988, NES), Tecmo Super Bowl (1991, NES), Monster Rancher (1997, PlayStation), Dead or Alive (1996, arcade, Sega Model 2, Saturn) and Ninja Gaiden (2004, Xbox).
+
+The company merged with Koei in 2009 to form Koei Tecmo Holdings, bringing Tecmo's arcade, sports and action legacy together with Koei's strategy catalogue. Its brands continued through Dead or Alive, Ninja Gaiden, Monster Rancher and selected retro collections.</CustomColDescription>
+
+<CustomColDescription lang="fr">Tecmo a été fondé au Japon en 1967 sous le nom Tehkan, travaillant d'abord dans le divertissement et l'arcade avant d'adopter le nom Tecmo en 1986. Les premières sorties arcade incluent Bomb Jack (1984, arcade), Star Force (1984, arcade), Tehkan World Cup (1985, arcade) et Solomon's Key (1986, arcade).
+
+La société est devenue connue sur NES et systèmes arcade grâce à des jeux d'action, de sport et de puzzle, notamment Mighty Bomb Jack (1986, NES), Tecmo Bowl (1987, arcade, NES), Rygar (1986, arcade, NES) et Ninja Gaiden (1988, NES).
+
+Tecmo s'est développé dans les années 1990 et 2000 avec Captain Tsubasa (1988, NES), Tecmo Super Bowl (1991, NES), Monster Rancher (1997, PlayStation), Dead or Alive (1996, arcade, Sega Model 2, Saturn) et Ninja Gaiden (2004, Xbox).
+
+La société a fusionné avec Koei en 2009 pour former Koei Tecmo Holdings, réunissant l'héritage arcade, sport et action de Tecmo avec le catalogue stratégique de Koei. Ses marques ont continué avec Dead or Alive, Ninja Gaiden, Monster Rancher et certaines collections rétro.</CustomColDescription>
+
+<CustomColDescription lang="es">Tecmo fue fundada en Japón en 1967 como Tehkan, trabajando primero en entretenimiento y juegos arcade antes de adoptar el nombre Tecmo en 1986. Los primeros lanzamientos arcade incluyeron Bomb Jack (1984, arcade), Star Force (1984, arcade), Tehkan World Cup (1985, arcade) y Solomon's Key (1986, arcade).
+
+La compañía se hizo conocida en NES y sistemas arcade mediante juegos de acción, deporte y puzzle, incluyendo Mighty Bomb Jack (1986, NES), Tecmo Bowl (1987, arcade, NES), Rygar (1986, arcade, NES) y Ninja Gaiden (1988, NES).
+
+Tecmo se expandió en los años 1990 y 2000 con Captain Tsubasa (1988, NES), Tecmo Super Bowl (1991, NES), Monster Rancher (1997, PlayStation), Dead or Alive (1996, arcade, Sega Model 2, Saturn) y Ninja Gaiden (2004, Xbox).
+
+La compañía se fusionó con Koei en 2009 para formar Koei Tecmo Holdings, uniendo el legado arcade, deportivo y de acción de Tecmo con el catálogo estratégico de Koei. Sus marcas continuaron con Dead or Alive, Ninja Gaiden, Monster Rancher y algunas colecciones retro.</CustomColDescription>
+
+<CustomColDescription lang="it">Tecmo fu fondata in Giappone nel 1967 come Tehkan, lavorando inizialmente nell'intrattenimento e nei giochi arcade prima di adottare il nome Tecmo nel 1986. Le prime uscite arcade inclusero Bomb Jack (1984, arcade), Star Force (1984, arcade), Tehkan World Cup (1985, arcade) e Solomon's Key (1986, arcade).
+
+La compagnia divenne nota su NES e sistemi arcade attraverso giochi d'azione, sport e puzzle, tra cui Mighty Bomb Jack (1986, NES), Tecmo Bowl (1987, arcade, NES), Rygar (1986, arcade, NES) e Ninja Gaiden (1988, NES).
+
+Tecmo si espanse negli anni 1990 e 2000 con Captain Tsubasa (1988, NES), Tecmo Super Bowl (1991, NES), Monster Rancher (1997, PlayStation), Dead or Alive (1996, arcade, Sega Model 2, Saturn) e Ninja Gaiden (2004, Xbox).
+
+La compagnia si fuse con Koei nel 2009 per formare Koei Tecmo Holdings, unendo l'eredità arcade, sportiva e action di Tecmo con il catalogo strategico di Koei. I suoi marchi continuarono con Dead or Alive, Ninja Gaiden, Monster Rancher e alcune collezioni rétro.</CustomColDescription>
+
+<CustomColDescription lang="pt">A Tecmo foi fundada no Japão em 1967 como Tehkan, trabalhando primeiro em entretenimento e jogos arcade antes de adotar o nome Tecmo em 1986. Os primeiros lançamentos arcade incluíram Bomb Jack (1984, arcade), Star Force (1984, arcade), Tehkan World Cup (1985, arcade) e Solomon's Key (1986, arcade).
+
+A empresa ficou conhecida na NES e em sistemas arcade através de jogos de ação, desporto e puzzle, incluindo Mighty Bomb Jack (1986, NES), Tecmo Bowl (1987, arcade, NES), Rygar (1986, arcade, NES) e Ninja Gaiden (1988, NES).
+
+A Tecmo expandiu-se nos anos 1990 e 2000 com Captain Tsubasa (1988, NES), Tecmo Super Bowl (1991, NES), Monster Rancher (1997, PlayStation), Dead or Alive (1996, arcade, Sega Model 2, Saturn) e Ninja Gaiden (2004, Xbox).
+
+A empresa fundiu-se com a Koei em 2009 para formar a Koei Tecmo Holdings, juntando o legado arcade, desportivo e de ação da Tecmo ao catálogo estratégico da Koei. As suas marcas continuaram através de Dead or Alive, Ninja Gaiden, Monster Rancher e algumas coleções retro.</CustomColDescription>
+
+<CustomColDescription lang="de">Tecmo wurde 1967 in Japan als Tehkan gegründet und arbeitete zunächst im Unterhaltungs- und Arcade-Bereich, bevor 1986 der Name Tecmo angenommen wurde. Frühe Arcade-Veröffentlichungen waren Bomb Jack (1984, arcade), Star Force (1984, arcade), Tehkan World Cup (1985, arcade) und Solomon's Key (1986, arcade).
+
+Das Unternehmen wurde auf NES und Arcade-Systemen durch Action-, Sport- und Puzzlespiele bekannt, darunter Mighty Bomb Jack (1986, NES), Tecmo Bowl (1987, arcade, NES), Rygar (1986, arcade, NES) und Ninja Gaiden (1988, NES).
+
+Tecmo expandierte in den 1990ern und 2000ern mit Captain Tsubasa (1988, NES), Tecmo Super Bowl (1991, NES), Monster Rancher (1997, PlayStation), Dead or Alive (1996, arcade, Sega Model 2, Saturn) und Ninja Gaiden (2004, Xbox).
+
+Das Unternehmen fusionierte 2009 mit Koei zu Koei Tecmo Holdings und verband Tecmos Arcade-, Sport- und Action-Erbe mit Koeis Strategiekatalog. Die Marken wurden durch Dead or Alive, Ninja Gaiden, Monster Rancher und ausgewählte Retro-Sammlungen fortgeführt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Tecmo была основана в Японии в 1967 году как Tehkan, сначала работая в сфере развлечений и аркадных игр, прежде чем принять название Tecmo в 1986 году. Ранние аркадные релизы включали Bomb Jack (1984, arcade), Star Force (1984, arcade), Tehkan World Cup (1985, arcade) и Solomon's Key (1986, arcade).
+
+Компания стала известна на NES и аркадных системах благодаря action, sports и puzzle играм, включая Mighty Bomb Jack (1986, NES), Tecmo Bowl (1987, arcade, NES), Rygar (1986, arcade, NES) и Ninja Gaiden (1988, NES).
+
+Tecmo расширилась в 1990-х и 2000-х с Captain Tsubasa (1988, NES), Tecmo Super Bowl (1991, NES), Monster Rancher (1997, PlayStation), Dead or Alive (1996, arcade, Sega Model 2, Saturn) и Ninja Gaiden (2004, Xbox).
+
+Компания объединилась с Koei в 2009 году, образовав Koei Tecmo Holdings, объединив аркадное, спортивное и action-наследие Tecmo со стратегическим каталогом Koei. Ее бренды продолжились через Dead or Alive, Ninja Gaiden, Monster Rancher и отдельные retro-коллекции.</CustomColDescription>
+
+<CustomColDescription lang="pl">Tecmo zostało założone w Japonii w 1967 roku jako Tehkan, najpierw pracując w rozrywce i grach arcade, zanim przyjęło nazwę Tecmo w 1986 roku. Wczesne wydania arcade obejmowały Bomb Jack (1984, arcade), Star Force (1984, arcade), Tehkan World Cup (1985, arcade) i Solomon's Key (1986, arcade).
+
+Firma stała się znana na NES i systemach arcade dzięki grom akcji, sportowym i puzzle, w tym Mighty Bomb Jack (1986, NES), Tecmo Bowl (1987, arcade, NES), Rygar (1986, arcade, NES) i Ninja Gaiden (1988, NES).
+
+Tecmo rozszerzyło się w latach 1990 i 2000 przez Captain Tsubasa (1988, NES), Tecmo Super Bowl (1991, NES), Monster Rancher (1997, PlayStation), Dead or Alive (1996, arcade, Sega Model 2, Saturn) i Ninja Gaiden (2004, Xbox).
+
+Firma połączyła się z Koei w 2009 roku, tworząc Koei Tecmo Holdings i łącząc arcade, sportowe oraz action dziedzictwo Tecmo ze strategicznym katalogiem Koei. Jej marki były kontynuowane przez Dead or Alive, Ninja Gaiden, Monster Rancher i wybrane kolekcje retro.</CustomColDescription>
+
+<CustomColDescription lang="ja">Tecmoは1967年にTehkanとして日本で設立され、当初はアミューズメントとアーケードゲームに携わり、1986年にTecmoの名前を採用した。初期のアーケード作品には Bomb Jack (1984, arcade)、Star Force (1984, arcade)、Tehkan World Cup (1985, arcade)、Solomon's Key (1986, arcade) がある。
+
+同社はNESとアーケードシステムで、アクション、スポーツ、パズルゲームを通じて知られるようになった。代表作には Mighty Bomb Jack (1986, NES)、Tecmo Bowl (1987, arcade, NES)、Rygar (1986, arcade, NES)、Ninja Gaiden (1988, NES) が含まれる。
+
+Tecmoは1990年代と2000年代に Captain Tsubasa (1988, NES)、Tecmo Super Bowl (1991, NES)、Monster Rancher (1997, PlayStation)、Dead or Alive (1996, arcade, Sega Model 2, Saturn)、Ninja Gaiden (2004, Xbox) で拡大した。
+
+同社は2009年にKoeiと合併してKoei Tecmo Holdingsを形成し、Tecmoのアーケード、スポーツ、アクションの遺産とKoeiのストラテジーカタログを結びつけた。ブランドはDead or Alive、Ninja Gaiden、Monster Rancher、一部のretroコレクションを通じて続いた。</CustomColDescription>
+
+</variables>
+</theme>

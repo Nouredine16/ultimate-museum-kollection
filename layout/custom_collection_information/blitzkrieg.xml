@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Blitzkrieg</CustomColName>
+
+<CustomColReleaseDate>2003</CustomColReleaseDate>
+
+<CustomColManufacturer>Nival Interactive</CustomColManufacturer>
+
+<CustomColRegion>ru</CustomColRegion>
+
+<CustomColDescription>Blitzkrieg is a world war ii real-time tactics series developed by Nival Interactive, first released in 2003 on Windows, with the original game later also appearing on Mac.
+
+The series includes Blitzkrieg (2003), Blitzkrieg 2 (2005), and Blitzkrieg 3, which entered early access in 2015 and reached full release in 2017. Focused on tactical battles rather than base-building, the games are especially associated with Windows PC and are known for their historical world war ii settings and large-scale battlefield command.</CustomColDescription>
+
+<CustomColDescription lang="pl">Blitzkrieg to seria taktycznych gier czasu rzeczywistego osadzonych w realiach drugiej wojny światowej, stworzona przez Nival Interactive i wydana po raz pierwszy w 2003 roku na Windows, a później także na Macu.
+
+Seria obejmuje Blitzkrieg (2003), Blitzkrieg 2 (2005) oraz Blitzkrieg 3, które weszło do wczesnego dostępu w 2015 roku i doczekało się pełnej premiery w 2017 roku. Gry skupiają się na bitwach taktycznych zamiast budowy bazy i są szczególnie kojarzone z pecetami.</CustomColDescription>
+
+<CustomColDescription lang="ru">Blitzkrieg - это серия тактических игр в реальном времени о второй мировой войне, созданная Nival Interactive и впервые выпущенная в 2003 году на Windows, а позже также на Mac.
+
+В серию входят Blitzkrieg (2003), Blitzkrieg 2 (2005) и Blitzkrieg 3, которая вышла в раннем доступе в 2015 году и получила полноценный релиз в 2017 году. Игры делают упор на тактические сражения, а не на строительство базы, и особенно связаны с платформой Windows PC.</CustomColDescription>
+
+<CustomColDescription lang="es">Blitzkrieg es una serie de táctica en tiempo real ambientada en la segunda guerra mundial, desarrollada por Nival Interactive y lanzada por primera vez en 2003 para Windows, con una versión posterior también en Mac.
+
+La serie incluye Blitzkrieg (2003), Blitzkrieg 2 (2005) y Blitzkrieg 3, que entró en acceso anticipado en 2015 y alcanzó su lanzamiento completo en 2017. Los juegos se centran en batallas tácticas más que en la construcción de bases y están especialmente asociados al PC con Windows.</CustomColDescription>
+
+<CustomColDescription lang="de">Blitzkrieg ist eine in den zweiten weltkrieg eingebettete echtzeit-taktikspielreihe von Nival Interactive, die 2003 erstmals für Windows erschien und später auch auf Mac veröffentlicht wurde.
+
+Zur Serie gehören Blitzkrieg (2003), Blitzkrieg 2 (2005) und Blitzkrieg 3, das 2015 in den early access ging und 2017 vollständig erschien. Die Spiele konzentrieren sich auf taktische schlachten statt auf basisbau und sind besonders mit dem Windows-PC verbunden.</CustomColDescription>
+
+<CustomColDescription lang="fr">Blitzkrieg est une série de jeux de tactique en temps réel sur la seconde guerre mondiale développée par Nival Interactive, sortie pour la première fois en 2003 sur Windows, avec une version Mac par la suite.
+
+La série comprend Blitzkrieg (2003), Blitzkrieg 2 (2005) et Blitzkrieg 3, entré en accès anticipé en 2015 avant sa sortie complète en 2017. Les jeux mettent l’accent sur les batailles tactiques plutôt que sur la construction de base et restent surtout associés au PC sous Windows.</CustomColDescription>
+
+<CustomColDescription lang="it">Blitzkrieg è una serie di giochi di tattica in tempo reale ambientata nella seconda guerra mondiale, sviluppata da Nival Interactive e pubblicata per la prima volta nel 2003 su Windows, con una successiva versione anche per Mac.
+
+La serie include Blitzkrieg (2003), Blitzkrieg 2 (2005) e Blitzkrieg 3, entrato in accesso anticipato nel 2015 e pubblicato in versione completa nel 2017. I giochi si concentrano sulle battaglie tattiche più che sulla costruzione di basi e sono particolarmente associati al PC Windows.</CustomColDescription>
+
+<CustomColDescription lang="pt">Blitzkrieg é uma série de tática em tempo real ambientada na segunda guerra mundial, desenvolvida pela Nival Interactive e lançada pela primeira vez em 2003 para Windows, com uma versão posterior também para Mac.
+
+A série inclui Blitzkrieg (2003), Blitzkrieg 2 (2005) e Blitzkrieg 3, que entrou em acesso antecipado em 2015 e teve lançamento completo em 2017. Os jogos focam em batalhas táticas em vez de construção de bases e estão especialmente associados ao PC com Windows.</CustomColDescription>
+
+<CustomColDescription lang="nl">Blitzkrieg is een real-time tactics-reeks over de tweede wereldoorlog, ontwikkeld door Nival Interactive en voor het eerst uitgebracht in 2003 op Windows, met later ook een versie voor Mac.
+
+De serie omvat Blitzkrieg (2003), Blitzkrieg 2 (2005) en Blitzkrieg 3, dat in 2015 in early access ging en in 2017 volledig werd uitgebracht. De games richten zich op tactische gevechten in plaats van basisbouw en worden vooral geassocieerd met Windows-pc.</CustomColDescription>
+
+<CustomColDescription lang="ja">Blitzkriegは、Nival Interactiveが開発した第二次世界大戦題材のリアルタイムタクティクスシリーズで、2003年にWindowsで初めて発売され、後にMac版も登場しました。
+
+シリーズにはBlitzkrieg（2003年）、Blitzkrieg 2（2005年）、そして2015年に早期アクセス開始、2017年に正式発売となったBlitzkrieg 3が含まれます。これらの作品は基地建設よりも戦術的な戦闘を重視しており、特にWindows PC向けシリーズとして知られています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rad Mobile</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Rad Mobile is SEGA’s small arcade racing line, built around cross-country road racing, changing weather and a more technical driving style than pure arcade sprint racers. Launched in 1990, it is best remembered as SEGA’s first System 32 game and for featuring the first appearance of Sonic the Hedgehog as a small ornament hanging from the rearview mirror.
+
+The line is mainly represented by Rad Mobile (1990, Arcade - Sega System 32) and its related Saturn adaptation Gale Racer (1994, Saturn). Rather than becoming a large ongoing franchise, it is mostly remembered as a short-lived but distinctive SEGA racing property of the early 1990s.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rad Mobile est la petite gamme de course arcade de SEGA, construite autour de courses sur route à travers le pays, de conditions météo changeantes et d’un style de conduite plus technique que celui des purs jeux de sprint arcade. Lancé en 1990, il est surtout retenu comme le premier jeu System 32 de SEGA et pour présenter la première apparition de Sonic the Hedgehog sous la forme d’un petit ornement suspendu au rétroviseur.
+
+La gamme est principalement représentée par Rad Mobile (1990, Arcade - Sega System 32) et par son adaptation liée sur Saturn, Gale Racer (1994, Saturn). Plutôt qu’une grande franchise continue, elle est surtout retenue comme une petite licence de course SEGA du début des années 1990, brève mais distinctive.</CustomColDescription>
+
+<CustomColDescription lang="es">Rad Mobile es la pequeña línea de carreras arcade de SEGA, construida en torno a carreras por carretera a través del país, cambios meteorológicos y un estilo de conducción más técnico que el de los puros juegos de velocidad arcade. Lanzado en 1990, se recuerda sobre todo como el primer juego de System 32 de SEGA y por incluir la primera aparición de Sonic the Hedgehog como un pequeño adorno colgado del espejo retrovisor.
+
+La línea está representada principalmente por Rad Mobile (1990, Arcade - Sega System 32) y por su adaptación relacionada para Saturn, Gale Racer (1994, Saturn). Más que una gran franquicia continua, se recuerda sobre todo como una propiedad de carreras de SEGA breve pero distintiva de comienzos de los años 1990.</CustomColDescription>
+
+<CustomColDescription lang="it">Rad Mobile è la piccola linea di corse arcade di SEGA, costruita attorno a gare su strada attraverso il paese, condizioni meteo variabili e uno stile di guida più tecnico rispetto ai puri giochi di sprint arcade. Pubblicato nel 1990, è ricordato soprattutto come il primo gioco System 32 di SEGA e per includere la prima apparizione di Sonic the Hedgehog come piccolo ornamento appeso allo specchietto retrovisore.
+
+La linea è rappresentata soprattutto da Rad Mobile (1990, Arcade - Sega System 32) e dal suo adattamento collegato per Saturn, Gale Racer (1994, Saturn). Più che una grande franchise continuativa, è ricordata soprattutto come una proprietà di corse SEGA breve ma distintiva dei primi anni 1990.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rad Mobile é a pequena linha de corridas arcade da SEGA, construída em torno de corridas de estrada através do país, mudanças meteorológicas e um estilo de condução mais técnico do que o dos puros jogos de sprint arcade. Lançado em 1990, é mais lembrado por ser o primeiro jogo System 32 da SEGA e por incluir a primeira aparição de Sonic the Hedgehog como um pequeno ornamento pendurado no espelho retrovisor.
+
+A linha é representada principalmente por Rad Mobile (1990, Arcade - Sega System 32) e pela sua adaptação relacionada para Saturn, Gale Racer (1994, Saturn). Em vez de se tornar uma grande franquia contínua, é sobretudo lembrada como uma propriedade de corridas da SEGA breve mas distinta do início dos anos 1990.</CustomColDescription>
+
+<CustomColDescription lang="de">Rad Mobile ist SEGAs kleine Arcade-Rennreihe, die auf Überlandstraßenrennen, wechselndes Wetter und einen technischeren Fahrstil als reine Arcade-Sprint-Racer setzt. Das 1990 veröffentlichte Spiel ist vor allem als SEGAs erstes System-32-Spiel bekannt und dafür, dass es den ersten Auftritt von Sonic the Hedgehog als kleines Ornament am Rückspiegel enthält.
+
+Die Reihe wird hauptsächlich durch Rad Mobile (1990, Arcade - Sega System 32) und die verwandte Saturn-Adaption Gale Racer (1994, Saturn) repräsentiert. Statt zu einer großen fortlaufenden Franchise zu werden, ist sie vor allem als kurzlebige, aber eigenständige SEGA-Rennmarke der frühen 1990er Jahre in Erinnerung geblieben.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rad Mobile - это небольшая аркадная гоночная линия SEGA, построенная вокруг дорожных гонок через всю страну, меняющейся погоды и более технического стиля вождения по сравнению с чистыми аркадными спринт-рейсерами. Выпущенная в 1990 году, она больше всего запомнилась как первая игра SEGA на System 32 и тем, что в ней впервые появился Sonic the Hedgehog в виде маленького украшения, свисающего с зеркала заднего вида.
+
+Эта линия в основном представлена Rad Mobile (1990, Arcade - Sega System 32) и связанной адаптацией для Saturn под названием Gale Racer (1994, Saturn). Вместо того чтобы стать крупной продолжительной франшизой, она в основном запомнилась как короткоживущая, но самобытная гоночная собственность SEGA начала 1990-х годов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rad Mobile to niewielka arcade’owa linia wyścigowa od SEGA, zbudowana wokół drogowych wyścigów przez kraj, zmiennej pogody i bardziej technicznego stylu jazdy niż w czystych zręcznościowych sprint racerach. Wydana w 1990 roku, jest najlepiej pamiętana jako pierwsza gra SEGA na System 32 oraz za pierwszy występ Sonic the Hedgehog w postaci małej ozdoby wiszącej przy lusterku wstecznym.
+
+Linię tę reprezentują głównie Rad Mobile (1990, Arcade - Sega System 32) oraz powiązana adaptacja na Saturn, Gale Racer (1994, Saturn). Zamiast stać się dużą ciągłą franczyzą, jest ona pamiętana przede wszystkim jako krótko żyjąca, ale wyrazista marka wyścigowa SEGA z początku lat 1990.</CustomColDescription>
+
+<CustomColDescription lang="ja">Rad Mobileは、全土を横断するロードレース、変化する天候、そして純粋なアーケード系スプリントレーサーよりも技術的なドライビングを軸にした、SEGAの小規模なアーケードレース作品ラインです。1990年に登場し、SEGA初のSystem 32作品であること、そしてバックミラーに吊るされた小さな飾りとしてSonic the Hedgehogが初登場したことで特に知られています。
+
+このラインを主に代表するのは、Rad Mobile (1990, Arcade - Sega System 32) と、その関連するSaturn移植版である Gale Racer (1994, Saturn) です。大きく続くフランチャイズにはなりませんでしたが、1990年代初頭のSEGAらしい、短命ながら個性的なレース作品として主に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

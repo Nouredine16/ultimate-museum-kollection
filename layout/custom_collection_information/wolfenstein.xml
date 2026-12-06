@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Wolfenstein</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Muse Software</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Wolfenstein is an id Software shooter series built around alternate-history war, Nazi enemies and occult or technological experiments. It began with Castle Wolfenstein (1981, Apple II) by Muse Software, but became famous through Wolfenstein 3D (1992, PC), a key step for the first-person shooter genre.
+
+The series returned with Return to Castle Wolfenstein (2001, PC, Xbox, PS2) and Wolfenstein (2009, PC, PS3, Xbox 360). MachineGames later rebooted it with Wolfenstein: The New Order (2014, PS3, PS4, Xbox 360, Xbox One, PC), The Old Blood (2015, PS4, Xbox One, PC) and The New Colossus (2017, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="fr">Wolfenstein est une série de shooters d'id Software construite autour d'une guerre en histoire alternative, d'ennemis nazis et d'expériences occultes ou technologiques. Elle débute avec Castle Wolfenstein (1981, Apple II) de Muse Software, mais devient célèbre avec Wolfenstein 3D (1992, PC), une étape clé du genre first-person shooter.
+
+La série revient avec Return to Castle Wolfenstein (2001, PC, Xbox, PS2) et Wolfenstein (2009, PC, PS3, Xbox 360). MachineGames la relance ensuite avec Wolfenstein: The New Order (2014, PS3, PS4, Xbox 360, Xbox One, PC), The Old Blood (2015, PS4, Xbox One, PC) et The New Colossus (2017, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="es">Wolfenstein es una serie de shooters de id Software construida alrededor de guerra de historia alternativa, enemigos nazis y experimentos ocultos o tecnológicos. Comenzó con Castle Wolfenstein (1981, Apple II) de Muse Software, pero se hizo famosa con Wolfenstein 3D (1992, PC), un paso clave para el género first-person shooter.
+
+La serie regresó con Return to Castle Wolfenstein (2001, PC, Xbox, PS2) y Wolfenstein (2009, PC, PS3, Xbox 360). MachineGames la reinició después con Wolfenstein: The New Order (2014, PS3, PS4, Xbox 360, Xbox One, PC), The Old Blood (2015, PS4, Xbox One, PC) y The New Colossus (2017, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="it">Wolfenstein è una serie di shooters di id Software costruita su guerra in storia alternativa, nemici nazisti ed esperimenti occulti o tecnologici. Inizia con Castle Wolfenstein (1981, Apple II) di Muse Software, ma diventa famosa con Wolfenstein 3D (1992, PC), un passaggio chiave per il genere first-person shooter.
+
+La serie ritorna con Return to Castle Wolfenstein (2001, PC, Xbox, PS2) e Wolfenstein (2009, PC, PS3, Xbox 360). MachineGames la rilancia poi con Wolfenstein: The New Order (2014, PS3, PS4, Xbox 360, Xbox One, PC), The Old Blood (2015, PS4, Xbox One, PC) e The New Colossus (2017, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="pt">Wolfenstein é uma série de shooters da id Software construída em torno de guerra em história alternativa, inimigos nazis e experiências ocultas ou tecnológicas. Começou com Castle Wolfenstein (1981, Apple II) da Muse Software, mas tornou-se famosa com Wolfenstein 3D (1992, PC), um passo essencial para o género first-person shooter.
+
+A série regressou com Return to Castle Wolfenstein (2001, PC, Xbox, PS2) e Wolfenstein (2009, PC, PS3, Xbox 360). A MachineGames relançou-a depois com Wolfenstein: The New Order (2014, PS3, PS4, Xbox 360, Xbox One, PC), The Old Blood (2015, PS4, Xbox One, PC) e The New Colossus (2017, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="de">Wolfenstein ist eine Shooter-Serie von id Software, aufgebaut auf alternativgeschichtlichem Krieg, Nazi-Gegnern und okkulten oder technologischen Experimenten. Sie begann mit Castle Wolfenstein (1981, Apple II) von Muse Software, wurde aber durch Wolfenstein 3D (1992, PC) berühmt, einen wichtigen Schritt für das First-Person-Shooter-Genre.
+
+Die Serie kehrte mit Return to Castle Wolfenstein (2001, PC, Xbox, PS2) und Wolfenstein (2009, PC, PS3, Xbox 360) zurück. MachineGames startete sie später neu mit Wolfenstein: The New Order (2014, PS3, PS4, Xbox 360, Xbox One, PC), The Old Blood (2015, PS4, Xbox One, PC) und The New Colossus (2017, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="ru">Wolfenstein - это серия shooters от id Software, построенная вокруг войны в альтернативной истории, нацистских врагов и оккультных или технологических экспериментов. Она началась с Castle Wolfenstein (1981, Apple II) от Muse Software, но стала знаменитой благодаря Wolfenstein 3D (1992, PC), важному шагу для жанра first-person shooter.
+
+Серия вернулась с Return to Castle Wolfenstein (2001, PC, Xbox, PS2) и Wolfenstein (2009, PC, PS3, Xbox 360). Позже MachineGames перезапустила ее с Wolfenstein: The New Order (2014, PS3, PS4, Xbox 360, Xbox One, PC), The Old Blood (2015, PS4, Xbox One, PC) и The New Colossus (2017, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="pl">Wolfenstein to seria shooters od id Software, zbudowana wokół wojny w alternatywnej historii, nazistowskich wrogów oraz okultystycznych lub technologicznych eksperymentów. Rozpoczęła się od Castle Wolfenstein (1981, Apple II) od Muse Software, ale zasłynęła dzięki Wolfenstein 3D (1992, PC), ważnemu krokowi dla gatunku first-person shooter.
+
+Seria powróciła z Return to Castle Wolfenstein (2001, PC, Xbox, PS2) i Wolfenstein (2009, PC, PS3, Xbox 360). MachineGames później zrestartowało ją przez Wolfenstein: The New Order (2014, PS3, PS4, Xbox 360, Xbox One, PC), The Old Blood (2015, PS4, Xbox One, PC) i The New Colossus (2017, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="ja">Wolfensteinは、id Softwareによるshooterシリーズで、alternate-history war、ナチスの敵、オカルトまたは技術実験を軸にしている。Muse SoftwareのCastle Wolfenstein (1981, Apple II)から始まったが、first-person shooterジャンルの重要な一歩となったWolfenstein 3D (1992, PC)で有名になった。
+
+シリーズはReturn to Castle Wolfenstein (2001, PC, Xbox, PS2)とWolfenstein (2009, PC, PS3, Xbox 360)で復活した。MachineGamesはその後、Wolfenstein: The New Order (2014, PS3, PS4, Xbox 360, Xbox One, PC)、The Old Blood (2015, PS4, Xbox One, PC)、The New Colossus (2017, PS4, Xbox One, Switch, PC)で再始動させた。</CustomColDescription>
+
+</variables>
+</theme>

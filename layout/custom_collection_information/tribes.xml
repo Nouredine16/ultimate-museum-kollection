@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Tribes</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Dynamix</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Tribes is a multiplayer sci-fi shooter series that grew out of the Starsiege universe, known for jetpacks, skiing movement, large outdoor maps and team-based objectives. Starsiege: Tribes (1998, PC) defined the formula with class roles, vehicles, deployable equipment and capture-the-flag battles.
+
+The series continued with Tribes 2 (2001, PC), expanding scale, vehicles and tactical options, then Tribes: Aerial Assault (2002, PS2) brought the style to consoles. Tribes: Vengeance (2004, PC) added a stronger single-player campaign, while Tribes: Ascend (2012, PC) revived the fast movement and competitive multiplayer focus.</CustomColDescription>
+
+<CustomColDescription lang="fr">Tribes est une série de shooters multijoueur de science-fiction issue de l'univers Starsiege, connue pour les jetpacks, le déplacement en ski, les grandes cartes extérieures et les objectifs en équipe. Starsiege: Tribes (1998, PC) a défini la formule avec rôles de classes, véhicules, équipement déployable et batailles de capture du drapeau.
+
+La série a continué avec Tribes 2 (2001, PC), élargissant l'échelle, les véhicules et les options tactiques, puis Tribes: Aerial Assault (2002, PS2) a porté le style sur consoles. Tribes: Vengeance (2004, PC) a ajouté une campagne solo plus marquée, tandis que Tribes: Ascend (2012, PC) a ravivé le mouvement rapide et l'orientation multijoueur compétitive.</CustomColDescription>
+
+<CustomColDescription lang="es">Tribes es una serie de shooters multijugador de ciencia ficción surgida del universo Starsiege, conocida por jetpacks, movimiento de esquí, grandes mapas exteriores y objetivos por equipos. Starsiege: Tribes (1998, PC) definió la fórmula con roles de clase, vehículos, equipo desplegable y batallas de captura la bandera.
+
+La serie continuó con Tribes 2 (2001, PC), ampliando escala, vehículos y opciones tácticas, y después Tribes: Aerial Assault (2002, PS2) llevó el estilo a consolas. Tribes: Vengeance (2004, PC) añadió una campaña individual más fuerte, mientras que Tribes: Ascend (2012, PC) revivió el movimiento rápido y el enfoque multijugador competitivo.</CustomColDescription>
+
+<CustomColDescription lang="it">Tribes è una serie di shooter fantascientifici multigiocatore nata dall'universo Starsiege, nota per jetpack, movimento skiing, grandi mappe all'aperto e obiettivi di squadra. Starsiege: Tribes (1998, PC) definì la formula con ruoli di classe, veicoli, equipaggiamento schierabile e battaglie capture-the-flag.
+
+La serie continuò con Tribes 2 (2001, PC), ampliando scala, veicoli e opzioni tattiche, poi Tribes: Aerial Assault (2002, PS2) portò lo stile su console. Tribes: Vengeance (2004, PC) aggiunse una campagna single-player più forte, mentre Tribes: Ascend (2012, PC) rilanciò il movimento rapido e il focus multiplayer competitivo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Tribes é uma série de shooters multijogador de ficção científica que nasceu do universo Starsiege, conhecida por jetpacks, movimento skiing, grandes mapas exteriores e objetivos em equipa. Starsiege: Tribes (1998, PC) definiu a fórmula com papéis de classe, veículos, equipamento destacável e batalhas capture-the-flag.
+
+A série continuou com Tribes 2 (2001, PC), expandindo escala, veículos e opções táticas, e depois Tribes: Aerial Assault (2002, PS2) levou o estilo às consolas. Tribes: Vengeance (2004, PC) adicionou uma campanha single-player mais forte, enquanto Tribes: Ascend (2012, PC) reviveu o movimento rápido e o foco multijogador competitivo.</CustomColDescription>
+
+<CustomColDescription lang="de">Tribes ist eine Multiplayer-Sci-Fi-Shooter-Serie, die aus dem Starsiege-Universum entstand, bekannt für Jetpacks, Skiing-Bewegung, große Außenkarten und teambasierte Ziele. Starsiege: Tribes (1998, PC) definierte die Formel mit Klassenrollen, Fahrzeugen, einsetzbarer Ausrüstung und Capture-the-Flag-Kämpfen.
+
+Die Serie wurde mit Tribes 2 (2001, PC) fortgesetzt und erweiterte Maßstab, Fahrzeuge und taktische Optionen, dann brachte Tribes: Aerial Assault (2002, PS2) den Stil auf Konsolen. Tribes: Vengeance (2004, PC) fügte eine stärkere Einzelspieler-Kampagne hinzu, während Tribes: Ascend (2012, PC) schnelle Bewegung und kompetitiven Mehrspielerfokus wiederbelebte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Tribes - серия multiplayer sci-fi shooter, выросшая из вселенной Starsiege и известная jetpacks, skiing movement, большими outdoor maps и team-based objectives. Starsiege: Tribes (1998, PC) определила формулу с class roles, vehicles, deployable equipment и capture-the-flag battles.
+
+Серия продолжилась Tribes 2 (2001, PC), расширив масштаб, vehicles и tactical options, затем Tribes: Aerial Assault (2002, PS2) перенесла стиль на консоли. Tribes: Vengeance (2004, PC) добавила более сильную single-player campaign, а Tribes: Ascend (2012, PC) возродила fast movement и competitive multiplayer focus.</CustomColDescription>
+
+<CustomColDescription lang="pl">Tribes to seria multiplayer sci-fi shooter, która wyrosła z uniwersum Starsiege i jest znana z jetpacks, skiing movement, dużych outdoor maps i team-based objectives. Starsiege: Tribes (1998, PC) zdefiniowało formułę przez class roles, vehicles, deployable equipment i capture-the-flag battles.
+
+Seria była kontynuowana przez Tribes 2 (2001, PC), rozszerzając skalę, vehicles i tactical options, potem Tribes: Aerial Assault (2002, PS2) przeniosło styl na konsole. Tribes: Vengeance (2004, PC) dodało mocniejszą single-player campaign, a Tribes: Ascend (2012, PC) ożywiło fast movement i competitive multiplayer focus.</CustomColDescription>
+
+<CustomColDescription lang="ja">TribesはStarsiegeの世界から生まれたmultiplayer sci-fi shooterシリーズで、jetpacks、skiing movement、大きなoutdoor maps、team-based objectivesで知られている。Starsiege: Tribes (1998, PC)は、class roles、vehicles、deployable equipment、capture-the-flag battlesで基本形式を定義した。
+
+シリーズはTribes 2 (2001, PC)へ続き、規模、vehicles、tactical optionsを拡張し、その後Tribes: Aerial Assault (2002, PS2)がそのスタイルをコンソールへ持ち込んだ。Tribes: Vengeance (2004, PC)はより強いsingle-player campaignを追加し、Tribes: Ascend (2012, PC)はfast movementとcompetitive multiplayer focusを復活させた。</CustomColDescription>
+
+</variables>
+</theme>

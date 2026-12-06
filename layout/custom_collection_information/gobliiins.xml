@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gobliiins</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Coktel Vision</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Gobliiins is Coktel Vision's puzzle-adventure series built around comic fantasy, surreal humor and teamwork between goblin characters with different abilities. It began with Gobliiins (1991), then continued with Gobliins 2 (1992) and Goblins Quest 3 (1993), the original trilogy that defined the series on Amiga, Atari ST, DOS and other home computer platforms.
+
+The series is especially known for its screen-by-screen puzzle design, expressive animation and the idea that the number of “i” letters matches how many goblins you control. Later revivals such as Gobliiins 4 (2009) brought it back, but the early 1990s trilogy remains the core of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gobliiins est la série de puzzle-aventure de Coktel Vision, construite autour d'une fantasy comique, d'un humour surréaliste et du travail d'équipe entre des gobelins aux capacités différentes. Elle débute avec Gobliiins (1991), puis continue avec Gobliins 2 (1992) et Goblins Quest 3 (1993), la trilogie originale qui a défini la série sur Amiga, Atari ST, DOS et d'autres micro-ordinateurs.
+
+La série est surtout connue pour sa structure d'énigmes écran par écran, son animation expressive et l'idée que le nombre de lettres “i” correspond au nombre de gobelins que l'on contrôle. Des retours plus tardifs comme Gobliiins 4 (2009) l'ont ramenée, mais la trilogie du début des années 1990 reste le cœur de la lignée.</CustomColDescription>
+
+<CustomColDescription lang="es">Gobliiins es la serie de puzzle-aventura de Coktel Vision, construida alrededor de una fantasía cómica, humor surrealista y trabajo en equipo entre personajes goblin con habilidades diferentes. Comenzó con Gobliiins (1991), y luego continuó con Gobliins 2 (1992) y Goblins Quest 3 (1993), la trilogía original que definió la serie en Amiga, Atari ST, DOS y otras plataformas de ordenadores domésticos.
+
+La serie es especialmente conocida por su diseño de puzles pantalla por pantalla, su animación expresiva y la idea de que el número de letras “i” coincide con la cantidad de goblins que controlas. Revivals posteriores como Gobliiins 4 (2009) la trajeron de vuelta, pero la trilogía de comienzos de los años 1990 sigue siendo el núcleo de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">Gobliiins è la serie puzzle-avventura di Coktel Vision, costruita attorno a una comic fantasy, umorismo surreale e lavoro di squadra tra personaggi goblin con abilità diverse. Iniziò con Gobliiins (1991), poi continuò con Gobliins 2 (1992) e Goblins Quest 3 (1993), la trilogia originale che definì la serie su Amiga, Atari ST, DOS e altre piattaforme home computer.
+
+La serie è particolarmente nota per la sua struttura di enigmi schermata per schermata, per l'animazione espressiva e per l'idea che il numero di lettere “i” corrisponda al numero di goblin controllati. Revival successivi come Gobliiins 4 (2009) l'hanno riportata in vita, ma la trilogia dei primi anni 1990 resta il cuore della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gobliiins é a série de puzzle-aventura da Coktel Vision, construída em torno de fantasia cómica, humor surreal e trabalho de equipa entre personagens goblin com habilidades diferentes. Começou com Gobliiins (1991), e depois continuou com Gobliins 2 (1992) e Goblins Quest 3 (1993), a trilogia original que definiu a série em Amiga, Atari ST, DOS e outras plataformas de computadores domésticos.
+
+A série é especialmente conhecida pelo seu design de puzzles ecrã a ecrã, pela animação expressiva e pela ideia de que o número de letras “i” corresponde ao número de goblins que controlas. Regressos posteriores como Gobliiins 4 (2009) trouxeram-na de volta, mas a trilogia do início dos anos 1990 continua a ser o núcleo da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Gobliiins ist Coktel Visions Puzzle-Adventure-Reihe, die auf komischer Fantasy, surrealem Humor und Teamarbeit zwischen Goblin-Figuren mit unterschiedlichen Fähigkeiten aufbaut. Sie begann mit Gobliiins (1991) und wurde dann mit Gobliins 2 (1992) und Goblins Quest 3 (1993) fortgesetzt, der ursprünglichen Trilogie, die die Reihe auf Amiga, Atari ST, DOS und anderen Heimcomputer-Plattformen prägte.
+
+Die Reihe ist besonders für ihr Bildschirm-für-Bildschirm-Rätseldesign, ihre ausdrucksstarke Animation und die Idee bekannt, dass die Anzahl der “i”-Buchstaben der Zahl der gesteuerten Goblins entspricht. Spätere Wiederbelebungen wie Gobliiins 4 (2009) brachten sie zurück, doch die Trilogie der frühen 1990er bleibt der Kern der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gobliiins - это серия puzzle-adventure от Coktel Vision, построенная на комедийном фэнтези, сюрреалистическом юморе и командной работе между гоблинами с разными способностями. Она началась с Gobliiins (1991), затем продолжилась Gobliins 2 (1992) и Goblins Quest 3 (1993), оригинальной трилогией, определившей серию на Amiga, Atari ST, DOS и других домашних компьютерных платформах.
+
+Серия особенно известна своим покадровым экранным построением головоломок, выразительной анимацией и идеей, что число букв “i” соответствует количеству гоблинов под управлением игрока. Более поздние возвращения, такие как Gobliiins 4 (2009), вернули её, но именно трилогия начала 1990-х остаётся ядром линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gobliiins to seria puzzle-adventure od Coktel Vision, zbudowana wokół komediowej fantasy, surrealistycznego humoru i współpracy między goblinami o różnych umiejętnościach. Zaczęła się od Gobliiins (1991), a następnie była kontynuowana przez Gobliins 2 (1992) i Goblins Quest 3 (1993), czyli oryginalną trylogię, która zdefiniowała serię na Amiga, Atari ST, DOS i innych platformach komputerów domowych.
+
+Seria jest szczególnie znana z ekranowego, plansza-po-planszy projektu zagadek, ekspresyjnej animacji oraz pomysłu, że liczba liter “i” odpowiada liczbie goblinów, którymi steruje gracz. Późniejsze powroty, takie jak Gobliiins 4 (2009), przywróciły ją, ale to trylogia z początku lat 1990 pozostaje rdzeniem tej linii.</CustomColDescription>
+
+<CustomColDescription lang="nl">Gobliiins is Coktel Visions puzzle-avonturenreeks, opgebouwd rond komische fantasy, surrealistische humor en teamwork tussen goblinpersonages met verschillende vaardigheden. De reeks begon met Gobliiins (1991) en ging daarna verder met Gobliins 2 (1992) en Goblins Quest 3 (1993), de oorspronkelijke trilogie die de serie bepaalde op Amiga, Atari ST, DOS en andere homecomputerplatforms.
+
+De serie staat vooral bekend om haar scherm-voor-scherm-puzzelontwerp, expressieve animatie en het idee dat het aantal “i”-letters overeenkomt met het aantal goblins dat je bestuurt. Latere heroplevingen zoals Gobliiins 4 (2009) brachten haar terug, maar de trilogie uit het begin van de jaren 1990 blijft de kern van de reeks.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gobliiinsは、コミカルなファンタジー、シュールなユーモア、そして異なる能力を持つゴブリンたちの協力を軸にしたCoktel Visionのpuzzle-adventureシリーズです。1991年のGobliiinsから始まり、その後はGobliins 2 (1992) とGoblins Quest 3 (1993) へと続き、Amiga、Atari ST、DOSなどのホームコンピュータでシリーズの核となるオリジナル三部作を形作りました。
+
+このシリーズは、画面ごとに進むパズル構成、表情豊かなアニメーション、そしてタイトル内の“i”の数が操作するゴブリンの人数に対応しているという発想で特に知られています。のちにGobliiins 4 (2009) のような復活作も登場しましたが、シリーズの中心にあるのはやはり1990年代前半の三部作です。</CustomColDescription>
+
+</variables>
+</theme>

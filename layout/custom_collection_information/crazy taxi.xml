@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Crazy Taxi</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Sega</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Crazy Taxi is an arcade driving series launched by Sega in 1999. It became one of the company’s most recognizable action-racing names through its fast pick-up-and-deliver gameplay, open-city driving, and chaotic score-based style.
+
+The series began with Crazy Taxi in arcades and on Dreamcast, then continued with Crazy Taxi 2 and Crazy Taxi 3: High Roller, with later versions such as Crazy Taxi: Catch a Ride and Crazy Taxi: Fare Wars extending it to other systems. Its identity remains most strongly tied to the arcade, Dreamcast, and early Xbox era.</CustomColDescription>
+
+<CustomColDescription lang="pl">Crazy Taxi to seria zręcznościowych gier samochodowych zapoczątkowana przez Segę w 1999 roku. Stała się jedną z najbardziej rozpoznawalnych marek akcyjno-wyścigowych firmy dzięki szybkiej rozgrywce opartej na odbieraniu i dowożeniu pasażerów, otwartej jeździe po mieście i chaotycznemu stylowi opartemu na zdobywaniu punktów.
+
+Seria zaczęła się od Crazy Taxi w salonach arcade i na Dreamcaście, a następnie była kontynuowana przez Crazy Taxi 2 i Crazy Taxi 3: High Roller, przy czym późniejsze wersje, takie jak Crazy Taxi: Catch a Ride i Crazy Taxi: Fare Wars, rozszerzyły ją na inne systemy. Tożsamość serii pozostaje najmocniej związana z erą arcade, Dreamcasta i wczesnego Xboxa.</CustomColDescription>
+
+<CustomColDescription lang="ru">Crazy Taxi - это серия аркадных автомобильных игр, начатая Sega в 1999 году. Она стала одной из самых узнаваемых экшен-гоночных марок компании благодаря быстрому игровому процессу с подбором и доставкой пассажиров, открытому вождению по городу и хаотичному стилю, основанному на наборе очков.
+
+Серия началась с Crazy Taxi в аркадных автоматах и на Dreamcast, затем продолжилась играми Crazy Taxi 2 и Crazy Taxi 3: High Roller, а более поздние версии, такие как Crazy Taxi: Catch a Ride и Crazy Taxi: Fare Wars, расширили её на другие системы. Идентичность серии по-прежнему сильнее всего связана с аркадами, Dreamcast и ранней эпохой Xbox.</CustomColDescription>
+
+<CustomColDescription lang="es">Crazy Taxi es una serie de conducción arcade lanzada por Sega en 1999. Se convirtió en uno de los nombres de acción y carreras más reconocibles de la compañía gracias a su rápida jugabilidad de recoger y llevar pasajeros, su conducción por ciudades abiertas y su caótico estilo basado en la puntuación.
+
+La serie comenzó con Crazy Taxi en recreativas y en Dreamcast, y continuó con Crazy Taxi 2 y Crazy Taxi 3: High Roller, mientras que versiones posteriores como Crazy Taxi: Catch a Ride y Crazy Taxi: Fare Wars la llevaron a otros sistemas. Su identidad sigue estando más ligada a la era de los arcades, Dreamcast y los primeros años de Xbox.</CustomColDescription>
+
+<CustomColDescription lang="de">Crazy Taxi ist eine Arcade-Fahrspielreihe, die 1999 von Sega gestartet wurde. Sie wurde durch ihr schnelles Fahrgäste-aufnehmen-und-abliefern-Gameplay, ihr offenes Stadtfahren und ihren chaotischen, punktbasierten Stil zu einem der bekanntesten Action-Rennspielnamen des Unternehmens.
+
+Die Reihe begann mit Crazy Taxi in Spielhallen und auf Dreamcast und wurde dann mit Crazy Taxi 2 und Crazy Taxi 3: High Roller fortgesetzt, während spätere Versionen wie Crazy Taxi: Catch a Ride und Crazy Taxi: Fare Wars sie auf weitere Systeme brachten. Ihre Identität bleibt am stärksten mit der Arcade-, Dreamcast- und frühen Xbox-Ära verbunden.</CustomColDescription>
+
+<CustomColDescription lang="fr">Crazy Taxi est une série de conduite arcade lancée par Sega en 1999. Elle est devenue l’un des noms d’action-course les plus reconnaissables de la société grâce à son gameplay rapide de prise en charge et dépôt de passagers, sa conduite en ville ouverte et son style chaotique fondé sur le score.
+
+La série débute avec Crazy Taxi en arcade et sur Dreamcast, puis continue avec Crazy Taxi 2 et Crazy Taxi 3: High Roller, tandis que des versions plus tardives comme Crazy Taxi: Catch a Ride et Crazy Taxi: Fare Wars l’ont étendue à d’autres systèmes. Son identité reste surtout liée à l’arcade, à la Dreamcast et au début de l’ère Xbox.</CustomColDescription>
+
+<CustomColDescription lang="it">Crazy Taxi è una serie di guida arcade lanciata da Sega nel 1999. È diventata uno dei nomi action-racing più riconoscibili della compagnia grazie al suo rapido gameplay basato sul raccogliere e trasportare passeggeri, alla guida in città aperte e al suo stile caotico fondato sul punteggio.
+
+La serie iniziò con Crazy Taxi nelle sale giochi e su Dreamcast, per poi continuare con Crazy Taxi 2 e Crazy Taxi 3: High Roller, mentre versioni successive come Crazy Taxi: Catch a Ride e Crazy Taxi: Fare Wars la portarono anche su altri sistemi. La sua identità resta soprattutto legata all’epoca arcade, Dreamcast e ai primi anni di Xbox.</CustomColDescription>
+
+<CustomColDescription lang="pt">Crazy Taxi é uma série de condução arcade lançada pela Sega em 1999. Tornou-se um dos nomes de ação e corridas mais reconhecíveis da empresa graças à sua jogabilidade rápida de apanhar e entregar passageiros, à condução em cidades abertas e ao seu estilo caótico baseado na pontuação.
+
+A série começou com Crazy Taxi nos arcades e na Dreamcast, depois continuou com Crazy Taxi 2 e Crazy Taxi 3: High Roller, enquanto versões posteriores como Crazy Taxi: Catch a Ride e Crazy Taxi: Fare Wars a levaram para outros sistemas. A sua identidade continua mais fortemente ligada à era arcade, Dreamcast e aos primeiros anos da Xbox.</CustomColDescription>
+
+<CustomColDescription lang="nl">Crazy Taxi is een arcade-race- en rijreeks die in 1999 door Sega werd gelanceerd. De reeks groeide uit tot een van de meest herkenbare actie-racenamen van het bedrijf dankzij snelle passagiers-ophalen-en-afzetten-gameplay, open stadsrijden en een chaotische stijl gebaseerd op punten scoren.
+
+De reeks begon met Crazy Taxi in de arcadehallen en op Dreamcast en ging daarna verder met Crazy Taxi 2 en Crazy Taxi 3: High Roller, terwijl latere versies zoals Crazy Taxi: Catch a Ride en Crazy Taxi: Fare Wars haar naar andere systemen brachten. De identiteit van de reeks blijft het sterkst verbonden met het arcade-, Dreamcast- en vroege Xbox-tijdperk.</CustomColDescription>
+
+<CustomColDescription lang="ja">Crazy Taxiは、1999年にSegaが始めたアーケードドライビングゲームシリーズです。すばやく客を拾って目的地まで運ぶゲーム性、街を自由に走る感覚、そしてスコア重視のカオスなスタイルによって、同社を代表するアクションレース作品のひとつになりました。
+
+シリーズはアーケードとDreamcastのCrazy Taxiから始まり、その後Crazy Taxi 2、Crazy Taxi 3: High Rollerへと続きました。さらにCrazy Taxi: Catch a RideやCrazy Taxi: Fare Warsのような後発版によって他機種にも広がりましたが、シリーズの中心的な個性は今でもアーケード、Dreamcast、そして初期Xbox時代に強く結び付いています。</CustomColDescription>
+
+</variables>
+</theme>

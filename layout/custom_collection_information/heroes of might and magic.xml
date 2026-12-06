@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Heroes of Might and Magic</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>New World Computing</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Heroes of Might and Magic is a turn-based strategy series created by New World Computing, built around hero-led armies, town management, resource control, and fantasy campaigns. It began with Heroes of Might and Magic: A Strategic Quest (1995) on DOS, then grew with Heroes II (1996), Heroes III (1999), Heroes IV (2002), Heroes V (2006), Heroes VI (2011), and Heroes VII (2015), mainly on PC.
+
+The key titles are usually Heroes III on PC, Heroes V on PC, and the earlier DOS and Windows games from the New World Computing era. The series is best known for its mix of exploration, tactical battles, and faction-based fantasy worlds.</CustomColDescription>
+
+<CustomColDescription lang="fr">Heroes of Might and Magic est une série de stratégie au tour par tour créée par New World Computing, construite autour d'armées menées par des héros, de gestion de villes, de contrôle des ressources et de campagnes fantasy. Elle débute avec Heroes of Might and Magic: A Strategic Quest (1995) sur DOS, puis se développe avec Heroes II (1996), Heroes III (1999), Heroes IV (2002), Heroes V (2006), Heroes VI (2011) et Heroes VII (2015), principalement sur PC.
+
+Les titres clés sont généralement Heroes III sur PC, Heroes V sur PC, ainsi que les premiers jeux DOS et Windows de l'ère New World Computing. La série est surtout connue pour son mélange d'exploration, de batailles tactiques et d'univers fantasy organisés autour de factions.</CustomColDescription>
+
+<CustomColDescription lang="es">Heroes of Might and Magic es una serie de estrategia por turnos creada por New World Computing, construida alrededor de ejércitos liderados por héroes, gestión de ciudades, control de recursos y campañas de fantasía. Comenzó con Heroes of Might and Magic: A Strategic Quest (1995) en DOS, y luego creció con Heroes II (1996), Heroes III (1999), Heroes IV (2002), Heroes V (2006), Heroes VI (2011) y Heroes VII (2015), principalmente en PC.
+
+Los títulos clave suelen ser Heroes III en PC, Heroes V en PC y los primeros juegos de DOS y Windows de la era de New World Computing. La serie es más conocida por su mezcla de exploración, batallas tácticas y mundos de fantasía organizados por facciones.</CustomColDescription>
+
+<CustomColDescription lang="it">Heroes of Might and Magic è una serie di strategia a turni creata da New World Computing, costruita attorno a eserciti guidati da eroi, gestione delle città, controllo delle risorse e campagne fantasy. Iniziò con Heroes of Might and Magic: A Strategic Quest (1995) su DOS, poi si sviluppò con Heroes II (1996), Heroes III (1999), Heroes IV (2002), Heroes V (2006), Heroes VI (2011) e Heroes VII (2015), principalmente su PC.
+
+I titoli chiave sono di solito Heroes III su PC, Heroes V su PC e i primi giochi DOS e Windows dell'era New World Computing. La serie è soprattutto nota per il suo mix di esplorazione, battaglie tattiche e mondi fantasy basati su fazioni.</CustomColDescription>
+
+<CustomColDescription lang="pt">Heroes of Might and Magic é uma série de estratégia por turnos criada pela New World Computing, construída em torno de exércitos liderados por heróis, gestão de cidades, controle de recursos e campanhas de fantasia. Começou com Heroes of Might and Magic: A Strategic Quest (1995) no DOS, depois cresceu com Heroes II (1996), Heroes III (1999), Heroes IV (2002), Heroes V (2006), Heroes VI (2011) e Heroes VII (2015), principalmente no PC.
+
+Os títulos-chave costumam ser Heroes III no PC, Heroes V no PC e os primeiros jogos de DOS e Windows da era da New World Computing. A série é mais conhecida por sua mistura de exploração, batalhas táticas e mundos de fantasia organizados por facções.</CustomColDescription>
+
+<CustomColDescription lang="de">Heroes of Might and Magic ist eine rundenbasierte Strategiespiel-Reihe von New World Computing, die auf von Helden geführten Armeen, Städteverwaltung, Ressourcenkontrolle und Fantasy-Kampagnen aufbaut. Sie begann mit Heroes of Might and Magic: A Strategic Quest (1995) auf DOS und wurde dann mit Heroes II (1996), Heroes III (1999), Heroes IV (2002), Heroes V (2006), Heroes VI (2011) und Heroes VII (2015) weitergeführt, hauptsächlich auf PC.
+
+Zu den wichtigsten Titeln zählen meist Heroes III auf PC, Heroes V auf PC sowie die frühen DOS- und Windows-Spiele aus der New World Computing-Ära. Die Reihe ist vor allem für ihre Mischung aus Erkundung, taktischen Kämpfen und fraktionsbasierten Fantasy-Welten bekannt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Heroes of Might and Magic - это серия пошаговых стратегий, созданная New World Computing, построенная вокруг армий под командованием героев, управления городами, контроля ресурсов и фэнтезийных кампаний. Серия началась с Heroes of Might and Magic: A Strategic Quest (1995) на DOS, а затем продолжилась в Heroes II (1996), Heroes III (1999), Heroes IV (2002), Heroes V (2006), Heroes VI (2011) и Heroes VII (2015), в основном на PC.
+
+Ключевыми играми обычно считаются Heroes III на PC, Heroes V на PC, а также ранние игры эпохи New World Computing для DOS и Windows. Серия больше всего известна сочетанием исследования карты, тактических сражений и фэнтезийных миров, построенных вокруг разных фракций.</CustomColDescription>
+
+<CustomColDescription lang="pl">Heroes of Might and Magic to seria strategii turowych stworzona przez New World Computing, zbudowana wokół armii prowadzonych przez bohaterów, zarządzania miastami, kontroli zasobów i kampanii fantasy. Zaczęła się od Heroes of Might and Magic: A Strategic Quest (1995) na DOS, a potem rozwinęła się przez Heroes II (1996), Heroes III (1999), Heroes IV (2002), Heroes V (2006), Heroes VI (2011) i Heroes VII (2015), głównie na PC.
+
+Za kluczowe tytuły zwykle uznaje się Heroes III na PC, Heroes V na PC oraz wcześniejsze gry DOS i Windows z ery New World Computing. Seria jest najbardziej znana z połączenia eksploracji, bitew taktycznych i światów fantasy opartych na frakcjach.</CustomColDescription>
+
+<CustomColDescription lang="ja">Heroes of Might and Magic は、Hero が率いる Army、Town Management、Resource Control、そして Fantasy Campaign を軸にした、New World Computing の Turn-Based Strategy Series である。始まりは DOS の Heroes of Might and Magic: A Strategic Quest (1995) で、その後 Heroes II (1996)、Heroes III (1999)、Heroes IV (2002)、Heroes V (2006)、Heroes VI (2011)、Heroes VII (2015) へと続き、主に PC で展開された。
+
+中心的な作品として挙げられるのは、通常 PC の Heroes III、PC の Heroes V、そして New World Computing 時代の初期 DOS / Windows 作品群である。このシリーズは、Exploration、Tactical Battles、そして Faction-Based Fantasy Worlds の組み合わせで特によく知られている。</CustomColDescription>
+
+</variables>
+</theme>

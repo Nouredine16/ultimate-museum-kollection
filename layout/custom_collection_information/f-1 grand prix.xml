@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>F-1 Grand Prix</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Video System</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>F-1 Grand Prix is a Formula One racing series from Video System that began with the arcade game F-1 Grand Prix (1991), then continued on Super Famicom with F-1 Grand Prix (1992), F-1 Grand Prix Part II (1993) and F-1 Grand Prix Part III (1994). Unlike more arcade-driven F1 series, it focused on licensed drivers and teams, season structure and a more simulation-oriented approach.
+
+The series is mainly remembered as one of the earliest officially licensed Formula One game lines, spanning both arcade and Super Famicom.</CustomColDescription>
+
+<CustomColDescription lang="fr">F-1 Grand Prix est une série de course de Formule 1 de Video System commencée avec le jeu d'arcade F-1 Grand Prix (1991), puis poursuivie sur Super Famicom avec F-1 Grand Prix (1992), F-1 Grand Prix Part II (1993) et F-1 Grand Prix Part III (1994). Contrairement aux séries F1 plus orientées arcade, elle mettait l'accent sur les pilotes et écuries sous licence, la structure de saison et une approche plus tournée vers la simulation.
+
+La série est surtout retenue comme l'une des premières lignées de jeux de Formule 1 sous licence officielle, à la fois en arcade et sur Super Famicom.</CustomColDescription>
+
+<CustomColDescription lang="es">F-1 Grand Prix es una serie de carreras de Fórmula 1 de Video System iniciada con el arcade F-1 Grand Prix (1991), y continuada en Super Famicom con F-1 Grand Prix (1992), F-1 Grand Prix Part II (1993) y F-1 Grand Prix Part III (1994). A diferencia de otras series de F1 más orientadas al arcade, se centró en pilotos y equipos con licencia, estructura de temporada y un enfoque más cercano a la simulación.
+
+La serie se recuerda sobre todo como una de las primeras líneas de juegos de Fórmula 1 con licencia oficial, tanto en arcade como en Super Famicom.</CustomColDescription>
+
+<CustomColDescription lang="it">F-1 Grand Prix è una serie di corse di Formula 1 di Video System iniziata con il gioco arcade F-1 Grand Prix (1991), poi proseguita su Super Famicom con F-1 Grand Prix (1992), F-1 Grand Prix Part II (1993) e F-1 Grand Prix Part III (1994). A differenza di altre serie F1 più orientate all'arcade, puntava su piloti e team con licenza, struttura stagionale e un approccio più vicino alla simulazione.
+
+La serie è ricordata soprattutto come una delle prime linee di giochi di Formula 1 con licenza ufficiale, tra arcade e Super Famicom.</CustomColDescription>
+
+<CustomColDescription lang="pt">F-1 Grand Prix é uma série de corridas de Fórmula 1 da Video System iniciada com o jogo arcade F-1 Grand Prix (1991), e continuada na Super Famicom com F-1 Grand Prix (1992), F-1 Grand Prix Part II (1993) e F-1 Grand Prix Part III (1994). Ao contrário de outras séries de F1 mais viradas para o arcade, focava-se em pilotos e equipas licenciados, estrutura de temporada e uma abordagem mais próxima da simulação.
+
+A série é sobretudo lembrada como uma das primeiras linhas de jogos de Fórmula 1 com licença oficial, tanto em arcade como na Super Famicom.</CustomColDescription>
+
+<CustomColDescription lang="de">F-1 Grand Prix ist eine Formel-1-Rennspielreihe von Video System, die mit dem Arcade-Spiel F-1 Grand Prix (1991) begann und auf dem Super Famicom mit F-1 Grand Prix (1992), F-1 Grand Prix Part II (1993) und F-1 Grand Prix Part III (1994) fortgesetzt wurde. Im Gegensatz zu stärker arcade-orientierten F1-Reihen lag der Fokus hier auf lizenzierten Fahrern und Teams, einer Saisonstruktur und einem stärker simulationsorientierten Ansatz.
+
+Die Reihe ist vor allem als eine der frühesten offiziell lizenzierten Formel-1-Spielreihen in Erinnerung geblieben, sowohl im Arcade-Bereich als auch auf dem Super Famicom.</CustomColDescription>
+
+<CustomColDescription lang="ru">F-1 Grand Prix - это серия гоночных игр по Формуле 1 от Video System, начавшаяся с аркадной игры F-1 Grand Prix (1991), а затем продолженная на Super Famicom играми F-1 Grand Prix (1992), F-1 Grand Prix Part II (1993) и F-1 Grand Prix Part III (1994). В отличие от более аркадных серий F1, она делала упор на лицензированных пилотов и команды, сезонную структуру и более симуляционный подход.
+
+Серия прежде всего запомнилась как одна из самых ранних официально лицензированных игровых линеек по Формуле 1, охватывавшая и аркады, и Super Famicom.</CustomColDescription>
+
+<CustomColDescription lang="pl">F-1 Grand Prix to seria wyścigów Formuły 1 od Video System, zapoczątkowana przez arcade'owe F-1 Grand Prix (1991), a następnie kontynuowana na Super Famicom przez F-1 Grand Prix (1992), F-1 Grand Prix Part II (1993) i F-1 Grand Prix Part III (1994). W przeciwieństwie do bardziej zręcznościowych serii F1 skupiała się na licencjonowanych kierowcach i zespołach, strukturze sezonu oraz bardziej symulacyjnym podejściu.
+
+Seria jest przede wszystkim pamiętana jako jedna z najwcześniejszych oficjalnie licencjonowanych linii gier Formuły 1, obecna zarówno w arcade, jak i na Super Famicom.</CustomColDescription>
+
+<CustomColDescription lang="nl">F-1 Grand Prix is een Formule 1-racereeks van Video System die begon met de arcadegame F-1 Grand Prix (1991) en daarna op Super Famicom werd voortgezet met F-1 Grand Prix (1992), F-1 Grand Prix Part II (1993) en F-1 Grand Prix Part III (1994). In tegenstelling tot meer arcadegerichte F1-reeksen lag de nadruk hier op gelicentieerde coureurs en teams, een seizoensstructuur en een meer simulatiegerichte aanpak.
+
+De reeks wordt vooral herinnerd als een van de vroegste officieel gelicentieerde Formule 1-gamelijnen, verspreid over zowel arcade als Super Famicom.</CustomColDescription>
+
+<CustomColDescription lang="ja">F-1 Grand Prixは、1991年のアーケード作品F-1 Grand Prixから始まり、その後Super FamicomでF-1 Grand Prix (1992)、F-1 Grand Prix Part II (1993)、F-1 Grand Prix Part III (1994) へと続いたVideo Systemのフォーミュラ1レースシリーズです。よりアーケード寄りのF1シリーズとは異なり、ライセンスされたドライバーとチーム、シーズン構成、そしてよりシミュレーション寄りの作りに重点が置かれていました。
+
+このシリーズは、アーケードとSuper Famicomの両方にまたがる、初期の公式ライセンス付きフォーミュラ1ゲーム系統のひとつとして主に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

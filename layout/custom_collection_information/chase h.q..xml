@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Chase H.Q.</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Taito</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Chase H.Q. is a police racing game family launched by Taito in 1988. It is known for high-speed pursuit gameplay, roadside crashes, and its arcade style built around stopping fleeing criminals rather than standard lap racing.
+
+The series began with Chase H.Q. in arcades before ports to systems such as TurboGrafx-CD, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, Game Boy, Game Gear, Master System, and NES. It was followed by Special Criminal Investigation and Super Chase H.Q., with the original remaining the best-known entry of the series.</CustomColDescription>
+
+<CustomColDescription lang="pl">Chase H.Q. to rodzina policyjnych gier wyścigowych zapoczątkowana przez Taito w 1988 roku. Znana jest z szybkich pościgów, kraks na poboczu i arcade’owego stylu opartego na zatrzymywaniu uciekających przestępców zamiast klasycznych wyścigów okrążeniowych.
+
+Seria zaczęła się od Chase H.Q. w salonach arcade, a następnie trafiła na takie systemy jak TurboGrafx-CD, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, Game Boy, Game Gear, Master System i NES. Później pojawiły się Special Criminal Investigation oraz Super Chase H.Q., ale to oryginał pozostał najbardziej znaną odsłoną serii.</CustomColDescription>
+
+<CustomColDescription lang="ru">Chase H.Q. - это семейство полицейских гоночных игр, начатое Taito в 1988 году. Серия известна скоростными погонями, авариями у обочины и аркадным стилем, построенным на поимке скрывающихся преступников, а не на обычных кольцевых гонках.
+
+Серия началась с Chase H.Q. в аркадных автоматах, а затем была портирована на такие системы, как TurboGrafx-CD, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, Game Boy, Game Gear, Master System и NES. За ней последовали Special Criminal Investigation и Super Chase H.Q., но именно оригинал остался самой известной игрой серии.</CustomColDescription>
+
+<CustomColDescription lang="es">Chase H.Q. es una familia de juegos de carreras policiales lanzada por Taito en 1988. Es conocida por sus persecuciones a alta velocidad, sus choques en carretera y su estilo arcade centrado en detener a criminales fugitivos en lugar de las carreras por vueltas habituales.
+
+La serie comenzó con Chase H.Q. en recreativas antes de recibir conversiones para sistemas como TurboGrafx-CD, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, Game Boy, Game Gear, Master System y NES. Después llegaron Special Criminal Investigation y Super Chase H.Q., pero el original sigue siendo la entrega más conocida de la serie.</CustomColDescription>
+
+<CustomColDescription lang="de">Chase H.Q. ist eine Polizeirennspiel-Reihe, die 1988 von Taito gestartet wurde. Sie ist für Hochgeschwindigkeitsverfolgungen, Unfälle am Straßenrand und ihren Arcade-Stil bekannt, bei dem flüchtige Kriminelle gestoppt werden müssen statt gewöhnlicher Rundstreckenrennen.
+
+Die Reihe begann mit Chase H.Q. in Spielhallen und erhielt anschließend Umsetzungen für Systeme wie TurboGrafx-CD, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, Game Boy, Game Gear, Master System und NES. Danach folgten Special Criminal Investigation und Super Chase H.Q., doch das Original blieb der bekannteste Teil der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="fr">Chase H.Q. est une famille de jeux de course policière lancée par Taito en 1988. Elle est connue pour ses poursuites à grande vitesse, ses collisions en bord de route et son style arcade centré sur l’arrêt de criminels en fuite plutôt que sur des courses en tours classiques.
+
+La série débute avec Chase H.Q. en arcade avant d’être portée sur des systèmes comme le TurboGrafx-CD, l’Amiga, l’Atari ST, le Commodore 64, le ZX Spectrum, l’Amstrad CPC, la Game Boy, la Game Gear, la Master System et la NES. Elle est suivie par Special Criminal Investigation et Super Chase H.Q., mais l’original reste l’épisode le plus connu de la série.</CustomColDescription>
+
+<CustomColDescription lang="it">Chase H.Q. è una famiglia di giochi di corse poliziesche lanciata da Taito nel 1988. È nota per gli inseguimenti ad alta velocità, gli incidenti a bordo strada e per il suo stile arcade incentrato sull’arresto di criminali in fuga invece che sulle normali gare a giri.
+
+La serie iniziò con Chase H.Q. nelle sale giochi prima di arrivare su sistemi come TurboGrafx-CD, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, Game Boy, Game Gear, Master System e NES. In seguito arrivarono Special Criminal Investigation e Super Chase H.Q., ma l’originale resta il capitolo più noto della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Chase H.Q. é uma família de jogos de corridas policiais lançada pela Taito em 1988. É conhecida pelas perseguições em alta velocidade, pelos acidentes à beira da estrada e pelo seu estilo arcade centrado em parar criminosos em fuga, em vez de corridas normais por voltas.
+
+A série começou com Chase H.Q. nos arcades antes de receber conversões para sistemas como TurboGrafx-CD, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, Game Boy, Game Gear, Master System e NES. Depois surgiram Special Criminal Investigation e Super Chase H.Q., mas o original continua a ser a entrada mais conhecida da série.</CustomColDescription>
+
+<CustomColDescription lang="nl">Chase H.Q. is een politieracegamereeks die in 1988 door Taito werd gelanceerd. De reeks staat bekend om snelle achtervolgingen, crashes langs de weg en een arcade-aanpak waarin het stoppen van vluchtende criminelen centraal staat in plaats van gewone rondjeraces.
+
+De reeks begon met Chase H.Q. in de arcadehallen en werd daarna overgezet naar systemen zoals TurboGrafx-CD, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, Game Boy, Game Gear, Master System en NES. Daarna volgden Special Criminal Investigation en Super Chase H.Q., maar het origineel bleef het bekendste deel van de reeks.</CustomColDescription>
+
+<CustomColDescription lang="ja">Chase H.Q.は、1988年にTaitoが始めた警察カーチェイスゲームシリーズです。高速追跡、路肩でのクラッシュ、そして通常の周回レースではなく逃走犯を止めることを中心にしたアーケードスタイルで知られています。
+
+シリーズはアーケードのChase H.Q.から始まり、その後TurboGrafx-CD、Amiga、Atari ST、Commodore 64、ZX Spectrum、Amstrad CPC、Game Boy、Game Gear、Master System、NESなどへ移植されました。続いてSpecial Criminal InvestigationやSuper Chase H.Q.が登場しましたが、もっともよく知られているのは今も初代作品です。</CustomColDescription>
+
+</variables>
+</theme>

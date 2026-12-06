@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>MicroProse Tycoon</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>MicroProse</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>MicroProse Tycoon is a business simulation line used for management games published under the "Tycoon" label by MicroProse, centered on building profitable networks or businesses through planning, expansion, and competition. Rather than a single unified franchise, it mainly groups management sims from the 1990s that share the same commercial branding.
+
+Key titles include Railroad Tycoon (1990, DOS / Amiga / Atari ST / Macintosh), Pizza Tycoon (1994, DOS / Amiga), Transport Tycoon (1994, DOS / later PlayStation / Saturn), and Transport Tycoon Deluxe (1995, DOS / Windows). The best-known entry remains Transport Tycoon, which became especially influential through its transport network design and later legacy in open-source descendants such as OpenTTD.</CustomColDescription>
+
+<CustomColDescription lang="fr">MicroProse Tycoon est une ligne de jeux de gestion utilisée pour des simulations économiques publiées sous le label "Tycoon" par MicroProse, centrées sur la création de réseaux ou d'entreprises rentables par la planification, l'expansion et la concurrence. Plutôt qu'une franchise unique et cohérente, elle regroupe surtout des jeux de gestion des années 1990 partageant le même habillage commercial.
+
+Parmi les titres marquants figurent Railroad Tycoon (1990, DOS / Amiga / Atari ST / Macintosh), Pizza Tycoon (1994, DOS / Amiga), Transport Tycoon (1994, DOS / plus tard PlayStation / Saturn), et Transport Tycoon Deluxe (1995, DOS / Windows). L'épisode le plus connu reste Transport Tycoon, particulièrement influent par sa conception des réseaux de transport et par son héritage dans des descendants open-source comme OpenTTD.</CustomColDescription>
+
+<CustomColDescription lang="es">MicroProse Tycoon es una línea de simulación económica usada para juegos de gestión publicados bajo la etiqueta "Tycoon" por MicroProse, centrados en construir redes o negocios rentables mediante planificación, expansión y competencia. Más que una franquicia única y unificada, agrupa sobre todo simuladores de gestión de los años 1990 que comparten la misma marca comercial.
+
+Entre los títulos clave están Railroad Tycoon (1990, DOS / Amiga / Atari ST / Macintosh), Pizza Tycoon (1994, DOS / Amiga), Transport Tycoon (1994, DOS / más tarde PlayStation / Saturn), y Transport Tycoon Deluxe (1995, DOS / Windows). La entrega más conocida sigue siendo Transport Tycoon, especialmente influyente por su diseño de redes de transporte y por su legado posterior en descendientes open-source como OpenTTD.</CustomColDescription>
+
+<CustomColDescription lang="it">MicroProse Tycoon è una linea di simulatori economici usata per giochi gestionali pubblicati sotto l'etichetta "Tycoon" da MicroProse, incentrati sulla costruzione di reti o attività redditizie attraverso pianificazione, espansione e competizione. Più che una franchise unica e coerente, raggruppa soprattutto simulatori gestionali degli anni 1990 che condividono lo stesso marchio commerciale.
+
+Tra i titoli principali ci sono Railroad Tycoon (1990, DOS / Amiga / Atari ST / Macintosh), Pizza Tycoon (1994, DOS / Amiga), Transport Tycoon (1994, DOS / in seguito PlayStation / Saturn), e Transport Tycoon Deluxe (1995, DOS / Windows). Il titolo più noto resta Transport Tycoon, particolarmente influente per il suo design delle reti di trasporto e per l'eredità lasciata in discendenti open-source come OpenTTD.</CustomColDescription>
+
+<CustomColDescription lang="pt">MicroProse Tycoon é uma linha de simulação de negócios usada para jogos de gestão publicados sob o rótulo "Tycoon" pela MicroProse, centrados na construção de redes ou negócios lucrativos através de planeamento, expansão e concorrência. Mais do que uma franquia única e unificada, agrupa sobretudo simuladores de gestão dos anos 1990 que partilham a mesma marca comercial.
+
+Os títulos principais incluem Railroad Tycoon (1990, DOS / Amiga / Atari ST / Macintosh), Pizza Tycoon (1994, DOS / Amiga), Transport Tycoon (1994, DOS / mais tarde PlayStation / Saturn), e Transport Tycoon Deluxe (1995, DOS / Windows). O jogo mais conhecido continua a ser Transport Tycoon, especialmente influente pelo seu design de redes de transporte e pelo legado posterior em descendentes open-source como OpenTTD.</CustomColDescription>
+
+<CustomColDescription lang="de">MicroProse Tycoon ist eine Wirtschaftssimulationslinie für Managementspiele, die von MicroProse unter dem Label "Tycoon" veröffentlicht wurden und sich auf den Aufbau profitabler Netzwerke oder Unternehmen durch Planung, Expansion und Wettbewerb konzentrieren. Statt eine einzelne einheitliche Franchise zu sein, bündelt sie vor allem Management-Simulationen der 1990er Jahre mit derselben kommerziellen Markenbezeichnung.
+
+Zu den wichtigsten Titeln zählen Railroad Tycoon (1990, DOS / Amiga / Atari ST / Macintosh), Pizza Tycoon (1994, DOS / Amiga), Transport Tycoon (1994, DOS / später PlayStation / Saturn) und Transport Tycoon Deluxe (1995, DOS / Windows). Der bekannteste Teil bleibt Transport Tycoon, das durch sein Transportnetz-Design und sein späteres Erbe in Open-Source-Nachfolgern wie OpenTTD besonders einflussreich wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">MicroProse Tycoon - это линия бизнес-симуляторов, использовавшаяся для управленческих игр, выпускавшихся MicroProse под меткой "Tycoon" и сосредоточенных на построении прибыльных сетей или компаний через планирование, расширение и конкуренцию. Это не единая цельная франшиза, а скорее группа менеджмент-симуляторов 1990-х, объединённых общей коммерческой маркировкой.
+
+К ключевым играм относятся Railroad Tycoon (1990, DOS / Amiga / Atari ST / Macintosh), Pizza Tycoon (1994, DOS / Amiga), Transport Tycoon (1994, DOS / позднее PlayStation / Saturn), и Transport Tycoon Deluxe (1995, DOS / Windows). Самой известной частью остаётся Transport Tycoon, особенно повлиявшая на жанр благодаря дизайну транспортных сетей и более позднему наследию в open-source-потомках вроде OpenTTD.</CustomColDescription>
+
+<CustomColDescription lang="pl">MicroProse Tycoon to linia symulacji biznesowych używana dla gier menedżerskich wydawanych przez MicroProse pod etykietą "Tycoon", skupionych na budowaniu dochodowych sieci lub przedsiębiorstw poprzez planowanie, rozwój i rywalizację. Zamiast jednej spójnej franczyzy, obejmuje głównie symulatory zarządzania z lat 1990, które łączy ta sama marka handlowa.
+
+Do kluczowych tytułów należą Railroad Tycoon (1990, DOS / Amiga / Atari ST / Macintosh), Pizza Tycoon (1994, DOS / Amiga), Transport Tycoon (1994, DOS / później PlayStation / Saturn), oraz Transport Tycoon Deluxe (1995, DOS / Windows). Najbardziej znaną odsłoną pozostaje Transport Tycoon, szczególnie wpływowe dzięki projektowi sieci transportowych i późniejszemu dziedzictwu w open-source'owych następcach takich jak OpenTTD.</CustomColDescription>
+
+<CustomColDescription lang="ja">MicroProse Tycoonは、MicroProseが"Tycoon"レーベルで発売した経営シミュレーション群をまとめたラインで、計画、拡張、競争を通じて利益の出るネットワークや事業を築くことを中心にしています。ひとつの統一されたフランチャイズというより、同じ商業ブランドを共有する1990年代の経営シムを主にまとめた存在です。
+
+主な作品には、Railroad Tycoon (1990, DOS / Amiga / Atari ST / Macintosh)、Pizza Tycoon (1994, DOS / Amiga)、Transport Tycoon (1994, DOS / later PlayStation / Saturn)、そしてTransport Tycoon Deluxe (1995, DOS / Windows) があります。もっともよく知られているのはTransport Tycoonで、交通ネットワーク設計の完成度の高さと、その後のOpenTTDのようなopen-source系後継作品への影響で特に重要な位置を占めています。</CustomColDescription>
+
+</variables>
+</theme>

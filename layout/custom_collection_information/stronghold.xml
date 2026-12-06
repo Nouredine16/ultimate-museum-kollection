@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Stronghold</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Firefly Studios</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Stronghold is Firefly Studios’ medieval castle-building RTS line, built around fortifications, sieges, food economy and lord management rather than pure battlefield tactics. It began with Stronghold (2001, Windows), then quickly expanded with Stronghold Crusader (2002, Windows).
+
+The series moved into 3D with Stronghold 2 (2005, Windows) and Stronghold Legends (2006, Windows), then later continued with Stronghold 3 (2011, Windows) and Stronghold Crusader 2 (2014, Windows).
+
+More recent entries include Stronghold Kingdoms (2012, Windows) and Stronghold: Warlords (2021, Windows), but the line is mainly defined by its mix of castle simulation, siege warfare and economic pressure across the original Stronghold and Crusader branches.</CustomColDescription>
+
+<CustomColDescription lang="fr">Stronghold est la lignée de RTS médiéval de construction de châteaux de Firefly Studios, construite autour des fortifications, des sièges, de l’économie alimentaire et de la gestion du seigneur plutôt que des seules tactiques de champ de bataille. Elle a commencé avec Stronghold (2001, Windows), puis s’est rapidement développée avec Stronghold Crusader (2002, Windows).
+
+La série est passée à la 3D avec Stronghold 2 (2005, Windows) et Stronghold Legends (2006, Windows), avant de se poursuivre plus tard avec Stronghold 3 (2011, Windows) et Stronghold Crusader 2 (2014, Windows).
+
+Les épisodes plus récents incluent Stronghold Kingdoms (2012, Windows) et Stronghold: Warlords (2021, Windows), mais la lignée reste surtout définie par son mélange de simulation de château, de guerre de siège et de pression économique à travers les branches originales Stronghold et Crusader.</CustomColDescription>
+
+<CustomColDescription lang="es">Stronghold es la línea de rts medieval de construcción de castillos de Firefly Studios, construida alrededor de fortificaciones, asedios, economía alimentaria y gestión del señor en lugar de pura táctica de campo de batalla. Comenzó con Stronghold (2001, Windows), y luego se expandió rápidamente con Stronghold Crusader (2002, Windows).
+
+La serie pasó al 3d con Stronghold 2 (2005, Windows) y Stronghold Legends (2006, Windows), y más tarde continuó con Stronghold 3 (2011, Windows) y Stronghold Crusader 2 (2014, Windows).
+
+Las entregas más recientes incluyen Stronghold Kingdoms (2012, Windows) y Stronghold: Warlords (2021, Windows), pero la línea queda definida sobre todo por su mezcla de simulación de castillo, guerra de asedio y presión económica a través de las ramas originales Stronghold y Crusader.</CustomColDescription>
+
+<CustomColDescription lang="it">Stronghold è la linea rts medievale di costruzione di castelli di Firefly Studios, costruita attorno a fortificazioni, assedi, economia del cibo e gestione del signore più che a pure tattiche di battaglia. Iniziň con Stronghold (2001, Windows), poi si espanse rapidamente con Stronghold Crusader (2002, Windows).
+
+La serie passò al 3d con Stronghold 2 (2005, Windows) e Stronghold Legends (2006, Windows), prima di continuare più tardi con Stronghold 3 (2011, Windows) e Stronghold Crusader 2 (2014, Windows).
+
+Le uscite più recenti includono Stronghold Kingdoms (2012, Windows) e Stronghold: Warlords (2021, Windows), ma la linea resta definita soprattutto dal suo mix di simulazione del castello, guerra d’assedio e pressione economica attraverso i rami originali Stronghold e Crusader.</CustomColDescription>
+
+<CustomColDescription lang="pt">Stronghold é a linha de rts medieval de construção de castelos da Firefly Studios, construída em torno de fortificações, cercos, economia alimentar e gestão do lorde em vez de pura tática de campo de batalha. Começou com Stronghold (2001, Windows), e depois expandiu-se rapidamente com Stronghold Crusader (2002, Windows).
+
+A série passou ao 3d com Stronghold 2 (2005, Windows) e Stronghold Legends (2006, Windows), antes de continuar mais tarde com Stronghold 3 (2011, Windows) e Stronghold Crusader 2 (2014, Windows).
+
+As entradas mais recentes incluem Stronghold Kingdoms (2012, Windows) e Stronghold: Warlords (2021, Windows), mas a linha é sobretudo definida pela sua mistura de simulação de castelo, guerra de cerco e pressão económica através dos ramos originais Stronghold e Crusader.</CustomColDescription>
+
+<CustomColDescription lang="de">Stronghold ist Firefly Studios’ mittelalterliche Burgbau-rts-reihe, die auf Befestigungen, Belagerungen, Nahrungswirtschaft und Herrenverwaltung statt auf reine Schlachtfeldtaktik setzt. Sie begann mit Stronghold (2001, Windows) und wurde dann schnell mit Stronghold Crusader (2002, Windows) erweitert.
+
+Die Reihe wechselte mit Stronghold 2 (2005, Windows) und Stronghold Legends (2006, Windows) in 3d und wurde später mit Stronghold 3 (2011, Windows) und Stronghold Crusader 2 (2014, Windows) fortgesetzt.
+
+Neuere Teile umfassen Stronghold Kingdoms (2012, Windows) und Stronghold: Warlords (2021, Windows), doch die Reihe wird vor allem durch ihre Mischung aus Burgsimulation, Belagerungskrieg und ökonomischem Druck in den ursprünglichen Stronghold- und Crusader-zweigen definiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Stronghold - это средневековая rts-линия Firefly Studios о строительстве замков, построенная вокруг укреплений, осад, продовольственной экономики и управления лордом, а не только полевых боевых тактик. Она началась с Stronghold (2001, Windows), а затем быстро расширилась с Stronghold Crusader (2002, Windows).
+
+Серия перешла в 3d с Stronghold 2 (2005, Windows) и Stronghold Legends (2006, Windows), а позже продолжилась в Stronghold 3 (2011, Windows) и Stronghold Crusader 2 (2014, Windows).
+
+Более поздние игры включают Stronghold Kingdoms (2012, Windows) и Stronghold: Warlords (2021, Windows), но линия определяется прежде всего своим сочетанием симуляции замка, осадной войны и экономического давления в оригинальных ветках Stronghold и Crusader.</CustomColDescription>
+
+<CustomColDescription lang="pl">Stronghold to średniowieczna linia rts o budowie zamków od Firefly Studios, zbudowana wokół fortyfikacji, oblężeń, gospodarki żywnościowej i zarządzania lordem zamiast czystej taktyki pola bitwy. Zaczęła się od Stronghold (2001, Windows), a następnie szybko rozwinęła się wraz z Stronghold Crusader (2002, Windows).
+
+Seria przeszła do 3d wraz z Stronghold 2 (2005, Windows) i Stronghold Legends (2006, Windows), a później była kontynuowana przez Stronghold 3 (2011, Windows) i Stronghold Crusader 2 (2014, Windows).
+
+Nowsze odsłony obejmują Stronghold Kingdoms (2012, Windows) i Stronghold: Warlords (2021, Windows), ale serię definiuje przede wszystkim połączenie symulacji zamku, wojny oblężniczej i presji ekonomicznej w oryginalnych gałęziach Stronghold i Crusader.</CustomColDescription>
+
+<CustomColDescription lang="ja">Strongholdは、純粋な戦場戦術ではなく、防壁、包囲戦、食料経済、そして領主運営を軸にしたFirefly Studiosの中世城郭建設rtsシリーズです。Stronghold (2001, Windows) から始まり、その後すぐに Stronghold Crusader (2002, Windows) へと広がりました。
+
+シリーズは Stronghold 2 (2005, Windows) と Stronghold Legends (2006, Windows) で3dへ進み、その後 Stronghold 3 (2011, Windows) と Stronghold Crusader 2 (2014, Windows) へと続きました。
+
+近年の作品には Stronghold Kingdoms (2012, Windows) と Stronghold: Warlords (2021, Windows) がありますが、シリーズを主に特徴づけているのは、オリジナルの Stronghold 系と Crusader 系における城の運営、包囲戦、そして経済的な圧力の組み合わせです。</CustomColDescription>
+
+</variables>
+</theme>

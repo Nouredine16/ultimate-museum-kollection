@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Bosconian</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Bosconian is a space shooter series developed and published by Namco, first released in 1981 in arcades. It became one of Namco's early recognizable arcade shooters, built around free movement, radar-based play, and the destruction of enemy space bases.
+
+The series includes Bosconian (1981), Blast Off (1989), and Final Blaster (1990), with releases on arcade hardware and later platforms such as PC Engine. The original arcade game remains the defining entry, while the follow-ups expanded the name into later Namco science-fiction shooters.</CustomColDescription>
+
+<CustomColDescription lang="pl">Bosconian to seria kosmicznych strzelanek stworzona i wydana przez Namco, zapoczątkowana w 1981 roku w salonach arcade. Stała się jedną z pierwszych rozpoznawalnych strzelanek arcade tej firmy, opartą na swobodnym poruszaniu się, radarze i niszczeniu wrogich baz kosmicznych.
+
+Seria obejmuje Bosconian (1981), Blast Off (1989) i Final Blaster (1990), wydane na sprzęcie arcade oraz później na platformach takich jak PC Engine. Oryginalna gra arcade pozostaje najważniejszą odsłoną, a późniejsze tytuły rozwinęły nazwę w kolejnych strzelankach science-fiction Namco.</CustomColDescription>
+
+<CustomColDescription lang="ru">Bosconian - это серия космических шутеров, созданная и изданная Namco, начавшаяся в 1981 году в аркадных автоматах. Она стала одной из ранних узнаваемых аркадных стрелялок компании, построенной на свободном перемещении, радаре и уничтожении вражеских космических баз.
+
+В серию входят Bosconian (1981), Blast Off (1989) и Final Blaster (1990), выпущенные на аркадном оборудовании, а позже и на таких платформах, как PC Engine. Оригинальная аркадная игра остаётся ключевой частью серии, а последующие игры развили это имя в более поздних научно-фантастических шутерах Namco.</CustomColDescription>
+
+<CustomColDescription lang="es">Bosconian es una serie de shooters espaciales desarrollada y publicada por Namco, lanzada por primera vez en 1981 en recreativas. Se convirtió en uno de los primeros shooters arcade reconocibles de la compañía, basado en movimiento libre, juego con radar y destrucción de bases espaciales enemigas.
+
+La serie incluye Bosconian (1981), Blast Off (1989) y Final Blaster (1990), con lanzamientos en hardware arcade y más tarde en plataformas como PC Engine. El arcade original sigue siendo la entrega principal, mientras que las secuelas ampliaron el nombre en posteriores shooters de ciencia ficción de Namco.</CustomColDescription>
+
+<CustomColDescription lang="de">Bosconian ist eine Weltraum-Shooter-Reihe, die von Namco entwickelt und veröffentlicht wurde und 1981 erstmals in Spielhallen erschien. Sie wurde zu einem der frühen erkennbaren Arcade-Shooter des Unternehmens und setzte auf freie Bewegung, radarbasiertes Spiel und die Zerstörung feindlicher Weltraumbasen.
+
+Zur Serie gehören Bosconian (1981), Blast Off (1989) und Final Blaster (1990), die auf Arcade-Hardware und später auf Plattformen wie PC Engine erschienen. Das ursprüngliche Arcade-Spiel bleibt der prägende Teil der Reihe, während die Nachfolger den Namen in spätere Namco-Science-Fiction-Shooter weiterführten.</CustomColDescription>
+
+<CustomColDescription lang="fr">Bosconian est une série de shoot'em up spatiaux développée et publiée par Namco, sortie pour la première fois en 1981 en arcade. Elle est devenue l'un des premiers shoot'em up arcade reconnaissables de l'éditeur, fondé sur le déplacement libre, l'usage du radar et la destruction de bases spatiales ennemies.
+
+La série comprend Bosconian (1981), Blast Off (1989) et Final Blaster (1990), avec des sorties sur matériel arcade puis sur des plateformes comme le PC Engine. Le jeu d'arcade original reste l'épisode central, tandis que les suites ont prolongé le nom dans d'autres shoot'em up de science-fiction de Namco.</CustomColDescription>
+
+<CustomColDescription lang="it">Bosconian è una serie di sparatutto spaziali sviluppata e pubblicata da Namco, uscita per la prima volta nel 1981 nelle sale arcade. Divenne uno dei primi sparatutto arcade riconoscibili dell'editore, basato su movimento libero, uso del radar e distruzione di basi spaziali nemiche.
+
+La serie include Bosconian (1981), Blast Off (1989) e Final Blaster (1990), con uscite su hardware arcade e successivamente su piattaforme come PC Engine. Il gioco arcade originale rimane il capitolo più rappresentativo, mentre i seguiti hanno esteso il nome in altri sparatutto fantascientifici di Namco.</CustomColDescription>
+
+<CustomColDescription lang="pt">Bosconian é uma série de shooters espaciais desenvolvida e publicada pela Namco, lançada pela primeira vez em 1981 nos arcades. Tornou-se um dos primeiros shooters arcade reconhecíveis da empresa, baseado em movimento livre, uso de radar e destruição de bases espaciais inimigas.
+
+A série inclui Bosconian (1981), Blast Off (1989) e Final Blaster (1990), com lançamentos em hardware arcade e mais tarde em plataformas como PC Engine. O jogo original de arcade continua sendo a entrada principal, enquanto as sequências expandiram o nome em shooters de ficção científica posteriores da Namco.</CustomColDescription>
+
+<CustomColDescription lang="nl">Bosconian is een ruimte-shooterreeks ontwikkeld en uitgegeven door Namco, voor het eerst uitgebracht in 1981 in arcades. Het werd een van de vroege herkenbare arcade-shooters van het bedrijf, gebaseerd op vrije beweging, radarspel en het vernietigen van vijandelijke ruimtebasissen.
+
+De serie omvat Bosconian (1981), Blast Off (1989) en Final Blaster (1990), met releases op arcadehardware en later op platforms zoals PC Engine. De originele arcadegame blijft de bepalende titel, terwijl de vervolgen de naam uitbreidden binnen latere sciencefiction-shooters van Namco.</CustomColDescription>
+
+<CustomColDescription lang="ja">Bosconianは、Namcoが開発・発売したスペースシューティングゲームシリーズで、1981年にアーケードで初めて登場しました。自由移動、レーダーを使ったプレイ、敵の宇宙基地の破壊を特徴とし、Namco初期の代表的なアーケードシューティング作品のひとつとなりました。
+
+シリーズにはBosconian（1981年）、Blast Off（1989年）、Final Blaster（1990年）が含まれ、アーケード基板のほか、後にはPC Engineなどにも展開されました。中心となるのはやはり1981年のアーケード版で、その後の作品がNamcoの後年のsfシューティングへと名前を広げていきました。</CustomColDescription>
+
+</variables>
+</theme>

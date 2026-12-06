@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rambo</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>Orion Pictures</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Rambo is a licensed action game collection based on the film franchise built around John Rambo, jungle warfare, military rescues and a harsher combat tone than most action licences of its era. Rather than forming one long continuous video game series, it is made up of scattered adaptations across several generations, from 8-bit action games to later arcade and rail-shooter releases.
+
+The games first appeared in the mid-1980s with Rambo: First Blood Part II (1985, Apple II, PC, Mac), Rambo: First Blood Part II (1986, Master System), Rambo (1987, NES) and Rambo III (1989, Arcade, Mega Drive, Master System, Amiga, Atari ST, Commodore 64, DOS, ZX Spectrum, Amstrad CPC). Much later, the licence returned with Rambo (2008, Arcade - Lindbergh) and Rambo: The Video Game (2014, PC, PS3, Xbox 360).
+
+Instead of becoming a large ongoing franchise, the collection is mostly remembered through a handful of film tie-ins spread across different eras. The 2008 arcade game pushed the licence into light-gun action, while the 2014 game revisited scenes from the first three films in a single rail-shooter package.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rambo est une collection de jeux d’action sous licence basée sur la franchise cinématographique centrée sur John Rambo, la guerre dans la jungle, les missions de sauvetage militaires et un ton de combat plus dur que celui de la plupart des licences d’action de son époque. Plutôt que de former une longue série vidéoludique continue, elle se compose d’adaptations dispersées sur plusieurs générations, depuis des jeux d’action 8-bit jusqu’à des sorties arcade et rail-shooter plus tardives.
+
+Les jeux apparaissent d’abord au milieu des années 1980 avec Rambo: First Blood Part II (1985, Apple II, PC, Mac), Rambo: First Blood Part II (1986, Master System), Rambo (1987, NES) et Rambo III (1989, Arcade, Mega Drive, Master System, Amiga, Atari ST, Commodore 64, DOS, ZX Spectrum, Amstrad CPC). Bien plus tard, la licence revient avec Rambo (2008, Arcade - Lindbergh) et Rambo: The Video Game (2014, PC, PS3, Xbox 360).
+
+Au lieu de devenir une grande franchise continue, la collection est surtout retenue à travers une poignée d’adaptations tirées des films, réparties sur plusieurs périodes. Le jeu d’arcade de 2008 a poussé la licence vers le light-gun shooter, tandis que celui de 2014 revisitait des scènes des trois premiers films dans un seul rail-shooter.</CustomColDescription>
+
+<CustomColDescription lang="es">Rambo es una colección licenciada de juegos de acción basada en la franquicia cinematográfica centrada en John Rambo, la guerra en la jungla, los rescates militares y un tono de combate más duro que el de muchas licencias de acción de su época. En lugar de formar una larga serie continua de videojuegos, está compuesta por adaptaciones dispersas a lo largo de varias generaciones, desde juegos de acción de 8-bit hasta lanzamientos arcade y rail-shooter posteriores.
+
+Los juegos aparecieron primero a mediados de los años 1980 con Rambo: First Blood Part II (1985, Apple II, PC, Mac), Rambo: First Blood Part II (1986, Master System), Rambo (1987, NES) y Rambo III (1989, Arcade, Mega Drive, Master System, Amiga, Atari ST, Commodore 64, DOS, ZX Spectrum, Amstrad CPC). Mucho después, la licencia regresó con Rambo (2008, Arcade - Lindbergh) y Rambo: The Video Game (2014, PC, PS3, Xbox 360).
+
+En vez de convertirse en una gran franquicia continua, la colección se recuerda sobre todo a través de un puñado de adaptaciones cinematográficas repartidas entre distintas épocas. El arcade de 2008 llevó la licencia al terreno del light-gun shooter, mientras que el juego de 2014 revisitó escenas de las tres primeras películas en un solo paquete de rail-shooter.</CustomColDescription>
+
+<CustomColDescription lang="it">Rambo è una raccolta di giochi d’azione su licenza basata sulla franchise cinematografica incentrata su John Rambo, la guerra nella giungla, i salvataggi militari e un tono di combattimento più duro rispetto a molte licenze action della sua epoca. Più che formare una lunga serie videoludica continua, è composta da adattamenti sparsi attraverso diverse generazioni, dai giochi d’azione 8-bit fino a uscite arcade e rail-shooter più tarde.
+
+I giochi apparvero per la prima volta a metà degli anni 1980 con Rambo: First Blood Part II (1985, Apple II, PC, Mac), Rambo: First Blood Part II (1986, Master System), Rambo (1987, NES) e Rambo III (1989, Arcade, Mega Drive, Master System, Amiga, Atari ST, Commodore 64, DOS, ZX Spectrum, Amstrad CPC). Molto più tardi, la licenza tornò con Rambo (2008, Arcade - Lindbergh) e Rambo: The Video Game (2014, PC, PS3, Xbox 360).
+
+Invece di diventare una grande franchise continuativa, la raccolta è ricordata soprattutto attraverso una manciata di tie-in cinematografici distribuiti in epoche diverse. Il gioco arcade del 2008 spinse la licenza verso il light-gun shooter, mentre quello del 2014 riproponeva scene dei primi tre film in un unico pacchetto rail-shooter.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rambo é uma coleção licenciada de jogos de ação baseada na franquia cinematográfica centrada em John Rambo, na guerra na selva, em resgates militares e num tom de combate mais duro do que o da maioria das licenças de ação da sua época. Em vez de formar uma longa série contínua de videojogos, é composta por adaptações dispersas ao longo de várias gerações, desde jogos de ação de 8-bit até lançamentos arcade e rail-shooter posteriores.
+
+Os jogos surgiram primeiro em meados dos anos 1980 com Rambo: First Blood Part II (1985, Apple II, PC, Mac), Rambo: First Blood Part II (1986, Master System), Rambo (1987, NES) e Rambo III (1989, Arcade, Mega Drive, Master System, Amiga, Atari ST, Commodore 64, DOS, ZX Spectrum, Amstrad CPC). Muito mais tarde, a licença regressou com Rambo (2008, Arcade - Lindbergh) e Rambo: The Video Game (2014, PC, PS3, Xbox 360).
+
+Em vez de se tornar uma grande franquia contínua, a coleção é sobretudo lembrada através de um pequeno conjunto de adaptações dos filmes espalhadas por diferentes épocas. O arcade de 2008 levou a licença para o território dos light-gun shooters, enquanto o jogo de 2014 revisitava cenas dos três primeiros filmes num único pacote de rail-shooter.</CustomColDescription>
+
+<CustomColDescription lang="de">Rambo ist eine lizenzierte Actionspiel-Sammlung auf Basis der Filmreihe rund um John Rambo, Dschungelkrieg, militärische Rettungsmissionen und einen härteren Kampfton als bei vielen Action-Lizenzen seiner Zeit. Statt eine lange zusammenhängende Videospielreihe zu bilden, besteht sie aus verstreuten Adaptionen über mehrere Generationen hinweg, von 8-bit-Actionspielen bis zu späteren Arcade- und Rail-Shooter-Veröffentlichungen.
+
+Die Spiele erschienen zuerst Mitte der 1980er Jahre mit Rambo: First Blood Part II (1985, Apple II, PC, Mac), Rambo: First Blood Part II (1986, Master System), Rambo (1987, NES) und Rambo III (1989, Arcade, Mega Drive, Master System, Amiga, Atari ST, Commodore 64, DOS, ZX Spectrum, Amstrad CPC). Viel später kehrte die Lizenz mit Rambo (2008, Arcade - Lindbergh) und Rambo: The Video Game (2014, PC, PS3, Xbox 360) zurück.
+
+Anstatt zu einer großen fortlaufenden Franchise zu werden, wird die Sammlung vor allem durch einige wenige Film-Tie-ins aus verschiedenen Epochen in Erinnerung behalten. Das Arcade-Spiel von 2008 verlagerte die Lizenz in Richtung Light-Gun-Action, während das Spiel von 2014 Szenen aus den ersten drei Filmen in einem einzigen Rail-Shooter-Paket neu aufgriff.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rambo - это лицензированная коллекция action-игр, основанная на кинофраншизе о John Rambo, джунглевой войне, военных спасательных миссиях и более жёстком боевом тоне, чем у большинства action-лицензий своего времени. Вместо одной длинной непрерывной игровой серии она состоит из разрозненных адаптаций, выходивших на протяжении нескольких поколений, от 8-bit action-игр до более поздних arcade- и rail-shooter-релизов.
+
+Игры впервые появились в середине 1980-х с Rambo: First Blood Part II (1985, Apple II, PC, Mac), Rambo: First Blood Part II (1986, Master System), Rambo (1987, NES) и Rambo III (1989, Arcade, Mega Drive, Master System, Amiga, Atari ST, Commodore 64, DOS, ZX Spectrum, Amstrad CPC). Гораздо позже лицензия вернулась с Rambo (2008, Arcade - Lindbergh) и Rambo: The Video Game (2014, PC, PS3, Xbox 360).
+
+Вместо того чтобы стать большой непрерывной франшизой, эта коллекция в основном запомнилась благодаря нескольким киноадаптациям, разбросанным по разным эпохам. Arcade-игра 2008 года перевела лицензию в формат light-gun action, а игра 2014 года заново пересказала сцены из первых трёх фильмов в одном rail-shooter-пакете.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rambo to licencjonowana kolekcja gier akcji oparta na filmowej franczyzie o Johnie Rambo, wojnie w dżungli, wojskowych misjach ratunkowych i ostrzejszym tonie walki niż w wielu markach action swojej epoki. Zamiast tworzyć jedną długą, ciągłą serię gier wideo, składa się z rozproszonych adaptacji wydawanych na przestrzeni kilku generacji, od 8-bitowych gier akcji po późniejsze wydania arcade i rail-shooter.
+
+Gry pojawiły się po raz pierwszy w połowie lat 1980 wraz z Rambo: First Blood Part II (1985, Apple II, PC, Mac), Rambo: First Blood Part II (1986, Master System), Rambo (1987, NES) oraz Rambo III (1989, Arcade, Mega Drive, Master System, Amiga, Atari ST, Commodore 64, DOS, ZX Spectrum, Amstrad CPC). Znacznie później marka wróciła w postaci Rambo (2008, Arcade - Lindbergh) i Rambo: The Video Game (2014, PC, PS3, Xbox 360).
+
+Zamiast przekształcić się w dużą, ciągłą franczyzę, kolekcja jest pamiętana głównie dzięki kilku growym adaptacjom filmów rozłożonym na różne epoki. Gra arcade z 2008 roku przesunęła markę w stronę light-gun action, a gra z 2014 roku odtwarzała sceny z pierwszych trzech filmów w jednym pakiecie rail-shooter.</CustomColDescription>
+
+<CustomColDescription lang="ja">Ramboは、John Rambo、ジャングル戦、軍事救出任務、そして同時代の多くのactionライセンス作品よりも荒々しい戦闘表現を軸にした映画フランチャイズ原作のライセンス系actionゲームコレクションです。ひとつの長い連続シリーズというより、8-bitのaction作品から後年のarcadeやrail-shooter作品まで、複数世代にまたがる散発的なアダプテーション群として展開されました。
+
+ゲーム化は1980年代半ばに始まり、Rambo: First Blood Part II (1985, Apple II, PC, Mac)、Rambo: First Blood Part II (1986, Master System)、Rambo (1987, NES)、Rambo III (1989, Arcade, Mega Drive, Master System, Amiga, Atari ST, Commodore 64, DOS, ZX Spectrum, Amstrad CPC) が登場しました。その後かなり時間をおいて、Rambo (2008, Arcade - Lindbergh) と Rambo: The Video Game (2014, PC, PS3, Xbox 360) でライセンスが再び使われました。
+
+大きな継続フランチャイズにはならなかったものの、このコレクションは異なる時代に出た少数の映画タイアップ作品群として主に記憶されています。2008年のarcade作品はlight-gun actionへ寄せ、2014年作は最初の三部作の場面をひとつのrail-shooter作品として再構成しました。</CustomColDescription>
+
+</variables>
+</theme>

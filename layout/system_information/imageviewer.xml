@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>xx</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>Gallery of screenshots taken during the game.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Galeria zrzutów ekranu wykonanych podczas gry.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Галерея скриншотов, сделанных во время игры.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Galería de capturas de pantalla tomadas durante el juego.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Galerie mit Screenshots, die während des Spiels aufgenommen wurden.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Galerie de captures d'écran prises pendant le jeu.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Galleria di screenshot acquisiti durante il gioco.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Galeria de capturas de tela feitas durante o jogo.</SystemDescription>
+
+<!-- ca -->
+<SystemDescription lang="ca">Aquí trobaràs totes les teves captures de pantalla guardades amb la combinació del comandament: Hotkey+L.</SystemDescription>
+
+<!-- eu -->
+<SystemDescription lang="eu">Hemen Hotkey+L kombinezioarekin gorde dituzun zure pantaila-kaptura guztiak aurkituko dituzu.</SystemDescription>
+
+<!-- Chinese -->
+<SystemDescription lang="zh">这里可以找到所有使用热键组合 Hotkey+L 保存的屏幕截图。</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">ここには、ホットキー+Lの組み合わせで保存されたすべてのスクリーンショットが表示されます。</SystemDescription>
+
+</variables>
+</theme>

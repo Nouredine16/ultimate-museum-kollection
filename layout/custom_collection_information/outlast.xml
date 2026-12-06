@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Outlast</CustomColName>
+
+<CustomColReleaseDate>2013</CustomColReleaseDate>
+
+<CustomColManufacturer>Red Barrels</CustomColManufacturer>
+
+<CustomColRegion>ca</CustomColRegion>
+
+<CustomColDescription>Outlast is a survival horror line built around first-person exploration, helpless protagonists, and found-footage camcorder tension rather than combat. Created by Red Barrels, it became one of the standout modern horror series through asylum horror, cult horror, and later multiplayer experimentation, while keeping its identity centered on panic, stealth, and escape.
+
+Its main titles are Outlast (2013, Windows, later PS4 / Xbox One / Switch), Outlast: Whistleblower (2014, Windows / PS4 / Xbox One), Outlast 2 (2017, Windows / PS4 / Xbox One / Switch), and The Outlast Trials (2024 full release, Windows / PS4 / PS5 / Xbox One / Xbox Series X|S, after 2023 early access on Windows). The first game remains the clear landmark of the series, while Outlast 2 and The Outlast Trials represent its two main later branches.</CustomColDescription>
+
+<CustomColDescription lang="fr">Outlast est une série de survival horror construite autour de l’exploration à la première personne, de protagonistes sans défense, et d’une tension de caméscope found footage plutôt que du combat. Créée par Red Barrels, elle est devenue l’une des séries horrifiques modernes les plus marquantes à travers l’horreur d’asile, l’horreur de culte, puis une expérimentation multijoueur plus tardive, tout en gardant une identité centrée sur la panique, la furtivité, et la fuite.
+
+Ses principaux titres sont Outlast (2013, Windows, puis PS4 / Xbox One / Switch), Outlast: Whistleblower (2014, Windows / PS4 / Xbox One), Outlast 2 (2017, Windows / PS4 / Xbox One / Switch), et The Outlast Trials (sortie complète en 2024, Windows / PS4 / PS5 / Xbox One / Xbox Series X|S, après un accès anticipé en 2023 sur Windows). Le premier jeu reste le grand repère central de la série, tandis que Outlast 2 et The Outlast Trials représentent ses deux grandes branches ultérieures.</CustomColDescription>
+
+<CustomColDescription lang="es">Outlast es una serie de survival horror construida en torno a la exploración en primera persona, protagonistas indefensos y una tensión de cámara found footage más que al combate. Creada por Red Barrels, se convirtió en una de las series modernas de horror más destacadas a través del horror de asilo, el horror de culto y una experimentación multijugador posterior, manteniendo siempre una identidad centrada en el pánico, el sigilo y la huida.
+
+Sus títulos principales son Outlast (2013, Windows, más tarde PS4 / Xbox One / Switch), Outlast: Whistleblower (2014, Windows / PS4 / Xbox One), Outlast 2 (2017, Windows / PS4 / Xbox One / Switch), y The Outlast Trials (lanzamiento completo en 2024, Windows / PS4 / PS5 / Xbox One / Xbox Series X|S, después del acceso anticipado en 2023 en Windows). El primer juego sigue siendo el gran punto de referencia de la serie, mientras que Outlast 2 y The Outlast Trials representan sus dos principales ramas posteriores.</CustomColDescription>
+
+<CustomColDescription lang="it">Outlast è una serie survival horror costruita attorno all’esplorazione in prima persona, a protagonisti indifesi e a una tensione da videocamera found footage invece che al combattimento. Creata da Red Barrels, è diventata una delle serie horror moderne più importanti attraverso l’orrore dell’ospedale psichiatrico, l’orrore settario e una successiva sperimentazione multigiocatore, mantenendo sempre un’identità centrata su panico, furtività e fuga.
+
+I suoi titoli principali sono Outlast (2013, Windows, poi PS4 / Xbox One / Switch), Outlast: Whistleblower (2014, Windows / PS4 / Xbox One), Outlast 2 (2017, Windows / PS4 / Xbox One / Switch), e The Outlast Trials (uscita completa nel 2024, Windows / PS4 / PS5 / Xbox One / Xbox Series X|S, dopo l’accesso anticipato del 2023 su Windows). Il primo gioco resta il grande punto di riferimento della serie, mentre Outlast 2 e The Outlast Trials rappresentano i suoi due principali rami successivi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Outlast é uma série de survival horror construída em torno da exploração na primeira pessoa, de protagonistas indefesos e de uma tensão de câmara found footage em vez de combate. Criada pela Red Barrels, tornou-se uma das séries modernas de horror mais marcantes através do horror de asilo, do horror de culto e de uma experimentação multijogador posterior, mantendo a sua identidade centrada em pânico, furtividade e fuga.
+
+Os seus títulos principais são Outlast (2013, Windows, mais tarde PS4 / Xbox One / Switch), Outlast: Whistleblower (2014, Windows / PS4 / Xbox One), Outlast 2 (2017, Windows / PS4 / Xbox One / Switch), e The Outlast Trials (lançamento completo em 2024, Windows / PS4 / PS5 / Xbox One / Xbox Series X|S, após o acesso antecipado de 2023 em Windows). O primeiro jogo continua a ser o grande marco da série, enquanto Outlast 2 e The Outlast Trials representam os seus dois principais ramos posteriores.</CustomColDescription>
+
+<CustomColDescription lang="de">Outlast ist eine Survival-Horror-Reihe, die auf Erkundung aus der Ego-Perspektive, hilflose Protagonisten und Found-Footage-Camcorder-Spannung statt auf Kampf setzt. Entwickelt von Red Barrels, wurde sie durch Anstalts-Horror, Kult-Horror und spätere Multiplayer-Experimente zu einer der markantesten modernen Horrorserien, wobei ihre Identität stets auf Panik, Schleichen und Flucht ausgerichtet blieb.
+
+Zu den Haupttiteln gehören Outlast (2013, Windows, später PS4 / Xbox One / Switch), Outlast: Whistleblower (2014, Windows / PS4 / Xbox One), Outlast 2 (2017, Windows / PS4 / Xbox One / Switch) und The Outlast Trials (vollständige Veröffentlichung 2024, Windows / PS4 / PS5 / Xbox One / Xbox Series X|S, nach Early Access 2023 auf Windows). Das erste Spiel bleibt der klare Meilenstein der Reihe, während Outlast 2 und The Outlast Trials ihre zwei wichtigsten späteren Zweige darstellen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Outlast - это серия survival horror, построенная вокруг исследования от первого лица, беспомощных главных героев и напряжения found footage-камеры вместо боя. Созданная Red Barrels, она стала одной из самых заметных современных хоррор-серий благодаря хоррору психиатрической лечебницы, культистскому хоррору и более поздним многопользовательским экспериментам, при этом сохранив свою идентичность, основанную на панике, скрытности и побеге.
+
+К её главным играм относятся Outlast (2013, Windows, позже PS4 / Xbox One / Switch), Outlast: Whistleblower (2014, Windows / PS4 / Xbox One), Outlast 2 (2017, Windows / PS4 / Xbox One / Switch) и The Outlast Trials (полный релиз в 2024, Windows / PS4 / PS5 / Xbox One / Xbox Series X|S, после раннего доступа в 2023 на Windows). Первая игра остаётся главным ориентиром серии, тогда как Outlast 2 и The Outlast Trials представляют её две основные более поздние ветви.</CustomColDescription>
+
+<CustomColDescription lang="pl">Outlast to seria survival horror oparta na eksploracji z perspektywy pierwszej osoby, bezbronnych protagonistach i napięciu kamery found footage zamiast na walce. Stworzona przez Red Barrels, stała się jedną z najbardziej wyróżniających się nowoczesnych serii horroru dzięki grozie azylu, horrorowi kultowemu i późniejszym eksperymentom wieloosobowym, zachowując przy tym tożsamość opartą na panice, skradaniu się i ucieczce.
+
+Jej główne tytuły to Outlast (2013, Windows, później PS4 / Xbox One / Switch), Outlast: Whistleblower (2014, Windows / PS4 / Xbox One), Outlast 2 (2017, Windows / PS4 / Xbox One / Switch) oraz The Outlast Trials (pełna premiera w 2024, Windows / PS4 / PS5 / Xbox One / Xbox Series X|S, po wczesnym dostępie w 2023 na Windows). Pierwsza gra pozostaje głównym punktem odniesienia dla serii, podczas gdy Outlast 2 i The Outlast Trials reprezentują jej dwa najważniejsze późniejsze nurty.</CustomColDescription>
+
+<CustomColDescription lang="ja">Outlastは、戦闘ではなく、一人称視点の探索、無力な主人公たち、そしてfound footage風のカメラによる緊張感を軸にしたsurvival horrorシリーズです。Red Barrelsによって生み出され、精神病院ホラー、カルトホラー、そして後年のマルチプレイ実験を通じて現代ホラーを代表するシリーズのひとつとなりながら、その本質は常にパニック、ステルス、逃走に置かれてきました。
+
+主な作品は、Outlast (2013, Windows, 後に PS4 / Xbox One / Switch)、Outlast: Whistleblower (2014, Windows / PS4 / Xbox One)、Outlast 2 (2017, Windows / PS4 / Xbox One / Switch)、そして The Outlast Trials (2024年に正式発売, Windows / PS4 / PS5 / Xbox One / Xbox Series X|S, 2023年にWindowsで早期アクセス) です。初代作がシリーズのもっとも明確な代表作であり、Outlast 2 と The Outlast Trials はその後の二つの主要な分岐を示しています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>NHL Hockey</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>EA Sports</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>NHL Hockey was EA’s original NHL line before the series settled into the longer-running NHL naming used through the 1990s and beyond. Built around licensed NHL teams, fast side-view action, and a balance between accessible play and simulation, it became one of the key early console hockey brands and helped establish EA’s long-lasting place in the sport.
+
+Its core run is mainly NHL Hockey (1991, Mega Drive), NHLPA Hockey '93 (1992, Mega Drive / SNES), and NHL 94 (1993, Mega Drive / SNES / Mega-CD / Game Gear / Master System / Game Boy), with NHL 94 in particular becoming the clear landmark title. In practice, NHL Hockey works best as the early foundation of EA’s broader NHL series rather than as a long separate collection of its own.</CustomColDescription>
+
+<CustomColDescription lang="fr">NHL Hockey était la ligne NHL d’origine chez EA avant que la série n’adopte la dénomination NHL utilisée ensuite sur la durée pendant les années 1990 et au-delà. Construite autour des équipes NHL sous licence, d’une action rapide en vue latérale, et d’un équilibre entre accessibilité et simulation, elle est devenue l’une des premières grandes marques de hockey sur console et a aidé EA à s’installer durablement dans ce sport.
+
+Son noyau principal se résume surtout à NHL Hockey (1991, Mega Drive), NHLPA Hockey '93 (1992, Mega Drive / SNES), et NHL 94 (1993, Mega Drive / SNES / Mega-CD / Game Gear / Master System / Game Boy), avec NHL 94 qui s’est imposé comme l’épisode repère par excellence. En pratique, NHL Hockey fonctionne surtout comme la base initiale de la série NHL plus large d’EA plutôt que comme une longue collection séparée à part entière.</CustomColDescription>
+
+<CustomColDescription lang="es">NHL Hockey fue la línea NHL original de EA antes de que la serie adoptara la denominación NHL utilizada durante los años 1990 y después. Construida en torno a equipos NHL con licencia, acción rápida en vista lateral y un equilibrio entre accesibilidad y simulación, se convirtió en una de las primeras grandes marcas de hockey en consola y ayudó a establecer la presencia duradera de EA en este deporte.
+
+Su núcleo principal se reduce sobre todo a NHL Hockey (1991, Mega Drive), NHLPA Hockey '93 (1992, Mega Drive / SNES), y NHL 94 (1993, Mega Drive / SNES / Mega-CD / Game Gear / Master System / Game Boy), siendo NHL 94 el título que se convirtió claramente en el episodio de referencia. En la práctica, NHL Hockey funciona mejor como la base temprana de la serie NHL más amplia de EA que como una colección larga y separada por sí sola.</CustomColDescription>
+
+<CustomColDescription lang="it">NHL Hockey fu la linea NHL originale di EA prima che la serie si stabilizzasse nella denominazione NHL usata poi per tutti gli anni 1990 e oltre. Costruita attorno a squadre NHL con licenza, azione veloce in visuale laterale e un equilibrio tra accessibilità e simulazione, divenne uno dei primi grandi marchi di hockey su console e aiutò EA a consolidare la propria presenza duratura in questo sport.
+
+Il suo nucleo principale si riduce soprattutto a NHL Hockey (1991, Mega Drive), NHLPA Hockey '93 (1992, Mega Drive / SNES), e NHL 94 (1993, Mega Drive / SNES / Mega-CD / Game Gear / Master System / Game Boy), con NHL 94 che in particolare è diventato il titolo simbolo più chiaro. In pratica, NHL Hockey va inteso soprattutto come la base iniziale della più ampia serie NHL di EA piuttosto che come una lunga collezione separata a sé stante.</CustomColDescription>
+
+<CustomColDescription lang="pt">NHL Hockey foi a linha NHL original da EA antes de a série adotar a designação NHL usada depois ao longo dos anos 1990 e além. Construída em torno de equipas NHL licenciadas, ação rápida em vista lateral e um equilíbrio entre acessibilidade e simulação, tornou-se uma das primeiras grandes marcas de hóquei em consola e ajudou a estabelecer a presença duradoura da EA neste desporto.
+
+O seu núcleo principal resume-se sobretudo a NHL Hockey (1991, Mega Drive), NHLPA Hockey '93 (1992, Mega Drive / SNES), e NHL 94 (1993, Mega Drive / SNES / Mega-CD / Game Gear / Master System / Game Boy), sendo NHL 94 o título que mais claramente se tornou o episódio de referência. Na prática, NHL Hockey funciona sobretudo como a base inicial da série NHL mais ampla da EA, e não como uma longa coleção separada por si própria.</CustomColDescription>
+
+<CustomColDescription lang="de">NHL Hockey war EAs ursprüngliche NHL-Reihe, bevor sich die Serie auf die länger laufende NHL-Benennung festlegte, die in den 1990er-Jahren und darüber hinaus verwendet wurde. Mit lizenzierten NHL-Teams, schneller Seitenansicht-Action und einer Balance zwischen Zugänglichkeit und Simulation wurde sie zu einer der wichtigen frühen Hockeymarken auf Konsolen und half dabei, EAs dauerhaften Platz in diesem Sport zu etablieren.
+
+Im Kern besteht sie vor allem aus NHL Hockey (1991, Mega Drive), NHLPA Hockey '93 (1992, Mega Drive / SNES) und NHL 94 (1993, Mega Drive / SNES / Mega-CD / Game Gear / Master System / Game Boy), wobei besonders NHL 94 zum klaren Meilenstein wurde. In der Praxis lässt sich NHL Hockey am besten als frühes Fundament von EAs größerer NHL-Reihe verstehen und nicht als lange eigenständige Sammlung.</CustomColDescription>
+
+<CustomColDescription lang="ru">NHL Hockey была оригинальной линией NHL у EA до того, как серия закрепилась под более долгим названием NHL, использовавшимся в 1990-х и позже. Построенная вокруг лицензированных команд NHL, быстрой игры с боковым видом и баланса между доступностью и симуляцией, она стала одной из ключевых ранних хоккейных марок на консолях и помогла EA надолго закрепиться в этом виде спорта.
+
+Её основное ядро сводится прежде всего к NHL Hockey (1991, Mega Drive), NHLPA Hockey '93 (1992, Mega Drive / SNES), и NHL 94 (1993, Mega Drive / SNES / Mega-CD / Game Gear / Master System / Game Boy), причём именно NHL 94 особенно ясно стал главным знаковым выпуском. На практике NHL Hockey лучше всего понимать как раннюю основу более широкой серии NHL от EA, а не как отдельную длинную коллекцию.</CustomColDescription>
+
+<CustomColDescription lang="pl">NHL Hockey było oryginalną linią NHL od EA, zanim seria ustabilizowała się pod dłużej używaną nazwą NHL obecna przez lata 1990. i później. Oparte na licencjonowanych drużynach NHL, szybkiej akcji z bocznej perspektywy oraz równowadze między przystępnością a symulacją, stało się jedną z kluczowych wczesnych marek hokejowych na konsolach i pomogło EA na długo ugruntować swoją pozycję w tym sporcie.
+
+Jej główny trzon obejmuje przede wszystkim NHL Hockey (1991, Mega Drive), NHLPA Hockey '93 (1992, Mega Drive / SNES), oraz NHL 94 (1993, Mega Drive / SNES / Mega-CD / Game Gear / Master System / Game Boy), przy czym to właśnie NHL 94 najwyraźniej stało się najważniejszym punktem odniesienia. W praktyce NHL Hockey najlepiej rozumieć jako wczesny fundament szerszej serii NHL od EA, a nie jako długą, odrębną kolekcję.</CustomColDescription>
+
+<CustomColDescription lang="ja">NHL Hockeyは、シリーズがその後1990年代以降に長く使われるNHL名義へ落ち着く前の、EAによる最初期のNHLラインでした。ライセンスされたNHLチーム、横視点のスピード感あるプレイ、そして遊びやすさとシミュレーション性のバランスを軸にしており、初期コンソールホッケーの重要なブランドのひとつとなって、EAがこの競技で長く存在感を持つ土台を築きました。
+
+その中心となる展開は、NHL Hockey (1991, Mega Drive)、NHLPA Hockey '93 (1992, Mega Drive / SNES)、そしてNHL 94 (1993, Mega Drive / SNES / Mega-CD / Game Gear / Master System / Game Boy)です。とくにNHL 94は、このラインを代表する決定的な作品になりました。実際には、NHL Hockeyは独立した長いコレクションというより、EAのより大きなNHLシリーズの初期土台として捉えるのが最も適切です。</CustomColDescription>
+
+</variables>
+</theme>

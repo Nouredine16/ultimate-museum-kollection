@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Micro Mages</CustomColName>
+
+<CustomColReleaseDate>2019</CustomColReleaseDate>
+
+<CustomColManufacturer>Morphcat Games</CustomColManufacturer>
+
+<CustomColRegion>de</CustomColRegion>
+
+<CustomColDescription>Micro Mages is a homebrew platform series built around vertical climbing, cooperative play, and compact NES-era design. Created by Morphcat Games for original 8-bit NES hardware, it is known for its 1-4 player gameplay, boss fights, and its technical achievement as a modern game designed to run on real NES cartridges.
+
+Key releases include Micro Mages (2019, NES), later also distributed on Windows, Steam, PS4, and PS5, and Micro Mages: Second Quest, an expanded follow-up released as an additional ROM. Rather than a broad long-running franchise, it is mainly remembered as one of the standout modern NES homebrew platformers.</CustomColDescription>
+
+<CustomColDescription lang="fr">Micro Mages est une série de platformers homebrew construite autour de l'ascension verticale, du jeu coopératif, et d'un design compact dans l'esprit de la NES. Créée par Morphcat Games pour le hardware 8-bit original de la NES, elle est connue pour son gameplay à 1-4 joueurs, ses boss, et sa performance technique en tant que jeu moderne conçu pour tourner sur de vraies cartouches NES.
+
+Les sorties principales incluent Micro Mages (2019, NES), ensuite aussi distribué sur Windows, Steam, PS4, et PS5, ainsi que Micro Mages: Second Quest, une extension enrichie sortie sous forme de ROM additionnelle. Plutôt qu'une grande franchise de longue durée, la série reste surtout connue comme l'un des homebrews platform les plus marquants de l'ère moderne sur NES.</CustomColDescription>
+
+<CustomColDescription lang="es">Micro Mages es una serie homebrew de plataformas construida alrededor del ascenso vertical, el juego cooperativo y un diseño compacto con espíritu de la era NES. Creada por Morphcat Games para el hardware original de 8 bits de NES, es conocida por su jugabilidad para 1-4 jugadores, sus jefes y su logro técnico como juego moderno diseñado para funcionar en cartuchos reales de NES.
+
+Los lanzamientos principales incluyen Micro Mages (2019, NES), distribuido más tarde también en Windows, Steam, PS4 y PS5, y Micro Mages: Second Quest, una expansión ampliada lanzada como ROM adicional. Más que una gran franquicia de larga duración, se recuerda sobre todo como uno de los homebrew de plataformas modernos más destacados de NES.</CustomColDescription>
+
+<CustomColDescription lang="it">Micro Mages è una serie homebrew di platform costruita attorno alla scalata verticale, al gioco cooperativo e a un design compatto nello stile dell'era NES. Creata da Morphcat Games per l'hardware originale a 8 bit del NES, è nota per il gameplay da 1 a 4 giocatori, i boss e il suo risultato tecnico come gioco moderno progettato per funzionare su vere cartucce NES.
+
+Le uscite principali includono Micro Mages (2019, NES), distribuito in seguito anche su Windows, Steam, PS4 e PS5, e Micro Mages: Second Quest, un seguito ampliato pubblicato come ROM aggiuntiva. Più che una grande franchise di lunga durata, è ricordata soprattutto come uno dei platform homebrew moderni più notevoli su NES.</CustomColDescription>
+
+<CustomColDescription lang="pt">Micro Mages é uma série homebrew de plataformas construída em torno da escalada vertical, do jogo cooperativo e de um design compacto ao estilo da era NES. Criada pela Morphcat Games para o hardware original de 8 bits da NES, é conhecida pelo seu gameplay para 1-4 jogadores, pelos bosses e pela sua conquista técnica como jogo moderno concebido para correr em cartuchos reais de NES.
+
+Os lançamentos principais incluem Micro Mages (2019, NES), depois também distribuído para Windows, Steam, PS4 e PS5, e Micro Mages: Second Quest, uma expansão alargada lançada como ROM adicional. Mais do que uma grande franquia de longa duração, é sobretudo lembrada como um dos platform homebrew modernos mais marcantes da NES.</CustomColDescription>
+
+<CustomColDescription lang="de">Micro Mages ist eine Homebrew-Platformer-Reihe, die auf vertikales Klettern, Koop-Spiel und ein kompaktes Design im Geist der NES-Ära setzt. Entwickelt von Morphcat Games für die originale 8-Bit-NES-Hardware, ist sie für ihr 1-4-Spieler-Gameplay, ihre Bosskämpfe und ihre technische Leistung bekannt, als modernes Spiel auf echten NES-Cartridges lauffähig zu sein.
+
+Zu den wichtigsten Veröffentlichungen zählen Micro Mages (2019, NES), später auch für Windows, Steam, PS4 und PS5 angeboten, sowie Micro Mages: Second Quest, eine erweiterte Fortsetzung in Form einer zusätzlichen ROM. Statt eine große langlebige Franchise zu sein, gilt sie vor allem als einer der herausragenden modernen NES-Homebrew-Platformer.</CustomColDescription>
+
+<CustomColDescription lang="ru">Micro Mages - это homebrew-серия platform-игр, построенная вокруг вертикального подъёма, кооперативной игры и компактного дизайна в духе эпохи NES. Созданная Morphcat Games для оригинального 8-битного hardware NES, она известна своим геймплеем на 1-4 игроков, битвами с боссами и техническим достижением как современная игра, способная работать на настоящих картриджах NES.
+
+Ключевые релизы включают Micro Mages (2019, NES), позднее также выпущенную для Windows, Steam, PS4 и PS5, а также Micro Mages: Second Quest, расширенное продолжение, выпущенное как дополнительная ROM. Это не большая долгоживущая франшиза, а прежде всего один из самых заметных современных homebrew platform-проектов для NES.</CustomColDescription>
+
+<CustomColDescription lang="pl">Micro Mages to seria homebrew platformerów oparta na pionowej wspinaczce, kooperacyjnej rozgrywce i zwartym projekcie w duchu epoki NES. Stworzona przez Morphcat Games na oryginalny 8-bitowy sprzęt NES, znana jest z rozgrywki dla 1-4 graczy, walk z bossami i technicznego osiągnięcia, jakim jest nowoczesna gra działająca na prawdziwych kartridżach NES.
+
+Do kluczowych wydań należą Micro Mages (2019, NES), później dostępne także na Windows, Steam, PS4 i PS5, oraz Micro Mages: Second Quest, rozszerzona kontynuacja wydana jako dodatkowy ROM. Zamiast dużej długowiecznej franczyzy, seria zapisała się głównie jako jeden z najciekawszych współczesnych homebrew platformerów na NES.</CustomColDescription>
+
+<CustomColDescription lang="ja">Micro Magesは、縦方向の上昇、協力プレイ、そしてNES時代らしいコンパクトな設計を軸にしたhomebrew platformシリーズです。Morphcat Gamesがオリジナルの8-bit NESハード向けに制作し、1-4人プレイ、ボス戦、そして現代の作品でありながら実際のNESカートリッジで動作する技術的達成で知られています。
+
+主な作品には、Micro Mages (2019, NES)、その後にWindows、Steam、PS4、PS5でも展開された版、そして追加ROMとして配信された拡張版のMicro Mages: Second Questがあります。大きく長く続くフランチャイズというよりは、現代のNES homebrew platform作品の中でも特に目立つ存在として知られています。</CustomColDescription>
+
+</variables>
+</theme>

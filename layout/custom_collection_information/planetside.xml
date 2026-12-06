@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>PlanetSide</CustomColName>
+
+<CustomColReleaseDate>2003</CustomColReleaseDate>
+
+<CustomColManufacturer>Sony Online Entertainment</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>PlanetSide is a massively multiplayer online first-person shooter series built around large-scale faction warfare on Auraxis, with infantry, vehicles and persistent territorial conflict on a scale few shooters attempted. It began with PlanetSide (2003, Windows), a Sony Online Entertainment game that helped define the rare MMOFPS format, then continued with PlanetSide 2 (2012, Windows; 2015, PS4), which became the series’ best-known and longest-running entry.
+
+More than a broad multi-branch franchise, PlanetSide is mainly defined by those two main games and their three-way war between the Terran Republic, New Conglomerate and Vanu Sovereignty. The line also briefly expanded with PlanetSide Arena (2019, Windows), but the identity of the series still rests above all on its persistent combined-arms battles and its place as one of the clearest examples of the MMOFPS genre.</CustomColDescription>
+
+<CustomColDescription lang="fr">PlanetSide est une série de shooters à la première personne massivement multijoueur construite autour d’une guerre de factions à très grande échelle sur Auraxis, avec infanterie, véhicules et conflit territorial persistant dans des proportions rares pour le genre. Elle débute avec PlanetSide (2003, Windows), un jeu de Sony Online Entertainment qui a contribué à définir le format encore rare du MMOFPS, puis continue avec PlanetSide 2 (2012, Windows; 2015, PS4), devenu l’épisode le plus connu et le plus durable de la série.
+
+Plus qu’une vaste franchise à multiples branches, PlanetSide se définit surtout par ces deux jeux principaux et leur guerre tripartite entre la Terran Republic, la New Conglomerate et la Vanu Sovereignty. La lignée s’est aussi brièvement étendue avec PlanetSide Arena (2019, Windows), mais l’identité de la série repose avant tout sur ses batailles persistantes en armes combinées et sur sa place parmi les exemples les plus nets du genre MMOFPS.</CustomColDescription>
+
+<CustomColDescription lang="es">PlanetSide es una serie de shooters en primera persona multijugador masivo construida alrededor de una guerra de facciones a gran escala en Auraxis, con infantería, vehículos y conflicto territorial persistente en una escala que pocos shooters han intentado. Comenzó con PlanetSide (2003, Windows), un juego de Sony Online Entertainment que ayudó a definir el poco común formato MMOFPS, y continuó con PlanetSide 2 (2012, Windows; 2015, PS4), que se convirtió en la entrega más conocida y más duradera de la serie.
+
+Más que una amplia franquicia con múltiples ramas, PlanetSide se define sobre todo por esos dos juegos principales y por su guerra a tres bandas entre la Terran Republic, la New Conglomerate y la Vanu Sovereignty. La línea también se amplió brevemente con PlanetSide Arena (2019, Windows), pero la identidad de la serie sigue descansando sobre todo en sus batallas persistentes de armas combinadas y en su lugar como uno de los ejemplos más claros del género MMOFPS.</CustomColDescription>
+
+<CustomColDescription lang="it">PlanetSide è una serie di shooter in prima persona massivamente multiplayer costruita attorno a una guerra tra fazioni su larga scala su Auraxis, con fanteria, veicoli e conflitto territoriale persistente a un livello che pochi shooter hanno tentato. Debuttò con PlanetSide (2003, Windows), un gioco di Sony Online Entertainment che contribuì a definire il raro formato MMOFPS, per poi continuare con PlanetSide 2 (2012, Windows; 2015, PS4), diventato l’episodio più noto e più duraturo della serie.
+
+Più che una vasta franchise a più rami, PlanetSide si definisce soprattutto attraverso quei due giochi principali e la loro guerra a tre tra la Terran Republic, la New Conglomerate e la Vanu Sovereignty. La linea si è anche ampliata brevemente con PlanetSide Arena (2019, Windows), ma l’identità della serie resta legata soprattutto alle sue battaglie persistenti ad armi combinate e al suo ruolo come uno degli esempi più chiari del genere MMOFPS.</CustomColDescription>
+
+<CustomColDescription lang="pt">PlanetSide é uma série de shooters na primeira pessoa massivamente multijogador construída em torno de uma guerra de facções em larga escala em auraxis, com infantaria, veículos e conflito territorial persistente numa escala que poucos shooters tentaram. Começou com PlanetSide (2003, Windows), um jogo da Sony Online Entertainment que ajudou a definir o raro formato MMOFPS, e continuou com PlanetSide 2 (2012, Windows; 2015, PS4), que se tornou a entrada mais conhecida e mais duradoura da série.
+
+Mais do que uma ampla franquia com vários ramos, PlanetSide define-se sobretudo por esses dois jogos principais e pela sua guerra tripartida entre a terran republic, a new conglomerate e a vanu sovereignty. A linha também se expandiu brevemente com PlanetSide Arena (2019, Windows), mas a identidade da série continua a assentar acima de tudo nas suas batalhas persistentes de armas combinadas e no seu lugar como um dos exemplos mais claros do género MMOFPS.</CustomColDescription>
+
+<CustomColDescription lang="de">PlanetSide ist eine massively multiplayer online first-person shooter-reihe, die auf groß angelegter fraktionskriegsführung auf auraxis aufbaut, mit infanterie, fahrzeugen und anhaltendem territoriale konflikt in einer größenordnung, die nur wenige shooter versucht haben. Sie begann mit PlanetSide (2003, Windows), einem spiel von Sony Online Entertainment, das half, das seltene MMOFPS-format zu prägen, und wurde mit PlanetSide 2 (2012, Windows; 2015, PS4) fortgesetzt, dem bekanntesten und langlebigsten eintrag der reihe.
+
+Mehr als eine breite franchise mit vielen zweigen wird PlanetSide vor allem durch diese beiden hauptspiele und ihren dreiseitigen krieg zwischen der terran republic, der new conglomerate und der vanu sovereignty definiert. Die reihe wurde auch kurz mit PlanetSide Arena (2019, Windows) erweitert, doch ihre identität beruht weiterhin vor allem auf den anhaltenden combined-arms-schlachten und ihrer rolle als eines der klarsten beispiele des MMOFPS-genres.</CustomColDescription>
+
+<CustomColDescription lang="ru">PlanetSide - это серия massively multiplayer online first-person shooter, построенная вокруг масштабной войны фракций на auraxis, с пехотой, техникой и постоянным территориальным конфликтом в таком масштабе, на который решались немногие shooters. Она началась с PlanetSide (2003, Windows), игры Sony Online Entertainment, помогшей определить редкий формат MMOFPS, а затем продолжилась в PlanetSide 2 (2012, Windows; 2015, PS4), ставшей самой известной и самой долгоживущей частью серии.
+
+Больше чем широкая франшиза с множеством ответвлений, PlanetSide определяется прежде всего этими двумя основными играми и их трёхсторонней войной между terran republic, new conglomerate и vanu sovereignty. Линия также ненадолго расширилась с PlanetSide Arena (2019, Windows), но идентичность серии по-прежнему держится прежде всего на её постоянных combined-arms-сражениях и на её месте как одного из самых наглядных примеров жанра MMOFPS.</CustomColDescription>
+
+<CustomColDescription lang="pl">PlanetSide to seria massively multiplayer online first-person shooter zbudowana wokół wielkoskalowej wojny frakcji na auraxis, z piechotą, pojazdami i trwałym konfliktem terytorialnym w skali, na którą niewiele shooterów się zdecydowało. Zaczęła się od PlanetSide (2003, Windows), gry Sony Online Entertainment, która pomogła zdefiniować rzadki format MMOFPS, a następnie była kontynuowana przez PlanetSide 2 (2012, Windows; 2015, PS4), najbardziej znaną i najdłużej żyjącą odsłonę serii.
+
+Bardziej niż szeroką franczyzę o wielu gałęziach, PlanetSide definiują przede wszystkim te dwie główne gry i ich trójstronna wojna między terran republic, new conglomerate i vanu sovereignty. Linia została też na krótko rozszerzona o PlanetSide Arena (2019, Windows), ale tożsamość serii nadal opiera się przede wszystkim na jej trwałych bitwach combined-arms i na jej miejscu jako jednego z najczytelniejszych przykładów gatunku MMOFPS.</CustomColDescription>
+
+<CustomColDescription lang="ja">PlanetSideは、auraxisを舞台にした大規模なfaction warfareを軸とするmassively multiplayer online first-person shooterシリーズで、infantry、vehicle、そして持続的なterritorial conflictを、少数のshooterしか試みなかった規模で描いています。シリーズはPlanetSide (2003, Windows)から始まり、これはSony Online Entertainmentによる作品で、珍しいMMOFPS形式を形作るうえで重要な存在でした。その後、もっとも有名で長く続く作品となったPlanetSide 2 (2012, Windows; 2015, PS4)へと続きました。
+
+大きく枝分かれしたfranchiseというより、PlanetSideは主にこの2つの主要作品と、terran republic、new conglomerate、vanu sovereigntyの三勢力戦によって特徴づけられます。のちにPlanetSide Arena (2019, Windows)で短く展開が広がったものの、シリーズの核は今もなおpersistentなcombined-arms battleと、MMOFPSを代表する分かりやすい例のひとつである点にあります。</CustomColDescription>
+
+</variables>
+</theme>

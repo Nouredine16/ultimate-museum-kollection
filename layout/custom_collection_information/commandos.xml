@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Commandos</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Pyro Studios</CustomColManufacturer>
+
+<CustomColRegion>es</CustomColRegion>
+
+<CustomColDescription>Commandos is a real-time tactics game family launched by Pyro Studios in 1998. It became one of the defining names of the genre through its stealth-heavy squad control, World War II setting, and mission design built around specialized commandos operating behind enemy lines.
+
+The series began with Commandos: Behind Enemy Lines on Windows, followed by Commandos: Beyond the Call of Duty, Commandos 2: Men of Courage on Windows, PlayStation 2, and Xbox, and Commandos 3: Destination Berlin, before the later shift to Commandos: Strike Force. The original remains the key entry, while Commandos 2 is often the other major landmark of the series.</CustomColDescription>
+
+<CustomColDescription lang="pl">Commandos to rodzina gier taktycznych czasu rzeczywistego zapoczątkowana przez Pyro Studios w 1998 roku. Stała się jedną z najważniejszych marek gatunku dzięki skradankowemu sterowaniu drużyną, realiom drugiej wojny światowej i projektowaniu misji opartemu na wyspecjalizowanych komandosach działających za liniami wroga.
+
+Seria zaczęła się od Commandos: Behind Enemy Lines na Windows, a następnie była kontynuowana przez Commandos: Beyond the Call of Duty, Commandos 2: Men of Courage na Windows, PlayStation 2 i Xbox oraz Commandos 3: Destination Berlin, zanim później skręciła w stronę Commandos: Strike Force. Oryginał pozostaje najważniejszą odsłoną, podczas gdy Commandos 2 jest często uznawane za drugi wielki punkt odniesienia serii.</CustomColDescription>
+
+<CustomColDescription lang="ru">Commandos - это семейство тактических игр в реальном времени, начатое Pyro Studios в 1998 году. Серия стала одним из определяющих имён жанра благодаря управлению отрядом с сильным уклоном в скрытность, сеттингу Второй мировой войны и миссиям, построенным вокруг специализированных коммандос, действующих в тылу врага.
+
+Серия началась с Commandos: Behind Enemy Lines на Windows, затем продолжилась играми Commandos: Beyond the Call of Duty, Commandos 2: Men of Courage на Windows, PlayStation 2 и Xbox, а также Commandos 3: Destination Berlin, прежде чем позже сместиться к Commandos: Strike Force. Оригинальная игра остаётся ключевой частью серии, тогда как Commandos 2 часто считается второй крупной вехой франшизы.</CustomColDescription>
+
+<CustomColDescription lang="es">Commandos es una familia de juegos de táctica en tiempo real lanzada por Pyro Studios en 1998. Se convirtió en uno de los nombres definitorios del género gracias a su control de escuadras centrado en el sigilo, su ambientación en la Segunda Guerra Mundial y sus misiones construidas alrededor de comandos especializados que operan tras las líneas enemigas.
+
+La serie comenzó con Commandos: Behind Enemy Lines en Windows, seguida por Commandos: Beyond the Call of Duty, Commandos 2: Men of Courage en Windows, PlayStation 2 y Xbox, y Commandos 3: Destination Berlin, antes del cambio posterior hacia Commandos: Strike Force. El original sigue siendo la entrega clave, mientras que Commandos 2 suele considerarse el otro gran referente de la serie.</CustomColDescription>
+
+<CustomColDescription lang="de">Commandos ist eine Echtzeit-Taktikspielreihe, die 1998 von Pyro Studios gestartet wurde. Sie wurde durch ihre stark auf Stealth ausgerichtete Truppenkontrolle, ihr Zweiter-Weltkrieg-Setting und ihr Missionsdesign rund um spezialisierte Kommandos hinter feindlichen Linien zu einem der prägenden Namen des Genres.
+
+Die Reihe begann mit Commandos: Behind Enemy Lines für Windows, gefolgt von Commandos: Beyond the Call of Duty, Commandos 2: Men of Courage für Windows, PlayStation 2 und Xbox sowie Commandos 3: Destination Berlin, bevor später der Wechsel zu Commandos: Strike Force erfolgte. Das Original bleibt der wichtigste Teil, während Commandos 2 oft als der andere große Meilenstein der Reihe gilt.</CustomColDescription>
+
+<CustomColDescription lang="fr">Commandos est une famille de jeux de tactique en temps réel lancée par Pyro Studios en 1998. Elle est devenue l’un des grands noms du genre grâce à son contrôle d’escouade très orienté infiltration, son cadre de la Seconde Guerre mondiale et ses missions construites autour de commandos spécialisés opérant derrière les lignes ennemies.
+
+La série débute avec Commandos: Behind Enemy Lines sur Windows, puis continue avec Commandos: Beyond the Call of Duty, Commandos 2: Men of Courage sur Windows, PlayStation 2 et Xbox, et Commandos 3: Destination Berlin, avant le virage plus tardif vers Commandos: Strike Force. L’original reste le titre repère, tandis que Commandos 2 est souvent considéré comme l’autre grande référence de la série.</CustomColDescription>
+
+<CustomColDescription lang="it">Commandos è una famiglia di giochi di tattica in tempo reale lanciata da Pyro Studios nel 1998. È diventata uno dei nomi più importanti del genere grazie al controllo della squadra fortemente orientato alla furtività, all’ambientazione della Seconda guerra mondiale e alle missioni costruite attorno a commandos specializzati operanti dietro le linee nemiche.
+
+La serie iniziò con Commandos: Behind Enemy Lines su Windows, seguita da Commandos: Beyond the Call of Duty, Commandos 2: Men of Courage su Windows, PlayStation 2 e Xbox, e Commandos 3: Destination Berlin, prima del successivo spostamento verso Commandos: Strike Force. L’originale resta il capitolo chiave, mentre Commandos 2 è spesso considerato l’altra grande pietra miliare della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Commandos é uma família de jogos de tática em tempo real lançada pela Pyro Studios em 1998. Tornou-se um dos nomes definidores do género graças ao seu controlo de esquadra fortemente centrado na furtividade, ao cenário da Segunda Guerra Mundial e às missões construídas em torno de comandos especializados a operar atrás das linhas inimigas.
+
+A série começou com Commandos: Behind Enemy Lines em Windows, seguida por Commandos: Beyond the Call of Duty, Commandos 2: Men of Courage em Windows, PlayStation 2 e Xbox, e Commandos 3: Destination Berlin, antes da mudança posterior para Commandos: Strike Force. O original continua a ser a entrada-chave, enquanto Commandos 2 é muitas vezes visto como o outro grande marco da série.</CustomColDescription>
+
+<CustomColDescription lang="nl">Commandos is een real-time tactics-gamereeks die in 1998 door Pyro Studios werd gelanceerd. De reeks groeide uit tot een van de bepalende namen van het genre dankzij stealthgerichte besturing van een team, een setting in de Tweede Wereldoorlog en missies die draaien om gespecialiseerde commando’s achter vijandelijke linies.
+
+De reeks begon met Commandos: Behind Enemy Lines op Windows, gevolgd door Commandos: Beyond the Call of Duty, Commandos 2: Men of Courage op Windows, PlayStation 2 en Xbox, en Commandos 3: Destination Berlin, voordat later de verschuiving naar Commandos: Strike Force kwam. Het origineel blijft de belangrijkste titel, terwijl Commandos 2 vaak als de andere grote mijlpaal van de reeks wordt gezien.</CustomColDescription>
+
+<CustomColDescription lang="ja">Commandosは、1998年にPyro Studiosが始めたリアルタイムタクティクスゲームシリーズです。ステルス色の強い分隊操作、第二次世界大戦の舞台設定、そして敵陣後方で活動する専門コマンド部隊を中心にしたミッション構成によって、このジャンルを代表する名前のひとつになりました。
+
+シリーズはWindowsのCommandos: Behind Enemy Linesから始まり、その後Commandos: Beyond the Call of Duty、Windows・PlayStation 2・XboxのCommandos 2: Men of Courage、そしてCommandos 3: Destination Berlinへと続きました。その後にはCommandos: Strike Forceへの路線変更もありましたが、初代作品はいまもシリーズの中心作であり、Commandos 2もまたシリーズを代表する大きな節目と見なされています。</CustomColDescription>
+
+</variables>
+</theme>

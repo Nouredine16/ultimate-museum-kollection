@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Cluedo / Clue</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Leisure Genius</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Cluedo is a mystery game family based on the classic board game. It adapts the familiar suspects, weapons, and rooms into digital deduction rather than action-driven play. 
+
+The series began with Cluedo on home computers in the early 1980s, followed by versions such as Clue: Master Detective on Amiga, Apple II, Atari ST, Commodore 64, and MS-DOS, then later adaptations on platforms including CD-i, PC, and mobile devices. The early computer releases remain the core identity of the series.</CustomColDescription>
+
+<CustomColDescription lang="pl">Cluedo to rodzina gier detektywistycznych oparta na klasycznej grze planszowej. Przenosi znanych podejrzanych, bronie i pomieszczenia do cyfrowej formy dedukcji zamiast rozgrywki opartej na akcji.
+
+Seria zaczęła się od Cluedo na komputerach domowych na początku lat 80., a później pojawiły się wersje takie jak Clue: Master Detective na Amidze, Apple II, Atari ST, Commodore 64 i MS-DOS, a następnie kolejne adaptacje na platformach takich jak CD-i, PC i urządzenia mobilne. Wczesne wydania komputerowe pozostają główną tożsamością serii.</CustomColDescription>
+
+<CustomColDescription lang="ru">Cluedo - это семейство детективных игр, основанное на классической настольной игре. Оно переносит знакомых подозреваемых, оружие и комнаты в цифровую дедукцию вместо игрового процесса, построенного на экшене.
+
+Серия началась с Cluedo на домашних компьютерах в начале 1980-х, затем появились версии вроде Clue: Master Detective на Amiga, Apple II, Atari ST, Commodore 64 и MS-DOS, а позже и новые адаптации на таких платформах, как CD-i, PC и мобильные устройства. Именно ранние компьютерные версии остаются основной идентичностью серии.</CustomColDescription>
+
+<CustomColDescription lang="es">Cluedo es una familia de juegos de misterio basada en el clásico juego de mesa. Adapta a los conocidos sospechosos, armas y habitaciones a una forma de deducción digital en lugar de una jugabilidad centrada en la acción.
+
+La serie comenzó con Cluedo en ordenadores domésticos a principios de los años 80, seguida por versiones como Clue: Master Detective en Amiga, Apple II, Atari ST, Commodore 64 y MS-DOS, y más tarde por nuevas adaptaciones en plataformas como CD-i, PC y dispositivos móviles. Las primeras versiones para ordenador siguen siendo la identidad central de la serie.</CustomColDescription>
+
+<CustomColDescription lang="de">Cluedo ist eine Krimispiel-Reihe auf Basis des klassischen Brettspiels. Sie überträgt die bekannten Verdächtigen, Waffen und Räume in digitale Deduktion statt in actionbetontes Spiel.
+
+Die Reihe begann mit Cluedo auf Heimcomputern in den frühen 1980er-Jahren, gefolgt von Versionen wie Clue: Master Detective für Amiga, Apple II, Atari ST, Commodore 64 und MS-DOS, später dann weiteren Umsetzungen für Plattformen wie CD-i, PC und Mobilgeräte. Die frühen Computerfassungen bleiben die zentrale Identität der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="fr">Cluedo est une famille de jeux d’enquête basée sur le jeu de société classique. Elle adapte les suspects, les armes et les pièces emblématiques en jeu de déduction numérique plutôt qu’en expérience orientée action.
+
+La série débute avec Cluedo sur micro-ordinateurs au début des années 1980, puis avec des versions comme Clue: Master Detective sur Amiga, Apple II, Atari ST, Commodore 64 et MS-DOS, avant d’autres adaptations sur des plateformes comme le CD-i, le PC et les appareils mobiles. Les premières versions informatiques restent l’identité centrale de la série.</CustomColDescription>
+
+<CustomColDescription lang="it">Cluedo è una famiglia di giochi investigativi basata sul classico gioco da tavolo. Adatta i celebri sospetti, le armi e le stanze in una forma di deduzione digitale invece di puntare su un gameplay d’azione.
+
+La serie iniziò con Cluedo sui computer domestici all’inizio degli anni 80, seguita da versioni come Clue: Master Detective su Amiga, Apple II, Atari ST, Commodore 64 e MS-DOS, e poi da adattamenti successivi su piattaforme come CD-i, PC e dispositivi mobili. Le prime versioni per computer restano l’identità centrale della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Cluedo é uma família de jogos de mistério baseada no clássico jogo de tabuleiro. Adapta os suspeitos, armas e divisões conhecidas para uma dedução digital em vez de uma jogabilidade centrada na ação.
+
+A série começou com Cluedo em computadores domésticos no início dos anos 80, seguida por versões como Clue: Master Detective em Amiga, Apple II, Atari ST, Commodore 64 e MS-DOS, e mais tarde por adaptações em plataformas como CD-i, PC e dispositivos móveis. As primeiras versões para computador continuam a ser a identidade central da série.</CustomColDescription>
+
+<CustomColDescription lang="nl">Cluedo is een mysterie-gamereeks gebaseerd op het klassieke bordspel. De reeks vertaalt de bekende verdachten, wapens en kamers naar digitale deductie in plaats van actiegerichte gameplay.
+
+De reeks begon met Cluedo op homecomputers in het begin van de jaren 80, gevolgd door versies zoals Clue: Master Detective op Amiga, Apple II, Atari ST, Commodore 64 en MS-DOS, en later adaptaties op platforms zoals CD-i, pc en mobiele apparaten. De vroege computerversies blijven de kernidentiteit van de reeks.</CustomColDescription>
+
+<CustomColDescription lang="ja">Cluedoは、古典的なボードゲームを原作とする推理ゲームシリーズです。おなじみの容疑者、凶器、部屋の要素を、アクションではなくデジタル推理ゲームとして再構成しています。
+
+シリーズは1980年代初頭の家庭用コンピュータ向けCluedoから始まり、その後Amiga、Apple II、Atari ST、Commodore 64、MS-DOS向けのClue: Master Detectiveなどが登場し、さらにCD-i、PC、モバイル機器でも後年の移植や新しい適応版が展開されました。シリーズの中心的なイメージはいまも初期のコンピュータ版にあります。</CustomColDescription>
+
+</variables>
+</theme>

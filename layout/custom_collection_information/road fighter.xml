@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Road Fighter</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Road Fighter is Konami’s early racing line, launched with Road Fighter (1984, arcade) and later ported to MSX and NES, built around traffic-dodging, fuel management and checkpoint-based speed runs. It began as one of Konami’s first major driving games and later evolved from top-down arcade racing into more advanced 3D racers while keeping the same name.
+
+The key later entries are Midnight Run: Road Fighter 2 (1996, arcade; 1997, PlayStation), Winding Heat (1996, arcade) and the Japan-only Road Fighters (2010, arcade). A useful anecdote is that Konami GT / Konami RF2 (1985, arcade) is often treated as an unofficial sequel linking the original Road Fighter to the later 3D entries.</CustomColDescription>
+
+<CustomColDescription lang="fr">Road Fighter est l’une des premières séries de course de Konami, lancée avec Road Fighter (1984, arcade) puis portée sur MSX et NES, autour de l’esquive du trafic, de la gestion du carburant et de courses contre la montre à checkpoints. Elle fait partie des premiers grands jeux de conduite de Konami et a ensuite évolué de la course arcade en vue de dessus vers des racers 3D plus avancés tout en conservant le même nom.
+
+Les épisodes clés sont Midnight Run: Road Fighter 2 (1996, arcade ; 1997, PlayStation), Winding Heat (1996, arcade) et Road Fighters (2010, arcade), sorti uniquement au Japon. Une anecdote utile est que Konami GT / Konami RF2 (1985, arcade) est souvent considéré comme une suite officieuse reliant le Road Fighter original aux épisodes 3D plus tardifs.</CustomColDescription>
+
+<CustomColDescription lang="es">Road Fighter es una de las primeras líneas de carreras de Konami, iniciada con Road Fighter (1984, arcade) y más tarde adaptada a MSX y NES, construida alrededor de esquivar tráfico, gestionar combustible y carreras contrarreloj por checkpoints. Fue uno de los primeros grandes juegos de conducción de Konami y después evolucionó desde la carrera arcade con vista cenital hacia racers 3D más avanzados manteniendo el mismo nombre.
+
+Las entregas clave son Midnight Run: Road Fighter 2 (1996, arcade; 1997, PlayStation), Winding Heat (1996, arcade) y el japonés Road Fighters (2010, arcade). Una anécdota útil es que Konami GT / Konami RF2 (1985, arcade) suele considerarse una secuela no oficial que enlaza el Road Fighter original con las entregas 3D posteriores.</CustomColDescription>
+
+<CustomColDescription lang="it">Road Fighter è una delle prime linee di corse di Konami, lanciata con Road Fighter (1984, arcade) e poi convertita su MSX e NES, costruita attorno allo schivare il traffico, alla gestione del carburante e a gare a checkpoint contro il tempo. Fu uno dei primi grandi giochi di guida di Konami e in seguito si evolse dalle corse arcade dall’alto verso racer 3D più avanzati mantenendo lo stesso nome.
+
+I capitoli chiave sono Midnight Run: Road Fighter 2 (1996, arcade; 1997, PlayStation), Winding Heat (1996, arcade) e il giapponese Road Fighters (2010, arcade). Un aneddoto utile è che Konami GT / Konami RF2 (1985, arcade) viene spesso considerato un seguito non ufficiale che collega il Road Fighter originale alle successive incarnazioni 3D.</CustomColDescription>
+
+<CustomColDescription lang="pt">Road Fighter é uma das primeiras linhas de corridas da Konami, lançada com Road Fighter (1984, arcade) e depois convertida para MSX e NES, construída em torno de desviar o tráfego, gerir combustível e provas contra o relógio por checkpoints. Foi um dos primeiros grandes jogos de condução da Konami e mais tarde evoluiu das corridas arcade em vista superior para racers 3D mais avançados, mantendo o mesmo nome.
+
+As entradas-chave são Midnight Run: Road Fighter 2 (1996, arcade; 1997, PlayStation), Winding Heat (1996, arcade) e o japonês Road Fighters (2010, arcade). Uma curiosidade útil é que Konami GT / Konami RF2 (1985, arcade) é muitas vezes tratado como uma sequela não oficial que liga o Road Fighter original às entradas 3D posteriores.</CustomColDescription>
+
+<CustomColDescription lang="de">Road Fighter ist Konamis frühe Rennspielreihe, gestartet mit Road Fighter (1984, Arcade) und später auf MSX und NES umgesetzt, aufgebaut um das Ausweichen des Verkehrs, Kraftstoffmanagement und checkpointbasierte Zeitfahrten. Es gehörte zu Konamis ersten großen Fahrspielen und entwickelte sich später von Top-Down-Arcade-Rennen zu fortgeschritteneren 3D-Racern weiter, ohne den Namen zu ändern.
+
+Die wichtigsten späteren Teile sind Midnight Run: Road Fighter 2 (1996, Arcade; 1997, PlayStation), Winding Heat (1996, Arcade) und das nur in Japan veröffentlichte Road Fighters (2010, Arcade). Eine nützliche Anekdote ist, dass Konami GT / Konami RF2 (1985, Arcade) oft als inoffizielle Fortsetzung betrachtet wird, die das ursprüngliche Road Fighter mit den späteren 3D-Teilen verbindet.</CustomColDescription>
+
+<CustomColDescription lang="ru">Road Fighter - это ранняя гоночная линия Konami, начавшаяся с Road Fighter (1984, arcade) и позже портированная на MSX и NES, построенная на уклонении от трафика, управлении топливом и заездах на время через checkpoints. Это была одна из первых крупных гоночных игр Konami, а позднее серия эволюционировала от аркадных гонок с видом сверху к более продвинутым 3D-racer’ам, сохранив то же имя.
+
+Ключевые более поздние части - Midnight Run: Road Fighter 2 (1996, arcade; 1997, PlayStation), Winding Heat (1996, arcade) и вышедшая только в Японии Road Fighters (2010, arcade). Полезный факт состоит в том, что Konami GT / Konami RF2 (1985, arcade) часто рассматривается как неофициальное продолжение, связывающее оригинальную Road Fighter с более поздними 3D-выпусками.</CustomColDescription>
+
+<CustomColDescription lang="pl">Road Fighter to wczesna linia wyścigowa Konami, zapoczątkowana przez Road Fighter (1984, arcade), a później przeniesiona na MSX i NES, oparta na omijaniu ruchu ulicznego, zarządzaniu paliwem i wyścigach czasowych opartych na checkpointach. Była to jedna z pierwszych dużych gier samochodowych Konami, a później seria przeszła od zręcznościowych wyścigów z widokiem z góry do bardziej zaawansowanych racerów 3D, zachowując tę samą nazwę.
+
+Najważniejsze późniejsze odsłony to Midnight Run: Road Fighter 2 (1996, arcade; 1997, PlayStation), Winding Heat (1996, arcade) oraz wydane tylko w Japonii Road Fighters (2010, arcade). Przydatną ciekawostką jest to, że Konami GT / Konami RF2 (1985, arcade) bywa często traktowane jako nieoficjalna kontynuacja łącząca oryginalne Road Fighter z późniejszymi odsłonami 3D.</CustomColDescription>
+
+<CustomColDescription lang="ja">Road FighterはKonami初期のレース作品群で、Road Fighter (1984, arcade) から始まり、その後MSXやNESにも移植された。交通を避けながら走る要素、燃料管理、そしてチェックポイント制のタイムレースを軸にしており、Konami初期の代表的なドライビング作品のひとつとなった。その後は見下ろし型のarcadeレースから、より発展した3Dレース作品へと同名のまま発展していった。
+
+主な後年の作品は、Midnight Run: Road Fighter 2 (1996, arcade; 1997, PlayStation)、Winding Heat (1996, arcade)、そして日本のみで展開されたRoad Fighters (2010, arcade) である。役立つ逸話として、Konami GT / Konami RF2 (1985, arcade) は、初代Road Fighterと後年の3D作品群をつなぐ非公式な続編のように扱われることが多い。</CustomColDescription>
+
+</variables>
+</theme>

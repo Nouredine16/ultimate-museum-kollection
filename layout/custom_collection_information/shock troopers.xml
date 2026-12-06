@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Shock Troopers</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>SNK</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Shock Troopers is SNK's run and gun line on Neo-Geo, developed by Saurus and built around top-down action, branching routes and heavy co-op arcade play. Its two core entries are Shock Troopers (1997, arcade, Neo-Geo) and Shock Troopers: 2nd Squad (1998, arcade, Neo-Geo; later Windows and other re-releases).
+
+The first game is the key title, especially for its Lonely Wolf and Team Battle modes, while 2nd Squad reworked the formula with new characters, vehicles and a different visual style. Even as a very small series, Shock Troopers remains one of SNK's best-known Neo-Geo action lines outside Metal Slug and Ikari Warriors.</CustomColDescription>
+
+<CustomColDescription lang="fr">Shock Troopers est la ligne de run and gun de SNK sur Neo-Geo, développée par Saurus et construite autour d'une action vue de dessus, de routes à embranchements et d'un fort gameplay arcade en coopération. Ses deux épisodes centraux sont Shock Troopers (1997, arcade, Neo-Geo) et Shock Troopers: 2nd Squad (1998, arcade, Neo-Geo ; puis Windows et autres rééditions).
+
+Le premier jeu reste l'épisode clé, surtout pour ses modes Lonely Wolf et Team Battle, tandis que 2nd Squad retravaille la formule avec de nouveaux personnages, des véhicules et un style visuel différent. Malgré sa très petite taille, la série Shock Troopers reste l'une des lignes d'action Neo-Geo les plus connues de SNK en dehors de Metal Slug et Ikari Warriors.</CustomColDescription>
+
+<CustomColDescription lang="es">Shock Troopers es la línea de run and gun de SNK en Neo-Geo, desarrollada por Saurus y construida en torno a acción con vista cenital, rutas ramificadas y un fuerte enfoque en el cooperativo arcade. Sus dos entregas centrales son Shock Troopers (1997, arcade, Neo-Geo) y Shock Troopers: 2nd Squad (1998, arcade, Neo-Geo; más tarde Windows y otras reediciones).
+
+El primer juego es la entrega clave, sobre todo por sus modos Lonely Wolf y Team Battle, mientras que 2nd Squad rehizo la fórmula con nuevos personajes, vehículos y un estilo visual diferente. Incluso como serie muy pequeña, Shock Troopers sigue siendo una de las líneas de acción Neo-Geo más conocidas de SNK fuera de Metal Slug e Ikari Warriors.</CustomColDescription>
+
+<CustomColDescription lang="it">Shock Troopers è la linea run and gun di SNK su Neo-Geo, sviluppata da Saurus e costruita attorno ad azione dall'alto, percorsi ramificati e forte gioco cooperativo arcade. I suoi due capitoli centrali sono Shock Troopers (1997, arcade, Neo-Geo) e Shock Troopers: 2nd Squad (1998, arcade, Neo-Geo; poi Windows e altre riedizioni).
+
+Il primo gioco è il capitolo chiave, soprattutto per le modalità Lonely Wolf e Team Battle, mentre 2nd Squad rielabora la formula con nuovi personaggi, veicoli e uno stile visivo differente. Anche come serie molto piccola, Shock Troopers resta una delle linee d'azione Neo-Geo più conosciute di SNK al di fuori di Metal Slug e Ikari Warriors.</CustomColDescription>
+
+<CustomColDescription lang="pt">Shock Troopers é a linha run and gun da SNK na Neo-Geo, desenvolvida pela Saurus e construída em torno de ação vista de cima, rotas ramificadas e forte jogo cooperativo arcade. As suas duas entradas centrais são Shock Troopers (1997, arcade, Neo-Geo) e Shock Troopers: 2nd Squad (1998, arcade, Neo-Geo; depois Windows e outras reedições).
+
+O primeiro jogo é a entrada-chave, sobretudo pelos seus modos Lonely Wolf e Team Battle, enquanto 2nd Squad retrabalhou a fórmula com novas personagens, veículos e um estilo visual diferente. Mesmo como série muito pequena, Shock Troopers continua a ser uma das linhas de ação Neo-Geo mais conhecidas da SNK fora de Metal Slug e Ikari Warriors.</CustomColDescription>
+
+<CustomColDescription lang="de">Shock Troopers ist SNKs Run-and-Gun-Reihe auf Neo-Geo, entwickelt von Saurus und aufgebaut um Top-Down-Action, verzweigte Routen und stark kooperatives Arcade-Spiel. Ihre beiden zentralen Teile sind Shock Troopers (1997, arcade, Neo-Geo) und Shock Troopers: 2nd Squad (1998, arcade, Neo-Geo; später Windows und weitere Neuveröffentlichungen).
+
+Das erste Spiel ist der Schlüsseltitel, besonders wegen seiner Modi Lonely Wolf und Team Battle, während 2nd Squad die Formel mit neuen Figuren, Fahrzeugen und einem anderen visuellen Stil überarbeitete. Selbst als sehr kleine Reihe bleibt Shock Troopers eine der bekanntesten Neo-Geo-Actionlinien von SNK außerhalb von Metal Slug und Ikari Warriors.</CustomColDescription>
+
+<CustomColDescription lang="ru">Shock Troopers - это run and gun-линия SNK на Neo-Geo, разработанная Saurus и построенная вокруг top-down action, разветвлённых маршрутов и сильного arcade-кооператива. Её две основные части - Shock Troopers (1997, arcade, Neo-Geo) и Shock Troopers: 2nd Squad (1998, arcade, Neo-Geo; позже Windows и другие переиздания).
+
+Первая игра остаётся ключевой частью, особенно благодаря режимам Lonely Wolf и Team Battle, тогда как 2nd Squad переработала формулу с новыми персонажами, техникой и иным визуальным стилем. Даже как очень маленькая серия, Shock Troopers остаётся одной из самых известных action-линий SNK на Neo-Geo вне Metal Slug и Ikari Warriors.</CustomColDescription>
+
+<CustomColDescription lang="pl">Shock Troopers to linia run and gun firmy SNK na Neo-Geo, stworzona przez Saurus i oparta na akcji z widoku z góry, rozgałęzionych trasach i mocno arcade'owej kooperacji. Jej dwie główne odsłony to Shock Troopers (1997, arcade, Neo-Geo) oraz Shock Troopers: 2nd Squad (1998, arcade, Neo-Geo; później Windows i inne wznowienia).
+
+Pierwsza gra pozostaje kluczową odsłoną, zwłaszcza dzięki trybom Lonely Wolf i Team Battle, podczas gdy 2nd Squad przerobiło formułę, dodając nowych bohaterów, pojazdy i odmienny styl wizualny. Nawet jako bardzo mała seria, Shock Troopers pozostaje jedną z najlepiej znanych linii akcji SNK na Neo-Geo poza Metal Slug i Ikari Warriors.</CustomColDescription>
+
+<CustomColDescription lang="ja">Shock Troopers は、Saurus が開発した SNK の Neo-Geo 向け run and gun ラインで、top-down action、branching route、そして強い arcade co-op play を特徴としています。中心となる 2 作は Shock Troopers (1997, arcade, Neo-Geo) と Shock Troopers: 2nd Squad (1998, arcade, Neo-Geo; のちに Windows などで再発売) です。
+
+初代は、Lonely Wolf と Team Battle の両モードで特に知られる key title です。一方で 2nd Squad は、新しい character、vehicle、そして異なる visual style によって formula を作り直しました。非常に小規模なシリーズではありますが、Shock Troopers は今も Metal Slug や Ikari Warriors 以外で、SNK の代表的な Neo-Geo action line のひとつです。</CustomColDescription>
+
+</variables>
+</theme>

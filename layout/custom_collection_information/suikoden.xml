@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Suikoden</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Suikoden is a Konami JRPG series shaped by political conflict, shifting nations and the 108 Stars of Destiny. Its foundation is Suikoden (1995, PlayStation, Saturn, Windows), Suikoden II (1998, PlayStation, Windows) and Suikoden III (2002, PS2).
+
+It later expanded with Suikoden IV (2004, PS2), Suikoden Tactics (2005, PS2), Suikoden V (2006, PS2) and the separate handheld branch Suikoden Tierkreis (2008, DS). The first two games returned in Suikoden I&II HD Remaster: Gate Rune and Dunan Unification Wars (2025, Switch, PS5, PS4, Xbox Series X|S, Xbox One, PC).</CustomColDescription>
+
+<CustomColDescription lang="fr">Suikoden est une série de JRPG de Konami marquée par les conflits politiques, les nations changeantes et les 108 Étoiles de la Destinée. Sa base repose sur Suikoden (1995, PlayStation, Saturn, Windows), Suikoden II (1998, PlayStation, Windows) et Suikoden III (2002, PS2).
+
+Elle s’est ensuite étendue avec Suikoden IV (2004, PS2), Suikoden Tactics (2005, PS2), Suikoden V (2006, PS2) et la branche portable séparée Suikoden Tierkreis (2008, DS). Les deux premiers jeux sont revenus dans Suikoden I&II HD Remaster: Gate Rune and Dunan Unification Wars (2025, Switch, PS5, PS4, Xbox Series X|S, Xbox One, PC).</CustomColDescription>
+
+<CustomColDescription lang="es">Suikoden es una serie JRPG de Konami marcada por el conflicto político, las naciones cambiantes y las 108 Estrellas del Destino. Su base la forman Suikoden (1995, PlayStation, Saturn, Windows), Suikoden II (1998, PlayStation, Windows) y Suikoden III (2002, PS2).
+
+Más tarde se amplió con Suikoden IV (2004, PS2), Suikoden Tactics (2005, PS2), Suikoden V (2006, PS2) y la rama portátil separada Suikoden Tierkreis (2008, DS). Los dos primeros juegos regresaron en Suikoden I&II HD Remaster: Gate Rune and Dunan Unification Wars (2025, Switch, PS5, PS4, Xbox Series X|S, Xbox One, PC).</CustomColDescription>
+
+<CustomColDescription lang="it">Suikoden è una serie JRPG di Konami segnata da conflitti politici, nazioni in cambiamento e dalle 108 Stelle del Destino. Le sue basi sono Suikoden (1995, PlayStation, Saturn, Windows), Suikoden II (1998, PlayStation, Windows) e Suikoden III (2002, PS2).
+
+In seguito si è ampliata con Suikoden IV (2004, PS2), Suikoden Tactics (2005, PS2), Suikoden V (2006, PS2) e il ramo portatile separato Suikoden Tierkreis (2008, DS). I primi due giochi sono tornati in Suikoden I&II HD Remaster: Gate Rune and Dunan Unification Wars (2025, Switch, PS5, PS4, Xbox Series X|S, Xbox One, PC).</CustomColDescription>
+
+<CustomColDescription lang="pt">Suikoden é uma série JRPG da Konami marcada por conflito político, nações em mudança e pelas 108 Estrelas do Destino. A sua base é formada por Suikoden (1995, PlayStation, Saturn, Windows), Suikoden II (1998, PlayStation, Windows) e Suikoden III (2002, PS2).
+
+Mais tarde, a série expandiu-se com Suikoden IV (2004, PS2), Suikoden Tactics (2005, PS2), Suikoden V (2006, PS2) e o ramo portátil separado Suikoden Tierkreis (2008, DS). Os dois primeiros jogos regressaram em Suikoden I&II HD Remaster: Gate Rune and Dunan Unification Wars (2025, Switch, PS5, PS4, Xbox Series X|S, Xbox One, PC).</CustomColDescription>
+
+<CustomColDescription lang="de">Suikoden ist eine JRPG-Reihe von Konami, geprägt von politischen Konflikten, wechselnden Nationen und den 108 Sternen des Schicksals. Ihr Fundament bilden Suikoden (1995, PlayStation, Saturn, Windows), Suikoden II (1998, PlayStation, Windows) und Suikoden III (2002, PS2).
+
+Später wurde die Reihe mit Suikoden IV (2004, PS2), Suikoden Tactics (2005, PS2), Suikoden V (2006, PS2) und dem eigenständigen Handheld-Ableger Suikoden Tierkreis (2008, DS) erweitert. Die ersten beiden Spiele kehrten in Suikoden I&II HD Remaster: Gate Rune and Dunan Unification Wars (2025, Switch, PS5, PS4, Xbox Series X|S, Xbox One, PC) zurück.</CustomColDescription>
+
+<CustomColDescription lang="ru">Suikoden - это серия JRPG от Konami, построенная вокруг политических конфликтов, меняющихся государств и 108 Звёзд Судьбы. Её основу составляют Suikoden (1995, PlayStation, Saturn, Windows), Suikoden II (1998, PlayStation, Windows) и Suikoden III (2002, PS2).
+
+Позже серия расширилась за счёт Suikoden IV (2004, PS2), Suikoden Tactics (2005, PS2), Suikoden V (2006, PS2) и отдельной портативной ветви Suikoden Tierkreis (2008, DS). Первые две игры вернулись в Suikoden I&II HD Remaster: Gate Rune and Dunan Unification Wars (2025, Switch, PS5, PS4, Xbox Series X|S, Xbox One, PC).</CustomColDescription>
+
+<CustomColDescription lang="pl">Suikoden to seria JRPG firmy Konami, ukształtowana przez konflikty polityczne, zmieniające się narody i 108 Gwiazd Przeznaczenia. Jej fundament stanowią Suikoden (1995, PlayStation, Saturn, Windows), Suikoden II (1998, PlayStation, Windows) oraz Suikoden III (2002, PS2).
+
+Później seria rozszerzyła się o Suikoden IV (2004, PS2), Suikoden Tactics (2005, PS2), Suikoden V (2006, PS2) oraz osobną przenośną gałąź Suikoden Tierkreis (2008, DS). Pierwsze dwie gry powróciły w Suikoden I&II HD Remaster: Gate Rune and Dunan Unification Wars (2025, Switch, PS5, PS4, Xbox Series X|S, Xbox One, PC).</CustomColDescription>
+
+<CustomColDescription lang="ja">Suikodenは、政治的対立、移り変わる国家、そして108の宿星によって形作られたKonamiのJRPGシリーズです。その基盤となるのはSuikoden (1995, PlayStation, Saturn, Windows)、Suikoden II (1998, PlayStation, Windows)、Suikoden III (2002, PS2) です。
+
+その後、Suikoden IV (2004, PS2)、Suikoden Tactics (2005, PS2)、そして携帯機向けの独立した分岐作Suikoden Tierkreis (2008, DS) へと広がりました。最初の2作はSuikoden I&II HD Remaster: Gate Rune and Dunan Unification Wars (2025, Switch, PS5, PS4, Xbox Series X|S, Xbox One, PC) で復活しました。</CustomColDescription>
+
+</variables>
+</theme>

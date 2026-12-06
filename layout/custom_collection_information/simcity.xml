@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>SimCity</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Maxis</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>SimCity is Maxis’s city-building series, created by Will Wright and launched with SimCity (1989, Amiga, DOS, Commodore 64 and others). Its identity comes from open-ended urban planning, zoning, infrastructure management, and disaster systems rather than fixed objectives.
+
+Its core run is defined by SimCity 2000 (1993, DOS), SimCity 3000 (1999, Windows), SimCity 4 (2003, PC), and the reboot SimCity (2013, PC). These entries shaped the series through denser simulation, layered transport systems, and more detailed city tools.
+
+The line also branched into console and portable versions such as SimCity on SNES, SimCity 64, and SimCity DS, showing how the formula was adapted beyond computers. Despite those variations, the series remains most closely associated with Maxis and its original computer-based city simulation design.</CustomColDescription>
+
+<CustomColDescription lang="fr">SimCity est la série de city-building de Maxis, créée par Will Wright et lancée avec SimCity (1989, Amiga, DOS, Commodore 64 et autres). Son identité repose sur la planification urbaine ouverte, le zonage, la gestion des infrastructures et les catastrophes, plutôt que sur des objectifs fixes.
+
+Son noyau principal est défini par SimCity 2000 (1993, DOS), SimCity 3000 (1999, Windows), SimCity 4 (2003, PC) et le reboot SimCity (2013, PC). Ces épisodes ont façonné la série avec une simulation plus dense, des systèmes de transport plus élaborés et des outils de gestion plus détaillés.
+
+La série s'est aussi étendue aux consoles et aux portables avec des versions comme SimCity sur SNES, SimCity 64 et SimCity DS, montrant comment la formule a été adaptée au-delà du micro. Malgré ces variations, la série reste surtout associée à Maxis et à son approche originelle de la simulation urbaine sur ordinateur.</CustomColDescription>
+
+<CustomColDescription lang="es">SimCity es la serie de city-building de Maxis, creada por Will Wright y lanzada con SimCity (1989, Amiga, DOS, Commodore 64 y otros). Su identidad viene de la planificación urbana abierta, la zonificación, la gestión de infraestructuras y los sistemas de desastres, más que de objetivos fijos.
+
+Su núcleo principal está definido por SimCity 2000 (1993, DOS), SimCity 3000 (1999, Windows), SimCity 4 (2003, PC) y el reboot SimCity (2013, PC). Estas entregas dieron forma a la serie con una simulación más densa, sistemas de transporte más complejos y herramientas urbanas más detalladas.
+
+La línea también se expandió a consolas y portátiles con versiones como SimCity en SNES, SimCity 64 y SimCity DS, mostrando cómo la fórmula se adaptó más allá del ordenador. A pesar de esas variaciones, la serie sigue estando asociada sobre todo con Maxis y con su diseño original de simulación urbana para ordenador.</CustomColDescription>
+
+<CustomColDescription lang="it">SimCity è la serie di city-building di Maxis, creata da Will Wright e lanciata con SimCity (1989, Amiga, DOS, Commodore 64 e altri). La sua identità nasce dalla pianificazione urbana aperta, dalla zonizzazione, dalla gestione delle infrastrutture e dai sistemi di disastro più che da obiettivi fissi.
+
+Il suo nucleo principale è definito da SimCity 2000 (1993, DOS), SimCity 3000 (1999, Windows), SimCity 4 (2003, PC) e dal reboot SimCity (2013, PC). Questi capitoli hanno plasmato la serie con una simulazione più densa, sistemi di trasporto più stratificati e strumenti cittadini più dettagliati.
+
+La serie si è estesa anche a console e portatili con versioni come SimCity su SNES, SimCity 64 e SimCity DS, mostrando come la formula sia stata adattata oltre il computer. Nonostante queste variazioni, la serie resta soprattutto associata a Maxis e al suo design originario di simulazione urbana su computer.</CustomColDescription>
+
+<CustomColDescription lang="pt">SimCity é a série de city-building da Maxis, criada por Will Wright e lançada com SimCity (1989, Amiga, DOS, Commodore 64 e outros). A sua identidade vem do planeamento urbano aberto, da zonagem, da gestão de infraestruturas e dos sistemas de desastres, em vez de objetivos fixos.
+
+O seu núcleo principal é definido por SimCity 2000 (1993, DOS), SimCity 3000 (1999, Windows), SimCity 4 (2003, PC) e pelo reboot SimCity (2013, PC). Estas entradas moldaram a série com uma simulação mais densa, sistemas de transporte em camadas e ferramentas urbanas mais detalhadas.
+
+A linha também se expandiu para consolas e portáteis com versões como SimCity na SNES, SimCity 64 e SimCity DS, mostrando como a fórmula foi adaptada para além do computador. Apesar dessas variações, a série continua mais associada à Maxis e ao seu design original de simulação urbana em computador.</CustomColDescription>
+
+<CustomColDescription lang="de">SimCity ist die City-Building-Reihe von Maxis, erschaffen von Will Wright und gestartet mit SimCity (1989, Amiga, DOS, Commodore 64 und weitere). Ihre Identität entsteht aus offener Stadtplanung, Zonierung, Infrastrukturverwaltung und Katastrophensystemen statt aus festen Zielen.
+
+Ihr Kernlauf wird durch SimCity 2000 (1993, DOS), SimCity 3000 (1999, Windows), SimCity 4 (2003, PC) und den Reboot SimCity (2013, PC) definiert. Diese Teile prägten die Reihe durch dichtere Simulation, vielschichtigere Verkehrssysteme und detailliertere Stadtwerkzeuge.
+
+Die Reihe verzweigte sich auch auf Konsolen und Handhelds mit Versionen wie SimCity auf SNES, SimCity 64 und SimCity DS und zeigte damit, wie die Formel über den Computer hinaus angepasst wurde. Trotz dieser Varianten bleibt die Reihe am engsten mit Maxis und ihrem ursprünglichen computerbasierten Städtebau-Simulationsdesign verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">SimCity - это серия city-building от Maxis, созданная Will Wright и начавшаяся с SimCity (1989, Amiga, DOS, Commodore 64 и другие). Ее суть строится на свободном градостроительном планировании, зонировании, управлении инфраструктурой и системах катастроф, а не на фиксированных целях.
+
+Ее основной костяк составляют SimCity 2000 (1993, DOS), SimCity 3000 (1999, Windows), SimCity 4 (2003, PC) и перезапуск SimCity (2013, PC). Эти части сформировали серию за счет более плотной симуляции, многослойных транспортных систем и более детализированных инструментов управления городом.
+
+Серия также вышла на консоли и портативные системы в версиях вроде SimCity на SNES, SimCity 64 и SimCity DS, показывая, как формула адаптировалась за пределами компьютеров. Несмотря на эти вариации, серия в первую очередь ассоциируется с Maxis и ее изначальным компьютерным подходом к городской симуляции.</CustomColDescription>
+
+<CustomColDescription lang="pl">SimCity to seria city-building od Maxis, stworzona przez Willa Wrighta i zapoczątkowana przez SimCity (1989, Amiga, DOS, Commodore 64 i inne). Jej tożsamość opiera się na otwartym planowaniu miasta, strefowaniu, zarządzaniu infrastrukturą i systemach katastrof zamiast na sztywnych celach.
+
+Jej główny trzon wyznaczają SimCity 2000 (1993, DOS), SimCity 3000 (1999, Windows), SimCity 4 (2003, PC) oraz reboot SimCity (2013, PC). Te odsłony ukształtowały serię dzięki gęstszej symulacji, bardziej złożonym systemom transportu i dokładniejszym narzędziom zarządzania miastem.
+
+Seria trafiła też na konsole i sprzęty przenośne w wersjach takich jak SimCity na SNES, SimCity 64 i SimCity DS, pokazując, jak formuła została dostosowana poza komputerami. Mimo tych wariantów seria pozostaje najmocniej kojarzona z Maxis i jego oryginalnym komputerowym podejściem do symulacji miejskiej.</CustomColDescription>
+
+<CustomColDescription lang="ja">SimCityは、Will Wrightが生み出したMaxisのcity-buildingシリーズで、SimCity (1989, Amiga, DOS, Commodore 64 and others)から始まった。固定目標ではなく、自由な都市計画、ゾーニング、インフラ管理、災害システムを軸にしている点が大きな特徴である。
+
+中核を成す作品は、SimCity 2000 (1993, DOS)、SimCity 3000 (1999, Windows)、SimCity 4 (2003, PC)、そしてreboot版のSimCity (2013, PC)である。これらの作品は、より密度の高いシミュレーション、多層的な交通網、より細かな都市管理ツールによってシリーズを形作った。
+
+このシリーズは、SimCityのSNES版、SimCity 64、SimCity DSなどを通じて家庭用機や携帯機にも広がり、その方式がコンピュータ以外にも適応されたことを示している。それでも、SimCityは今なおMaxisとそのコンピュータ発の都市シミュレーション設計にもっとも強く結びついている。</CustomColDescription>
+
+</variables>
+</theme>

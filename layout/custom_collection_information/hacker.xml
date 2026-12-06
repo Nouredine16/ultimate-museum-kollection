@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Hacker</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Activision</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Hacker is a computer adventure-strategy series by Activision, built around breaking into systems, decoding information, and solving puzzles with very little guidance. It began with Hacker (1985) on Apple II, Commodore 64, and Atari 8-bit, then spread to Amiga, Amstrad CPC, Atari ST, MS-DOS, Macintosh, MSX2, and ZX Spectrum, followed by Hacker II: The Doomsday Papers (1986).
+
+The series is mainly remembered for its unusual interface, its lack of instructions as part of the design, and its early take on computer hacking themes. Hacker II expanded the formula with a larger espionage scenario.</CustomColDescription>
+
+<CustomColDescription lang="fr">Hacker est une série informatique d'aventure-stratégie par Activision, construite autour de l'intrusion dans des systèmes, du décodage d'informations et de la résolution d'énigmes avec très peu d'indications. Elle débute avec Hacker (1985) sur Apple II, Commodore 64 et Atari 8-bit, puis s'étend à Amiga, Amstrad CPC, Atari ST, MS-DOS, Macintosh, MSX2 et ZX Spectrum, suivie par Hacker II: The Doomsday Papers (1986).
+
+La série reste surtout connue pour son interface inhabituelle, son absence d'instructions intégrée au concept, et son approche précoce des thèmes du piratage informatique. Hacker II élargit la formule avec un scénario d'espionnage plus développé.</CustomColDescription>
+
+<CustomColDescription lang="es">Hacker es una serie informática de aventura y estrategia de Activision, construida alrededor de infiltrarse en sistemas, descifrar información y resolver puzles con muy pocas indicaciones. Comenzó con Hacker (1985) en Apple II, Commodore 64 y Atari 8-bit, luego se extendió a Amiga, Amstrad CPC, Atari ST, MS-DOS, Macintosh, MSX2 y ZX Spectrum, seguida por Hacker II: The Doomsday Papers (1986).
+
+La serie se recuerda sobre todo por su interfaz inusual, por la ausencia de instrucciones como parte del diseño y por su aproximación temprana a los temas del hacking informático. Hacker II amplió la fórmula con un escenario de espionaje más desarrollado.</CustomColDescription>
+
+<CustomColDescription lang="it">Hacker è una serie informatica di avventura-strategia di Activision, costruita attorno all'infiltrazione nei sistemi, alla decodifica di informazioni e alla risoluzione di enigmi con pochissime indicazioni. Iniziò con Hacker (1985) su Apple II, Commodore 64 e Atari 8-bit, poi si estese ad Amiga, Amstrad CPC, Atari ST, MS-DOS, Macintosh, MSX2 e ZX Spectrum, seguita da Hacker II: The Doomsday Papers (1986).
+
+La serie è ricordata soprattutto per la sua interfaccia insolita, per l'assenza di istruzioni come parte del design e per il suo approccio precoce ai temi dell'hacking informatico. Hacker II ampliò la formula con uno scenario di spionaggio più sviluppato.</CustomColDescription>
+
+<CustomColDescription lang="pt">Hacker é uma série de aventura e estratégia para computador da Activision, construída em torno de invadir sistemas, decodificar informações e resolver quebra-cabeças com muito poucas instruções. Começou com Hacker (1985) no Apple II, Commodore 64 e Atari 8-bit, depois se expandiu para Amiga, Amstrad CPC, Atari ST, MS-DOS, Macintosh, MSX2 e ZX Spectrum, seguida por Hacker II: The Doomsday Papers (1986).
+
+A série é lembrada principalmente por sua interface incomum, pela falta de instruções como parte do conceito e por sua abordagem precoce dos temas de hacking de computadores. Hacker II ampliou a fórmula com um cenário de espionagem mais desenvolvido.</CustomColDescription>
+
+<CustomColDescription lang="de">Hacker ist eine Computer-Adventure-Strategie-Reihe von Activision, die auf das Eindringen in Systeme, das Entschlüsseln von Informationen und das Lösen von Rätseln mit nur sehr wenig Anleitung setzt. Sie begann mit Hacker (1985) auf Apple II, Commodore 64 und Atari 8-bit, wurde später auf Amiga, Amstrad CPC, Atari ST, MS-DOS, Macintosh, MSX2 und ZX Spectrum umgesetzt und mit Hacker II: The Doomsday Papers (1986) fortgesetzt.
+
+Die Reihe ist vor allem für ihre ungewöhnliche Benutzeroberfläche, das bewusste Fehlen von Anleitungen als Teil des Designs und ihren frühen Umgang mit Computer-Hacking-Themen bekannt. Hacker II erweiterte die Formel um ein größeres Spionageszenario.</CustomColDescription>
+
+<CustomColDescription lang="ru">Hacker - это компьютерная серия adventure-strategy от Activision, построенная вокруг взлома систем, расшифровки информации и решения задач почти без подсказок. Серия началась с Hacker (1985) на Apple II, Commodore 64 и Atari 8-bit, затем вышла на Amiga, Amstrad CPC, Atari ST, MS-DOS, Macintosh, MSX2 и ZX Spectrum, после чего последовала Hacker II: The Doomsday Papers (1986).
+
+Серия запомнилась прежде всего необычным интерфейсом, отсутствием инструкций как частью замысла и ранним обращением к теме компьютерного хакинга. Hacker II расширила формулу более крупным шпионским сценарием.</CustomColDescription>
+
+<CustomColDescription lang="pl">Hacker to komputerowa seria przygodowo-strategiczna od Activision, oparta na włamywaniu się do systemów, odszyfrowywaniu informacji i rozwiązywaniu zagadek przy bardzo niewielu wskazówkach. Zaczęła się od Hacker (1985) na Apple II, Commodore 64 i Atari 8-bit, potem trafiła także na Amiga, Amstrad CPC, Atari ST, MS-DOS, Macintosh, MSX2 i ZX Spectrum, a następnie doczekała się kontynuacji Hacker II: The Doomsday Papers (1986).
+
+Seria jest pamiętana głównie dzięki nietypowemu interfejsowi, brakowi instrukcji jako części projektu i wczesnemu podejściu do tematyki komputerowego hackingu. Hacker II rozwinęło formułę o większy scenariusz szpiegowski.</CustomColDescription>
+
+<CustomColDescription lang="ja">Hacker は、システムへの侵入、情報の解読、そしてほとんど手がかりのないまま謎を解いていくことを軸にした、Activision のコンピュータ向け Adventure-Strategy シリーズである。始まりは Apple II、Commodore 64、Atari 8-bit の Hacker (1985) で、その後 Amiga、Amstrad CPC、Atari ST、MS-DOS、Macintosh、MSX2、ZX Spectrum に広がり、続いて Hacker II: The Doomsday Papers (1986) が登場した。
+
+このシリーズは、独特なインターフェース、設計の一部として説明書をほとんど与えない点、そしてコンピュータハッキングを早い時期に題材にしたことで主に知られている。Hacker II は、より大きなスパイもののシナリオでその方式を広げた。</CustomColDescription>
+
+</variables>
+</theme>

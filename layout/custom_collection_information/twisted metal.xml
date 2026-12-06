@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Twisted Metal</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>SingleTrac</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Twisted Metal is a vehicular combat series by SingleTrac and later Incognito, centered on armed cars, arena battles and the deadly contest organized by Calypso. Twisted Metal (1995, PlayStation) introduced the formula with car-based shooting, destructible arenas and characters such as Sweet Tooth.
+
+The series expanded with Twisted Metal 2 (1996, PlayStation, PC), Twisted Metal III (1998, PlayStation), Twisted Metal 4 (1999, PlayStation) and Twisted Metal: Black (2001, PS2), adding more vehicles, darker themes and larger arenas. Later entries include Twisted Metal: Head-On (2005, PSP, PS2) and Twisted Metal (2012, PS3).</CustomColDescription>
+
+<CustomColDescription lang="fr">Twisted Metal est une série de combat motorisé de SingleTrac puis Incognito, centrée sur des voitures armées, des batailles en arène et le concours mortel organisé par Calypso. Twisted Metal (1995, PlayStation) a introduit la formule avec tirs en véhicules, arènes destructibles et personnages comme Sweet Tooth.
+
+La série s'est développée avec Twisted Metal 2 (1996, PlayStation, PC), Twisted Metal III (1998, PlayStation), Twisted Metal 4 (1999, PlayStation) et Twisted Metal: Black (2001, PS2), ajoutant plus de véhicules, des thèmes plus sombres et de plus grandes arènes. Les épisodes suivants incluent Twisted Metal: Head-On (2005, PSP, PS2) et Twisted Metal (2012, PS3).</CustomColDescription>
+
+<CustomColDescription lang="es">Twisted Metal es una serie de combate vehicular de SingleTrac y más tarde Incognito, centrada en coches armados, batallas en arena y el concurso mortal organizado por Calypso. Twisted Metal (1995, PlayStation) introdujo la fórmula con disparos en vehículos, arenas destructibles y personajes como Sweet Tooth.
+
+La serie se expandió con Twisted Metal 2 (1996, PlayStation, PC), Twisted Metal III (1998, PlayStation), Twisted Metal 4 (1999, PlayStation) y Twisted Metal: Black (2001, PS2), añadiendo más vehículos, temas más oscuros y arenas más grandes. Las entregas posteriores incluyen Twisted Metal: Head-On (2005, PSP, PS2) y Twisted Metal (2012, PS3).</CustomColDescription>
+
+<CustomColDescription lang="it">Twisted Metal è una serie di combattimento veicolare di SingleTrac e poi Incognito, incentrata su auto armate, battaglie in arena e il torneo mortale organizzato da Calypso. Twisted Metal (1995, PlayStation) introdusse la formula con shooting su veicoli, arene distruttibili e personaggi come Sweet Tooth.
+
+La serie si espanse con Twisted Metal 2 (1996, PlayStation, PC), Twisted Metal III (1998, PlayStation), Twisted Metal 4 (1999, PlayStation) e Twisted Metal: Black (2001, PS2), aggiungendo più veicoli, temi più oscuri e arene più grandi. Gli episodi successivi includono Twisted Metal: Head-On (2005, PSP, PS2) e Twisted Metal (2012, PS3).</CustomColDescription>
+
+<CustomColDescription lang="pt">Twisted Metal é uma série de combate veicular da SingleTrac e mais tarde da Incognito, centrada em carros armados, batalhas em arena e o concurso mortal organizado por Calypso. Twisted Metal (1995, PlayStation) introduziu a fórmula com tiros em veículos, arenas destrutíveis e personagens como Sweet Tooth.
+
+A série expandiu-se com Twisted Metal 2 (1996, PlayStation, PC), Twisted Metal III (1998, PlayStation), Twisted Metal 4 (1999, PlayStation) e Twisted Metal: Black (2001, PS2), adicionando mais veículos, temas mais sombrios e arenas maiores. As entradas posteriores incluem Twisted Metal: Head-On (2005, PSP, PS2) e Twisted Metal (2012, PS3).</CustomColDescription>
+
+<CustomColDescription lang="de">Twisted Metal ist eine Fahrzeugkampf-Serie von SingleTrac und später Incognito, zentriert auf bewaffnete Autos, Arenakämpfe und den tödlichen Wettbewerb, den Calypso organisiert. Twisted Metal (1995, PlayStation) führte die Formel mit fahrzeugbasiertem Schießen, zerstörbaren Arenen und Figuren wie Sweet Tooth ein.
+
+Die Serie wurde mit Twisted Metal 2 (1996, PlayStation, PC), Twisted Metal III (1998, PlayStation), Twisted Metal 4 (1999, PlayStation) und Twisted Metal: Black (2001, PS2) erweitert und fügte mehr Fahrzeuge, düstere Themen und größere Arenen hinzu. Spätere Einträge umfassen Twisted Metal: Head-On (2005, PSP, PS2) und Twisted Metal (2012, PS3).</CustomColDescription>
+
+<CustomColDescription lang="ru">Twisted Metal - серия vehicular combat от SingleTrac и позже Incognito, сосредоточенная на armed cars, arena battles и смертельном соревновании, организованном Calypso. Twisted Metal (1995, PlayStation) ввела формулу с car-based shooting, destructible arenas и персонажами вроде Sweet Tooth.
+
+Серия расширилась с Twisted Metal 2 (1996, PlayStation, PC), Twisted Metal III (1998, PlayStation), Twisted Metal 4 (1999, PlayStation) и Twisted Metal: Black (2001, PS2), добавив больше vehicles, более темные темы и larger arenas. Более поздние игры включают Twisted Metal: Head-On (2005, PSP, PS2) и Twisted Metal (2012, PS3).</CustomColDescription>
+
+<CustomColDescription lang="pl">Twisted Metal to seria vehicular combat od SingleTrac i później Incognito, skupiona na armed cars, arena battles i śmiertelnym konkursie organizowanym przez Calypso. Twisted Metal (1995, PlayStation) wprowadziło formułę z car-based shooting, destructible arenas i postaciami takimi jak Sweet Tooth.
+
+Seria rozwinęła się przez Twisted Metal 2 (1996, PlayStation, PC), Twisted Metal III (1998, PlayStation), Twisted Metal 4 (1999, PlayStation) i Twisted Metal: Black (2001, PS2), dodając więcej vehicles, mroczniejsze motywy i larger arenas. Późniejsze odsłony obejmują Twisted Metal: Head-On (2005, PSP, PS2) i Twisted Metal (2012, PS3).</CustomColDescription>
+
+<CustomColDescription lang="ja">Twisted MetalはSingleTrac、後にIncognitoによるvehicular combatシリーズで、armed cars、arena battles、Calypsoが主催する死のコンテストを中心にしている。Twisted Metal (1995, PlayStation)は、car-based shooting、destructible arenas、Sweet Toothのようなキャラクターで基本形式を導入した。
+
+シリーズはTwisted Metal 2 (1996, PlayStation, PC)、Twisted Metal III (1998, PlayStation)、Twisted Metal 4 (1999, PlayStation)、Twisted Metal: Black (2001, PS2)で広がり、より多くのvehicles、暗いテーマ、larger arenasを追加した。後の作品にはTwisted Metal: Head-On (2005, PSP, PS2)とTwisted Metal (2012, PS3)がある。</CustomColDescription>
+
+</variables>
+</theme>

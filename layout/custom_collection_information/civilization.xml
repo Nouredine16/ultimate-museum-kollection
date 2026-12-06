@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Civilization</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>MicroProse</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Civilization is a turn-based strategy game family launched by MicroProse in 1991. It became one of the defining names of the 4X genre through its empire-building, technological progress, and long historical scope.
+
+The series began with Sid Meier’s Civilization on MS-DOS, Amiga, Atari ST, and later Super Nintendo and PlayStation, then grew through major PC-led entries such as Civilization II, III, IV, V, and VI. While consoles later received versions like Civilization Revolution and modern ports, the core identity of the series remains its mainline computer strategy games.</CustomColDescription>
+
+<CustomColDescription lang="pl">Civilization to rodzina turowych gier strategicznych zapoczątkowana przez MicroProse w 1991 roku. Stała się jedną z najważniejszych marek gatunku 4X dzięki budowie imperium, rozwojowi technologicznemu i szerokiemu historycznemu zakresowi.
+
+Seria zaczęła się od Sid Meier’s Civilization na MS-DOS, Amidze, Atari ST, a później także na Super Nintendo i PlayStation, po czym rozwinęła się poprzez główne odsłony pecetowe, takie jak Civilization II, III, IV, V i VI. Choć konsole później otrzymały wersje pokroju Civilization Revolution i nowoczesne porty, główna tożsamość serii pozostaje związana z jej podstawowymi strategiami komputerowymi.</CustomColDescription>
+
+<CustomColDescription lang="ru">Civilization - это семейство пошаговых стратегий, начатое MicroProse в 1991 году. Серия стала одним из определяющих имен жанра 4X благодаря строительству империи, технологическому прогрессу и широкому историческому размаху.
+
+Серия началась с Sid Meier’s Civilization на MS-DOS, Amiga, Atari ST, а позднее также на Super Nintendo и PlayStation, после чего выросла за счёт крупных компьютерных частей, таких как Civilization II, III, IV, V и VI. Хотя на консолях позже появились версии вроде Civilization Revolution и современные порты, основная идентичность серии по-прежнему связана с её главными компьютерными стратегиями.</CustomColDescription>
+
+<CustomColDescription lang="es">Civilization es una familia de juegos de estrategia por turnos lanzada por MicroProse en 1991. Se convirtió en uno de los nombres definitorios del género 4X gracias a su construcción de imperios, progreso tecnológico y amplio alcance histórico.
+
+La serie comenzó con Sid Meier’s Civilization en MS-DOS, Amiga, Atari ST, y más tarde en Super Nintendo y PlayStation, para crecer después con grandes entregas centradas en PC como Civilization II, III, IV, V y VI. Aunque las consolas recibieron más tarde versiones como Civilization Revolution y puertos modernos, la identidad central de la serie sigue siendo la de sus principales juegos de estrategia para ordenador.</CustomColDescription>
+
+<CustomColDescription lang="de">Civilization ist eine rundenbasierte Strategiespiel-Reihe, die 1991 von MicroProse gestartet wurde. Sie wurde durch ihren Imperiumsaufbau, technologischen Fortschritt und ihren großen historischen Bogen zu einem der prägenden Namen des 4X-Genres.
+
+Die Reihe begann mit Sid Meier’s Civilization für MS-DOS, Amiga, Atari ST und später auch Super Nintendo und PlayStation und wuchs danach durch große, PC-geführte Teile wie Civilization II, III, IV, V und VI. Obwohl Konsolen später Versionen wie Civilization Revolution und moderne Portierungen erhielten, bleibt die Kernidentität der Reihe bei ihren Hauptspielen als Computerstrategie.</CustomColDescription>
+
+<CustomColDescription lang="fr">Civilization est une famille de jeux de stratégie au tour par tour lancée par MicroProse en 1991. Elle est devenue l’un des noms majeurs du genre 4X grâce à sa construction d’empire, sa progression technologique et sa vaste portée historique.
+
+La série débute avec Sid Meier’s Civilization sur MS-DOS, Amiga, Atari ST, puis plus tard sur Super Nintendo et PlayStation, avant de se développer avec de grands épisodes orientés PC comme Civilization II, III, IV, V et VI. Même si les consoles ont ensuite accueilli des versions comme Civilization Revolution et des portages modernes, l’identité centrale de la série reste celle de ses principaux jeux de stratégie sur ordinateur.</CustomColDescription>
+
+<CustomColDescription lang="it">Civilization è una famiglia di giochi di strategia a turni lanciata da MicroProse nel 1991. È diventata uno dei nomi più rappresentativi del genere 4X grazie alla costruzione dell’impero, al progresso tecnologico e al suo ampio respiro storico.
+
+La serie iniziò con Sid Meier’s Civilization su MS-DOS, Amiga, Atari ST e più tardi anche su Super Nintendo e PlayStation, per poi crescere attraverso grandi capitoli guidati dal PC come Civilization II, III, IV, V e VI. Sebbene in seguito le console abbiano ricevuto versioni come Civilization Revolution e port moderni, l’identità centrale della serie resta quella dei suoi principali giochi strategici per computer.</CustomColDescription>
+
+<CustomColDescription lang="pt">Civilization é uma família de jogos de estratégia por turnos lançada pela MicroProse em 1991. Tornou-se um dos nomes definidores do género 4X graças à sua construção de impérios, progresso tecnológico e amplo alcance histórico.
+
+A série começou com Sid Meier’s Civilization em MS-DOS, Amiga, Atari ST e mais tarde também em Super Nintendo e PlayStation, crescendo depois com grandes entradas centradas em PC como Civilization II, III, IV, V e VI. Embora as consolas tenham recebido mais tarde versões como Civilization Revolution e ports modernos, a identidade central da série continua a ser a dos seus principais jogos de estratégia para computador.</CustomColDescription>
+
+<CustomColDescription lang="nl">Civilization is een turn-based strategiegamereeks die in 1991 door MicroProse werd gelanceerd. De reeks groeide uit tot een van de bepalende namen van het 4X-genre dankzij imperiumbouw, technologische vooruitgang en een grote historische reikwijdte.
+
+De reeks begon met Sid Meier’s Civilization op MS-DOS, Amiga, Atari ST en later ook op Super Nintendo en PlayStation, waarna ze verder groeide met grote pc-gerichte delen zoals Civilization II, III, IV, V en VI. Hoewel consoles later versies zoals Civilization Revolution en moderne ports kregen, blijft de kernidentiteit van de reeks die van haar hoofdgames als computerstrategie.</CustomColDescription>
+
+<CustomColDescription lang="ja">Civilizationは、1991年にMicroProseが始めたターン制ストラテジーゲームシリーズです。帝国建設、技術発展、そして長い歴史的スケールによって、4Xジャンルを代表する名前のひとつになりました。
+
+シリーズはMS-DOS、Amiga、Atari ST、そして後にSuper NintendoとPlayStationで登場したSid Meier’s Civilizationから始まり、その後はCivilization II、III、IV、V、VIといった主要なPC向け作品で発展していきました。のちにコンソール向けにはCivilization Revolutionや現代的な移植版も登場しましたが、シリーズの中心的な個性はいまもメインラインのコンピュータ向け戦略作品にあります。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dr. Mario</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Dr. Mario is a puzzle game name built around falling capsules, color matching, and clearing viruses from the screen. It is mainly known for Dr. Mario (1990) on NES and GB, Tetris &amp; Dr. Mario (1994) on SNES, Dr. Mario 64 (2001) on N64, Dr. Mario Online Rx (2008) on Wii, Dr. Luigi (2013) on Wii U, and Dr. Mario: Miracle Cure (2015) on 3DS.
+
+Later entries kept the name active through formats such as Dr. Mario World (2019) on iOS and Android, while the earlier games stayed closely tied to Nintendo’s home and handheld systems.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dr. Mario to nazwa gry logicznej oparta na spadających kapsułkach, dopasowywaniu kolorów i usuwaniu wirusów z ekranu. Najbardziej znana jest z Dr. Mario (1990) na NES i GB, Tetris &amp; Dr. Mario (1994) na SNES, Dr. Mario 64 (2001) na N64, Dr. Mario Online Rx (2008) na Wii, Dr. Luigi (2013) na Wii U oraz Dr. Mario: Miracle Cure (2015) na 3DS.
+
+Późniejsze odsłony utrzymały tę nazwę przy życiu także w formatach takich jak Dr. Mario World (2019) na iOS i Androidzie, podczas gdy wcześniejsze gry pozostały mocno związane z domowymi i przenośnymi systemami Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dr. Mario - это название puzzle-игр, построенное вокруг падающих капсул, сопоставления цветов и уничтожения вирусов на экране. Оно прежде всего известно по Dr. Mario (1990) на NES и GB, Tetris &amp; Dr. Mario (1994) на SNES, Dr. Mario 64 (2001) на N64, Dr. Mario Online Rx (2008) на Wii, Dr. Luigi (2013) на Wii U и Dr. Mario: Miracle Cure (2015) на 3DS.
+
+Более поздние релизы поддерживали это имя и в таких форматах, как Dr. Mario World (2019) на iOS и Android, тогда как ранние игры оставались тесно связаны с домашними и портативными системами Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="es">Dr. Mario es un nombre de juego de puzle construido alrededor de cápsulas que caen, combinación de colores y eliminación de virus en pantalla. Es conocido sobre todo por Dr. Mario (1990) en NES y GB, Tetris &amp; Dr. Mario (1994) en SNES, Dr. Mario 64 (2001) en N64, Dr. Mario Online Rx (2008) en Wii, Dr. Luigi (2013) en Wii U, y Dr. Mario: Miracle Cure (2015) en 3DS.
+
+Las entregas posteriores mantuvieron el nombre activo en formatos como Dr. Mario World (2019) en iOS y Android, mientras que los juegos anteriores siguieron muy ligados a los sistemas domésticos y portátiles de Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="de">Dr. Mario ist ein Puzzle-Spielname, der auf fallenden Kapseln, Farbabgleich und dem Beseitigen von Viren vom Bildschirm aufbaut. Bekannt ist er vor allem durch Dr. Mario (1990) für NES und GB, Tetris &amp; Dr. Mario (1994) für SNES, Dr. Mario 64 (2001) für N64, Dr. Mario Online Rx (2008) für Wii, Dr. Luigi (2013) für Wii U sowie Dr. Mario: Miracle Cure (2015) für 3DS.
+
+Spätere Veröffentlichungen hielten den Namen auch in Formaten wie Dr. Mario World (2019) für iOS und Android aktiv, während die früheren Spiele eng mit Nintendos Heim- und Handheld-Systemen verbunden blieben.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dr. Mario est un nom de puzzle game fondé sur des capsules qui tombent, l’association des couleurs et l’élimination de virus à l’écran. Il est surtout connu pour Dr. Mario (1990) sur NES et GB, Tetris &amp; Dr. Mario (1994) sur SNES, Dr. Mario 64 (2001) sur N64, Dr. Mario Online Rx (2008) sur Wii, Dr. Luigi (2013) sur Wii U, et Dr. Mario: Miracle Cure (2015) sur 3DS.
+
+Des sorties plus tardives ont maintenu le nom actif à travers des formats comme Dr. Mario World (2019) sur iOS et Android, tandis que les jeux plus anciens sont restés étroitement liés aux systèmes domestiques et portables de Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="it">Dr. Mario è un nome di puzzle game costruito attorno a capsule che cadono, abbinamento di colori ed eliminazione dei virus dallo schermo. È conosciuto soprattutto per Dr. Mario (1990) su NES e GB, Tetris &amp; Dr. Mario (1994) su SNES, Dr. Mario 64 (2001) su N64, Dr. Mario Online Rx (2008) su Wii, Dr. Luigi (2013) su Wii U, e Dr. Mario: Miracle Cure (2015) su 3DS.
+
+Le uscite successive hanno mantenuto attivo il nome anche in formati come Dr. Mario World (2019) su iOS e Android, mentre i giochi più vecchi sono rimasti strettamente legati ai sistemi domestici e portatili di Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dr. Mario é um nome de puzzle game construído em torno de cápsulas em queda, combinação de cores e eliminação de vírus do ecrã. É principalmente conhecido por Dr. Mario (1990) na NES e GB, Tetris &amp; Dr. Mario (1994) na SNES, Dr. Mario 64 (2001) na N64, Dr. Mario Online Rx (2008) na Wii, Dr. Luigi (2013) na Wii U, e Dr. Mario: Miracle Cure (2015) na 3DS.
+
+Lançamentos posteriores mantiveram o nome ativo também em formatos como Dr. Mario World (2019) em iOS e Android, enquanto os jogos anteriores permaneceram fortemente ligados aos sistemas domésticos e portáteis da Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dr. Mario is een puzzlegamenaam die draait om vallende capsules, kleuren combineren en virussen van het scherm verwijderen. De naam is vooral bekend van Dr. Mario (1990) op NES en GB, Tetris &amp; Dr. Mario (1994) op SNES, Dr. Mario 64 (2001) op N64, Dr. Mario Online Rx (2008) op Wii, Dr. Luigi (2013) op Wii U, en Dr. Mario: Miracle Cure (2015) op 3DS.
+
+Latere uitgaven hielden de naam ook actief via formats zoals Dr. Mario World (2019) op iOS en Android, terwijl de eerdere spellen sterk verbonden bleven met Nintendo’s thuis- en draagbare systemen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dr. Marioは、落下するカプセル、色合わせ、そして画面上のウイルス消去を軸にしたパズルゲーム名義です。代表作はNESとGBのDr. Mario (1990)、SNESのTetris &amp; Dr. Mario (1994)、N64のDr. Mario 64 (2001)、WiiのDr. Mario Online Rx (2008)、Wii UのDr. Luigi (2013)、そして3DSのDr. Mario: Miracle Cure (2015)です。
+
+その後もDr. Mario World (2019)がiOSとAndroidで展開されるなどして名義は続きましたが、初期作品群は特にNintendoの家庭用機と携帯機と強く結びついています。</CustomColDescription>
+
+</variables>
+</theme>

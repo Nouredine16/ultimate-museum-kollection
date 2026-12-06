@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>International Superstar Soccer</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>International Superstar Soccer is a football series by Konami, known for fast but technical play and strong multiplayer. It began with International Superstar Soccer (1994) on Super Famicom / SNES, then continued with International Superstar Soccer Deluxe (1995), International Superstar Soccer 64 (1997), International Superstar Soccer 98 (1998), International Superstar Soccer 2000 (2000), and later entries up to International Superstar Soccer 3 (2003) on PS2, GameCube, Xbox, Windows, and handhelds.
+
+The series is mainly remembered for the SNES and Nintendo 64 era, with the original game, Deluxe, and International Superstar Soccer 64 as the key titles.</CustomColDescription>
+
+<CustomColDescription lang="fr">International Superstar Soccer est une série de football par Konami, connue pour son jeu rapide mais technique et son multijoueur solide. Elle débute avec International Superstar Soccer (1994) sur Super Famicom / SNES, puis continue avec International Superstar Soccer Deluxe (1995), International Superstar Soccer 64 (1997), International Superstar Soccer 98 (1998), International Superstar Soccer 2000 (2000), et des épisodes plus tardifs jusqu'à International Superstar Soccer 3 (2003) sur PS2, GameCube, Xbox, Windows et consoles portables.
+
+La série reste surtout connue pour son époque SNES et Nintendo 64, avec le jeu original, Deluxe et International Superstar Soccer 64 comme titres clés.</CustomColDescription>
+
+<CustomColDescription lang="es">International Superstar Soccer es una serie de fútbol de Konami, conocida por su juego rápido pero técnico y su sólido multijugador. Comenzó con International Superstar Soccer (1994) en Super Famicom / SNES, luego continuó con International Superstar Soccer Deluxe (1995), International Superstar Soccer 64 (1997), International Superstar Soccer 98 (1998), International Superstar Soccer 2000 (2000), y entregas posteriores hasta International Superstar Soccer 3 (2003) en PS2, GameCube, Xbox, Windows y consolas portátiles.
+
+La serie se recuerda sobre todo por la era de SNES y Nintendo 64, con el juego original, Deluxe e International Superstar Soccer 64 como los títulos clave.</CustomColDescription>
+
+<CustomColDescription lang="it">International Superstar Soccer è una serie calcistica di Konami, nota per il suo gioco veloce ma tecnico e il suo solido multigiocatore. Iniziò con International Superstar Soccer (1994) su Super Famicom / SNES, poi continuò con International Superstar Soccer Deluxe (1995), International Superstar Soccer 64 (1997), International Superstar Soccer 98 (1998), International Superstar Soccer 2000 (2000), e capitoli successivi fino a International Superstar Soccer 3 (2003) su PS2, GameCube, Xbox, Windows e console portatili.
+
+La serie è ricordata soprattutto per l'epoca SNES e Nintendo 64, con il gioco originale, Deluxe e International Superstar Soccer 64 come titoli chiave.</CustomColDescription>
+
+<CustomColDescription lang="pt">International Superstar Soccer é uma série de futebol da Konami, conhecida por seu jogo rápido mas técnico e por seu forte multijogador. Começou com International Superstar Soccer (1994) no Super Famicom / SNES, depois continuou com International Superstar Soccer Deluxe (1995), International Superstar Soccer 64 (1997), International Superstar Soccer 98 (1998), International Superstar Soccer 2000 (2000), e entradas posteriores até International Superstar Soccer 3 (2003) no PS2, GameCube, Xbox, Windows e portáteis.
+
+A série é mais lembrada pela era do SNES e Nintendo 64, com o jogo original, Deluxe e International Superstar Soccer 64 como os títulos principais.</CustomColDescription>
+
+<CustomColDescription lang="de">International Superstar Soccer ist eine Fußballspiel-Reihe von Konami, bekannt für schnelles, aber technisches Spiel und starken Mehrspielermodus. Sie begann mit International Superstar Soccer (1994) auf Super Famicom / SNES und wurde dann mit International Superstar Soccer Deluxe (1995), International Superstar Soccer 64 (1997), International Superstar Soccer 98 (1998), International Superstar Soccer 2000 (2000) und späteren Teilen bis International Superstar Soccer 3 (2003) auf PS2, GameCube, Xbox, Windows und Handhelds fortgesetzt.
+
+Die Reihe wird vor allem für ihre SNES- und Nintendo-64-Ära erinnert, mit dem Originalspiel, Deluxe und International Superstar Soccer 64 als den Schlüsseltiteln.</CustomColDescription>
+
+<CustomColDescription lang="ru">International Superstar Soccer - это футбольная серия от Konami, известная быстрым, но техничным игровым процессом и сильным мультиплеером. Серия началась с International Superstar Soccer (1994) на Super Famicom / SNES, затем продолжилась в International Superstar Soccer Deluxe (1995), International Superstar Soccer 64 (1997), International Superstar Soccer 98 (1998), International Superstar Soccer 2000 (2000), а позже дошла до International Superstar Soccer 3 (2003) на PS2, GameCube, Xbox, Windows и портативных системах.
+
+Серия больше всего запомнилась эпохой SNES и Nintendo 64, а ключевыми играми считаются оригинальная игра, Deluxe и International Superstar Soccer 64.</CustomColDescription>
+
+<CustomColDescription lang="pl">International Superstar Soccer to seria gier piłkarskich od Konami, znana z szybkiej, ale technicznej rozgrywki i mocnego trybu wieloosobowego. Zaczęła się od International Superstar Soccer (1994) na Super Famicom / SNES, a potem była kontynuowana przez International Superstar Soccer Deluxe (1995), International Superstar Soccer 64 (1997), International Superstar Soccer 98 (1998), International Superstar Soccer 2000 (2000), oraz późniejsze odsłony aż do International Superstar Soccer 3 (2003) na PS2, GameCube, Xbox, Windows i handheldach.
+
+Seria jest pamiętana głównie za erę SNES i Nintendo 64, a kluczowymi tytułami są oryginalna gra, Deluxe oraz International Superstar Soccer 64.</CustomColDescription>
+
+<CustomColDescription lang="ja">International Superstar Soccer は、Fast だが Technical な Play と Strong Multiplayer で知られる Konami の Football Series である。始まりは Super Famicom / SNES の International Superstar Soccer (1994) で、その後 International Superstar Soccer Deluxe (1995)、International Superstar Soccer 64 (1997)、International Superstar Soccer 98 (1998)、International Superstar Soccer 2000 (2000) へと続き、さらに PS2、GameCube、Xbox、Windows、Handheld 向けの International Superstar Soccer 3 (2003) まで展開された。
+
+この Series は、主に SNES と Nintendo 64 の時代で記憶されており、中心となる作品は初代、Deluxe、そして International Superstar Soccer 64 である。</CustomColDescription>
+
+</variables>
+</theme>

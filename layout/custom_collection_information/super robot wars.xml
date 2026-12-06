@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Super Robot Wars</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Banpresto</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Super Robot Wars is Banpresto’s crossover tactical RPG line, built around mecha anime team-ups, grid battles and original characters linking multiple series. Its foundation is Super Robot Wars (1991, GB), 2nd Super Robot Wars (1991, NES) and 3rd Super Robot Wars (1993, SNES).
+
+The series grew into major sub-lines with Super Robot Wars 4 (1995, SNES), Super Robot Wars F (1997, Saturn, PlayStation) and Super Robot Wars Alpha (2000, PlayStation), which helped define the modern cinematic style and larger crossover scope.
+
+Portable and side branches expanded it further through Super Robot Wars 64 (1999, N64), Super Robot Wars A (2001, GBA), Super Robot Wars J (2005, GBA), Super Robot Wars W (2007, DS) and Super Robot Wars UX (2013, 3DS).
+
+Later entries opened the series more widely with Super Robot Wars V (2017, PS4, PS Vita, Windows), Super Robot Wars X (2018, PS4, PS Vita, Switch, Windows), Super Robot Wars T (2019, PS4, Switch, Windows) and Super Robot Wars 30 (2021, PS4, Switch, Windows), bringing more official English releases outside Japan.</CustomColDescription>
+
+<CustomColDescription lang="fr">Super Robot Wars est la série de tactical RPG crossover de Banpresto, construite autour de rencontres entre méchas d’anime, de batailles sur grille et de personnages originaux reliant plusieurs séries. Sa base repose sur Super Robot Wars (1991, GB), 2nd Super Robot Wars (1991, NES) et 3rd Super Robot Wars (1993, SNES).
+
+La série s’est développée en grandes sous-lignes avec Super Robot Wars 4 (1995, SNES), Super Robot Wars F (1997, Saturn, PlayStation) et Super Robot Wars Alpha (2000, PlayStation), qui ont aidé à définir son style moderne plus cinématique et une portée crossover plus large.
+
+Les branches portables et parallèles l’ont encore étendue avec Super Robot Wars 64 (1999, N64), Super Robot Wars A (2001, GBA), Super Robot Wars J (2005, GBA), Super Robot Wars W (2007, DS) et Super Robot Wars UX (2013, 3DS).
+
+Les épisodes plus récents ont davantage ouvert la série avec Super Robot Wars V (2017, PS4, PS Vita, Windows), Super Robot Wars X (2018, PS4, PS Vita, Switch, Windows), Super Robot Wars T (2019, PS4, Switch, Windows) et Super Robot Wars 30 (2021, PS4, Switch, Windows), avec plus de sorties officielles en anglais hors du Japon.</CustomColDescription>
+
+<CustomColDescription lang="es">Super Robot Wars es la línea de RPG táctico crossover de Banpresto, construida alrededor de equipos de mechas de anime, batallas sobre cuadrícula y personajes originales que enlazan varias series. Su base la forman Super Robot Wars (1991, GB), 2nd Super Robot Wars (1991, NES) y 3rd Super Robot Wars (1993, SNES).
+
+La serie creció en grandes sublíneas con Super Robot Wars 4 (1995, SNES), Super Robot Wars F (1997, Saturn, PlayStation) y Super Robot Wars Alpha (2000, PlayStation), que ayudaron a definir el estilo cinematográfico moderno y un alcance crossover más amplio.
+
+Las ramas portátiles y paralelas la ampliaron aún más con Super Robot Wars 64 (1999, N64), Super Robot Wars A (2001, GBA), Super Robot Wars J (2005, GBA), Super Robot Wars W (2007, DS) y Super Robot Wars UX (2013, 3DS).
+
+Las entregas posteriores abrieron más la serie con Super Robot Wars V (2017, PS4, PS Vita, Windows), Super Robot Wars X (2018, PS4, PS Vita, Switch, Windows), Super Robot Wars T (2019, PS4, Switch, Windows) y Super Robot Wars 30 (2021, PS4, Switch, Windows), llevando más lanzamientos oficiales en inglés fuera de Japón.</CustomColDescription>
+
+<CustomColDescription lang="it">Super Robot Wars è la linea di tactical RPG crossover di Banpresto, costruita attorno a team-up di mecha anime, battaglie su griglia e personaggi originali che collegano più serie. Le sue basi sono Super Robot Wars (1991, GB), 2nd Super Robot Wars (1991, NES) e 3rd Super Robot Wars (1993, SNES).
+
+La serie crebbe in grandi sotto-linee con Super Robot Wars 4 (1995, SNES), Super Robot Wars F (1997, Saturn, PlayStation) e Super Robot Wars Alpha (2000, PlayStation), che contribuirono a definire lo stile moderno più cinematografico e una portata crossover più ampia.
+
+I rami portatili e laterali la ampliarono ulteriormente con Super Robot Wars 64 (1999, N64), Super Robot Wars A (2001, GBA), Super Robot Wars J (2005, GBA), Super Robot Wars W (2007, DS) e Super Robot Wars UX (2013, 3DS).
+
+Le uscite successive hanno aperto maggiormente la serie con Super Robot Wars V (2017, PS4, PS Vita, Windows), Super Robot Wars X (2018, PS4, PS Vita, Switch, Windows), Super Robot Wars T (2019, PS4, Switch, Windows) e Super Robot Wars 30 (2021, PS4, Switch, Windows), portando più pubblicazioni ufficiali in inglese fuori dal Giappone.</CustomColDescription>
+
+<CustomColDescription lang="pt">Super Robot Wars é a linha de tactical RPG crossover da Banpresto, construída em torno de encontros entre mechas de anime, batalhas em grelha e personagens originais que ligam várias séries. A sua base é formada por Super Robot Wars (1991, GB), 2nd Super Robot Wars (1991, NES) e 3rd Super Robot Wars (1993, SNES).
+
+A série cresceu em grandes sublinhas com Super Robot Wars 4 (1995, SNES), Super Robot Wars F (1997, Saturn, PlayStation) e Super Robot Wars Alpha (2000, PlayStation), que ajudaram a definir o estilo moderno mais cinematográfico e um alcance crossover maior.
+
+As vertentes portáteis e paralelas expandiram-na ainda mais com Super Robot Wars 64 (1999, N64), Super Robot Wars A (2001, GBA), Super Robot Wars J (2005, GBA), Super Robot Wars W (2007, DS) e Super Robot Wars UX (2013, 3DS).
+
+As entradas posteriores abriram mais a série com Super Robot Wars V (2017, PS4, PS Vita, Windows), Super Robot Wars X (2018, PS4, PS Vita, Switch, Windows), Super Robot Wars T (2019, PS4, Switch, Windows) e Super Robot Wars 30 (2021, PS4, Switch, Windows), trazendo mais lançamentos oficiais em inglês fora do Japão.</CustomColDescription>
+
+<CustomColDescription lang="de">Super Robot Wars ist Banprestos Crossover-Tactical-RPG-Reihe, aufgebaut auf Mecha-Anime-Team-ups, Rasterkämpfen und Originalfiguren, die mehrere Serien verbinden. Ihr Fundament bilden Super Robot Wars (1991, GB), 2nd Super Robot Wars (1991, NES) und 3rd Super Robot Wars (1993, SNES).
+
+Die Reihe wuchs zu großen Unterlinien mit Super Robot Wars 4 (1995, SNES), Super Robot Wars F (1997, Saturn, PlayStation) und Super Robot Wars Alpha (2000, PlayStation), die den modernen filmischeren Stil und den größeren Crossover-Umfang mitprägten.
+
+Handheld- und Nebenreihen erweiterten sie weiter mit Super Robot Wars 64 (1999, N64), Super Robot Wars A (2001, GBA), Super Robot Wars J (2005, GBA), Super Robot Wars W (2007, DS) und Super Robot Wars UX (2013, 3DS).
+
+Spätere Teile öffneten die Reihe stärker mit Super Robot Wars V (2017, PS4, PS Vita, Windows), Super Robot Wars X (2018, PS4, PS Vita, Switch, Windows), Super Robot Wars T (2019, PS4, Switch, Windows) und Super Robot Wars 30 (2021, PS4, Switch, Windows) und brachten mehr offizielle englische Veröffentlichungen außerhalb Japans.</CustomColDescription>
+
+<CustomColDescription lang="ru">Super Robot Wars - это кроссоверная tactical RPG-линия Banpresto, построенная вокруг командных встреч меха-аниме, боёв на сетке и оригинальных персонажей, связывающих несколько серий. Её основу составляют Super Robot Wars (1991, GB), 2nd Super Robot Wars (1991, NES) и 3rd Super Robot Wars (1993, SNES).
+
+Серия выросла в крупные подлинии с Super Robot Wars 4 (1995, SNES), Super Robot Wars F (1997, Saturn, PlayStation) и Super Robot Wars Alpha (2000, PlayStation), которые помогли сформировать современный более кинематографичный стиль и больший кроссоверный масштаб.
+
+Портативные и боковые ветви расширили её дальше через Super Robot Wars 64 (1999, N64), Super Robot Wars A (2001, GBA), Super Robot Wars J (2005, GBA), Super Robot Wars W (2007, DS) и Super Robot Wars UX (2013, 3DS).
+
+Более поздние части шире открыли серию с Super Robot Wars V (2017, PS4, PS Vita, Windows), Super Robot Wars X (2018, PS4, PS Vita, Switch, Windows), Super Robot Wars T (2019, PS4, Switch, Windows) и Super Robot Wars 30 (2021, PS4, Switch, Windows), увеличив число официальных английских релизов за пределами Японии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Super Robot Wars to crossoverowa linia tactical RPG od Banpresto, oparta na spotkaniach mechów z anime, bitwach na siatce i oryginalnych postaciach łączących wiele serii. Jej fundament stanowią Super Robot Wars (1991, GB), 2nd Super Robot Wars (1991, NES) i 3rd Super Robot Wars (1993, SNES).
+
+Seria rozrosła się do dużych podlinii dzięki Super Robot Wars 4 (1995, SNES), Super Robot Wars F (1997, Saturn, PlayStation) i Super Robot Wars Alpha (2000, PlayStation), które pomogły ukształtować nowocześniejszy filmowy styl i szerszy zakres crossoverów.
+
+Gałęzie przenośne i poboczne rozszerzyły ją dalej poprzez Super Robot Wars 64 (1999, N64), Super Robot Wars A (2001, GBA), Super Robot Wars J (2005, GBA), Super Robot Wars W (2007, DS) i Super Robot Wars UX (2013, 3DS).
+
+Późniejsze odsłony szerzej otworzyły serię wraz z Super Robot Wars V (2017, PS4, PS Vita, Windows), Super Robot Wars X (2018, PS4, PS Vita, Switch, Windows), Super Robot Wars T (2019, PS4, Switch, Windows) i Super Robot Wars 30 (2021, PS4, Switch, Windows), przynosząc więcej oficjalnych angielskich wydań poza Japonią.</CustomColDescription>
+
+<CustomColDescription lang="ja">Super Robot Warsは、複数のシリーズを結ぶオリジナルキャラクター、グリッド型バトル、そしてmecha animeの共演を軸にしたBanprestoのcrossover tactical RPGシリーズです。その基盤となるのはSuper Robot Wars (1991, GB)、2nd Super Robot Wars (1991, NES)、3rd Super Robot Wars (1993, SNES) です。
+
+シリーズはその後、Super Robot Wars 4 (1995, SNES)、Super Robot Wars F (1997, Saturn, PlayStation)、Super Robot Wars Alpha (2000, PlayStation) によって大きな系統へ発展し、現代的でよりcinematicな作風と広いcrossover規模を形作っていきました。
+
+携帯機や派生の流れでは、Super Robot Wars 64 (1999, N64)、Super Robot Wars A (2001, GBA)、Super Robot Wars J (2005, GBA)、Super Robot Wars W (2007, DS)、Super Robot Wars UX (2013, 3DS) によってさらに広がりました。
+
+その後の作品では、Super Robot Wars V (2017, PS4, PS Vita, Windows)、Super Robot Wars X (2018, PS4, PS Vita, Switch, Windows)、Super Robot Wars T (2019, PS4, Switch, Windows)、Super Robot Wars 30 (2021, PS4, Switch, Windows) によって、シリーズはより広く展開され、日本国外での公式英語版も増えました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>E-Jan</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>Seibu Kaihatsu</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>E-Jan is a small Seibu Kaihatsu mahjong line centered on two Japan-only arcade releases on SPI hardware: E-Jan High School (1996) and E-Jan Sakurasou (1999). Rather than a broad franchise, it is better treated as a short late-1990s arcade series focused on character-driven mahjong and adult-oriented presentation.</CustomColDescription>
+
+<CustomColDescription lang="fr">E-Jan est une petite lignée de jeux de mahjong de Seibu Kaihatsu centrée sur deux sorties arcade exclusives au Japon sur hardware SPI : E-Jan High School (1996) et E-Jan Sakurasou (1999). Plutôt qu'une grande franchise, il s'agit surtout d'une courte série arcade de la fin des années 1990 axée sur le mahjong à personnages et une présentation orientée adulte.</CustomColDescription>
+
+<CustomColDescription lang="es">E-Jan es una pequeña línea de mahjong de Seibu Kaihatsu centrada en dos lanzamientos arcade exclusivos de Japón en hardware SPI: E-Jan High School (1996) y E-Jan Sakurasou (1999). Más que una gran franquicia, se trata de una breve serie arcade de finales de los años 1990 enfocada en mahjong con personajes y una presentación orientada a adultos.</CustomColDescription>
+
+<CustomColDescription lang="it">E-Jan è una piccola linea di mahjong di Seibu Kaihatsu incentrata su due uscite arcade esclusive per il Giappone su hardware SPI: E-Jan High School (1996) ed E-Jan Sakurasou (1999). Più che una vera grande franchise, si tratta di una breve serie arcade di fine anni 1990 focalizzata su mahjong con personaggi e una presentazione per adulti.</CustomColDescription>
+
+<CustomColDescription lang="pt">E-Jan é uma pequena linha de mahjong da Seibu Kaihatsu centrada em dois lançamentos arcade exclusivos do Japão em hardware SPI: E-Jan High School (1996) e E-Jan Sakurasou (1999). Mais do que uma grande franquia, trata-se de uma curta série arcade do fim dos anos 1990 focada em mahjong com personagens e uma apresentação orientada para adultos.</CustomColDescription>
+
+<CustomColDescription lang="de">E-Jan ist eine kleine Mahjong-Reihe von Seibu Kaihatsu, die sich auf zwei japanexklusive Arcade-Veröffentlichungen auf SPI-Hardware konzentriert: E-Jan High School (1996) und E-Jan Sakurasou (1999). Statt einer großen Franchise ist sie eher als kurze Arcade-Serie der späten 1990er zu sehen, mit charakterbasiertem Mahjong und erwachsener Ausrichtung.</CustomColDescription>
+
+<CustomColDescription lang="ru">E-Jan - это небольшая линия маджонга от Seibu Kaihatsu, сосредоточенная на двух эксклюзивных для Японии аркадных релизах на hardware SPI: E-Jan High School (1996) и E-Jan Sakurasou (1999). Это скорее не крупная франшиза, а короткая аркадная серия конца 1990-х с персонажным маджонгом и ориентированной на взрослых подачей.</CustomColDescription>
+
+<CustomColDescription lang="pl">E-Jan to mała linia gier mahjong od Seibu Kaihatsu, skupiona wokół dwóch arcade'owych wydań dostępnych tylko w Japonii na hardware SPI: E-Jan High School (1996) i E-Jan Sakurasou (1999). Zamiast dużej franczyzy lepiej traktować ją jako krótką serię arcade z końca lat 1990, nastawioną na mahjong z postaciami i bardziej dorosłą oprawę.</CustomColDescription>
+
+<CustomColDescription lang="nl">E-Jan is een kleine mahjong-lijn van Seibu Kaihatsu, opgebouwd rond twee Japan-exclusieve arcade-releases op SPI-hardware: E-Jan High School (1996) en E-Jan Sakurasou (1999). In plaats van een brede franchise gaat het eerder om een korte arcade-serie uit de late jaren 1990, gericht op karaktergedreven mahjong en een volwassen presentatie.</CustomColDescription>
+
+<CustomColDescription lang="ja">E-Janは、SPIハードウェアで展開された日本専用のアーケード作品2本、E-Jan High School (1996) とE-Jan Sakurasou (1999) を中心とする、Seibu Kaihatsuの小規模な麻雀シリーズです。大きなフランチャイズというより、キャラクター性のある麻雀とアダルト寄りの演出を特徴とした、1990年代後半の短いアーケード系統として見るのが適切です。</CustomColDescription>
+
+</variables>
+</theme>

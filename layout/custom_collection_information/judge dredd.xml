@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Judge Dredd</CustomColName>
+
+<CustomColReleaseDate>1977</CustomColReleaseDate>
+
+<CustomColManufacturer>IPC Media</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Judge Dredd games were mostly separate adaptations of the comic and film, from early home computer titles in the late 1980s to Judge Dredd (1995) on Mega Drive, SNES, Game Boy and Game Gear, then the arcade light-gun game Judge Dredd (1997) on Sony ZN-1, later ported to PlayStation. The series is known for mixing run-and-gun action, platforming and shooting with Mega-City One’s dystopian comic-book setting.
+
+The best-known titles are the 1995 console game and the 1997 arcade shooter on Sony ZN-1. An important detail is that the later arcade game was based on the original comic rather than the 1995 film.</CustomColDescription>
+
+<CustomColDescription lang="fr">Les jeux Judge Dredd furent surtout des adaptations séparées du comics et du film, depuis les premiers titres sur micro-ordinateurs à la fin des années 1980 jusqu’à Judge Dredd (1995) sur Mega Drive, SNES, Game Boy et Game Gear, puis le jeu de tir arcade Judge Dredd (1997) sur Sony ZN-1, plus tard porté sur PlayStation. La série est connue pour mêler run-and-gun, plateforme et tir dans l’univers dystopique de Mega-City One.
+
+Les titres les plus connus sont le jeu console de 1995 et le jeu de tir arcade de 1997 sur Sony ZN-1. Un détail important est que ce jeu arcade plus tardif était basé sur le comics original plutôt que sur le film de 1995.</CustomColDescription>
+
+<CustomColDescription lang="es">Los juegos de Judge Dredd fueron sobre todo adaptaciones separadas del cómic y de la película, desde los primeros títulos para ordenadores domésticos a finales de los años 1980 hasta Judge Dredd (1995) en Mega Drive, SNES, Game Boy y Game Gear, y después el arcade de pistola Judge Dredd (1997) en Sony ZN-1, más tarde llevado a PlayStation. La serie es conocida por mezclar run-and-gun, plataformas y disparos con el entorno distópico de Mega-City One.
+
+Los títulos más conocidos son el juego de consola de 1995 y el shooter arcade de 1997 en Sony ZN-1. Un detalle importante es que el arcade posterior estaba basado en el cómic original y no en la película de 1995.</CustomColDescription>
+
+<CustomColDescription lang="it">I giochi di Judge Dredd furono soprattutto adattamenti separati del fumetto e del film, dai primi titoli per home computer della fine degli anni 1980 fino a Judge Dredd (1995) su Mega Drive, SNES, Game Boy e Game Gear, poi al light-gun arcade Judge Dredd (1997) su Sony ZN-1, in seguito convertito su PlayStation. La serie è nota per mescolare run-and-gun, platform e sparatorie con l’ambientazione distopica a fumetti di Mega-City One.
+
+I titoli più noti sono il gioco console del 1995 e lo shooter arcade del 1997 su Sony ZN-1. Un dettaglio importante è che il gioco arcade successivo era basato sul fumetto originale e non sul film del 1995.</CustomColDescription>
+
+<CustomColDescription lang="pt">Os jogos de Judge Dredd foram principalmente adaptações separadas dos quadrinhos e do filme, desde os primeiros títulos para computadores domésticos no fim dos anos 1980 até Judge Dredd (1995) no Mega Drive, SNES, Game Boy e Game Gear, e depois o jogo de tiro arcade Judge Dredd (1997) no Sony ZN-1, mais tarde levado para PlayStation. A série é conhecida por misturar run-and-gun, plataforma e tiro com o cenário distópico em quadrinhos de Mega-City One.
+
+Os títulos mais conhecidos são o jogo de console de 1995 e o shooter arcade de 1997 no Sony ZN-1. Um detalhe importante é que o jogo arcade posterior foi baseado nos quadrinhos originais, e não no filme de 1995.</CustomColDescription>
+
+<CustomColDescription lang="de">Die Judge-Dredd-Spiele waren meist eigenständige Umsetzungen des Comics und des Films, von frühen Heimcomputer-Titeln der späten 1980er Jahre bis zu Judge Dredd (1995) für Mega Drive, SNES, Game Boy und Game Gear, gefolgt vom Arcade-Lightgun-Spiel Judge Dredd (1997) auf Sony ZN-1, das später für PlayStation umgesetzt wurde. Die Reihe ist dafür bekannt, Run-and-Gun-Action, Plattformspiel und Schießsequenzen mit dem dystopischen Comic-Setting von Mega-City One zu verbinden.
+
+Die bekanntesten Titel sind das Konsolenspiel von 1995 und der Arcade-Shooter von 1997 auf Sony ZN-1. Ein wichtiges Detail ist, dass das spätere Arcade-Spiel auf dem originalen Comic und nicht auf dem Film von 1995 basierte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Игры Judge Dredd в основном были отдельными адаптациями комикса и фильма, от ранних релизов для домашних компьютеров конца 1980-х до Judge Dredd (1995) на Mega Drive, SNES, Game Boy и Game Gear, а затем аркадного light-gun шутера Judge Dredd (1997) на Sony ZN-1, позже перенесённого на PlayStation. Серия известна сочетанием run-and-gun экшена, платформинга и стрельбы с мрачным комиксным миром Mega-City One.
+
+Самыми известными играми остаются консольная версия 1995 года и аркадный шутер 1997 года на Sony ZN-1. Важная деталь в том, что более поздняя аркадная игра была основана на оригинальном комиксе, а не на фильме 1995 года.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gry Judge Dredd były głównie oddzielnymi adaptacjami komiksu i filmu, od wczesnych tytułów na komputery domowe z końca lat 1980 po Judge Dredd (1995) na Mega Drive, SNES, Game Boya i Game Gear, a następnie arcade’ową strzelankę light-gun Judge Dredd (1997) na Sony ZN-1, później przeniesioną na PlayStation. Seria jest znana z łączenia run-and-gun, platformówki i strzelania z dystopijną komiksową scenerią Mega-City One.
+
+Najbardziej znane tytuły to konsolowa gra z 1995 roku i arcade’owy shooter z 1997 roku na Sony ZN-1. Ważnym szczegółem jest to, że późniejsza gra arcade bazowała na oryginalnym komiksie, a nie na filmie z 1995 roku.</CustomColDescription>
+
+<CustomColDescription lang="ja">Judge Dredd のゲームは、主にコミック版と映画版をもとにした独立作品として展開され、1980 年代後半のホームコンピュータ作品から、Mega Drive、SNES、Game Boy、Game Gear の Judge Dredd (1995)、さらに Sony ZN-1 のアーケードガンシューティング Judge Dredd (1997) へと続き、後に PlayStation に移植されました。シリーズは、run-and-gun、プラットフォームアクション、シューティングを、Mega-City One のディストピア的なコミック世界と結びつけていることで知られています。
+
+代表的な作品は、1995 年の家庭用ゲーム版と、Sony ZN-1 で動いた 1997 年のアーケードシューティングです。重要な点として、後者のアーケード作品は 1995 年の映画ではなく、オリジナルのコミックを基にしていました。</CustomColDescription>
+
+</variables>
+</theme>

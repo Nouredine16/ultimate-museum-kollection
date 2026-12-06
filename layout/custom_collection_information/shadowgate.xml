@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Shadowgate</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Icom Simulations</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Shadowgate is Icom Simulations' fantasy adventure and puzzle line, first released as a MacVenture title and later carried onto Nintendo systems and modern remakes. Its key entries are Shadowgate (1987, Macintosh; later NES, Game Boy and other computer ports), Beyond Shadowgate (1993, TurboGrafx-CD), Shadowgate 64: Trials of the Four Towers (1999, N64) and Shadowgate (2014, Windows; later Switch, Xbox One, PS4).
+
+The 1987 original remains the landmark game, especially through its NES version, with first-person rooms, inventory puzzles, traps and a strong dungeon atmosphere. Later entries expanded the formula in different ways, but the series is still mainly associated with the original Shadowgate and its remakes.</CustomColDescription>
+
+<CustomColDescription lang="fr">Shadowgate est la ligne d'aventure et de puzzle fantasy d'Icom Simulations, d'abord sortie comme titre MacVenture avant d'être portée sur les systèmes Nintendo puis relancée par des remakes modernes. Ses épisodes clés sont Shadowgate (1987, Macintosh ; puis NES, Game Boy et autres portages micro), Beyond Shadowgate (1993, TurboGrafx-CD), Shadowgate 64: Trials of the Four Towers (1999, N64) et Shadowgate (2014, Windows ; puis Switch, Xbox One, PS4).
+
+L'original de 1987 reste le jeu majeur, surtout à travers sa version NES, avec ses salles en vue subjective, ses puzzles d'inventaire, ses pièges et sa forte ambiance de donjon. Les épisodes suivants ont développé la formule de différentes façons, mais la série reste surtout associée au Shadowgate original et à ses remakes.</CustomColDescription>
+
+<CustomColDescription lang="es">Shadowgate es la línea de aventura y puzle fantasy de Icom Simulations, publicada primero como título MacVenture y más tarde llevada a sistemas Nintendo y a remakes modernos. Sus entregas clave son Shadowgate (1987, Macintosh; más tarde NES, Game Boy y otros ports para ordenador), Beyond Shadowgate (1993, TurboGrafx-CD), Shadowgate 64: Trials of the Four Towers (1999, N64) y Shadowgate (2014, Windows; más tarde Switch, Xbox One, PS4).
+
+El original de 1987 sigue siendo el juego de referencia, especialmente a través de su versión de NES, con habitaciones en primera persona, puzles de inventario, trampas y una fuerte atmósfera de mazmorra. Las entregas posteriores ampliaron la fórmula de distintas maneras, pero la serie sigue asociándose principalmente al Shadowgate original y a sus remakes.</CustomColDescription>
+
+<CustomColDescription lang="it">Shadowgate è la linea fantasy di avventura e puzzle di Icom Simulations, pubblicata inizialmente come titolo MacVenture e poi portata sui sistemi Nintendo e nei remake moderni. I suoi capitoli chiave sono Shadowgate (1987, Macintosh; poi NES, Game Boy e altri porting per computer), Beyond Shadowgate (1993, TurboGrafx-CD), Shadowgate 64: Trials of the Four Towers (1999, N64) e Shadowgate (2014, Windows; poi Switch, Xbox One, PS4).
+
+L'originale del 1987 resta il gioco di riferimento, soprattutto attraverso la sua versione NES, con stanze in prima persona, puzzle d'inventario, trappole e una forte atmosfera da dungeon. I capitoli successivi hanno ampliato la formula in modi diversi, ma la serie resta ancora associata soprattutto a Shadowgate originale e ai suoi remake.</CustomColDescription>
+
+<CustomColDescription lang="pt">Shadowgate é a linha fantasy de aventura e puzzles da Icom Simulations, lançada primeiro como título MacVenture e mais tarde levada para sistemas Nintendo e remakes modernos. As suas entradas principais são Shadowgate (1987, Macintosh; depois NES, Game Boy e outros ports para computador), Beyond Shadowgate (1993, TurboGrafx-CD), Shadowgate 64: Trials of the Four Towers (1999, N64) e Shadowgate (2014, Windows; depois Switch, Xbox One, PS4).
+
+O original de 1987 continua a ser o jogo de referência, especialmente através da sua versão NES, com salas em primeira pessoa, puzzles de inventário, armadilhas e uma forte atmosfera de masmorra. As entradas posteriores expandiram a fórmula de formas diferentes, mas a série continua sobretudo associada ao Shadowgate original e aos seus remakes.</CustomColDescription>
+
+<CustomColDescription lang="de">Shadowgate ist Icom Simulations' Fantasy-Abenteuer- und Rätselreihe, die zuerst als MacVenture-Titel erschien und später auf Nintendo-Systeme sowie in moderne Remakes übertragen wurde. Zu den wichtigsten Teilen gehören Shadowgate (1987, Macintosh; später NES, Game Boy und weitere Computer-Portierungen), Beyond Shadowgate (1993, TurboGrafx-CD), Shadowgate 64: Trials of the Four Towers (1999, N64) und Shadowgate (2014, Windows; später Switch, Xbox One, PS4).
+
+Das Original von 1987 bleibt das prägende Spiel, besonders in seiner NES-Version, mit Ego-Perspektiv-Räumen, Inventar-Rätseln, Fallen und einer starken Dungeon-Atmosphäre. Spätere Teile erweiterten die Formel auf unterschiedliche Weise, doch die Reihe wird weiterhin vor allem mit dem ursprünglichen Shadowgate und seinen Remakes verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Shadowgate - это fantasy-линия приключенческих и puzzle-игр от Icom Simulations, впервые выпущенная как игра серии MacVenture, а позже перенесённая на системы Nintendo и в современные ремейки. Ключевые части серии - Shadowgate (1987, Macintosh; позже NES, Game Boy и другие компьютерные порты), Beyond Shadowgate (1993, TurboGrafx-CD), Shadowgate 64: Trials of the Four Towers (1999, N64) и Shadowgate (2014, Windows; позже Switch, Xbox One, PS4).
+
+Оригинал 1987 года остаётся главным названием серии, особенно благодаря версии для NES, с комнатами от первого лица, инвентарными головоломками, ловушками и сильной атмосферой подземелья. Более поздние части развивали формулу по-разному, но серия до сих пор в основном ассоциируется с оригинальной Shadowgate и её ремейками.</CustomColDescription>
+
+<CustomColDescription lang="pl">Shadowgate to fantasy linia gier przygodowych i logicznych studia Icom Simulations, początkowo wydana jako tytuł MacVenture, a później przeniesiona na systemy Nintendo i nowoczesne remaki. Jej kluczowe odsłony to Shadowgate (1987, Macintosh; później NES, Game Boy i inne porty komputerowe), Beyond Shadowgate (1993, TurboGrafx-CD), Shadowgate 64: Trials of the Four Towers (1999, N64) oraz Shadowgate (2014, Windows; później Switch, Xbox One, PS4).
+
+Oryginał z 1987 roku pozostaje najważniejszą grą serii, szczególnie dzięki wersji na NES, z pomieszczeniami w widoku pierwszoosobowym, zagadkami opartymi na ekwipunku, pułapkami i mocną atmosferą lochu. Późniejsze części rozwijały tę formułę na różne sposoby, ale seria nadal jest głównie kojarzona z oryginalnym Shadowgate i jego remake'ami.</CustomColDescription>
+
+<CustomColDescription lang="ja">Shadowgate は、Icom Simulations の fantasy adventure / puzzle ラインで、最初は MacVenture タイトルとして登場し、その後 Nintendo 系ハードや現代向け remake へ広がりました。主な作品は Shadowgate (1987, Macintosh; のちに NES, Game Boy, 各種 computer port)、Beyond Shadowgate (1993, TurboGrafx-CD)、Shadowgate 64: Trials of the Four Towers (1999, N64)、Shadowgate (2014, Windows; のちに Switch, Xbox One, PS4) です。
+
+1987 年の original は今もシリーズの landmark title であり、とくに NES 版によってよく知られています。first-person の room、inventory puzzle、trap、そして強い dungeon atmosphere が特徴です。後の作品群はさまざまな形で formula を広げましたが、シリーズは今も original Shadowgate とその remake を中心に語られています。</CustomColDescription>
+
+</variables>
+</theme>

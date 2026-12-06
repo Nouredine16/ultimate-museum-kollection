@@ -1,0 +1,44 @@
+<theme>
+<formatVersion>7</formatVersion>
+
+<customView name="detailed_fig" inherits="detailed" displayName="Detailed  (Figurine)">
+
+
+	<!-- ================== -->
+	<!--    GAME FIGURINE   -->
+	<!-- ================== -->
+	<image name="FigGameNameOrientationR, FigGameNameOrientationLFlipX, FigGameFamilyOrientationR, FigGameFamilyOrientationLFlipX" extra="true">
+		<pos>0.458333 0.501</pos>
+		<maxSize>0.280208 0.492</maxSize>
+	</image>
+
+
+
+	<!-- ============== -->
+	<!--    BOX IMAGE   -->
+	<!-- ============== -->
+	<image name="GameBox">
+		<visible>0</visible>
+    </image>
+
+
+
+	<!-- =============== -->
+	<!--    GAME IMAGE   -->
+	<!-- =============== -->
+	<image name="GameImage">
+		<pos>0.800000 0.260185</pos>
+		<maxSize>0.377083 0.482407</maxSize>
+	</image>
+
+
+
+	<!-- =============== -->
+	<!--    GAME VIDEO   -->
+	<!-- =============== -->
+	<container name="Container_GameVideo" extra="true">
+		<pos>0.800000 0.260185</pos>
+		<size>0.377083 0.482407</size>
+	</container>
+</customView>
+</theme>

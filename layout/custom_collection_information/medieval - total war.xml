@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Medieval - Total War</CustomColName>
+
+<CustomColReleaseDate>2002</CustomColReleaseDate>
+
+<CustomColManufacturer>Creative Assembly</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Medieval - Total War is the medieval branch of Creative Assembly’s strategy series, combining turn-based campaign management with real-time battles. The core titles are Medieval: Total War (2002) on PC, its Viking Invasion expansion, and Medieval II: Total War (2006) on Windows, later ported to macOS, Linux, iOS and Android, with Kingdoms (2007) as the main expansion for the second game.
+
+The collection is defined by dynastic politics, religion, crusades, sieges and large-scale historical warfare across Europe, North Africa and the Middle East. The main playable pillars remain Medieval: Total War (2002) and Medieval II: Total War (2006).</CustomColDescription>
+
+<CustomColDescription lang="fr">Medieval - Total War est la branche médiévale de la série de stratégie de Creative Assembly, combinant gestion de campagne au tour par tour et batailles en temps réel. Les titres centraux sont Medieval: Total War (2002) sur PC, son extension Viking Invasion, puis Medieval II: Total War (2006) sur Windows, ensuite porté sur macOS, Linux, iOS et Android, avec Kingdoms (2007) comme extension principale du second jeu.
+
+La collection se définit par la politique dynastique, la religion, les croisades, les sièges et la guerre historique à grande échelle à travers l’Europe, l’Afrique du Nord et le Moyen-Orient. Les deux piliers jouables restent Medieval: Total War (2002) et Medieval II: Total War (2006).</CustomColDescription>
+
+<CustomColDescription lang="es">Medieval - Total War es la rama medieval de la serie de estrategia de Creative Assembly, combinando gestión de campaña por turnos y batallas en tiempo real. Los títulos centrales son Medieval: Total War (2002) en PC, su expansión Viking Invasion, y Medieval II: Total War (2006) en Windows, más tarde adaptado a macOS, Linux, iOS y Android, con Kingdoms (2007) como la expansión principal del segundo juego.
+
+La colección se define por la política dinástica, la religión, las cruzadas, los asedios y la guerra histórica a gran escala a través de Europa, el norte de África y Oriente Medio. Los dos pilares jugables siguen siendo Medieval: Total War (2002) y Medieval II: Total War (2006).</CustomColDescription>
+
+<CustomColDescription lang="it">Medieval - Total War è il ramo medievale della serie strategica di Creative Assembly, che combina gestione della campagna a turni e battaglie in tempo reale. I titoli centrali sono Medieval: Total War (2002) su PC, la sua espansione Viking Invasion, e Medieval II: Total War (2006) su Windows, poi convertito su macOS, Linux, iOS e Android, con Kingdoms (2007) come espansione principale del secondo gioco.
+
+La raccolta si definisce per politica dinastica, religione, crociate, assedi e guerra storica su larga scala attraverso Europa, Nord Africa e Medio Oriente. I due pilastri giocabili restano Medieval: Total War (2002) e Medieval II: Total War (2006).</CustomColDescription>
+
+<CustomColDescription lang="pt">Medieval - Total War é o ramo medieval da série de estratégia da Creative Assembly, combinando gestão de campanha por turnos com batalhas em tempo real. Os títulos centrais são Medieval: Total War (2002) no PC, a sua expansão Viking Invasion, e Medieval II: Total War (2006) em Windows, mais tarde adaptado para macOS, Linux, iOS e Android, com Kingdoms (2007) como a principal expansão do segundo jogo.
+
+A coleção define-se por política dinástica, religião, cruzadas, cercos e guerra histórica em grande escala através da Europa, Norte de África e Médio Oriente. Os dois pilares jogáveis continuam a ser Medieval: Total War (2002) e Medieval II: Total War (2006).</CustomColDescription>
+
+<CustomColDescription lang="de">Medieval - Total War ist der mittelalterliche Zweig der Strategieserie von Creative Assembly und verbindet rundenbasierte Kampagnenverwaltung mit Echtzeitschlachten. Die zentralen Titel sind Medieval: Total War (2002) für PC, die Erweiterung Viking Invasion sowie Medieval II: Total War (2006) für Windows, später auch portiert auf macOS, Linux, iOS und Android, mit Kingdoms (2007) als wichtigster Erweiterung des zweiten Spiels.
+
+Die Sammlung wird durch dynastische Politik, Religion, Kreuzzüge, Belagerungen und groß angelegte historische Kriegsführung in Europa, Nordafrika und dem Nahen Osten geprägt. Die beiden spielbaren Hauptpfeiler bleiben Medieval: Total War (2002) und Medieval II: Total War (2006).</CustomColDescription>
+
+<CustomColDescription lang="ru">Medieval - Total War - это средневековая ветвь стратегической серии Creative Assembly, сочетающая пошаговое управление кампанией и сражения в реальном времени. Центральные игры - Medieval: Total War (2002) на PC, его дополнение Viking Invasion, а также Medieval II: Total War (2006) на Windows, позже перенесённая на macOS, Linux, iOS и Android, с Kingdoms (2007) как главным дополнением ко второй части.
+
+Коллекцию определяют династическая политика, религия, крестовые походы, осады и масштабная историческая война в Европе, Северной Африке и на Ближнем Востоке. Главными игровыми столпами остаются Medieval: Total War (2002) и Medieval II: Total War (2006).</CustomColDescription>
+
+<CustomColDescription lang="pl">Medieval - Total War to średniowieczna gałąź serii strategicznej Creative Assembly, łącząca turowe zarządzanie kampanią z bitwami w czasie rzeczywistym. Główne tytuły to Medieval: Total War (2002) na PC, jego dodatek Viking Invasion oraz Medieval II: Total War (2006) na Windows, później przeniesione także na macOS, Linux, iOS i Android, z Kingdoms (2007) jako głównym rozszerzeniem drugiej części.
+
+Kolekcję definiują polityka dynastyczna, religia, krucjaty, oblężenia i wielkoskalowa wojna historyczna obejmująca Europę, Afrykę Północną i Bliski Wschód. Dwoma głównymi filarami grywalnymi pozostają Medieval: Total War (2002) i Medieval II: Total War (2006).</CustomColDescription>
+
+<CustomColDescription lang="ja">Medieval - Total Warは、Creative Assemblyの戦略シリーズにおける中世系統で、ターン制のキャンペーン運営とリアルタイムバトルを組み合わせています。中心作品は、PCのMedieval: Total War (2002)、その拡張版Viking Invasion、そしてWindowsで発売され、のちにmacOS、Linux、iOS、Androidにも移植されたMedieval II: Total War (2006) で、Kingdoms (2007) は第2作の主要拡張版です。
+
+このコレクションは、王朝政治、宗教、十字軍、包囲戦、そしてヨーロッパ、北アフリカ、中東にまたがる大規模な歴史戦争によって特徴づけられます。ゲームとしての中心は、Medieval: Total War (2002) と Medieval II: Total War (2006) の2作です。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Nicky Boom</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Microids</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Nicky Boom is a small European platform line built around bright fantasy settings, side-scrolling action, and a more cartoon-like style than many other computer platform games of the early 1990s. Created by Microids, it is mainly associated with the Amiga, Atari ST, and DOS era, and with a short two-game run rather than a large long-term series.
+
+Its core titles are Nicky Boom (1992, Amiga / Atari ST / DOS) and Nicky 2, also known as Nicky Boom 2 (1993, Amiga / Atari ST / DOS). The first game remains the main reference point for the name, while the sequel represents the only real follow-up before the line faded as a small early-1990s platform series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Nicky Boom est une petite série européenne de jeux de plateformes construite autour d’univers fantasy colorés, d’une action en défilement horizontal, et d’un style plus cartoon que beaucoup d’autres jeux de plateformes sur micro du début des années 1990. Créée par Microids, elle est surtout associée à l’époque Amiga, Atari ST et DOS, ainsi qu’à une courte existence de deux jeux plutôt qu’à une grande série sur la durée.
+
+Ses titres centraux sont Nicky Boom (1992, Amiga / Atari ST / DOS) et Nicky 2, aussi connu sous le nom de Nicky Boom 2 (1993, Amiga / Atari ST / DOS). Le premier jeu reste la référence principale du nom, tandis que la suite constitue le seul véritable prolongement avant que la licence ne disparaisse comme petite série de plateformes du début des années 1990.</CustomColDescription>
+
+<CustomColDescription lang="es">Nicky Boom es una pequeña serie europea de plataformas construida en torno a escenarios de fantasía coloridos, acción de desplazamiento lateral y un estilo más caricaturesco que muchos otros juegos de plataformas para ordenador de comienzos de los años 1990. Creada por Microids, se asocia sobre todo con la era de Amiga, Atari ST y DOS, y con una trayectoria corta de solo dos juegos en lugar de una gran serie de largo recorrido.
+
+Sus títulos centrales son Nicky Boom (1992, Amiga / Atari ST / DOS) y Nicky 2, también conocido como Nicky Boom 2 (1993, Amiga / Atari ST / DOS). El primer juego sigue siendo la referencia principal del nombre, mientras que la secuela representa el único seguimiento real antes de que la línea desapareciera como una pequeña serie de plataformas de principios de los años 1990.</CustomColDescription>
+
+<CustomColDescription lang="it">Nicky Boom è una piccola serie europea di platform costruita attorno a mondi fantasy colorati, azione a scorrimento laterale e uno stile più cartoonesco rispetto a molti altri giochi di piattaforme per computer dei primi anni 1990. Creata da Microids, è soprattutto associata all’epoca Amiga, Atari ST e DOS, e a una breve corsa di due giochi piuttosto che a una grande serie di lunga durata.
+
+I suoi titoli centrali sono Nicky Boom (1992, Amiga / Atari ST / DOS) e Nicky 2, noto anche come Nicky Boom 2 (1993, Amiga / Atari ST / DOS). Il primo gioco resta il principale punto di riferimento del nome, mentre il seguito rappresenta l’unico vero proseguimento prima che la linea svanisse come piccola serie platform dei primi anni 1990.</CustomColDescription>
+
+<CustomColDescription lang="pt">Nicky Boom é uma pequena série europeia de plataformas construída em torno de cenários de fantasia coloridos, ação de deslocamento lateral e um estilo mais cartunesco do que muitos outros jogos de plataformas para computador do início dos anos 1990. Criada pela Microids, está sobretudo associada à era Amiga, Atari ST e DOS, e a uma curta trajetória de dois jogos em vez de uma grande série de longa duração.
+
+Os seus títulos centrais são Nicky Boom (1992, Amiga / Atari ST / DOS) e Nicky 2, também conhecido como Nicky Boom 2 (1993, Amiga / Atari ST / DOS). O primeiro jogo continua a ser a principal referência do nome, enquanto a sequela representa o único verdadeiro seguimento antes de a linha desaparecer como uma pequena série de plataformas do início dos anos 1990.</CustomColDescription>
+
+<CustomColDescription lang="de">Nicky Boom ist eine kleine europäische Jump-’n’-Run-Reihe, die auf farbenfrohe Fantasy-Welten, seitlich scrollende Action und einen cartoonhafteren Stil als viele andere Computer-Plattformspiele der frühen 1990er-Jahre setzt. Entwickelt von Microids, ist sie vor allem mit der Amiga-, Atari-ST- und DOS-Ära sowie mit einem kurzen Lauf von nur zwei Spielen statt einer langen großen Serie verbunden.
+
+Zu ihren zentralen Titeln gehören Nicky Boom (1992, Amiga / Atari ST / DOS) und Nicky 2, auch bekannt als Nicky Boom 2 (1993, Amiga / Atari ST / DOS). Das erste Spiel bleibt der wichtigste Bezugspunkt des Namens, während die Fortsetzung die einzige wirkliche Weiterführung darstellt, bevor die Reihe als kleine Plattformserie der frühen 1990er-Jahre verschwand.</CustomColDescription>
+
+<CustomColDescription lang="ru">Nicky Boom - это небольшая европейская платформенная серия, построенная вокруг ярких фэнтезийных миров, сайд-скроллингового экшена и более мультяшного стиля, чем у многих других компьютерных платформеров начала 1990-х. Созданная Microids, она главным образом связана с эпохой Amiga, Atari ST и DOS, а также с короткой историей из двух игр, а не с большой долгой серией.
+
+Её основные игры - Nicky Boom (1992, Amiga / Atari ST / DOS) и Nicky 2, также известная как Nicky Boom 2 (1993, Amiga / Atari ST / DOS). Первая игра остаётся главным ориентиром для этого названия, тогда как продолжение стало единственным настоящим развитием серии перед тем, как она исчезла как небольшая платформенная линия начала 1990-х.</CustomColDescription>
+
+<CustomColDescription lang="pl">Nicky Boom to niewielka europejska seria platformowa oparta na barwnych światach fantasy, bocznie przewijanej akcji i bardziej kreskówkowym stylu niż wiele innych komputerowych platformówek z początku lat 1990. Stworzona przez Microids, jest przede wszystkim kojarzona z erą Amigi, Atari ST i DOS-u oraz z krótkim dorobkiem dwóch gier zamiast dużej, długotrwałej serii.
+
+Jej główne tytuły to Nicky Boom (1992, Amiga / Atari ST / DOS) oraz Nicky 2, znane również jako Nicky Boom 2 (1993, Amiga / Atari ST / DOS). Pierwsza gra pozostaje głównym punktem odniesienia dla tej nazwy, podczas gdy kontynuacja była jedynym prawdziwym rozwinięciem, zanim linia zniknęła jako mała seria platformowa z początku lat 1990.</CustomColDescription>
+
+<CustomColDescription lang="ja">Nicky Boomは、カラフルなファンタジー世界、横スクロールアクション、そして1990年代初頭の多くのコンピュータ向けプラットフォームゲームよりも漫画調の強い作風を軸にした、小規模なヨーロッパ系プラットフォームシリーズです。Microidsによって作られ、主にAmiga、Atari ST、DOS時代と結び付いており、大きく長く続いたシリーズではなく2作だけの短い展開で知られています。
+
+中心となる作品は、Nicky Boom (1992, Amiga / Atari ST / DOS) と、Nicky Boom 2としても知られる Nicky 2 (1993, Amiga / Atari ST / DOS) です。初代作がこの名前の中心的な代表作であり、続編はその唯一の本格的な後継作として位置付けられていますが、その後シリーズは1990年代初頭の小規模なプラットフォーム作品群のひとつとして姿を消しました。</CustomColDescription>
+
+</variables>
+</theme>

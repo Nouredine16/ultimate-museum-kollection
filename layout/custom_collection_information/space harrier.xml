@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Space Harrier</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Space Harrier is SEGA’s rail shooter series, built around fast pseudo-3D flight, surreal fantasy settings and Yu Suzuki’s early “taikan” arcade design. It began with Space Harrier (1985, arcade), then expanded to home systems with major ports and the stereoscopic spin-off Space Harrier 3-D (1988, Master System).
+
+The main sequel was Space Harrier II (1988, Mega Drive), which kept the same behind-the-back shooting style for SEGA’s new 16-bit console. Much later, Planet Harriers (2000, arcade on Sega Hikaru) revived the formula in 3D, making the series less a long continuous line than a set of landmark SEGA rail shooters across different hardware eras.</CustomColDescription>
+
+<CustomColDescription lang="fr">Space Harrier est la série de rail shooters de SEGA, construite autour d’un vol pseudo-3D rapide, d’un univers fantasy surréaliste et du premier design arcade “taikan” de Yu Suzuki. Elle a commencé avec Space Harrier (1985, arcade), puis s’est étendue aux systèmes domestiques avec de nombreux portages et le spin-off stéréoscopique Space Harrier 3-D (1988, Master System).
+
+Sa suite principale est Space Harrier II (1988, Mega Drive), qui a repris le même style de tir vu de dos sur la nouvelle console 16-bit de SEGA. Bien plus tard, Planet Harriers (2000, arcade sur Sega Hikaru) a relancé la formule en 3D, faisant de la série moins une lignée continue qu’un ensemble de rail shooters marquants à travers plusieurs générations de hardware.</CustomColDescription>
+
+<CustomColDescription lang="es">Space Harrier es la serie de rail shooters de SEGA, construida alrededor de un vuelo pseudo-3D rápido, escenarios de fantasía surrealista y el temprano diseño arcade “taikan” de Yu Suzuki. Comenzó con Space Harrier (1985, arcade), y luego se expandió a sistemas domésticos con conversiones importantes y el spin-off estereoscópico Space Harrier 3-D (1988, Master System).
+
+La secuela principal fue Space Harrier II (1988, Mega Drive), que mantuvo el mismo estilo de disparo desde detrás del personaje para la nueva consola de 16 bits de SEGA. Mucho más tarde, Planet Harriers (2000, arcade en Sega Hikaru) revivió la fórmula en 3D, haciendo que la serie se vea menos como una línea continua y más como un conjunto de rail shooters emblemáticos a través de distintas eras de hardware.</CustomColDescription>
+
+<CustomColDescription lang="it">Space Harrier è la serie di rail shooter di SEGA, costruita attorno a un volo pseudo-3D veloce, ambientazioni fantasy surreali e al primo design arcade “taikan” di Yu Suzuki. Iniziň con Space Harrier (1985, arcade), poi si espanse sui sistemi domestici con conversioni importanti e con lo spin-off stereoscopico Space Harrier 3-D (1988, Master System).
+
+Il seguito principale fu Space Harrier II (1988, Mega Drive), che mantenne lo stesso stile di tiro alle spalle del personaggio sulla nuova console 16-bit di SEGA. Molto più tardi, Planet Harriers (2000, arcade su Sega Hikaru) rilanciò la formula in 3D, rendendo la serie meno una linea continua e più un insieme di rail shooter simbolici attraverso diverse ere hardware.</CustomColDescription>
+
+<CustomColDescription lang="pt">Space Harrier é a série de rail shooters da SEGA, construída em torno de voo pseudo-3D rápido, cenários de fantasia surreal e do primeiro design arcade “taikan” de Yu Suzuki. Começou com Space Harrier (1985, arcade), e depois expandiu-se para sistemas domésticos com ports importantes e o spin-off estereoscópico Space Harrier 3-D (1988, Master System).
+
+A continuação principal foi Space Harrier II (1988, Mega Drive), que manteve o mesmo estilo de tiro visto por trás da personagem na nova consola 16-bit da SEGA. Muito mais tarde, Planet Harriers (2000, arcade em Sega Hikaru) reviveu a fórmula em 3D, fazendo da série menos uma linha contínua e mais um conjunto de rail shooters marcantes através de diferentes eras de hardware.</CustomColDescription>
+
+<CustomColDescription lang="de">Space Harrier ist SEGAs Rail-Shooter-Reihe, aufgebaut um schnellen Pseudo-3D-Flug, surreale Fantasy-Schauplätze und Yu Suzukis frühes “taikan”-Arcade-Design. Sie begann mit Space Harrier (1985, Arcade) und wurde später mit wichtigen Umsetzungen für Heimsysteme sowie dem stereoskopischen Spin-off Space Harrier 3-D (1988, Master System) erweitert.
+
+Der wichtigste Nachfolger war Space Harrier II (1988, Mega Drive), das denselben Shooter-Stil mit Blick von hinten für SEGAs neue 16-Bit-Konsole beibehielt. Viel später belebte Planet Harriers (2000, Arcade auf Sega Hikaru) die Formel in 3D wieder, wodurch die Reihe weniger wie eine durchgehende Linie wirkt als wie eine Sammlung markanter SEGA-Rail-Shooter über verschiedene Hardware-Epochen hinweg.</CustomColDescription>
+
+<CustomColDescription lang="ru">Space Harrier - это серия rail shooter от SEGA, построенная вокруг быстрого псевдо-3D-полёта, сюрреалистических fantasy-декораций и раннего аркадного дизайна “taikan” от Yu Suzuki. Она началась с Space Harrier (1985, arcade), а затем расширилась на домашние системы через крупные порты и стереоскопический spin-off Space Harrier 3-D (1988, Master System).
+
+Главным продолжением стала Space Harrier II (1988, Mega Drive), сохранившая тот же стиль стрельбы с видом из-за спины на новой 16-bit-консоли SEGA. Намного позже Planet Harriers (2000, arcade на Sega Hikaru) возродила формулу в 3D, сделав серию не столько непрерывной линией, сколько набором знаковых rail shooter от SEGA в разных поколениях hardware.</CustomColDescription>
+
+<CustomColDescription lang="pl">Space Harrier to seria rail shooterów od SEGA, zbudowana wokół szybkiego pseudo-3D lotu, surrealistycznych realiów fantasy i wczesnego arcade’owego projektu “taikan” Yu Suzukiego. Zaczęła się od Space Harrier (1985, arcade), a później rozszerzyła się na domowe systemy dzięki ważnym portom i stereoskopowemu spin-offowi Space Harrier 3-D (1988, Master System).
+
+Główną kontynuacją było Space Harrier II (1988, Mega Drive), które zachowało ten sam styl strzelania zza pleców bohatera na nowej 16-bitowej konsoli SEGA. Dużo później Planet Harriers (2000, arcade na Sega Hikaru) ożywiło tę formułę w 3D, sprawiając, że seria jest mniej ciągłą linią, a bardziej zbiorem charakterystycznych rail shooterów SEGA z różnych epok hardware’u.</CustomColDescription>
+
+<CustomColDescription lang="ja">Space Harrierは、高速な疑似3D飛行、シュールなファンタジー世界、そしてYu Suzukiの初期“taikan”アーケード設計を軸にしたSEGAのレールシューティングシリーズです。Space Harrier (1985, arcade) から始まり、その後は主要な家庭用移植版や立体視スピンオフのSpace Harrier 3-D (1988, Master System) へ広がりました。
+
+主な続編はSpace Harrier II (1988, Mega Drive) で、SEGAの新しい16-bit機向けに同じ背面視点シューティングを受け継ぎました。さらにかなり後になって、Planet Harriers (2000, arcade on Sega Hikaru) が3Dでこの路線を復活させ、シリーズは長い連続作品群というより、異なるhardware時代にまたがるSEGAの代表的なレールシューティング群として見られています。</CustomColDescription>
+
+</variables>
+</theme>

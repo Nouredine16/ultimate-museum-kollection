@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Off Road / Super Off Road</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Leland Corporation</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Off Road is a racing line built around dirt-track trucks, arcade handling, and vehicle upgrades rather than realistic simulation. It is mainly associated with Leland and later Midway, starting with Ivan "Ironman" Stewart's Super Off Road in 1989 and then continuing through a small number of sequels and revivals instead of a long annual franchise.
+
+Its main titles are Ivan "Ironman" Stewart's Super Off Road / Super Off Road (1989, Arcade, later many home versions including NES / Mega Drive / SNES / Game Boy / Master System / DOS / Amiga / Atari ST), Super Off Road: The Baja (1993, SNES), and Off Road Challenge (1997, Arcade, later N64). The original game remains the clear reference point for the name, while Off Road Challenge is the other major later branch of the series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Off Road est une série de course construite autour de camions sur pistes en terre, d’une conduite arcade, et d’améliorations de véhicules plutôt que d’une simulation réaliste. Elle est surtout associée à Leland puis plus tard à Midway, en commençant avec Ivan "Ironman" Stewart's Super Off Road en 1989 avant de continuer à travers un petit nombre de suites et de relances plutôt qu’une franchise annuelle sur la durée.
+
+Ses principaux titres sont Ivan "Ironman" Stewart's Super Off Road / Super Off Road (1989, Arcade, puis de nombreuses versions domestiques incluant NES / Mega Drive / SNES / Game Boy / Master System / DOS / Amiga / Atari ST), Super Off Road: The Baja (1993, SNES), et Off Road Challenge (1997, Arcade, puis N64). Le jeu d’origine reste la référence la plus claire du nom, tandis que Off Road Challenge représente l’autre grande branche plus tardive de la série.</CustomColDescription>
+
+<CustomColDescription lang="es">Off Road es una serie de carreras construida en torno a camiones de pista de tierra, conducción arcade y mejoras de vehículos más que a una simulación realista. Se asocia sobre todo con Leland y más tarde con Midway, comenzando con Ivan "Ironman" Stewart's Super Off Road en 1989 y continuando después a través de un pequeño número de secuelas y regresos en lugar de una franquicia anual de larga duración.
+
+Sus títulos principales son Ivan "Ironman" Stewart's Super Off Road / Super Off Road (1989, Arcade, más tarde con muchas versiones domésticas incluyendo NES / Mega Drive / SNES / Game Boy / Master System / DOS / Amiga / Atari ST), Super Off Road: The Baja (1993, SNES), y Off Road Challenge (1997, Arcade, más tarde N64). El juego original sigue siendo la referencia más clara del nombre, mientras que Off Road Challenge representa la otra gran rama posterior de la serie.</CustomColDescription>
+
+<CustomColDescription lang="it">Off Road è una serie di corse costruita attorno a camion su piste sterrate, guida arcade e potenziamenti dei veicoli più che a una simulazione realistica. È soprattutto associata a Leland e più tardi a Midway, iniziando con Ivan "Ironman" Stewart's Super Off Road nel 1989 e proseguendo poi attraverso un piccolo numero di seguiti e rilanci invece che come una lunga franchise annuale.
+
+I suoi titoli principali sono Ivan "Ironman" Stewart's Super Off Road / Super Off Road (1989, Arcade, poi con molte versioni domestiche incluse NES / Mega Drive / SNES / Game Boy / Master System / DOS / Amiga / Atari ST), Super Off Road: The Baja (1993, SNES), e Off Road Challenge (1997, Arcade, poi N64). Il gioco originale resta il punto di riferimento più chiaro del nome, mentre Off Road Challenge rappresenta l’altra grande diramazione successiva della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Off Road é uma série de corridas construída em torno de camiões em pistas de terra, condução arcade e melhorias de veículos em vez de simulação realista. Está sobretudo associada à Leland e mais tarde à Midway, começando com Ivan "Ironman" Stewart's Super Off Road em 1989 e continuando depois através de um pequeno número de sequelas e regressos em vez de uma longa franquia anual.
+
+Os seus títulos principais são Ivan "Ironman" Stewart's Super Off Road / Super Off Road (1989, Arcade, mais tarde com muitas versões domésticas incluindo NES / Mega Drive / SNES / Game Boy / Master System / DOS / Amiga / Atari ST), Super Off Road: The Baja (1993, SNES), e Off Road Challenge (1997, Arcade, mais tarde N64). O jogo original continua a ser a referência mais clara do nome, enquanto Off Road Challenge representa o outro grande ramo posterior da série.</CustomColDescription>
+
+<CustomColDescription lang="de">Off Road ist eine Rennspielreihe, die auf Dirt-Track-Trucks, Arcade-Fahrgefühl und Fahrzeug-Upgrades statt auf realistische Simulation setzt. Sie ist vor allem mit Leland und später Midway verbunden, beginnt 1989 mit Ivan "Ironman" Stewart's Super Off Road und wurde dann durch eine kleine Zahl von Fortsetzungen und Wiederbelebungen weitergeführt statt als lange jährliche Franchise.
+
+Zu den Haupttiteln gehören Ivan "Ironman" Stewart's Super Off Road / Super Off Road (1989, Arcade, später viele Heimversionen einschließlich NES / Mega Drive / SNES / Game Boy / Master System / DOS / Amiga / Atari ST), Super Off Road: The Baja (1993, SNES) und Off Road Challenge (1997, Arcade, später N64). Das Originalspiel bleibt der klarste Bezugspunkt des Namens, während Off Road Challenge den anderen großen späteren Zweig der Reihe darstellt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Off Road - это гоночная серия, построенная вокруг грузовиков на грунтовых трассах, аркадного управления и улучшений машин, а не реалистичной симуляции. Она главным образом связана с Leland и позже с Midway, начинаясь с Ivan "Ironman" Stewart's Super Off Road в 1989 году и продолжаясь затем через небольшое число продолжений и возрождений, а не как длинная ежегодная франшиза.
+
+Её основные игры - Ivan "Ironman" Stewart's Super Off Road / Super Off Road (1989, Arcade, позже множество домашних версий включая NES / Mega Drive / SNES / Game Boy / Master System / DOS / Amiga / Atari ST), Super Off Road: The Baja (1993, SNES) и Off Road Challenge (1997, Arcade, позже N64). Оригинальная игра остаётся самым ясным ориентиром для этого названия, тогда как Off Road Challenge представляет другую большую более позднюю ветвь серии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Off Road to seria wyścigowa oparta na ciężarówkach jeżdżących po ziemnych torach, zręcznościowym modelu jazdy i ulepszeniach pojazdów zamiast realistycznej symulacji. Najmocniej kojarzy się z Leland, a później z Midway, zaczynając od Ivan "Ironman" Stewart's Super Off Road w 1989 roku i kontynuując potem przez niewielką liczbę kontynuacji oraz powrotów zamiast jako długa coroczna franczyza.
+
+Jej główne tytuły to Ivan "Ironman" Stewart's Super Off Road / Super Off Road (1989, Arcade, później wiele wersji domowych, w tym NES / Mega Drive / SNES / Game Boy / Master System / DOS / Amiga / Atari ST), Super Off Road: The Baja (1993, SNES) oraz Off Road Challenge (1997, Arcade, później N64). Oryginalna gra pozostaje najczytelniejszym punktem odniesienia dla tej nazwy, podczas gdy Off Road Challenge reprezentuje drugą dużą późniejszą gałąź serii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Off Roadは、リアルなシミュレーションではなく、ダートトラックのトラックレース、アーケード的な操作感、そして車両の強化要素を軸にしたレースゲーム系統です。主にLeland、そして後にはMidwayと結び付いており、1989年の Ivan "Ironman" Stewart's Super Off Road から始まり、長い年刊シリーズではなく、少数の続編や再展開によって受け継がれていきました。
+
+主な作品は、Ivan "Ironman" Stewart's Super Off Road / Super Off Road (1989, Arcade、その後 NES / Mega Drive / SNES / Game Boy / Master System / DOS / Amiga / Atari ST など多くの家庭用版)、Super Off Road: The Baja (1993, SNES)、そして Off Road Challenge (1997, Arcade、その後 N64) です。初代作がこの名前の最も明確な代表作であり、Off Road Challenge はもうひとつの大きな後期分岐として位置付けられます。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mafia</CustomColName>
+
+<CustomColReleaseDate>2002</CustomColReleaseDate>
+
+<CustomColManufacturer>Illusion Softworks</CustomColManufacturer>
+
+<CustomColRegion>cz</CustomColRegion>
+
+<CustomColDescription>Mafia is a crime action series originally created by Illusion Softworks, later 2K Czech, and known for period settings, driving, gunfights and a more grounded mob drama tone than most open-world crime games. The key titles are Mafia (2002) on Windows, later PS2 and Xbox, Mafia II (2010) on PC, PS3 and Xbox 360, Mafia III (2016) on PC, PS4 and Xbox One, and Mafia: Definitive Edition (2020) on PC, PS4 and Xbox One.
+
+The series is especially tied to fictional cities inspired by American history, from 1930s Lost Heaven to 1940s-1950s Empire Bay and 1968 New Bordeaux. The original Mafia (2002) and Mafia II (2010) remain the core entries, with Mafia: Definitive Edition (2020) serving as the modern remake of the first game.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mafia est une série d’action criminelle créée à l’origine par Illusion Softworks, puis reprise sous le nom 2K Czech, et connue pour ses cadres historiques, sa conduite, ses fusillades et son ton de drame mafieux plus posé que la plupart des jeux criminels en monde ouvert. Les titres principaux sont Mafia (2002) sur Windows, puis PS2 et Xbox, Mafia II (2010) sur PC, PS3 et Xbox 360, Mafia III (2016) sur PC, PS4 et Xbox One, et Mafia: Definitive Edition (2020) sur PC, PS4 et Xbox One.
+
+La série est particulièrement liée à des villes fictives inspirées de l’histoire américaine, de Lost Heaven dans les années 1930 à Empire Bay dans les années 1940-1950, puis New Bordeaux en 1968. Le Mafia original (2002) et Mafia II (2010) restent les épisodes centraux, tandis que Mafia: Definitive Edition (2020) sert de remake moderne du premier jeu.</CustomColDescription>
+
+<CustomColDescription lang="es">Mafia es una serie de acción criminal creada originalmente por Illusion Softworks, más tarde 2K Czech, y conocida por sus ambientaciones de época, conducción, tiroteos y un tono de drama mafioso más sobrio que la mayoría de los juegos criminales de mundo abierto. Los títulos principales son Mafia (2002) en Windows, más tarde en PS2 y Xbox, Mafia II (2010) en PC, PS3 y Xbox 360, Mafia III (2016) en PC, PS4 y Xbox One, y Mafia: Definitive Edition (2020) en PC, PS4 y Xbox One.
+
+La serie está especialmente ligada a ciudades ficticias inspiradas en la historia de Estados Unidos, desde Lost Heaven en los años 1930 hasta Empire Bay en los años 1940-1950 y New Bordeaux en 1968. El Mafia original (2002) y Mafia II (2010) siguen siendo las entregas centrales, mientras que Mafia: Definitive Edition (2020) actúa como el remake moderno del primer juego.</CustomColDescription>
+
+<CustomColDescription lang="it">Mafia è una serie action crime creata originariamente da Illusion Softworks, poi 2K Czech, e nota per le sue ambientazioni d’epoca, la guida, le sparatorie e un tono da dramma mafioso più realistico rispetto alla maggior parte dei giochi crime open world. I titoli principali sono Mafia (2002) su Windows, poi PS2 e Xbox, Mafia II (2010) su PC, PS3 e Xbox 360, Mafia III (2016) su PC, PS4 e Xbox One, e Mafia: Definitive Edition (2020) su PC, PS4 e Xbox One.
+
+La serie è particolarmente legata a città fittizie ispirate alla storia americana, dalla Lost Heaven degli anni 1930 alla Empire Bay degli anni 1940-1950, fino alla New Bordeaux del 1968. L’originale Mafia (2002) e Mafia II (2010) restano gli episodi centrali, mentre Mafia: Definitive Edition (2020) funge da remake moderno del primo gioco.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mafia é uma série de ação criminal criada originalmente pela Illusion Softworks, mais tarde 2K Czech, e conhecida pelos seus cenários de época, condução, tiroteios e por um tom de drama mafioso mais contido do que a maioria dos jogos criminais de mundo aberto. Os títulos principais são Mafia (2002) em Windows, mais tarde em PS2 e Xbox, Mafia II (2010) em PC, PS3 e Xbox 360, Mafia III (2016) em PC, PS4 e Xbox One, e Mafia: Definitive Edition (2020) em PC, PS4 e Xbox One.
+
+A série está especialmente ligada a cidades fictícias inspiradas na história dos Estados Unidos, desde Lost Heaven nos anos 1930 até Empire Bay nos anos 1940-1950 e New Bordeaux em 1968. O Mafia original (2002) e Mafia II (2010) continuam a ser as entradas centrais, enquanto Mafia: Definitive Edition (2020) serve como o remake moderno do primeiro jogo.</CustomColDescription>
+
+<CustomColDescription lang="de">Mafia ist eine Crime-Action-Reihe, die ursprünglich von Illusion Softworks, später 2K Czech, entwickelt wurde und für ihre historischen Settings, Fahrpassagen, Schusswechsel und einen geerdeteren Mafia-Drama-Ton als die meisten Open-World-Krimispiele bekannt ist. Die wichtigsten Titel sind Mafia (2002) für Windows, später auch für PS2 und Xbox, Mafia II (2010) für PC, PS3 und Xbox 360, Mafia III (2016) für PC, PS4 und Xbox One sowie Mafia: Definitive Edition (2020) für PC, PS4 und Xbox One.
+
+Die Reihe ist eng mit fiktiven Städten verbunden, die von der amerikanischen Geschichte inspiriert sind, von Lost Heaven der 1930er Jahre über Empire Bay der 1940er-1950er bis zu New Bordeaux im Jahr 1968. Das originale Mafia (2002) und Mafia II (2010) bleiben die Kerneinträge, während Mafia: Definitive Edition (2020) als modernes Remake des ersten Spiels dient.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mafia - это криминальная action-серия, изначально созданная Illusion Softworks, позднее 2K Czech, и известная своими историческими эпохами, вождением, перестрелками и более приземленным тоном мафиозной драмы, чем у большинства криминальных игр с открытым миром. Основные игры серии - Mafia (2002) на Windows, позже на PS2 и Xbox, Mafia II (2010) на PC, PS3 и Xbox 360, Mafia III (2016) на PC, PS4 и Xbox One, а также Mafia: Definitive Edition (2020) на PC, PS4 и Xbox One.
+
+Серия особенно связана с вымышленными городами, вдохновленными американской историей: от Lost Heaven 1930-х годов до Empire Bay 1940-х-1950-х и New Bordeaux 1968 года. Оригинальная Mafia (2002) и Mafia II (2010) остаются центральными частями, а Mafia: Definitive Edition (2020) выступает современным ремейком первой игры.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mafia to seria kryminalnych gier akcji stworzona pierwotnie przez Illusion Softworks, później 2K Czech, znana z historycznych realiów, jazdy samochodem, strzelanin i bardziej stonowanego tonu mafijnego dramatu niż w większości otwartoświatowych gier kryminalnych. Najważniejsze tytuły to Mafia (2002) na Windows, później także na PS2 i Xbox, Mafia II (2010) na PC, PS3 i Xbox 360, Mafia III (2016) na PC, PS4 i Xbox One oraz Mafia: Definitive Edition (2020) na PC, PS4 i Xbox One.
+
+Seria jest szczególnie związana z fikcyjnymi miastami inspirowanymi historią Stanów Zjednoczonych, od Lost Heaven lat 1930 po Empire Bay lat 1940-1950 i New Bordeaux z 1968 roku. Oryginalne Mafia (2002) i Mafia II (2010) pozostają kluczowymi odsłonami, a Mafia: Definitive Edition (2020) pełni rolę nowoczesnego remake’u pierwszej gry.</CustomColDescription>
+
+<CustomColDescription lang="ja">Mafiaは、もともとIllusion Softworks、のちに2K Czechが手がけたクライムアクションシリーズで、時代設定、ドライビング、銃撃戦、そして多くのオープンワールド犯罪ゲームよりも地に足のついたマフィア劇として知られています。主要作品は、Windows、のちにPS2とXboxで展開されたMafia (2002)、PC、PS3、Xbox 360のMafia II (2010)、PC、PS4、Xbox OneのMafia III (2016)、そしてPC、PS4、Xbox OneのMafia: Definitive Edition (2020) です。
+
+このシリーズは、1930年代のLost Heaven、1940年代-1950年代のEmpire Bay、1968年のNew Bordeauxなど、アメリカ史に着想を得た架空都市と強く結び付いています。中心となるのは初代Mafia (2002) と Mafia II (2010) で、Mafia: Definitive Edition (2020) は第1作の現代的なリメイクにあたります。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Icewind Dale</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Black Isle Studios</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Icewind Dale is a computer role-playing series by Black Isle Studios, built around a custom party, tactical real-time-with-pause combat, and the frozen Forgotten Realms setting. It began with Icewind Dale (2000) on PC, expanded with Heart of Winter (2001) and Trials of the Luremaster, then continued with Icewind Dale II (2002), while Icewind Dale: Enhanced Edition (2014) later brought the first game and its expansions to modern systems.
+
+The series is best known for its combat-heavy Infinity Engine design, its six-character party structure, and its setting around Ten-Towns and the Spine of the World. The original Icewind Dale and Icewind Dale II are the key titles.</CustomColDescription>
+
+<CustomColDescription lang="fr">Icewind Dale est une série de jeux de rôle sur ordinateur par Black Isle Studios, construite autour d'un groupe personnalisé, de combats tactiques en temps réel avec pause, et du cadre glacé des Forgotten Realms. Elle débute avec Icewind Dale (2000) sur PC, s'étend avec Heart of Winter (2001) et Trials of the Luremaster, puis continue avec Icewind Dale II (2002), tandis que Icewind Dale: Enhanced Edition (2014) ramène plus tard le premier jeu et ses extensions sur des systèmes modernes.
+
+La série est surtout connue pour son Infinity Engine très orienté combat, sa structure à six personnages, et son cadre autour de Ten-Towns et de la Spine of the World. Le premier Icewind Dale et Icewind Dale II en sont les titres clés.</CustomColDescription>
+
+<CustomColDescription lang="es">Icewind Dale es una serie de juegos de rol para ordenador de Black Isle Studios, construida alrededor de un grupo personalizado, combate táctico en tiempo real con pausa y el entorno helado de Forgotten Realms. Comenzó con Icewind Dale (2000) en PC, se amplió con Heart of Winter (2001) y Trials of the Luremaster, luego continuó con Icewind Dale II (2002), mientras que Icewind Dale: Enhanced Edition (2014) llevó más tarde el primer juego y sus expansiones a sistemas modernos.
+
+La serie es más conocida por su diseño con Infinity Engine centrado en el combate, su estructura de grupo de seis personajes y su ambientación en Ten-Towns y la Spine of the World. El Icewind Dale original y Icewind Dale II son los títulos clave.</CustomColDescription>
+
+<CustomColDescription lang="it">Icewind Dale è una serie di giochi di ruolo per computer di Black Isle Studios, costruita attorno a un gruppo personalizzato, combattimento tattico in tempo reale con pausa e all'ambientazione gelida dei Forgotten Realms. Iniziò con Icewind Dale (2000) su PC, si ampliò con Heart of Winter (2001) e Trials of the Luremaster, poi continuò con Icewind Dale II (2002), mentre Icewind Dale: Enhanced Edition (2014) riportò più tardi il primo gioco e le sue espansioni sui sistemi moderni.
+
+La serie è ricordata soprattutto per il suo Infinity Engine molto orientato al combattimento, la struttura del gruppo a sei personaggi e l'ambientazione attorno a Ten-Towns e alla Spine of the World. L'Icewind Dale originale e Icewind Dale II sono i titoli chiave.</CustomColDescription>
+
+<CustomColDescription lang="pt">Icewind Dale é uma série de jogos de RPG para computador da Black Isle Studios, construída em torno de um grupo personalizado, combate tático em tempo real com pausa e o cenário gelado de Forgotten Realms. Começou com Icewind Dale (2000) no PC, expandiu-se com Heart of Winter (2001) e Trials of the Luremaster, depois continuou com Icewind Dale II (2002), enquanto Icewind Dale: Enhanced Edition (2014) levou mais tarde o primeiro jogo e suas expansões para sistemas modernos.
+
+A série é mais conhecida por seu Infinity Engine focado em combate, sua estrutura de grupo com seis personagens e seu cenário em torno de Ten-Towns e da Spine of the World. O Icewind Dale original e Icewind Dale II são os títulos principais.</CustomColDescription>
+
+<CustomColDescription lang="de">Icewind Dale ist eine Computer-Rollenspielreihe von Black Isle Studios, die auf eine frei erstellte Gruppe, taktische Echtzeitkämpfe mit Pause und das eisige Forgotten-Realms-Setting setzt. Sie begann mit Icewind Dale (2000) auf PC, wurde mit Heart of Winter (2001) und Trials of the Luremaster erweitert und mit Icewind Dale II (2002) fortgesetzt, während Icewind Dale: Enhanced Edition (2014) das erste Spiel und seine Erweiterungen später auf moderne Systeme brachte.
+
+Die Reihe ist vor allem für ihr kampforientiertes Infinity-Engine-Design, ihre Gruppe aus sechs Charakteren und ihr Setting rund um Ten-Towns und die Spine of the World bekannt. Das ursprüngliche Icewind Dale und Icewind Dale II sind die wichtigsten Titel.</CustomColDescription>
+
+<CustomColDescription lang="ru">Icewind Dale - это серия компьютерных ролевых игр от Black Isle Studios, построенная вокруг собственного отряда, тактических боев в реальном времени с паузой и ледяного сеттинга Forgotten Realms. Серия началась с Icewind Dale (2000) на PC, затем расширилась за счет Heart of Winter (2001) и Trials of the Luremaster, после чего вышла Icewind Dale II (2002), а Icewind Dale: Enhanced Edition (2014) позже перенесла первую игру и ее дополнения на современные системы.
+
+Серия больше всего известна своим ориентированным на бои Infinity Engine, структурой группы из шести персонажей и сеттингом вокруг Ten-Towns и Spine of the World. Ключевыми играми считаются оригинальная Icewind Dale и Icewind Dale II.</CustomColDescription>
+
+<CustomColDescription lang="pl">Icewind Dale to seria komputerowych gier RPG od Black Isle Studios, zbudowana wokół własnej drużyny, taktycznej walki w czasie rzeczywistym z pauzą oraz lodowego świata Forgotten Realms. Zaczęła się od Icewind Dale (2000) na PC, potem została rozszerzona o Heart of Winter (2001) i Trials of the Luremaster, a następnie doczekała się Icewind Dale II (2002), podczas gdy Icewind Dale: Enhanced Edition (2014) przeniosło później pierwszą grę i jej dodatki na nowoczesne systemy.
+
+Seria jest najbardziej znana z nastawionego na walkę Infinity Engine, sześcioosobowej drużyny oraz realiów Ten-Towns i Spine of the World. Oryginalne Icewind Dale i Icewind Dale II to kluczowe tytuły.</CustomColDescription>
+
+<CustomColDescription lang="ja">Icewind Dale は、Custom Party、Tactical Real-Time-with-Pause Combat、そして凍てついた Forgotten Realms の Setting を軸にした、Black Isle Studios の Computer Role-Playing Series である。始まりは PC の Icewind Dale (2000) で、その後 Heart of Winter (2001) と Trials of the Luremaster で拡張され、さらに Icewind Dale II (2002) へと続いた。のちに Icewind Dale: Enhanced Edition (2014) が初代とその Expansions を Modern Systems に対応させた。
+
+この Series は、Combat-Heavy な Infinity Engine Design、6 人 Party Structure、そして Ten-Towns と Spine of the World を中心にした Setting で主に知られている。中心となる作品は初代 Icewind Dale と Icewind Dale II である。</CustomColDescription>
+
+</variables>
+</theme>

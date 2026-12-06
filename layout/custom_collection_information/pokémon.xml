@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pokémon / Pocket Monsters</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Pokémon is Game Freak’s monster-collecting RPG series, created by Satoshi Tajiri and published by Nintendo under the wider Pokémon franchise. It began with Pocket Monsters Red Version and Green Version (1996, Game Boy) in Japan, then reached international audiences through Pokémon Red Version and Blue Version. From the start, the series was defined by catching, training, battling and trading creatures, a formula that became one of the clearest landmarks in handheld gaming. :contentReference[oaicite:0]{index=0}
+
+The main line expanded with Pokémon Gold Version and Silver Version (1999, Game Boy), then Pokémon Ruby Version and Sapphire Version (2002, Game Boy Advance), Pokémon Diamond Version and Pearl Version (2006, Nintendo DS), Pokémon Black Version and White Version (2010, Nintendo DS), Pokémon X (2013, Nintendo 3DS), Pokémon Y (2013, Nintendo 3DS), Pokémon Sun (2016, Nintendo 3DS), Pokémon Moon (2016, Nintendo 3DS), Pokémon Sword (2019, Switch), Pokémon Shield (2019, Switch), Pokémon Scarlet (2022, Switch) and Pokémon Violet (2022, Switch). Across these generations, the series kept the same core RPG structure while regularly adding new regions, monsters and battle systems. :contentReference[oaicite:1]{index=1}
+
+Beyond the core games, Pokémon also became one of gaming’s broadest spin-off and media lines, but this collection is still anchored first by the main RPG series. More than most Nintendo-linked properties, Pokémon is defined by the balance between continuity and renewal: each generation keeps the same collecting and battling foundation while reshaping the world, the cast and the Pokédex for a new era. :contentReference[oaicite:2]{index=2}</CustomColDescription>
+
+<CustomColDescription lang="fr">Pokémon est la série de RPG de capture de monstres de Game Freak, créée par Satoshi Tajiri et publiée par Nintendo dans le cadre de la franchise Pokémon. Elle débute au Japon avec Pocket Monsters Red Version et Green Version (1996, Game Boy), puis atteint le public international avec Pokémon Red Version et Blue Version. Dès l’origine, la série repose sur la capture, l’entraînement, les combats et l’échange de créatures, une formule devenue l’un des grands repères du jeu portable.</CustomColDescription>
+
+<CustomColDescription lang="es">Pokémon es la serie de RPG de captura de monstruos de Game Freak, creada por Satoshi Tajiri y publicada por Nintendo dentro de la franquicia Pokémon. Comenzó en Japón con Pocket Monsters Red Version y Green Version (1996, Game Boy), y luego llegó al público internacional con Pokémon Red Version y Blue Version. Desde el principio, la serie se definió por capturar, entrenar, combatir e intercambiar criaturas, una fórmula que se convirtió en uno de los grandes referentes del juego portátil.</CustomColDescription>
+
+<CustomColDescription lang="it">Pokémon è la serie RPG di raccolta mostri di Game Freak, creata da Satoshi Tajiri e pubblicata da Nintendo all’interno della più ampia franchise Pokémon. Debuttò in Giappone con Pocket Monsters Red Version e Green Version (1996, Game Boy), per poi raggiungere il pubblico internazionale con Pokémon Red Version e Blue Version. Fin dall’inizio, la serie si è definita attorno alla cattura, all’allenamento, alle lotte e allo scambio di creature, una formula divenuta uno dei grandi punti di riferimento del gioco portatile.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pokémon é a série de RPG de captura de monstros da Game Freak, criada por Satoshi Tajiri e publicada pela Nintendo dentro da franquia Pokémon. Começou no Japão com Pocket Monsters Red Version e Green Version (1996, Game Boy), chegando depois ao público internacional com Pokémon Red Version e Blue Version. Desde o início, a série ficou definida por capturar, treinar, batalhar e trocar criaturas, uma fórmula que se tornou uma das grandes referências do jogo portátil.</CustomColDescription>
+
+<CustomColDescription lang="de">Pokémon ist Game Freaks Monster-Sammel-RPG-Reihe, geschaffen von Satoshi Tajiri und von Nintendo innerhalb der größeren Pokémon-Franchise veröffentlicht. Sie begann in Japan mit Pocket Monsters Red Version und Green Version (1996, Game Boy) und erreichte das internationale Publikum später mit Pokémon Red Version und Blue Version. Von Anfang an wurde die Reihe durch das Fangen, Trainieren, Kämpfen und Tauschen von Kreaturen geprägt, eine Formel, die zu einem der klarsten Meilensteine des Handheld-Gamings wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pokémon - это серия RPG о сборе монстров от Game Freak, созданная Сатоси Тадзири и изданная Nintendo в рамках более широкой франшизы Pokémon. Она началась в Японии с Pocket Monsters Red Version и Green Version (1996, Game Boy), а затем вышла на международную аудиторию через Pokémon Red Version и Blue Version. С самого начала серия строилась на ловле, тренировке, сражениях и обмене существами, и эта формула стала одним из главных ориентиров портативного игрового мира.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pokémon to seria RPG o kolekcjonowaniu potworów od Game Freak, stworzona przez Satoshiego Tajiriego i wydawana przez Nintendo w ramach szerszej franczyzy Pokémon. Zaczęła się w Japonii od Pocket Monsters Red Version i Green Version (1996, Game Boy), a później dotarła do odbiorców międzynarodowych jako Pokémon Red Version i Blue Version. Od początku serię definiowało łapanie, trenowanie, walka i wymienianie się stworzeniami, a ta formuła stała się jednym z najważniejszych punktów odniesienia w historii gier przenośnych.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pokémonは、Game Freakによるモンスター収集RPGシリーズで、Satoshi Tajiriが生み出し、より大きなPokémon franchiseのもとでNintendoが展開してきました。シリーズは日本でPocket Monsters Red VersionとGreen Version (1996, Game Boy)から始まり、その後Pokémon Red VersionとBlue Versionによって海外へ広がりました。最初からこのシリーズは、モンスターを捕まえ、育て、戦わせ、交換することを中心にしており、そのformulaは携帯型gameを代表する大きな基準のひとつになりました。</CustomColDescription>
+
+</variables>
+</theme>

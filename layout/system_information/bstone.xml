@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>wr</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>Unofficial source port for “Blake Stone” game series: “Aliens Of Gold” and “Planet Strike”.
+
+• High resolution vanilla rendering (SDL)
+• 3D rendering (OpenGL 2.0, OpenGL 3.2 Core, OpenGL ES 2.0)
+• OPL emulation (DOSBox DBOPL, Nuked OPL3)
+• Upscale texture filter (xBRZ)
+• Support for external textures (walls, sprites, floor and ceiling)
+• Allows to customize control bindings
+• 2D-audio (SDL) and 3D-audio (OpenAL)
+• Separate volume control of sound effects and music
+• Support Addons
+• Auto-detection of digital content (Steam / GOG)</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Porto não oficial para a série de jogos "Blake Stone": "Aliens Of Gold" e "Planet Strike".
+
+• Renderização vanilla em alta resolução (SDL)
+• Renderização 3D (OpenGL 2.0, OpenGL 3.2 Core, OpenGL ES 2.0)
+• Emulação OPL (DOSBox DBOPL, Nuked OPL3)
+• Filtro de upscale de texturas (xBRZ)
+• Suporte a texturas externas (paredes, sprites, chão e teto)
+• Permite personalizar os controles
+• Áudio 2D (SDL) e 3D (OpenAL)
+• Controle de volume separado para efeitos sonoros e música
+• Suporte a addons
+• Detecção automática de conteúdo digital (Steam / GOG)</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Port non ufficiale per la serie di giochi "Blake Stone": "Aliens Of Gold" e "Planet Strike".
+
+• Rendering vanilla ad alta risoluzione (SDL)
+• Rendering 3D (OpenGL 2.0, OpenGL 3.2 Core, OpenGL ES 2.0)
+• Emulazione OPL (DOSBox DBOPL, Nuked OPL3)
+• Filtro di upscale per texture (xBRZ)
+• Supporto per texture esterne (pareti, sprite, pavimento e soffitto)
+• Possibilità di personalizzare i controlli
+• Audio 2D (SDL) e 3D (OpenAL)
+• Regolazione separata del volume per effetti sonori e musica
+• Supporto per addon
+• Rilevamento automatico dei contenuti digitali (Steam / GOG)</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Port non officiel pour la série de jeux "Blake Stone" : "Aliens Of Gold" et "Planet Strike".
+
+• Rendu vanilla haute résolution (SDL)
+• Rendu 3D (OpenGL 2.0, OpenGL 3.2 Core, OpenGL ES 2.0)
+• Émulation OPL (DOSBox DBOPL, Nuked OPL3)
+• Filtre d'upscale de textures (xBRZ)
+• Prise en charge des textures externes (murs, sprites, sol et plafond)
+• Personnalisation des contrôles
+• Audio 2D (SDL) et 3D (OpenAL)
+• Réglage séparé du volume des effets sonores et de la musique
+• Prise en charge des addons
+• Détection automatique des contenus numériques (Steam / GOG)</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Inoffizielle Portierung der "Blake Stone"-Spieleserie: "Aliens Of Gold" und "Planet Strike".
+
+• High-Resolution-Vanilla-Rendering (SDL)
+• 3D-Rendering (OpenGL 2.0, OpenGL 3.2 Core, OpenGL ES 2.0)
+• OPL-Emulation (DOSBox DBOPL, Nuked OPL3)
+• Texture-Upscale-Filter (xBRZ)
+• Unterstützung für externe Texturen (Wände, Sprites, Boden und Decke)
+• Anpassbare Steuerung
+• 2D-Audio (SDL) und 3D-Audio (OpenAL)
+• Separate Lautstärkeregulierung für Soundeffekte und Musik
+• Addon-Unterstützung
+• Automatische Erkennung digitaler Inhalte (Steam / GOG)</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Port no oficial de la serie de juegos "Blake Stone": "Aliens Of Gold" y "Planet Strike".
+
+• Renderizado vanilla en alta resolución (SDL)
+• Renderizado 3D (OpenGL 2.0, OpenGL 3.2 Core, OpenGL ES 2.0)
+• Emulación OPL (DOSBox DBOPL, Nuked OPL3)
+• Filtro de mejora de texturas (xBRZ)
+• Soporte para texturas externas (paredes, sprites, suelo y techo)
+• Personalización de controles
+• Audio 2D (SDL) y 3D (OpenAL)
+• Control de volumen separado para efectos de sonido y música
+• Soporte para addons
+• Detección automática de contenido digital (Steam / GOG)</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Неофициальный порт для серии игр "Blake Stone": "Aliens Of Gold" и "Planet Strike".
+
+• Рендеринг в высоком разрешении (SDL)
+• 3D-рендеринг (OpenGL 2.0, OpenGL 3.2 Core, OpenGL ES 2.0)
+• Эмуляция OPL (DOSBox DBOPL, Nuked OPL3)
+• Фильтр апскейла текстур (xBRZ)
+• Поддержка внешних текстур (стены, спрайты, пол и потолок)
+• Настройка управления
+• 2D-аудио (SDL) и 3D-аудио (OpenAL)
+• Отдельная регулировка громкости звуковых эффектов и музыки
+• Поддержка аддонов
+• Автоматическое обнаружение цифрового контента (Steam / GOG)</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Nieoficjalny port serii gier "Blake Stone": "Aliens Of Gold" i "Planet Strike".
+
+• Wysokorozdzielcza wersja vanilla (SDL)
+• Rendering 3D (OpenGL 2.0, OpenGL 3.2 Core, OpenGL ES 2.0)
+• Emulacja OPL (DOSBox DBOPL, Nuked OPL3)
+• Filtr upscale tekstur (xBRZ)
+• Obsługa zewnętrznych tekstur (ściany, sprajty, podłoga i sufit)
+• Możliwość dostosowania sterowania
+• Dźwięk 2D (SDL) i 3D (OpenAL)
+• Oddzielna regulacja głośności efektów dźwiękowych i muzyki
+• Obsługa dodatków
+• Automatyczne wykrywanie cyfrowej wersji gry (Steam / GOG)</SystemDescription>
+
+</variables>
+</theme>

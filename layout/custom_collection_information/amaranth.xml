@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Amaranth</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Fujitsu</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Amaranth is a Japanese role-playing game developed and published by Fujitsu, released in 1988 on the FM-7 and later on other Japanese home computer platforms.
+
+The game is a standalone title rather than a long-running series, featuring traditional turn-based combat and a fantasy setting typical of early Japanese RPGs. It remains a relatively obscure release, primarily known among retro computer enthusiasts.</CustomColDescription>
+
+<CustomColDescription lang="pl">Amaranth to japońska gra RPG opracowana i wydana przez Fujitsu, wydana w 1988 roku na FM-7 oraz później na innych japońskich komputerach domowych.
+
+Gra jest samodzielnym tytułem, a nie częścią długiej serii, oferując tradycyjny system walki turowej oraz świat fantasy typowy dla wczesnych japońskich RPG-ów. Pozostaje stosunkowo mało znana i głównie ceniona przez entuzjastów retro komputerów.</CustomColDescription>
+
+<CustomColDescription lang="ru">Amaranth — это японская ролевая игра, разработанная и изданная компанией Fujitsu, выпущенная в 1988 году для FM-7 и других японских домашних компьютеров.
+
+Игра является самостоятельным проектом, а не частью серии, и предлагает классическую пошаговую боевую систему и фэнтезийный сеттинг, характерный для ранних японских RPG. Она остаётся малоизвестной и в основном известна среди любителей ретро-компьютеров.</CustomColDescription>
+
+<CustomColDescription lang="es">Amaranth es un juego de rol japonés desarrollado y publicado por Fujitsu, lanzado en 1988 para FM-7 y posteriormente para otros ordenadores domésticos japoneses.
+
+El juego es un título independiente y no forma parte de una serie, con combates por turnos tradicionales y un entorno de fantasía típico de los primeros RPG japoneses. Sigue siendo un juego relativamente desconocido, principalmente entre aficionados a los ordenadores retro.</CustomColDescription>
+
+<CustomColDescription lang="de">Amaranth ist ein japanisches Rollenspiel, das von Fujitsu entwickelt und veröffentlicht wurde und 1988 für den FM-7 sowie andere japanische Heimcomputer erschien.
+
+Das Spiel ist ein eigenständiger Titel und keine langfristige Reihe und bietet rundenbasierte Kämpfe sowie ein Fantasy-Setting, das typisch für frühe japanische Rollenspiele ist. Es gilt als eher unbekannt und ist vor allem unter Retro-Computer-Enthusiasten bekannt.</CustomColDescription>
+
+<CustomColDescription lang="fr">Amaranth est un jeu de rôle japonais développé et édité par Fujitsu, sorti en 1988 sur FM-7 puis sur d’autres ordinateurs personnels japonais.
+
+Le jeu est un titre autonome et non une série, proposant des combats au tour par tour et un univers fantasy typique des premiers RPG japonais. Il reste relativement méconnu et surtout apprécié des amateurs de micro-informatique rétro.</CustomColDescription>
+
+<CustomColDescription lang="it">Amaranth è un gioco di ruolo giapponese sviluppato e pubblicato da Fujitsu, uscito nel 1988 su FM-7 e successivamente su altri computer domestici giapponesi.
+
+Il gioco è un titolo standalone e non parte di una serie, con combattimenti a turni tradizionali e un’ambientazione fantasy tipica dei primi RPG giapponesi. Rimane un titolo relativamente poco conosciuto, apprezzato soprattutto dagli appassionati di retrocomputing.</CustomColDescription>
+
+<CustomColDescription lang="pt">Amaranth é um jogo de RPG japonês desenvolvido e publicado pela Fujitsu, lançado em 1988 para o FM-7 e posteriormente para outros computadores domésticos japoneses.
+
+O jogo é um título independente e não faz parte de uma série, apresentando combate por turnos tradicional e um cenário de fantasia típico dos primeiros RPG japoneses. Permanece relativamente desconhecido, sendo mais conhecido entre entusiastas de computadores retro.</CustomColDescription>
+
+<CustomColDescription lang="nl">Amaranth is een Japanse RPG ontwikkeld en uitgegeven door Fujitsu, uitgebracht in 1988 voor de FM-7 en later voor andere Japanse homecomputers.
+
+Het spel is een standalone titel en geen onderdeel van een reeks, met traditionele turn-based gevechten en een fantasysetting die typisch is voor vroege Japanse RPG’s. Het blijft relatief onbekend en is vooral bekend onder liefhebbers van retrocomputers.</CustomColDescription>
+
+<CustomColDescription lang="ja">Amaranthは、Fujitsuによって開発・発売された日本のロールプレイングゲームで、1988年にFM-7で登場し、その後他の日本のパソコンにも移植されました。
+
+本作はシリーズではなく単独タイトルで、ターン制バトルと初期の日本製RPGに典型的なファンタジー世界観を特徴としています。比較的知名度は低く、主にレトロPC愛好家の間で知られています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Tour de France</CustomColName>
+
+<CustomColReleaseDate>1903</CustomColReleaseDate>
+
+<CustomColManufacturer>L'Auto</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Tour de France games adapt the official cycling race license, focused on stage racing, peloton management, rider stamina and team tactics. Tour de France (2009, PSP) and Tour de France 2011 (2011, PS3, Xbox 360) brought the event to consoles with timed attacks, climbs and sprint finishes.
+
+The series continued with annual entries such as Tour de France 2015 (2015, PS3, PS4, Xbox 360, Xbox One), Tour de France 2020 (2020, PS4, Xbox One, PC) and Tour de France 2024 (2024, PS4, PS5, Xbox One, Xbox Series, PC), alongside Cyanide's Pro Cycling Manager line on PC.</CustomColDescription>
+
+<CustomColDescription lang="fr">Les jeux Tour de France adaptent la licence officielle de la course cycliste, centrée sur les courses par étapes, la gestion du peloton, l'endurance des coureurs et les tactiques d'équipe. Tour de France (2009, PSP) et Tour de France 2011 (2011, PS3, Xbox 360) ont porté l'événement sur consoles avec attaques chronométrées, ascensions et sprints finaux.
+
+La série a continué avec des épisodes annuels comme Tour de France 2015 (2015, PS3, PS4, Xbox 360, Xbox One), Tour de France 2020 (2020, PS4, Xbox One, PC) et Tour de France 2024 (2024, PS4, PS5, Xbox One, Xbox Series, PC), aux côtés de la ligne Pro Cycling Manager de Cyanide sur PC.</CustomColDescription>
+
+<CustomColDescription lang="es">Los juegos de Tour de France adaptan la licencia oficial de la carrera ciclista, centrada en carreras por etapas, gestión del pelotón, resistencia de los corredores y tácticas de equipo. Tour de France (2009, PSP) y Tour de France 2011 (2011, PS3, Xbox 360) llevaron el evento a consolas con ataques cronometrados, subidas y finales al sprint.
+
+La serie continuó con entregas anuales como Tour de France 2015 (2015, PS3, PS4, Xbox 360, Xbox One), Tour de France 2020 (2020, PS4, Xbox One, PC) y Tour de France 2024 (2024, PS4, PS5, Xbox One, Xbox Series, PC), junto a la línea Pro Cycling Manager de Cyanide en PC.</CustomColDescription>
+
+<CustomColDescription lang="it">I giochi Tour de France adattano la licenza ufficiale della corsa ciclistica, incentrata su corse a tappe, gestione del gruppo, resistenza dei corridori e tattiche di squadra. Tour de France (2009, PSP) e Tour de France 2011 (2011, PS3, Xbox 360) portarono l'evento su console con attacchi a tempo, salite e arrivi in volata.
+
+La serie continuò con episodi annuali come Tour de France 2015 (2015, PS3, PS4, Xbox 360, Xbox One), Tour de France 2020 (2020, PS4, Xbox One, PC) e Tour de France 2024 (2024, PS4, PS5, Xbox One, Xbox Series, PC), accanto alla linea Pro Cycling Manager di Cyanide su PC.</CustomColDescription>
+
+<CustomColDescription lang="pt">Os jogos Tour de France adaptam a licença oficial da corrida de ciclismo, focada em corridas por etapas, gestão do pelotão, resistência dos ciclistas e táticas de equipa. Tour de France (2009, PSP) e Tour de France 2011 (2011, PS3, Xbox 360) levaram o evento às consolas com ataques cronometrados, subidas e chegadas ao sprint.
+
+A série continuou com entradas anuais como Tour de France 2015 (2015, PS3, PS4, Xbox 360, Xbox One), Tour de France 2020 (2020, PS4, Xbox One, PC) e Tour de France 2024 (2024, PS4, PS5, Xbox One, Xbox Series, PC), ao lado da linha Pro Cycling Manager da Cyanide no PC.</CustomColDescription>
+
+<CustomColDescription lang="de">Die Tour de France-Spiele adaptieren die offizielle Radsportlizenz, fokussiert auf Etappenrennen, Peloton-Management, Fahrer-Ausdauer und Teamtaktik. Tour de France (2009, PSP) und Tour de France 2011 (2011, PS3, Xbox 360) brachten das Ereignis mit getimten Attacken, Anstiegen und Sprintankünften auf Konsolen.
+
+Die Serie wurde mit jährlichen Einträgen wie Tour de France 2015 (2015, PS3, PS4, Xbox 360, Xbox One), Tour de France 2020 (2020, PS4, Xbox One, PC) und Tour de France 2024 (2024, PS4, PS5, Xbox One, Xbox Series, PC) fortgesetzt, neben Cyanides Pro Cycling Manager-Linie auf PC.</CustomColDescription>
+
+<CustomColDescription lang="ru">Игры Tour de France адаптируют официальную лицензию велогонки, сосредоточенную на stage racing, управлении пелотоном, выносливости гонщиков и командной тактике. Tour de France (2009, PSP) и Tour de France 2011 (2011, PS3, Xbox 360) перенесли событие на консоли с timed attacks, подъемами и sprint finishes.
+
+Серия продолжилась ежегодными играми, такими как Tour de France 2015 (2015, PS3, PS4, Xbox 360, Xbox One), Tour de France 2020 (2020, PS4, Xbox One, PC) и Tour de France 2024 (2024, PS4, PS5, Xbox One, Xbox Series, PC), вместе с линией Pro Cycling Manager от Cyanide на PC.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gry Tour de France adaptują oficjalną licencję wyścigu kolarskiego, skupioną na stage racing, zarządzaniu peletonem, wytrzymałości zawodników i taktyce drużynowej. Tour de France (2009, PSP) i Tour de France 2011 (2011, PS3, Xbox 360) przeniosły wydarzenie na konsole z timed attacks, podjazdami i sprint finishes.
+
+Seria była kontynuowana przez coroczne odsłony, takie jak Tour de France 2015 (2015, PS3, PS4, Xbox 360, Xbox One), Tour de France 2020 (2020, PS4, Xbox One, PC) i Tour de France 2024 (2024, PS4, PS5, Xbox One, Xbox Series, PC), obok linii Pro Cycling Manager od Cyanide na PC.</CustomColDescription>
+
+<CustomColDescription lang="ja">Tour de Franceのゲームは公式自転車レースライセンスを原作とし、stage racing、peloton management、rider stamina、team tacticsを中心にしている。Tour de France (2009, PSP)とTour de France 2011 (2011, PS3, Xbox 360)は、timed attacks、登坂、sprint finishesを備えてイベントをコンソールへ持ち込んだ。
+
+シリーズはTour de France 2015 (2015, PS3, PS4, Xbox 360, Xbox One)、Tour de France 2020 (2020, PS4, Xbox One, PC)、Tour de France 2024 (2024, PS4, PS5, Xbox One, Xbox Series, PC)などの年次作品へ続き、PCのCyanideによるPro Cycling Managerラインと並行して展開された。</CustomColDescription>
+
+</variables>
+</theme>

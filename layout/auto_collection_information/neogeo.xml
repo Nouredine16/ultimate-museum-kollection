@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>Neo-Geo (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1990</AutoColReleaseDate>
+
+<AutoColManufacturer>SNK Corporation</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>Neo-Geo (Arcade) was SNK’s cartridge-based arcade system introduced in 1990, built around the Multi Video System concept for operators. Its library includes over 150 official games, beginning with NAM-1975 (1990), Baseball Stars Professional (1990), Magician Lord (1990), Cyber-Lip (1990) and Top Player’s Golf (1990).
+
+The system became one of the most recognizable 2D arcade platforms, especially for fighting games and action titles. Major releases include Fatal Fury / Garou Densetsu (1991), Art of Fighting / Ryuko no Ken (1992), Samurai Shodown / Samurai Spirits (1993), The King of Fighters ’94 (1994), Metal Slug (1996) and Shock Troopers (1997).
+
+Technically, Neo-Geo used a Motorola 68000 main CPU with a Zilog Z80 sound CPU, Yamaha YM2610 audio and strong sprite-based 2D hardware. Its MVS cartridges allowed arcade operators to swap games easily and run multiple titles in one cabinet, while the AES home system used closely related hardware.
+
+Neo-Geo remained active in arcades far longer than most early-1990s systems, with late releases such as Garou: Mark of the Wolves (1999), The King of Fighters 2002 (2002), Metal Slug 5 (2003) and Samurai Shodown V Special (2004). Its legacy is tied to SNK fighting games, detailed sprite art and long-lasting cartridge-based arcade support.</AutoColDescription>
+
+<AutoColDescription lang="fr">Neo-Geo (Arcade) était le système arcade à cartouches de SNK introduit en 1990, construit autour du concept Multi Video System pour les exploitants. Sa ludothèque comprend plus de 150 jeux officiels, en commençant par NAM-1975 (1990), Baseball Stars Professional (1990), Magician Lord (1990), Cyber-Lip (1990) et Top Player’s Golf (1990).
+
+Le système devint l’une des plateformes arcade 2D les plus reconnaissables, surtout pour les jeux de combat et les titres d’action. Les sorties majeures incluent Fatal Fury / Garou Densetsu (1991), Art of Fighting / Ryuko no Ken (1992), Samurai Shodown / Samurai Spirits (1993), The King of Fighters ’94 (1994), Metal Slug (1996) et Shock Troopers (1997).
+
+Techniquement, Neo-Geo utilisait un CPU principal Motorola 68000 avec un CPU sonore Zilog Z80, l’audio Yamaha YM2610 et un hardware 2D puissant basé sur les sprites. Ses cartouches MVS permettaient aux exploitants de changer facilement de jeux et de faire tourner plusieurs titres dans une même borne, tandis que le système domestique AES utilisait un hardware très proche.
+
+Neo-Geo resta actif en arcade bien plus longtemps que la plupart des systèmes du début des années 1990, avec des sorties tardives comme Garou: Mark of the Wolves (1999), The King of Fighters 2002 (2002), Metal Slug 5 (2003) et Samurai Shodown V Special (2004). Son héritage reste lié aux jeux de combat SNK, au sprite art détaillé et au support arcade à cartouches de longue durée.</AutoColDescription>
+
+<AutoColDescription lang="es">Neo-Geo (Arcade) fue el sistema arcade basado en cartuchos de SNK introducido en 1990, construido alrededor del concepto Multi Video System para operadores. Su biblioteca incluye más de 150 juegos oficiales, empezando por NAM-1975 (1990), Baseball Stars Professional (1990), Magician Lord (1990), Cyber-Lip (1990) y Top Player’s Golf (1990).
+
+El sistema se convirtió en una de las plataformas arcade 2D más reconocibles, especialmente por juegos de lucha y títulos de acción. Los lanzamientos principales incluyen Fatal Fury / Garou Densetsu (1991), Art of Fighting / Ryuko no Ken (1992), Samurai Shodown / Samurai Spirits (1993), The King of Fighters ’94 (1994), Metal Slug (1996) y Shock Troopers (1997).
+
+Técnicamente, Neo-Geo usaba una CPU principal Motorola 68000 con una CPU de sonido Zilog Z80, audio Yamaha YM2610 y un potente hardware 2D basado en sprites. Sus cartuchos MVS permitían a los operadores cambiar juegos fácilmente y ejecutar varios títulos en un mismo cabinet, mientras que el sistema doméstico AES usaba hardware muy relacionado.
+
+Neo-Geo siguió activo en arcades mucho más tiempo que la mayoría de sistemas de principios de los años 1990, con lanzamientos tardíos como Garou: Mark of the Wolves (1999), The King of Fighters 2002 (2002), Metal Slug 5 (2003) y Samurai Shodown V Special (2004). Su legado está ligado a los juegos de lucha de SNK, al sprite art detallado y al soporte arcade duradero basado en cartuchos.</AutoColDescription>
+
+<AutoColDescription lang="it">Neo-Geo (Arcade) era il sistema arcade a cartucce di SNK introdotto nel 1990, costruito attorno al concetto Multi Video System per gli operatori. La sua libreria include oltre 150 giochi ufficiali, iniziando con NAM-1975 (1990), Baseball Stars Professional (1990), Magician Lord (1990), Cyber-Lip (1990) e Top Player’s Golf (1990).
+
+Il sistema divenne una delle piattaforme arcade 2D più riconoscibili, soprattutto per giochi di combattimento e titoli d’azione. Le uscite principali includono Fatal Fury / Garou Densetsu (1991), Art of Fighting / Ryuko no Ken (1992), Samurai Shodown / Samurai Spirits (1993), The King of Fighters ’94 (1994), Metal Slug (1996) e Shock Troopers (1997).
+
+Tecnicamente, Neo-Geo usava una CPU principale Motorola 68000 con una CPU audio Zilog Z80, audio Yamaha YM2610 e un potente hardware 2D basato su sprite. Le cartucce MVS permettevano agli operatori arcade di cambiare giochi facilmente e far girare più titoli in un solo cabinet, mentre il sistema domestico AES usava hardware molto vicino.
+
+Neo-Geo rimase attivo nelle sale giochi molto più a lungo della maggior parte dei sistemi dei primi anni 1990, con uscite tarde come Garou: Mark of the Wolves (1999), The King of Fighters 2002 (2002), Metal Slug 5 (2003) e Samurai Shodown V Special (2004). La sua eredità è legata ai giochi di combattimento SNK, alla sprite art dettagliata e al supporto arcade a cartucce di lunga durata.</AutoColDescription>
+
+<AutoColDescription lang="pt">Neo-Geo (Arcade) foi o sistema arcade baseado em cartuchos da SNK introduzido em 1990, criado em torno do conceito Multi Video System para operadores. Sua biblioteca inclui mais de 150 jogos oficiais, começando com NAM-1975 (1990), Baseball Stars Professional (1990), Magician Lord (1990), Cyber-Lip (1990) e Top Player’s Golf (1990).
+
+O sistema tornou-se uma das plataformas arcade 2D mais reconhecíveis, especialmente por jogos de luta e títulos de ação. Os principais lançamentos incluem Fatal Fury / Garou Densetsu (1991), Art of Fighting / Ryuko no Ken (1992), Samurai Shodown / Samurai Spirits (1993), The King of Fighters ’94 (1994), Metal Slug (1996) e Shock Troopers (1997).
+
+Tecnicamente, o Neo-Geo usava uma CPU principal Motorola 68000 com uma CPU de som Zilog Z80, áudio Yamaha YM2610 e um forte hardware 2D baseado em sprites. Seus cartuchos MVS permitiam aos operadores arcade trocar jogos facilmente e rodar vários títulos em um único gabinete, enquanto o sistema doméstico AES usava hardware muito próximo.
+
+Neo-Geo permaneceu ativo nos arcades por muito mais tempo que a maioria dos sistemas do início dos anos 1990, com lançamentos tardios como Garou: Mark of the Wolves (1999), The King of Fighters 2002 (2002), Metal Slug 5 (2003) e Samurai Shodown V Special (2004). Seu legado está ligado aos jogos de luta da SNK, ao sprite art detalhado e ao suporte arcade duradouro baseado em cartuchos.</AutoColDescription>
+
+<AutoColDescription lang="de">Neo-Geo (Arcade) war SNKs cartridge-basiertes Arcade-System, das 1990 eingeführt wurde und auf dem Multi Video System-Konzept für Betreiber beruhte. Die Bibliothek umfasst über 150 offizielle Spiele, beginnend mit NAM-1975 (1990), Baseball Stars Professional (1990), Magician Lord (1990), Cyber-Lip (1990) und Top Player’s Golf (1990).
+
+Das System wurde zu einer der bekanntesten 2D-Arcade-Plattformen, besonders für Kampfspiele und Action-Titel. Wichtige Veröffentlichungen sind Fatal Fury / Garou Densetsu (1991), Art of Fighting / Ryuko no Ken (1992), Samurai Shodown / Samurai Spirits (1993), The King of Fighters ’94 (1994), Metal Slug (1996) und Shock Troopers (1997).
+
+Technisch nutzte Neo-Geo eine Motorola 68000-Haupt-CPU mit einer Zilog Z80-Sound-CPU, Yamaha YM2610-Audio und starker sprite-basierter 2D-Hardware. Die MVS-Cartridges erlaubten Arcade-Betreibern, Spiele leicht zu wechseln und mehrere Titel in einem Cabinet zu betreiben, während das AES-Heimsystem eng verwandte Hardware verwendete.
+
+Neo-Geo blieb in Spielhallen deutlich länger aktiv als die meisten Systeme der frühen 1990er Jahre, mit späten Veröffentlichungen wie Garou: Mark of the Wolves (1999), The King of Fighters 2002 (2002), Metal Slug 5 (2003) und Samurai Shodown V Special (2004). Sein Erbe ist mit SNK-Kampfspielen, detaillierter Sprite-Art und langjährigem cartridge-basiertem Arcade-Support verbunden.</AutoColDescription>
+
+<AutoColDescription lang="ru">Neo-Geo (Arcade) - аркадная система SNK на картриджах, представленная в 1990 году и построенная вокруг концепции Multi Video System для операторов. Ее библиотека включает более 150 официальных игр, начиная с NAM-1975 (1990), Baseball Stars Professional (1990), Magician Lord (1990), Cyber-Lip (1990) и Top Player’s Golf (1990).
+
+Система стала одной из самых узнаваемых 2D arcade platforms, особенно для fighting games и action titles. Крупные релизы включают Fatal Fury / Garou Densetsu (1991), Art of Fighting / Ryuko no Ken (1992), Samurai Shodown / Samurai Spirits (1993), The King of Fighters ’94 (1994), Metal Slug (1996) и Shock Troopers (1997).
+
+Технически Neo-Geo использовала основной CPU Motorola 68000 с sound CPU Zilog Z80, Yamaha YM2610 audio и сильную sprite-based 2D hardware. Картриджи MVS позволяли arcade-операторам легко менять игры и запускать несколько тайтлов в одном cabinet, тогда как домашняя система AES использовала близкое hardware.
+
+Neo-Geo оставалась активной в arcade намного дольше большинства систем начала 1990-х, с поздними релизами вроде Garou: Mark of the Wolves (1999), The King of Fighters 2002 (2002), Metal Slug 5 (2003) и Samurai Shodown V Special (2004). Ее наследие связано с SNK fighting games, детализированным sprite art и долгим cartridge-based arcade support.</AutoColDescription>
+
+<AutoColDescription lang="pl">Neo-Geo (Arcade) było kartridżowym systemem arcade SNK wprowadzonym w 1990 roku, zbudowanym wokół koncepcji Multi Video System dla operatorów. Biblioteka obejmuje ponad 150 oficjalnych gier, zaczynając od NAM-1975 (1990), Baseball Stars Professional (1990), Magician Lord (1990), Cyber-Lip (1990) i Top Player’s Golf (1990).
+
+System stał się jedną z najbardziej rozpoznawalnych platform 2D arcade, szczególnie dla bijatyk i gier akcji. Główne wydania obejmują Fatal Fury / Garou Densetsu (1991), Art of Fighting / Ryuko no Ken (1992), Samurai Shodown / Samurai Spirits (1993), The King of Fighters ’94 (1994), Metal Slug (1996) i Shock Troopers (1997).
+
+Technicznie Neo-Geo używał głównego CPU Motorola 68000 z sound CPU Zilog Z80, audio Yamaha YM2610 i mocnego sprite-based 2D hardware. Kartridże MVS pozwalały operatorom arcade łatwo zmieniać gry i uruchamiać kilka tytułów w jednym cabinet, podczas gdy domowy system AES używał blisko spokrewnionego hardware.
+
+Neo-Geo pozostało aktywne w arcade znacznie dłużej niż większość systemów z początku lat 1990, z późnymi wydaniami takimi jak Garou: Mark of the Wolves (1999), The King of Fighters 2002 (2002), Metal Slug 5 (2003) i Samurai Shodown V Special (2004). Jego dziedzictwo wiąże się z SNK fighting games, szczegółowym sprite art i długotrwałym cartridge-based arcade support.</AutoColDescription>
+
+<AutoColDescription lang="ja">Neo-Geo (Arcade)は、1990年に導入されたSNKのカートリッジ式アーケードシステムで、オペレーター向けのMulti Video System構想を中心に作られました。ライブラリは150本以上の公式ゲームを含み、NAM-1975 (1990)、Baseball Stars Professional (1990)、Magician Lord (1990)、Cyber-Lip (1990)、Top Player’s Golf (1990)から始まりました。
+
+このシステムは、特に格闘ゲームとアクションタイトルで最も認知度の高い2D arcade platformsの一つになりました。代表作にはFatal Fury / Garou Densetsu (1991)、Art of Fighting / Ryuko no Ken (1992)、Samurai Shodown / Samurai Spirits (1993)、The King of Fighters ’94 (1994)、Metal Slug (1996)、Shock Troopers (1997)があります。
+
+技術的には、Neo-GeoはMotorola 68000メインCPU、Zilog Z80サウンドCPU、Yamaha YM2610 audio、強力なsprite-based 2D hardwareを使用しました。MVSカートリッジにより、アーケードオペレーターはゲームを簡単に交換し、1つのcabinetで複数タイトルを稼働できました。家庭用AESシステムも非常に近いhardwareを使用していました。
+
+Neo-Geoは1990年代初期の多くのシステムよりもはるかに長くアーケードで稼働し、Garou: Mark of the Wolves (1999)、The King of Fighters 2002 (2002)、Metal Slug 5 (2003)、Samurai Shodown V Special (2004)などの後期リリースがありました。その遺産はSNK fighting games、緻密なsprite art、長期にわたるcartridge-based arcade supportに結びついています。</AutoColDescription>
+
+</variables>
+</theme>

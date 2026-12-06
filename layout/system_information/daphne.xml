@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>DAPHNE is an arcade emulator application that emulates a variety of laserdisc video games with the intent of preserving these games and making the play experience as faithful to the originals as possible. The developer calls DAPHNE the "First Ever Multiple Arcade Laserdisc Emulator" ("FEMALE"). It derives its name from Princess Daphne, the heroine of Dragon's Lair.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">DAPHNE to aplikacja emulująca różne gry wideo na dyskach laserowych, której celem jest zachowanie tych gier i sprawienie, by wrażenia z gry były jak najbardziej wierne oryginałom. Twórca nazywa DAPHNE "First Ever Multiple Arcade Laserdisc Emulator" ("FEMALE"). Jego nazwa pochodzi od księżniczki Daphne, bohaterki gry Dragon's Lair.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">DAPHNE - мультиаркадный эмулятор LaserDisc, цель - сохранить игры и сделать игровой процесс максимально приближенным к оригиналам. Разработчик называет DAPHNE «первым в истории эмулятором лазерных дисков с несколькими аркадными играми» («ЖЕНСКИЙ»). Он получил свое название от принцессы Дафны, героини Dragon's Lair.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">DAPHNE es una aplicación emuladora de recreativas que emula una gran variedad de videojuegos de laserdisc con la intención de preservar estos juegos y hacer que la experiencia de juego sea lo más fiel posible a los originales. El desarrollador llama a DAPHNE el "Primer Emulador Múltiple de Arcade Laserdisc" ("FEMALE"). Su nombre procede de la princesa Daphne, la heroína de Dragon's Lair.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">DAPHNE ist eine Arcade-Emulator-Anwendung, die eine Vielzahl von Laserdisc-Videospielen mit der Absicht emuliert, diese Spiele zu erhalten und das Spielerlebnis so originalgetreu wie möglich zu gestalten. Der Entwickler nennt DAPHNE den "First Ever Multiple Arcade Laserdisc Emulator" ("FEMALE"). Der Name leitet sich von Prinzessin Daphne ab, der Heldin von Dragon's Lair.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">DAPHNE est une application d'émulation d'arcade qui émule une variété de jeux vidéo laserdisc avec l'intention de préserver ces jeux et de rendre l'expérience de jeu aussi fidèle que possible aux originaux. Le développeur appelle DAPHNE le "First Ever Multiple Arcade Laserdisc Emulator" ("FEMALE"). Il tire son nom de la princesse Daphné, l'héroïne de Dragon's Lair.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">DAPHNE è un'applicazione di emulazione arcade che emula una serie di videogiochi laserdisc con l'intento di preservarli e rendere l'esperienza di gioco il più fedele possibile agli originali. Lo sviluppatore chiama DAPHNE "First Ever Multiple Arcade Laserdisc Emulator" ("FEMALE"). Il suo nome deriva dalla principessa Daphne, l'eroina di Dragon's Lair.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">DAPHNE é um aplicativo que emula diversos jogos de vídeo em discos a laser, com o objetivo de preservar esses jogos e proporcionar uma experiência o mais fiel possível aos originais. O criador chama DAPHNE de "First Ever Multiple Arcade Laserdisc Emulator" ("FEMALE"). Seu nome vem da princesa Daphne, a heroína do jogo Dragon's Lair.</SystemDescription>
+
+<!-- ca -->
+<SystemDescription lang="ca">DAPHNE és un emulador de jocs de disc làser gratuït que permet jugar a jocs d'arcade laserdisc, com ara Dragon's Lair, Space Ace, Astron Belt i molts més.</SystemDescription>
+
+<!-- eu -->
+<SystemDescription lang="eu">DAPHNE laserdiskoa jokoetarako doako emuladorea da, Dragon's Lair, Space Ace, Astron Belt eta hainbat beste laserdisc arcade joko jolastu ahal izateko.</SystemDescription>
+
+<!-- Chinese -->
+<SystemDescription lang="zh">DAPHNE 是一个免费的激光光盘游戏模拟器，可以让您玩街机激光光盘游戏，如龙之谷、太空王牌、星际皇后等。</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">DAPHNEは、Dragon's Lair、Space Ace、Astron Beltなどのアーケードレーザーディスクゲームをプレイできる無料のレーザーディスクゲームエミュレータです。</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">DAPHNE is een emulator voor arcadespellen gebaseerd op de Laserdisc. Het is de enige emulator die volledig gewijd is aan dit platform; de MAME-emulator heeft er later ook ondersteuning voor geïmplementeerd. Het is vrijgegeven onder de GPL.</SystemDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Top Gear</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Gremlin Graphics</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Top Gear is a racing series by Gremlin Graphics and Kemco, known for fast arcade driving, split-screen presentation and international road courses. Top Gear (1992, SNES) introduced the formula with colorful tracks, pit stops, nitro boosts and two-player racing.
+
+The series continued with Top Gear 2 (1993, SNES, Mega Drive, Amiga), adding car upgrades and more varied weather. Top Gear 3000 (1995, SNES) moved the format into futuristic racing, while Top Gear Rally (1997, Nintendo 64) and Top Gear Overdrive (1998, Nintendo 64) expanded the name into 3D off-road and arcade racing.</CustomColDescription>
+
+<CustomColDescription lang="fr">Top Gear est une série de course de Gremlin Graphics et Kemco, connue pour sa conduite arcade rapide, sa présentation en écran partagé et ses circuits routiers internationaux. Top Gear (1992, SNES) a introduit la formule avec pistes colorées, arrêts aux stands, boosts nitro et course à deux joueurs.
+
+La série a continué avec Top Gear 2 (1993, SNES, Mega Drive, Amiga), ajoutant améliorations de voitures et météo plus variée. Top Gear 3000 (1995, SNES) a déplacé le format vers la course futuriste, tandis que Top Gear Rally (1997, Nintendo 64) et Top Gear Overdrive (1998, Nintendo 64) ont étendu le nom vers le tout-terrain 3D et la course arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">Top Gear es una serie de carreras de Gremlin Graphics y Kemco, conocida por conducción arcade rápida, presentación en pantalla dividida y circuitos internacionales de carretera. Top Gear (1992, SNES) introdujo la fórmula con pistas coloridas, paradas en boxes, nitro boosts y carreras para dos jugadores.
+
+La serie continuó con Top Gear 2 (1993, SNES, Mega Drive, Amiga), añadiendo mejoras de coches y clima más variado. Top Gear 3000 (1995, SNES) llevó el formato a carreras futuristas, mientras que Top Gear Rally (1997, Nintendo 64) y Top Gear Overdrive (1998, Nintendo 64) expandieron el nombre hacia off-road 3D y carreras arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">Top Gear è una serie di corse di Gremlin Graphics e Kemco, nota per guida arcade veloce, presentazione a schermo diviso e percorsi stradali internazionali. Top Gear (1992, SNES) introdusse la formula con piste colorate, pit stop, nitro boosts e gare a due giocatori.
+
+La serie continuò con Top Gear 2 (1993, SNES, Mega Drive, Amiga), aggiungendo potenziamenti delle auto e meteo più vario. Top Gear 3000 (1995, SNES) spostò il formato verso le corse futuristiche, mentre Top Gear Rally (1997, Nintendo 64) e Top Gear Overdrive (1998, Nintendo 64) ampliarono il nome verso off-road 3D e corse arcade.</CustomColDescription>
+
+<CustomColDescription lang="pt">Top Gear é uma série de corridas da Gremlin Graphics e da Kemco, conhecida pela condução arcade rápida, apresentação em ecrã dividido e percursos rodoviários internacionais. Top Gear (1992, SNES) introduziu a fórmula com pistas coloridas, paragens nas boxes, nitro boosts e corridas para dois jogadores.
+
+A série continuou com Top Gear 2 (1993, SNES, Mega Drive, Amiga), adicionando melhorias de carros e clima mais variado. Top Gear 3000 (1995, SNES) levou o formato para corridas futuristas, enquanto Top Gear Rally (1997, Nintendo 64) e Top Gear Overdrive (1998, Nintendo 64) expandiram o nome para off-road 3D e corridas arcade.</CustomColDescription>
+
+<CustomColDescription lang="de">Top Gear ist eine Rennspielserie von Gremlin Graphics und Kemco, bekannt für schnelles Arcade-Fahren, Split-Screen-Präsentation und internationale Straßenkurse. Top Gear (1992, SNES) führte die Formel mit farbenfrohen Strecken, Boxenstopps, Nitro-Boosts und Zwei-Spieler-Rennen ein.
+
+Die Serie wurde mit Top Gear 2 (1993, SNES, Mega Drive, Amiga) fortgesetzt und fügte Fahrzeug-Upgrades sowie abwechslungsreicheres Wetter hinzu. Top Gear 3000 (1995, SNES) verlagerte das Format in futuristische Rennen, während Top Gear Rally (1997, Nintendo 64) und Top Gear Overdrive (1998, Nintendo 64) den Namen auf 3D-Offroad- und Arcade-Rennen ausweiteten.</CustomColDescription>
+
+<CustomColDescription lang="ru">Top Gear - серия racing от Gremlin Graphics и Kemco, известная быстрым arcade driving, split-screen presentation и международными road courses. Top Gear (1992, SNES) ввела формулу с яркими трассами, pit stops, nitro boosts и гонками для двух игроков.
+
+Серия продолжилась Top Gear 2 (1993, SNES, Mega Drive, Amiga), добавив car upgrades и более разнообразную погоду. Top Gear 3000 (1995, SNES) перенесла формат в futuristic racing, а Top Gear Rally (1997, Nintendo 64) и Top Gear Overdrive (1998, Nintendo 64) расширили название в 3D off-road и arcade racing.</CustomColDescription>
+
+<CustomColDescription lang="pl">Top Gear to seria racing od Gremlin Graphics i Kemco, znana z szybkiego arcade driving, split-screen presentation i międzynarodowych road courses. Top Gear (1992, SNES) wprowadziło formułę z kolorowymi trasami, pit stops, nitro boosts i wyścigami dla dwóch graczy.
+
+Seria była kontynuowana przez Top Gear 2 (1993, SNES, Mega Drive, Amiga), dodając car upgrades i bardziej zróżnicowaną pogodę. Top Gear 3000 (1995, SNES) przeniosło format w futuristic racing, a Top Gear Rally (1997, Nintendo 64) i Top Gear Overdrive (1998, Nintendo 64) rozszerzyły nazwę na 3D off-road i arcade racing.</CustomColDescription>
+
+<CustomColDescription lang="ja">Top GearはGremlin GraphicsとKemcoによるracingシリーズで、高速なarcade driving、split-screen presentation、国際的なroad coursesで知られている。Top Gear (1992, SNES)は、カラフルなコース、pit stops、nitro boosts、2人対戦レースで基本形式を導入した。
+
+シリーズはTop Gear 2 (1993, SNES, Mega Drive, Amiga)へ続き、car upgradesとより多様な天候を追加した。Top Gear 3000 (1995, SNES)は形式をfuturistic racingへ移し、Top Gear Rally (1997, Nintendo 64)とTop Gear Overdrive (1998, Nintendo 64)は名前を3D off-roadとarcade racingへ広げた。</CustomColDescription>
+
+</variables>
+</theme>

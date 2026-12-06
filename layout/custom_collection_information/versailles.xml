@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Versailles</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>Cryo Interactive</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Versailles is a historical adventure series by Cryo Interactive, built around first-person exploration, court intrigue and detailed reconstructions of the Palace of Versailles. Versailles 1685 (1996, PC, PlayStation) follows a young courtier investigating a plot during the reign of Louis XIV, mixing dialogue, puzzles and documentary-style historical detail.
+
+The sequel, Versailles II: Testament of the King (2001, PC, PS2), is set around 1700 and follows Charles-Louis de Faverolles as he tries to enter diplomacy at the French court during the crisis around the Spanish succession. Both games reflect Cryo's educational adventure style, with museum collaboration, period art direction and strong focus on French royal history.</CustomColDescription>
+
+<CustomColDescription lang="fr">Versailles est une série d'aventure historique de Cryo Interactive, construite autour de l'exploration à la première personne, des intrigues de cour et de reconstitutions détaillées du château de Versailles. Versailles 1685 (1996, PC, PlayStation) suit un jeune courtisan enquêtant sur un complot sous le règne de Louis XIV, mêlant dialogues, énigmes et détails historiques de style documentaire.
+
+La suite, Versailles II: Testament of the King (2001, PC, PS2), se déroule vers 1700 et suit Charles-Louis de Faverolles alors qu'il tente d'entrer dans la diplomatie à la cour de France pendant la crise autour de la succession d'Espagne. Les deux jeux reflètent le style d'aventure éducative de Cryo, avec collaboration muséale, direction artistique d'époque et fort accent sur l'histoire royale française.</CustomColDescription>
+
+<CustomColDescription lang="es">Versailles es una serie de aventura histórica de Cryo Interactive, construida alrededor de exploración en primera persona, intriga cortesana y reconstrucciones detalladas del Palacio de Versalles. Versailles 1685 (1996, PC, PlayStation) sigue a un joven cortesano que investiga una conspiración durante el reinado de Luis XIV, mezclando diálogos, puzles y detalle histórico estilo documental.
+
+La secuela, Versailles II: Testament of the King (2001, PC, PS2), está ambientada hacia 1700 y sigue a Charles-Louis de Faverolles mientras intenta entrar en la diplomacia en la corte francesa durante la crisis de la sucesión española. Ambos juegos reflejan el estilo de aventura educativa de Cryo, con colaboración museística, dirección artística de época y fuerte enfoque en la historia real francesa.</CustomColDescription>
+
+<CustomColDescription lang="it">Versailles è una serie di avventura storica di Cryo Interactive, costruita attorno a esplorazione in prima persona, intrighi di corte e ricostruzioni dettagliate della Reggia di Versailles. Versailles 1685 (1996, PC, PlayStation) segue un giovane cortigiano che indaga su un complotto durante il regno di Luigi XIV, mescolando dialoghi, enigmi e dettagli storici in stile documentario.
+
+Il seguito, Versailles II: Testament of the King (2001, PC, PS2), è ambientato intorno al 1700 e segue Charles-Louis de Faverolles mentre cerca di entrare nella diplomazia alla corte francese durante la crisi della successione spagnola. Entrambi i giochi riflettono lo stile di avventura educativa di Cryo, con collaborazione museale, direzione artistica d'epoca e forte attenzione alla storia reale francese.</CustomColDescription>
+
+<CustomColDescription lang="pt">Versailles é uma série de aventura histórica da Cryo Interactive, construída em torno de exploração na primeira pessoa, intriga de corte e reconstruções detalhadas do Palácio de Versalhes. Versailles 1685 (1996, PC, PlayStation) segue um jovem cortesão a investigar uma conspiração durante o reinado de Luís XIV, misturando diálogos, puzzles e detalhe histórico em estilo documental.
+
+A sequela, Versailles II: Testament of the King (2001, PC, PS2), decorre por volta de 1700 e segue Charles-Louis de Faverolles enquanto tenta entrar na diplomacia na corte francesa durante a crise da sucessão espanhola. Ambos os jogos refletem o estilo de aventura educativa da Cryo, com colaboração museológica, direção artística de época e forte foco na história real francesa.</CustomColDescription>
+
+<CustomColDescription lang="de">Versailles ist eine historische Adventure-Serie von Cryo Interactive, aufgebaut rund um First-Person-Erkundung, Hofintrigen und detaillierte Rekonstruktionen des Schlosses Versailles. Versailles 1685 (1996, PC, PlayStation) folgt einem jungen Höfling, der während der Herrschaft Ludwigs XIV. eine Verschwörung untersucht, und verbindet Dialoge, Rätsel und dokumentarische historische Details.
+
+Die Fortsetzung, Versailles II: Testament of the King (2001, PC, PS2), spielt um 1700 und folgt Charles-Louis de Faverolles, der während der Krise um die spanische Erbfolge in die Diplomatie am französischen Hof eintreten will. Beide Spiele spiegeln Cryos Bildungs-Adventure-Stil wider, mit Museumszusammenarbeit, zeitgenössischer Art Direction und starkem Fokus auf französische Königsgeschichte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Versailles - серия historical adventure от Cryo Interactive, построенная вокруг first-person exploration, court intrigue и детальных реконструкций Palace of Versailles. Versailles 1685 (1996, PC, PlayStation) рассказывает о молодом придворном, расследующем заговор во время правления Louis XIV, сочетая диалоги, puzzles и documentary-style historical detail.
+
+Сиквел, Versailles II: Testament of the King (2001, PC, PS2), происходит около 1700 года и следует за Charles-Louis de Faverolles, который пытается войти в дипломатию при французском дворе во время кризиса вокруг Spanish succession. Обе игры отражают educational adventure style Cryo, с museum collaboration, period art direction и сильным focus на French royal history.</CustomColDescription>
+
+<CustomColDescription lang="pl">Versailles to seria historical adventure od Cryo Interactive, zbudowana wokół first-person exploration, court intrigue i szczegółowych rekonstrukcji Palace of Versailles. Versailles 1685 (1996, PC, PlayStation) opowiada o młodym dworzaninie badającym spisek podczas panowania Louis XIV, łącząc dialogi, puzzles i documentary-style historical detail.
+
+Sequel, Versailles II: Testament of the King (2001, PC, PS2), rozgrywa się około 1700 roku i śledzi Charles-Louis de Faverolles, który próbuje wejść do dyplomacji na francuskim dworze podczas kryzysu wokół Spanish succession. Obie gry odzwierciedlają educational adventure style Cryo, z museum collaboration, period art direction i silnym focus na French royal history.</CustomColDescription>
+
+<CustomColDescription lang="ja">VersaillesはCryo Interactiveによるhistorical adventureシリーズで、first-person exploration、court intrigue、Palace of Versaillesの詳細な再現を中心にしている。Versailles 1685 (1996, PC, PlayStation)は、Louis XIVの治世に陰謀を調査する若い宮廷人を描き、会話、puzzles、documentary-style historical detailを組み合わせている。
+
+続編のVersailles II: Testament of the King (2001, PC, PS2)は1700年頃を舞台とし、Spanish successionをめぐる危機の中でフランス宮廷の外交に入ろうとするCharles-Louis de Faverollesを追う。両作はCryoのeducational adventure styleを反映し、museum collaboration、period art direction、French royal historyへの強いfocusを持っている。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Etrian Odyssey / Sekaiju no Meikyuu</CustomColName>
+
+<CustomColReleaseDate>2007</CustomColReleaseDate>
+
+<CustomColManufacturer>ATLUS</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Etrian Odyssey is a dungeon crawler RPG series from ATLUS that began with Etrian Odyssey (2007) on Nintendo DS and later expanded across DS, 3DS, Switch and PC. Its main games include Etrian Odyssey (2007), Etrian Odyssey II: Heroes of Lagaard (2008), Etrian Odyssey III: The Drowned City (2010), Etrian Odyssey IV: Legends of the Titan (2012), Etrian Odyssey V: Beyond the Myth (2016) and Etrian Odyssey Nexus (2018), with the first three also returning in Etrian Odyssey Origins Collection (2023).
+
+The series is mainly known for first-person labyrinth exploration, tough turn-based battles, and its signature map-drawing system, where players chart the dungeon themselves.</CustomColDescription>
+
+<CustomColDescription lang="fr">Etrian Odyssey est une série de dungeon crawler RPG de ATLUS commencée avec Etrian Odyssey (2007) sur Nintendo DS, puis étendue à la DS, la 3DS, la Switch et au PC. Ses principaux jeux incluent Etrian Odyssey (2007), Etrian Odyssey II: Heroes of Lagaard (2008), Etrian Odyssey III: The Drowned City (2010), Etrian Odyssey IV: Legends of the Titan (2012), Etrian Odyssey V: Beyond the Myth (2016) et Etrian Odyssey Nexus (2018), les trois premiers étant aussi revenus dans Etrian Odyssey Origins Collection (2023).
+
+La série est surtout connue pour son exploration de labyrinthes en vue subjective, ses combats au tour par tour exigeants, et son système de cartographie manuel où le joueur dessine lui-même le donjon.</CustomColDescription>
+
+<CustomColDescription lang="es">Etrian Odyssey es una serie de dungeon crawler RPG de ATLUS iniciada con Etrian Odyssey (2007) en Nintendo DS y ampliada después a DS, 3DS, Switch y PC. Sus juegos principales incluyen Etrian Odyssey (2007), Etrian Odyssey II: Heroes of Lagaard (2008), Etrian Odyssey III: The Drowned City (2010), Etrian Odyssey IV: Legends of the Titan (2012), Etrian Odyssey V: Beyond the Myth (2016) y Etrian Odyssey Nexus (2018), con los tres primeros reunidos también en Etrian Odyssey Origins Collection (2023).
+
+La serie se conoce sobre todo por su exploración de laberintos en primera persona, sus duros combates por turnos y su característico sistema de dibujo de mapas, en el que el jugador cartografía la mazmorra por sí mismo.</CustomColDescription>
+
+<CustomColDescription lang="it">Etrian Odyssey è una serie di dungeon crawler RPG di ATLUS iniziata con Etrian Odyssey (2007) su Nintendo DS e poi ampliata su DS, 3DS, Switch e PC. I suoi giochi principali includono Etrian Odyssey (2007), Etrian Odyssey II: Heroes of Lagaard (2008), Etrian Odyssey III: The Drowned City (2010), Etrian Odyssey IV: Legends of the Titan (2012), Etrian Odyssey V: Beyond the Myth (2016) ed Etrian Odyssey Nexus (2018), con i primi tre riproposti anche in Etrian Odyssey Origins Collection (2023).
+
+La serie è ricordata soprattutto per l'esplorazione dei labirinti in prima persona, i duri combattimenti a turni e il suo sistema distintivo di mappatura, in cui il giocatore disegna da solo il dungeon.</CustomColDescription>
+
+<CustomColDescription lang="pt">Etrian Odyssey é uma série de dungeon crawler RPG da ATLUS iniciada com Etrian Odyssey (2007) na Nintendo DS e depois expandida para DS, 3DS, Switch e PC. Os seus principais jogos incluem Etrian Odyssey (2007), Etrian Odyssey II: Heroes of Lagaard (2008), Etrian Odyssey III: The Drowned City (2010), Etrian Odyssey IV: Legends of the Titan (2012), Etrian Odyssey V: Beyond the Myth (2016) e Etrian Odyssey Nexus (2018), com os três primeiros também reunidos em Etrian Odyssey Origins Collection (2023).
+
+A série é sobretudo conhecida pela exploração de labirintos na primeira pessoa, pelos combates por turnos exigentes e pelo seu sistema característico de desenho de mapas, em que o jogador cartografa a dungeon por si mesmo.</CustomColDescription>
+
+<CustomColDescription lang="de">Etrian Odyssey ist eine Dungeon-Crawler-RPG-Reihe von ATLUS, die mit Etrian Odyssey (2007) für Nintendo DS begann und später auf DS, 3DS, Switch und PC erweitert wurde. Zu den wichtigsten Spielen gehören Etrian Odyssey (2007), Etrian Odyssey II: Heroes of Lagaard (2008), Etrian Odyssey III: The Drowned City (2010), Etrian Odyssey IV: Legends of the Titan (2012), Etrian Odyssey V: Beyond the Myth (2016) und Etrian Odyssey Nexus (2018), wobei die ersten drei auch in der Etrian Odyssey Origins Collection (2023) zurückkehrten.
+
+Die Reihe ist vor allem für ihre Labyrinth-Erkundung aus der Ego-Perspektive, ihre harten rundenbasierten Kämpfe und ihr charakteristisches Kartensystem bekannt, bei dem die Spieler den Dungeon selbst einzeichnen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Etrian Odyssey - это серия dungeon crawler RPG от ATLUS, начавшаяся с Etrian Odyssey (2007) на Nintendo DS и позже расширившаяся на DS, 3DS, Switch и PC. К основным играм серии относятся Etrian Odyssey (2007), Etrian Odyssey II: Heroes of Lagaard (2008), Etrian Odyssey III: The Drowned City (2010), Etrian Odyssey IV: Legends of the Titan (2012), Etrian Odyssey V: Beyond the Myth (2016) и Etrian Odyssey Nexus (2018), а первые три также вернулись в Etrian Odyssey Origins Collection (2023).
+
+Серия прежде всего известна исследованием лабиринтов от первого лица, сложными пошаговыми боями и своей фирменной системой рисования карты, где игрок сам составляет схему подземелья.</CustomColDescription>
+
+<CustomColDescription lang="pl">Etrian Odyssey to seria dungeon crawler RPG od ATLUS, zapoczątkowana przez Etrian Odyssey (2007) na Nintendo DS, a później rozwinięta na DS, 3DS, Switch i PC. Jej główne gry to Etrian Odyssey (2007), Etrian Odyssey II: Heroes of Lagaard (2008), Etrian Odyssey III: The Drowned City (2010), Etrian Odyssey IV: Legends of the Titan (2012), Etrian Odyssey V: Beyond the Myth (2016) oraz Etrian Odyssey Nexus (2018), a pierwsze trzy wróciły także w Etrian Odyssey Origins Collection (2023).
+
+Seria jest przede wszystkim znana z eksploracji labiryntów z perspektywy pierwszej osoby, trudnych walk turowych i charakterystycznego systemu rysowania mapy, w którym gracz samodzielnie tworzy plan lochu.</CustomColDescription>
+
+<CustomColDescription lang="nl">Etrian Odyssey is een dungeon crawler-RPG-reeks van ATLUS die begon met Etrian Odyssey (2007) op Nintendo DS en later werd uitgebreid naar DS, 3DS, Switch en PC. De belangrijkste games zijn Etrian Odyssey (2007), Etrian Odyssey II: Heroes of Lagaard (2008), Etrian Odyssey III: The Drowned City (2010), Etrian Odyssey IV: Legends of the Titan (2012), Etrian Odyssey V: Beyond the Myth (2016) en Etrian Odyssey Nexus (2018), waarbij de eerste drie ook terugkeerden in Etrian Odyssey Origins Collection (2023).
+
+De reeks staat vooral bekend om haar doolhofverkenning in first-person, zware turn-based gevechten en het kenmerkende kaartsysteem waarbij spelers de dungeon zelf in kaart brengen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Etrian Odysseyは、Nintendo DSのEtrian Odyssey (2007) から始まり、その後DS、3DS、Switch、PCへと広がったATLUSのdungeon crawler RPGシリーズです。主な作品にはEtrian Odyssey (2007)、Etrian Odyssey II: Heroes of Lagaard (2008)、Etrian Odyssey III: The Drowned City (2010)、Etrian Odyssey IV: Legends of the Titan (2012)、Etrian Odyssey V: Beyond the Myth (2016)、Etrian Odyssey Nexus (2018) があり、最初の3作品はEtrian Odyssey Origins Collection (2023) としても再登場しました。
+
+このシリーズは、一人称視点の迷宮探索、手強いターン制バトル、そしてプレイヤー自身がダンジョンの地図を描く独自のマッピングシステムで主に知られています。</CustomColDescription>
+
+</variables>
+</theme>

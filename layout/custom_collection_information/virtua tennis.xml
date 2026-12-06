@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Virtua Tennis / Power Smash</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Virtua Tennis is a SEGA tennis series developed by Hitmaker, known for accessible controls, fast rallies and arcade-style presentation. It began with Virtua Tennis (1999, NAOMI, Dreamcast), adapted from the arcade game and released in some regions as Power Smash.
+
+The series continued with Virtua Tennis 2 / Tennis 2K2 (2001, NAOMI, Dreamcast, PS2), adding female players and a deeper World Tour mode. Later entries include Virtua Tennis 3 (2006, Lindbergh, PS3, Xbox 360, PSP) and Virtua Tennis 4 (2011, PS3, Xbox 360, Wii, PS Vita).</CustomColDescription>
+
+<CustomColDescription lang="fr">Virtua Tennis est une série de tennis de SEGA développée par Hitmaker, connue pour ses commandes accessibles, ses échanges rapides et sa présentation arcade. Elle débute avec Virtua Tennis (1999, NAOMI, Dreamcast), adapté du jeu d'arcade et sorti dans certaines régions sous le nom Power Smash.
+
+La série continue avec Virtua Tennis 2 / Tennis 2K2 (2001, NAOMI, Dreamcast, PS2), ajoutant des joueuses et un mode World Tour plus profond. Les épisodes suivants incluent Virtua Tennis 3 (2006, Lindbergh, PS3, Xbox 360, PSP) et Virtua Tennis 4 (2011, PS3, Xbox 360, Wii, PS Vita).</CustomColDescription>
+
+<CustomColDescription lang="es">Virtua Tennis es una serie de tenis de SEGA desarrollada por Hitmaker, conocida por sus controles accesibles, peloteos rápidos y presentación arcade. Comenzó con Virtua Tennis (1999, NAOMI, Dreamcast), adaptado del juego arcade y lanzado en algunas regiones como Power Smash.
+
+La serie continuó con Virtua Tennis 2 / Tennis 2K2 (2001, NAOMI, Dreamcast, PS2), añadiendo jugadoras y un modo World Tour más profundo. Las entregas posteriores incluyen Virtua Tennis 3 (2006, Lindbergh, PS3, Xbox 360, PSP) y Virtua Tennis 4 (2011, PS3, Xbox 360, Wii, PS Vita).</CustomColDescription>
+
+<CustomColDescription lang="it">Virtua Tennis è una serie di tennis di SEGA sviluppata da Hitmaker, nota per i comandi accessibili, gli scambi rapidi e la presentazione arcade. Inizia con Virtua Tennis (1999, NAOMI, Dreamcast), adattato dal gioco arcade e uscito in alcune regioni come Power Smash.
+
+La serie continua con Virtua Tennis 2 / Tennis 2K2 (2001, NAOMI, Dreamcast, PS2), aggiungendo giocatrici e una modalità World Tour più profonda. Gli episodi successivi includono Virtua Tennis 3 (2006, Lindbergh, PS3, Xbox 360, PSP) e Virtua Tennis 4 (2011, PS3, Xbox 360, Wii, PS Vita).</CustomColDescription>
+
+<CustomColDescription lang="pt">Virtua Tennis é uma série de ténis da SEGA desenvolvida pela Hitmaker, conhecida pelos controlos acessíveis, trocas de bola rápidas e apresentação arcade. Começou com Virtua Tennis (1999, NAOMI, Dreamcast), adaptado do jogo arcade e lançado em algumas regiões como Power Smash.
+
+A série continuou com Virtua Tennis 2 / Tennis 2K2 (2001, NAOMI, Dreamcast, PS2), adicionando jogadoras e um modo World Tour mais profundo. As entradas posteriores incluem Virtua Tennis 3 (2006, Lindbergh, PS3, Xbox 360, PSP) e Virtua Tennis 4 (2011, PS3, Xbox 360, Wii, PS Vita).</CustomColDescription>
+
+<CustomColDescription lang="de">Virtua Tennis ist eine Tennis-Serie von SEGA, entwickelt von Hitmaker, bekannt für zugängliche Steuerung, schnelle Ballwechsel und Arcade-Präsentation. Sie begann mit Virtua Tennis (1999, NAOMI, Dreamcast), einer Umsetzung des Arcade-Spiels, das in einigen Regionen als Power Smash erschien.
+
+Die Serie wurde mit Virtua Tennis 2 / Tennis 2K2 (2001, NAOMI, Dreamcast, PS2) fortgesetzt, mit Spielerinnen und einem tieferen World-Tour-Modus. Spätere Teile umfassen Virtua Tennis 3 (2006, Lindbergh, PS3, Xbox 360, PSP) und Virtua Tennis 4 (2011, PS3, Xbox 360, Wii, PS Vita).</CustomColDescription>
+
+<CustomColDescription lang="ru">Virtua Tennis - это теннисная серия SEGA, разработанная Hitmaker, известная доступным управлением, быстрыми розыгрышами и аркадной подачей. Она началась с Virtua Tennis (1999, NAOMI, Dreamcast), адаптации аркадной игры, выпущенной в некоторых регионах как Power Smash.
+
+Серия продолжилась Virtua Tennis 2 / Tennis 2K2 (2001, NAOMI, Dreamcast, PS2), добавив женских игроков и более глубокий режим World Tour. Более поздние части включают Virtua Tennis 3 (2006, Lindbergh, PS3, Xbox 360, PSP) и Virtua Tennis 4 (2011, PS3, Xbox 360, Wii, PS Vita).</CustomColDescription>
+
+<CustomColDescription lang="pl">Virtua Tennis to seria tenisowa od SEGA, opracowana przez Hitmaker, znana z przystępnego sterowania, szybkich wymian i arcade'owej prezentacji. Rozpoczęła się od Virtua Tennis (1999, NAOMI, Dreamcast), adaptacji gry arcade wydanej w niektórych regionach jako Power Smash.
+
+Seria była kontynuowana przez Virtua Tennis 2 / Tennis 2K2 (2001, NAOMI, Dreamcast, PS2), dodając zawodniczki i głębszy tryb World Tour. Późniejsze odsłony obejmują Virtua Tennis 3 (2006, Lindbergh, PS3, Xbox 360, PSP) i Virtua Tennis 4 (2011, PS3, Xbox 360, Wii, PS Vita).</CustomColDescription>
+
+<CustomColDescription lang="ja">Virtua Tennisは、Hitmakerが開発したSEGAのテニスシリーズで、わかりやすい操作、速いラリー、アーケードらしい演出で知られる。Virtua Tennis (1999, NAOMI, Dreamcast)から始まり、アーケード版を基にして一部地域ではPower Smashとして発売された。
+
+シリーズはVirtua Tennis 2 / Tennis 2K2 (2001, NAOMI, Dreamcast, PS2)へ続き、女子選手とより深いWorld Tourモードを追加した。後の作品にはVirtua Tennis 3 (2006, Lindbergh, PS3, Xbox 360, PSP)とVirtua Tennis 4 (2011, PS3, Xbox 360, Wii, PS Vita)が含まれる。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Advance Wars</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Advance Wars is a turn-based strategy game series developed by Intelligent Systems and published by Nintendo, debuting in 2001 on the Game Boy Advance. It is the most internationally recognized branch of the long-running Wars franchise.
+
+The series includes Advance Wars (2001) and Advance Wars 2: Black Hole Rising (2003) on Game Boy Advance, followed by Advance Wars: Dual Strike (2005) and Advance Wars: Days of Ruin (2008) on Nintendo DS. The franchise later returned with Advance Wars 1+2: Re-Boot Camp on Nintendo Switch, bringing the original titles to modern hardware.
+
+Closely associated with Nintendo handheld systems, Advance Wars is widely regarded as one of the most influential turn-based strategy series on portable consoles, with a strong presence during the Game Boy Advance and Nintendo DS generations.</CustomColDescription>
+
+<CustomColDescription lang="pl">Advance Wars to seria turowych gier strategicznych opracowana przez Intelligent Systems i wydana przez Nintendo, która zadebiutowała w 2001 roku na Game Boy Advance. Jest to najbardziej rozpoznawalna na świecie część długiej serii Wars.
+
+Seria obejmuje Advance Wars (2001) i Advance Wars 2: Black Hole Rising (2003) na Game Boy Advance, a następnie Advance Wars: Dual Strike (2005) oraz Advance Wars: Days of Ruin (2008) na Nintendo DS. Po latach powróciła jako Advance Wars 1+2: Re-Boot Camp na Nintendo Switch, oferując odświeżone wersje pierwszych części.
+
+Silnie związana z konsolami przenośnymi Nintendo, Advance Wars jest uznawana za jedną z najbardziej wpływowych serii strategii turowych na urządzeniach przenośnych.</CustomColDescription>
+
+<CustomColDescription lang="ru">Advance Wars — это серия пошаговых стратегий, разработанная студией Intelligent Systems и изданная Nintendo, дебютировавшая в 2001 году на Game Boy Advance. Она является наиболее известной международной частью франшизы Wars.
+
+В серию входят Advance Wars (2001) и Advance Wars 2: Black Hole Rising (2003) для Game Boy Advance, а также Advance Wars: Dual Strike (2005) и Advance Wars: Days of Ruin (2008) для Nintendo DS. Позже серия вернулась в виде Advance Wars 1+2: Re-Boot Camp на Nintendo Switch, предлагая обновлённые версии первых игр.
+
+Серия тесно связана с портативными консолями Nintendo и считается одной из самых влиятельных пошаговых стратегий на таких платформах.</CustomColDescription>
+
+<CustomColDescription lang="es">Advance Wars es una serie de juegos de estrategia por turnos desarrollada por Intelligent Systems y publicada por Nintendo, que debutó en 2001 en Game Boy Advance. Es la rama más conocida internacionalmente de la franquicia Wars.
+
+La serie incluye Advance Wars (2001) y Advance Wars 2: Black Hole Rising (2003) en Game Boy Advance, seguidos por Advance Wars: Dual Strike (2005) y Advance Wars: Days of Ruin (2008) en Nintendo DS. Posteriormente regresó con Advance Wars 1+2: Re-Boot Camp en Nintendo Switch, ofreciendo versiones modernizadas de los títulos originales.
+
+Fuertemente asociada a las consolas portátiles de Nintendo, Advance Wars es considerada una de las series de estrategia por turnos más influyentes en este tipo de plataformas.</CustomColDescription>
+
+<CustomColDescription lang="de">Advance Wars ist eine rundenbasierte Strategiespielreihe, die von Intelligent Systems entwickelt und von Nintendo veröffentlicht wurde und 2001 auf dem Game Boy Advance debütierte. Sie ist der international bekannteste Teil der Wars-Reihe.
+
+Die Serie umfasst Advance Wars (2001) und Advance Wars 2: Black Hole Rising (2003) für Game Boy Advance sowie Advance Wars: Dual Strike (2005) und Advance Wars: Days of Ruin (2008) für Nintendo DS. Später kehrte die Reihe mit Advance Wars 1+2: Re-Boot Camp für Nintendo Switch zurück.
+
+Die Reihe ist eng mit Nintendos Handheld-Konsolen verbunden und gilt als eine der einflussreichsten rundenbasierten Strategiespielserien auf tragbaren Plattformen.</CustomColDescription>
+
+<CustomColDescription lang="fr">Advance Wars est une série de jeux de stratégie au tour par tour développée par Intelligent Systems et éditée par Nintendo, lancée en 2001 sur Game Boy Advance. Elle constitue la branche la plus connue à l’international de la franchise Wars.
+
+La série comprend Advance Wars (2001) et Advance Wars 2: Black Hole Rising (2003) sur Game Boy Advance, suivis de Advance Wars: Dual Strike (2005) et Advance Wars: Days of Ruin (2008) sur Nintendo DS. Elle est revenue plus tard avec Advance Wars 1+2: Re-Boot Camp sur Nintendo Switch, proposant une version modernisée des premiers épisodes.
+
+Fortement associée aux consoles portables de Nintendo, Advance Wars est considérée comme l’une des séries de stratégie au tour par tour les plus influentes sur ce type de plateformes.</CustomColDescription>
+
+<CustomColDescription lang="it">Advance Wars è una serie di giochi di strategia a turni sviluppata da Intelligent Systems e pubblicata da Nintendo, che ha debuttato nel 2001 su Game Boy Advance. È la parte più conosciuta a livello internazionale della serie Wars.
+
+La serie include Advance Wars (2001) e Advance Wars 2: Black Hole Rising (2003) su Game Boy Advance, seguiti da Advance Wars: Dual Strike (2005) e Advance Wars: Days of Ruin (2008) su Nintendo DS. Successivamente è tornata con Advance Wars 1+2: Re-Boot Camp su Nintendo Switch.
+
+Fortemente legata alle console portatili Nintendo, Advance Wars è considerata una delle serie di strategia a turni più influenti su queste piattaforme.</CustomColDescription>
+
+<CustomColDescription lang="pt">Advance Wars é uma série de jogos de estratégia por turnos desenvolvida pela Intelligent Systems e publicada pela Nintendo, que estreou em 2001 na Game Boy Advance. É a vertente mais conhecida internacionalmente da série Wars.
+
+A série inclui Advance Wars (2001) e Advance Wars 2: Black Hole Rising (2003) na Game Boy Advance, seguidos por Advance Wars: Dual Strike (2005) e Advance Wars: Days of Ruin (2008) na Nintendo DS. Mais tarde regressou com Advance Wars 1+2: Re-Boot Camp na Nintendo Switch.
+
+Fortemente associada às consolas portáteis da Nintendo, Advance Wars é considerada uma das séries de estratégia por turnos mais influentes neste tipo de plataformas.</CustomColDescription>
+
+<CustomColDescription lang="nl">Advance Wars is een turn-based strategiespelreeks ontwikkeld door Intelligent Systems en uitgegeven door Nintendo, die in 2001 debuteerde op de Game Boy Advance. Het is het meest internationaal bekende deel van de Wars-franchise.
+
+De serie omvat Advance Wars (2001) en Advance Wars 2: Black Hole Rising (2003) voor Game Boy Advance, gevolgd door Advance Wars: Dual Strike (2005) en Advance Wars: Days of Ruin (2008) voor Nintendo DS. Later keerde de reeks terug met Advance Wars 1+2: Re-Boot Camp op Nintendo Switch.
+
+Sterk verbonden met Nintendo-handhelds wordt Advance Wars beschouwd als een van de meest invloedrijke turn-based strategieseries op draagbare platforms.</CustomColDescription>
+
+<CustomColDescription lang="ja">Advance Warsは、Intelligent Systemsによって開発され、Nintendoによって発売されたターン制ストラテジーゲームシリーズで、2001年にゲームボーイアドバンスで登場しました。長年続くWarsシリーズの中でも、特に海外で高い知名度を持つ作品です。
+
+シリーズには、ゲームボーイアドバンス向けのAdvance Wars（2001年）とAdvance Wars 2: Black Hole Rising（2003年）、ニンテンドーDS向けのAdvance Wars: Dual Strike（2005年）とAdvance Wars: Days of Ruin（2008年）が含まれます。その後、Nintendo Switch向けにAdvance Wars 1+2: Re-Boot Campとして復活しました。
+
+Nintendoの携帯機と強く結びついたシリーズであり、携帯型ゲーム機におけるターン制ストラテジーの代表的作品の一つとされています。</CustomColDescription>
+
+</variables>
+</theme>

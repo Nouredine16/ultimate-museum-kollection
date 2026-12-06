@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>DICE is a Discrete Integrated Circuit Emulator. It emulates computer systems that lack any type of CPU, consisting only of discrete logic components.
+
+It was first released in 2008 as a circuit-level simulation of Pong. libretro: dice is a libretro port.
+
+This system scrapes metadata for the “dice, arcade” group(s) and loads the dice set from the currently selected theme, if available</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">DICE to emulator dyskretnych układów scalonych. Emuluje systemy komputerowe pozbawione jakiegokolwiek typu CPU, składające się wyłącznie z dyskretnych komponentów logicznych.
+
+Został po raz pierwszy wydany w 2008 roku jako symulacja na poziomie obwodów gry Pong. libretro: dice to port libretro.
+
+Ten system pobiera metadane dla grup „dice, arcade” i ładuje zestaw dice z aktualnie wybranego motywu, jeśli jest dostępny.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">DICE — это эмулятор дискретных интегральных схем. Он эмулирует компьютерные системы, не имеющие какого-либо типа CPU и состоящие исключительно из дискретных логических компонентов.
+
+Впервые он был выпущен в 2008 году как симуляция на уровне схемы Pong. libretro: dice — это порт libretro.
+
+Эта система получает метаданные для группы(групп) «dice, arcade» и загружает набор dice из текущей выбранной темы, если он доступен.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">DICE es un emulador de circuitos integrados discretos. Emula sistemas informáticos que carecen de cualquier tipo de CPU y que están compuestos únicamente por componentes lógicos discretos.
+
+Fue lanzado por primera vez en 2008 como una simulación a nivel de circuito de Pong. libretro: dice es un port de libretro.
+
+Este sistema obtiene los metadatos para los grupos “dice, arcade” y carga el conjunto dice desde el tema actualmente seleccionado, si está disponible.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">DICE ist ein Emulator für diskrete integrierte Schaltungen. Er emuliert Computersysteme, die keinen CPU-Typ besitzen und ausschließlich aus diskreten Logikkomponenten bestehen.
+
+Er wurde erstmals 2008 als schaltungsebene Simulation von Pong veröffentlicht. libretro: dice ist ein libretro Port.
+
+Dieses System ruft Metadaten für die Gruppe(n) „dice, arcade“ ab und lädt das dice Set aus dem aktuell ausgewählten Theme, sofern verfügbar.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">DICE est un émulateur de circuits intégrés discrets. Il émule des systèmes informatiques dépourvus de tout type de CPU, composés uniquement de composants logiques discrets.
+
+Il a été publié pour la première fois en 2008 comme une simulation au niveau des circuits de Pong. libretro : dice est un port libretro.
+
+Ce système récupère les métadonnées pour le(s) groupe(s) « dice, arcade » et charge le set dice à partir du thème actuellement sélectionné, si disponible.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">DICE è un emulatore di circuiti integrati discreti. Emula sistemi informatici privi di qualsiasi tipo di CPU, composti esclusivamente da componenti logici discreti.
+
+È stato rilasciato per la prima volta nel 2008 come simulazione a livello di circuito di Pong. libretro: dice è un port libretro.
+
+Questo sistema recupera i metadati per i gruppi “dice, arcade” e carica il set dice dal tema attualmente selezionato, se disponibile.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">DICE é um emulador de circuitos integrados discretos. Ele emula sistemas computacionais que não possuem qualquer tipo de CPU, sendo compostos apenas por componentes lógicos discretos.
+
+Foi lançado pela primeira vez em 2008 como uma simulação em nível de circuito do Pong. libretro: dice é um port libretro.
+
+Este sistema obtém os metadados para os grupos “dice, arcade” e carrega o conjunto dice a partir do tema atualmente selecionado, se disponível.</SystemDescription>
+
+</variables>
+</theme>

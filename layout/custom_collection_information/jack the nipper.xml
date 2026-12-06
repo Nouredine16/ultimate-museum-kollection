@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Jack the Nipper</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Gremlin Graphics</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Jack the Nipper centers on side-view platform action, prank-based objectives, and a comic British home-computer style across ZX Spectrum, Commodore 64, Amstrad CPC, and MSX. The line begins with Jack the Nipper (1986), then continues with Jack the Nipper II: In Coconut Capers (1987), which keeps the same mischievous toddler angle while shifting the setting and gameplay style a bit.
+
+Naughtyometer scoring, slapstick troublemaking, and a strong Gremlin Graphics identity define the line more than a large franchise. Jack the Nipper and Jack the Nipper II are the core titles.</CustomColDescription>
+
+<CustomColDescription lang="fr">Jack the Nipper se concentre sur une action de plateforme en vue de côté, des objectifs fondés sur les farces, et un style comique typique des micro-ordinateurs britanniques sur ZX Spectrum, Commodore 64, Amstrad CPC, et MSX. La ligne débute avec Jack the Nipper (1986), puis continue avec Jack the Nipper II: In Coconut Capers (1987), qui conserve le même angle de bambin turbulent tout en déplaçant un peu le décor et le style de jeu.
+
+Le score Naughtyometer, les bêtises slapstick, et une forte identité Gremlin Graphics définissent la ligne plus qu'une grande franchise. Jack the Nipper et Jack the Nipper II en sont les titres centraux.</CustomColDescription>
+
+<CustomColDescription lang="es">Jack the Nipper se centra en acción de plataformas con vista lateral, objetivos basados en travesuras y un estilo cómico muy propio de los ordenadores domésticos británicos en ZX Spectrum, Commodore 64, Amstrad CPC y MSX. La línea comienza con Jack the Nipper (1986), y luego continúa con Jack the Nipper II: In Coconut Capers (1987), que mantiene el mismo enfoque de niño travieso mientras cambia un poco el entorno y el estilo de juego.
+
+La puntuación con Naughtyometer, las travesuras slapstick y una fuerte identidad de Gremlin Graphics definen la línea más que una gran franquicia. Jack the Nipper y Jack the Nipper II son los títulos centrales.</CustomColDescription>
+
+<CustomColDescription lang="it">Jack the Nipper si concentra su azione platform a scorrimento laterale, obiettivi basati su scherzi e uno stile comico tipico degli home computer britannici su ZX Spectrum, Commodore 64, Amstrad CPC e MSX. La linea inizia con Jack the Nipper (1986), poi continua con Jack the Nipper II: In Coconut Capers (1987), che mantiene lo stesso taglio da bimbo dispettoso spostando però un po' ambientazione e stile di gioco.
+
+Il punteggio Naughtyometer, i guai slapstick e una forte identità Gremlin Graphics definiscono la linea più di una grande franchise. Jack the Nipper e Jack the Nipper II sono i titoli centrali.</CustomColDescription>
+
+<CustomColDescription lang="pt">Jack the Nipper se concentra em ação de plataforma com visão lateral, objetivos baseados em travessuras e um estilo cômico típico dos computadores domésticos britânicos em ZX Spectrum, Commodore 64, Amstrad CPC e MSX. A linha começa com Jack the Nipper (1986), depois continua com Jack the Nipper II: In Coconut Capers (1987), que mantém o mesmo foco no bebê travesso enquanto muda um pouco o cenário e o estilo de jogo.
+
+A pontuação Naughtyometer, as confusões slapstick e uma forte identidade da Gremlin Graphics definem a linha mais do que uma grande franquia. Jack the Nipper e Jack the Nipper II são os títulos centrais.</CustomColDescription>
+
+<CustomColDescription lang="de">Jack the Nipper setzt auf seitlich dargestellte Plattform-Action, streichbasierte Ziele und einen komischen britischen Heimcomputer-Stil auf ZX Spectrum, Commodore 64, Amstrad CPC und MSX. Die Reihe beginnt mit Jack the Nipper (1986) und wird dann mit Jack the Nipper II: In Coconut Capers (1987) fortgesetzt, das den gleichen frechen Kleinkind-Ansatz beibehält, aber Setting und Spielstil etwas verändert.
+
+Naughtyometer-Wertung, slapstickhafte Unruhestiftung und eine starke Gremlin-Graphics-Identität prägen die Reihe stärker als eine große Franchise. Jack the Nipper und Jack the Nipper II sind die zentralen Titel.</CustomColDescription>
+
+<CustomColDescription lang="ru">Jack the Nipper строится вокруг платформенного экшена с видом сбоку, целей на основе проделок и комичного британского стиля домашних компьютеров на ZX Spectrum, Commodore 64, Amstrad CPC и MSX. Линия начинается с Jack the Nipper (1986), а затем продолжается в Jack the Nipper II: In Coconut Capers (1987), которая сохраняет тот же образ проказливого малыша, немного меняя место действия и стиль игры.
+
+Система очков Naughtyometer, slapstick-проделки и ярко выраженная идентичность Gremlin Graphics определяют эту линию сильнее, чем образ крупной франшизы. Jack the Nipper и Jack the Nipper II - ее основные игры.</CustomColDescription>
+
+<CustomColDescription lang="pl">Jack the Nipper koncentruje się na platformowej akcji z boku, celach opartych na psotach i komediowym brytyjskim stylu gier komputerów domowych na ZX Spectrum, Commodore 64, Amstrad CPC i MSX. Linia zaczyna się od Jack the Nipper (1986), a potem jest kontynuowana przez Jack the Nipper II: In Coconut Capers (1987), które zachowuje ten sam motyw niesfornego malucha, lekko zmieniając scenerię i styl rozgrywki.
+
+Punktacja Naughtyometer, slapstickowe psoty i silna tożsamość Gremlin Graphics definiują tę linię bardziej niż dużą franczyzę. Jack the Nipper i Jack the Nipper II to centralne tytuły.</CustomColDescription>
+
+<CustomColDescription lang="ja">Jack the Nipper は、ZX Spectrum、Commodore 64、Amstrad CPC、MSX で展開された、横視点の Platform Action、いたずら中心の Objective、そして英国ホームコンピュータらしいコミカルな作風を軸にしている。ラインは Jack the Nipper (1986) から始まり、その後 Jack the Nipper II: In Coconut Capers (1987) へ続き、やんちゃな幼児という軸を保ちながら、舞台や Gameplay Style を少し変えている。
+
+Naughtyometer の Score、Slapstick な Troublemaking、そして強い Gremlin Graphics らしさが、このラインを大きな Franchise 以上に特徴づけている。中心となるのは Jack the Nipper と Jack the Nipper II である。</CustomColDescription>
+
+</variables>
+</theme>

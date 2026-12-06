@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Vampire: The Masquerade</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>White Wolf Publishing</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Vampire: The Masquerade games adapt White Wolf's tabletop RPG set in the World of Darkness, centered on vampire clans, secret societies, political intrigue and personal horror. Vampire: The Masquerade - Redemption (2000, PC) mixed party-based RPG combat with a story spanning medieval Europe and the modern nights.
+
+The license became especially known through Vampire: The Masquerade - Bloodlines (2004, PC), an action-RPG by Troika Games with clan-specific role-playing, branching quests and a cult reputation. Later entries include Vampire: The Masquerade - Coteries of New York (2019, PC, Switch, PS4, Xbox One), Shadows of New York (2020, PC, Switch, PS4, Xbox One) and Bloodhunt (2022, PS5, PC), covering visual novel storytelling, urban politics and online action.</CustomColDescription>
+
+<CustomColDescription lang="fr">Les jeux Vampire: The Masquerade adaptent le RPG sur table de White Wolf situé dans le World of Darkness, centré sur les clans vampiriques, les sociétés secrètes, les intrigues politiques et l'horreur personnelle. Vampire: The Masquerade - Redemption (2000, PC) mêlait combat RPG en groupe et récit traversant l'Europe médiévale et les nuits modernes.
+
+La licence est surtout devenue connue grâce à Vampire: The Masquerade - Bloodlines (2004, PC), un action-RPG de Troika Games avec role-play propre aux clans, quêtes à embranchements et réputation culte. Les épisodes suivants incluent Vampire: The Masquerade - Coteries of New York (2019, PC, Switch, PS4, Xbox One), Shadows of New York (2020, PC, Switch, PS4, Xbox One) et Bloodhunt (2022, PS5, PC), couvrant narration visual novel, politique urbaine et action en ligne.</CustomColDescription>
+
+<CustomColDescription lang="es">Los juegos de Vampire: The Masquerade adaptan el RPG de mesa de White Wolf ambientado en el World of Darkness, centrado en clanes vampíricos, sociedades secretas, intriga política y horror personal. Vampire: The Masquerade - Redemption (2000, PC) mezclaba combate RPG en grupo con una historia que abarcaba la Europa medieval y las noches modernas.
+
+La licencia se hizo especialmente conocida por Vampire: The Masquerade - Bloodlines (2004, PC), un action-RPG de Troika Games con role-playing específico de clanes, misiones ramificadas y reputación de culto. Las entregas posteriores incluyen Vampire: The Masquerade - Coteries of New York (2019, PC, Switch, PS4, Xbox One), Shadows of New York (2020, PC, Switch, PS4, Xbox One) y Bloodhunt (2022, PS5, PC), cubriendo narrativa visual novel, política urbana y acción online.</CustomColDescription>
+
+<CustomColDescription lang="it">I giochi Vampire: The Masquerade adattano il RPG da tavolo di White Wolf ambientato nel World of Darkness, incentrato su clan vampirici, società segrete, intrighi politici e horror personale. Vampire: The Masquerade - Redemption (2000, PC) mescolava combattimento RPG di gruppo con una storia tra Europa medievale e notti moderne.
+
+La licenza divenne particolarmente nota con Vampire: The Masquerade - Bloodlines (2004, PC), un action-RPG di Troika Games con role-playing specifico dei clan, missioni ramificate e reputazione cult. Gli episodi successivi includono Vampire: The Masquerade - Coteries of New York (2019, PC, Switch, PS4, Xbox One), Shadows of New York (2020, PC, Switch, PS4, Xbox One) e Bloodhunt (2022, PS5, PC), coprendo narrazione visual novel, politica urbana e azione online.</CustomColDescription>
+
+<CustomColDescription lang="pt">Os jogos Vampire: The Masquerade adaptam o RPG de mesa da White Wolf situado no World of Darkness, centrado em clãs vampíricos, sociedades secretas, intriga política e horror pessoal. Vampire: The Masquerade - Redemption (2000, PC) misturava combate RPG em grupo com uma história que atravessava a Europa medieval e as noites modernas.
+
+A licença tornou-se especialmente conhecida através de Vampire: The Masquerade - Bloodlines (2004, PC), um action-RPG da Troika Games com role-playing específico por clã, missões ramificadas e reputação de culto. As entradas posteriores incluem Vampire: The Masquerade - Coteries of New York (2019, PC, Switch, PS4, Xbox One), Shadows of New York (2020, PC, Switch, PS4, Xbox One) e Bloodhunt (2022, PS5, PC), cobrindo narrativa visual novel, política urbana e ação online.</CustomColDescription>
+
+<CustomColDescription lang="de">Die Vampire: The Masquerade-Spiele adaptieren White Wolfs Tabletop-RPG im World of Darkness, zentriert auf Vampirclans, Geheimgesellschaften, politische Intrigen und persönlichen Horror. Vampire: The Masquerade - Redemption (2000, PC) mischte gruppenbasierten RPG-Kampf mit einer Geschichte, die mittelalterliches Europa und moderne Nächte umspannt.
+
+Besonders bekannt wurde die Lizenz durch Vampire: The Masquerade - Bloodlines (2004, PC), ein Action-RPG von Troika Games mit clanspezifischem Rollenspiel, verzweigten Quests und Kultstatus. Spätere Einträge sind Vampire: The Masquerade - Coteries of New York (2019, PC, Switch, PS4, Xbox One), Shadows of New York (2020, PC, Switch, PS4, Xbox One) und Bloodhunt (2022, PS5, PC), mit Visual-Novel-Erzählung, urbaner Politik und Online-Action.</CustomColDescription>
+
+<CustomColDescription lang="ru">Игры Vampire: The Masquerade адаптируют tabletop RPG White Wolf, действие которой происходит в World of Darkness и сосредоточено на vampire clans, secret societies, political intrigue и personal horror. Vampire: The Masquerade - Redemption (2000, PC) сочетала party-based RPG combat с историей, охватывающей средневековую Европу и современные ночи.
+
+Лицензия стала особенно известной благодаря Vampire: The Masquerade - Bloodlines (2004, PC), action-RPG от Troika Games с clan-specific role-playing, branching quests и культовой репутацией. Более поздние игры включают Vampire: The Masquerade - Coteries of New York (2019, PC, Switch, PS4, Xbox One), Shadows of New York (2020, PC, Switch, PS4, Xbox One) и Bloodhunt (2022, PS5, PC), охватывая visual novel storytelling, urban politics и online action.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gry Vampire: The Masquerade adaptują tabletop RPG White Wolf osadzone w World of Darkness, skupione na vampire clans, secret societies, political intrigue i personal horror. Vampire: The Masquerade - Redemption (2000, PC) łączyło party-based RPG combat z historią obejmującą średniowieczną Europę i współczesne noce.
+
+Licencja stała się szczególnie znana dzięki Vampire: The Masquerade - Bloodlines (2004, PC), action-RPG od Troika Games z clan-specific role-playing, branching quests i kultową reputacją. Późniejsze odsłony obejmują Vampire: The Masquerade - Coteries of New York (2019, PC, Switch, PS4, Xbox One), Shadows of New York (2020, PC, Switch, PS4, Xbox One) i Bloodhunt (2022, PS5, PC), obejmując visual novel storytelling, urban politics i online action.</CustomColDescription>
+
+<CustomColDescription lang="ja">Vampire: The MasqueradeのゲームはWorld of Darknessを舞台にしたWhite Wolfのtabletop RPGを原作とし、vampire clans、secret societies、political intrigue、personal horrorを中心にしている。Vampire: The Masquerade - Redemption (2000, PC)は、中世ヨーロッパと現代の夜をまたぐ物語にparty-based RPG combatを組み合わせていた。
+
+ライセンスは、Troika Gamesによるaction-RPGであるVampire: The Masquerade - Bloodlines (2004, PC)によって特に知られるようになり、clan-specific role-playing、branching quests、カルト的評価を持つ。後の作品にはVampire: The Masquerade - Coteries of New York (2019, PC, Switch, PS4, Xbox One)、Shadows of New York (2020, PC, Switch, PS4, Xbox One)、Bloodhunt (2022, PS5, PC)があり、visual novel storytelling、urban politics、online actionを扱っている。</CustomColDescription>
+
+</variables>
+</theme>

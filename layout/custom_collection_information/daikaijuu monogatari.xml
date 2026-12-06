@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Daikaijuu Monogatari</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Hudson Soft</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Daikaijuu Monogatari is a Japanese role-playing game series launched by Hudson Soft in the 1990s. It is mainly known for its colorful fantasy world, traditional turn-based structure, and its link to the broader Kaijuu Monogatari line rather than to a long multi-platform franchise.
+
+The series is mostly associated with Daikaijuu Monogatari on Super Famicom and Daikaijuu Monogatari II on the same system. The first game remains the key entry, while the sequel expanded the same style and completed the short main run of the series.</CustomColDescription>
+
+<CustomColDescription lang="pl">Daikaijuu Monogatari to japońska seria gier role-playing zapoczątkowana przez Hudson Soft w latach 90. Jest głównie znana z kolorowego świata fantasy, tradycyjnej turowej struktury i związku z szerszą linią Kaijuu Monogatari, a nie z długą wieloplatformową franczyzą.
+
+Seria jest przede wszystkim kojarzona z Daikaijuu Monogatari na Super Famicom oraz Daikaijuu Monogatari II na tym samym systemie. Pierwsza gra pozostaje najważniejszą odsłoną, podczas gdy sequel rozwinął ten sam styl i domknął krótki główny bieg serii.</CustomColDescription>
+
+<CustomColDescription lang="ru">Daikaijuu Monogatari - это японская серия ролевых игр, начатая Hudson Soft в 1990-х годах. Она в основном известна своим красочным фэнтезийным миром, традиционной пошаговой структурой и связью с более широкой линией Kaijuu Monogatari, а не с длинной мультиплатформенной франшизой.
+
+Серия прежде всего связана с Daikaijuu Monogatari на Super Famicom и Daikaijuu Monogatari II на той же системе. Первая игра остаётся ключевой частью серии, тогда как продолжение развило тот же стиль и завершило короткий основной путь серии.</CustomColDescription>
+
+<CustomColDescription lang="es">Daikaijuu Monogatari es una serie japonesa de juegos de rol lanzada por Hudson Soft en los años 90. Se conoce sobre todo por su colorido mundo de fantasía, su estructura tradicional por turnos y su vínculo con la línea más amplia de Kaijuu Monogatari, más que con una larga franquicia multiplataforma.
+
+La serie se asocia sobre todo con Daikaijuu Monogatari en Super Famicom y Daikaijuu Monogatari II en la misma consola. El primer juego sigue siendo la entrega clave, mientras que la secuela amplió el mismo estilo y completó la breve trayectoria principal de la serie.</CustomColDescription>
+
+<CustomColDescription lang="de">Daikaijuu Monogatari ist eine japanische Rollenspiel-Reihe, die in den 1990er-Jahren von Hudson Soft gestartet wurde. Sie ist vor allem für ihre farbenfrohe Fantasy-Welt, ihre traditionelle rundenbasierte Struktur und ihre Verbindung zur breiteren Kaijuu-Monogatari-Linie bekannt, statt für eine lange plattformübergreifende Franchise.
+
+Die Reihe wird vor allem mit Daikaijuu Monogatari für Super Famicom und Daikaijuu Monogatari II auf demselben System verbunden. Das erste Spiel bleibt der wichtigste Teil, während die Fortsetzung denselben Stil ausweitete und den kurzen Hauptlauf der Reihe abschloss.</CustomColDescription>
+
+<CustomColDescription lang="fr">Daikaijuu Monogatari est une série japonaise de jeux de rôle lancée par Hudson Soft dans les années 1990. Elle est surtout connue pour son univers fantasy coloré, sa structure classique au tour par tour et son lien avec la lignée plus large Kaijuu Monogatari plutôt qu’avec une longue franchise multiplateforme.
+
+La série est surtout associée à Daikaijuu Monogatari sur Super Famicom et à Daikaijuu Monogatari II sur la même machine. Le premier jeu reste l’épisode clé, tandis que la suite a développé le même style et achevé la courte carrière principale de la série.</CustomColDescription>
+
+<CustomColDescription lang="it">Daikaijuu Monogatari è una serie giapponese di giochi di ruolo lanciata da Hudson Soft negli anni 90. È nota soprattutto per il suo colorato mondo fantasy, per la struttura tradizionale a turni e per il suo legame con la linea più ampia di Kaijuu Monogatari piuttosto che con una lunga franchise multipiattaforma.
+
+La serie è associata soprattutto a Daikaijuu Monogatari su Super Famicom e Daikaijuu Monogatari II sulla stessa piattaforma. Il primo gioco resta il capitolo chiave, mentre il seguito ha ampliato lo stesso stile e ha completato il breve percorso principale della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Daikaijuu Monogatari é uma série japonesa de jogos de role-playing lançada pela Hudson Soft nos anos 90. É sobretudo conhecida pelo seu colorido mundo fantasy, pela sua estrutura tradicional por turnos e pela sua ligação à linha mais ampla de Kaijuu Monogatari, em vez de a uma longa franquia multiplataforma.
+
+A série está sobretudo associada a Daikaijuu Monogatari na Super Famicom e a Daikaijuu Monogatari II na mesma consola. O primeiro jogo continua a ser a entrada-chave, enquanto a sequela expandiu o mesmo estilo e completou a curta fase principal da série.</CustomColDescription>
+
+<CustomColDescription lang="nl">Daikaijuu Monogatari is een Japanse rollenspelreeks die in de jaren 90 door Hudson Soft werd gelanceerd. De reeks staat vooral bekend om haar kleurrijke fantasiewereld, traditionele turn-based structuur en haar band met de bredere Kaijuu Monogatari-lijn, eerder dan met een lange multiplatformfranchise.
+
+De reeks wordt vooral geassocieerd met Daikaijuu Monogatari op Super Famicom en Daikaijuu Monogatari II op hetzelfde systeem. Het eerste spel blijft de belangrijkste titel, terwijl het vervolg dezelfde stijl uitbreidde en de korte hoofdreeks afrondde.</CustomColDescription>
+
+<CustomColDescription lang="ja">Daikaijuu Monogatariは、1990年代にHudson Softが始めた日本のロールプレイングゲームシリーズです。カラフルなファンタジー世界、伝統的なターン制構造、そして長いマルチプラットフォーム展開よりも、より大きなKaijuu Monogatari系統の一部として位置付けられる点で主に知られています。
+
+シリーズは主にSuper FamicomのDaikaijuu Monogatariと、同じくSuper FamicomのDaikaijuu Monogatari IIで知られています。初代作品はいまもシリーズの中心作であり、続編はその同じ作風を広げながら、短いメインシリーズの流れを締めくくりました。</CustomColDescription>
+
+</variables>
+</theme>

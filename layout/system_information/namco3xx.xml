@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>Namco System 357 and System 369 are arcade hardware platforms developed by Namco Bandai Games from Sony’s PlayStation 3 architecture. System 357 debuted with Tekken 6 in 2007; System 369 followed in 2011 as a PS3 Slim-based revision used for Tekken Tag Tournament 2.
+
+Designed for dedicated arcade cabinets, the boards combine PS3-derived hardware with Namco’s JVS input/output system, USB connections, security devices, and game-specific storage. System 369 uses a smaller PS3 Slim-based motherboard while retaining the same memory capacity as System 357. These are arcade systems, not retail consoles.
+
+Technical specifications:
+&#160;&#160;&#160;&#160; - Processor: IBM Cell Broadband Engine, 3.2 GHz
+&#160;&#160;&#160;&#160; - Graphics: NVIDIA RSX Reality Synthesizer
+&#160;&#160;&#160;&#160; - Memory: 256 MB XDR main memory and 256 MB GDDR3 video memory
+&#160;&#160;&#160;&#160; - Storage: Game-specific hard drive and security hardware; configuration varies by title
+&#160;&#160;&#160;&#160; - Arcade I/O: JVS control interface and USB connections
+&#160;&#160;&#160;&#160; - Video output: Standard-definition and high-definition modes, up to 1080p
+
+Models:
+&#160;&#160;&#160;&#160; - Namco System 357 (2007)
+&#160;&#160;&#160;&#160; - Namco System 357B (2008)
+&#160;&#160;&#160;&#160; - Namco System 357C (2010)
+&#160;&#160;&#160;&#160; - Namco System 369 (2011)
+
+Notable games:
+&#160;&#160;&#160;&#160; - Tekken 6 (System 357, 2007)
+&#160;&#160;&#160;&#160; - Tekken 6: Bloodline Rebellion (System 357B, 2008)
+&#160;&#160;&#160;&#160; - Razing Storm (System 357B, 2009)
+&#160;&#160;&#160;&#160; - Deadstorm Pirates (System 357B, 2010)
+&#160;&#160;&#160;&#160; - Mobile Suit Gundam: Extreme Vs. (System 357C, 2010)
+&#160;&#160;&#160;&#160; - Dragon Ball Zenkai Battle Royale (System 357C, 2011)
+&#160;&#160;&#160;&#160; - Tekken Tag Tournament 2 (System 369, 2011)
+&#160;&#160;&#160;&#160; - Dark Escape 4D (System 369, 2012)</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Les Namco System 357 et System 369 sont des plateformes d’arcade développées par Namco Bandai Games à partir de l’architecture de la Sony PlayStation 3. Le System 357 a fait ses débuts avec Tekken 6 en 2007 ; le System 369 lui a succédé en 2011. Basé sur la PS3 Slim, il a notamment accueilli Tekken Tag Tournament 2.
+
+Conçues pour des bornes dédiées, ces cartes associent du matériel dérivé de la PS3 au système d’entrées-sorties JVS de Namco, à des connexions USB, à des dispositifs de sécurité et à un stockage propre à chaque jeu. Le System 369 utilise une carte mère PS3 Slim plus compacte tout en conservant la même capacité mémoire que le System 357. Ce sont des systèmes d’arcade, pas des consoles vendues au public.
+
+Caractéristiques techniques :
+&#160;&#160;&#160;&#160; - Processeur : IBM Cell Broadband Engine, 3,2 GHz
+&#160;&#160;&#160;&#160; - Graphismes : NVIDIA RSX Reality Synthesizer
+&#160;&#160;&#160;&#160; - Mémoire : 256 Mo XDR pour la mémoire principale et 256 Mo GDDR3 pour la mémoire vidéo
+&#160;&#160;&#160;&#160; - Stockage : disque dur et dispositifs de sécurité propres au jeu ; configuration variable selon le titre
+&#160;&#160;&#160;&#160; - Entrées-sorties arcade : interface de commandes JVS et connexions USB
+&#160;&#160;&#160;&#160; - Sortie vidéo : définition standard et haute définition, jusqu’à 1080p
+
+Modèles :
+&#160;&#160;&#160;&#160; - Namco System 357 (2007)
+&#160;&#160;&#160;&#160; - Namco System 357B (2008)
+&#160;&#160;&#160;&#160; - Namco System 357C (2010)
+&#160;&#160;&#160;&#160; - Namco System 369 (2011)
+
+Jeux marquants :
+&#160;&#160;&#160;&#160; - Tekken 6 (System 357, 2007)
+&#160;&#160;&#160;&#160; - Tekken 6: Bloodline Rebellion (System 357B, 2008)
+&#160;&#160;&#160;&#160; - Razing Storm (System 357B, 2009)
+&#160;&#160;&#160;&#160; - Deadstorm Pirates (System 357B, 2010)
+&#160;&#160;&#160;&#160; - Mobile Suit Gundam: Extreme Vs. (System 357C, 2010)
+&#160;&#160;&#160;&#160; - Dragon Ball Zenkai Battle Royale (System 357C, 2011)
+&#160;&#160;&#160;&#160; - Tekken Tag Tournament 2 (System 369, 2011)
+&#160;&#160;&#160;&#160; - Dark Escape 4D (System 369, 2012)</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Namco System 357 und System 369 sind Arcade-Hardwareplattformen von Namco Bandai Games, die auf der Architektur der Sony PlayStation 3 basieren. System 357 kam 2007 mit Tekken 6 auf den Markt; 2011 folgte System 369 als überarbeitete, auf der PS3 Slim basierende Plattform für Tekken Tag Tournament 2.
+
+Die Platinen wurden für spezielle Arcade-Automaten entwickelt und verbinden PS3-abgeleitete Hardware mit Namcos JVS-Ein-/Ausgabesystem, USB-Anschlüssen, Sicherheitshardware und spielspezifischem Speicher. System 369 verwendet ein kleineres PS3-Slim-Mainboard, behält aber die Speicherkapazität von System 357 bei. Es handelt sich um Arcade-Systeme, nicht um frei verkäufliche Konsolen.
+
+Technische Daten:
+&#160;&#160;&#160;&#160; - Prozessor: IBM Cell Broadband Engine, 3,2 GHz
+&#160;&#160;&#160;&#160; - Grafik: NVIDIA RSX Reality Synthesizer
+&#160;&#160;&#160;&#160; - Speicher: 256 MB XDR-Hauptspeicher und 256 MB GDDR3-Videospeicher
+&#160;&#160;&#160;&#160; - Speicherlaufwerk: Spieleeigene Festplatte und Sicherheitshardware; je nach Titel unterschiedliche Konfiguration
+&#160;&#160;&#160;&#160; - Arcade-I/O: JVS-Steuerschnittstelle und USB-Anschlüsse
+&#160;&#160;&#160;&#160; - Videoausgabe: Standard- und High-Definition-Modi bis zu 1080p
+
+Modelle:
+&#160;&#160;&#160;&#160; - Namco System 357 (2007)
+&#160;&#160;&#160;&#160; - Namco System 357B (2008)
+&#160;&#160;&#160;&#160; - Namco System 357C (2010)
+&#160;&#160;&#160;&#160; - Namco System 369 (2011)
+
+Bekannte Spiele:
+&#160;&#160;&#160;&#160; - Tekken 6 (System 357, 2007)
+&#160;&#160;&#160;&#160; - Tekken 6: Bloodline Rebellion (System 357B, 2008)
+&#160;&#160;&#160;&#160; - Razing Storm (System 357B, 2009)
+&#160;&#160;&#160;&#160; - Deadstorm Pirates (System 357B, 2010)
+&#160;&#160;&#160;&#160; - Mobile Suit Gundam: Extreme Vs. (System 357C, 2010)
+&#160;&#160;&#160;&#160; - Dragon Ball Zenkai Battle Royale (System 357C, 2011)
+&#160;&#160;&#160;&#160; - Tekken Tag Tournament 2 (System 369, 2011)
+&#160;&#160;&#160;&#160; - Dark Escape 4D (System 369, 2012)</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Namco System 357 y System 369 son plataformas arcade desarrolladas por Namco Bandai Games a partir de la arquitectura de Sony PlayStation 3. System 357 debutó con Tekken 6 en 2007; System 369 llegó en 2011 como una revisión basada en PS3 Slim, utilizada para Tekken Tag Tournament 2.
+
+Diseñadas para máquinas recreativas dedicadas, estas placas combinan hardware derivado de PS3 con el sistema de entrada y salida JVS de Namco, conexiones USB, dispositivos de seguridad y almacenamiento específico para cada juego. System 369 utiliza una placa base PS3 Slim más compacta y conserva la misma capacidad de memoria que System 357. Son sistemas arcade, no consolas comerciales.
+
+Especificaciones técnicas:
+&#160;&#160;&#160;&#160; - Procesador: IBM Cell Broadband Engine, 3,2 GHz
+&#160;&#160;&#160;&#160; - Gráficos: NVIDIA RSX Reality Synthesizer
+&#160;&#160;&#160;&#160; - Memoria: 256 MB XDR de memoria principal y 256 MB GDDR3 de memoria de vídeo
+&#160;&#160;&#160;&#160; - Almacenamiento: disco duro y hardware de seguridad específicos para cada juego; la configuración varía según el título
+&#160;&#160;&#160;&#160; - E/S arcade: interfaz de control JVS y conexiones USB
+&#160;&#160;&#160;&#160; - Salida de vídeo: modos de definición estándar y alta definición, hasta 1080p
+
+Modelos:
+&#160;&#160;&#160;&#160; - Namco System 357 (2007)
+&#160;&#160;&#160;&#160; - Namco System 357B (2008)
+&#160;&#160;&#160;&#160; - Namco System 357C (2010)
+&#160;&#160;&#160;&#160; - Namco System 369 (2011)
+
+Juegos destacados:
+&#160;&#160;&#160;&#160; - Tekken 6 (System 357, 2007)
+&#160;&#160;&#160;&#160; - Tekken 6: Bloodline Rebellion (System 357B, 2008)
+&#160;&#160;&#160;&#160; - Razing Storm (System 357B, 2009)
+&#160;&#160;&#160;&#160; - Deadstorm Pirates (System 357B, 2010)
+&#160;&#160;&#160;&#160; - Mobile Suit Gundam: Extreme Vs. (System 357C, 2010)
+&#160;&#160;&#160;&#160; - Dragon Ball Zenkai Battle Royale (System 357C, 2011)
+&#160;&#160;&#160;&#160; - Tekken Tag Tournament 2 (System 369, 2011)
+&#160;&#160;&#160;&#160; - Dark Escape 4D (System 369, 2012)</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Namco System 357 e System 369 sono piattaforme arcade sviluppate da Namco Bandai Games a partire dall’architettura di Sony PlayStation 3. System 357 debuttò con Tekken 6 nel 2007; System 369 arrivò nel 2011 come revisione basata su PS3 Slim, utilizzata per Tekken Tag Tournament 2.
+
+Progettate per cabinati arcade dedicati, le schede combinano hardware derivato da PS3 con il sistema di input/output JVS di Namco, connessioni USB, dispositivi di sicurezza e memoria specifica per ciascun gioco. System 369 utilizza una scheda madre PS3 Slim più compatta e mantiene la stessa capacità di memoria di System 357. Sono sistemi arcade, non console destinate alla vendita al pubblico.
+
+Specifiche tecniche:
+&#160;&#160;&#160;&#160; - Processore: IBM Cell Broadband Engine, 3,2 GHz
+&#160;&#160;&#160;&#160; - Grafica: NVIDIA RSX Reality Synthesizer
+&#160;&#160;&#160;&#160; - Memoria: 256 MB XDR per la memoria principale e 256 MB GDDR3 per la memoria video
+&#160;&#160;&#160;&#160; - Archiviazione: disco rigido e hardware di sicurezza specifici per il gioco; configurazione variabile in base al titolo
+&#160;&#160;&#160;&#160; - I/O arcade: interfaccia di controllo JVS e connessioni USB
+&#160;&#160;&#160;&#160; - Uscita video: modalità a definizione standard e alta definizione, fino a 1080p
+
+Modelli:
+&#160;&#160;&#160;&#160; - Namco System 357 (2007)
+&#160;&#160;&#160;&#160; - Namco System 357B (2008)
+&#160;&#160;&#160;&#160; - Namco System 357C (2010)
+&#160;&#160;&#160;&#160; - Namco System 369 (2011)
+
+Giochi più rappresentativi:
+&#160;&#160;&#160;&#160; - Tekken 6 (System 357, 2007)
+&#160;&#160;&#160;&#160; - Tekken 6: Bloodline Rebellion (System 357B, 2008)
+&#160;&#160;&#160;&#160; - Razing Storm (System 357B, 2009)
+&#160;&#160;&#160;&#160; - Deadstorm Pirates (System 357B, 2010)
+&#160;&#160;&#160;&#160; - Mobile Suit Gundam: Extreme Vs. (System 357C, 2010)
+&#160;&#160;&#160;&#160; - Dragon Ball Zenkai Battle Royale (System 357C, 2011)
+&#160;&#160;&#160;&#160; - Tekken Tag Tournament 2 (System 369, 2011)
+&#160;&#160;&#160;&#160; - Dark Escape 4D (System 369, 2012)</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">Namco System 357 e System 369 são plataformas arcade desenvolvidas pela Namco Bandai Games com base na arquitetura da Sony PlayStation 3. O System 357 estreou com Tekken 6 em 2007; o System 369 chegou em 2011 como uma revisão baseada na PS3 Slim, utilizada para Tekken Tag Tournament 2.
+
+Criadas para máquinas arcade dedicadas, estas placas combinam hardware derivado da PS3 com o sistema de entrada e saída JVS da Namco, ligações USB, dispositivos de segurança e armazenamento específico para cada jogo. O System 369 utiliza uma placa-mãe PS3 Slim mais compacta, mantendo a mesma capacidade de memória do System 357. São sistemas arcade, não consolas comerciais.
+
+Especificações técnicas:
+&#160;&#160;&#160;&#160; - Processador: IBM Cell Broadband Engine, 3,2 GHz
+&#160;&#160;&#160;&#160; - Gráficos: NVIDIA RSX Reality Synthesizer
+&#160;&#160;&#160;&#160; - Memória: 256 MB XDR para a memória principal e 256 MB GDDR3 para a memória de vídeo
+&#160;&#160;&#160;&#160; - Armazenamento: disco rígido e hardware de segurança específicos para cada jogo; configuração variável conforme o título
+&#160;&#160;&#160;&#160; - E/S arcade: interface de controlo JVS e ligações USB
+&#160;&#160;&#160;&#160; - Saída de vídeo: modos de definição padrão e alta definição, até 1080p
+
+Modelos:
+&#160;&#160;&#160;&#160; - Namco System 357 (2007)
+&#160;&#160;&#160;&#160; - Namco System 357B (2008)
+&#160;&#160;&#160;&#160; - Namco System 357C (2010)
+&#160;&#160;&#160;&#160; - Namco System 369 (2011)
+
+Jogos marcantes:
+&#160;&#160;&#160;&#160; - Tekken 6 (System 357, 2007)
+&#160;&#160;&#160;&#160; - Tekken 6: Bloodline Rebellion (System 357B, 2008)
+&#160;&#160;&#160;&#160; - Razing Storm (System 357B, 2009)
+&#160;&#160;&#160;&#160; - Deadstorm Pirates (System 357B, 2010)
+&#160;&#160;&#160;&#160; - Mobile Suit Gundam: Extreme Vs. (System 357C, 2010)
+&#160;&#160;&#160;&#160; - Dragon Ball Zenkai Battle Royale (System 357C, 2011)
+&#160;&#160;&#160;&#160; - Tekken Tag Tournament 2 (System 369, 2011)
+&#160;&#160;&#160;&#160; - Dark Escape 4D (System 369, 2012)</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Namco System 357 и System 369 — игровые платформы для аркадных автоматов, разработанные Namco Bandai Games на основе архитектуры Sony PlayStation 3. System 357 дебютировала с Tekken 6 в 2007 году; в 2011 году появилась System 369 — версия на базе PS3 Slim, использованная для Tekken Tag Tournament 2.
+
+Эти платы, созданные для специализированных аркадных кабинетов, сочетают оборудование на основе PS3 с системой ввода-вывода JVS от Namco, USB-подключениями, средствами защиты и хранилищем для конкретной игры. В System 369 используется более компактная материнская плата PS3 Slim, но объём памяти остался таким же, как у System 357. Это аркадные системы, а не розничные игровые консоли.
+
+Технические характеристики:
+&#160;&#160;&#160;&#160; - Процессор: IBM Cell Broadband Engine, 3,2 ГГц
+&#160;&#160;&#160;&#160; - Графика: NVIDIA RSX Reality Synthesizer
+&#160;&#160;&#160;&#160; - Память: 256 МБ XDR основной памяти и 256 МБ GDDR3 видеопамяти
+&#160;&#160;&#160;&#160; - Хранение данных: жёсткий диск и средства защиты для конкретной игры; конфигурация зависит от названия
+&#160;&#160;&#160;&#160; - Аркадный ввод-вывод: интерфейс управления JVS и USB-подключения
+&#160;&#160;&#160;&#160; - Видеовыход: стандартное и высокое разрешение, до 1080p
+
+Модели:
+&#160;&#160;&#160;&#160; - Namco System 357 (2007)
+&#160;&#160;&#160;&#160; - Namco System 357B (2008)
+&#160;&#160;&#160;&#160; - Namco System 357C (2010)
+&#160;&#160;&#160;&#160; - Namco System 369 (2011)
+
+Заметные игры:
+&#160;&#160;&#160;&#160; - Tekken 6 (System 357, 2007)
+&#160;&#160;&#160;&#160; - Tekken 6: Bloodline Rebellion (System 357B, 2008)
+&#160;&#160;&#160;&#160; - Razing Storm (System 357B, 2009)
+&#160;&#160;&#160;&#160; - Deadstorm Pirates (System 357B, 2010)
+&#160;&#160;&#160;&#160; - Mobile Suit Gundam: Extreme Vs. (System 357C, 2010)
+&#160;&#160;&#160;&#160; - Dragon Ball Zenkai Battle Royale (System 357C, 2011)
+&#160;&#160;&#160;&#160; - Tekken Tag Tournament 2 (System 369, 2011)
+&#160;&#160;&#160;&#160; - Dark Escape 4D (System 369, 2012)</SystemDescription>
+
+
+</variables>
+</theme>

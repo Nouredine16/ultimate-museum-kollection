@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Phantasie</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Strategic Simulations</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Phantasie is Strategic Simulations’ early fantasy computer RPG trilogy, built around party-based exploration, turn-based combat and the recurring villain Nikademus. It began with Phantasie (1985, Apple II, Commodore 64, Atari ST, Amiga, Atari 8-bit, DOS), continued with Phantasie II (1986, Apple II, Commodore 64, Atari ST, Atari 8-bit, MSX), and concluded with Phantasie III: The Wrath of Nikademus (1987, Apple II, Commodore 64, Amiga, Atari ST, DOS, X68000). The series was one of SSI’s notable pre-Gold Box RPG lines and sold particularly well on Commodore systems.
+
+More than a long franchise, Phantasie is defined by that original trilogy and its broad spread across western and Japanese computer platforms. Compared with later SSI lines, it kept a more compact identity, but it remains an important part of 1980s computer RPG history through its open exploration, tactical combat and multi-platform reach.</CustomColDescription>
+
+<CustomColDescription lang="fr">Phantasie est une première trilogie de RPG fantasy sur ordinateur signée Strategic Simulations, construite autour de l’exploration en groupe, de combats au tour par tour et du méchant récurrent Nikademus. Elle débute avec Phantasie (1985, Apple II, Commodore 64, Atari ST, Amiga, Atari 8-bit, DOS), continue avec Phantasie II (1986, Apple II, Commodore 64, Atari ST, Atari 8-bit, MSX), puis se conclut avec Phantasie III: The Wrath of Nikademus (1987, Apple II, Commodore 64, Amiga, Atari ST, DOS, X68000). La série fait partie des lignes de RPG marquantes de SSI avant l’ère Gold Box et a particulièrement bien marché sur les machines Commodore.
+
+Plus qu’une longue franchise, Phantasie se définit par cette trilogie d’origine et par sa large présence sur micro-ordinateurs occidentaux et japonais. Comparée aux séries SSI plus tardives, elle garde une identité plus compacte, mais elle reste une partie importante de l’histoire du RPG informatique des années 1980 grâce à son exploration ouverte, ses combats tactiques et sa diffusion multi-supports.</CustomColDescription>
+
+<CustomColDescription lang="es">Phantasie es una temprana trilogía de RPG fantástico para ordenadores de Strategic Simulations, construida alrededor de la exploración en grupo, los combates por turnos y el villano recurrente Nikademus. Comenzó con Phantasie (1985, Apple II, Commodore 64, Atari ST, Amiga, Atari 8-bit, DOS), siguió con Phantasie II (1986, Apple II, Commodore 64, Atari ST, Atari 8-bit, MSX), y concluyó con Phantasie III: The Wrath of Nikademus (1987, Apple II, Commodore 64, Amiga, Atari ST, DOS, X68000). La serie fue una de las líneas de RPG más destacadas de SSI antes de los Gold Box y vendió especialmente bien en sistemas Commodore.
+
+Más que una franquicia larga, Phantasie queda definida por esa trilogía original y por su amplia presencia en plataformas informáticas occidentales y japonesas. Comparada con líneas posteriores de SSI, mantuvo una identidad más compacta, pero sigue siendo una parte importante de la historia del RPG de ordenador de los años 1980 por su exploración abierta, su combate táctico y su alcance multiplataforma.</CustomColDescription>
+
+<CustomColDescription lang="it">Phantasie è una prima trilogia di RPG fantasy per computer di Strategic Simulations, costruita attorno all’esplorazione di gruppo, al combattimento a turni e al villain ricorrente Nikademus. Debuttò con Phantasie (1985, Apple II, Commodore 64, Atari ST, Amiga, Atari 8-bit, DOS), proseguì con Phantasie II (1986, Apple II, Commodore 64, Atari ST, Atari 8-bit, MSX) e si concluse con Phantasie III: The Wrath of Nikademus (1987, Apple II, Commodore 64, Amiga, Atari ST, DOS, X68000). La serie fu una delle linee RPG più notevoli di SSI prima dell’era Gold Box e vendette particolarmente bene sui sistemi Commodore.
+
+Più che una lunga franchise, Phantasie è definita da quella trilogia originale e dalla sua ampia diffusione su piattaforme informatiche occidentali e giapponesi. Rispetto alle linee SSI successive, mantenne un’identità più compatta, ma resta una parte importante della storia degli RPG per computer degli anni 1980 grazie alla sua esplorazione aperta, al combattimento tattico e alla diffusione multipiattaforma.</CustomColDescription>
+
+<CustomColDescription lang="pt">Phantasie é uma trilogia inicial de RPG fantasy para computadores da Strategic Simulations, construída em torno de exploração em grupo, combate por turnos e do vilão recorrente Nikademus. Começou com Phantasie (1985, Apple II, Commodore 64, Atari ST, Amiga, Atari 8-bit, DOS), continuou com Phantasie II (1986, Apple II, Commodore 64, Atari ST, Atari 8-bit, MSX) e concluiu-se com Phantasie III: The Wrath of Nikademus (1987, Apple II, Commodore 64, Amiga, Atari ST, DOS, X68000). A série foi uma das linhas de RPG mais marcantes da SSI antes da era Gold Box e vendeu particularmente bem nos sistemas Commodore.
+
+Mais do que uma longa franquia, Phantasie é definida por essa trilogia original e pela sua ampla presença em plataformas informáticas ocidentais e japonesas. Em comparação com linhas posteriores da SSI, manteve uma identidade mais compacta, mas continua a ser uma parte importante da história dos RPG de computador dos anos 1980 pela sua exploração aberta, combate tático e alcance multiplataforma.</CustomColDescription>
+
+<CustomColDescription lang="de">Phantasie ist Strategic Simulations’ frühe Fantasy-Computer-RPG-Trilogie, aufgebaut um gruppenbasierte Erkundung, rundenbasierte Kämpfe und den wiederkehrenden Schurken Nikademus. Sie begann mit Phantasie (1985, Apple II, Commodore 64, Atari ST, Amiga, Atari 8-bit, DOS), wurde mit Phantasie II (1986, Apple II, Commodore 64, Atari ST, Atari 8-bit, MSX) fortgesetzt und mit Phantasie III: The Wrath of Nikademus (1987, Apple II, Commodore 64, Amiga, Atari ST, DOS, X68000) abgeschlossen. Die Reihe war eine der bemerkenswerten RPG-Linien von SSI vor der Gold-Box-Ära und verkaufte sich besonders gut auf Commodore-Systemen.
+
+Mehr als eine lange Franchise wird Phantasie durch diese ursprüngliche Trilogie und ihre breite Verbreitung über westliche und japanische Computerplattformen definiert. Im Vergleich zu späteren SSI-Reihen blieb ihre Identität kompakter, doch sie ist weiterhin ein wichtiger Teil der Computer-RPG-Geschichte der 1980er Jahre durch ihre offene Erkundung, ihr taktisches Kampfsystem und ihre plattformübergreifende Präsenz.</CustomColDescription>
+
+<CustomColDescription lang="ru">Phantasie - это ранняя фэнтезийная компьютерная RPG-трилогия от Strategic Simulations, построенная вокруг группового исследования, пошаговых боёв и повторяющегося злодея Nikademus. Она началась с Phantasie (1985, Apple II, Commodore 64, Atari ST, Amiga, Atari 8-bit, DOS), продолжилась в Phantasie II (1986, Apple II, Commodore 64, Atari ST, Atari 8-bit, MSX) и завершилась Phantasie III: The Wrath of Nikademus (1987, Apple II, Commodore 64, Amiga, Atari ST, DOS, X68000). Серия была одной из заметных RPG-линеек SSI до эпохи Gold Box и особенно хорошо продавалась на системах Commodore.
+
+Больше чем долгая франшиза, Phantasie определяется этой оригинальной трилогией и её широким охватом западных и японских компьютерных платформ. По сравнению с более поздними сериями SSI, она сохранила более компактную идентичность, но остаётся важной частью истории компьютерных RPG 1980-х благодаря открытому исследованию, тактическим боям и мультиплатформенному охвату.</CustomColDescription>
+
+<CustomColDescription lang="pl">Phantasie to wczesna fantasy trylogia komputerowych RPG od Strategic Simulations, zbudowana wokół drużynowej eksploracji, turowych walk i powracającego złoczyńcy Nikademusa. Zaczęła się od Phantasie (1985, Apple II, Commodore 64, Atari ST, Amiga, Atari 8-bit, DOS), była kontynuowana przez Phantasie II (1986, Apple II, Commodore 64, Atari ST, Atari 8-bit, MSX), a zakończyła się wraz z Phantasie III: The Wrath of Nikademus (1987, Apple II, Commodore 64, Amiga, Atari ST, DOS, X68000). Seria była jedną z ważniejszych linii RPG od SSI sprzed ery Gold Box i sprzedawała się szczególnie dobrze na systemach Commodore.
+
+Bardziej niż długą franczyzą, Phantasie definiuje ta oryginalna trylogia i jej szeroka obecność na zachodnich oraz japońskich platformach komputerowych. W porównaniu z późniejszymi seriami SSI zachowała bardziej zwartą tożsamość, ale nadal pozostaje ważną częścią historii komputerowych RPG lat 1980 dzięki otwartej eksploracji, taktycznej walce i obecności na wielu platformach.</CustomColDescription>
+
+<CustomColDescription lang="ja">Phantasieは、Strategic Simulationsによる初期のfantasy computer rpg三部作で、パーティ制の探索、ターン制バトル、そして繰り返し登場する悪役Nikademusを軸にしています。シリーズはPhantasie (1985, Apple II, Commodore 64, Atari ST, Amiga, Atari 8-bit, DOS) から始まり、Phantasie II (1986, Apple II, Commodore 64, Atari ST, Atari 8-bit, MSX)、そしてPhantasie III: The Wrath of Nikademus (1987, Apple II, Commodore 64, Amiga, Atari ST, DOS, X68000) で完結しました。これはGold Box以前のSSIを代表するrpg系統のひとつで、とくにCommodore系で好調な販売を記録しました。
+
+長く続く巨大シリーズというより、Phantasieはこのオリジナル三部作と、西洋および日本のコンピュータ機種へ広く展開された点によって特徴づけられます。のちのSSI作品群に比べるとよりコンパクトな存在ですが、自由度のある探索、戦術的な戦闘、そして多機種展開によって、1980年代computer rpg史の重要な一角を占めています。</CustomColDescription>
+
+</variables>
+</theme>

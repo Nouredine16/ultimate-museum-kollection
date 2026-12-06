@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Super Mario Bros.</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Super Mario Bros. defines Nintendo’s 2D platform line through precise jumping, power-ups and Mushroom Kingdom iconography. Its foundation is Super Mario Bros. (1985, NES), Super Mario Bros. 2 / Super Mario USA (1988, NES), Super Mario Bros. 3 (1988, NES) and Super Mario World (1990, SNES).
+
+The portable branch added Super Mario Land (1989, GB) and Super Mario Land 2: 6 Golden Coins (1992, GB), extending the formula beyond NES and SNES while keeping a distinct 2D identity.
+
+Nintendo later revived that style with New Super Mario Bros. (2006, DS), New Super Mario Bros. Wii (2009, Wii), New Super Mario Bros. 2 (2012, 3DS) and New Super Mario Bros. U (2012, Wii U).
+
+The modern line continued with Super Mario Bros. Wonder (2023, Switch), while the wider 2D branch also overlaps historically with Wario Land: Super Mario Land 3 (1994, GB).</CustomColDescription>
+
+<CustomColDescription lang="fr">Super Mario Bros. définit la branche plateforme 2D de Nintendo par ses sauts précis, ses power-ups et l’iconographie du Mushroom Kingdom. Sa base repose sur Super Mario Bros. (1985, NES), Super Mario Bros. 2 / Super Mario USA (1988, NES), Super Mario Bros. 3 (1988, NES) et Super Mario World (1990, SNES).
+
+La branche portable a ajouté Super Mario Land (1989, GB) et Super Mario Land 2: 6 Golden Coins (1992, GB), en étendant cette formule au-delà de la NES et de la SNES tout en gardant une identité 2D distincte.
+
+Nintendo a ensuite relancé ce style avec New Super Mario Bros. (2006, DS), New Super Mario Bros. Wii (2009, Wii), New Super Mario Bros. 2 (2012, 3DS) et New Super Mario Bros. U (2012, Wii U).
+
+La lignée moderne s’est poursuivie avec Super Mario Bros. Wonder (2023, Switch), tandis que la branche 2D au sens large recoupe aussi historiquement Wario Land: Super Mario Land 3 (1994, GB).</CustomColDescription>
+
+<CustomColDescription lang="es">Super Mario Bros. define la línea de plataformas 2D de Nintendo por sus saltos precisos, power-ups e iconografía del Mushroom Kingdom. Su base está formada por Super Mario Bros. (1985, NES), Super Mario Bros. 2 / Super Mario USA (1988, NES), Super Mario Bros. 3 (1988, NES) y Super Mario World (1990, SNES).
+
+La rama portátil añadió Super Mario Land (1989, GB) y Super Mario Land 2: 6 Golden Coins (1992, GB), ampliando la fórmula más allá de NES y SNES mientras mantenía una identidad 2D propia.
+
+Nintendo retomó después ese estilo con New Super Mario Bros. (2006, DS), New Super Mario Bros. Wii (2009, Wii), New Super Mario Bros. 2 (2012, 3DS) y New Super Mario Bros. U (2012, Wii U).
+
+La línea moderna continuó con Super Mario Bros. Wonder (2023, Switch), mientras que la rama 2D más amplia también se cruza históricamente con Wario Land: Super Mario Land 3 (1994, GB).</CustomColDescription>
+
+<CustomColDescription lang="it">Super Mario Bros. definisce la linea platform 2D di Nintendo attraverso salti precisi, power-up e l’iconografia del Mushroom Kingdom. Le sue basi sono Super Mario Bros. (1985, NES), Super Mario Bros. 2 / Super Mario USA (1988, NES), Super Mario Bros. 3 (1988, NES) e Super Mario World (1990, SNES).
+
+Il ramo portatile aggiunse Super Mario Land (1989, GB) e Super Mario Land 2: 6 Golden Coins (1992, GB), estendendo la formula oltre NES e SNES mantenendo però una distinta identità 2D.
+
+Nintendo rilanciò poi quello stile con New Super Mario Bros. (2006, DS), New Super Mario Bros. Wii (2009, Wii), New Super Mario Bros. 2 (2012, 3DS) e New Super Mario Bros. U (2012, Wii U).
+
+La linea moderna è proseguita con Super Mario Bros. Wonder (2023, Switch), mentre il ramo 2D in senso più ampio si sovrappone storicamente anche a Wario Land: Super Mario Land 3 (1994, GB).</CustomColDescription>
+
+<CustomColDescription lang="pt">Super Mario Bros. define a linha de plataformas 2D da Nintendo através de saltos precisos, power-ups e da iconografia do Mushroom Kingdom. A sua base é formada por Super Mario Bros. (1985, NES), Super Mario Bros. 2 / Super Mario USA (1988, NES), Super Mario Bros. 3 (1988, NES) e Super Mario World (1990, SNES).
+
+A vertente portátil acrescentou Super Mario Land (1989, GB) e Super Mario Land 2: 6 Golden Coins (1992, GB), estendendo a fórmula para além da NES e da SNES, mas mantendo uma identidade 2D própria.
+
+A Nintendo retomou depois esse estilo com New Super Mario Bros. (2006, DS), New Super Mario Bros. Wii (2009, Wii), New Super Mario Bros. 2 (2012, 3DS) e New Super Mario Bros. U (2012, Wii U).
+
+A linha moderna continuou com Super Mario Bros. Wonder (2023, Switch), enquanto o ramo 2D mais amplo também se cruza historicamente com Wario Land: Super Mario Land 3 (1994, GB).</CustomColDescription>
+
+<CustomColDescription lang="de">Super Mario Bros. definiert Nintendos 2D-Platformer-Linie durch präzise Sprünge, Power-ups und die Ikonografie des Mushroom Kingdom. Ihr Fundament bilden Super Mario Bros. (1985, NES), Super Mario Bros. 2 / Super Mario USA (1988, NES), Super Mario Bros. 3 (1988, NES) und Super Mario World (1990, SNES).
+
+Der Handheld-Zweig ergänzte dies mit Super Mario Land (1989, GB) und Super Mario Land 2: 6 Golden Coins (1992, GB) und erweiterte die Formel über NES und SNES hinaus, behielt dabei aber eine eigenständige 2D-Identität.
+
+Nintendo belebte diesen Stil später mit New Super Mario Bros. (2006, DS), New Super Mario Bros. Wii (2009, Wii), New Super Mario Bros. 2 (2012, 3DS) und New Super Mario Bros. U (2012, Wii U) neu.
+
+Die moderne Linie setzte sich mit Super Mario Bros. Wonder (2023, Switch) fort, während sich der weitere 2D-Zweig historisch auch mit Wario Land: Super Mario Land 3 (1994, GB) überschneidet.</CustomColDescription>
+
+<CustomColDescription lang="ru">Super Mario Bros. определяет 2D-платформенную линию Nintendo благодаря точным прыжкам, power-ups и образам Mushroom Kingdom. Её основу составляют Super Mario Bros. (1985, NES), Super Mario Bros. 2 / Super Mario USA (1988, NES), Super Mario Bros. 3 (1988, NES) и Super Mario World (1990, SNES).
+
+Портативная ветвь добавила Super Mario Land (1989, GB) и Super Mario Land 2: 6 Golden Coins (1992, GB), расширив формулу за пределы NES и SNES, но сохранив собственную 2D-идентичность.
+
+Позже Nintendo вернулась к этому стилю в New Super Mario Bros. (2006, DS), New Super Mario Bros. Wii (2009, Wii), New Super Mario Bros. 2 (2012, 3DS) и New Super Mario Bros. U (2012, Wii U).
+
+Современная линия продолжилась с Super Mario Bros. Wonder (2023, Switch), тогда как более широкая 2D-ветвь исторически также пересекается с Wario Land: Super Mario Land 3 (1994, GB).</CustomColDescription>
+
+<CustomColDescription lang="pl">Super Mario Bros. definiuje linię platformówek 2D Nintendo dzięki precyzyjnym skokom, power-upom i ikonografii Mushroom Kingdom. Jej fundament stanowią Super Mario Bros. (1985, NES), Super Mario Bros. 2 / Super Mario USA (1988, NES), Super Mario Bros. 3 (1988, NES) oraz Super Mario World (1990, SNES).
+
+Gałąź przenośna dodała Super Mario Land (1989, GB) i Super Mario Land 2: 6 Golden Coins (1992, GB), rozszerzając tę formułę poza NES i SNES, ale zachowując wyraźną tożsamość 2D.
+
+Nintendo później odświeżyło ten styl w New Super Mario Bros. (2006, DS), New Super Mario Bros. Wii (2009, Wii), New Super Mario Bros. 2 (2012, 3DS) i New Super Mario Bros. U (2012, Wii U).
+
+Nowoczesna linia była kontynuowana w Super Mario Bros. Wonder (2023, Switch), a szersza gałąź 2D historycznie zahacza także o Wario Land: Super Mario Land 3 (1994, GB).</CustomColDescription>
+
+<CustomColDescription lang="ja">Super Mario Bros.は、正確なジャンプ、power-ups、そしてMushroom Kingdomの象徴的な要素によって、Nintendoの2D platformer路線を定義する作品群です。その土台となるのは、Super Mario Bros. (1985, NES)、Super Mario Bros. 2 / Super Mario USA (1988, NES)、Super Mario Bros. 3 (1988, NES)、Super Mario World (1990, SNES) です。
+
+携帯機の流れでは、Super Mario Land (1989, GB) と Super Mario Land 2: 6 Golden Coins (1992, GB) が加わり、NESとSNESを超えてこの方式を広げながらも、独自の2D性を保ちました。
+
+その後Nintendoは、New Super Mario Bros. (2006, DS)、New Super Mario Bros. Wii (2009, Wii)、New Super Mario Bros. 2 (2012, 3DS)、New Super Mario Bros. U (2012, Wii U) でこのスタイルを再び前面に出しました。
+
+現代の流れはSuper Mario Bros. Wonder (2023, Switch) へ続いており、より広い2D系統には歴史的にWario Land: Super Mario Land 3 (1994, GB) も重なっています。</CustomColDescription>
+
+</variables>
+</theme>

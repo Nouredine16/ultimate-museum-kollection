@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Flappy Bird</CustomColName>
+
+<CustomColReleaseDate>2013</CustomColReleaseDate>
+
+<CustomColManufacturer>.GEARS</CustomColManufacturer>
+
+<CustomColRegion>vn</CustomColRegion>
+
+<CustomColDescription>Flappy Bird is a very small mobile game line built around Flappy Bird (2013) on iOS and Android, created by Dong Nguyen under .GEARS. Rather than a broad series, it is better treated as a one-game phenomenon, later followed by the more limited Flappy Birds Family (2014), with its identity tied to one-tap play, extreme difficulty and retro-style visuals.</CustomColDescription>
+
+<CustomColDescription lang="fr">Flappy Bird est une toute petite lignée de jeux mobiles construite autour de Flappy Bird (2013) sur iOS et Android, créé par Dong Nguyen sous le label .GEARS. Plutôt qu'une vaste série, il est préférable de le considérer comme un phénomène centré sur un seul jeu, suivi plus tard par le plus limité Flappy Birds Family (2014), avec une identité liée au gameplay à un seul tap, à sa difficulté extrême et à ses visuels rétro.</CustomColDescription>
+
+<CustomColDescription lang="es">Flappy Bird es una línea de juegos móviles muy pequeña construida alrededor de Flappy Bird (2013) en iOS y Android, creado por Dong Nguyen bajo .GEARS. Más que una serie amplia, se entiende mejor como un fenómeno de un solo juego, seguido después por el más limitado Flappy Birds Family (2014), con una identidad ligada al control de un solo toque, su dificultad extrema y sus visuales de estilo retro.</CustomColDescription>
+
+<CustomColDescription lang="it">Flappy Bird è una piccolissima linea di giochi mobile costruita attorno a Flappy Bird (2013) su iOS e Android, creato da Dong Nguyen sotto .GEARS. Più che una vasta serie, è meglio considerarlo come un fenomeno legato a un solo gioco, seguito più tardi dal più limitato Flappy Birds Family (2014), con un'identità fondata sul controllo a un solo tocco, sulla difficoltà estrema e sui visuali in stile rétro.</CustomColDescription>
+
+<CustomColDescription lang="pt">Flappy Bird é uma linha muito pequena de jogos mobile construída em torno de Flappy Bird (2013) no iOS e Android, criado por Dong Nguyen sob a .GEARS. Mais do que uma série ampla, deve ser visto como um fenómeno de um só jogo, seguido mais tarde pelo mais limitado Flappy Birds Family (2014), com a sua identidade ligada ao controlo de um só toque, à dificuldade extrema e aos visuais de estilo retro.</CustomColDescription>
+
+<CustomColDescription lang="de">Flappy Bird ist eine sehr kleine Mobile-Game-Reihe, die auf Flappy Bird (2013) für iOS und Android basiert und von Dong Nguyen unter .GEARS entwickelt wurde. Statt einer breiten Serie ist sie eher als Ein-Spiel-Phänomen zu sehen, dem später das begrenztere Flappy Birds Family (2014) folgte, mit einer Identität, die auf Ein-Tipp-Steuerung, extremer Schwierigkeit und Retro-Optik beruht.</CustomColDescription>
+
+<CustomColDescription lang="ru">Flappy Bird - это очень небольшая линия мобильных игр, построенная вокруг Flappy Bird (2013) на iOS и Android, созданной Dong Nguyen под брендом .GEARS. Это скорее не широкая серия, а феномен одной игры, за которым позже последовала более ограниченная Flappy Birds Family (2014), а её индивидуальность связана с управлением в одно нажатие, экстремальной сложностью и визуальным стилем под ретро.</CustomColDescription>
+
+<CustomColDescription lang="pl">Flappy Bird to bardzo mała linia gier mobilnych zbudowana wokół Flappy Bird (2013) na iOS i Androida, stworzonego przez Dong Nguyena pod marką .GEARS. Zamiast szerokiej serii lepiej traktować ją jako fenomen jednej gry, później uzupełniony przez bardziej ograniczone Flappy Birds Family (2014), którego tożsamość opiera się na sterowaniu jednym dotknięciem, ekstremalnej trudności i retro stylistyce.</CustomColDescription>
+
+<CustomColDescription lang="nl">Flappy Bird is een zeer kleine mobiele gamelijn die draait om Flappy Bird (2013) op iOS en Android, gemaakt door Dong Nguyen onder .GEARS. In plaats van een brede reeks is het beter te zien als een fenomeen van één game, later gevolgd door het beperktere Flappy Birds Family (2014), met een identiteit die draait om one-tap-besturing, extreme moeilijkheid en retroachtige visuals.</CustomColDescription>
+
+<CustomColDescription lang="ja">Flappy Birdは、Dong Nguyenが.GEARS名義で制作したiOSとAndroid向けFlappy Bird (2013) を中心とする、ごく小規模なモバイルゲーム系統です。大きなシリーズというよりは、1本のゲームを中心に広まった現象として見るのが適切で、その後にはより限定的なFlappy Birds Family (2014) も登場しました。ワンタップ操作、非常に高い難易度、そしてレトロ風のビジュアルがこの系統の個性になっています。</CustomColDescription>
+
+</variables>
+</theme>

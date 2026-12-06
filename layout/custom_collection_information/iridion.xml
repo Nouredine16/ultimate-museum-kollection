@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Iridion</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Shin'en Multimedia</CustomColManufacturer>
+
+<CustomColRegion>de</CustomColRegion>
+
+<CustomColDescription>Iridion is a shoot'em up line by Shin'en Multimedia, known for pushing the Game Boy Advance with fast sci-fi action and standout visuals. It began with Iridion 3D (2001) on Game Boy Advance as a forward-scrolling shooter, then continued with Iridion II (2003) on Game Boy Advance, which shifted to a more traditional vertical format and is usually seen as the key title.
+
+The line is mainly remembered as a compact portable shooter series rather than a long franchise, with Iridion 3D as the technical starting point and Iridion II as the stronger follow-up. Both games were later re-released on PC.</CustomColDescription>
+
+<CustomColDescription lang="fr">Iridion est une lignée de shoot'em up par Shin'en Multimedia, connue pour avoir poussé la Game Boy Advance avec une action sci-fi rapide et des visuels marquants. Elle débute avec Iridion 3D (2001) sur Game Boy Advance comme shoot'em up à défilement vers l'avant, puis continue avec Iridion II (2003) sur Game Boy Advance, qui passe à un format vertical plus traditionnel et reste généralement vu comme le titre clé.
+
+La lignée est surtout connue comme une petite série de shoot portable plutôt qu'une longue franchise, avec Iridion 3D comme point de départ technique et Iridion II comme suite la plus aboutie. Les deux jeux ont ensuite été réédités sur PC.</CustomColDescription>
+
+<CustomColDescription lang="es">Iridion es una línea de shoot'em up de Shin'en Multimedia, conocida por exprimir la Game Boy Advance con acción sci-fi rápida y gráficos destacados. Comenzó con Iridion 3D (2001) en Game Boy Advance como un shooter de desplazamiento hacia delante, y luego continuó con Iridion II (2003) en Game Boy Advance, que cambió a un formato vertical más tradicional y suele verse como el título clave.
+
+La línea se recuerda sobre todo como una compacta serie portátil de disparos más que como una larga franquicia, con Iridion 3D como punto de partida técnico e Iridion II como la continuación más sólida. Ambos juegos fueron relanzados más tarde en PC.</CustomColDescription>
+
+<CustomColDescription lang="it">Iridion è una linea di shoot'em up di Shin'en Multimedia, nota per aver spinto il Game Boy Advance con azione sci-fi veloce e una grafica notevole. Iniziò con Iridion 3D (2001) su Game Boy Advance come shooter a scorrimento in avanti, poi continuò con Iridion II (2003) su Game Boy Advance, che passò a un formato verticale più tradizionale ed è di solito considerato il titolo chiave.
+
+La linea è ricordata soprattutto come una compatta serie portatile di shooter più che come una lunga franchise, con Iridion 3D come punto di partenza tecnico e Iridion II come seguito più riuscito. Entrambi i giochi sono stati poi ripubblicati su PC.</CustomColDescription>
+
+<CustomColDescription lang="pt">Iridion é uma linha de shoot'em up da Shin'en Multimedia, conhecida por levar o Game Boy Advance ao limite com ação sci-fi rápida e visuais marcantes. Começou com Iridion 3D (2001) no Game Boy Advance como um shooter de rolagem para a frente, depois continuou com Iridion II (2003) no Game Boy Advance, que mudou para um formato vertical mais tradicional e costuma ser visto como o título principal.
+
+A linha é mais lembrada como uma compacta série portátil de tiro do que como uma longa franquia, com Iridion 3D como ponto de partida técnico e Iridion II como a continuação mais forte. Ambos os jogos mais tarde foram relançados para PC.</CustomColDescription>
+
+<CustomColDescription lang="de">Iridion ist eine Shoot'em-up-Reihe von Shin'en Multimedia, bekannt dafür, den Game Boy Advance mit schneller Sci-Fi-Action und auffälliger Grafik ausgereizt zu haben. Sie begann mit Iridion 3D (2001) auf Game Boy Advance als vorwärts scrollendem Shooter und wurde dann mit Iridion II (2003) auf Game Boy Advance fortgesetzt, das zu einem traditionelleren vertikalen Format wechselte und meist als der wichtigste Titel gilt.
+
+Die Reihe wird vor allem als kompakte portable Shooter-Serie statt als lange Franchise erinnert, mit Iridion 3D als technischem Ausgangspunkt und Iridion II als stärkerem Nachfolger. Beide Spiele wurden später auch für PC neu veröffentlicht.</CustomColDescription>
+
+<CustomColDescription lang="ru">Iridion - это линейка shoot'em up от Shin'en Multimedia, известная тем, что выжала максимум из Game Boy Advance с быстрой sci-fi action и заметной графикой. Серия началась с Iridion 3D (2001) на Game Boy Advance как шутер с движением вперед, а затем продолжилась в Iridion II (2003) на Game Boy Advance, которая перешла к более традиционному вертикальному формату и обычно считается ключевой игрой.
+
+Линейка в основном запомнилась как компактная портативная серия шутеров, а не как длинная франшиза, с Iridion 3D как технической отправной точкой и Iridion II как более сильным продолжением. Обе игры позже были переизданы на PC.</CustomColDescription>
+
+<CustomColDescription lang="pl">Iridion to linia shoot'em upów od Shin'en Multimedia, znana z wyciskania maksimum z Game Boy Advance dzięki szybkiej sci-fi akcji i wyróżniającej się oprawie graficznej. Zaczęła się od Iridion 3D (2001) na Game Boy Advance jako shooter z przewijaniem do przodu, a potem była kontynuowana przez Iridion II (2003) na Game Boy Advance, które przeszło na bardziej tradycyjny pionowy format i zwykle jest uznawane za kluczowy tytuł.
+
+Linia jest pamiętana głównie jako kompaktowa przenośna seria shooterów, a nie długa franczyza, z Iridion 3D jako technicznym punktem wyjścia i Iridion II jako mocniejszą kontynuacją. Obie gry zostały później ponownie wydane na PC.</CustomColDescription>
+
+<CustomColDescription lang="ja">Iridion は、Fast な Sci-Fi Action と優れた Visual で Game Boy Advance の性能を強く引き出したことで知られる、Shin'en Multimedia の Shoot'em Up ラインである。始まりは Game Boy Advance の Iridion 3D (2001) で、Forward-Scrolling Shooter として登場し、その後はより伝統的な Vertical Format に移行した Iridion II (2003) が続き、こちらが主な代表作と見なされることが多い。
+
+このラインは、長く続く Franchise というより、コンパクトな Portable Shooter Series として主に記憶されており、Iridion 3D が技術的な出発点、Iridion II がより完成度の高い続編とされている。両作品は後に PC でも再発売された。</CustomColDescription>
+
+</variables>
+</theme>

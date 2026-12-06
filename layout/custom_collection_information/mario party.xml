@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mario Party</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Mario Party is Nintendo’s party game series built around board game progression, mini-games and multiplayer competition. The main line spans Mario Party (1998), Mario Party 2 (1999) and Mario Party 3 (2000) on Nintendo 64, Mario Party 4 (2002) to Mario Party 7 (2005) on GameCube, Mario Party 8 (2007) and Mario Party 9 (2012) on Wii, Mario Party 10 (2015) on Wii U, Super Mario Party (2018) on Switch, Mario Party Superstars (2021) on Switch, and Super Mario Party Jamboree (2024) on Switch.
+
+The series also extends to handheld entries such as Mario Party Advance (2005) on Game Boy Advance, Mario Party DS (2007) on Nintendo DS, and later Nintendo 3DS titles like Island Tour (2013) and Star Rush (2016).</CustomColDescription>
+
+<CustomColDescription lang="fr">Mario Party est la série de party games de Nintendo, construite autour d’une progression façon jeu de plateau, de mini-jeux et de compétition multijoueur. La lignée principale couvre Mario Party (1998), Mario Party 2 (1999) et Mario Party 3 (2000) sur Nintendo 64, Mario Party 4 (2002) à Mario Party 7 (2005) sur GameCube, Mario Party 8 (2007) et Mario Party 9 (2012) sur Wii, Mario Party 10 (2015) sur Wii U, Super Mario Party (2018) sur Switch, Mario Party Superstars (2021) sur Switch, et Super Mario Party Jamboree (2024) sur Switch.
+
+La série s’étend aussi à des épisodes portables comme Mario Party Advance (2005) sur Game Boy Advance, Mario Party DS (2007) sur Nintendo DS, puis à des titres Nintendo 3DS comme Island Tour (2013) et Star Rush (2016).</CustomColDescription>
+
+<CustomColDescription lang="es">Mario Party es la serie de party games de Nintendo, construida en torno a progresión de juego de mesa, minijuegos y competición multijugador. La línea principal abarca Mario Party (1998), Mario Party 2 (1999) y Mario Party 3 (2000) en Nintendo 64, Mario Party 4 (2002) a Mario Party 7 (2005) en GameCube, Mario Party 8 (2007) y Mario Party 9 (2012) en Wii, Mario Party 10 (2015) en Wii U, Super Mario Party (2018) en Switch, Mario Party Superstars (2021) en Switch, y Super Mario Party Jamboree (2024) en Switch.
+
+La serie también se extiende a entregas portátiles como Mario Party Advance (2005) en Game Boy Advance, Mario Party DS (2007) en Nintendo DS, y más tarde títulos de Nintendo 3DS como Island Tour (2013) y Star Rush (2016).</CustomColDescription>
+
+<CustomColDescription lang="it">Mario Party è la serie di party game di Nintendo, costruita attorno a una progressione da gioco da tavolo, minigiochi e competizione multigiocatore. La linea principale comprende Mario Party (1998), Mario Party 2 (1999) e Mario Party 3 (2000) su Nintendo 64, da Mario Party 4 (2002) a Mario Party 7 (2005) su GameCube, Mario Party 8 (2007) e Mario Party 9 (2012) su Wii, Mario Party 10 (2015) su Wii U, Super Mario Party (2018) su Switch, Mario Party Superstars (2021) su Switch, e Super Mario Party Jamboree (2024) su Switch.
+
+La serie si estende anche a episodi portatili come Mario Party Advance (2005) su Game Boy Advance, Mario Party DS (2007) su Nintendo DS, e più tardi a titoli Nintendo 3DS come Island Tour (2013) e Star Rush (2016).</CustomColDescription>
+
+<CustomColDescription lang="pt">Mario Party é a série de party games da Nintendo, construída em torno de progressão de jogo de tabuleiro, minijogos e competição multijogador. A linha principal inclui Mario Party (1998), Mario Party 2 (1999) e Mario Party 3 (2000) na Nintendo 64, Mario Party 4 (2002) até Mario Party 7 (2005) na GameCube, Mario Party 8 (2007) e Mario Party 9 (2012) na Wii, Mario Party 10 (2015) na Wii U, Super Mario Party (2018) na Switch, Mario Party Superstars (2021) na Switch, e Super Mario Party Jamboree (2024) na Switch.
+
+A série também se estende a entradas portáteis como Mario Party Advance (2005) na Game Boy Advance, Mario Party DS (2007) na Nintendo DS, e mais tarde a títulos de Nintendo 3DS como Island Tour (2013) e Star Rush (2016).</CustomColDescription>
+
+<CustomColDescription lang="de">Mario Party ist Nintendos Partyspiel-Reihe, die auf Spielbrett-Fortschritt, Minispiele und Mehrspieler-Wettkampf aufbaut. Die Hauptreihe umfasst Mario Party (1998), Mario Party 2 (1999) und Mario Party 3 (2000) für Nintendo 64, Mario Party 4 (2002) bis Mario Party 7 (2005) für GameCube, Mario Party 8 (2007) und Mario Party 9 (2012) für Wii, Mario Party 10 (2015) für Wii U, Super Mario Party (2018) für Switch, Mario Party Superstars (2021) für Switch und Super Mario Party Jamboree (2024) für Switch.
+
+Die Reihe erstreckt sich auch auf Handheld-Titel wie Mario Party Advance (2005) für Game Boy Advance, Mario Party DS (2007) für Nintendo DS und spätere Nintendo-3DS-Titel wie Island Tour (2013) und Star Rush (2016).</CustomColDescription>
+
+<CustomColDescription lang="ru">Mario Party - это серия party game от Nintendo, построенная вокруг прогресса по настольной карте, мини-игр и многопользовательского соревнования. Основная линейка включает Mario Party (1998), Mario Party 2 (1999) и Mario Party 3 (2000) на Nintendo 64, Mario Party 4 (2002) по Mario Party 7 (2005) на GameCube, Mario Party 8 (2007) и Mario Party 9 (2012) на Wii, Mario Party 10 (2015) на Wii U, Super Mario Party (2018) на Switch, Mario Party Superstars (2021) на Switch и Super Mario Party Jamboree (2024) на Switch.
+
+Серия также включает портативные части, такие как Mario Party Advance (2005) на Game Boy Advance, Mario Party DS (2007) на Nintendo DS, а позже и игры для Nintendo 3DS, такие как Island Tour (2013) и Star Rush (2016).</CustomColDescription>
+
+<CustomColDescription lang="pl">Mario Party to seria party game od Nintendo, oparta na planszowej progresji, minigrach i rywalizacji wieloosobowej. Główna linia obejmuje Mario Party (1998), Mario Party 2 (1999) i Mario Party 3 (2000) na Nintendo 64, Mario Party 4 (2002) do Mario Party 7 (2005) na GameCube, Mario Party 8 (2007) i Mario Party 9 (2012) na Wii, Mario Party 10 (2015) na Wii U, Super Mario Party (2018) na Switch, Mario Party Superstars (2021) na Switch oraz Super Mario Party Jamboree (2024) na Switch.
+
+Seria obejmuje też odsłony przenośne, takie jak Mario Party Advance (2005) na Game Boy Advance, Mario Party DS (2007) na Nintendo DS, a później także gry na Nintendo 3DS, jak Island Tour (2013) i Star Rush (2016).</CustomColDescription>
+
+<CustomColDescription lang="ja">Mario Partyは、ボードゲーム風の進行、ミニゲーム、そしてマルチプレイ対戦を軸にしたNintendoのパーティーゲームシリーズです。メインラインは、Nintendo 64のMario Party (1998)、Mario Party 2 (1999)、Mario Party 3 (2000)、GameCubeのMario Party 4 (2002) から Mario Party 7 (2005)、WiiのMario Party 8 (2007) と Mario Party 9 (2012)、Wii UのMario Party 10 (2015)、SwitchのSuper Mario Party (2018)、Mario Party Superstars (2021)、Super Mario Party Jamboree (2024) まで続いています。
+
+このシリーズは、Game Boy AdvanceのMario Party Advance (2005)、Nintendo DSのMario Party DS (2007)、そしてNintendo 3DSのIsland Tour (2013) や Star Rush (2016) など、携帯機向け作品にも広がっています。</CustomColDescription>
+
+</variables>
+</theme>

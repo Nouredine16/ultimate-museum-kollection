@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Arcade's Greatest Hits</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Midway Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Arcade's Greatest Hits is a series of retro arcade game compilations published by Midway Games and Williams Entertainment, released primarily in the mid-1990s on platforms such as PlayStation, Sega Saturn, and Super Nintendo.
+
+The series includes collections like Arcade's Greatest Hits: The Midway Collection, featuring classic arcade titles such as Defender, Joust, Robotron: 2084, and Sinistar, as well as other themed compilations focusing on specific publishers.
+
+These releases aimed to faithfully reproduce original arcade experiences at home, contributing to early efforts in retro game preservation and helping introduce classic arcade titles to a new generation of players.</CustomColDescription>
+
+<CustomColDescription lang="pl">Arcade's Greatest Hits to seria kompilacji klasycznych gier arcade wydawana przez Midway Games i Williams Entertainment, która ukazała się głównie w połowie lat 90. na platformach takich jak PlayStation, Sega Saturn i Super Nintendo.
+
+Seria obejmuje kolekcje takie jak Arcade's Greatest Hits: The Midway Collection, zawierające klasyczne gry arcade, takie jak Defender, Joust, Robotron: 2084 i Sinistar, a także inne kompilacje tematyczne skupione na konkretnych wydawcach.
+
+Wydania te miały na celu wierne odtworzenie doświadczenia arcade w domu, przyczyniając się do rozwoju zachowania i ponownego wydawania klasycznych gier.</CustomColDescription>
+
+<CustomColDescription lang="ru">Arcade's Greatest Hits — это серия сборников классических аркадных игр, изданных компаниями Midway Games и Williams Entertainment, выпущенных в середине 1990-х годов для платформ PlayStation, Sega Saturn и Super Nintendo.
+
+В серию входят такие сборники, как Arcade's Greatest Hits: The Midway Collection, включающие классические игры, такие как Defender, Joust, Robotron: 2084 и Sinistar, а также другие тематические коллекции.
+
+Эти издания стремились точно воспроизвести оригинальный аркадный опыт дома и сыграли важную роль в популяризации сохранения классических игр.</CustomColDescription>
+
+<CustomColDescription lang="es">Arcade's Greatest Hits es una serie de recopilaciones de juegos arcade clásicos publicada por Midway Games y Williams Entertainment, lanzada principalmente a mediados de los años 90 en plataformas como PlayStation, Sega Saturn y Super Nintendo.
+
+La serie incluye colecciones como Arcade's Greatest Hits: The Midway Collection, con títulos clásicos como Defender, Joust, Robotron: 2084 y Sinistar, así como otras recopilaciones temáticas centradas en distintos editores.
+
+Estas versiones buscaban reproducir fielmente la experiencia arcade en casa, contribuyendo a la preservación de juegos clásicos y a su difusión entre nuevas generaciones.</CustomColDescription>
+
+<CustomColDescription lang="de">Arcade's Greatest Hits ist eine Reihe von Retro-Arcade-Spielesammlungen, die von Midway Games und Williams Entertainment veröffentlicht wurden und hauptsächlich Mitte der 1990er Jahre für Plattformen wie PlayStation, Sega Saturn und Super Nintendo erschienen sind.
+
+Zur Serie gehören Sammlungen wie Arcade's Greatest Hits: The Midway Collection mit klassischen Arcade-Titeln wie Defender, Joust, Robotron: 2084 und Sinistar sowie weitere thematische Zusammenstellungen.
+
+Diese Veröffentlichungen sollten das originale Arcade-Erlebnis möglichst originalgetreu nach Hause bringen und trugen zur Bewahrung klassischer Spiele bei.</CustomColDescription>
+
+<CustomColDescription lang="fr">Arcade's Greatest Hits est une série de compilations de jeux d’arcade classiques publiée par Midway Games et Williams Entertainment, sortie principalement au milieu des années 1990 sur des plateformes comme PlayStation, Sega Saturn et Super Nintendo.
+
+La série comprend des collections comme Arcade's Greatest Hits: The Midway Collection, regroupant des titres emblématiques tels que Defender, Joust, Robotron: 2084 et Sinistar, ainsi que d’autres compilations thématiques.
+
+Ces versions visaient à reproduire fidèlement l’expérience arcade à domicile, contribuant à la préservation des jeux classiques et à leur diffusion auprès d’un nouveau public.</CustomColDescription>
+
+<CustomColDescription lang="it">Arcade's Greatest Hits è una serie di raccolte di giochi arcade classici pubblicata da Midway Games e Williams Entertainment, uscita principalmente a metà degli anni '90 su piattaforme come PlayStation, Sega Saturn e Super Nintendo.
+
+La serie include collezioni come Arcade's Greatest Hits: The Midway Collection, con titoli classici come Defender, Joust, Robotron: 2084 e Sinistar, oltre ad altre raccolte tematiche.
+
+Queste pubblicazioni miravano a riprodurre fedelmente l’esperienza arcade a casa, contribuendo alla conservazione dei giochi classici.</CustomColDescription>
+
+<CustomColDescription lang="pt">Arcade's Greatest Hits é uma série de compilações de jogos arcade clássicos publicada pela Midway Games e Williams Entertainment, lançada principalmente em meados dos anos 90 em plataformas como PlayStation, Sega Saturn e Super Nintendo.
+
+A série inclui coleções como Arcade's Greatest Hits: The Midway Collection, com títulos clássicos como Defender, Joust, Robotron: 2084 e Sinistar, além de outras compilações temáticas.
+
+Estas versões tinham como objetivo recriar fielmente a experiência arcade em casa, contribuindo para a preservação dos jogos clássicos.</CustomColDescription>
+
+<CustomColDescription lang="nl">Arcade's Greatest Hits is een reeks verzamelingen van klassieke arcadespellen, uitgebracht door Midway Games en Williams Entertainment, voornamelijk in het midden van de jaren 90 voor platforms zoals PlayStation, Sega Saturn en Super Nintendo.
+
+De serie omvat collecties zoals Arcade's Greatest Hits: The Midway Collection met klassieke titels zoals Defender, Joust, Robotron: 2084 en Sinistar, evenals andere thematische compilaties.
+
+Deze uitgaven waren bedoeld om de originele arcade-ervaring thuis na te bootsen en droegen bij aan het behoud van klassieke spellen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Arcade's Greatest Hitsは、Midway GamesおよびWilliams Entertainmentによって発売されたクラシックアーケードゲームのコンピレーションシリーズで、主に1990年代半ばにPlayStation、Sega Saturn、Super Nintendoなどで展開されました。
+
+シリーズにはArcade's Greatest Hits: The Midway Collectionなどがあり、Defender、Joust、Robotron: 2084、Sinistarといった名作アーケードゲームが収録されています。また、特定のメーカーに焦点を当てたコンピレーションも存在します。
+
+これらの作品はアーケード体験を家庭用で再現することを目的としており、クラシックゲームの保存と普及に貢献しました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Spinner Games</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Jeux à Spinner</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Juegos con Spinner</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Giochi con Spinner</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Jogos com Spinner</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Spinner-Spiele</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Игры cо Спиннером</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Gry Ze Spinnerem</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">スピナーゲーム</AutoColName>
+
+<AutoColDescription>The player controls actions by turning a wheel-like device, such as a spinner, to interact with the gameplay. A classic example is Arkanoid, where the spinner is used to control the racket that bounces the ball. These games emphasize precision and speed of movement. The spinner adds an extra dimension of direct control.</AutoColDescription>
+
+<AutoColDescription lang="fr">Le joueur contrôle les actions en faisant tourner un dispositif en forme de roue, comme un spinner, pour interagir avec le gameplay. Un exemple classique est Arkanoid, où le spinner est utilisé pour contrôler la raquette qui renvoie la balle. Ces jeux mettent l’accent sur la précision et la rapidité des mouvements. Le spinner ajoute une dimension supplémentaire de contrôle direct.</AutoColDescription>
+
+<AutoColDescription lang="es">El jugador controla las acciones girando un dispositivo en forma de rueda, como un spinner, para interactuar con el gameplay. Un ejemplo clásico es Arkanoid, donde el spinner se utiliza para controlar la paleta que rebota la pelota. Estos juegos enfatizan la precisión y la velocidad de movimiento. El spinner añade una dimensión extra de control directo.</AutoColDescription>
+
+<AutoColDescription lang="de">Der Spieler steuert die Aktionen, indem er ein radähnliches Gerät wie einen Spinner dreht, um mit dem Gameplay zu interagieren. Ein klassisches Beispiel ist Arkanoid, bei dem der Spinner verwendet wird, um den Schläger zu steuern, der den Ball zurückprallt. Diese Spiele legen Wert auf Präzision und Bewegungsgeschwindigkeit. Der Spinner fügt eine zusätzliche Dimension direkter Kontrolle hinzu.</AutoColDescription>
+
+<AutoColDescription lang="it">Il giocatore controlla le azioni ruotando un dispositivo simile a una ruota, come uno spinner, per interagire con il gameplay. Un esempio classico è Arkanoid, in cui lo spinner viene utilizzato per controllare la racchetta che rimbalza la palla. Questi giochi enfatizzano la precisione e la velocità di movimento. Lo spinner aggiunge una dimensione extra di controllo diretto.</AutoColDescription>
+
+<AutoColDescription lang="pt">O jogador controla as ações girando um dispositivo semelhante a uma roda, como um spinner, para interagir com o gameplay. Um exemplo clássico é Arkanoid, onde o spinner é usado para controlar a raquete que rebate a bola. Esses jogos enfatizam a precisão e a velocidade de movimento. O spinner adiciona uma dimensão extra de controle direto.</AutoColDescription>
+
+<AutoColDescription lang="ru">Игрок управляет действиями, вращая устройство в виде колеса, например спиннер, чтобы взаимодействовать с игровым процессом. Классический пример — Arkanoid, где спиннер используется для управления ракеткой, отбивающей мяч. Эти игры делают акцент на точности и скорости движений. Спиннер добавляет дополнительное измерение прямого управления.</AutoColDescription>
+
+<AutoColDescription lang="pl">Gracz kontroluje działania, obracając urządzenie przypominające koło, takie jak spinner, aby wchodzić w interakcję z rozgrywką. Klasycznym przykładem jest Arkanoid, w którym spinner służy do sterowania paletką odbijającą piłkę. Gry te kładą nacisk na precyzję i szybkość ruchów. Spinner dodaje dodatkowy wymiar bezpośredniej kontroli.</AutoColDescription>
+
+<AutoColDescription lang="nl">De speler bestuurt acties door een wielachtig apparaat, zoals een spinner, te draaien om met de gameplay te interageren. Een klassiek voorbeeld is Arkanoid, waarbij de spinner wordt gebruikt om het batje te besturen dat de bal terugkaatst. Deze games leggen de nadruk op precisie en bewegingssnelheid. De spinner voegt een extra dimensie van directe controle toe.</AutoColDescription>
+
+<AutoColDescription lang="ja">プレイヤーはスピナーのような車輪型のデバイスを回転させて操作を行い、ゲームプレイとインタラクトします。代表的な例はArkanoidで、スピナーを使ってボールを跳ね返すパドルを操作します。これらのゲームは正確さと動きの速さが重要です。スピナーは直接的な操作に新たな次元を加えます。</AutoColDescription>
+
+</variables>
+</theme>

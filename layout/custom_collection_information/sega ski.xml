@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>SEGA Ski</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>SEGA Ski is a short arcade skiing line from SEGA, built around physical cabinet controls, downhill racing and a strong sense of speed on SEGA Model 2 hardware. Its core title is SEGA Ski Super G (1996, arcade, SEGA Model 2), a dedicated ski racer focused on timed runs and competitive checkpoint racing.
+
+Rather than becoming a broad multi-game series, SEGA Ski remained mostly identified with this single arcade release. The game is remembered for its demanding stand-up cabinet, fast snowy courses and its place among SEGA's mid-1990s arcade sports titles.</CustomColDescription>
+
+<CustomColDescription lang="fr">SEGA Ski est une courte ligne de ski arcade de SEGA, construite autour de contrôles physiques sur borne, de courses de descente et d'une forte sensation de vitesse sur hardware SEGA Model 2. Son titre central est SEGA Ski Super G (1996, arcade, SEGA Model 2), un jeu de ski de course centré sur les chronos et la compétition aux checkpoints.
+
+Plutôt que de devenir une série plus large, SEGA Ski est resté surtout associé à cette seule sortie arcade. Le jeu est retenu pour sa borne debout exigeante, ses pistes enneigées rapides et sa place parmi les titres sportifs arcade de SEGA au milieu des années 1990.</CustomColDescription>
+
+<CustomColDescription lang="es">SEGA Ski es una breve línea arcade de esquí de SEGA, construida en torno a controles físicos de cabina, carreras de descenso y una fuerte sensación de velocidad sobre hardware SEGA Model 2. Su título central es SEGA Ski Super G (1996, arcade, SEGA Model 2), un juego de esquí competitivo centrado en carreras contrarreloj y checkpoints.
+
+En lugar de convertirse en una serie amplia, SEGA Ski quedó identificado sobre todo con este único lanzamiento arcade. El juego se recuerda por su exigente cabina vertical, sus rápidas pistas nevadas y su lugar entre los títulos deportivos arcade de SEGA de mediados de los años 1990.</CustomColDescription>
+
+<CustomColDescription lang="it">SEGA Ski è una breve linea arcade di sci di SEGA, costruita attorno a controlli fisici del cabinato, gare in discesa e una forte sensazione di velocità su hardware SEGA Model 2. Il suo titolo centrale è SEGA Ski Super G (1996, arcade, SEGA Model 2), un gioco di sci agonistico incentrato su prove a tempo e checkpoint competitivi.
+
+Più che diventare una serie ampia, SEGA Ski è rimasto soprattutto identificato con questa singola uscita arcade. Il gioco è ricordato per il suo cabinato stand-up impegnativo, per le sue piste innevate veloci e per il suo posto fra i titoli sportivi arcade di SEGA della metà degli anni 1990.</CustomColDescription>
+
+<CustomColDescription lang="pt">SEGA Ski é uma curta linha arcade de esqui da SEGA, construída em torno de controlos físicos de cabine, corridas de descida e uma forte sensação de velocidade em hardware SEGA Model 2. O seu título central é SEGA Ski Super G (1996, arcade, SEGA Model 2), um jogo de esqui competitivo focado em corridas contra o tempo e checkpoints.
+
+Em vez de se tornar uma série ampla, SEGA Ski ficou sobretudo identificado com este único lançamento arcade. O jogo é lembrado pela sua exigente cabine vertical, pelas suas rápidas pistas nevadas e pelo seu lugar entre os títulos desportivos arcade da SEGA de meados dos anos 1990.</CustomColDescription>
+
+<CustomColDescription lang="de">SEGA Ski ist eine kurze Arcade-Ski-Reihe von SEGA, aufgebaut um physische Cabinet-Steuerung, Abfahrtsrennen und ein starkes Geschwindigkeitsgefühl auf SEGA-Model-2-Hardware. Ihr zentraler Titel ist SEGA Ski Super G (1996, arcade, SEGA Model 2), ein reines Ski-Rennspiel mit Fokus auf Zeitfahrten und Checkpoint-Wettbewerb.
+
+Statt zu einer größeren Serie zu werden, blieb SEGA Ski vor allem mit dieser einen Arcade-Veröffentlichung verbunden. Das Spiel ist für sein anspruchsvolles Stand-up-Cabinet, seine schnellen Schneekurse und seinen Platz unter den Arcade-Sporttiteln von SEGA aus der Mitte der 1990er Jahre bekannt.</CustomColDescription>
+
+<CustomColDescription lang="ru">SEGA Ski - это короткая arcade-линейка лыжных игр от SEGA, построенная вокруг физических элементов управления кабины, скоростного спуска и сильного ощущения скорости на hardware SEGA Model 2. Её центральная игра - SEGA Ski Super G (1996, arcade, SEGA Model 2), гоночный лыжный проект, сосредоточенный на заездах на время и соревновании по checkpoints.
+
+Вместо того чтобы превратиться в крупную серию, SEGA Ski в основном осталась связана с этим единственным arcade-релизом. Игра запомнилась требовательной stand-up-кабиной, быстрыми снежными трассами и своим местом среди спортивных arcade-тайтлов SEGA середины 1990-х годов.</CustomColDescription>
+
+<CustomColDescription lang="pl">SEGA Ski to krótka arcade'owa linia gier narciarskich firmy SEGA, oparta na fizycznym sterowaniu w kabinie, zjazdowych wyścigach i mocnym poczuciu prędkości na hardware SEGA Model 2. Jej głównym tytułem jest SEGA Ski Super G (1996, arcade, SEGA Model 2), narciarska gra wyścigowa skupiona na przejazdach na czas i rywalizacji przy checkpointach.
+
+Zamiast przekształcić się w większą serię, SEGA Ski pozostało kojarzone głównie z tym jednym arcade'owym wydaniem. Gra jest pamiętana dzięki wymagającej stojącej kabinie, szybkim śnieżnym trasom i swojemu miejscu wśród sportowych tytułów arcade SEGA z połowy lat 1990.</CustomColDescription>
+
+<CustomColDescription lang="ja">SEGA Ski は、physical cabinet control、downhill racing、そして SEGA Model 2 hardware 上での強い speed 感を特徴とする、SEGA の短命な arcade skiing ラインです。中心となる作品は SEGA Ski Super G (1996, arcade, SEGA Model 2) で、time trial と checkpoint competition を軸にした純粋な ski racer です。
+
+より大きな multi-game series には発展せず、SEGA Ski は主にこの単独の arcade release と結び付けて記憶されています。この作品は、要求の高い stand-up cabinet、速い snowy course、そして 1990年代半ばの SEGA arcade sports title のひとつとして知られています。</CustomColDescription>
+
+</variables>
+</theme>

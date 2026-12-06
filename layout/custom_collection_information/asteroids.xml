@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Asteroids</CustomColName>
+
+<CustomColReleaseDate>1979</CustomColReleaseDate>
+
+<CustomColManufacturer>Atari</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Asteroids is an arcade shooter game series developed and published by Atari, debuting in 1979 in arcades.
+
+The series includes Asteroids (1979), Asteroids Deluxe (1981), and later adaptations and reimaginings across platforms such as Atari 2600, arcade systems, and modern consoles. It features vector-based graphics and gameplay focused on navigating a spaceship while destroying asteroids and enemy saucers in open space.</CustomColDescription>
+
+<CustomColDescription lang="pl">Asteroids to seria gier zręcznościowych typu shooter opracowana i wydana przez Atari, która zadebiutowała w 1979 roku w salonach arcade.
+
+Seria obejmuje Asteroids (1979), Asteroids Deluxe (1981) oraz późniejsze adaptacje i reinterpretacje na platformach takich jak Atari 2600, systemy arcade i nowoczesne konsole. Gry wykorzystują grafikę wektorową i skupiają się na sterowaniu statkiem kosmicznym oraz niszczeniu asteroid i wrogich pojazdów.</CustomColDescription>
+
+<CustomColDescription lang="ru">Asteroids — это серия аркадных шутеров, разработанная и изданная Atari, дебютировавшая в 1979 году в аркадных автоматах.
+
+В серию входят Asteroids (1979), Asteroids Deluxe (1981), а также более поздние версии и адаптации для платформ Atari 2600, аркадных систем и современных консолей. Игры используют векторную графику и сосредоточены на управлении космическим кораблём и уничтожении астероидов и вражеских кораблей.</CustomColDescription>
+
+<CustomColDescription lang="es">Asteroids es una serie de juegos arcade de disparos desarrollada y publicada por Atari, que debutó en 1979 en recreativas.
+
+La serie incluye Asteroids (1979), Asteroids Deluxe (1981) y adaptaciones posteriores en plataformas como Atari 2600, sistemas arcade y consolas modernas. Utiliza gráficos vectoriales y se centra en controlar una nave espacial para destruir asteroides y enemigos.</CustomColDescription>
+
+<CustomColDescription lang="de">Asteroids ist eine Arcade-Shooter-Spielreihe, die von Atari entwickelt und veröffentlicht wurde und 1979 in Spielhallen debütierte.
+
+Zur Serie gehören Asteroids (1979), Asteroids Deluxe (1981) sowie spätere Umsetzungen für Plattformen wie Atari 2600, Arcade-Systeme und moderne Konsolen. Die Spiele nutzen Vektorgrafik und konzentrieren sich auf das Steuern eines Raumschiffs und das Zerstören von Asteroiden und Gegnern.</CustomColDescription>
+
+<CustomColDescription lang="fr">Asteroids est une série de jeux de tir arcade développée et éditée par Atari, lancée en 1979 en arcade.
+
+La série comprend Asteroids (1979), Asteroids Deluxe (1981) ainsi que des adaptations et réinterprétations sur des plateformes comme l’Atari 2600, les systèmes arcade et les consoles modernes. Elle se distingue par ses graphismes vectoriels et un gameplay centré sur le pilotage d’un vaisseau spatial et la destruction d’astéroïdes et d’ennemis.</CustomColDescription>
+
+<CustomColDescription lang="it">Asteroids è una serie di giochi arcade shooter sviluppata e pubblicata da Atari, che ha debuttato nel 1979 nelle sale giochi.
+
+La serie include Asteroids (1979), Asteroids Deluxe (1981) e successive versioni e adattamenti per piattaforme come Atari 2600, sistemi arcade e console moderne. Utilizza grafica vettoriale e si concentra sul controllo di un’astronave e sulla distruzione di asteroidi e nemici.</CustomColDescription>
+
+<CustomColDescription lang="pt">Asteroids é uma série de jogos arcade de tiro desenvolvida e publicada pela Atari, que estreou em 1979 nas arcades.
+
+A série inclui Asteroids (1979), Asteroids Deluxe (1981) e adaptações posteriores para plataformas como Atari 2600, sistemas arcade e consolas modernas. Apresenta gráficos vetoriais e jogabilidade centrada no controlo de uma nave espacial e destruição de asteroides e inimigos.</CustomColDescription>
+
+<CustomColDescription lang="nl">Asteroids is een arcade-shooterreeks ontwikkeld en uitgegeven door Atari, die in 1979 debuteerde in speelhallen.
+
+De serie omvat Asteroids (1979), Asteroids Deluxe (1981) en latere adaptaties voor platforms zoals Atari 2600, arcade-systemen en moderne consoles. De spellen gebruiken vectorgraphics en draaien om het besturen van een ruimteschip en het vernietigen van asteroïden en vijanden.</CustomColDescription>
+
+<CustomColDescription lang="ja">アステロイドは、Atariによって開発・発売されたアーケードシューティングゲームシリーズで、1979年に登場しました。
+
+シリーズにはAsteroids（1979年）、Asteroids Deluxe（1981年）などがあり、Atari 2600やアーケード、現代のゲーム機にも移植されています。ベクターグラフィックを採用し、宇宙船を操作して小惑星や敵を破壊するゲームプレイが特徴です。</CustomColDescription>
+
+</variables>
+</theme>

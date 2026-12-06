@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sonic Drift</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Sonic Drift is SEGA’s kart-racing Sonic spin-off for Game Gear, built around character-specific vehicles, drifting mechanics and tracks based on the hedgehog series. It began with Sonic Drift (1994, Game Gear), a Japan-only release featuring Sonic, Tails, Amy and Dr. Robotnik.
+
+The follow-up was Sonic Drift 2 / Sonic Drift Racing (1995, Game Gear), which expanded the cast with Knuckles, Fang and Metal Sonic, added more courses and became the first game in the line released outside Japan. Later reissues on 3DS Virtual Console and compilations kept the sub-series visible, but it is mainly defined by these two portable racing entries.</CustomColDescription>
+
+<CustomColDescription lang="fr">Sonic Drift est le spin-off de course en kart de Sonic par SEGA sur Game Gear, construit autour de véhicules propres à chaque personnage, de mécaniques de drift et de circuits inspirés de la série du hérisson. Il a commencé avec Sonic Drift (1994, Game Gear), une sortie uniquement japonaise avec Sonic, Tails, Amy et Dr. Robotnik.
+
+Sa suite est Sonic Drift 2 / Sonic Drift Racing (1995, Game Gear), qui a élargi le casting avec Knuckles, Fang et Metal Sonic, ajouté davantage de circuits et marqué la première sortie internationale de la sous-série. Des rééditions sur 3DS Virtual Console et dans des compilations ont ensuite maintenu son nom visible, mais elle reste surtout définie par ces deux épisodes de course portables.</CustomColDescription>
+
+<CustomColDescription lang="es">Sonic Drift es el spin-off de carreras de karts de Sonic creado por SEGA para Game Gear, construido alrededor de vehículos específicos para cada personaje, mecánicas de derrape y circuitos basados en la serie del erizo. Comenzó con Sonic Drift (1994, Game Gear), un lanzamiento exclusivo de Japón con Sonic, Tails, Amy y Dr. Robotnik.
+
+La secuela fue Sonic Drift 2 / Sonic Drift Racing (1995, Game Gear), que amplió el reparto con Knuckles, Fang y Metal Sonic, añadió más circuitos y se convirtió en el primer juego de la línea lanzado fuera de Japón. Reediciones posteriores en 3DS Virtual Console y recopilaciones mantuvieron visible la subserie, pero sigue definida sobre todo por estas dos entregas portátiles de carreras.</CustomColDescription>
+
+<CustomColDescription lang="it">Sonic Drift è lo spin-off kart racing di Sonic realizzato da SEGA per Game Gear, costruito attorno a veicoli specifici per personaggio, meccaniche di drift e tracciati basati sulla serie del riccio. Iniziň con Sonic Drift (1994, Game Gear), un’uscita esclusiva per il Giappone con Sonic, Tails, Amy e Dr. Robotnik.
+
+Il seguito fu Sonic Drift 2 / Sonic Drift Racing (1995, Game Gear), che ampliò il cast con Knuckles, Fang e Metal Sonic, aggiunse più circuiti e divenne il primo gioco della linea pubblicato fuori dal Giappone. Riedizioni successive su 3DS Virtual Console e compilation mantennero visibile la sotto-serie, ma essa resta definita soprattutto da queste due corse portatili.</CustomColDescription>
+
+<CustomColDescription lang="pt">Sonic Drift é o spin-off de corridas de karts de Sonic criado pela SEGA para Game Gear, construído em torno de veículos específicos para cada personagem, mecânicas de drift e pistas baseadas na série do ouriço. Começou com Sonic Drift (1994, Game Gear), um lançamento exclusivo do Japão com Sonic, Tails, Amy e Dr. Robotnik.
+
+A continuação foi Sonic Drift 2 / Sonic Drift Racing (1995, Game Gear), que expandiu o elenco com Knuckles, Fang e Metal Sonic, acrescentou mais pistas e tornou-se o primeiro jogo da linha lançado fora do Japão. Reedições posteriores na 3DS Virtual Console e em compilações mantiveram a sub-série visível, mas ela continua definida sobretudo por estas duas entradas portáteis de corrida.</CustomColDescription>
+
+<CustomColDescription lang="de">Sonic Drift ist SEGAs Kart-Renn-Spin-off von Sonic für Game Gear, aufgebaut um fahrzeugspezifische Charaktere, Drift-Mechaniken und Strecken auf Basis der Igel-Serie. Es begann mit Sonic Drift (1994, Game Gear), einer nur in Japan erschienenen Veröffentlichung mit Sonic, Tails, Amy und Dr. Robotnik.
+
+Der Nachfolger war Sonic Drift 2 / Sonic Drift Racing (1995, Game Gear), das die Besetzung um Knuckles, Fang und Metal Sonic erweiterte, mehr Strecken hinzufügte und als erstes Spiel der Reihe auch außerhalb Japans erschien. Spätere Neuveröffentlichungen auf der 3DS Virtual Console und in Compilations hielten die Unterreihe sichtbar, doch sie wird vor allem durch diese beiden portablen Rennspiele definiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Sonic Drift - это картинговый спин-офф Sonic от SEGA для Game Gear, построенный вокруг индивидуальных машин для каждого персонажа, механики дрифта и трасс по мотивам серии про ежа. Он начался с Sonic Drift (1994, Game Gear), эксклюзивного японского релиза с Sonic, Tails, Amy и Dr. Robotnik.
+
+Продолжением стала Sonic Drift 2 / Sonic Drift Racing (1995, Game Gear), которая расширила состав персонажей за счёт Knuckles, Fang и Metal Sonic, добавила больше трасс и стала первой игрой этой линии, вышедшей за пределами Японии. Более поздние переиздания на 3DS Virtual Console и в сборниках поддерживали видимость подсерии, но в основном она определяется именно этими двумя портативными гоночными играми.</CustomColDescription>
+
+<CustomColDescription lang="pl">Sonic Drift to kartingowy spin-off Sonica od SEGA na Game Gear, oparty na pojazdach przypisanych do konkretnych postaci, mechanikach driftu i trasach inspirowanych serią o jeżu. Zaczęło się od Sonic Drift (1994, Game Gear), wydania tylko na Japonię z Sonicem, Tailsem, Amy i Dr. Robotnikiem.
+
+Kontynuacją było Sonic Drift 2 / Sonic Drift Racing (1995, Game Gear), które rozszerzyło obsadę o Knucklesa, Fanga i Metal Sonica, dodało więcej tras i stało się pierwszą grą tej linii wydaną poza Japonią. Późniejsze reedycje na 3DS Virtual Console i w kompilacjach utrzymały podserię przy życiu, ale jest ona definiowana przede wszystkim przez te dwie przenośne gry wyścigowe.</CustomColDescription>
+
+<CustomColDescription lang="ja">Sonic Driftは、キャラクターごとの専用マシン、ドリフト要素、そしてハリネズミシリーズをもとにしたコースで構成された、Game Gear向けのSEGA製Sonicカートレーススピンオフです。Sonic Drift (1994, Game Gear) から始まり、これはSonic、Tails、Amy、Dr. Robotnikが登場する日本限定作品でした。
+
+続編はSonic Drift 2 / Sonic Drift Racing (1995, Game Gear) で、Knuckles、Fang、Metal Sonicが加わり、コース数も増え、このラインで初めて日本 خارج発売された作品になりました。その後の3DS Virtual Consoleやコンピレーションで再展開もされましたが、このサブシリーズを代表するのは主にこの2本の携帯機向けレース作品です。</CustomColDescription>
+
+</variables>
+</theme>

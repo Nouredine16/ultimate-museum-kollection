@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Arch Rivals</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Midway Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Arch Rivals is an arcade-style basketball video game developed and published by Midway Games, released in 1989 in arcades.
+
+The game was later ported to systems such as the NES, Mega Drive, and Game Gear. Unlike traditional basketball simulations, it features exaggerated, fast-paced gameplay with physical brawling mechanics, allowing players to punch opponents and steal the ball in unconventional ways.
+
+Arch Rivals is considered a precursor to later arcade sports titles such as NBA Jam, helping define the over-the-top style of arcade basketball games.</CustomColDescription>
+
+<CustomColDescription lang="pl">Arch Rivals to zręcznościowa gra koszykarska w stylu arcade opracowana i wydana przez Midway Games, która zadebiutowała w 1989 roku w salonach arcade.
+
+Gra została później przeniesiona na systemy takie jak NES, Mega Drive i Game Gear. W przeciwieństwie do tradycyjnych symulacji koszykówki oferuje dynamiczną, przesadzoną rozgrywkę z elementami walki, pozwalając graczom uderzać przeciwników i odbierać piłkę w nietypowy sposób.
+
+Arch Rivals uznawane jest za prekursora późniejszych gier sportowych arcade, takich jak NBA Jam, definiując styl przesadzonej koszykówki arcade.</CustomColDescription>
+
+<CustomColDescription lang="ru">Arch Rivals — это аркадная баскетбольная игра, разработанная и изданная Midway Games, выпущенная в 1989 году для игровых автоматов.
+
+Позже игра была портирована на NES, Mega Drive и Game Gear. В отличие от традиционных симуляторов баскетбола, она предлагает быстрый и преувеличенный геймплей с элементами драки, позволяя бить соперников и отбирать мяч нестандартными способами.
+
+Arch Rivals считается предшественником таких аркадных спортивных игр, как NBA Jam, и помогла сформировать их стиль.</CustomColDescription>
+
+<CustomColDescription lang="es">Arch Rivals es un videojuego de baloncesto de estilo arcade desarrollado y publicado por Midway Games, lanzado en 1989 en recreativas.
+
+El juego fue adaptado posteriormente a sistemas como NES, Mega Drive y Game Gear. A diferencia de las simulaciones tradicionales, presenta una jugabilidad rápida y exagerada con elementos de pelea, permitiendo golpear a los oponentes y robar el balón de forma poco convencional.
+
+Arch Rivals está considerado un precursor de títulos arcade como NBA Jam, ayudando a definir el estilo desenfadado del baloncesto arcade.</CustomColDescription>
+
+<CustomColDescription lang="de">Arch Rivals ist ein Arcade-Basketballspiel, das von Midway Games entwickelt und veröffentlicht wurde und 1989 in Spielhallen erschien.
+
+Das Spiel wurde später auf Systeme wie NES, Mega Drive und Game Gear portiert. Im Gegensatz zu klassischen Basketballsimulationen bietet es ein schnelles, überzeichnetes Gameplay mit Prügelelementen, bei dem Spieler Gegner schlagen und den Ball auf unkonventionelle Weise stehlen können.
+
+Arch Rivals gilt als Vorläufer späterer Arcade-Sportspiele wie NBA Jam und prägte deren überdrehten Stil.</CustomColDescription>
+
+<CustomColDescription lang="fr">Arch Rivals est un jeu de basketball de style arcade développé et édité par Midway Games, sorti en 1989 en arcade.
+
+Le jeu a ensuite été porté sur des systèmes comme la NES, la Mega Drive et la Game Gear. Contrairement aux simulations traditionnelles, il propose un gameplay rapide et exagéré avec des éléments de bagarre, permettant de frapper les adversaires et de récupérer le ballon de manière non conventionnelle.
+
+Arch Rivals est considéré comme un précurseur de jeux comme NBA Jam, contribuant à définir le style arcade décomplexé du basketball.</CustomColDescription>
+
+<CustomColDescription lang="it">Arch Rivals è un videogioco di basket in stile arcade sviluppato e pubblicato da Midway Games, uscito nel 1989 nelle sale giochi.
+
+Il gioco è stato successivamente convertito su NES, Mega Drive e Game Gear. A differenza delle simulazioni tradizionali, presenta un gameplay rapido ed esagerato con elementi di combattimento, permettendo ai giocatori di colpire gli avversari e rubare la palla in modo non convenzionale.
+
+Arch Rivals è considerato un precursore di giochi sportivi arcade come NBA Jam, contribuendo a definirne lo stile.</CustomColDescription>
+
+<CustomColDescription lang="pt">Arch Rivals é um jogo de basquetebol em estilo arcade desenvolvido e publicado pela Midway Games, lançado em 1989 nas arcades.
+
+O jogo foi posteriormente adaptado para sistemas como NES, Mega Drive e Game Gear. Ao contrário das simulações tradicionais, apresenta uma jogabilidade rápida e exagerada com elementos de combate, permitindo aos jogadores atingir adversários e roubar a bola de forma pouco convencional.
+
+Arch Rivals é considerado um precursor de títulos como NBA Jam, ajudando a definir o estilo arcade do basquetebol.</CustomColDescription>
+
+<CustomColDescription lang="nl">Arch Rivals is een arcadebasketbalspel ontwikkeld en uitgegeven door Midway Games, uitgebracht in 1989 in speelhallen.
+
+Het spel werd later geport naar systemen zoals de NES, Mega Drive en Game Gear. In tegenstelling tot traditionele basketbalsimulaties biedt het een snel en overdreven spelverloop met vechtelementen, waarbij spelers tegenstanders kunnen slaan en de bal op ongebruikelijke manieren kunnen stelen.
+
+Arch Rivals wordt beschouwd als een voorloper van arcade-sporttitels zoals NBA Jam en hielp de stijl van arcadebasketbal te definiëren.</CustomColDescription>
+
+<CustomColDescription lang="ja">Arch Rivalsは、Midway Gamesによって開発・発売されたアーケードスタイルのバスケットボールゲームで、1989年にアーケードで登場しました。
+
+その後、NES、Mega Drive、Game Gearなどに移植されました。本作は従来のバスケットボールシミュレーションとは異なり、素早く誇張されたゲームプレイと格闘要素を特徴としており、相手を殴ったりしてボールを奪うことができます。
+
+Arch RivalsはNBA Jamなど後のアーケードスポーツゲームの先駆けとされ、そのスタイルを確立する一因となりました。</CustomColDescription>
+
+</variables>
+</theme>

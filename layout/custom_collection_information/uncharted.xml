@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Uncharted</CustomColName>
+
+<CustomColReleaseDate>2007</CustomColReleaseDate>
+
+<CustomColManufacturer>Naughty Dog</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Uncharted is a cinematic action-adventure series by Naughty Dog, centered on treasure hunting, climbing, gunfights and character-driven exploration. Uncharted: Drake's Fortune (2007, PS3) introduced Nathan Drake, Elena Fisher and Victor Sullivan through jungle ruins, pirates and hidden history.
+
+The series expanded with Uncharted 2: Among Thieves (2009, PS3), Uncharted 3: Drake's Deception (2011, PS3) and Uncharted 4: A Thief's End (2016, PS4), adding larger set pieces, stronger traversal and more personal storytelling.
+
+Spin-offs include Uncharted: Golden Abyss (2011, PS Vita) and Uncharted: The Lost Legacy (2017, PS4), which focused on Chloe Frazer and Nadine Ross. Later remasters brought the main entries to PS4, PS5 and PC.</CustomColDescription>
+
+<CustomColDescription lang="fr">Uncharted est une série d'action-aventure cinématographique de Naughty Dog, centrée sur la chasse au trésor, l'escalade, les fusillades et l'exploration portée par les personnages. Uncharted: Drake's Fortune (2007, PS3) a introduit Nathan Drake, Elena Fisher et Victor Sullivan à travers ruines dans la jungle, pirates et histoire cachée.
+
+La série s'est développée avec Uncharted 2: Among Thieves (2009, PS3), Uncharted 3: Drake's Deception (2011, PS3) et Uncharted 4: A Thief's End (2016, PS4), ajoutant des scènes plus spectaculaires, une traversée renforcée et une narration plus personnelle.
+
+Les spin-offs incluent Uncharted: Golden Abyss (2011, PS Vita) et Uncharted: The Lost Legacy (2017, PS4), centré sur Chloe Frazer et Nadine Ross. Les remasters ultérieurs ont porté les principaux épisodes sur PS4, PS5 et PC.</CustomColDescription>
+
+<CustomColDescription lang="es">Uncharted es una serie de acción y aventura cinematográfica de Naughty Dog, centrada en caza de tesoros, escalada, tiroteos y exploración guiada por personajes. Uncharted: Drake's Fortune (2007, PS3) introdujo a Nathan Drake, Elena Fisher y Victor Sullivan mediante ruinas selváticas, piratas e historia oculta.
+
+La serie se expandió con Uncharted 2: Among Thieves (2009, PS3), Uncharted 3: Drake's Deception (2011, PS3) y Uncharted 4: A Thief's End (2016, PS4), añadiendo escenas más grandes, traversal más fuerte y una narrativa más personal.
+
+Los spin-offs incluyen Uncharted: Golden Abyss (2011, PS Vita) y Uncharted: The Lost Legacy (2017, PS4), centrado en Chloe Frazer y Nadine Ross. Los remasters posteriores llevaron las entregas principales a PS4, PS5 y PC.</CustomColDescription>
+
+<CustomColDescription lang="it">Uncharted è una serie action-adventure cinematografica di Naughty Dog, incentrata su caccia al tesoro, arrampicate, sparatorie ed esplorazione guidata dai personaggi. Uncharted: Drake's Fortune (2007, PS3) introdusse Nathan Drake, Elena Fisher e Victor Sullivan attraverso rovine nella giungla, pirati e storia nascosta.
+
+La serie si espanse con Uncharted 2: Among Thieves (2009, PS3), Uncharted 3: Drake's Deception (2011, PS3) e Uncharted 4: A Thief's End (2016, PS4), aggiungendo scene più grandi, traversal più forte e una narrazione più personale.
+
+Gli spin-off includono Uncharted: Golden Abyss (2011, PS Vita) e Uncharted: The Lost Legacy (2017, PS4), incentrato su Chloe Frazer e Nadine Ross. I remaster successivi portarono gli episodi principali su PS4, PS5 e PC.</CustomColDescription>
+
+<CustomColDescription lang="pt">Uncharted é uma série de ação e aventura cinematográfica da Naughty Dog, centrada em caça ao tesouro, escalada, tiroteios e exploração guiada por personagens. Uncharted: Drake's Fortune (2007, PS3) introduziu Nathan Drake, Elena Fisher e Victor Sullivan através de ruínas na selva, piratas e história escondida.
+
+A série expandiu-se com Uncharted 2: Among Thieves (2009, PS3), Uncharted 3: Drake's Deception (2011, PS3) e Uncharted 4: A Thief's End (2016, PS4), adicionando cenas maiores, traversal mais forte e narrativa mais pessoal.
+
+Os spin-offs incluem Uncharted: Golden Abyss (2011, PS Vita) e Uncharted: The Lost Legacy (2017, PS4), centrado em Chloe Frazer e Nadine Ross. Os remasters posteriores levaram as entradas principais para PS4, PS5 e PC.</CustomColDescription>
+
+<CustomColDescription lang="de">Uncharted ist eine filmische Action-Adventure-Serie von Naughty Dog, zentriert auf Schatzsuche, Klettern, Schießereien und charaktergetriebene Erkundung. Uncharted: Drake's Fortune (2007, PS3) führte Nathan Drake, Elena Fisher und Victor Sullivan durch Dschungelruinen, Piraten und verborgene Geschichte ein.
+
+Die Serie wurde mit Uncharted 2: Among Thieves (2009, PS3), Uncharted 3: Drake's Deception (2011, PS3) und Uncharted 4: A Thief's End (2016, PS4) erweitert und fügte größere Set Pieces, stärkere Fortbewegung und persönlicheres Erzählen hinzu.
+
+Spin-offs umfassen Uncharted: Golden Abyss (2011, PS Vita) und Uncharted: The Lost Legacy (2017, PS4), das sich auf Chloe Frazer und Nadine Ross konzentrierte. Spätere Remasters brachten die Haupteinträge auf PS4, PS5 und PC.</CustomColDescription>
+
+<CustomColDescription lang="ru">Uncharted - cinematic action-adventure series от Naughty Dog, сосредоточенная на treasure hunting, climbing, gunfights и character-driven exploration. Uncharted: Drake's Fortune (2007, PS3) представила Nathan Drake, Elena Fisher и Victor Sullivan через jungle ruins, пиратов и hidden history.
+
+Серия расширилась с Uncharted 2: Among Thieves (2009, PS3), Uncharted 3: Drake's Deception (2011, PS3) и Uncharted 4: A Thief's End (2016, PS4), добавив larger set pieces, stronger traversal и более личное storytelling.
+
+Spin-offs включают Uncharted: Golden Abyss (2011, PS Vita) и Uncharted: The Lost Legacy (2017, PS4), сосредоточенную на Chloe Frazer и Nadine Ross. Поздние remasters перенесли основные игры на PS4, PS5 и PC.</CustomColDescription>
+
+<CustomColDescription lang="pl">Uncharted to cinematic action-adventure series od Naughty Dog, skupiona na treasure hunting, climbing, gunfights i character-driven exploration. Uncharted: Drake's Fortune (2007, PS3) wprowadziło Nathan Drake, Elena Fisher i Victor Sullivan przez jungle ruins, piratów i hidden history.
+
+Seria rozwinęła się przez Uncharted 2: Among Thieves (2009, PS3), Uncharted 3: Drake's Deception (2011, PS3) i Uncharted 4: A Thief's End (2016, PS4), dodając larger set pieces, stronger traversal i bardziej osobiste storytelling.
+
+Spin-offs obejmują Uncharted: Golden Abyss (2011, PS Vita) i Uncharted: The Lost Legacy (2017, PS4), skupione na Chloe Frazer i Nadine Ross. Późniejsze remasters przeniosły główne odsłony na PS4, PS5 i PC.</CustomColDescription>
+
+<CustomColDescription lang="ja">UnchartedはNaughty Dogによるcinematic action-adventure seriesで、treasure hunting、climbing、gunfights、character-driven explorationを中心にしている。Uncharted: Drake's Fortune (2007, PS3)は、jungle ruins、海賊、hidden historyを通じてNathan Drake、Elena Fisher、Victor Sullivanを導入した。
+
+シリーズはUncharted 2: Among Thieves (2009, PS3)、Uncharted 3: Drake's Deception (2011, PS3)、Uncharted 4: A Thief's End (2016, PS4)で広がり、larger set pieces、stronger traversal、より個人的なstorytellingを追加した。
+
+Spin-offsにはUncharted: Golden Abyss (2011, PS Vita)と、Chloe FrazerとNadine Rossに焦点を当てたUncharted: The Lost Legacy (2017, PS4)がある。後のremastersは主要作品をPS4、PS5、PCへ持ち込んだ。</CustomColDescription>
+
+</variables>
+</theme>

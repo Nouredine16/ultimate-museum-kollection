@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rad Racer / Highway Star</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Square</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Rad Racer is Square’s short arcade-style racing series, built around high-speed highway runs, checkpoint racing and a style clearly inspired by OutRun. Launched in 1987 on NES, it became one of the console’s early standout driving games through its smooth sense of speed, pseudo-3D presentation and optional anaglyph 3D mode.
+
+The line is mainly represented by Rad Racer / Highway Star (1987, NES) and Rad Racer II (1990, NES). The first game remains the clear reference point of the collection, while the series is also remembered for appearing in The Wizard and for being one of Square’s notable pre-Final Fantasy console hits.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rad Racer est la courte série de course de style arcade de Square, construite autour de trajets autoroutiers à grande vitesse, de courses à checkpoints et d’un style clairement inspiré d’OutRun. Lancée en 1987 sur NES, elle est devenue l’un des premiers jeux de conduite marquants de la console grâce à sa sensation de vitesse fluide, à sa présentation en pseudo-3D et à son mode 3D anaglyphe optionnel.
+
+La ligne est principalement représentée par Rad Racer / Highway Star (1987, NES) et Rad Racer II (1990, NES). Le premier jeu reste le point de référence évident de la collection, tandis que la série est aussi retenue pour son apparition dans The Wizard et pour faire partie des succès marquants de Square sur console avant Final Fantasy.</CustomColDescription>
+
+<CustomColDescription lang="es">Rad Racer es la breve serie de carreras de estilo arcade de Square, construida en torno a recorridos por autopista a gran velocidad, carreras por checkpoints y un estilo claramente inspirado en OutRun. Lanzada en 1987 para NES, se convirtió en uno de los primeros juegos de conducción destacados de la consola gracias a su fluida sensación de velocidad, su presentación en pseudo-3D y su modo opcional de 3D anaglifo.
+
+La línea está representada principalmente por Rad Racer / Highway Star (1987, NES) y Rad Racer II (1990, NES). El primer juego sigue siendo el punto de referencia claro de la colección, mientras que la serie también es recordada por aparecer en The Wizard y por ser uno de los éxitos de consola más notables de Square antes de Final Fantasy.</CustomColDescription>
+
+<CustomColDescription lang="it">Rad Racer è la breve serie di corse in stile arcade di Square, costruita attorno a sfrecciate autostradali ad alta velocità, gare a checkpoint e a uno stile chiaramente ispirato a OutRun. Lanciata nel 1987 su NES, è diventata uno dei primi giochi di guida più rilevanti della console grazie alla sua fluida sensazione di velocità, alla presentazione in pseudo-3D e alla modalità 3D anaglifa opzionale.
+
+La linea è rappresentata soprattutto da Rad Racer / Highway Star (1987, NES) e Rad Racer II (1990, NES). Il primo gioco resta il chiaro punto di riferimento della collection, mentre la serie è ricordata anche per la sua apparizione in The Wizard e per essere stata uno dei più notevoli successi console di Square prima di Final Fantasy.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rad Racer é a curta série de corridas em estilo arcade da Square, construída em torno de percursos em autoestrada a alta velocidade, corridas por checkpoints e um estilo claramente inspirado em OutRun. Lançada em 1987 na NES, tornou-se um dos primeiros jogos de condução de destaque da consola graças à sua sensação de velocidade fluida, à apresentação em pseudo-3D e ao modo opcional de 3D anáglifo.
+
+A linha é representada principalmente por Rad Racer / Highway Star (1987, NES) e Rad Racer II (1990, NES). O primeiro jogo continua a ser o ponto de referência claro da coleção, enquanto a série também é lembrada por aparecer em The Wizard e por ser um dos mais notáveis sucessos de consola da Square antes de Final Fantasy.</CustomColDescription>
+
+<CustomColDescription lang="de">Rad Racer ist Squares kurze Arcade-Rennserie, die auf Hochgeschwindigkeitsfahrten auf Autobahnen, Checkpoint-Rennen und einen klar von OutRun inspirierten Stil setzt. Die 1987 für NES gestartete Reihe wurde durch ihr flüssiges Geschwindigkeitsgefühl, ihre Pseudo-3D-Präsentation und ihren optionalen anaglyphen 3D-Modus zu einem der frühen herausragenden Fahrspiele der Konsole.
+
+Die Reihe wird hauptsächlich durch Rad Racer / Highway Star (1987, NES) und Rad Racer II (1990, NES) repräsentiert. Das erste Spiel bleibt der klare Bezugspunkt der Sammlung, während die Serie auch dafür in Erinnerung geblieben ist, in The Wizard aufzutauchen und zu Squares bemerkenswerten Konsolenerfolgen vor Final Fantasy zu gehören.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rad Racer - это короткая гоночная серия Square в аркадном стиле, построенная вокруг скоростных заездов по шоссе, гонок с контрольными точками и стиля, явно вдохновлённого OutRun. Выпущенная в 1987 году на NES, она стала одной из ранних заметных гоночных игр консоли благодаря плавному ощущению скорости, псевдо-3D подаче и дополнительному режиму анаглифического 3D.
+
+Эта линия в основном представлена Rad Racer / Highway Star (1987, NES) и Rad Racer II (1990, NES). Первая игра остаётся очевидной точкой отсчёта для этой коллекции, а сама серия также запомнилась появлением в The Wizard и тем, что была одним из заметных консольных успехов Square до Final Fantasy.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rad Racer to krótka seria wyścigowa Square w stylu arcade, zbudowana wokół szybkich przejazdów autostradami, wyścigów z checkpointami i stylu wyraźnie inspirowanego OutRun. Uruchomiona w 1987 roku na NES, stała się jedną z pierwszych wyróżniających się gier wyścigowych tej konsoli dzięki płynnemu poczuciu prędkości, prezentacji w pseudo-3D i opcjonalnemu trybowi anaglifowego 3D.
+
+Serię reprezentują głównie Rad Racer / Highway Star (1987, NES) oraz Rad Racer II (1990, NES). Pierwsza gra pozostaje wyraźnym punktem odniesienia tej kolekcji, a całość jest pamiętana także za pojawienie się w The Wizard oraz za to, że była jednym z ważniejszych konsolowych sukcesów Square przed Final Fantasy.</CustomColDescription>
+
+<CustomColDescription lang="ja">Rad Racerは、高速のハイウェイ走行、チェックポイント制のレース、そしてOutRunに明確に影響を受けた作風を軸にした、Squareの短命なアーケード風レースシリーズです。1987年にNESで登場し、滑らかなスピード感、疑似3D表現、そして任意で使えるアナグリフ3Dモードによって、同機種初期を代表するドライビングゲームのひとつになりました。
+
+このラインを主に代表するのは、Rad Racer / Highway Star (1987, NES) と Rad Racer II (1990, NES) です。初代がこのコレクションの明確な基準作であり、シリーズ全体としても、The Wizardへの登場と、Final Fantasy以前のSquareにおける注目すべき家庭用ヒット作のひとつだったことで記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

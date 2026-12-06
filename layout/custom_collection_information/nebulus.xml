@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Nebulus / Tower Toppler / Castelian</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Hewson Consultants</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Nebulus is a small platform series built around climbing cylindrical towers, rotating pseudo-3D visuals, and careful timing rather than fast mascot-style action. First released by Hewson in 1987, it became one of the more distinctive British computer platform games of its period, especially because the tower rotation effect gave it a strong visual identity that set it apart from most side-scrollers of the late 1980s.
+
+Its core line is essentially Nebulus (1987, C64 / ZX Spectrum / Amiga / Atari ST / Amstrad CPC / DOS / later NES and Game Boy versions) and Nebulus 2: Pogo a Gogo (1991, Amiga). The first game is also known under regional names such as Tower Toppler and Castelian, and it remains by far the key title of the series, with the sequel staying much more obscure and limited in reach.</CustomColDescription>
+
+<CustomColDescription lang="fr">Nebulus est une petite série de plateformes construite autour de l’ascension de tours cylindriques, de visuels pseudo-3D en rotation, et d’un gameplay basé sur le timing plutôt que sur une action rapide de type mascotte. Sorti pour la première fois chez Hewson en 1987, il est devenu l’un des jeux de plateformes britanniques les plus singuliers de son époque, surtout grâce à son effet de rotation des tours, qui lui donnait une forte identité visuelle face à la plupart des side-scrollers de la fin des années 1980.
+
+Sa ligne principale se résume essentiellement à Nebulus (1987, C64 / ZX Spectrum / Amiga / Atari ST / Amstrad CPC / DOS / puis NES et Game Boy) et Nebulus 2: Pogo a Gogo (1991, Amiga). Le premier jeu est aussi connu sous des noms régionaux comme Tower Toppler et Castelian, et reste de très loin le titre central de la série, tandis que sa suite est restée bien plus obscure et limitée dans sa diffusion.</CustomColDescription>
+
+<CustomColDescription lang="es">Nebulus es una pequeña serie de plataformas construida en torno a la escalada de torres cilíndricas, efectos visuales pseudo-3D en rotación y un ritmo de juego basado en la precisión más que en la acción rápida de estilo mascota. Publicado por primera vez por Hewson en 1987, se convirtió en uno de los juegos británicos de plataformas más singulares de su época, sobre todo porque el efecto de rotación de la torre le daba una identidad visual muy marcada frente a la mayoría de los side-scrollers de finales de los años 1980.
+
+Su línea principal se reduce básicamente a Nebulus (1987, C64 / ZX Spectrum / Amiga / Atari ST / Amstrad CPC / DOS / y más tarde NES y Game Boy) y Nebulus 2: Pogo a Gogo (1991, Amiga). El primer juego también es conocido por nombres regionales como Tower Toppler y Castelian, y sigue siendo con diferencia el título clave de la serie, mientras que la secuela quedó mucho más oscura y limitada en alcance.</CustomColDescription>
+
+<CustomColDescription lang="it">Nebulus è una piccola serie platform costruita attorno alla scalata di torri cilindriche, a effetti pseudo-3D in rotazione e a un ritmo basato sul tempismo più che su un’azione veloce in stile mascotte. Pubblicato per la prima volta da Hewson nel 1987, è diventato uno dei platform britannici più particolari del suo periodo, soprattutto perché l’effetto di rotazione della torre gli dava un’identità visiva molto forte rispetto alla maggior parte dei side-scroller della fine degli anni 1980.
+
+La sua linea principale si riduce essenzialmente a Nebulus (1987, C64 / ZX Spectrum / Amiga / Atari ST / Amstrad CPC / DOS / poi NES e Game Boy) e Nebulus 2: Pogo a Gogo (1991, Amiga). Il primo gioco è noto anche con nomi regionali come Tower Toppler e Castelian, e resta di gran lunga il titolo chiave della serie, mentre il seguito è rimasto molto più oscuro e limitato nella diffusione.</CustomColDescription>
+
+<CustomColDescription lang="pt">Nebulus é uma pequena série de plataformas construída em torno da subida de torres cilíndricas, de visuais pseudo-3D em rotação e de um ritmo assente no timing mais do que na ação rápida de estilo mascote. Lançado pela primeira vez pela Hewson em 1987, tornou-se um dos jogos britânicos de plataformas mais singulares do seu período, sobretudo porque o efeito de rotação da torre lhe dava uma forte identidade visual face à maioria dos side-scrollers do final dos anos 1980.
+
+A sua linha principal resume-se essencialmente a Nebulus (1987, C64 / ZX Spectrum / Amiga / Atari ST / Amstrad CPC / DOS / mais tarde NES e Game Boy) e Nebulus 2: Pogo a Gogo (1991, Amiga). O primeiro jogo também é conhecido por nomes regionais como Tower Toppler e Castelian, e continua a ser de longe o título central da série, enquanto a sequela permaneceu muito mais obscura e limitada em alcance.</CustomColDescription>
+
+<CustomColDescription lang="de">Nebulus ist eine kleine Jump-’n’-Run-Reihe, die auf das Erklimmen zylindrischer Türme, rotierende Pseudo-3D-Grafik und präzises Timing statt auf schnelle Maskottchen-Action setzt. 1987 erstmals von Hewson veröffentlicht, wurde es zu einem der markanteren britischen Computer-Plattformspiele seiner Zeit, vor allem weil der Turm-Rotationseffekt ihm eine starke visuelle Identität verlieh, die es von den meisten Side-Scrollern der späten 1980er abhob.
+
+Im Kern besteht die Reihe aus Nebulus (1987, C64 / ZX Spectrum / Amiga / Atari ST / Amstrad CPC / DOS / später auch NES- und Game-Boy-Versionen) und Nebulus 2: Pogo a Gogo (1991, Amiga). Das erste Spiel ist regional auch unter Namen wie Tower Toppler und Castelian bekannt und bleibt mit großem Abstand der zentrale Titel der Reihe, während die Fortsetzung deutlich obskurer und weniger verbreitet blieb.</CustomColDescription>
+
+<CustomColDescription lang="ru">Nebulus - это небольшая платформенная серия, построенная вокруг подъёма по цилиндрическим башням, вращающейся псевдо-3D-графики и точного тайминга, а не быстрого mascot-экшена. Впервые выпущенная Hewson в 1987 году, она стала одной из самых необычных британских компьютерных платформенных игр своего времени, прежде всего потому, что эффект вращения башни придавал ей ярко выраженную визуальную индивидуальность на фоне большинства сайд-скроллеров конца 1980-х.
+
+Основу серии составляют Nebulus (1987, C64 / ZX Spectrum / Amiga / Atari ST / Amstrad CPC / DOS / позднее также версии для NES и Game Boy) и Nebulus 2: Pogo a Gogo (1991, Amiga). Первая игра также известна под региональными названиями Tower Toppler и Castelian и остаётся главным произведением серии, тогда как продолжение осталось гораздо более малоизвестным и ограниченным по распространению.</CustomColDescription>
+
+<CustomColDescription lang="pl">Nebulus to niewielka seria platformowa oparta na wspinaniu się po cylindrycznych wieżach, obracających się pseudo-3D-wizualiach i precyzyjnym wyczuciu czasu zamiast szybkiej akcji w stylu maskotkowym. Wydana po raz pierwszy przez Hewson w 1987 roku, stała się jedną z bardziej charakterystycznych brytyjskich komputerowych gier platformowych swojego okresu, przede wszystkim dlatego, że efekt obracania wieży nadawał jej silną tożsamość wizualną, wyróżniającą ją na tle większości side-scrollerów końca lat 1980.
+
+Trzon serii stanowią przede wszystkim Nebulus (1987, C64 / ZX Spectrum / Amiga / Atari ST / Amstrad CPC / DOS / później także wersje na NES i Game Boy) oraz Nebulus 2: Pogo a Gogo (1991, Amiga). Pierwsza gra znana jest także pod regionalnymi nazwami Tower Toppler i Castelian i pozostaje zdecydowanie kluczowym tytułem serii, podczas gdy kontynuacja pozostała znacznie bardziej niszowa i ograniczona zasięgiem.</CustomColDescription>
+
+<CustomColDescription lang="ja">Nebulusは、マスコット系の素早いアクションではなく、円筒形の塔を登る構成、回転する擬似3D表現、そして正確なタイミングを軸にした小規模なプラットフォームシリーズです。1987年にHewsonから初めて発売され、塔の回転効果による強い視覚的個性によって、1980年代後半の多くの横スクロール作品とは異なる、当時のイギリス製コンピュータープラットフォームゲームの中でも印象的な存在になりました。
+
+シリーズの中心は、Nebulus (1987, C64 / ZX Spectrum / Amiga / Atari ST / Amstrad CPC / DOS / 後にNESとGame Boy版も展開) と Nebulus 2: Pogo a Gogo (1991, Amiga)です。初代作はTower TopplerやCastelianといった地域別タイトルでも知られており、シリーズの中核作品であり続けています。一方で続編は、知名度も展開規模もかなり限定的なものにとどまりました。</CustomColDescription>
+
+</variables>
+</theme>

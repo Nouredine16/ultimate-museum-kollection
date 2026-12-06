@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Xyanide</CustomColName>
+
+<CustomColReleaseDate>2006</CustomColReleaseDate>
+
+<CustomColManufacturer>Playlogic</CustomColManufacturer>
+
+<CustomColRegion>nl</CustomColRegion>
+
+<CustomColDescription>Xyanide is a Playlogic shooter series built around fast arcade action, biomechanical enemies and a dark science-fiction setting. It began with Xyanide (2006, Xbox), a rail shooter where the pilot Drake fights through shifting alien environments.
+
+The series continued with Xyanide: Resurrection (2007, PS2, PSP, PC), which reworked the original into a more traditional scrolling shooter structure. Its identity stayed close to mid-2000s European arcade shooters, with heavy visual effects, boss fights and short mission-based progression.</CustomColDescription>
+
+<CustomColDescription lang="fr">Xyanide est une série de shooters de Playlogic construite autour d'une action arcade rapide, d'ennemis biomécaniques et d'un univers de science-fiction sombre. Elle débute avec Xyanide (2006, Xbox), un rail shooter où le pilote Drake combat à travers des environnements aliens changeants.
+
+La série continue avec Xyanide: Resurrection (2007, PS2, PSP, PC), qui retravaille l'original en une structure de scrolling shooter plus traditionnelle. Son identité reste proche des shooters arcade européens du milieu des années 2000, avec effets visuels lourds, combats de boss et progression courte par missions.</CustomColDescription>
+
+<CustomColDescription lang="es">Xyanide es una serie de shooters de Playlogic construida alrededor de acción arcade rápida, enemigos biomecánicos y un escenario de ciencia ficción oscuro. Comenzó con Xyanide (2006, Xbox), un rail shooter donde el piloto Drake lucha a través de entornos alienígenas cambiantes.
+
+La serie continuó con Xyanide: Resurrection (2007, PS2, PSP, PC), que reelaboró el original en una estructura de scrolling shooter más tradicional. Su identidad se mantuvo cercana a los shooters arcade europeos de mediados de los años 2000, con fuertes efectos visuales, combates contra jefes y progresión corta por misiones.</CustomColDescription>
+
+<CustomColDescription lang="it">Xyanide è una serie di shooter di Playlogic costruita su azione arcade veloce, nemici biomeccanici e un'ambientazione fantascientifica oscura. Inizia con Xyanide (2006, Xbox), un rail shooter in cui il pilota Drake combatte attraverso ambienti alieni mutevoli.
+
+La serie continua con Xyanide: Resurrection (2007, PS2, PSP, PC), che rielabora l'originale in una struttura da scrolling shooter più tradizionale. La sua identità resta vicina agli shooter arcade europei di metà anni 2000, con forti effetti visivi, boss fight e progressione breve basata su missioni.</CustomColDescription>
+
+<CustomColDescription lang="pt">Xyanide é uma série de shooters da Playlogic construída em torno de ação arcade rápida, inimigos biomecânicos e um cenário de ficção científica sombrio. Começou com Xyanide (2006, Xbox), um rail shooter onde o piloto Drake combate através de ambientes alienígenas mutáveis.
+
+A série continuou com Xyanide: Resurrection (2007, PS2, PSP, PC), que retrabalhou o original numa estrutura de scrolling shooter mais tradicional. A sua identidade manteve-se próxima dos shooters arcade europeus de meados dos anos 2000, com fortes efeitos visuais, boss fights e progressão curta por missões.</CustomColDescription>
+
+<CustomColDescription lang="de">Xyanide ist eine Shooter-Serie von Playlogic, aufgebaut auf schneller Arcade-Action, biomechanischen Gegnern und einem dunklen Science-Fiction-Setting. Sie begann mit Xyanide (2006, Xbox), einem Rail-Shooter, in dem der Pilot Drake durch wechselnde Alien-Umgebungen kämpft.
+
+Die Serie wurde mit Xyanide: Resurrection (2007, PS2, PSP, PC) fortgesetzt, das das Original in eine traditionellere Scrolling-Shooter-Struktur überarbeitete. Ihre Identität blieb nah an europäischen Arcade-Shootern der Mitte der 2000er Jahre, mit starken visuellen Effekten, Bosskämpfen und kurzer missionsbasierter Progression.</CustomColDescription>
+
+<CustomColDescription lang="ru">Xyanide - это серия shooters от Playlogic, построенная вокруг быстрой arcade action, биомеханических врагов и темного science-fiction setting. Она началась с Xyanide (2006, Xbox), rail shooter, где пилот Drake сражается в меняющихся инопланетных окружениях.
+
+Серия продолжилась Xyanide: Resurrection (2007, PS2, PSP, PC), переработавшей оригинал в более традиционную структуру scrolling shooter. Ее идентичность осталась близкой к европейским arcade shooters середины 2000-х, с мощными визуальными эффектами, boss fights и коротким mission-based progression.</CustomColDescription>
+
+<CustomColDescription lang="pl">Xyanide to seria shooterów od Playlogic, zbudowana wokół szybkiej arcade action, biomechanicznych wrogów i mrocznego science-fiction setting. Rozpoczęła się od Xyanide (2006, Xbox), rail shootera, w którym pilot Drake walczy przez zmieniające się obce środowiska.
+
+Seria była kontynuowana przez Xyanide: Resurrection (2007, PS2, PSP, PC), które przerobiło oryginał na bardziej tradycyjną strukturę scrolling shootera. Jej tożsamość pozostała bliska europejskim arcade shooters z połowy lat 2000., z mocnymi efektami wizualnymi, boss fights i krótkim mission-based progression.</CustomColDescription>
+
+<CustomColDescription lang="ja">Xyanideは、Playlogicによるshooterシリーズで、高速なarcade action、バイオメカニカルな敵、暗いscience-fiction settingを軸にしている。Xyanide (2006, Xbox)から始まり、パイロットDrakeが変化する異星環境を進むrail shooterとして展開された。
+
+シリーズはXyanide: Resurrection (2007, PS2, PSP, PC)へ続き、原作をより伝統的なscrolling shooter構造へ作り直した。その個性は、強い視覚効果、boss fights、短いmission-based progressionを備えた2000年代半ばのヨーロッパ製arcade shootersに近いものだった。</CustomColDescription>
+
+</variables>
+</theme>

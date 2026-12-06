@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Toki</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Tad Corporation</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Toki is an arcade platform-action series created by Tad Corporation, centered on a warrior transformed into an ape who fights with projectile attacks. The original Toki (1989, arcade) became its defining entry, followed by ports on NES, Mega Drive, Amiga and other home systems.
+
+The game is remembered for its colorful jungle setting, expressive enemy design and unusual mix of platforming with run-and-gun shooting. Its later history mainly consists of adaptations and remakes, including JuJu Densetsu (1991, Mega Drive) and Toki (2018, Switch), which revived the arcade game with hand-drawn visuals.</CustomColDescription>
+
+<CustomColDescription lang="fr">Toki est une série d’action-plateforme arcade créée par Tad Corporation, centrée sur un guerrier transformé en singe qui combat avec des attaques à projectiles. Le Toki original (1989, arcade) en est devenu l’épisode emblématique, suivi de portages sur NES, Mega Drive, Amiga et autres systèmes domestiques.
+
+Le jeu est connu pour son décor de jungle coloré, ses ennemis expressifs et son mélange inhabituel de plateforme et de tir run-and-gun. Son histoire ultérieure se compose surtout d’adaptations et de remakes, dont JuJu Densetsu (1991, Mega Drive) et Toki (2018, Switch), qui a ravivé le jeu arcade avec des graphismes dessinés à la main.</CustomColDescription>
+
+<CustomColDescription lang="es">Toki es una serie arcade de acción y plataformas creada por Tad Corporation, centrada en un guerrero transformado en simio que lucha con ataques de proyectiles. El Toki original (1989, arcade) se convirtió en su entrega definitoria, seguido de versiones para NES, Mega Drive, Amiga y otros sistemas domésticos.
+
+El juego es recordado por su colorido entorno selvático, el diseño expresivo de sus enemigos y su mezcla inusual de plataformas con disparos run-and-gun. Su historia posterior consiste principalmente en adaptaciones y remakes, incluyendo JuJu Densetsu (1991, Mega Drive) y Toki (2018, Switch), que revivió el arcade con gráficos dibujados a mano.</CustomColDescription>
+
+<CustomColDescription lang="it">Toki è una serie arcade di azione e piattaforme creata da Tad Corporation, incentrata su un guerriero trasformato in scimmia che combatte con attacchi a proiettile. Il Toki originale (1989, arcade) ne divenne l’episodio simbolo, seguito da conversioni per NES, Mega Drive, Amiga e altri sistemi domestici.
+
+Il gioco è ricordato per l’ambientazione colorata nella giungla, il design espressivo dei nemici e l’insolita miscela di platform e sparatutto run-and-gun. La sua storia successiva è composta soprattutto da adattamenti e remake, tra cui JuJu Densetsu (1991, Mega Drive) e Toki (2018, Switch), che ha riportato in vita l’arcade con grafica disegnata a mano.</CustomColDescription>
+
+<CustomColDescription lang="pt">Toki é uma série arcade de ação e plataforma criada pela Tad Corporation, centrada em um guerreiro transformado em macaco que luta com ataques de projéteis. O Toki original (1989, arcade) tornou-se sua entrada principal, seguido por versões para NES, Mega Drive, Amiga e outros sistemas domésticos.
+
+O jogo é lembrado pelo cenário colorido de selva, pelo design expressivo dos inimigos e pela mistura incomum de plataforma com tiro run-and-gun. Sua história posterior consiste principalmente em adaptações e remakes, incluindo JuJu Densetsu (1991, Mega Drive) e Toki (2018, Switch), que reviveu o arcade com visuais desenhados à mão.</CustomColDescription>
+
+<CustomColDescription lang="de">Toki ist eine Arcade-Action-Plattformreihe von Tad Corporation, rund um einen Krieger, der in einen Affen verwandelt wurde und mit Projektilangriffen kämpft. Das ursprüngliche Toki (1989, arcade) wurde zum prägenden Eintrag, gefolgt von Umsetzungen für NES, Mega Drive, Amiga und andere Heimplattformen.
+
+Das Spiel ist für seine farbenfrohe Dschungelkulisse, das ausdrucksstarke Gegnerdesign und die ungewöhnliche Mischung aus Plattformspiel und Run-and-Gun-Shooting bekannt. Die spätere Geschichte besteht vor allem aus Adaptionen und Remakes, darunter JuJu Densetsu (1991, Mega Drive) und Toki (2018, Switch), das den Arcade-Titel mit handgezeichneten Grafiken neu belebte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Toki - аркадная серия платформенных экшенов от Tad Corporation, посвященная воину, превращенному в обезьяну и сражающемуся с помощью снарядных атак. Оригинальная Toki (1989, arcade) стала ее главным выпуском, за которым последовали версии для NES, Mega Drive, Amiga и других домашних систем.
+
+Игру помнят за красочные джунгли, выразительный дизайн врагов и необычное сочетание платформинга со стрельбой run-and-gun. Ее дальнейшая история в основном состоит из адаптаций и ремейков, включая JuJu Densetsu (1991, Mega Drive) и Toki (2018, Switch), который возродил аркадную игру с рисованной графикой.</CustomColDescription>
+
+<CustomColDescription lang="pl">Toki to arcade’owa seria platformowych gier akcji stworzona przez Tad Corporation, skupiona na wojowniku przemienionym w małpę, który walczy atakami pociskowymi. Oryginalne Toki (1989, arcade) stało się jej najważniejszą odsłoną, a później trafiło na NES, Mega Drive, Amigę i inne systemy domowe.
+
+Gra jest pamiętana za kolorową dżunglę, wyrazisty projekt przeciwników i nietypowe połączenie platformówki ze strzelaniem run-and-gun. Jej późniejsza historia obejmuje głównie adaptacje i remaki, w tym JuJu Densetsu (1991, Mega Drive) oraz Toki (2018, Switch), które odświeżyło arcade’owy pierwowzór ręcznie rysowaną oprawą.</CustomColDescription>
+
+<CustomColDescription lang="ja">Tokiは、Tad Corporationが制作したアーケードのアクションプラットフォームシリーズで、投射攻撃で戦う猿に変えられた戦士を中心にしている。初代Toki (1989, arcade)が代表作となり、その後NES、Mega Drive、Amigaなどの家庭用機へ移植された。
+
+このゲームは、色鮮やかなジャングルの舞台、表情豊かな敵デザイン、そしてプラットフォームアクションとrun-and-gun射撃を組み合わせた珍しい作りで知られている。その後の展開は主に移植とリメイクで、JuJu Densetsu (1991, Mega Drive)や、手描き風ビジュアルでアーケード版を復活させたToki (2018, Switch)が含まれる。</CustomColDescription>
+
+</variables>
+</theme>

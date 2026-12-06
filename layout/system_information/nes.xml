@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Nintendo Entertainment System (NES) is an 8-bit third-generation home video game console produced by Nintendo. Nintendo first released it in Japan as the Family Computer, commonly known as the Famicom, in 1983. The NES, a remodelled version, was released internationally in the following years.
+
+The NES featured a number of groundbreaking games, such as the platform game Super Mario Bros, the action-adventure game The Legend of Zelda and the action game Metroid. As one of the best-selling gaming consoles of its time, the NES helped revitalize the US video game industry following the video game crash of 1983. Nintendo introduced a now-standard business model of licensing third-party developers to produce and distribute games for the NES. The NES was succeeded by the Super Nintendo Entertainment System.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Nintendo Entertainment System (w skrócie NES) – konsola gier komputerowych trzeciej generacji (posiadająca architekturę 8-bitową) wyprodukowana przez japońskie przedsiębiorstwo Nintendo. Po raz pierwszy zaprezentowana 15 lipca 1983 na rynku japońskim jako Nintendo Family Computer, znana także jako Famicom. NES będąca jej przebudowaną wersją została w kolejnych latach wprowadzona międzynarodowo (w Europie w roku 1986). Na NES zostało wydanych wiele przełomowych gier takich jak platformówka Super Mario Bros, przygodówka The Legend of Zelda czy też gra akcji Metroid. Jako jedna z najlepiej sprzedających się konsol tamtych lat, istotnie przyczyniła się do rewitalizacji amerykańskiego rynku gier po zapaści w 1983.
+
+Sprzedano łącznie ponad 60 mln egzemplarzy konsoli, w tym w samej Japonii ok. 19 mln. Wśród najbardziej znanych tytułów, które ukazały się na Famicom/NES znalazły się Mario Bros oraz Super Mario Bros. Sukces konsoli sprawił, że na świecie powstało wiele jej klonów. W Polsce, a także w innych krajach Europy dużą popularność zdobył klon Famicoma – Pegasus, głównie dzięki swej dostępności na rynkach i targowiskach. Ostatnią grą na NES-a była Wario's Woods wydana w 1994 roku. W 1995 firma oficjalnie wycofała konsolę ze sprzedaży. Szacuje się, że na całym świecie sprzedano ok. 62 mln egzemplarzy konsoli i ponad 500 mln gier.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Восьмибитная игровая приставка, популярная в середине 1980-х и начале 1990-х годов. Впервые консоль появилась на японском рынке в 1983 году под названием Famicom, а затем, переименованная в NES, вышла в Европе и США в 1985 году. Новинка оказалась исключительно удачной и сумела завоевать практически весь американский и японский рынок. Консоль появилась с большим пакетом игр, среди которых самым известным и продаваемым стало семейство игр Super Mario Bros. Марио стал талисманом корпорации Nintendo. Всего, по официальным данным, было продано более 60 млн приставок и более 500 млн игр.
+
+Поскольку выход консоли произошёл вскоре после кризиса игровой индустрии, многие критики именно ей приписывают возрождение игрового рынка и открытие третьего поколения видео приставок, так как удачные аппаратные характеристики и богатая библиотека игр вызвали интерес как у потребителей, так и у разработчиков, отвернувшихся было от игровой индустрии после краха.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">La Nintendo Entertainment System (NES) es una videoconsola doméstica de 8 bits de tercera generación producida por Nintendo. Nintendo la lanzó por primera vez en Japón como Family Computer, comúnmente conocida como Famicom, en 1983. La NES, una versión remodelada, se lanzó internacionalmente en los años siguientes.
+
+La NES incluía una serie de juegos innovadores, como el juego de plataformas Super Mario Bros, el juego de acción y aventuras The Legend of Zelda y el juego de acción Metroid. La NES, una de las consolas más vendidas de su época, ayudó a revitalizar la industria estadounidense del videojuego tras la crisis de 1983. Nintendo introdujo un modelo de negocio que se ha convertido en estándar: conceder licencias a desarrolladores externos para producir y distribuir juegos para la NES. A la NES le sucedió la Super Nintendo Entertainment System.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Das Nintendo Entertainment System (NES) ist eine 8-Bit-Videospielkonsole der dritten Generation, die von Nintendo hergestellt wurde. Nintendo brachte es erstmals 1983 in Japan als Family Computer, allgemein bekannt als Famicom, heraus. Das NES, eine umgestaltete Version, wurde in den folgenden Jahren auch international veröffentlicht.
+
+Das NES enthielt eine Reihe bahnbrechender Spiele, wie das Jump'n'Run-Spiel Super Mario Bros, das Action-Adventure The Legend of Zelda und das Actionspiel Metroid. Als eine der meistverkauften Spielkonsolen seiner Zeit trug das NES zur Wiederbelebung der US-amerikanischen Videospielindustrie nach dem Videospiel-Crash von 1983 bei. Nintendo führte das heute übliche Geschäftsmodell ein, das darin bestand, Drittentwicklern Lizenzen für die Produktion und den Vertrieb von Spielen für das NES zu erteilen. Das NES wurde durch das Super Nintendo Entertainment System abgelöst.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">La Nintendo Entertainment System (NES) est une console de jeux vidéo de salon 8 bits de troisième génération produite par Nintendo. Nintendo l'a d'abord commercialisée au Japon sous le nom de Family Computer, communément appelé Famicom, en 1983. La NES, une version remodelée, a été commercialisée à l'échelle internationale dans les années qui ont suivi.
+
+La NES proposait un certain nombre de jeux révolutionnaires, tels que le jeu de plateforme Super Mario Bros, le jeu d'action et d'aventure The Legend of Zelda et le jeu d'action Metroid. La NES, l'une des consoles de jeu les plus vendues de son époque, a contribué à revitaliser l'industrie américaine du jeu vidéo après le krach de 1983. Nintendo a introduit un modèle commercial désormais standard consistant à accorder des licences à des développeurs tiers pour qu'ils produisent et distribuent des jeux pour la NES. La NES a été remplacée par la Super Nintendo Entertainment System.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Nintendo Entertainment System (NES) è una console per videogiochi di terza generazione a 8 bit prodotta da Nintendo. Nintendo la distribuì per la prima volta in Giappone con il nome di Family Computer, comunemente noto come Famicom, nel 1983. Il NES, una versione rimodellata, è stato rilasciato a livello internazionale negli anni successivi.
+
+Il NES ha offerto una serie di giochi innovativi, come il platform Super Mario Bros, il gioco d'azione e avventura The Legend of Zelda e il gioco d'azione Metroid. Essendo una delle console più vendute dell'epoca, il NES contribuì a rivitalizzare l'industria videoludica statunitense dopo il crollo dei videogiochi del 1983. Nintendo introdusse un modello commerciale ormai standard che prevedeva la concessione di licenze a sviluppatori terzi per la produzione e la distribuzione di giochi per il NES. Al NES successe il Super Nintendo Entertainment System.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Nintendo Entertainment System (abreviado como NES) – console de jogos de terceira geração (possuindo arquitetura de 8 bits) fabricada pela empresa japonesa Nintendo. Foi apresentada pela primeira vez em 15 de julho de 1983 no mercado japonês como Nintendo Family Computer, também conhecida como Famicom. O NES, sendo sua versão reformulada, foi introduzido internacionalmente nos anos seguintes (na Europa em 1986). Muitos jogos inovadores foram lançados para NES, como o jogo de plataforma Super Mario Bros, o jogo de aventura The Legend of Zelda e o jogo de ação Metroid. Como uma das consolas mais vendidas daquela época, contribuiu significativamente para a revitalização do mercado americano de jogos após o colapso de 1983.
+
+Foram vendidas mais de 60 milhões de unidades da consola, incluindo cerca de 19 milhões no Japão. Entre os títulos mais conhecidos que foram lançados para Famicom/NES estão Mario Bros e Super Mario Bros. O sucesso da consola levou à criação de muitos clones em todo o mundo. Na Polónia, bem como noutros países da Europa, um clone do Famicom - Pegasus - tornou-se muito popular, principalmente devido à sua disponibilidade nos mercados e feiras. O último jogo para NES foi Wario's Woods, lançado em 1994. Em 1995, a empresa retirou oficialmente a consola do mercado. Estima-se que foram vendidas cerca de 62 milhões de unidades da consola e mais de 500 milhões de jogos em todo o mundo.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">Het Nintendo Entertainment System (NES) kreeg wereldwijd verschillende namen: Family Computer of Famicom (ファミコン) in Japan, Hyundai Comboy in Korea en Tata Famicom in India. Het was een wereldwijd succes en hielp de videogame-industrie nieuw leven in te blazen na de crash van 1983. Super Mario Bros. was het best verkochte spel.</SystemDescription>
+
+<!-- ca -->
+<SystemDescription lang="ca">La Nintendo Entertainment System (NES), també coneguda com a Famicom a Japó, va ser una consola de videojocs llançada per Nintendo el 1985 a Amèrica del Nord i el 1986 a Europa, sent un gran èxit amb més de 60 milions d'unitats venudes a tot el món. La NES és coneguda per alguns dels jocs més icònics de tots els temps, com ara Super Mario Bros., The Legend of Zelda i Metroid.
+
+També va popularitzar el comandament amb l'ús del control en forma de creu i botons d'acció, que s'ha convertit en el disseny estàndard per als comandaments de videojocs des de llavors.</SystemDescription>
+
+<!-- eu -->
+<SystemDescription lang="eu">Nintendo Entertainment System (NES) bezalako joko-konola, Japonian Famicom bezala ezaguna, Nintendo-k 1985ean Ameriketako Iparraldean eta 1986an Europakoan argitaratu zen, mundu osoan 60 milioi unitate baino gehiago saltzeak arrakasta handia izan zuen. NES-k garai guztietako joko ikoniko batzuk dituela ezaguna da, hala nola Super Mario Bros., The Legend of Zelda eta Metroid.
+
+Era berean, kruzaren erabilera eta ekintza botoien bitartez kontrola erabiliz, konportamendua ohiko diseinu bihurtu zen joko-konola kontrolentzat.</SystemDescription>
+
+<!-- Chinese -->
+<SystemDescription lang="zh">任天堂娱乐系统（NES），在日本也被称为Famicom，是任天堂在1985年在北美发行的一款游戏机，在1986年登陆欧洲市场，取得了巨大的成功，全球销量超过6000万台。NES以一些最具代表性的游戏而闻名于世，如《超级马里奥兄弟》、《塞尔达传说》和《银河战士》。
+
+它还通过使用十字形方向键和动作按钮推广了控制器，这种设计从那时起就成为了游戏控制器的标准设计。</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">ファミコンは任天堂エンターテインメントシステム（NES）としても知られ、任天堂が1985年に北アメリカで、1986年にヨーロッパで発売したビデオゲームコンソールで、世界中で6000万台以上が売れる大成功を収めました。ファミコンは、スーパーマリオブラザーズ、ゼルダの伝説、メトロイドなど、史上最も象徴的なゲームのいくつかで知られています。
+
+ファミコンは、十字キー形状の方向パッドとアクションボタンの使用により、それ以来のビデオゲームコントローラの標準的なデザインとなりました。</SystemDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Fighting Force</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Core Design</CustomColManufacturer>
+
+<CustomColRegion>eu</CustomColRegion>
+
+<CustomColDescription>Fighting Force is a 3D beat 'em up series from Core Design and Eidos, beginning with Fighting Force (1997) on PlayStation and PC, followed by Fighting Force 2 (1999) on PlayStation and Dreamcast. The first game is the key entry, built around four playable characters, destructible urban stages and a style often compared to a 3D Final Fight.
+
+The series is mainly remembered for trying to bring the arcade brawler formula into 3D, while Fighting Force 2 shifted toward a more solo, mission-based approach focused on Hawk Manson. An often-cited anecdote is that the original project was first pitched to SEGA as a possible Streets of Rage sequel before becoming its own series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Fighting Force est une série de beat 'em up 3D de Core Design et Eidos, commencée avec Fighting Force (1997) sur PlayStation et PC, puis suivie de Fighting Force 2 (1999) sur PlayStation et Dreamcast. Le premier jeu est l'épisode central, construit autour de quatre personnages jouables, de stages urbains destructibles et d'un style souvent comparé à un Final Fight en 3D.
+
+La série est surtout retenue pour avoir tenté de transposer la formule du brawler d'arcade en 3D, tandis que Fighting Force 2 s'est orienté vers une approche plus solo et basée sur des missions autour de Hawk Manson. Une anecdote souvent citée veut que le projet original ait d'abord été proposé à SEGA comme possible suite de Streets of Rage avant de devenir sa propre série.</CustomColDescription>
+
+<CustomColDescription lang="es">Fighting Force es una serie de beat 'em up 3D de Core Design y Eidos, iniciada con Fighting Force (1997) en PlayStation y PC, seguida por Fighting Force 2 (1999) en PlayStation y Dreamcast. El primer juego es la entrada clave, construida alrededor de cuatro personajes jugables, escenarios urbanos destructibles y un estilo a menudo comparado con un Final Fight en 3D.
+
+La serie se recuerda sobre todo por intentar llevar la fórmula del brawler arcade al 3D, mientras que Fighting Force 2 se desplazó hacia un enfoque más solitario y basado en misiones centrado en Hawk Manson. Una anécdota a menudo citada es que el proyecto original fue presentado primero a SEGA como una posible secuela de Streets of Rage antes de convertirse en su propia serie.</CustomColDescription>
+
+<CustomColDescription lang="it">Fighting Force è una serie di beat 'em up 3D di Core Design ed Eidos, iniziata con Fighting Force (1997) su PlayStation e PC, seguita da Fighting Force 2 (1999) su PlayStation e Dreamcast. Il primo gioco è il capitolo chiave, costruito attorno a quattro personaggi giocabili, stage urbani distruttibili e uno stile spesso paragonato a un Final Fight in 3D.
+
+La serie è ricordata soprattutto per aver provato a portare la formula del brawler arcade nel 3D, mentre Fighting Force 2 si è spostato verso un approccio più solitario e basato su missioni, focalizzato su Hawk Manson. Un aneddoto spesso citato racconta che il progetto originale fosse stato inizialmente proposto a SEGA come possibile seguito di Streets of Rage prima di diventare una serie autonoma.</CustomColDescription>
+
+<CustomColDescription lang="pt">Fighting Force é uma série de beat 'em up 3D da Core Design e da Eidos, iniciada com Fighting Force (1997) na PlayStation e no PC, seguida de Fighting Force 2 (1999) na PlayStation e Dreamcast. O primeiro jogo é a entrada principal, construída em torno de quatro personagens jogáveis, cenários urbanos destrutíveis e um estilo muitas vezes comparado a um Final Fight em 3D.
+
+A série é sobretudo lembrada por tentar levar a fórmula do brawler arcade para o 3D, enquanto Fighting Force 2 se desviou para uma abordagem mais solitária e baseada em missões centrada em Hawk Manson. Uma anedota frequentemente citada é que o projeto original foi primeiro apresentado à SEGA como uma possível sequela de Streets of Rage antes de se tornar a sua própria série.</CustomColDescription>
+
+<CustomColDescription lang="de">Fighting Force ist eine 3D-Beat-'em-up-Reihe von Core Design und Eidos, die mit Fighting Force (1997) auf PlayStation und PC begann, gefolgt von Fighting Force 2 (1999) auf PlayStation und Dreamcast. Das erste Spiel ist der wichtigste Teil, aufgebaut um vier spielbare Figuren, zerstörbare urbane Stages und einen Stil, der oft mit einem 3D-Final-Fight verglichen wurde.
+
+Die Reihe ist vor allem dafür bekannt, die Arcade-Brawler-Formel in 3D übertragen zu wollen, während Fighting Force 2 sich stärker auf einen Einzelspieler- und missionsbasierten Ansatz mit Fokus auf Hawk Manson verlagerte. Eine häufig genannte Anekdote besagt, dass das ursprüngliche Projekt zuerst SEGA als mögliche Streets-of-Rage-Fortsetzung vorgestellt wurde, bevor es zu einer eigenen Reihe wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Fighting Force - это серия 3D beat 'em up от Core Design и Eidos, начавшаяся с Fighting Force (1997) на PlayStation и PC, а затем продолженная в Fighting Force 2 (1999) на PlayStation и Dreamcast. Первая игра остаётся ключевой частью серии, построенной вокруг четырёх игровых персонажей, разрушаемых городских уровней и стиля, который часто сравнивали с 3D Final Fight.
+
+Серия прежде всего запомнилась попыткой перенести формулу аркадного brawler в 3D, тогда как Fighting Force 2 сместилась в сторону более одиночного и миссионного подхода с упором на Hawk Manson. Часто упоминается и то, что изначально проект предлагался SEGA как возможное продолжение Streets of Rage, прежде чем стать отдельной серией.</CustomColDescription>
+
+<CustomColDescription lang="pl">Fighting Force to seria beat 'em up 3D od Core Design i Eidos, zapoczątkowana przez Fighting Force (1997) na PlayStation i PC, a następnie rozwinięta w Fighting Force 2 (1999) na PlayStation i Dreamcast. Pierwsza gra pozostaje kluczową odsłoną, zbudowaną wokół czterech grywalnych postaci, niszczalnych miejskich etapów i stylu często porównywanego do trójwymiarowego Final Fight.
+
+Seria jest przede wszystkim pamiętana za próbę przeniesienia formuły arcade'owego brawlera do 3D, podczas gdy Fighting Force 2 przesunęło się w stronę bardziej solowego, misyjnego podejścia skupionego na Hawku Mansonie. Często przywoływaną anegdotą jest to, że pierwotny projekt został najpierw zaproponowany SEGA jako możliwa kontynuacja Streets of Rage, zanim stał się własną serią.</CustomColDescription>
+
+<CustomColDescription lang="nl">Fighting Force is een 3D beat 'em up-reeks van Core Design en Eidos, begonnen met Fighting Force (1997) op PlayStation en PC, gevolgd door Fighting Force 2 (1999) op PlayStation en Dreamcast. De eerste game is het belangrijkste deel, opgebouwd rond vier speelbare personages, vernietigbare stedelijke levels en een stijl die vaak werd vergeleken met een 3D Final Fight.
+
+De reeks wordt vooral herinnerd omdat ze de arcade-brawlerformule naar 3D probeerde te brengen, terwijl Fighting Force 2 verschoof naar een meer solo en missiegericht ontwerp rond Hawk Manson. Een vaak aangehaalde anekdote is dat het oorspronkelijke project eerst aan SEGA werd gepitcht als een mogelijke Streets of Rage-vervolg, voordat het een eigen reeks werd.</CustomColDescription>
+
+<CustomColDescription lang="ja">Fighting Forceは、Core DesignとEidosによる3D beat 'em upシリーズで、PlayStationとPCのFighting Force (1997) から始まり、その後PlayStationとDreamcastのFighting Force 2 (1999) へと続きました。中心作は第1作で、4人のプレイアブルキャラクター、破壊可能な都市ステージ、そして3D版Final Fightとも比較される作風を特徴としていました。
+
+このシリーズは、アーケード系brawlerの方式を3Dに持ち込もうとした作品として主に記憶されており、Fighting Force 2ではHawk Mansonを中心にした、よりソロ寄りでミッション制の内容へと変化しました。また、元の企画は独立シリーズになる前に、Streets of Rageの続編候補としてSEGAに提案されていたという逸話でもよく知られています。</CustomColDescription>
+
+</variables>
+</theme>

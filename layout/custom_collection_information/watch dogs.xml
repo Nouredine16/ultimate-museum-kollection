@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Watch Dogs</CustomColName>
+
+<CustomColReleaseDate>2014</CustomColReleaseDate>
+
+<CustomColManufacturer>Ubisoft</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Watch Dogs is a Ubisoft open-world action series focused on hacking, surveillance and urban systems used as gameplay tools. It began with Watch Dogs (2014, PS3, PS4, Xbox 360, Xbox One, PC), set in Chicago around vigilante hacker Aiden Pearce.
+
+Watch Dogs 2 (2016, PS4, Xbox One, PC) moved to San Francisco with DedSec and a lighter tone. Watch Dogs: Legion (2020, PS4, PS5, Xbox One, Xbox Series, PC) shifted to near-future London and introduced a system where almost any civilian can be recruited as a playable character.</CustomColDescription>
+
+<CustomColDescription lang="fr">Watch Dogs est une série d'action en monde ouvert d'Ubisoft centrée sur le piratage, la surveillance et les systèmes urbains utilisés comme outils de gameplay. Elle débute avec Watch Dogs (2014, PS3, PS4, Xbox 360, Xbox One, PC), situé à Chicago autour du hacker justicier Aiden Pearce.
+
+Watch Dogs 2 (2016, PS4, Xbox One, PC) déplace l'action à San Francisco avec DedSec et un ton plus léger. Watch Dogs: Legion (2020, PS4, PS5, Xbox One, Xbox Series, PC) passe dans un Londres proche du futur et introduit un système où presque n'importe quel civil peut être recruté comme personnage jouable.</CustomColDescription>
+
+<CustomColDescription lang="es">Watch Dogs es una serie de acción en mundo abierto de Ubisoft centrada en el hacking, la vigilancia y los sistemas urbanos usados como herramientas de gameplay. Comenzó con Watch Dogs (2014, PS3, PS4, Xbox 360, Xbox One, PC), ambientado en Chicago alrededor del hacker justiciero Aiden Pearce.
+
+Watch Dogs 2 (2016, PS4, Xbox One, PC) trasladó la acción a San Francisco con DedSec y un tono más ligero. Watch Dogs: Legion (2020, PS4, PS5, Xbox One, Xbox Series, PC) pasó a un Londres de futuro cercano e introdujo un sistema en el que casi cualquier civil puede ser reclutado como personaje jugable.</CustomColDescription>
+
+<CustomColDescription lang="it">Watch Dogs è una serie d'azione open-world di Ubisoft centrata su hacking, sorveglianza e sistemi urbani usati come strumenti di gameplay. Inizia con Watch Dogs (2014, PS3, PS4, Xbox 360, Xbox One, PC), ambientato a Chicago attorno al vigilante hacker Aiden Pearce.
+
+Watch Dogs 2 (2016, PS4, Xbox One, PC) sposta l'azione a San Francisco con DedSec e un tono più leggero. Watch Dogs: Legion (2020, PS4, PS5, Xbox One, Xbox Series, PC) passa a una Londra del futuro prossimo e introduce un sistema in cui quasi qualsiasi civile può essere reclutato come personaggio giocabile.</CustomColDescription>
+
+<CustomColDescription lang="pt">Watch Dogs é uma série de ação em mundo aberto da Ubisoft centrada em hacking, vigilância e sistemas urbanos usados como ferramentas de gameplay. Começou com Watch Dogs (2014, PS3, PS4, Xbox 360, Xbox One, PC), situado em Chicago em torno do hacker justiceiro Aiden Pearce.
+
+Watch Dogs 2 (2016, PS4, Xbox One, PC) mudou a ação para San Francisco com DedSec e um tom mais leve. Watch Dogs: Legion (2020, PS4, PS5, Xbox One, Xbox Series, PC) passou para uma Londres de futuro próximo e introduziu um sistema em que quase qualquer civil pode ser recrutado como personagem jogável.</CustomColDescription>
+
+<CustomColDescription lang="de">Watch Dogs ist eine Open-World-Actionserie von Ubisoft, fokussiert auf Hacking, Überwachung und urbane Systeme als Gameplay-Werkzeuge. Sie begann mit Watch Dogs (2014, PS3, PS4, Xbox 360, Xbox One, PC), angesiedelt in Chicago rund um den Vigilanten-Hacker Aiden Pearce.
+
+Watch Dogs 2 (2016, PS4, Xbox One, PC) verlegte die Handlung nach San Francisco mit DedSec und einem leichteren Ton. Watch Dogs: Legion (2020, PS4, PS5, Xbox One, Xbox Series, PC) wechselte in ein London der nahen Zukunft und führte ein System ein, bei dem fast jeder Zivilist als spielbarer Charakter rekrutiert werden kann.</CustomColDescription>
+
+<CustomColDescription lang="ru">Watch Dogs - это серия open-world экшенов Ubisoft, сосредоточенная на hacking, surveillance и городских системах как инструментах gameplay. Она началась с Watch Dogs (2014, PS3, PS4, Xbox 360, Xbox One, PC), действие которой происходит в Чикаго вокруг хакера-мстителя Aiden Pearce.
+
+Watch Dogs 2 (2016, PS4, Xbox One, PC) перенесла действие в Сан-Франциско с DedSec и более легким тоном. Watch Dogs: Legion (2020, PS4, PS5, Xbox One, Xbox Series, PC) переместилась в Лондон ближайшего будущего и ввела систему, где почти любого гражданского можно завербовать как играбельного персонажа.</CustomColDescription>
+
+<CustomColDescription lang="pl">Watch Dogs to seria akcji open-world od Ubisoft, skupiona na hacking, surveillance i miejskich systemach używanych jako narzędzia gameplay. Rozpoczęła się od Watch Dogs (2014, PS3, PS4, Xbox 360, Xbox One, PC), osadzonego w Chicago wokół hakera-mściciela Aiden Pearce.
+
+Watch Dogs 2 (2016, PS4, Xbox One, PC) przeniosło akcję do San Francisco z DedSec i lżejszym tonem. Watch Dogs: Legion (2020, PS4, PS5, Xbox One, Xbox Series, PC) przeniosło serię do Londynu bliskiej przyszłości i wprowadziło system, w którym prawie każdy cywil może zostać zrekrutowany jako grywalna postać.</CustomColDescription>
+
+<CustomColDescription lang="ja">Watch Dogsは、Ubisoftによるopen-worldアクションシリーズで、hacking、surveillance、都市システムをgameplayの道具として扱うことに焦点を置いている。Watch Dogs (2014, PS3, PS4, Xbox 360, Xbox One, PC)から始まり、Chicagoを舞台に自警団的ハッカーAiden Pearceを描いた。
+
+Watch Dogs 2 (2016, PS4, Xbox One, PC)はSan Franciscoへ舞台を移し、DedSecとより軽いトーンを前面に出した。Watch Dogs: Legion (2020, PS4, PS5, Xbox One, Xbox Series, PC)は近未来のLondonに移り、ほぼすべての市民をプレイ可能キャラクターとして勧誘できるシステムを導入した。</CustomColDescription>
+
+</variables>
+</theme>

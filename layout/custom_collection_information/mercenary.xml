@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mercenary</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Novagen</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Mercenary is a 3D sci-fi action-adventure series built around open-ended exploration, spacecraft piloting, trading, and mission-based problem solving in large vector-graphics worlds. It stood out in the 1980s for giving players unusual freedom, with multiple ways to progress instead of a strictly linear structure.
+
+Key titles include Mercenary (1985, Atari 8-bit / Commodore 64 / ZX Spectrum / Amstrad CPC / Atari ST / Amiga), Damocles: Mercenary II (1990, Atari ST / Amiga), and Mercenary III: The Dion Crisis (1992, Atari ST / Amiga).</CustomColDescription>
+
+<CustomColDescription lang="fr">Mercenary est une série de jeux d'action-aventure 3D de science-fiction fondée sur l'exploration ouverte, le pilotage de vaisseaux, le commerce et la résolution d'objectifs dans de grands mondes en graphismes vectoriels. Elle s'est distinguée dans les années 1980 par la liberté inhabituelle laissée au joueur, avec plusieurs façons de progresser au lieu d'une structure strictement linéaire.
+
+Parmi les titres marquants figurent Mercenary (1985, Atari 8-bit / Commodore 64 / ZX Spectrum / Amstrad CPC / Atari ST / Amiga), Damocles: Mercenary II (1990, Atari ST / Amiga), et Mercenary III: The Dion Crisis (1992, Atari ST / Amiga).</CustomColDescription>
+
+<CustomColDescription lang="es">Mercenary es una serie 3D de acción-aventura y ciencia ficción construida alrededor de la exploración abierta, el pilotaje de naves, el comercio y la resolución de misiones en grandes mundos con gráficos vectoriales. Destacó en los años 1980 por ofrecer una libertad poco habitual, con varias formas de avanzar en lugar de una estructura estrictamente lineal.
+
+Entre los títulos clave están Mercenary (1985, Atari 8-bit / Commodore 64 / ZX Spectrum / Amstrad CPC / Atari ST / Amiga), Damocles: Mercenary II (1990, Atari ST / Amiga), y Mercenary III: The Dion Crisis (1992, Atari ST / Amiga).</CustomColDescription>
+
+<CustomColDescription lang="it">Mercenary è una serie 3D action-adventure di fantascienza costruita attorno all'esplorazione aperta, al pilotaggio di astronavi, al commercio e alla risoluzione di missioni in grandi mondi con grafica vettoriale. Si distinse negli anni 1980 per la libertà insolita concessa al giocatore, con più modi di progredire invece di una struttura rigidamente lineare.
+
+Tra i titoli principali ci sono Mercenary (1985, Atari 8-bit / Commodore 64 / ZX Spectrum / Amstrad CPC / Atari ST / Amiga), Damocles: Mercenary II (1990, Atari ST / Amiga), e Mercenary III: The Dion Crisis (1992, Atari ST / Amiga).</CustomColDescription>
+
+<CustomColDescription lang="pt">Mercenary é uma série 3D de ação e aventura de ficção científica construída em torno da exploração aberta, pilotagem de naves, comércio e resolução de missões em grandes mundos com gráficos vetoriais. Destacou-se nos anos 1980 por dar ao jogador uma liberdade pouco comum, com várias formas de progredir em vez de uma estrutura estritamente linear.
+
+Os títulos principais incluem Mercenary (1985, Atari 8-bit / Commodore 64 / ZX Spectrum / Amstrad CPC / Atari ST / Amiga), Damocles: Mercenary II (1990, Atari ST / Amiga), e Mercenary III: The Dion Crisis (1992, Atari ST / Amiga).</CustomColDescription>
+
+<CustomColDescription lang="de">Mercenary ist eine 3D-Science-Fiction-Action-Adventure-Reihe, die auf offene Erkundung, Raumfahrzeugsteuerung, Handel und missionsbasiertes Problemlösen in großen Vektorgrafik-Welten setzt. In den 1980er Jahren fiel sie durch ihre ungewöhnliche Spielerfreiheit auf, da mehrere Wege zum Fortschritt offenstanden statt einer streng linearen Struktur.
+
+Zu den wichtigsten Titeln zählen Mercenary (1985, Atari 8-bit / Commodore 64 / ZX Spectrum / Amstrad CPC / Atari ST / Amiga), Damocles: Mercenary II (1990, Atari ST / Amiga) und Mercenary III: The Dion Crisis (1992, Atari ST / Amiga).</CustomColDescription>
+
+<CustomColDescription lang="ru">Mercenary - это 3D sci-fi action-adventure серия, построенная вокруг открытого исследования, управления космическими кораблями, торговли и выполнения миссий в больших мирах с векторной графикой. В 1980-х она выделялась необычной для того времени свободой игрока, предлагая несколько способов продвижения вместо строго линейной структуры.
+
+К ключевым играм относятся Mercenary (1985, Atari 8-bit / Commodore 64 / ZX Spectrum / Amstrad CPC / Atari ST / Amiga), Damocles: Mercenary II (1990, Atari ST / Amiga), и Mercenary III: The Dion Crisis (1992, Atari ST / Amiga).</CustomColDescription>
+
+<CustomColDescription lang="pl">Mercenary to trójwymiarowa seria science fiction action-adventure oparta na otwartej eksploracji, pilotowaniu statków kosmicznych, handlu i rozwiązywaniu zadań w dużych światach z grafiką wektorową. W latach 1980 wyróżniała się nietypową swobodą, oferując kilka sposobów postępów zamiast ściśle liniowej struktury.
+
+Do kluczowych tytułów należą Mercenary (1985, Atari 8-bit / Commodore 64 / ZX Spectrum / Amstrad CPC / Atari ST / Amiga), Damocles: Mercenary II (1990, Atari ST / Amiga), oraz Mercenary III: The Dion Crisis (1992, Atari ST / Amiga).</CustomColDescription>
+
+<CustomColDescription lang="ja">Mercenaryは、オープンな探索、宇宙船の操縦、取引、そしてベクターグラフィックで描かれた広大な世界でのミッション解決を軸にした、3Dのsfアクションアドベンチャーシリーズです。1980年代としては珍しい高い自由度を持ち、厳密に一本道ではなく複数の進行方法を用意していた点で際立っていました。
+
+主な作品には、Mercenary (1985, Atari 8-bit / Commodore 64 / ZX Spectrum / Amstrad CPC / Atari ST / Amiga)、Damocles: Mercenary II (1990, Atari ST / Amiga)、そしてMercenary III: The Dion Crisis (1992, Atari ST / Amiga) があります。</CustomColDescription>
+
+</variables>
+</theme>

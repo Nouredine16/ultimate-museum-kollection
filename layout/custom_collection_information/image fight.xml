@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Image Fight</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Irem</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Image Fight is a vertical shoot'em up line by Irem, known for its strict training stages, rank-heavy difficulty, and precise military sci-fi style. It began with Image Fight (1988) in arcades, later reached PC Engine, NES, X68000, and FM Towns, then continued with Image Fight II: Operation Deepstriker (1992) on PC Engine Super CD-ROM².
+
+The line is mainly remembered for its punishing design, detachable option pods, and its close link to Irem's late-1980s shooter identity. The original arcade Image Fight is the key title, while Image Fight II is the main sequel.</CustomColDescription>
+
+<CustomColDescription lang="fr">Image Fight est une lignée de shoot'em up verticaux par Irem, connue pour ses stages d'entraînement stricts, sa difficulté très marquée par le rank et son style militaire sci-fi précis. Elle débute avec Image Fight (1988) en arcade, puis arrive plus tard sur PC Engine, NES, X68000 et FM Towns, avant de continuer avec Image Fight II: Operation Deepstriker (1992) sur PC Engine Super CD-ROM².
+
+La lignée est surtout connue pour son design punitif, ses modules option détachables et son lien étroit avec l'identité shooter d'Irem à la fin des années 1980. L'Image Fight arcade original est le titre clé, tandis que Image Fight II est la suite principale.</CustomColDescription>
+
+<CustomColDescription lang="es">Image Fight es una línea de shoot'em up verticales de Irem, conocida por sus estrictas fases de entrenamiento, su dificultad muy marcada por el rank y su preciso estilo militar sci-fi. Comenzó con Image Fight (1988) en arcades, luego llegó a PC Engine, NES, X68000 y FM Towns, y continuó con Image Fight II: Operation Deepstriker (1992) en PC Engine Super CD-ROM².
+
+La línea se recuerda sobre todo por su diseño exigente, sus pods de opción desmontables y su estrecha relación con la identidad shooter de Irem de finales de los años 1980. El arcade original Image Fight es el título clave, mientras que Image Fight II es la secuela principal.</CustomColDescription>
+
+<CustomColDescription lang="it">Image Fight è una linea di shoot'em up verticali di Irem, nota per i suoi severi stage di addestramento, la difficoltà fortemente legata al rank e il suo preciso stile militare sci-fi. Iniziò con Image Fight (1988) nelle sale giochi, poi arrivò su PC Engine, NES, X68000 e FM Towns, e continuò con Image Fight II: Operation Deepstriker (1992) su PC Engine Super CD-ROM².
+
+La linea è ricordata soprattutto per il suo design punitivo, i moduli option staccabili e il suo stretto legame con l'identità shooter di Irem alla fine degli anni 1980. L'arcade originale Image Fight è il titolo chiave, mentre Image Fight II è il seguito principale.</CustomColDescription>
+
+<CustomColDescription lang="pt">Image Fight é uma linha de shoot'em up verticais da Irem, conhecida por seus estágios de treinamento rígidos, dificuldade fortemente ligada ao rank e estilo militar sci-fi preciso. Começou com Image Fight (1988) nos arcades, depois chegou ao PC Engine, NES, X68000 e FM Towns, e continuou com Image Fight II: Operation Deepstriker (1992) no PC Engine Super CD-ROM².
+
+A linha é mais lembrada por seu design punitivo, pods de opção destacáveis e sua forte ligação com a identidade shooter da Irem no fim dos anos 1980. O arcade original Image Fight é o título principal, enquanto Image Fight II é a sequência principal.</CustomColDescription>
+
+<CustomColDescription lang="de">Image Fight ist eine Reihe vertikaler Shoot'em ups von Irem, bekannt für ihre strengen Trainingsstufen, ihren stark rankbasierten Schwierigkeitsgrad und ihren präzisen militärischen Sci-Fi-Stil. Sie begann mit Image Fight (1988) in den Arcades, erschien später für PC Engine, NES, X68000 und FM Towns und wurde mit Image Fight II: Operation Deepstriker (1992) auf PC Engine Super CD-ROM² fortgesetzt.
+
+Die Reihe ist vor allem für ihr hartes Design, ihre abkoppelbaren Option-Pods und ihre enge Verbindung zu Irems Shooter-Identität der späten 1980er bekannt. Das ursprüngliche Arcade-Image Fight ist der Schlüsseltitel, während Image Fight II die Hauptfortsetzung ist.</CustomColDescription>
+
+<CustomColDescription lang="ru">Image Fight - это линейка вертикальных shoot'em up от Irem, известная своими строгими тренировочными этапами, сложностью с сильной зависимостью от rank и точным военным sci-fi стилем. Серия началась с Image Fight (1988) в аркадах, позже вышла на PC Engine, NES, X68000 и FM Towns, а затем получила продолжение Image Fight II: Operation Deepstriker (1992) на PC Engine Super CD-ROM².
+
+Линейка больше всего запомнилась своим жестким дизайном, отсоединяемыми option-pod'ами и тесной связью с shooter-идентичностью Irem конца 1980-х. Оригинальная аркадная Image Fight считается ключевой игрой, а Image Fight II - главным продолжением.</CustomColDescription>
+
+<CustomColDescription lang="pl">Image Fight to linia pionowych shoot'em upów od Irem, znana z rygorystycznych etapów treningowych, trudności mocno związanej z rankiem i precyzyjnego militarnego stylu sci-fi. Zaczęła się od Image Fight (1988) w arcade, później trafiła na PC Engine, NES, X68000 i FM Towns, a następnie była kontynuowana przez Image Fight II: Operation Deepstriker (1992) na PC Engine Super CD-ROM².
+
+Linia jest pamiętana głównie z powodu wymagającego projektu, odłączanych option podów i ścisłego związku z shooterową tożsamością Irem z końca lat 1980. Oryginalne arcade'owe Image Fight to kluczowy tytuł, a Image Fight II jest główną kontynuacją.</CustomColDescription>
+
+<CustomColDescription lang="ja">Image Fight は、Strict Training Stage、Rank-Heavy Difficulty、そして Precise な Military Sci-Fi Style で知られる Irem の縦スクロール Shoot'em Up ラインである。始まりは Arcade の Image Fight (1988) で、その後 PC Engine、NES、X68000、FM Towns に展開され、さらに PC Engine Super CD-ROM² の Image Fight II: Operation Deepstriker (1992) へと続いた。
+
+このラインは、Punishing Design、Detachable Option Pod、そして 1980年代後半の Irem Shooter Identity との強い結びつきで主に知られている。中心となる作品は初代 Arcade の Image Fight であり、Image Fight II が主な続編となっている。</CustomColDescription>
+
+</variables>
+</theme>

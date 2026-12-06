@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Zero Gunner</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Psikyo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Zero Gunner is a Psikyo shooter series built around helicopter combat, rotating aim and vertically scrolling arcade stages. It began with Zero Gunner (1997, arcade), using Psikyo's arcade hardware and a lock-on system that let the helicopter fire in multiple directions.
+
+The series continued with Zero Gunner 2 (2001, NAOMI), which expanded the rotation mechanics, boss patterns and 3D presentation. Later console releases on Dreamcast and Switch kept the series visible among Psikyo's arcade shooter catalog.</CustomColDescription>
+
+<CustomColDescription lang="fr">Zero Gunner est une série de shooters de Psikyo construite autour du combat en hélicoptère, de la visée rotative et de niveaux arcade à scrolling vertical. Elle débute avec Zero Gunner (1997, arcade), utilisant le hardware arcade de Psikyo et un système de verrouillage permettant de tirer dans plusieurs directions.
+
+La série continue avec Zero Gunner 2 (2001, NAOMI), qui élargit les mécaniques de rotation, les patterns de boss et la présentation 3D. Les sorties console ultérieures sur Dreamcast et Switch gardent la série visible dans le catalogue de shooters arcade de Psikyo.</CustomColDescription>
+
+<CustomColDescription lang="es">Zero Gunner es una serie de shooters de Psikyo construida alrededor del combate con helicópteros, apuntado rotatorio y fases arcade de scroll vertical. Comenzó con Zero Gunner (1997, arcade), usando el hardware arcade de Psikyo y un sistema de lock-on que permitía al helicóptero disparar en varias direcciones.
+
+La serie continuó con Zero Gunner 2 (2001, NAOMI), que expandió las mecánicas de rotación, los patrones de jefes y la presentación 3D. Los lanzamientos posteriores en Dreamcast y Switch mantuvieron la serie visible dentro del catálogo de shooters arcade de Psikyo.</CustomColDescription>
+
+<CustomColDescription lang="it">Zero Gunner è una serie di shooter di Psikyo costruita su combattimenti in elicottero, mira rotante e livelli arcade a scorrimento verticale. Inizia con Zero Gunner (1997, arcade), usando l'hardware arcade di Psikyo e un sistema lock-on che permette all'elicottero di sparare in più direzioni.
+
+La serie continua con Zero Gunner 2 (2001, NAOMI), che amplia le meccaniche di rotazione, i pattern dei boss e la presentazione 3D. Le uscite console successive su Dreamcast e Switch mantengono la serie visibile nel catalogo shooter arcade di Psikyo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Zero Gunner é uma série de shooters da Psikyo construída em torno de combate com helicópteros, mira rotativa e fases arcade com scrolling vertical. Começou com Zero Gunner (1997, arcade), usando o hardware arcade da Psikyo e um sistema lock-on que permitia ao helicóptero disparar em várias direções.
+
+A série continuou com Zero Gunner 2 (2001, NAOMI), que expandiu as mecânicas de rotação, os padrões de bosses e a apresentação 3D. Os lançamentos posteriores em Dreamcast e Switch mantiveram a série visível no catálogo de shooters arcade da Psikyo.</CustomColDescription>
+
+<CustomColDescription lang="de">Zero Gunner ist eine Shooter-Serie von Psikyo, aufgebaut auf Hubschrauberkämpfen, rotierender Zielerfassung und vertikal scrollenden Arcade-Stages. Sie begann mit Zero Gunner (1997, Arcade), nutzte Psikyos Arcade-Hardware und ein Lock-on-System, mit dem der Hubschrauber in mehrere Richtungen feuern konnte.
+
+Die Serie wurde mit Zero Gunner 2 (2001, NAOMI) fortgesetzt, das Rotationsmechaniken, Bossmuster und 3D-Präsentation erweiterte. Spätere Konsolenveröffentlichungen auf Dreamcast und Switch hielten die Serie innerhalb von Psikyos Arcade-Shooter-Katalog sichtbar.</CustomColDescription>
+
+<CustomColDescription lang="ru">Zero Gunner - это серия shooters от Psikyo, построенная вокруг вертолетных боев, вращающегося прицела и вертикально прокручивающихся arcade stages. Она началась с Zero Gunner (1997, arcade), используя arcade hardware Psikyo и lock-on system, позволявшую вертолету стрелять в нескольких направлениях.
+
+Серия продолжилась Zero Gunner 2 (2001, NAOMI), расширив mechanics вращения, boss patterns и 3D presentation. Более поздние консольные релизы на Dreamcast и Switch сохранили заметность серии в каталоге arcade shooter от Psikyo.</CustomColDescription>
+
+<CustomColDescription lang="pl">Zero Gunner to seria shooterów od Psikyo, zbudowana wokół walk helikopterów, obracanego celowania i pionowo przewijanych arcade stages. Rozpoczęła się od Zero Gunner (1997, arcade), używającego arcade hardware Psikyo i lock-on system, który pozwalał helikopterowi strzelać w wielu kierunkach.
+
+Seria była kontynuowana przez Zero Gunner 2 (2001, NAOMI), które rozwinęło mechaniki rotacji, boss patterns i 3D presentation. Późniejsze wydania konsolowe na Dreamcast i Switch utrzymały widoczność serii w katalogu arcade shooterów Psikyo.</CustomColDescription>
+
+<CustomColDescription lang="ja">Zero Gunnerは、Psikyoによるshooterシリーズで、ヘリコプター戦闘、回転照準、縦スクロールのarcade stagesを軸にしている。Zero Gunner (1997, arcade)から始まり、Psikyoのarcade hardwareと、ヘリが複数方向へ射撃できるlock-on systemを使用した。
+
+シリーズはZero Gunner 2 (2001, NAOMI)へ続き、回転mechanics、boss patterns、3D presentationを拡張した。後のDreamcastとSwitch向けコンソールリリースにより、シリーズはPsikyoのarcade shooter catalogの中で存在感を保った。</CustomColDescription>
+
+</variables>
+</theme>

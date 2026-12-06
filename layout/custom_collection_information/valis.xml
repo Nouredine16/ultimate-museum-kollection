@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Valis</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Telenet Japan</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Valis is a Japanese action-platform series by Telenet Japan and Wolf Team, centered on Yuko Ahso, a schoolgirl chosen to wield the Valis sword against demonic forces. Valis: The Fantasm Soldier (1986, PC-88, MSX, Famicom, Mega Drive, PC Engine) introduced side-scrolling combat, anime-style story scenes and fantasy settings.
+
+The series continued with Valis II (1989, PC-88, MSX2, PC Engine), Valis III (1990, PC Engine, Mega Drive) and Super Valis IV (1992, SNES), refining sword combat, transformations and cinematic presentation. Later compilation releases preserved its role as an early anime-influenced action game series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Valis est une série japonaise d'action-platform de Telenet Japan et Wolf Team, centrée sur Yuko Ahso, une lycéenne choisie pour manier l'épée Valis contre des forces démoniaques. Valis: The Fantasm Soldier (1986, PC-88, MSX, Famicom, Mega Drive, PC Engine) a introduit combat à défilement horizontal, scènes d'histoire façon anime et cadres fantasy.
+
+La série a continué avec Valis II (1989, PC-88, MSX2, PC Engine), Valis III (1990, PC Engine, Mega Drive) et Super Valis IV (1992, SNES), affinant combat à l'épée, transformations et présentation cinématique. Les compilations ultérieures ont préservé son rôle de série d'action ancienne influencée par l'anime.</CustomColDescription>
+
+<CustomColDescription lang="es">Valis es una serie japonesa de action-platform de Telenet Japan y Wolf Team, centrada en Yuko Ahso, una estudiante elegida para empuñar la espada Valis contra fuerzas demoníacas. Valis: The Fantasm Soldier (1986, PC-88, MSX, Famicom, Mega Drive, PC Engine) introdujo combate de desplazamiento lateral, escenas de historia estilo anime y escenarios fantasy.
+
+La serie continuó con Valis II (1989, PC-88, MSX2, PC Engine), Valis III (1990, PC Engine, Mega Drive) y Super Valis IV (1992, SNES), refinando combate con espada, transformaciones y presentación cinematográfica. Las compilaciones posteriores conservaron su papel como una temprana serie de acción influida por el anime.</CustomColDescription>
+
+<CustomColDescription lang="it">Valis è una serie giapponese action-platform di Telenet Japan e Wolf Team, incentrata su Yuko Ahso, una studentessa scelta per brandire la spada Valis contro forze demoniache. Valis: The Fantasm Soldier (1986, PC-88, MSX, Famicom, Mega Drive, PC Engine) introdusse combattimento a scorrimento laterale, scene narrative in stile anime e ambientazioni fantasy.
+
+La serie continuò con Valis II (1989, PC-88, MSX2, PC Engine), Valis III (1990, PC Engine, Mega Drive) e Super Valis IV (1992, SNES), affinando combattimento con la spada, trasformazioni e presentazione cinematografica. Le compilation successive hanno preservato il suo ruolo come prima serie action influenzata dall'anime.</CustomColDescription>
+
+<CustomColDescription lang="pt">Valis é uma série japonesa action-platform da Telenet Japan e da Wolf Team, centrada em Yuko Ahso, uma estudante escolhida para empunhar a espada Valis contra forças demoníacas. Valis: The Fantasm Soldier (1986, PC-88, MSX, Famicom, Mega Drive, PC Engine) introduziu combate com deslocamento lateral, cenas de história em estilo anime e cenários fantasy.
+
+A série continuou com Valis II (1989, PC-88, MSX2, PC Engine), Valis III (1990, PC Engine, Mega Drive) e Super Valis IV (1992, SNES), refinando combate com espada, transformações e apresentação cinematográfica. As compilações posteriores preservaram o seu papel como uma série de ação antiga influenciada pelo anime.</CustomColDescription>
+
+<CustomColDescription lang="de">Valis ist eine japanische Action-Platform-Serie von Telenet Japan und Wolf Team, zentriert auf Yuko Ahso, eine Schülerin, die ausgewählt wird, das Valis-Schwert gegen dämonische Kräfte zu führen. Valis: The Fantasm Soldier (1986, PC-88, MSX, Famicom, Mega Drive, PC Engine) führte seitlich scrollenden Kampf, Anime-artige Story-Szenen und Fantasy-Schauplätze ein.
+
+Die Serie wurde mit Valis II (1989, PC-88, MSX2, PC Engine), Valis III (1990, PC Engine, Mega Drive) und Super Valis IV (1992, SNES) fortgesetzt und verfeinerte Schwertkampf, Verwandlungen und filmische Präsentation. Spätere Compilation-Veröffentlichungen bewahrten ihre Rolle als frühe, animebeeinflusste Actionspielserie.</CustomColDescription>
+
+<CustomColDescription lang="ru">Valis - японская action-platform series от Telenet Japan и Wolf Team, сосредоточенная на Yuko Ahso, школьнице, выбранной владеть мечом Valis против демонических сил. Valis: The Fantasm Soldier (1986, PC-88, MSX, Famicom, Mega Drive, PC Engine) ввела side-scrolling combat, anime-style story scenes и fantasy settings.
+
+Серия продолжилась Valis II (1989, PC-88, MSX2, PC Engine), Valis III (1990, PC Engine, Mega Drive) и Super Valis IV (1992, SNES), улучшая sword combat, transformations и cinematic presentation. Более поздние сборники сохранили ее роль как ранней action game series под влиянием anime.</CustomColDescription>
+
+<CustomColDescription lang="pl">Valis to japońska action-platform series od Telenet Japan i Wolf Team, skupiona na Yuko Ahso, uczennicy wybranej do władania mieczem Valis przeciw demonicznym siłom. Valis: The Fantasm Soldier (1986, PC-88, MSX, Famicom, Mega Drive, PC Engine) wprowadziło side-scrolling combat, anime-style story scenes i fantasy settings.
+
+Seria była kontynuowana przez Valis II (1989, PC-88, MSX2, PC Engine), Valis III (1990, PC Engine, Mega Drive) i Super Valis IV (1992, SNES), dopracowując sword combat, transformations i cinematic presentation. Późniejsze kompilacje zachowały jej rolę jako wczesnej action game series inspirowanej anime.</CustomColDescription>
+
+<CustomColDescription lang="ja">ValisはTelenet JapanとWolf Teamによる日本のaction-platform seriesで、悪魔の勢力に対してValisの剣を振るうため選ばれた女子高生Yuko Ahsoを中心にしている。Valis: The Fantasm Soldier (1986, PC-88, MSX, Famicom, Mega Drive, PC Engine)は、side-scrolling combat、anime-style story scenes、fantasy settingsを導入した。
+
+シリーズはValis II (1989, PC-88, MSX2, PC Engine)、Valis III (1990, PC Engine, Mega Drive)、Super Valis IV (1992, SNES)へ続き、sword combat、transformations、cinematic presentationを洗練させた。後のコンピレーションは、animeの影響を受けた初期action game seriesとしての役割を保存した。</CustomColDescription>
+
+</variables>
+</theme>

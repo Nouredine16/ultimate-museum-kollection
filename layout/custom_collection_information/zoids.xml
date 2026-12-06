@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Zoids</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Tomy</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Zoids is a game collection based on Tomy's Japanese model kit and anime franchise, centered on animal-shaped combat mecha, faction wars and customization. The license began with the 1983 toy line, then appeared in games such as Zoids: Chuuou Tairiku no Tatakai (1987, NES) and Zoids 2: Zenebas no Gyakushuu (1989, NES).
+
+Later adaptations include Zoids: Battle Card Game (2001, PS1), Zoids VS. (2002, GameCube), Zoids: Legacy (2003, Game Boy Advance) and Zoids: Battle Legends (2004, GameCube). The games shift between strategy, RPG structure and arena combat while keeping the focus on pilotable biomechanical Zoids.</CustomColDescription>
+
+<CustomColDescription lang="fr">Zoids est une collection de jeux basée sur les maquettes japonaises et la franchise anime de Tomy, centrée sur des mechas de combat en forme d'animaux, les guerres de factions et la personnalisation. La licence débute avec la ligne de jouets de 1983, puis apparaît dans des jeux comme Zoids: Chuuou Tairiku no Tatakai (1987, NES) et Zoids 2: Zenebas no Gyakushuu (1989, NES).
+
+Les adaptations suivantes incluent Zoids: Battle Card Game (2001, PS1), Zoids VS. (2002, GameCube), Zoids: Legacy (2003, Game Boy Advance) et Zoids: Battle Legends (2004, GameCube). Les jeux passent entre stratégie, structure RPG et combat en arène tout en gardant l'accent sur les Zoids biomécaniques pilotables.</CustomColDescription>
+
+<CustomColDescription lang="es">Zoids es una colección de juegos basada en las maquetas japonesas y la franquicia anime de Tomy, centrada en mechas de combate con forma de animales, guerras de facciones y personalización. La licencia comenzó con la línea de juguetes de 1983, y luego apareció en juegos como Zoids: Chuuou Tairiku no Tatakai (1987, NES) y Zoids 2: Zenebas no Gyakushuu (1989, NES).
+
+Las adaptaciones posteriores incluyen Zoids: Battle Card Game (2001, PS1), Zoids VS. (2002, GameCube), Zoids: Legacy (2003, Game Boy Advance) y Zoids: Battle Legends (2004, GameCube). Los juegos alternan entre estrategia, estructura RPG y combate en arena mientras mantienen el foco en Zoids biomecánicos pilotables.</CustomColDescription>
+
+<CustomColDescription lang="it">Zoids è una raccolta di giochi basata sui model kit giapponesi e sul franchise anime di Tomy, centrata su mecha da combattimento a forma di animali, guerre tra fazioni e personalizzazione. La licenza inizia con la linea di giocattoli del 1983, poi appare in giochi come Zoids: Chuuou Tairiku no Tatakai (1987, NES) e Zoids 2: Zenebas no Gyakushuu (1989, NES).
+
+Gli adattamenti successivi includono Zoids: Battle Card Game (2001, PS1), Zoids VS. (2002, GameCube), Zoids: Legacy (2003, Game Boy Advance) e Zoids: Battle Legends (2004, GameCube). I giochi passano tra strategia, struttura RPG e combattimento in arena mantenendo il focus sui Zoids biomeccanici pilotabili.</CustomColDescription>
+
+<CustomColDescription lang="pt">Zoids é uma coleção de jogos baseada nos model kits japoneses e na franquia anime da Tomy, centrada em mechas de combate em forma de animais, guerras de fações e personalização. A licença começou com a linha de brinquedos de 1983, aparecendo depois em jogos como Zoids: Chuuou Tairiku no Tatakai (1987, NES) e Zoids 2: Zenebas no Gyakushuu (1989, NES).
+
+As adaptações posteriores incluem Zoids: Battle Card Game (2001, PS1), Zoids VS. (2002, GameCube), Zoids: Legacy (2003, Game Boy Advance) e Zoids: Battle Legends (2004, GameCube). Os jogos alternam entre estratégia, estrutura RPG e combate em arena enquanto mantêm o foco em Zoids biomecânicos pilotáveis.</CustomColDescription>
+
+<CustomColDescription lang="de">Zoids ist eine Spielesammlung auf Basis von Tomys japanischen Modellbausätzen und Anime-Franchise, zentriert auf tierförmige Kampf-Mechas, Fraktionskriege und Anpassung. Die Lizenz begann mit der Spielzeuglinie von 1983 und erschien später in Spielen wie Zoids: Chuuou Tairiku no Tatakai (1987, NES) und Zoids 2: Zenebas no Gyakushuu (1989, NES).
+
+Spätere Umsetzungen umfassen Zoids: Battle Card Game (2001, PS1), Zoids VS. (2002, GameCube), Zoids: Legacy (2003, Game Boy Advance) und Zoids: Battle Legends (2004, GameCube). Die Spiele wechseln zwischen Strategie, RPG-Struktur und Arenakampf, behalten aber den Fokus auf steuerbare biomechanische Zoids.</CustomColDescription>
+
+<CustomColDescription lang="ru">Zoids - это коллекция игр по мотивам японских model kit и anime франшизы Tomy, сосредоточенная на animal-shaped combat mecha, faction wars и customization. Лицензия началась с toy line 1983 года, а затем появилась в играх вроде Zoids: Chuuou Tairiku no Tatakai (1987, NES) и Zoids 2: Zenebas no Gyakushuu (1989, NES).
+
+Более поздние адаптации включают Zoids: Battle Card Game (2001, PS1), Zoids VS. (2002, GameCube), Zoids: Legacy (2003, Game Boy Advance) и Zoids: Battle Legends (2004, GameCube). Игры переходят между strategy, RPG structure и arena combat, сохраняя focus на управляемых биомеханических Zoids.</CustomColDescription>
+
+<CustomColDescription lang="pl">Zoids to kolekcja gier oparta na japońskich model kitach i franczyzie anime Tomy, skupiona na animal-shaped combat mecha, faction wars i customization. Licencja rozpoczęła się od linii zabawek z 1983 roku, a później pojawiła się w grach takich jak Zoids: Chuuou Tairiku no Tatakai (1987, NES) i Zoids 2: Zenebas no Gyakushuu (1989, NES).
+
+Późniejsze adaptacje obejmują Zoids: Battle Card Game (2001, PS1), Zoids VS. (2002, GameCube), Zoids: Legacy (2003, Game Boy Advance) i Zoids: Battle Legends (2004, GameCube). Gry przechodzą między strategy, RPG structure i arena combat, zachowując focus na pilotowanych biomechanicznych Zoids.</CustomColDescription>
+
+<CustomColDescription lang="ja">Zoidsは、Tomyの日本製model kitとanimeフランチャイズを基にしたゲームコレクションで、animal-shaped combat mecha、faction wars、customizationを中心にしている。ライセンスは1983年のtoy lineから始まり、その後Zoids: Chuuou Tairiku no Tatakai (1987, NES)やZoids 2: Zenebas no Gyakushuu (1989, NES)などのゲームに登場した。
+
+後の適応作にはZoids: Battle Card Game (2001, PS1)、Zoids VS. (2002, GameCube)、Zoids: Legacy (2003, Game Boy Advance)、Zoids: Battle Legends (2004, GameCube)が含まれる。ゲームはstrategy、RPG structure、arena combatの間で変化しながら、操縦可能な生体機械Zoidsへのfocusを保っている。</CustomColDescription>
+
+</variables>
+</theme>

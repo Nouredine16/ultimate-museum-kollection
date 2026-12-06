@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Panzer Dragoon</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Panzer Dragoon is a fantasy rail shooter line built around dragon-mounted flight, post-apocalyptic world-building, and a more melancholic tone than most arcade-style shooters. Created by SEGA, it became one of Saturn’s defining original series through its mix of lock-on shooting, striking art direction, and a setting that blended ancient ruins, bio-engineered creatures, and science-fiction decay.
+
+Its main titles include Panzer Dragoon (1995, Saturn, later Switch / PS4 / Windows in remake form), Panzer Dragoon II Zwei (1996, Saturn), Panzer Dragoon Saga (1998, Saturn), Panzer Dragoon Orta (2002, Xbox), and Panzer Dragoon: Remake (2020, Switch, later PS4 / Windows / Stadia). The original game remains the clear starting landmark of the series, while Panzer Dragoon Saga stands as its most distinctive branch through its shift into RPG form, and Orta represents the main later revival of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Panzer Dragoon est une série de rail shooter fantasy construite autour du vol à dos de dragon, d’un monde post-apocalyptique, et d’un ton plus mélancolique que la plupart des shooters de style arcade. Créée par SEGA, elle est devenue l’une des grandes séries originales emblématiques de la Saturn grâce à son mélange de tir à verrouillage, de direction artistique marquante, et d’un univers mêlant ruines anciennes, créatures bio-ingéniérées, et décadence de science-fiction.
+
+Ses principaux titres incluent Panzer Dragoon (1995, Saturn, puis Switch / PS4 / Windows en remake), Panzer Dragoon II Zwei (1996, Saturn), Panzer Dragoon Saga (1998, Saturn), Panzer Dragoon Orta (2002, Xbox), et Panzer Dragoon: Remake (2020, Switch, puis PS4 / Windows / Stadia). Le jeu original reste le point de départ le plus clair de la série, tandis que Panzer Dragoon Saga en représente la branche la plus distinctive par son passage au RPG, et Orta la principale relance plus tardive de la licence.</CustomColDescription>
+
+<CustomColDescription lang="es">Panzer Dragoon es una serie de rail shooter de fantasía construida en torno al vuelo sobre dragones, la construcción de un mundo posapocalíptico y un tono más melancólico que el de la mayoría de los shooters de estilo arcade. Creada por SEGA, se convirtió en una de las series originales más emblemáticas de Saturn gracias a su mezcla de disparo con fijación de blancos, una dirección artística muy marcada y un universo que combinaba ruinas antiguas, criaturas bioingenierizadas y decadencia de ciencia ficción.
+
+Sus títulos principales incluyen Panzer Dragoon (1995, Saturn, más tarde Switch / PS4 / Windows en forma de remake), Panzer Dragoon II Zwei (1996, Saturn), Panzer Dragoon Saga (1998, Saturn), Panzer Dragoon Orta (2002, Xbox), y Panzer Dragoon: Remake (2020, Switch, más tarde PS4 / Windows / Stadia). El juego original sigue siendo el punto de partida más claro de la serie, mientras que Panzer Dragoon Saga representa su rama más distintiva por su paso al formato RPG, y Orta la principal reactivación posterior de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">Panzer Dragoon è una serie fantasy di rail shooter costruita attorno al volo su draghi, al world-building post-apocalittico e a un tono più malinconico rispetto alla maggior parte degli shooter in stile arcade. Creata da SEGA, è diventata una delle serie originali più rappresentative di Saturn grazie al suo mix di tiro con aggancio, direzione artistica d’impatto e un’ambientazione che univa rovine antiche, creature bio-ingegnerizzate e decadenza fantascientifica.
+
+I suoi titoli principali includono Panzer Dragoon (1995, Saturn, poi Switch / PS4 / Windows in forma di remake), Panzer Dragoon II Zwei (1996, Saturn), Panzer Dragoon Saga (1998, Saturn), Panzer Dragoon Orta (2002, Xbox), e Panzer Dragoon: Remake (2020, Switch, poi PS4 / Windows / Stadia). Il gioco originale resta il chiaro punto di partenza della serie, mentre Panzer Dragoon Saga rappresenta il suo ramo più distintivo grazie al passaggio alla forma RPG, e Orta la principale ripresa successiva della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Panzer Dragoon é uma série fantasy de rail shooter construída em torno do voo montado em dragões, do world-building pós-apocalíptico e de um tom mais melancólico do que o da maioria dos shooters de estilo arcade. Criada pela SEGA, tornou-se uma das séries originais mais marcantes da Saturn graças à sua mistura de tiro com lock-on, direção artística forte e um cenário que combinava ruínas antigas, criaturas bioengenheiradas e decadência de ficção científica.
+
+Os seus títulos principais incluem Panzer Dragoon (1995, Saturn, mais tarde Switch / PS4 / Windows em forma de remake), Panzer Dragoon II Zwei (1996, Saturn), Panzer Dragoon Saga (1998, Saturn), Panzer Dragoon Orta (2002, Xbox), e Panzer Dragoon: Remake (2020, Switch, mais tarde PS4 / Windows / Stadia). O jogo original continua a ser o ponto de partida mais claro da série, enquanto Panzer Dragoon Saga representa o seu ramo mais distinto pela passagem ao formato RPG, e Orta a principal revitalização posterior da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Panzer Dragoon ist eine Fantasy-Rail-Shooter-Reihe, die auf Drachenflug, postapokalyptisches World-Building und einen melancholischeren Ton als die meisten Arcade-Shooter setzt. Entwickelt von SEGA, wurde sie durch ihre Mischung aus Lock-on-Schüssen, markanter Art Direction und einer Welt aus antiken Ruinen, bioengineerten Kreaturen und Science-Fiction-Verfall zu einer der prägendsten Originalreihen des Saturn.
+
+Zu den wichtigsten Titeln gehören Panzer Dragoon (1995, Saturn, später auf Switch / PS4 / Windows als Remake), Panzer Dragoon II Zwei (1996, Saturn), Panzer Dragoon Saga (1998, Saturn), Panzer Dragoon Orta (2002, Xbox) und Panzer Dragoon: Remake (2020, Switch, später PS4 / Windows / Stadia). Das Originalspiel bleibt der klare Ausgangsmeilenstein der Reihe, während Panzer Dragoon Saga mit seinem Wechsel zur RPG-Form ihren markantesten Zweig darstellt und Orta die wichtigste spätere Wiederbelebung der Reihe ist.</CustomColDescription>
+
+<CustomColDescription lang="ru">Panzer Dragoon - это fantasy rail shooter-серия, построенная вокруг полётов на драконах, постапокалиптического мира и более меланхоличного тона, чем у большинства shooter-игр аркадного типа. Созданная SEGA, она стала одной из определяющих оригинальных серий Saturn благодаря сочетанию стрельбы с захватом целей, яркой художественной стилистики и мира, где смешиваются древние руины, биоинженерные существа и научно-фантастический упадок.
+
+К её главным играм относятся Panzer Dragoon (1995, Saturn, позже Switch / PS4 / Windows в виде ремейка), Panzer Dragoon II Zwei (1996, Saturn), Panzer Dragoon Saga (1998, Saturn), Panzer Dragoon Orta (2002, Xbox) и Panzer Dragoon: Remake (2020, Switch, позже PS4 / Windows / Stadia). Оригинальная игра остаётся самым ясным отправным ориентиром серии, тогда как Panzer Dragoon Saga представляет её наиболее самобытную ветвь благодаря переходу в форму RPG, а Orta - главное более позднее возрождение линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Panzer Dragoon to fantasyczna seria rail shooterów oparta na lataniu na smokach, postapokaliptycznym world-buildingu i bardziej melancholijnym tonie niż w większości shooterów arcade. Stworzona przez SEGA, stała się jedną z najbardziej charakterystycznych oryginalnych serii Saturna dzięki połączeniu strzelania z namierzaniem, wyrazistej oprawy artystycznej i świata łączącego starożytne ruiny, bioinżynieryjne stworzenia oraz science fiction w stanie upadku.
+
+Do jej głównych tytułów należą Panzer Dragoon (1995, Saturn, później Switch / PS4 / Windows w formie remake’u), Panzer Dragoon II Zwei (1996, Saturn), Panzer Dragoon Saga (1998, Saturn), Panzer Dragoon Orta (2002, Xbox) oraz Panzer Dragoon: Remake (2020, Switch, później PS4 / Windows / Stadia). Oryginalna gra pozostaje najczytelniejszym punktem startowym dla serii, podczas gdy Panzer Dragoon Saga stanowi jej najbardziej wyróżniającą się gałąź dzięki przejściu do formy RPG, a Orta jej główne późniejsze odrodzenie.</CustomColDescription>
+
+<CustomColDescription lang="ja">Panzer Dragoonは、ドラゴンに乗る飛行、ポストアポカリプス的な世界構築、そして多くのアーケード系シューティングよりも強い哀愁を軸にしたファンタジー系レールシューティングシリーズです。SEGAによって生み出され、ロックオン射撃、印象的なアート方向性、そして古代遺跡、バイオ工学の生物、sf的退廃が混ざり合う世界観によって、Saturnを代表するオリジナルシリーズのひとつになりました。
+
+主な作品には、Panzer Dragoon (1995, Saturn, 後に Switch / PS4 / Windows でリメイク化)、Panzer Dragoon II Zwei (1996, Saturn)、Panzer Dragoon Saga (1998, Saturn)、Panzer Dragoon Orta (2002, Xbox)、そして Panzer Dragoon: Remake (2020, Switch, 後に PS4 / Windows / Stadia) があります。初代作がシリーズの明確な出発点であり、Panzer Dragoon SagaはRPG化によるもっとも独自性の強い分岐、Ortaはその後の主要な復活作として位置付けられます。</CustomColDescription>
+
+</variables>
+</theme>

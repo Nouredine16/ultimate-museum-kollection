@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Midtown Madness</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Microsoft</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Midtown Madness is an arcade racing series built around open-city driving, checkpoint races, traffic dodging, and free-roam exploration instead of closed-circuit simulation. Developed first by Angel Studios and later by Digital Illusions CE, it became one of Microsoft's best-known driving series of the era through its lively urban maps, accessible handling, and emphasis on chaotic street racing.
+
+Key titles include Midtown Madness (1999, Windows), Midtown Madness 2 (2000, Windows), and Midtown Madness 3 (2003, Xbox). The series is especially associated with its recreations of real cities such as Chicago, London, San Francisco, Paris, and Washington, D.C., and with its early open-world approach to street racing.</CustomColDescription>
+
+<CustomColDescription lang="fr">Midtown Madness est une série de course arcade fondée sur la conduite en ville ouverte, les courses à checkpoints, l'esquive du trafic et l'exploration libre plutôt que sur la simulation en circuit fermé. Développée d'abord par Angel Studios puis par Digital Illusions CE, elle est devenue l'une des séries de conduite les plus connues de Microsoft à son époque grâce à ses cartes urbaines vivantes, sa prise en main accessible et son accent sur les courses de rue chaotiques.
+
+Parmi les titres marquants figurent Midtown Madness (1999, Windows), Midtown Madness 2 (2000, Windows), et Midtown Madness 3 (2003, Xbox). La série reste particulièrement associée à ses reconstitutions de vraies villes comme Chicago, Londres, San Francisco, Paris, et Washington, D.C., ainsi qu'à son approche précoce de la course de rue en monde ouvert.</CustomColDescription>
+
+<CustomColDescription lang="es">Midtown Madness es una serie de carreras arcade construida alrededor de la conducción en ciudades abiertas, las carreras por checkpoints, el tráfico a esquivar y la exploración libre en lugar de la simulación en circuitos cerrados. Desarrollada primero por Angel Studios y después por Digital Illusions CE, se convirtió en una de las series de conducción más conocidas de Microsoft en su época gracias a sus mapas urbanos vivos, su manejo accesible y su énfasis en las carreras callejeras caóticas.
+
+Entre los títulos clave están Midtown Madness (1999, Windows), Midtown Madness 2 (2000, Windows), y Midtown Madness 3 (2003, Xbox). La serie está especialmente asociada a sus recreaciones de ciudades reales como Chicago, Londres, San Francisco, París, y Washington, D.C., y a su temprano enfoque de mundo abierto para las carreras callejeras.</CustomColDescription>
+
+<CustomColDescription lang="it">Midtown Madness è una serie di corse arcade costruita attorno alla guida in città aperte, alle gare a checkpoint, allo slalom nel traffico e all'esplorazione libera invece che alla simulazione su circuiti chiusi. Sviluppata prima da Angel Studios e poi da Digital Illusions CE, divenne una delle serie di guida più note di Microsoft del periodo grazie alle sue mappe urbane vive, alla guida accessibile e all'enfasi sulle corse di strada caotiche.
+
+Tra i titoli principali ci sono Midtown Madness (1999, Windows), Midtown Madness 2 (2000, Windows), e Midtown Madness 3 (2003, Xbox). La serie è particolarmente associata alle sue ricostruzioni di città reali come Chicago, Londra, San Francisco, Parigi, e Washington, D.C., e al suo primo approccio open-world alle corse di strada.</CustomColDescription>
+
+<CustomColDescription lang="pt">Midtown Madness é uma série de corridas arcade construída em torno da condução em cidades abertas, corridas por checkpoints, desvios no trânsito e exploração livre em vez de simulação em circuitos fechados. Desenvolvida primeiro pela Angel Studios e mais tarde pela Digital Illusions CE, tornou-se uma das séries de condução mais conhecidas da Microsoft na época graças aos seus mapas urbanos vivos, condução acessível e ênfase em corridas de rua caóticas.
+
+Os títulos principais incluem Midtown Madness (1999, Windows), Midtown Madness 2 (2000, Windows), e Midtown Madness 3 (2003, Xbox). A série está especialmente associada às suas recriações de cidades reais como Chicago, Londres, San Francisco, Paris, e Washington, D.C., e à sua abordagem inicial de mundo aberto para corridas de rua.</CustomColDescription>
+
+<CustomColDescription lang="de">Midtown Madness ist eine Arcade-Rennspielreihe, die auf offenes Stadtfahren, Checkpoint-Rennen, Verkehrsausweichen und freie Erkundung statt auf geschlossene Rundkurs-Simulation setzt. Zunächst von Angel Studios und später von Digital Illusions CE entwickelt, wurde sie durch ihre lebendigen Stadtkarten, die zugängliche Fahrphysik und den Fokus auf chaotische Straßenrennen zu einer der bekanntesten Fahrspielreihen von Microsoft ihrer Zeit.
+
+Zu den wichtigsten Titeln zählen Midtown Madness (1999, Windows), Midtown Madness 2 (2000, Windows) und Midtown Madness 3 (2003, Xbox). Die Reihe ist besonders für ihre Nachbildungen realer Städte wie Chicago, London, San Francisco, Paris und Washington, D.C. sowie für ihren frühen Open-World-Ansatz bei Straßenrennen bekannt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Midtown Madness - это серия arcade-гонок, построенная вокруг езды по открытому городу, гонок по checkpoint'ам, уклонения от трафика и свободного исследования вместо симуляции на закрытых трассах. Сначала разработанная Angel Studios, а позже Digital Illusions CE, она стала одной из самых известных гоночных серий Microsoft своего времени благодаря живым городским картам, доступному управлению и акценту на хаотичных уличных гонках.
+
+К ключевым играм относятся Midtown Madness (1999, Windows), Midtown Madness 2 (2000, Windows), и Midtown Madness 3 (2003, Xbox). Серия особенно известна своими реконструкциями реальных городов, таких как Chicago, London, San Francisco, Paris и Washington, D.C., а также ранним открытым подходом к уличным гонкам.</CustomColDescription>
+
+<CustomColDescription lang="pl">Midtown Madness to seria wyścigów arcade oparta na jeździe po otwartym mieście, wyścigach przez checkpointy, omijaniu ruchu ulicznego i swobodnej eksploracji zamiast symulacji na zamkniętych torach. Najpierw tworzona przez Angel Studios, a później przez Digital Illusions CE, stała się jedną z najbardziej znanych serii wyścigowych Microsoftu tamtej epoki dzięki żywym miejskim mapom, przystępnemu modelowi jazdy i naciskowi na chaotyczne wyścigi uliczne.
+
+Do kluczowych tytułów należą Midtown Madness (1999, Windows), Midtown Madness 2 (2000, Windows), oraz Midtown Madness 3 (2003, Xbox). Seria jest szczególnie kojarzona z odwzorowaniem prawdziwych miast takich jak Chicago, Londyn, San Francisco, Paryż i Washington, D.C., a także z wczesnym otwartym podejściem do ulicznego ścigania.</CustomColDescription>
+
+<CustomColDescription lang="ja">Midtown Madnessは、閉じたサーキットでのシミュレーションではなく、オープンな都市走行、チェックポイントレース、交通回避、そして自由探索を軸にしたアーケードレースシリーズです。最初はAngel Studios、後にDigital Illusions CEが開発し、活気ある都市マップ、遊びやすい操作感、そして混沌としたストリートレース重視によって、当時のMicrosoftを代表するドライビングシリーズのひとつになりました。
+
+主な作品には、Midtown Madness (1999, Windows)、Midtown Madness 2 (2000, Windows)、そしてMidtown Madness 3 (2003, Xbox) があります。シリーズは、Chicago、London、San Francisco、Paris、Washington, D.C. といった実在都市の再現と、ストリートレースにおける早期のオープンワールド的アプローチで特に知られています。</CustomColDescription>
+
+</variables>
+</theme>

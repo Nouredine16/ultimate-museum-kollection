@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>es</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>An open-source engine derived from Fenix, BennuGD is used to run many indie 2D games and projects on modern systems. Lightweight and portable, it’s often chosen for retro-style games and homebrew ports.
+			
+Fun fact: despite its simplicity, BennuGD has been used to bring various fan-made titles to handheld devices and Linux systems, keeping the retro development scene alive.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">open-source silnik wywodzący się z fenix, bennugd jest używany do uruchamiania wielu niezależnych gier 2d i projektów na nowoczesnych systemach. lekki i przenośny, często wybierany jest do gier w stylu retro oraz nieoficjalnych portów.
+
+ciekawostka: mimo swojej prostoty, bennugd był używany do przenoszenia różnych fanowskich tytułów na urządzenia przenośne i systemy linux, utrzymując przy życiu scenę retro tworzenia gier.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">open-source движок, основанный на Fenix, BennuGD используется для запуска множества инди 2D-игр и проектов на современных системах. лёгкий и портативный, он часто выбирается для игр в ретро-стиле и любительских портов.
+
+интересный факт: несмотря на свою простоту, BennuGD использовался для переноса различных фанатских игр на портативные устройства и системы linux, поддерживая жизнь в ретро-сообществе разработки игр.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Moteur open-source dérivé de Fenix, BennuGD permet de faire tourner de nombreux jeux et projets 2D indépendants sur des systèmes modernes. Léger et portable, il est souvent utilisé pour adapter des jeux rétro ou des créations homebrew.
+
+Anecdote : malgré son apparence simple, BennuGD a servi à porter plusieurs jeux amateurs sur consoles portables et plateformes Linux, ce qui lui a donné une seconde vie dans la scène rétro.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">un motor de código abierto derivado de fenix, bennugd se utiliza para ejecutar muchos juegos y proyectos indie en 2d en sistemas modernos. ligero y portátil, suele elegirse para juegos de estilo retro y ports caseros.
+
+dato curioso: a pesar de su simplicidad, bennugd se ha utilizado para llevar diversos títulos hechos por fans a dispositivos portátiles y sistemas linux, manteniendo viva la escena del desarrollo retro.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Eine open-source-engine, die aus fenix hervorgegangen ist, bennugd wird verwendet, um viele indie-2d-spiele und projekte auf modernen systemen auszuführen. leichtgewichtig und portabel wird sie häufig für retro-spiele und homebrew-ports gewählt.
+
+Fun fact: trotz seiner einfachheit wurde bennugd genutzt, um verschiedene fan-made-titel auf handheld-geräten und linux-systeme zu bringen und damit die retro-entwicklerszene am leben zu halten.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Un motore open-source derivato da Fenix, BennuGD viene utilizzato per eseguire molti giochi indie in 2D e progetti su sistemi moderni. Leggero e portatile, è spesso scelto per giochi in stile retrò e porting amatoriali.
+
+Curiosità: nonostante la sua semplicità, BennuGD è stato utilizzato per portare vari titoli creati dai fan su dispositivi portatili e sistemi Linux, mantenendo viva la scena dello sviluppo retrò.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Um motor open-source derivado do Fenix, BennuGD é usado para executar muitos jogos indie em 2D e projetos em sistemas modernos. Leve e portátil, é frequentemente escolhido para jogos de estilo retrô e ports caseiros.
+
+Curiosidade: apesar da sua simplicidade, o BennuGD foi usado para levar vários títulos feitos por fãs para dispositivos portáteis e sistemas Linux, mantendo viva a cena de desenvolvimento retrô.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">Een open-source engine afgeleid van Fenix, BennuGD wordt gebruikt om veel indie 2D-games en projecten op moderne systemen uit te voeren. Lichtgewicht en draagbaar, wordt het vaak gekozen voor retro-stijl games en homebrew ports.
+
+Leuk weetje: ondanks zijn eenvoud is BennuGD gebruikt om verschillende fan-made titels naar handheld-apparaten en Linux-systemen te brengen, waardoor de retro-ontwikkelscene levend blijft.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">fenix から派生したオープンソースエンジンである BennuGD は、多くのインディー2Dゲームやプロジェクトを現代のシステムで実行するために使用されています。軽量でポータブルなため、レトロスタイルのゲームやホームブリューポートによく選ばれます。
+
+豆知識: シンプルでありながら、BennuGD はさまざまなファンメイド作品を携帯機器や Linux システムへ移植するために使われ、レトロゲーム開発シーンを支え続けています。</SystemDescription>
+
+</variables>
+</theme>

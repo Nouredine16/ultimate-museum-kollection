@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Minecraft</CustomColName>
+
+<CustomColReleaseDate>2011</CustomColReleaseDate>
+
+<CustomColManufacturer>Mojang</CustomColManufacturer>
+
+<CustomColRegion>se</CustomColRegion>
+
+<CustomColDescription>Minecraft is a sandbox game series built around survival, exploration, crafting, building, and player freedom in procedurally generated block worlds. First fully released in 2011, it became one of the most influential games ever made through its open-ended design, Creative Mode, modding scene, and its split between Java and Bedrock editions.
+
+Key branches include Minecraft itself, Minecraft Dungeons as an action-adventure spin-off inspired by dungeon crawlers, Minecraft Legends as an action-strategy spin-off, and Minecraft Education as the learning-focused version of the game. Together they show how the series expanded beyond pure sandbox play while keeping the same world, creatures, and visual identity.</CustomColDescription>
+
+<CustomColDescription lang="fr">Minecraft est une série sandbox fondée sur la survie, l'exploration, l'artisanat, la construction et la liberté laissée au joueur dans des mondes en blocs générés procéduralement. Sorti dans sa version complète en 2011, il est devenu l'un des jeux les plus influents jamais créés grâce à son design ouvert, son Creative Mode, sa scène modding, et sa séparation entre les éditions Java et Bedrock.
+
+Les branches principales incluent Minecraft lui-même, Minecraft Dungeons comme spin-off d'action-aventure inspiré des dungeon crawlers, Minecraft Legends comme spin-off d'action-stratégie, et Minecraft Education comme version orientée apprentissage. Ensemble, elles montrent comment la série s'est étendue au-delà du pur sandbox tout en conservant le même univers, les mêmes créatures et la même identité visuelle.</CustomColDescription>
+
+<CustomColDescription lang="es">Minecraft es una serie sandbox construida alrededor de la supervivencia, la exploración, la fabricación, la construcción y la libertad del jugador en mundos de bloques generados proceduralmente. Lanzado por completo en 2011, se convirtió en uno de los juegos más influyentes jamás creados gracias a su diseño abierto, su Creative Mode, su escena de modding y su división entre las ediciones Java y Bedrock.
+
+Las ramas principales incluyen Minecraft en sí, Minecraft Dungeons como spin-off de acción y aventura inspirado en los dungeon crawlers, Minecraft Legends como spin-off de acción y estrategia, y Minecraft Education como la versión orientada al aprendizaje. En conjunto muestran cómo la serie se expandió más allá del sandbox puro manteniendo el mismo mundo, las mismas criaturas y la misma identidad visual.</CustomColDescription>
+
+<CustomColDescription lang="it">Minecraft è una serie sandbox costruita attorno a sopravvivenza, esplorazione, crafting, costruzione e libertà del giocatore in mondi a blocchi generati proceduralmente. Pubblicato nella sua forma completa nel 2011, è diventato uno dei giochi più influenti mai realizzati grazie al suo design aperto, al Creative Mode, alla scena modding e alla distinzione tra le edizioni Java e Bedrock.
+
+I rami principali includono Minecraft stesso, Minecraft Dungeons come spin-off action-adventure ispirato ai dungeon crawler, Minecraft Legends come spin-off action-strategy, e Minecraft Education come versione orientata all'apprendimento. Insieme mostrano come la serie si sia espansa oltre il puro sandbox mantenendo lo stesso mondo, le stesse creature e la stessa identità visiva.</CustomColDescription>
+
+<CustomColDescription lang="pt">Minecraft é uma série sandbox construída em torno de sobrevivência, exploração, crafting, construção e liberdade do jogador em mundos de blocos gerados proceduralmente. Lançado por completo em 2011, tornou-se um dos jogos mais influentes de sempre graças ao seu design aberto, ao Creative Mode, à cena de modding e à divisão entre as edições Java e Bedrock.
+
+Os ramos principais incluem o próprio Minecraft, Minecraft Dungeons como spin-off de ação e aventura inspirado em dungeon crawlers, Minecraft Legends como spin-off de ação e estratégia, e Minecraft Education como a versão voltada para aprendizagem. Em conjunto, mostram como a série se expandiu para além do sandbox puro, mantendo o mesmo mundo, as mesmas criaturas e a mesma identidade visual.</CustomColDescription>
+
+<CustomColDescription lang="de">Minecraft ist eine Sandbox-Spielreihe, die auf Überleben, Erkundung, Crafting, Bauen und Spielerfreiheit in prozedural generierten Blockwelten aufbaut. Nach der vollständigen Veröffentlichung im Jahr 2011 wurde es durch sein offenes Design, den Creative Mode, die Modding-Szene und die Aufteilung in Java- und Bedrock-Editionen zu einem der einflussreichsten Spiele überhaupt.
+
+Zu den wichtigsten Zweigen zählen Minecraft selbst, Minecraft Dungeons als von Dungeon Crawlern inspiriertes Action-Adventure-Spin-off, Minecraft Legends als Action-Strategie-Spin-off und Minecraft Education als lernorientierte Version des Spiels. Zusammen zeigen sie, wie sich die Reihe über reines Sandbox-Spiel hinaus erweiterte und dabei dieselbe Welt, dieselben Kreaturen und dieselbe visuelle Identität beibehielt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Minecraft - это sandbox-серия, построенная вокруг выживания, исследования, крафта, строительства и свободы игрока в процедурно генерируемых блочных мирах. Полностью выпущенная в 2011 году, она стала одной из самых влиятельных игр в истории благодаря открытому дизайну, режиму Creative Mode, сцене моддинга и разделению на версии Java и Bedrock.
+
+К ключевым направлениям относятся сам Minecraft, Minecraft Dungeons как action-adventure spin-off, вдохновлённый dungeon crawler-играми, Minecraft Legends как action-strategy spin-off, и Minecraft Education как версия, ориентированная на обучение. Вместе они показывают, как серия вышла за рамки чистого sandbox-геймплея, сохранив тот же мир, тех же существ и ту же визуальную идентичность.</CustomColDescription>
+
+<CustomColDescription lang="pl">Minecraft to seria sandbox oparta na przetrwaniu, eksploracji, craftingu, budowaniu i swobodzie gracza w proceduralnie generowanych blokowych światach. Po pełnej premierze w 2011 roku stała się jedną z najbardziej wpływowych gier w historii dzięki otwartej konstrukcji, trybowi Creative Mode, scenie modderskiej oraz podziałowi na edycje Java i Bedrock.
+
+Do głównych gałęzi należą sam Minecraft, Minecraft Dungeons jako spin-off action-adventure inspirowany dungeon crawlerami, Minecraft Legends jako spin-off action-strategy, oraz Minecraft Education jako wersja nastawiona na naukę. Razem pokazują, jak seria rozszerzyła się poza czystą formę sandboxa, zachowując ten sam świat, te same stworzenia i tę samą tożsamość wizualną.</CustomColDescription>
+
+<CustomColDescription lang="ja">Minecraftは、手続き生成されたブロック世界を舞台に、サバイバル、探索、クラフト、建築、そして高い自由度を軸にしたsandboxシリーズです。2011年に正式版が発売されて以降、オープンエンドな設計、Creative Mode、modding文化、そしてJava EditionとBedrock Editionの展開によって、史上もっとも影響力の大きいゲームのひとつになりました。
+
+主な派生には、シリーズ本体のMinecraft、dungeon crawlerに影響を受けたaction-adventure spin-offのMinecraft Dungeons、action-strategy spin-offのMinecraft Legends、そして教育向けバージョンのMinecraft Educationがあります。これらは、同じ世界観、クリーチャー、視覚的アイデンティティを保ちながら、シリーズが純粋なsandbox体験を超えて広がったことを示しています。</CustomColDescription>
+
+</variables>
+</theme>

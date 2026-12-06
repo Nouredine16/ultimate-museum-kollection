@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Crazy Kong</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Falcon</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Crazy Kong is a small arcade platform game family launched by Falcon in 1981. It is mainly remembered as a licensed Japanese variant of Donkey Kong, with altered graphics, different hardware, and a short life of its own before later legal disputes ended its official run.
+
+The series centers on Crazy Kong and Crazy Kong Part II, both released in arcades in 1981. The original remains the key entry, while Crazy Kong Part II is the better-known follow-up and the version most often associated with the name today.</CustomColDescription>
+
+<CustomColDescription lang="pl">Crazy Kong to niewielka rodzina arcade’owych gier platformowych zapoczątkowana przez Falcon w 1981 roku. Jest głównie pamiętana jako licencjonowany japoński wariant Donkey Kong, z przerobioną grafiką, innym sprzętem i krótkim własnym życiem, zanim późniejsze spory prawne zakończyły jej oficjalną działalność.
+
+Seria koncentruje się wokół Crazy Kong i Crazy Kong Part II, obu wydanych w salonach arcade w 1981 roku. Oryginał pozostaje najważniejszą odsłoną, podczas gdy Crazy Kong Part II jest lepiej znanym sequelem i wersją najczęściej kojarzoną dziś z tą nazwą.</CustomColDescription>
+
+<CustomColDescription lang="ru">Crazy Kong - это небольшое семейство аркадных платформенных игр, начатое Falcon в 1981 году. Оно в основном запомнилось как лицензированный японский вариант Donkey Kong с изменённой графикой, другим железом и короткой собственной историей, прежде чем более поздние юридические споры положили конец его официальному существованию.
+
+Серия сосредоточена вокруг Crazy Kong и Crazy Kong Part II, обеих выпущенных в аркадных автоматах в 1981 году. Оригинальная игра остаётся ключевой частью серии, тогда как Crazy Kong Part II является более известным продолжением и версией, с которой это имя сегодня ассоциируется чаще всего.</CustomColDescription>
+
+<CustomColDescription lang="es">Crazy Kong es una pequeña familia de juegos de plataformas arcade lanzada por Falcon en 1981. Se recuerda sobre todo como una variante japonesa con licencia de Donkey Kong, con gráficos modificados, hardware diferente y una corta vida propia antes de que posteriores disputas legales pusieran fin a su recorrido oficial.
+
+La serie se centra en Crazy Kong y Crazy Kong Part II, ambos lanzados en recreativas en 1981. El original sigue siendo la entrega clave, mientras que Crazy Kong Part II es la continuación más conocida y la versión que hoy se asocia con más frecuencia al nombre.</CustomColDescription>
+
+<CustomColDescription lang="de">Crazy Kong ist eine kleine Arcade-Plattformspiel-Reihe, die 1981 von Falcon gestartet wurde. Sie wird vor allem als lizenzierte japanische Variante von Donkey Kong in Erinnerung behalten, mit veränderter Grafik, anderer Hardware und einer kurzen eigenständigen Laufbahn, bevor spätere Rechtsstreitigkeiten ihr offizielles Ende besiegelten.
+
+Die Reihe konzentriert sich auf Crazy Kong und Crazy Kong Part II, die beide 1981 in Spielhallen erschienen. Das Original bleibt der wichtigste Teil, während Crazy Kong Part II die bekanntere Fortsetzung und heute die Version ist, die am häufigsten mit dem Namen verbunden wird.</CustomColDescription>
+
+<CustomColDescription lang="fr">Crazy Kong est une petite famille de jeux de plateforme arcade lancée par Falcon en 1981. Elle est surtout retenue comme une variante japonaise sous licence de Donkey Kong, avec des graphismes modifiés, un matériel différent et une courte existence propre avant que de futurs litiges n’en stoppent le parcours officiel.
+
+La série se concentre sur Crazy Kong et Crazy Kong Part II, tous deux sortis en arcade en 1981. L’original reste l’épisode clé, tandis que Crazy Kong Part II est la suite la plus connue et la version aujourd’hui la plus souvent associée à ce nom.</CustomColDescription>
+
+<CustomColDescription lang="it">Crazy Kong è una piccola famiglia di giochi platform arcade lanciata da Falcon nel 1981. È ricordata soprattutto come una variante giapponese su licenza di Donkey Kong, con grafica modificata, hardware differente e una breve vita propria prima che successive dispute legali ne fermassero il percorso ufficiale.
+
+La serie si concentra su Crazy Kong e Crazy Kong Part II, entrambi usciti nelle sale giochi nel 1981. L’originale resta il capitolo chiave, mentre Crazy Kong Part II è il seguito più noto e la versione oggi più spesso associata al nome.</CustomColDescription>
+
+<CustomColDescription lang="pt">Crazy Kong é uma pequena família de jogos de plataformas arcade lançada pela Falcon em 1981. É sobretudo lembrada como uma variante japonesa licenciada de Donkey Kong, com gráficos alterados, hardware diferente e uma curta vida própria antes de disputas legais posteriores encerrarem o seu percurso oficial.
+
+A série centra-se em Crazy Kong e Crazy Kong Part II, ambos lançados nos arcades em 1981. O original continua a ser a entrada-chave, enquanto Crazy Kong Part II é a sequela mais conhecida e a versão mais frequentemente associada ao nome hoje.</CustomColDescription>
+
+<CustomColDescription lang="nl">Crazy Kong is een kleine arcade-platformgamereeks die in 1981 door Falcon werd gelanceerd. De reeks wordt vooral herinnerd als een gelicentieerde Japanse variant van Donkey Kong, met aangepaste graphics, andere hardware en een korte eigen levensduur voordat latere juridische geschillen een einde maakten aan de officiële voortzetting.
+
+De reeks draait om Crazy Kong en Crazy Kong Part II, die beide in 1981 in de arcadehallen verschenen. Het origineel blijft de belangrijkste titel, terwijl Crazy Kong Part II het bekendere vervolg is en de versie die vandaag het vaakst met de naam wordt geassocieerd.</CustomColDescription>
+
+<CustomColDescription lang="ja">Crazy Kongは、1981年にFalconが始めた小規模なアーケードプラットフォームゲームシリーズです。主に、Donkey Kongのライセンスを受けた日本版バリエーションとして知られており、変更されたグラフィックや異なるハードウェアを持ち、その後の法的な争いによって公式な展開が終わるまで短い独自の歴史を持っていました。
+
+シリーズはCrazy KongとCrazy Kong Part IIを中心としており、どちらも1981年にアーケードで発売されました。初代作品はいまもシリーズの中心作であり、Crazy Kong Part IIはよりよく知られた続編で、現在この名前と最も結び付けられる作品です。</CustomColDescription>
+
+</variables>
+</theme>

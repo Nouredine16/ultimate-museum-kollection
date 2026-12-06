@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>CAVE (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1995</AutoColReleaseDate>
+
+<AutoColManufacturer>CAVE Co., Ltd.</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>CAVE (Arcade) is a Japanese developer and publisher formed in 1994 by former Toaplan staff, becoming one of the key names in bullet-hell shooting games. Its arcade identity began with DonPachi (1995), followed by DoDonPachi (1997), ESP Ra.De. (1998), Dangun Feveron (1998) and Guwange (1999).
+
+The studio refined its style with Progear (2001, CPS-2), DoDonPachi DaiOuJou (2002, PGM), Ketsui: Kizuna Jigoku Tachi (2003, PGM), Espgaluda (2003, PGM) and Mushihimesama (2004, CV1000). These games emphasized dense bullet patterns, scoring systems and precise movement.
+
+CAVE continued on CV1000 hardware with Ibara (2005), Espgaluda II (2005), Muchi Muchi Pork! (2007), Deathsmiles (2007), DoDonPachi DaiFukkatsu (2008) and Akai Katana (2010). The company later moved away from regular arcade development toward console ports, mobile games and licensing.</AutoColDescription>
+
+<AutoColDescription lang="fr">CAVE (Arcade) est un développeur et éditeur japonais fondé en 1994 par d’anciens membres de Toaplan, devenu l’un des noms majeurs du shoot ’em up bullet-hell. Son identité arcade commence avec DonPachi (1995), suivi de DoDonPachi (1997), ESP Ra.De. (1998), Dangun Feveron (1998) et Guwange (1999).
+
+Le studio affine son style avec Progear (2001, CPS-2), DoDonPachi DaiOuJou (2002, PGM), Ketsui: Kizuna Jigoku Tachi (2003, PGM), Espgaluda (2003, PGM) et Mushihimesama (2004, CV1000). Ces jeux mettent l’accent sur les patterns de tirs denses, les systèmes de score et les déplacements précis.
+
+CAVE continue sur hardware CV1000 avec Ibara (2005), Espgaluda II (2005), Muchi Muchi Pork! (2007), Deathsmiles (2007), DoDonPachi DaiFukkatsu (2008) et Akai Katana (2010). La société s’éloigne ensuite du développement arcade régulier pour se tourner vers les portages console, les jeux mobiles et les licences.</AutoColDescription>
+
+<AutoColDescription lang="es">CAVE (Arcade) es un desarrollador y editor japonés formado en 1994 por antiguos miembros de Toaplan, convertido en uno de los nombres clave de los shoot ’em up bullet-hell. Su identidad arcade comenzó con DonPachi (1995), seguido de DoDonPachi (1997), ESP Ra.De. (1998), Dangun Feveron (1998) y Guwange (1999).
+
+El estudio refinó su estilo con Progear (2001, CPS-2), DoDonPachi DaiOuJou (2002, PGM), Ketsui: Kizuna Jigoku Tachi (2003, PGM), Espgaluda (2003, PGM) y Mushihimesama (2004, CV1000). Estos juegos enfatizaban patrones densos de disparos, sistemas de puntuación y movimiento preciso.
+
+CAVE continuó en hardware CV1000 con Ibara (2005), Espgaluda II (2005), Muchi Muchi Pork! (2007), Deathsmiles (2007), DoDonPachi DaiFukkatsu (2008) y Akai Katana (2010). La compañía se alejó después del desarrollo arcade regular para centrarse en ports de consola, juegos móviles y licencias.</AutoColDescription>
+
+<AutoColDescription lang="it">CAVE (Arcade) è uno sviluppatore ed editore giapponese fondato nel 1994 da ex membri di Toaplan, diventato uno dei nomi chiave degli shoot ’em up bullet-hell. La sua identità arcade iniziò con DonPachi (1995), seguito da DoDonPachi (1997), ESP Ra.De. (1998), Dangun Feveron (1998) e Guwange (1999).
+
+Lo studio perfezionò il proprio stile con Progear (2001, CPS-2), DoDonPachi DaiOuJou (2002, PGM), Ketsui: Kizuna Jigoku Tachi (2003, PGM), Espgaluda (2003, PGM) e Mushihimesama (2004, CV1000). Questi giochi enfatizzavano pattern di proiettili densi, sistemi di punteggio e movimento preciso.
+
+CAVE continuò su hardware CV1000 con Ibara (2005), Espgaluda II (2005), Muchi Muchi Pork! (2007), Deathsmiles (2007), DoDonPachi DaiFukkatsu (2008) e Akai Katana (2010). La compagnia si allontanò poi dallo sviluppo arcade regolare verso port console, giochi mobile e licensing.</AutoColDescription>
+
+<AutoColDescription lang="pt">CAVE (Arcade) é uma desenvolvedora e editora japonesa formada em 1994 por ex-integrantes da Toaplan, tornando-se um dos nomes principais dos shoot ’em ups bullet-hell. Sua identidade arcade começou com DonPachi (1995), seguido por DoDonPachi (1997), ESP Ra.De. (1998), Dangun Feveron (1998) e Guwange (1999).
+
+O estúdio refinou seu estilo com Progear (2001, CPS-2), DoDonPachi DaiOuJou (2002, PGM), Ketsui: Kizuna Jigoku Tachi (2003, PGM), Espgaluda (2003, PGM) e Mushihimesama (2004, CV1000). Esses jogos enfatizavam padrões densos de tiros, sistemas de pontuação e movimento preciso.
+
+A CAVE continuou no hardware CV1000 com Ibara (2005), Espgaluda II (2005), Muchi Muchi Pork! (2007), Deathsmiles (2007), DoDonPachi DaiFukkatsu (2008) e Akai Katana (2010). A empresa depois se afastou do desenvolvimento arcade regular em direção a ports de console, jogos mobile e licenciamento.</AutoColDescription>
+
+<AutoColDescription lang="de">CAVE (Arcade) ist ein japanischer Entwickler und Publisher, der 1994 von ehemaligen Toaplan-Mitarbeitern gegründet wurde und zu einem der wichtigsten Namen für Bullet-Hell-Shoot ’em ups wurde. Seine Arcade-Identität begann mit DonPachi (1995), gefolgt von DoDonPachi (1997), ESP Ra.De. (1998), Dangun Feveron (1998) und Guwange (1999).
+
+Das Studio verfeinerte seinen Stil mit Progear (2001, CPS-2), DoDonPachi DaiOuJou (2002, PGM), Ketsui: Kizuna Jigoku Tachi (2003, PGM), Espgaluda (2003, PGM) und Mushihimesama (2004, CV1000). Diese Spiele betonten dichte Bullet-Patterns, Punktesysteme und präzise Bewegung.
+
+CAVE setzte auf CV1000-Hardware mit Ibara (2005), Espgaluda II (2005), Muchi Muchi Pork! (2007), Deathsmiles (2007), DoDonPachi DaiFukkatsu (2008) und Akai Katana (2010) fort. Das Unternehmen entfernte sich später von regelmäßiger Arcade-Entwicklung und wandte sich Konsolenports, Mobile Games und Lizenzierung zu.</AutoColDescription>
+
+<AutoColDescription lang="ru">CAVE (Arcade) - японский разработчик и издатель, основанный в 1994 году бывшими сотрудниками Toaplan и ставший одним из ключевых имен в bullet-hell shoot ’em up. Его arcade-идентичность началась с DonPachi (1995), за которым последовали DoDonPachi (1997), ESP Ra.De. (1998), Dangun Feveron (1998) и Guwange (1999).
+
+Студия отточила свой стиль в Progear (2001, CPS-2), DoDonPachi DaiOuJou (2002, PGM), Ketsui: Kizuna Jigoku Tachi (2003, PGM), Espgaluda (2003, PGM) и Mushihimesama (2004, CV1000). Эти игры делали акцент на плотных bullet patterns, системах подсчета очков и точном движении.
+
+CAVE продолжила работу на hardware CV1000 с Ibara (2005), Espgaluda II (2005), Muchi Muchi Pork! (2007), Deathsmiles (2007), DoDonPachi DaiFukkatsu (2008) и Akai Katana (2010). Позже компания отошла от регулярной arcade-разработки в сторону консольных портов, мобильных игр и лицензирования.</AutoColDescription>
+
+<AutoColDescription lang="pl">CAVE (Arcade) to japoński deweloper i wydawca założony w 1994 roku przez byłych pracowników Toaplan, który stał się jedną z kluczowych nazw w bullet-hell shoot ’em up. Jego arcade’owa tożsamość zaczęła się od DonPachi (1995), a następnie DoDonPachi (1997), ESP Ra.De. (1998), Dangun Feveron (1998) i Guwange (1999).
+
+Studio dopracowało swój styl przez Progear (2001, CPS-2), DoDonPachi DaiOuJou (2002, PGM), Ketsui: Kizuna Jigoku Tachi (2003, PGM), Espgaluda (2003, PGM) i Mushihimesama (2004, CV1000). Gry te podkreślały gęste wzory pocisków, systemy punktacji i precyzyjny ruch.
+
+CAVE kontynuowało na hardware CV1000 dzięki Ibara (2005), Espgaluda II (2005), Muchi Muchi Pork! (2007), Deathsmiles (2007), DoDonPachi DaiFukkatsu (2008) i Akai Katana (2010). Firma później odeszła od regularnego rozwoju arcade w stronę portów konsolowych, gier mobilnych i licencjonowania.</AutoColDescription>
+
+<AutoColDescription lang="ja">CAVE (Arcade)は、元Toaplanスタッフによって1994年に設立された日本の開発会社兼パブリッシャーで、bullet-hellシューティングを代表する存在の一つになりました。アーケードでの存在感はDonPachi (1995)から始まり、DoDonPachi (1997)、ESP Ra.De. (1998)、Dangun Feveron (1998)、Guwange (1999)へ続きました。
+
+同スタジオはProgear (2001, CPS-2)、DoDonPachi DaiOuJou (2002, PGM)、Ketsui: Kizuna Jigoku Tachi (2003, PGM)、Espgaluda (2003, PGM)、Mushihimesama (2004, CV1000)で作風を洗練させました。これらの作品は濃密な弾幕、スコアシステム、精密な移動を重視しています。
+
+CAVEはCV1000 hardwareでIbara (2005)、Espgaluda II (2005)、Muchi Muchi Pork! (2007)、Deathsmiles (2007)、DoDonPachi DaiFukkatsu (2008)、Akai Katana (2010)を展開しました。その後、同社は定期的なアーケード開発から離れ、コンソール移植、モバイルゲーム、ライセンス事業へ移行しました。</AutoColDescription>
+
+</variables>
+</theme>

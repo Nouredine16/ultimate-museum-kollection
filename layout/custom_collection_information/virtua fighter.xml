@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Virtua Fighter</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Virtua Fighter is a SEGA 3D fighting series developed by AM2, famous for its technical combat, realistic martial arts and major role in polygonal arcade fighting games. It began with Virtua Fighter (1993, SEGA Model 1), followed by Virtua Fighter 2 (1994, SEGA Model 2, Saturn), one of the Saturn's signature titles.
+
+The series kept evolving through Virtua Fighter 3 (1996, SEGA Model 3, Dreamcast), which added uneven arenas and evasive movement, then Virtua Fighter 4 (2001, NAOMI 2, PS2), known for its training depth and arcade scene.
+
+Later versions include Virtua Fighter 5 (2006, Lindbergh, PS3, Xbox 360), Virtua Fighter 5 Final Showdown (2010, Lindbergh, PS3, Xbox 360) and Virtua Fighter 5 Ultimate Showdown (2021, PS4), keeping the series focused on precision, timing and player skill.</CustomColDescription>
+
+<CustomColDescription lang="fr">Virtua Fighter est une série de combat 3D de SEGA développée par AM2, connue pour son gameplay technique, ses arts martiaux réalistes et son rôle majeur dans les jeux de combat arcade polygonaux. Elle débute avec Virtua Fighter (1993, SEGA Model 1), suivi de Virtua Fighter 2 (1994, SEGA Model 2, Saturn), l'un des titres emblématiques de la Saturn.
+
+La série continue d'évoluer avec Virtua Fighter 3 (1996, SEGA Model 3, Dreamcast), qui ajoute des arènes irrégulières et des esquives, puis Virtua Fighter 4 (2001, NAOMI 2, PS2), reconnu pour la profondeur de son entraînement et sa scène arcade.
+
+Les versions suivantes comprennent Virtua Fighter 5 (2006, Lindbergh, PS3, Xbox 360), Virtua Fighter 5 Final Showdown (2010, Lindbergh, PS3, Xbox 360) et Virtua Fighter 5 Ultimate Showdown (2021, PS4), en gardant une identité centrée sur la précision, le timing et le niveau du joueur.</CustomColDescription>
+
+<CustomColDescription lang="es">Virtua Fighter es una serie de lucha 3D de SEGA desarrollada por AM2, famosa por su combate técnico, artes marciales realistas y papel clave en los juegos de lucha arcade poligonales. Comenzó con Virtua Fighter (1993, SEGA Model 1), seguido de Virtua Fighter 2 (1994, SEGA Model 2, Saturn), uno de los títulos emblemáticos de Saturn.
+
+La serie siguió evolucionando con Virtua Fighter 3 (1996, SEGA Model 3, Dreamcast), que añadió arenas irregulares y movimientos evasivos, y luego Virtua Fighter 4 (2001, NAOMI 2, PS2), conocido por la profundidad de su entrenamiento y su escena arcade.
+
+Las versiones posteriores incluyen Virtua Fighter 5 (2006, Lindbergh, PS3, Xbox 360), Virtua Fighter 5 Final Showdown (2010, Lindbergh, PS3, Xbox 360) y Virtua Fighter 5 Ultimate Showdown (2021, PS4), manteniendo la serie centrada en la precisión, el timing y la habilidad del jugador.</CustomColDescription>
+
+<CustomColDescription lang="it">Virtua Fighter è una serie di picchiaduro 3D di SEGA sviluppata da AM2, famosa per il combattimento tecnico, le arti marziali realistiche e il ruolo fondamentale nei picchiaduro arcade poligonali. Inizia con Virtua Fighter (1993, SEGA Model 1), seguito da Virtua Fighter 2 (1994, SEGA Model 2, Saturn), uno dei titoli simbolo del Saturn.
+
+La serie continua a evolversi con Virtua Fighter 3 (1996, SEGA Model 3, Dreamcast), che aggiunge arene irregolari e movimenti evasivi, poi Virtua Fighter 4 (2001, NAOMI 2, PS2), noto per la profondità dell'allenamento e la scena arcade.
+
+Le versioni successive includono Virtua Fighter 5 (2006, Lindbergh, PS3, Xbox 360), Virtua Fighter 5 Final Showdown (2010, Lindbergh, PS3, Xbox 360) e Virtua Fighter 5 Ultimate Showdown (2021, PS4), mantenendo la serie concentrata su precisione, tempismo e abilità del giocatore.</CustomColDescription>
+
+<CustomColDescription lang="pt">Virtua Fighter é uma série de luta 3D da SEGA desenvolvida pela AM2, famosa pelo combate técnico, artes marciais realistas e papel importante nos jogos de luta arcade poligonais. Começou com Virtua Fighter (1993, SEGA Model 1), seguido por Virtua Fighter 2 (1994, SEGA Model 2, Saturn), um dos títulos emblemáticos da Saturn.
+
+A série continuou a evoluir com Virtua Fighter 3 (1996, SEGA Model 3, Dreamcast), que adicionou arenas irregulares e movimento evasivo, depois Virtua Fighter 4 (2001, NAOMI 2, PS2), conhecido pela profundidade do treino e pela cena arcade.
+
+As versões posteriores incluem Virtua Fighter 5 (2006, Lindbergh, PS3, Xbox 360), Virtua Fighter 5 Final Showdown (2010, Lindbergh, PS3, Xbox 360) e Virtua Fighter 5 Ultimate Showdown (2021, PS4), mantendo a série focada na precisão, timing e habilidade do jogador.</CustomColDescription>
+
+<CustomColDescription lang="de">Virtua Fighter ist eine 3D-Kampfspielserie von SEGA, entwickelt von AM2, bekannt für technische Kämpfe, realistische Kampfkünste und ihre wichtige Rolle in polygonalen Arcade-Kampfspielen. Sie begann mit Virtua Fighter (1993, SEGA Model 1), gefolgt von Virtua Fighter 2 (1994, SEGA Model 2, Saturn), einem der prägenden Saturn-Titel.
+
+Die Serie entwickelte sich mit Virtua Fighter 3 (1996, SEGA Model 3, Dreamcast) weiter, das unebene Arenen und Ausweichbewegungen einführte, danach folgte Virtua Fighter 4 (2001, NAOMI 2, PS2), bekannt für seine Trainings-Tiefe und Arcade-Szene.
+
+Spätere Versionen umfassen Virtua Fighter 5 (2006, Lindbergh, PS3, Xbox 360), Virtua Fighter 5 Final Showdown (2010, Lindbergh, PS3, Xbox 360) und Virtua Fighter 5 Ultimate Showdown (2021, PS4), wobei die Serie auf Präzision, Timing und Können des Spielers ausgerichtet bleibt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Virtua Fighter - это серия 3D-файтингов SEGA, разработанная AM2, известная техническими боями, реалистичными боевыми искусствами и важной ролью в полигональных аркадных файтингах. Она началась с Virtua Fighter (1993, SEGA Model 1), за которой последовала Virtua Fighter 2 (1994, SEGA Model 2, Saturn), один из знаковых проектов Saturn.
+
+Серия продолжила развиваться через Virtua Fighter 3 (1996, SEGA Model 3, Dreamcast), где появились неровные арены и уклонения, затем через Virtua Fighter 4 (2001, NAOMI 2, PS2), известную глубокой тренировочной системой и аркадной сценой.
+
+Поздние версии включают Virtua Fighter 5 (2006, Lindbergh, PS3, Xbox 360), Virtua Fighter 5 Final Showdown (2010, Lindbergh, PS3, Xbox 360) и Virtua Fighter 5 Ultimate Showdown (2021, PS4), сохраняя акцент серии на точности, тайминге и мастерстве игрока.</CustomColDescription>
+
+<CustomColDescription lang="pl">Virtua Fighter to seria bijatyk 3D od SEGA, opracowana przez AM2, znana z technicznej walki, realistycznych sztuk walki i ważnej roli w poligonalnych bijatykach arcade. Rozpoczęła się od Virtua Fighter (1993, SEGA Model 1), po którym ukazało się Virtua Fighter 2 (1994, SEGA Model 2, Saturn), jeden z charakterystycznych tytułów Saturna.
+
+Seria rozwijała się dalej przez Virtua Fighter 3 (1996, SEGA Model 3, Dreamcast), które dodało nierówne areny i ruchy unikowe, a następnie Virtua Fighter 4 (2001, NAOMI 2, PS2), znane z głębi treningu i sceny arcade.
+
+Późniejsze wersje obejmują Virtua Fighter 5 (2006, Lindbergh, PS3, Xbox 360), Virtua Fighter 5 Final Showdown (2010, Lindbergh, PS3, Xbox 360) i Virtua Fighter 5 Ultimate Showdown (2021, PS4), utrzymując serię wokół precyzji, timingu i umiejętności gracza.</CustomColDescription>
+
+<CustomColDescription lang="ja">Virtua Fighterは、AM2が開発したSEGAの3D対戦格闘シリーズで、技術的な戦闘、リアルな武術、ポリゴンアーケード格闘ゲームにおける大きな役割で知られる。Virtua Fighter (1993, SEGA Model 1)から始まり、Saturnを代表する作品の一つであるVirtua Fighter 2 (1994, SEGA Model 2, Saturn)へ続いた。
+
+シリーズはVirtua Fighter 3 (1996, SEGA Model 3, Dreamcast)で高低差のあるステージと回避動作を加え、Virtua Fighter 4 (2001, NAOMI 2, PS2)では深いトレーニング要素とアーケードシーンで知られるようになった。
+
+後のバージョンにはVirtua Fighter 5 (2006, Lindbergh, PS3, Xbox 360)、Virtua Fighter 5 Final Showdown (2010, Lindbergh, PS3, Xbox 360)、Virtua Fighter 5 Ultimate Showdown (2021, PS4)があり、精度、タイミング、プレイヤースキルを重視するシリーズ性を保っている。</CustomColDescription>
+
+</variables>
+</theme>

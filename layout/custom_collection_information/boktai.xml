@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Boktai</CustomColName>
+
+<CustomColReleaseDate>2003</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Boktai is a portable action-RPG series created by Hideo Kojima and published by Konami, first released in 2003 on Game Boy Advance. It became especially known for its built-in solar sensor, which made sunlight part of the gameplay itself.
+
+The series includes Boktai: The Sun is in Your Hand (2003) and Boktai 2: Solar Boy Django (2004) on Game Boy Advance, the Japan-only Boktai 3: Sabata's Counterattack (2005), and Lunar Knights (2006) on Nintendo DS, which continued the same universe with a revised format. The games combine action, exploration, and vampire-hunting themes, with the Game Boy Advance entries remaining the most distinctive and representative of the series.</CustomColDescription>
+
+<CustomColDescription lang="pl">Boktai to przenośna seria action-RPG stworzona przez Hideo Kojimę i wydana przez Konami, zapoczątkowana w 2003 roku na Game Boy Advance. Seria zasłynęła szczególnie dzięki wbudowanemu czujnikowi światła słonecznego, który uczynił prawdziwe słońce częścią rozgrywki.
+
+Seria obejmuje Boktai: The Sun is in Your Hand (2003) i Boktai 2: Solar Boy Django (2004) na Game Boy Advance, wydane tylko w Japonii Boktai 3: Sabata's Counterattack (2005) oraz Lunar Knights (2006) na Nintendo DS, które kontynuowało to samo uniwersum w zmienionej formule. Gry łączą akcję, eksplorację i motywy polowania na wampiry, a odsłony z Game Boy Advance pozostają najbardziej charakterystyczne dla serii.</CustomColDescription>
+
+<CustomColDescription lang="ru">Boktai - это портативная серия action-RPG, созданная Хидео Кодзимой и изданная Konami, начавшаяся в 2003 году на Game Boy Advance. Она особенно известна встроенным солнечным датчиком, который сделал реальный солнечный свет частью игрового процесса.
+
+В серию входят Boktai: The Sun is in Your Hand (2003) и Boktai 2: Solar Boy Django (2004) для Game Boy Advance, выпущенная только в Японии Boktai 3: Sabata's Counterattack (2005), а также Lunar Knights (2006) для Nintendo DS, продолжившая ту же вселенную в изменённом формате. Игры сочетают экшен, исследование и темы охоты на вампиров, а части для Game Boy Advance остаются самыми характерными для серии.</CustomColDescription>
+
+<CustomColDescription lang="es">Boktai es una serie portátil de action-RPG creada por Hideo Kojima y publicada por Konami, lanzada por primera vez en 2003 para Game Boy Advance. Se hizo especialmente conocida por su sensor solar incorporado, que convertía la luz del sol en parte de la jugabilidad.
+
+La serie incluye Boktai: The Sun is in Your Hand (2003) y Boktai 2: Solar Boy Django (2004) en Game Boy Advance, el exclusivo japonés Boktai 3: Sabata's Counterattack (2005), y Lunar Knights (2006) en Nintendo DS, que continuó el mismo universo con un formato revisado. Los juegos combinan acción, exploración y temática de caza de vampiros, y las entregas de Game Boy Advance siguen siendo las más representativas de la serie.</CustomColDescription>
+
+<CustomColDescription lang="de">Boktai ist eine portable Action-RPG-Reihe von Hideo Kojima, die von Konami veröffentlicht wurde und 2003 auf dem Game Boy Advance begann. Besonders bekannt wurde sie durch ihren eingebauten Sonnensensor, der echtes Sonnenlicht in das Spielprinzip einband.
+
+Zur Serie gehören Boktai: The Sun is in Your Hand (2003) und Boktai 2: Solar Boy Django (2004) für Game Boy Advance, das nur in Japan erschienene Boktai 3: Sabata's Counterattack (2005) sowie Lunar Knights (2006) für Nintendo DS, das dasselbe Universum in überarbeiteter Form fortsetzte. Die Spiele verbinden Action, Erkundung und Vampirjagd-Themen, wobei die Game-Boy-Advance-Teile die markantesten Vertreter der Reihe bleiben.</CustomColDescription>
+
+<CustomColDescription lang="fr">Boktai est une série portable d’action-RPG créée par Hideo Kojima et publiée par Konami, sortie pour la première fois en 2003 sur Game Boy Advance. Elle est surtout connue pour son capteur solaire intégré, qui faisait de la lumière du soleil un élément direct du gameplay.
+
+La série comprend Boktai: The Sun is in Your Hand (2003) et Boktai 2: Solar Boy Django (2004) sur Game Boy Advance, le japonais exclusif Boktai 3: Sabata's Counterattack (2005), ainsi que Lunar Knights (2006) sur Nintendo DS, qui prolonge le même univers sous une forme révisée. Les jeux mêlent action, exploration et chasse aux vampires, et les épisodes Game Boy Advance restent les plus représentatifs de la série.</CustomColDescription>
+
+<CustomColDescription lang="it">Boktai è una serie portatile action-RPG creata da Hideo Kojima e pubblicata da Konami, uscita per la prima volta nel 2003 su Game Boy Advance. È diventata particolarmente nota per il sensore solare integrato, che rendeva la luce del sole una parte diretta del gameplay.
+
+La serie include Boktai: The Sun is in Your Hand (2003) e Boktai 2: Solar Boy Django (2004) per Game Boy Advance, l'esclusiva giapponese Boktai 3: Sabata's Counterattack (2005) e Lunar Knights (2006) per Nintendo DS, che ha continuato lo stesso universo con una formula rivista. I giochi combinano azione, esplorazione e temi di caccia ai vampiri, con gli episodi per Game Boy Advance che restano i più rappresentativi della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Boktai é uma série portátil de action-RPG criada por Hideo Kojima e publicada pela Konami, lançada pela primeira vez em 2003 para Game Boy Advance. Ficou especialmente conhecida pelo sensor solar embutido, que tornava a luz do sol parte direta da jogabilidade.
+
+A série inclui Boktai: The Sun is in Your Hand (2003) e Boktai 2: Solar Boy Django (2004) no Game Boy Advance, o exclusivo japonês Boktai 3: Sabata's Counterattack (2005), e Lunar Knights (2006) no Nintendo DS, que continuou o mesmo universo com um formato revisto. Os jogos combinam ação, exploração e temas de caça a vampiros, com os títulos de Game Boy Advance permanecendo como os mais representativos da série.</CustomColDescription>
+
+<CustomColDescription lang="nl">Boktai is een draagbare action-RPG-reeks gecreëerd door Hideo Kojima en uitgegeven door Konami, voor het eerst uitgebracht in 2003 op de Game Boy Advance. De reeks werd vooral bekend door de ingebouwde zonnesensor, waardoor echt zonlicht deel uitmaakte van de gameplay.
+
+De serie omvat Boktai: The Sun is in Your Hand (2003) en Boktai 2: Solar Boy Django (2004) op Game Boy Advance, het Japan-exclusieve Boktai 3: Sabata's Counterattack (2005), en Lunar Knights (2006) op Nintendo DS, dat hetzelfde universum in aangepaste vorm voortzette. De games combineren actie, verkenning en vampierjacht-thema's, waarbij de Game Boy Advance-delen de meest representatieve titels van de reeks blijven.</CustomColDescription>
+
+<CustomColDescription lang="ja">Boktaiは、小島秀夫が手がけ、Konamiが発売した携帯型アクションRPGシリーズで、2003年にGame Boy Advanceで初めて登場しました。太陽光センサーを内蔵し、現実の太陽の光をゲームプレイに取り込んだ点で特に知られています。
+
+シリーズには、Game Boy AdvanceのBoktai: The Sun is in Your Hand（2003年）とBoktai 2: Solar Boy Django（2004年）、日本のみで発売されたBoktai 3: Sabata's Counterattack（2005年）、そして同じ世界観を引き継ぎつつ形式を変えたNintendo DSのLunar Knights（2006年）が含まれます。作品は、アクション、探索、吸血鬼狩りの要素を組み合わせており、特にGame Boy Advanceの作品群がシリーズを代表する存在です。</CustomColDescription>
+
+</variables>
+</theme>

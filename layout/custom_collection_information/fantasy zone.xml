@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Fantasy Zone</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Fantasy Zone is a SEGA cute 'em up series that began with Fantasy Zone (1986) in arcades on Sega System 16A, then continued with Fantasy Zone II: The Tears of Opa-Opa (1987), Fantasy Zone: The Maze / Opa Opa (1987), Fantasy Zone Gear (1991) and Super Fantasy Zone (1992) on Mega Drive. Its central figure is Opa-Opa, and the series became one of SEGA's earliest mascot-driven game lines.
+
+The series is mainly remembered for its bright pastel style, free-scrolling stages, shop system and mix of cute visuals with shoot 'em up action, making it one of the defining early examples of the "cute 'em up" style.</CustomColDescription>
+
+<CustomColDescription lang="fr">Fantasy Zone est une série de cute 'em up de SEGA commencée avec Fantasy Zone (1986) en arcade sur Sega System 16A, puis poursuivie avec Fantasy Zone II: The Tears of Opa-Opa (1987), Fantasy Zone: The Maze / Opa Opa (1987), Fantasy Zone Gear (1991) et Super Fantasy Zone (1992) sur Mega Drive. Sa figure centrale est Opa-Opa, et la série est devenue l'une des premières grandes lignées de jeux à mascotte de SEGA.
+
+La série est surtout retenue pour son style pastel très coloré, ses stages à défilement libre, son système de boutique et son mélange de visuels mignons avec de l'action shoot 'em up, ce qui en fait l'un des exemples fondateurs du style "cute 'em up".</CustomColDescription>
+
+<CustomColDescription lang="es">Fantasy Zone es una serie de cute 'em up de SEGA iniciada con Fantasy Zone (1986) en arcades sobre Sega System 16A, y continuada con Fantasy Zone II: The Tears of Opa-Opa (1987), Fantasy Zone: The Maze / Opa Opa (1987), Fantasy Zone Gear (1991) y Super Fantasy Zone (1992) en Mega Drive. Su figura central es Opa-Opa, y la serie se convirtió en una de las primeras líneas de juegos de SEGA basadas en una mascota.
+
+La serie se recuerda sobre todo por su brillante estilo pastel, sus fases de desplazamiento libre, su sistema de tienda y su mezcla de visuales adorables con acción shoot 'em up, lo que la convierte en uno de los primeros ejemplos definitorios del estilo "cute 'em up".</CustomColDescription>
+
+<CustomColDescription lang="it">Fantasy Zone è una serie di cute 'em up di SEGA iniziata con Fantasy Zone (1986) nelle sale giochi su Sega System 16A, poi proseguita con Fantasy Zone II: The Tears of Opa-Opa (1987), Fantasy Zone: The Maze / Opa Opa (1987), Fantasy Zone Gear (1991) e Super Fantasy Zone (1992) su Mega Drive. La sua figura centrale è Opa-Opa, e la serie è diventata una delle prime linee di giochi SEGA basate su una mascotte.
+
+La serie è ricordata soprattutto per il suo brillante stile pastello, gli stage a scorrimento libero, il sistema di negozio e la miscela di visuali carine con azione shoot 'em up, rendendola uno dei primi esempi fondamentali dello stile "cute 'em up".</CustomColDescription>
+
+<CustomColDescription lang="pt">Fantasy Zone é uma série de cute 'em up da SEGA iniciada com Fantasy Zone (1986) nos arcades em Sega System 16A, e depois continuada com Fantasy Zone II: The Tears of Opa-Opa (1987), Fantasy Zone: The Maze / Opa Opa (1987), Fantasy Zone Gear (1991) e Super Fantasy Zone (1992) na Mega Drive. A sua figura central é Opa-Opa, e a série tornou-se uma das primeiras grandes linhas de jogos de mascote da SEGA.
+
+A série é sobretudo lembrada pelo seu estilo pastel muito colorido, pelas fases de deslocamento livre, pelo sistema de loja e pela mistura de visuais adoráveis com ação shoot 'em up, fazendo dela um dos primeiros exemplos definidores do estilo "cute 'em up".</CustomColDescription>
+
+<CustomColDescription lang="de">Fantasy Zone ist eine Cute-'em-up-Reihe von SEGA, die mit Fantasy Zone (1986) in den Arcades auf Sega System 16A begann und später mit Fantasy Zone II: The Tears of Opa-Opa (1987), Fantasy Zone: The Maze / Opa Opa (1987), Fantasy Zone Gear (1991) und Super Fantasy Zone (1992) auf Mega Drive fortgesetzt wurde. Ihre zentrale Figur ist Opa-Opa, und die Reihe wurde zu einer der frühesten maskottchengetriebenen Spielreihen von SEGA.
+
+Die Reihe ist vor allem für ihren hellen Pastellstil, ihre frei scrollenden Stages, ihr Shop-System und ihre Mischung aus niedlichen Bildern und Shoot-'em-up-Action bekannt und gilt als eines der prägenden frühen Beispiele des "Cute-'em-up"-Stils.</CustomColDescription>
+
+<CustomColDescription lang="ru">Fantasy Zone - это серия cute 'em up от SEGA, начавшаяся с Fantasy Zone (1986) в аркадах на Sega System 16A, а затем продолженная в Fantasy Zone II: The Tears of Opa-Opa (1987), Fantasy Zone: The Maze / Opa Opa (1987), Fantasy Zone Gear (1991) и Super Fantasy Zone (1992) на Mega Drive. Центральной фигурой серии является Opa-Opa, и она стала одной из самых ранних маскот-ориентированных игровых линеек SEGA.
+
+Серия прежде всего запомнилась своим ярким пастельным стилем, свободно прокручивающимися stage, системой магазина и сочетанием милой визуальной подачи с shoot 'em up-экшеном, став одним из определяющих ранних примеров стиля "cute 'em up".</CustomColDescription>
+
+<CustomColDescription lang="pl">Fantasy Zone to seria cute 'em up od SEGA, zapoczątkowana przez Fantasy Zone (1986) w salonach arcade na Sega System 16A, a następnie rozwinięta w Fantasy Zone II: The Tears of Opa-Opa (1987), Fantasy Zone: The Maze / Opa Opa (1987), Fantasy Zone Gear (1991) i Super Fantasy Zone (1992) na Mega Drive. Jej centralną postacią jest Opa-Opa, a seria stała się jedną z najwcześniejszych linii gier SEGA opartych na mascocie.
+
+Seria jest przede wszystkim pamiętana za jasny pastelowy styl, swobodnie przewijane etapy, system sklepu i połączenie uroczej oprawy z akcją shoot 'em up, co czyni ją jednym z najwcześniejszych definiujących przykładów stylu "cute 'em up".</CustomColDescription>
+
+<CustomColDescription lang="nl">Fantasy Zone is een cute 'em up-reeks van SEGA die begon met Fantasy Zone (1986) in de arcades op Sega System 16A en later werd voortgezet met Fantasy Zone II: The Tears of Opa-Opa (1987), Fantasy Zone: The Maze / Opa Opa (1987), Fantasy Zone Gear (1991) en Super Fantasy Zone (1992) op Mega Drive. De centrale figuur is Opa-Opa, en de reeks werd een van SEGA's vroegste gamelijnen rond een mascotte.
+
+De reeks wordt vooral herinnerd om haar heldere pastelstijl, vrij scrollende levels, shopsysteem en mix van schattige visuals met shoot 'em up-actie, waardoor ze een van de bepalende vroege voorbeelden van de "cute 'em up"-stijl werd.</CustomColDescription>
+
+<CustomColDescription lang="ja">Fantasy Zoneは、1986年のアーケード作品Fantasy ZoneをSega System 16Aでスタート地点とし、その後Fantasy Zone II: The Tears of Opa-Opa (1987)、Fantasy Zone: The Maze / Opa Opa (1987)、Fantasy Zone Gear (1991)、そしてMega DriveのSuper Fantasy Zone (1992) へと続いたSEGAのcute 'em upシリーズです。中心キャラクターはOpa-Opaで、シリーズはSEGA初期を代表するマスコット系ゲームラインのひとつになりました。
+
+このシリーズは、明るいパステル調の作風、自由スクロールのステージ、ショップシステム、そしてかわいい見た目とshoot 'em upアクションの組み合わせで主に知られており、"cute 'em up"スタイルを代表する初期の重要作のひとつと見なされています。</CustomColDescription>
+
+</variables>
+</theme>

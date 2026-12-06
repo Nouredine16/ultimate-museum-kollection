@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Thomas the Tank Engine</CustomColName>
+
+<CustomColReleaseDate>1946</CustomColReleaseDate>
+
+<CustomColManufacturer>Edmund Ward</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Thomas the Tank Engine games adapt the British children's railway books and TV series, centered on Thomas, his friends and simple train-based tasks on the Island of Sodor. Early releases include Thomas the Tank Engine (1990, Commodore 64, ZX Spectrum, Amstrad CPC) and Thomas the Tank Engine &amp; Friends (1993, SNES, Mega Drive).
+
+Later entries include Thomas &amp; Friends: The Great Festival Adventure (1999, PC), Thomas &amp; Friends: Building the New Line (2002, PC), Thomas &amp; Friends: Hero of the Rails (2009, Nintendo DS, Wii) and Thomas &amp; Friends: Steaming Around Sodor (2010, Nintendo DS), aimed mainly at young players.</CustomColDescription>
+
+<CustomColDescription lang="fr">Les jeux Thomas the Tank Engine adaptent les livres ferroviaires britanniques pour enfants et la série télévisée, centrés sur Thomas, ses amis et des tâches simples liées aux trains sur l'île de Sodor. Les premières sorties incluent Thomas the Tank Engine (1990, Commodore 64, ZX Spectrum, Amstrad CPC) et Thomas the Tank Engine &amp; Friends (1993, SNES, Mega Drive).
+
+Les épisodes suivants incluent Thomas &amp; Friends: The Great Festival Adventure (1999, PC), Thomas &amp; Friends: Building the New Line (2002, PC), Thomas &amp; Friends: Hero of the Rails (2009, Nintendo DS, Wii) et Thomas &amp; Friends: Steaming Around Sodor (2010, Nintendo DS), principalement destinés aux jeunes joueurs.</CustomColDescription>
+
+<CustomColDescription lang="es">Los juegos de Thomas the Tank Engine adaptan los libros ferroviarios infantiles británicos y la serie de televisión, centrados en Thomas, sus amigos y tareas sencillas basadas en trenes en la isla de Sodor. Los primeros lanzamientos incluyen Thomas the Tank Engine (1990, Commodore 64, ZX Spectrum, Amstrad CPC) y Thomas the Tank Engine &amp; Friends (1993, SNES, Mega Drive).
+
+Las entregas posteriores incluyen Thomas &amp; Friends: The Great Festival Adventure (1999, PC), Thomas &amp; Friends: Building the New Line (2002, PC), Thomas &amp; Friends: Hero of the Rails (2009, Nintendo DS, Wii) y Thomas &amp; Friends: Steaming Around Sodor (2010, Nintendo DS), dirigidas principalmente a jugadores jóvenes.</CustomColDescription>
+
+<CustomColDescription lang="it">I giochi di Thomas the Tank Engine adattano i libri ferroviari britannici per bambini e la serie televisiva, incentrati su Thomas, i suoi amici e semplici compiti legati ai treni sull'isola di Sodor. Le prime uscite includono Thomas the Tank Engine (1990, Commodore 64, ZX Spectrum, Amstrad CPC) e Thomas the Tank Engine &amp; Friends (1993, SNES, Mega Drive).
+
+Gli episodi successivi includono Thomas &amp; Friends: The Great Festival Adventure (1999, PC), Thomas &amp; Friends: Building the New Line (2002, PC), Thomas &amp; Friends: Hero of the Rails (2009, Nintendo DS, Wii) e Thomas &amp; Friends: Steaming Around Sodor (2010, Nintendo DS), rivolti soprattutto ai giocatori più giovani.</CustomColDescription>
+
+<CustomColDescription lang="pt">Os jogos de Thomas the Tank Engine adaptam os livros ferroviários infantis britânicos e a série televisiva, centrados em Thomas, nos seus amigos e em tarefas simples baseadas em comboios na ilha de Sodor. Os primeiros lançamentos incluem Thomas the Tank Engine (1990, Commodore 64, ZX Spectrum, Amstrad CPC) e Thomas the Tank Engine &amp; Friends (1993, SNES, Mega Drive).
+
+As entradas posteriores incluem Thomas &amp; Friends: The Great Festival Adventure (1999, PC), Thomas &amp; Friends: Building the New Line (2002, PC), Thomas &amp; Friends: Hero of the Rails (2009, Nintendo DS, Wii) e Thomas &amp; Friends: Steaming Around Sodor (2010, Nintendo DS), destinadas principalmente a jogadores jovens.</CustomColDescription>
+
+<CustomColDescription lang="de">Die Spiele zu Thomas the Tank Engine adaptieren die britischen Kinder-Eisenbahnbücher und die TV-Serie, rund um Thomas, seine Freunde und einfache zugbasierte Aufgaben auf der Insel Sodor. Frühe Veröffentlichungen sind Thomas the Tank Engine (1990, Commodore 64, ZX Spectrum, Amstrad CPC) und Thomas the Tank Engine &amp; Friends (1993, SNES, Mega Drive).
+
+Spätere Einträge umfassen Thomas &amp; Friends: The Great Festival Adventure (1999, PC), Thomas &amp; Friends: Building the New Line (2002, PC), Thomas &amp; Friends: Hero of the Rails (2009, Nintendo DS, Wii) und Thomas &amp; Friends: Steaming Around Sodor (2010, Nintendo DS), hauptsächlich für junge Spieler gedacht.</CustomColDescription>
+
+<CustomColDescription lang="ru">Игры Thomas the Tank Engine адаптируют британские детские railway books и телесериал, сосредоточенные на Thomas, его друзьях и простых train-based задачах на острове Sodor. Среди ранних выпусков - Thomas the Tank Engine (1990, Commodore 64, ZX Spectrum, Amstrad CPC) и Thomas the Tank Engine &amp; Friends (1993, SNES, Mega Drive).
+
+Более поздние игры включают Thomas &amp; Friends: The Great Festival Adventure (1999, PC), Thomas &amp; Friends: Building the New Line (2002, PC), Thomas &amp; Friends: Hero of the Rails (2009, Nintendo DS, Wii) и Thomas &amp; Friends: Steaming Around Sodor (2010, Nintendo DS), в основном ориентированные на юных игроков.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gry Thomas the Tank Engine adaptują brytyjskie dziecięce książki kolejowe i serial telewizyjny, skupione na Thomas, jego przyjaciołach i prostych zadaniach pociągowych na wyspie Sodor. Wczesne wydania obejmują Thomas the Tank Engine (1990, Commodore 64, ZX Spectrum, Amstrad CPC) i Thomas the Tank Engine &amp; Friends (1993, SNES, Mega Drive).
+
+Późniejsze odsłony obejmują Thomas &amp; Friends: The Great Festival Adventure (1999, PC), Thomas &amp; Friends: Building the New Line (2002, PC), Thomas &amp; Friends: Hero of the Rails (2009, Nintendo DS, Wii) i Thomas &amp; Friends: Steaming Around Sodor (2010, Nintendo DS), skierowane głównie do młodych graczy.</CustomColDescription>
+
+<CustomColDescription lang="ja">Thomas the Tank Engineのゲームは、イギリスの子ども向け鉄道本とテレビシリーズを原作とし、Thomas、仲間たち、Sodor島でのシンプルな列車関連の作業を中心にしている。初期作品にはThomas the Tank Engine (1990, Commodore 64, ZX Spectrum, Amstrad CPC)とThomas the Tank Engine &amp; Friends (1993, SNES, Mega Drive)がある。
+
+後の作品にはThomas &amp; Friends: The Great Festival Adventure (1999, PC)、Thomas &amp; Friends: Building the New Line (2002, PC)、Thomas &amp; Friends: Hero of the Rails (2009, Nintendo DS, Wii)、Thomas &amp; Friends: Steaming Around Sodor (2010, Nintendo DS)があり、主に低年齢のプレイヤー向けに作られている。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Muramasa</CustomColName>
+
+<CustomColReleaseDate>2009</CustomColReleaseDate>
+
+<CustomColManufacturer>Marvelous Entertainment</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<!-- English, by default -->
+<CustomColDescription>Muramasa is a 2D action role-playing series developed by Vanillaware and published by Marvelous Entertainment. It debuted with Muramasa: The Demon Blade (2009, Wii), blending fast-paced sword combat with hand-painted visuals inspired by Japanese mythology and the Edo period.
+
+The series continued with Muramasa Rebirth (2013, PS Vita), an enhanced version featuring refined gameplay, high-resolution artwork, and four downloadable story campaigns introducing new playable characters and legendary cursed blades.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Muramasa est une série d'action-RPG en 2D développée par Vanillaware et éditée par Marvelous Entertainment. Elle débute avec Muramasa: The Demon Blade (2009, Wii), mêlant des combats au sabre rapides à des décors peints à la main inspirés de la mythologie japonaise et de l'époque d'Edo.
+
+La série se poursuit avec Muramasa Rebirth (2013, PS Vita), une version enrichie proposant un gameplay amélioré, des graphismes en haute résolution et quatre campagnes téléchargeables introduisant de nouveaux personnages jouables et des lames maudites légendaires.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Muramasa es una serie de juegos de rol de acción en 2D desarrollada por Vanillaware y publicada por Marvelous Entertainment. Debutó con Muramasa: The Demon Blade (2009, Wii), combinando rápidos combates con espada y escenarios pintados a mano inspirados en la mitología japonesa y el período Edo.
+
+La serie continuó con Muramasa Rebirth (2013, PS Vita), una versión mejorada con jugabilidad refinada, gráficos en alta resolución y cuatro campañas descargables que incorporan nuevos personajes jugables y legendarias espadas malditas.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Muramasa è una serie di giochi di ruolo d'azione in 2D sviluppata da Vanillaware e pubblicata da Marvelous Entertainment. Ha debuttato con Muramasa: The Demon Blade (2009, Wii), combinando rapidi combattimenti con la spada e scenari dipinti a mano ispirati alla mitologia giapponese e al periodo Edo.
+
+La serie è proseguita con Muramasa Rebirth (2013, PS Vita), una versione migliorata con gameplay rifinito, grafica ad alta risoluzione e quattro campagne scaricabili che introducono nuovi personaggi giocabili e leggendarie lame maledette.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Muramasa é uma série de RPG de ação em 2D desenvolvida pela Vanillaware e publicada pela Marvelous Entertainment. Estreou com Muramasa: The Demon Blade (2009, Wii), combinando combates rápidos com espada e visuais pintados à mão inspirados na mitologia japonesa e no período Edo.
+
+A série continuou com Muramasa Rebirth (2013, PS Vita), uma versão melhorada com jogabilidade refinada, gráficos em alta resolução e quatro campanhas adicionais descarregáveis que introduzem novas personagens jogáveis e lendárias espadas amaldiçoadas.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Muramasa ist eine 2D-Action-Rollenspielreihe von Vanillaware, die von Marvelous Entertainment veröffentlicht wurde. Sie begann mit Muramasa: The Demon Blade (2009, Wii) und verbindet schnelle Schwertkämpfe mit handgemalten Grafiken, die von der japanischen Mythologie und der Edo-Zeit inspiriert sind.
+
+Die Reihe wurde mit Muramasa Rebirth (2013, PS Vita) fortgesetzt, einer erweiterten Version mit verbessertem Gameplay, hochauflösender Grafik und vier herunterladbaren Zusatzkampagnen mit neuen spielbaren Figuren und legendären verfluchten Klingen.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Muramasa — серия двухмерных ролевых экшенов, разработанная Vanillaware и изданная Marvelous Entertainment. Она дебютировала с Muramasa: The Demon Blade (2009, Wii), сочетая динамичные бои на мечах с рисованной вручную графикой, вдохновлённой японской мифологией и эпохой Эдо.
+
+Серия получила продолжение в Muramasa Rebirth (2013, PS Vita) — расширенной версии с улучшенным игровым процессом, графикой высокого разрешения и четырьмя загружаемыми сюжетными кампаниями, представляющими новых игровых персонажей и легендарные проклятые клинки.</CustomColDescription>
+
+</variables>
+</theme>
+

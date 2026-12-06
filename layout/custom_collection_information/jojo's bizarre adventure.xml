@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>JoJo's Bizarre Adventure</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Shueisha</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>JoJo’s Bizarre Adventure games span several distinct adaptations, with the core titles being Capcom’s arcade fighters JoJo’s Bizarre Adventure (1998) and JoJo’s Bizarre Adventure: Heritage for the Future (1999) on CPS-3, later ported to PlayStation and Dreamcast. The series is especially known in games for its Stand-based battles, exaggerated style and close ties to specific manga arcs.
+
+Other notable entries include JoJo’s Bizarre Adventure (1993) on Super Famicom and GioGio’s Bizarre Adventure (2002) on PS2, each tied to a different part of the manga rather than a single continuous game formula.</CustomColDescription>
+
+<CustomColDescription lang="fr">Les jeux JoJo’s Bizarre Adventure couvrent plusieurs adaptations distinctes, avec comme titres centraux les jeux de combat arcade de Capcom JoJo’s Bizarre Adventure (1998) et JoJo’s Bizarre Adventure: Heritage for the Future (1999) sur CPS-3, plus tard portés sur PlayStation et Dreamcast. La série est surtout connue en jeu vidéo pour ses combats basés sur les Stands, son style outrancier et ses liens étroits avec des arcs précis du manga.
+
+Parmi les autres titres notables figurent JoJo’s Bizarre Adventure (1993) sur Super Famicom et GioGio’s Bizarre Adventure (2002) sur PS2, chacun lié à une partie différente du manga plutôt qu’à une formule de jeu continue.</CustomColDescription>
+
+<CustomColDescription lang="es">Los juegos de JoJo’s Bizarre Adventure abarcan varias adaptaciones distintas, con los títulos centrales siendo los arcades de lucha de Capcom JoJo’s Bizarre Adventure (1998) y JoJo’s Bizarre Adventure: Heritage for the Future (1999) en CPS-3, más tarde llevados a PlayStation y Dreamcast. La serie es especialmente conocida en videojuegos por sus combates basados en Stands, su estilo exagerado y su estrecha relación con arcos concretos del manga.
+
+Otros títulos destacados incluyen JoJo’s Bizarre Adventure (1993) en Super Famicom y GioGio’s Bizarre Adventure (2002) en PS2, cada uno ligado a una parte distinta del manga en lugar de una fórmula continua.</CustomColDescription>
+
+<CustomColDescription lang="it">I giochi di JoJo’s Bizarre Adventure coprono diverse adattazioni distinte, con i titoli centrali rappresentati dai picchiaduro arcade di Capcom JoJo’s Bizarre Adventure (1998) e JoJo’s Bizarre Adventure: Heritage for the Future (1999) su CPS-3, poi convertiti su PlayStation e Dreamcast. La serie è particolarmente nota nei videogiochi per i combattimenti basati sugli Stand, lo stile esagerato e il forte legame con specifici archi del manga.
+
+Tra gli altri titoli rilevanti ci sono JoJo’s Bizarre Adventure (1993) su Super Famicom e GioGio’s Bizarre Adventure (2002) su PS2, ciascuno legato a una parte diversa del manga invece che a una formula continua.</CustomColDescription>
+
+<CustomColDescription lang="pt">Os jogos de JoJo’s Bizarre Adventure abrangem várias adaptações distintas, com os títulos centrais sendo os jogos de luta arcade da Capcom JoJo’s Bizarre Adventure (1998) e JoJo’s Bizarre Adventure: Heritage for the Future (1999) no CPS-3, depois levados para PlayStation e Dreamcast. A série é especialmente conhecida nos videogames por suas batalhas baseadas em Stands, seu estilo exagerado e sua forte ligação com arcos específicos do mangá.
+
+Outros títulos notáveis incluem JoJo’s Bizarre Adventure (1993) no Super Famicom e GioGio’s Bizarre Adventure (2002) no PS2, cada um ligado a uma parte diferente do mangá em vez de uma fórmula contínua.</CustomColDescription>
+
+<CustomColDescription lang="de">Die JoJo’s-Bizarre-Adventure-Spiele umfassen mehrere unterschiedliche Adaptionen, wobei Capcoms Arcade-Prügelspiele JoJo’s Bizarre Adventure (1998) und JoJo’s Bizarre Adventure: Heritage for the Future (1999) auf CPS-3 die zentralen Titel sind und später für PlayStation und Dreamcast umgesetzt wurden. Die Reihe ist in Spielen besonders für ihre Stand-basierten Kämpfe, ihren überzeichneten Stil und die enge Bindung an bestimmte Manga-Handlungsbögen bekannt.
+
+Weitere wichtige Titel sind JoJo’s Bizarre Adventure (1993) für Super Famicom und GioGio’s Bizarre Adventure (2002) für PS2, die jeweils auf einen anderen Teil des Mangas bezogen sind statt auf eine durchgehende Spielformel.</CustomColDescription>
+
+<CustomColDescription lang="ru">Игры JoJo’s Bizarre Adventure охватывают несколько разных адаптаций, а центральными считаются аркадные файтинги Capcom JoJo’s Bizarre Adventure (1998) и JoJo’s Bizarre Adventure: Heritage for the Future (1999) на CPS-3, позднее перенесённые на PlayStation и Dreamcast. Серия особенно известна в играх своими боями на основе Stand, преувеличенным стилем и тесной связью с конкретными сюжетными арками манги.
+
+Среди других заметных игр - JoJo’s Bizarre Adventure (1993) на Super Famicom и GioGio’s Bizarre Adventure (2002) на PS2, каждая из которых связана с разной частью манги, а не с единой игровой формулой.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gry JoJo’s Bizarre Adventure obejmują kilka odmiennych adaptacji, a ich trzon stanowią bijatyki arcade firmy Capcom, JoJo’s Bizarre Adventure (1998) i JoJo’s Bizarre Adventure: Heritage for the Future (1999) na CPS-3, później przeniesione na PlayStation i Dreamcast. Seria jest szczególnie znana w grach z walk opartych na Standach, przesadzonego stylu i ścisłego powiązania z konkretnymi częściami mangi.
+
+Do innych ważnych tytułów należą JoJo’s Bizarre Adventure (1993) na Super Famicom oraz GioGio’s Bizarre Adventure (2002) na PS2, z których każdy odnosi się do innej części mangi zamiast do jednej ciągłej formuły rozgrywki.</CustomColDescription>
+
+<CustomColDescription lang="ja">JoJo’s Bizarre Adventure のゲームは複数の異なるアダプテーションで構成されており、中心となるのは Capcom のアーケード格闘ゲーム JoJo’s Bizarre Adventure (1998) と JoJo’s Bizarre Adventure: Heritage for the Future (1999) です。これらは CPS-3 で稼働し、その後 PlayStation と Dreamcast に移植されました。シリーズは、Stand を軸にしたバトル、誇張された作風、そして漫画の特定の部との強い結び付きで知られています。
+
+そのほかの代表作としては、Super Famicom の JoJo’s Bizarre Adventure (1993) と PS2 の GioGio’s Bizarre Adventure (2002) があり、どちらもひとつの連続したゲーム形式ではなく、それぞれ異なる部を題材にしています。</CustomColDescription>
+
+</variables>
+</theme>

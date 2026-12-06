@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>P-47 / P47 Thunderbolt</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Jaleco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>P-47 is a Jaleco shoot ’em up line built around World War II aircraft combat, horizontal scrolling action, and straightforward arcade firepower rather than complex military simulation. First defined by P-47: The Phantom Fighter in 1988, it became one of the better-known military shooters on Jaleco hardware and later continued through a small number of follow-ups rather than a long-running major franchise.
+
+Its main titles are P-47: The Phantom Fighter / P47 Thunderbolt (1988, Arcade, later many home versions), P-47 Aces (1995, Arcade), and the later revived Mega Drive release P-47 II: The Freedom Star. The original game remains the clear reference point for the name, while P-47 Aces is the main arcade sequel and the other major landmark of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">P-47 est une série de shoot ’em up de Jaleco construite autour du combat aérien de la Seconde Guerre mondiale, de l’action à défilement horizontal, et d’une puissance de feu arcade directe plutôt que d’une simulation militaire complexe. Définie d’abord par P-47: The Phantom Fighter en 1988, elle est devenue l’un des shooters militaires les plus connus du hardware Jaleco avant de se poursuivre à travers un petit nombre de suites plutôt qu’une grande franchise de longue durée.
+
+Ses principaux titres sont P-47: The Phantom Fighter / P47 Thunderbolt (1988, Arcade, puis de nombreuses versions domestiques), P-47 Aces (1995, Arcade), ainsi que la sortie plus tardive relancée sur Mega Drive P-47 II: The Freedom Star. Le jeu d’origine reste la référence la plus claire du nom, tandis que P-47 Aces constitue la suite arcade principale et l’autre grand repère de la série.</CustomColDescription>
+
+<CustomColDescription lang="es">P-47 es una serie de shoot ’em up de Jaleco construida en torno al combate aéreo de la Segunda Guerra Mundial, la acción de desplazamiento horizontal y una potencia de fuego arcade directa más que a una simulación militar compleja. Definida primero por P-47: The Phantom Fighter en 1988, se convirtió en uno de los shooters militares más conocidos del hardware de Jaleco y más tarde continuó con un pequeño número de secuelas en lugar de una gran franquicia de larga duración.
+
+Sus títulos principales son P-47: The Phantom Fighter / P47 Thunderbolt (1988, Arcade, más tarde muchas versiones domésticas), P-47 Aces (1995, Arcade), y el posterior relanzamiento para Mega Drive P-47 II: The Freedom Star. El juego original sigue siendo la referencia más clara del nombre, mientras que P-47 Aces es la secuela arcade principal y el otro gran hito de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">P-47 è una serie di shoot ’em up di Jaleco costruita attorno al combattimento aereo della Seconda Guerra Mondiale, all’azione a scorrimento orizzontale e a una potenza di fuoco arcade diretta più che a una complessa simulazione militare. Definita per la prima volta da P-47: The Phantom Fighter nel 1988, è diventata uno degli shooter militari più noti sull’hardware Jaleco, proseguendo poi con un piccolo numero di seguiti invece che come una grande franchise di lunga durata.
+
+I suoi titoli principali sono P-47: The Phantom Fighter / P47 Thunderbolt (1988, Arcade, poi molte versioni domestiche), P-47 Aces (1995, Arcade), e la successiva uscita rilanciata su Mega Drive P-47 II: The Freedom Star. Il gioco originale resta il punto di riferimento più chiaro del nome, mentre P-47 Aces è il principale seguito arcade e l’altro grande punto di riferimento della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">P-47 é uma série de shoot ’em up da Jaleco construída em torno do combate aéreo da Segunda Guerra Mundial, da ação de deslocamento horizontal e de poder de fogo arcade direto em vez de uma simulação militar complexa. Definida primeiro por P-47: The Phantom Fighter em 1988, tornou-se uma das séries de shooters militares mais conhecidas no hardware da Jaleco e depois continuou com um pequeno número de sequelas em vez de uma grande franquia de longa duração.
+
+Os seus títulos principais são P-47: The Phantom Fighter / P47 Thunderbolt (1988, Arcade, mais tarde muitas versões domésticas), P-47 Aces (1995, Arcade), e o posterior lançamento revivido para Mega Drive P-47 II: The Freedom Star. O jogo original continua a ser a referência mais clara do nome, enquanto P-47 Aces é a principal sequela arcade e o outro grande marco da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">P-47 ist eine Shoot-’em-up-Reihe von Jaleco, die auf Luftkämpfe des Zweiten Weltkriegs, horizontal scrollende Action und direkte Arcade-Feuerkraft statt auf komplexe Militärsimulation setzt. Mit P-47: The Phantom Fighter 1988 erstmals geprägt, wurde sie zu einer der bekannteren Militär-Shooter-Reihen auf Jaleco-Hardware und setzte sich später nur in einer kleinen Zahl von Nachfolgern fort statt als große langlebige Franchise.
+
+Zu den Haupttiteln gehören P-47: The Phantom Fighter / P47 Thunderbolt (1988, Arcade, später viele Heimversionen), P-47 Aces (1995, Arcade) und die spätere wiederbelebte Mega-Drive-Veröffentlichung P-47 II: The Freedom Star. Das Originalspiel bleibt der klarste Bezugspunkt des Namens, während P-47 Aces die wichtigste Arcade-Fortsetzung und der andere große Meilenstein der Reihe ist.</CustomColDescription>
+
+<CustomColDescription lang="ru">P-47 - это серия shoot ’em up от Jaleco, построенная вокруг воздушных боёв Второй мировой войны, горизонтального скроллинга и прямой аркадной огневой мощи, а не сложной военной симуляции. Впервые оформившись с P-47: The Phantom Fighter в 1988 году, она стала одной из наиболее известных военных shooter-серий на железе Jaleco и позже продолжилась лишь небольшим числом продолжений вместо долгой крупной франшизы.
+
+Её основные игры - P-47: The Phantom Fighter / P47 Thunderbolt (1988, Arcade, позже многие домашние версии), P-47 Aces (1995, Arcade), а также более поздний возрождённый релиз для Mega Drive P-47 II: The Freedom Star. Оригинальная игра остаётся самым ясным ориентиром для этого названия, тогда как P-47 Aces является главным аркадным продолжением и другим крупным ориентиром этой линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">P-47 to seria shoot ’em up od Jaleco oparta na powietrznych walkach z okresu II wojny światowej, poziomo przewijanej akcji i bezpośredniej zręcznościowej sile ognia zamiast złożonej symulacji wojskowej. Ukształtowana po raz pierwszy przez P-47: The Phantom Fighter w 1988 roku, stała się jedną z lepiej znanych militarnych serii shooterów na sprzęcie Jaleco, a później doczekała się tylko niewielkiej liczby kontynuacji zamiast dużej, długowiecznej franczyzy.
+
+Jej główne tytuły to P-47: The Phantom Fighter / P47 Thunderbolt (1988, Arcade, później wiele wersji domowych), P-47 Aces (1995, Arcade) oraz późniejszy wznowiony tytuł na Mega Drive P-47 II: The Freedom Star. Oryginalna gra pozostaje najczytelniejszym punktem odniesienia dla tej nazwy, podczas gdy P-47 Aces jest główną kontynuacją arcade i drugim dużym punktem odniesienia tej linii.</CustomColDescription>
+
+<CustomColDescription lang="ja">P-47は、複雑な軍事シミュレーションではなく、第二次世界大戦の航空戦、横スクロールアクション、そしてストレートなアーケード火力を軸にしたJalecoのshoot ’em upシリーズです。1988年のP-47: The Phantom Fighterによって形作られ、Jaleco基板を代表するミリタリー系シューティングのひとつとなりましたが、その後は大きく長く続くフランチャイズではなく、少数の続編で展開されました。
+
+主な作品は、P-47: The Phantom Fighter / P47 Thunderbolt (1988, Arcade、その後多くの家庭用版)、P-47 Aces (1995, Arcade)、そして後年にMega Drive向けとして復活したP-47 II: The Freedom Starです。初代作がこの名前のもっとも明確な代表作であり、P-47 Acesは主要なアーケード続編であり、もうひとつの大きな代表作でもあります。</CustomColDescription>
+
+</variables>
+</theme>

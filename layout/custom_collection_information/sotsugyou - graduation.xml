@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sotsugyou - Graduation</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Headroom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Sotsugyou - Graduation is a school-life raising simulation series built around guiding a class of girls through their final school year by managing study, discipline, stress and personal growth. It began with Sotsugyou - Graduation (1992, PC-9801), then expanded to Super CD-ROM², 3DO, FM Towns, X68000 and other Japanese computer and console formats.
+
+The main follow-up was Sotsugyou II - Neo Generation, which broadened the formula across PC Engine Super CD-ROM², PC-FX, PlayStation and Saturn, while later entries such as Sotsugyou R: Graduation Real kept the same graduation-management idea with new casts and updated presentation. Rather than a single one-game title, Sotsugyou - Graduation is best seen as one of Japan’s early classroom management simulation lines.</CustomColDescription>
+
+<CustomColDescription lang="fr">Sotsugyou - Graduation est une série de simulation de vie scolaire et de formation, construite autour de l’accompagnement d’une classe de jeunes filles pendant leur dernière année d’école, en gérant les études, la discipline, le stress et l’évolution personnelle. Elle a commencé avec Sotsugyou - Graduation (1992, PC-9801), puis s’est étendue au Super CD-ROM², à la 3DO, au FM Towns, au X68000 et à d’autres formats informatiques et consoles japonais.
+
+Sa suite principale est Sotsugyou II - Neo Generation, qui a élargi la formule sur PC Engine Super CD-ROM², PC-FX, PlayStation et Saturn, tandis que des épisodes ultérieurs comme Sotsugyou R: Graduation Real ont conservé la même idée de gestion de fin d’études avec de nouveaux casts et une présentation modernisée. Plus qu’un simple titre isolé, Sotsugyou - Graduation compte parmi les premières grandes séries japonaises de simulation de gestion de classe.</CustomColDescription>
+
+<CustomColDescription lang="es">Sotsugyou - Graduation es una serie de simulación escolar y de formación, construida alrededor de guiar a una clase de chicas durante su último año escolar mediante la gestión de estudios, disciplina, estrés y desarrollo personal. Comenzó con Sotsugyou - Graduation (1992, PC-9801), y luego se expandió a Super CD-ROM², 3DO, FM Towns, X68000 y otros formatos japoneses de ordenadores y consolas.
+
+La secuela principal fue Sotsugyou II - Neo Generation, que amplió la fórmula en PC Engine Super CD-ROM², PC-FX, PlayStation y Saturn, mientras que entregas posteriores como Sotsugyou R: Graduation Real mantuvieron la misma idea de gestión de graduación con nuevos repartos y una presentación actualizada. Más que un título aislado, Sotsugyou - Graduation puede verse como una de las primeras grandes líneas japonesas de simulación de gestión de aula.</CustomColDescription>
+
+<CustomColDescription lang="it">Sotsugyou - Graduation è una serie di simulazione scolastica e di crescita, costruita attorno al compito di guidare una classe di ragazze durante il loro ultimo anno di scuola gestendo studio, disciplina, stress e sviluppo personale. Iniziň con Sotsugyou - Graduation (1992, PC-9801), poi si espanse su Super CD-ROM², 3DO, FM Towns, X68000 e altri formati giapponesi per computer e console.
+
+Il seguito principale fu Sotsugyou II - Neo Generation, che ampliò la formula su PC Engine Super CD-ROM², PC-FX, PlayStation e Saturn, mentre episodi successivi come Sotsugyou R: Graduation Real mantennero la stessa idea di gestione della fine degli studi con nuovi cast e una presentazione aggiornata. Più che un semplice titolo isolato, Sotsugyou - Graduation è una delle prime grandi linee giapponesi di simulazione di gestione della classe.</CustomColDescription>
+
+<CustomColDescription lang="pt">Sotsugyou - Graduation é uma série de simulação escolar e de formação, construída em torno de orientar uma turma de raparigas durante o seu último ano letivo através da gestão dos estudos, da disciplina, do stress e do crescimento pessoal. Começou com Sotsugyou - Graduation (1992, PC-9801), e depois expandiu-se para Super CD-ROM², 3DO, FM Towns, X68000 e outros formatos japoneses de computadores e consolas.
+
+A continuação principal foi Sotsugyou II - Neo Generation, que alargou a fórmula a PC Engine Super CD-ROM², PC-FX, PlayStation e Saturn, enquanto entradas posteriores como Sotsugyou R: Graduation Real mantiveram a mesma ideia de gestão da graduação com novos elencos e apresentação atualizada. Mais do que um título isolado, Sotsugyou - Graduation pode ser visto como uma das primeiras grandes linhas japonesas de simulação de gestão de turma.</CustomColDescription>
+
+<CustomColDescription lang="de">Sotsugyou - Graduation ist eine Schul- und Raising-Simulationsreihe, die darauf aufbaut, eine Klasse von Schülerinnen durch ihr letztes Schuljahr zu führen, indem Lernen, Disziplin, Stress und persönliche Entwicklung verwaltet werden. Sie begann mit Sotsugyou - Graduation (1992, PC-9801) und erschien später auch für Super CD-ROM², 3DO, FM Towns, X68000 sowie weitere japanische Computer- und Konsolenformate.
+
+Der wichtigste Nachfolger war Sotsugyou II - Neo Generation, das die Formel auf PC Engine Super CD-ROM², PC-FX, PlayStation und Saturn ausweitete, während spätere Teile wie Sotsugyou R: Graduation Real dieselbe Abschluss-Management-Idee mit neuen Besetzungen und modernerer Präsentation beibehielten. Mehr als ein einzelner isolierter Titel gilt Sotsugyou - Graduation als eine der frühen japanischen Reihen des Klassenmanagement-Simulationsgenres.</CustomColDescription>
+
+<CustomColDescription lang="ru">Sotsugyou - Graduation - это серия школьных симуляторов и raising-игр, построенная вокруг руководства классом девушек в их последний учебный год через управление учёбой, дисциплиной, стрессом и личностным ростом. Она началась с Sotsugyou - Graduation (1992, PC-9801), а затем распространилась на Super CD-ROM², 3DO, FM Towns, X68000 и другие японские компьютерные и консольные форматы.
+
+Главным продолжением стала Sotsugyou II - Neo Generation, которая расширила формулу на PC Engine Super CD-ROM², PC-FX, PlayStation и Saturn, тогда как более поздние части, такие как Sotsugyou R: Graduation Real, сохранили ту же идею управления выпускным годом с новым составом персонажей и обновлённой подачей. Это не просто одиночный проект, а одна из ранних японских серий симуляторов управления классом.</CustomColDescription>
+
+<CustomColDescription lang="pl">Sotsugyou - Graduation to seria szkolnych symulacji i raising game, oparta na prowadzeniu klasy dziewcząt przez ich ostatni rok nauki poprzez zarządzanie nauką, dyscypliną, stresem i rozwojem osobistym. Zaczęła się od Sotsugyou - Graduation (1992, PC-9801), a później rozszerzyła się na Super CD-ROM², 3DO, FM Towns, X68000 i inne japońskie formaty komputerowe oraz konsolowe.
+
+Główną kontynuacją było Sotsugyou II - Neo Generation, które rozwinęło formułę na PC Engine Super CD-ROM², PC-FX, PlayStation i Saturn, a późniejsze odsłony, takie jak Sotsugyou R: Graduation Real, zachowały ten sam pomysł zarządzania rokiem ukończenia szkoły z nową obsadą i odświeżoną prezentacją. To nie tyle pojedynczy tytuł, co jedna z wczesnych japońskich serii symulacji zarządzania klasą.</CustomColDescription>
+
+<CustomColDescription lang="ja">Sotsugyou - Graduationは、女子生徒たちの最後の学年を導きながら、勉強、規律、ストレス、成長を管理していく学校生活育成シミュレーションシリーズです。Sotsugyou - Graduation (1992, PC-9801) から始まり、その後はSuper CD-ROM²、3DO、FM Towns、X68000など日本の各種コンピュータや家庭用機へ広がりました。
+
+主な続編はSotsugyou II - Neo Generationで、PC Engine Super CD-ROM²、PC-FX、PlayStation、Saturnへと展開し、その後のSotsugyou R: Graduation Realのような作品でも、新しい登場人物と更新された演出で同じ卒業管理の発想が受け継がれました。単発作品というより、Sotsugyou - Graduationは日本初期の学級運営シミュレーションの代表的な系統のひとつといえます。</CustomColDescription>
+
+</variables>
+</theme>

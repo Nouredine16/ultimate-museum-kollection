@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sunsoft</CustomColName>
+
+<CustomColReleaseDate>1978</CustomColReleaseDate>
+
+<CustomColManufacturer>Sunsoft</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Sunsoft was founded in Japan as the video game division of Sun Corporation, entering arcade and console publishing in the late 1970s and early 1980s. Early releases included Arabian (1983, arcade), Kangaroo (1982, arcade, licensed from Sun Electronics), Route-16 (1981, arcade) and Atlantis no Nazo (1986, NES).
+
+The company became especially known on NES and Game Boy through strong action, platform and licensed games, including Blaster Master (1988, NES), Batman: The Video Game (1989, NES), Journey to Silius (1990, NES), Gremlins 2: The New Batch (1990, NES) and Ufouria: The Saga / Hebereke (1991, NES).
+
+Sunsoft continued across SNES, Mega Drive, Game Boy and PlayStation with titles such as Aero the Acro-Bat (1993, SNES, Mega Drive), Mr. Gimmick (1992, NES), Zero the Kamikaze Squirrel (1994, SNES, Mega Drive) and Clock Tower (1995, Super Famicom, PlayStation). The brand later slowed down, but remained active through reissues, retro collections and selected revivals.</CustomColDescription>
+
+<CustomColDescription lang="fr">Sunsoft a été fondé au Japon comme division jeux vidéo de Sun Corporation, entrant dans l'arcade et l'édition console à la fin des années 1970 et au début des années 1980. Les premières sorties incluent Arabian (1983, arcade), Kangaroo (1982, arcade, sous licence Sun Electronics), Route-16 (1981, arcade) et Atlantis no Nazo (1986, NES).
+
+La société est devenue surtout connue sur NES et Game Boy grâce à de solides jeux d'action, de plateforme et sous licence, notamment Blaster Master (1988, NES), Batman: The Video Game (1989, NES), Journey to Silius (1990, NES), Gremlins 2: The New Batch (1990, NES) et Ufouria: The Saga / Hebereke (1991, NES).
+
+Sunsoft a continué sur SNES, Mega Drive, Game Boy et PlayStation avec des titres comme Aero the Acro-Bat (1993, SNES, Mega Drive), Mr. Gimmick (1992, NES), Zero the Kamikaze Squirrel (1994, SNES, Mega Drive) et Clock Tower (1995, Super Famicom, PlayStation). La marque a ensuite ralenti, mais est restée active avec des rééditions, collections rétro et reprises sélectionnées.</CustomColDescription>
+
+<CustomColDescription lang="es">Sunsoft fue fundada en Japón como la división de videojuegos de Sun Corporation, entrando en la publicación arcade y de consola a finales de los años 1970 y principios de los 1980. Los primeros lanzamientos incluyeron Arabian (1983, arcade), Kangaroo (1982, arcade, con licencia de Sun Electronics), Route-16 (1981, arcade) y Atlantis no Nazo (1986, NES).
+
+La compañía se hizo especialmente conocida en NES y Game Boy gracias a sólidos juegos de acción, plataformas y con licencia, incluyendo Blaster Master (1988, NES), Batman: The Video Game (1989, NES), Journey to Silius (1990, NES), Gremlins 2: The New Batch (1990, NES) y Ufouria: The Saga / Hebereke (1991, NES).
+
+Sunsoft continuó en SNES, Mega Drive, Game Boy y PlayStation con títulos como Aero the Acro-Bat (1993, SNES, Mega Drive), Mr. Gimmick (1992, NES), Zero the Kamikaze Squirrel (1994, SNES, Mega Drive) y Clock Tower (1995, Super Famicom, PlayStation). La marca se ralentizó después, pero siguió activa mediante reediciones, colecciones retro y revivals seleccionados.</CustomColDescription>
+
+<CustomColDescription lang="it">Sunsoft fu fondata in Giappone come divisione videogiochi di Sun Corporation, entrando nella pubblicazione arcade e console tra la fine degli anni 1970 e l'inizio degli anni 1980. Le prime uscite inclusero Arabian (1983, arcade), Kangaroo (1982, arcade, su licenza Sun Electronics), Route-16 (1981, arcade) e Atlantis no Nazo (1986, NES).
+
+La compagnia divenne particolarmente nota su NES e Game Boy grazie a solidi giochi d'azione, piattaforma e su licenza, tra cui Blaster Master (1988, NES), Batman: The Video Game (1989, NES), Journey to Silius (1990, NES), Gremlins 2: The New Batch (1990, NES) e Ufouria: The Saga / Hebereke (1991, NES).
+
+Sunsoft continuò su SNES, Mega Drive, Game Boy e PlayStation con titoli come Aero the Acro-Bat (1993, SNES, Mega Drive), Mr. Gimmick (1992, NES), Zero the Kamikaze Squirrel (1994, SNES, Mega Drive) e Clock Tower (1995, Super Famicom, PlayStation). Il marchio rallentò in seguito, ma rimase attivo tramite riedizioni, collezioni rétro e riprese selezionate.</CustomColDescription>
+
+<CustomColDescription lang="pt">A Sunsoft foi fundada no Japão como divisão de videojogos da Sun Corporation, entrando na publicação arcade e de consola no fim dos anos 1970 e início dos anos 1980. Os primeiros lançamentos incluíram Arabian (1983, arcade), Kangaroo (1982, arcade, licenciado pela Sun Electronics), Route-16 (1981, arcade) e Atlantis no Nazo (1986, NES).
+
+A empresa ficou especialmente conhecida na NES e Game Boy através de fortes jogos de ação, plataforma e licenciados, incluindo Blaster Master (1988, NES), Batman: The Video Game (1989, NES), Journey to Silius (1990, NES), Gremlins 2: The New Batch (1990, NES) e Ufouria: The Saga / Hebereke (1991, NES).
+
+A Sunsoft continuou na SNES, Mega Drive, Game Boy e PlayStation com títulos como Aero the Acro-Bat (1993, SNES, Mega Drive), Mr. Gimmick (1992, NES), Zero the Kamikaze Squirrel (1994, SNES, Mega Drive) e Clock Tower (1995, Super Famicom, PlayStation). A marca abrandou depois, mas continuou ativa através de reedições, coleções retro e revivals selecionados.</CustomColDescription>
+
+<CustomColDescription lang="de">Sunsoft wurde in Japan als Videospielabteilung der Sun Corporation gegründet und stieg Ende der 1970er und Anfang der 1980er in Arcade- und Konsolen-Publishing ein. Frühe Veröffentlichungen waren Arabian (1983, arcade), Kangaroo (1982, arcade, lizenziert von Sun Electronics), Route-16 (1981, arcade) und Atlantis no Nazo (1986, NES).
+
+Das Unternehmen wurde besonders auf NES und Game Boy durch starke Action-, Plattform- und Lizenzspiele bekannt, darunter Blaster Master (1988, NES), Batman: The Video Game (1989, NES), Journey to Silius (1990, NES), Gremlins 2: The New Batch (1990, NES) und Ufouria: The Saga / Hebereke (1991, NES).
+
+Sunsoft setzte sich auf SNES, Mega Drive, Game Boy und PlayStation mit Titeln wie Aero the Acro-Bat (1993, SNES, Mega Drive), Mr. Gimmick (1992, NES), Zero the Kamikaze Squirrel (1994, SNES, Mega Drive) und Clock Tower (1995, Super Famicom, PlayStation) fort. Die Marke verlangsamte sich später, blieb aber durch Neuauflagen, Retro-Sammlungen und ausgewählte Wiederbelebungen aktiv.</CustomColDescription>
+
+<CustomColDescription lang="ru">Sunsoft была основана в Японии как видеоигровое подразделение Sun Corporation, войдя в аркадное и консольное издание в конце 1970-х и начале 1980-х. Ранние релизы включали Arabian (1983, arcade), Kangaroo (1982, arcade, лицензирована у Sun Electronics), Route-16 (1981, arcade) и Atlantis no Nazo (1986, NES).
+
+Компания стала особенно известна на NES и Game Boy благодаря сильным action, platform и лицензионным играм, включая Blaster Master (1988, NES), Batman: The Video Game (1989, NES), Journey to Silius (1990, NES), Gremlins 2: The New Batch (1990, NES) и Ufouria: The Saga / Hebereke (1991, NES).
+
+Sunsoft продолжила выпускать игры на SNES, Mega Drive, Game Boy и PlayStation с такими названиями, как Aero the Acro-Bat (1993, SNES, Mega Drive), Mr. Gimmick (1992, NES), Zero the Kamikaze Squirrel (1994, SNES, Mega Drive) и Clock Tower (1995, Super Famicom, PlayStation). Позже бренд замедлился, но оставался активным через переиздания, retro-коллекции и отдельные возрождения.</CustomColDescription>
+
+<CustomColDescription lang="pl">Sunsoft zostało założone w Japonii jako dział gier wideo Sun Corporation, wchodząc w wydawanie arcade i konsolowe pod koniec lat 1970 i na początku lat 1980. Wczesne wydania obejmowały Arabian (1983, arcade), Kangaroo (1982, arcade, licencjonowane od Sun Electronics), Route-16 (1981, arcade) i Atlantis no Nazo (1986, NES).
+
+Firma stała się szczególnie znana na NES i Game Boy dzięki mocnym grom akcji, platformowym i licencyjnym, w tym Blaster Master (1988, NES), Batman: The Video Game (1989, NES), Journey to Silius (1990, NES), Gremlins 2: The New Batch (1990, NES) i Ufouria: The Saga / Hebereke (1991, NES).
+
+Sunsoft kontynuowało na SNES, Mega Drive, Game Boy i PlayStation z tytułami takimi jak Aero the Acro-Bat (1993, SNES, Mega Drive), Mr. Gimmick (1992, NES), Zero the Kamikaze Squirrel (1994, SNES, Mega Drive) i Clock Tower (1995, Super Famicom, PlayStation). Marka później zwolniła, ale pozostała aktywna przez reedycje, kolekcje retro i wybrane powroty.</CustomColDescription>
+
+<CustomColDescription lang="ja">SunsoftはSun Corporationのビデオゲーム部門として日本で設立され、1970年代後半から1980年代初頭にかけてアーケードとコンソール出版へ入った。初期作には Arabian (1983, arcade)、Kangaroo (1982, arcade, licensed from Sun Electronics)、Route-16 (1981, arcade)、Atlantis no Nazo (1986, NES) がある。
+
+同社はNESとGame Boyで特に知られるようになり、アクション、プラットフォーム、ライセンス作品に強みを見せた。代表作には Blaster Master (1988, NES)、Batman: The Video Game (1989, NES)、Journey to Silius (1990, NES)、Gremlins 2: The New Batch (1990, NES)、Ufouria: The Saga / Hebereke (1991, NES) が含まれる。
+
+SunsoftはSNES、Mega Drive、Game Boy、PlayStationでも続き、Aero the Acro-Bat (1993, SNES, Mega Drive)、Mr. Gimmick (1992, NES)、Zero the Kamikaze Squirrel (1994, SNES, Mega Drive)、Clock Tower (1995, Super Famicom, PlayStation) などを展開した。ブランドは後に減速したが、再発、retroコレクション、一部の復活作を通じて活動を続けた。</CustomColDescription>
+
+</variables>
+</theme>

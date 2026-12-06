@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>SEGA Model 2 (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1993</AutoColReleaseDate>
+
+<AutoColManufacturer>SEGA Enterprises, Ltd.</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>SEGA Model 2 (Arcade) was SEGA’s 3D arcade system board introduced in 1993, developed with technology from GE Aerospace and Martin Marietta. Its library includes over 40 official games, starting with Virtua Fighter (1993), Daytona USA (1994), Virtua Cop (1994), Virtua Fighter 2 (1994) and Virtua Striker (1994).
+
+The system became one of the defining 3D arcade platforms of the 1990s, powering major racing, fighting, shooting and sports games. Key releases include Sega Rally Championship (1995), Fighting Vipers (1995), Manx TT Super Bike (1995), Sonic the Fighters (1996), The House of the Dead (1996), Last Bronx (1996) and Dead or Alive (1996).
+
+Technically, Model 2 used an Intel i960 CPU, Fujitsu TGP geometry processors, texture-mapped 3D graphics, hardware scaling, Gouraud shading and strong sprite support. Its variants, including Model 2A, 2B and 2C, helped SEGA refine 3D arcade visuals across different genres and dedicated cabinets.
+
+Model 2 followed Model 1 and arrived before Model 3, marking the point where SEGA’s 3D arcade output became both technically impressive and widely popular. Its impact remains tied to smooth polygon graphics, linked racing cabinets, light-gun shooters and competitive 3D fighting games.</AutoColDescription>
+
+<AutoColDescription lang="fr">SEGA Model 2 (Arcade) était une carte système arcade 3D de SEGA introduite en 1993, développée avec une technologie issue de GE Aerospace et Martin Marietta. Sa ludothèque comprend plus de 40 jeux officiels, avec Virtua Fighter (1993), Daytona USA (1994), Virtua Cop (1994), Virtua Fighter 2 (1994) et Virtua Striker (1994).
+
+Le système devint l’une des plateformes arcade 3D majeures des années 1990, alimentant de grands jeux de course, de combat, de tir et de sport. Les sorties clés incluent Sega Rally Championship (1995), Fighting Vipers (1995), Manx TT Super Bike (1995), Sonic the Fighters (1996), The House of the Dead (1996), Last Bronx (1996) et Dead or Alive (1996).
+
+Techniquement, le Model 2 utilisait un CPU Intel i960, des processeurs géométriques Fujitsu TGP, des graphismes 3D texturés, le scaling hardware, le Gouraud shading et un solide support des sprites. Ses variantes, dont Model 2A, 2B et 2C, aidèrent SEGA à affiner les visuels arcade 3D sur différents genres et bornes dédiées.
+
+Model 2 succéda au Model 1 et précéda le Model 3, marquant le moment où la production arcade 3D de SEGA devint à la fois techniquement impressionnante et très populaire. Son impact reste lié aux graphismes polygonaux fluides, aux bornes de course reliées, aux light-gun shooters et aux jeux de combat 3D compétitifs.</AutoColDescription>
+
+<AutoColDescription lang="es">SEGA Model 2 (Arcade) fue una placa de sistema arcade 3D de SEGA introducida en 1993, desarrollada con tecnología de GE Aerospace y Martin Marietta. Su biblioteca incluye más de 40 juegos oficiales, empezando por Virtua Fighter (1993), Daytona USA (1994), Virtua Cop (1994), Virtua Fighter 2 (1994) y Virtua Striker (1994).
+
+El sistema se convirtió en una de las plataformas arcade 3D definitorias de los años 1990, impulsando grandes juegos de carreras, lucha, disparos y deportes. Entre los lanzamientos clave están Sega Rally Championship (1995), Fighting Vipers (1995), Manx TT Super Bike (1995), Sonic the Fighters (1996), The House of the Dead (1996), Last Bronx (1996) y Dead or Alive (1996).
+
+Técnicamente, Model 2 usaba una CPU Intel i960, procesadores geométricos Fujitsu TGP, gráficos 3D con texturas, escalado por hardware, Gouraud shading y fuerte soporte de sprites. Sus variantes, incluidas Model 2A, 2B y 2C, ayudaron a SEGA a refinar los visuales arcade 3D en distintos géneros y cabinas dedicadas.
+
+Model 2 siguió a Model 1 y llegó antes de Model 3, marcando el punto en que la producción arcade 3D de SEGA se volvió tanto técnicamente impresionante como ampliamente popular. Su impacto sigue ligado a gráficos poligonales fluidos, cabinas de carreras conectadas, light-gun shooters y juegos de lucha 3D competitivos.</AutoColDescription>
+
+<AutoColDescription lang="it">SEGA Model 2 (Arcade) era una scheda di sistema arcade 3D di SEGA introdotta nel 1993, sviluppata con tecnologia di GE Aerospace e Martin Marietta. La sua libreria include oltre 40 giochi ufficiali, a partire da Virtua Fighter (1993), Daytona USA (1994), Virtua Cop (1994), Virtua Fighter 2 (1994) e Virtua Striker (1994).
+
+Il sistema divenne una delle piattaforme arcade 3D più rappresentative degli anni 1990, alimentando importanti giochi di corse, combattimento, tiro e sport. Le uscite chiave includono Sega Rally Championship (1995), Fighting Vipers (1995), Manx TT Super Bike (1995), Sonic the Fighters (1996), The House of the Dead (1996), Last Bronx (1996) e Dead or Alive (1996).
+
+Tecnicamente, Model 2 usava una CPU Intel i960, processori geometrici Fujitsu TGP, grafica 3D texturizzata, scaling hardware, Gouraud shading e forte supporto agli sprite. Le sue varianti, incluse Model 2A, 2B e 2C, aiutarono SEGA a rifinire la grafica arcade 3D in generi diversi e cabinet dedicati.
+
+Model 2 seguì Model 1 e arrivò prima di Model 3, segnando il momento in cui la produzione arcade 3D di SEGA divenne sia tecnicamente impressionante sia ampiamente popolare. Il suo impatto resta legato a grafica poligonale fluida, cabinet di corsa collegati, light-gun shooters e giochi di combattimento 3D competitivi.</AutoColDescription>
+
+<AutoColDescription lang="pt">SEGA Model 2 (Arcade) foi uma placa de sistema arcade 3D da SEGA introduzida em 1993, desenvolvida com tecnologia da GE Aerospace e Martin Marietta. Sua biblioteca inclui mais de 40 jogos oficiais, começando com Virtua Fighter (1993), Daytona USA (1994), Virtua Cop (1994), Virtua Fighter 2 (1994) e Virtua Striker (1994).
+
+O sistema tornou-se uma das plataformas arcade 3D definidoras dos anos 1990, impulsionando grandes jogos de corrida, luta, tiro e esporte. Lançamentos importantes incluem Sega Rally Championship (1995), Fighting Vipers (1995), Manx TT Super Bike (1995), Sonic the Fighters (1996), The House of the Dead (1996), Last Bronx (1996) e Dead or Alive (1996).
+
+Tecnicamente, o Model 2 usava uma CPU Intel i960, processadores geométricos Fujitsu TGP, gráficos 3D com textura, scaling por hardware, Gouraud shading e forte suporte a sprites. Suas variantes, incluindo Model 2A, 2B e 2C, ajudaram a SEGA a refinar os visuais arcade 3D em diferentes gêneros e gabinetes dedicados.
+
+Model 2 sucedeu o Model 1 e chegou antes do Model 3, marcando o ponto em que a produção arcade 3D da SEGA se tornou tanto tecnicamente impressionante quanto amplamente popular. Seu impacto permanece ligado a gráficos poligonais suaves, gabinetes de corrida conectados, light-gun shooters e jogos de luta 3D competitivos.</AutoColDescription>
+
+<AutoColDescription lang="de">SEGA Model 2 (Arcade) war ein 3D-Arcade-Systemboard von SEGA, das 1993 eingeführt und mit Technologie von GE Aerospace und Martin Marietta entwickelt wurde. Die Bibliothek umfasst über 40 offizielle Spiele, beginnend mit Virtua Fighter (1993), Daytona USA (1994), Virtua Cop (1994), Virtua Fighter 2 (1994) und Virtua Striker (1994).
+
+Das System wurde zu einer der prägenden 3D-Arcade-Plattformen der 1990er Jahre und trieb große Renn-, Kampf-, Shooter- und Sportspiele an. Zu den wichtigsten Veröffentlichungen gehören Sega Rally Championship (1995), Fighting Vipers (1995), Manx TT Super Bike (1995), Sonic the Fighters (1996), The House of the Dead (1996), Last Bronx (1996) und Dead or Alive (1996).
+
+Technisch nutzte Model 2 eine Intel i960-CPU, Fujitsu TGP-Geometrieprozessoren, texturierte 3D-Grafik, Hardware-Scaling, Gouraud shading und starke Sprite-Unterstützung. Die Varianten Model 2A, 2B und 2C halfen SEGA, 3D-Arcade-Grafik über verschiedene Genres und dedizierte Cabinets hinweg zu verfeinern.
+
+Model 2 folgte auf Model 1 und erschien vor Model 3, wodurch SEGA’s 3D-Arcade-Produktion zugleich technisch beeindruckend und breit populär wurde. Sein Einfluss bleibt mit flüssiger Polygon-Grafik, vernetzten Renn-Cabinets, Light-gun shooters und kompetitiven 3D-Kampfspielen verbunden.</AutoColDescription>
+
+<AutoColDescription lang="ru">SEGA Model 2 (Arcade) - аркадная 3D-системная плата SEGA, представленная в 1993 году и разработанная с использованием технологии GE Aerospace и Martin Marietta. Ее библиотека включает более 40 официальных игр, начиная с Virtua Fighter (1993), Daytona USA (1994), Virtua Cop (1994), Virtua Fighter 2 (1994) и Virtua Striker (1994).
+
+Система стала одной из определяющих 3D arcade platforms 1990-х годов, поддерживая крупные racing, fighting, shooting и sports games. Ключевые релизы включают Sega Rally Championship (1995), Fighting Vipers (1995), Manx TT Super Bike (1995), Sonic the Fighters (1996), The House of the Dead (1996), Last Bronx (1996) и Dead or Alive (1996).
+
+Технически Model 2 использовала Intel i960 CPU, Fujitsu TGP geometry processors, texture-mapped 3D graphics, hardware scaling, Gouraud shading и сильную поддержку sprites. Ее варианты, включая Model 2A, 2B и 2C, помогли SEGA улучшать 3D arcade visuals в разных жанрах и dedicated cabinets.
+
+Model 2 последовала за Model 1 и вышла перед Model 3, отметив момент, когда 3D arcade output SEGA стал и технически впечатляющим, и широко популярным. Ее влияние связано с плавной polygon graphics, linked racing cabinets, light-gun shooters и competitive 3D fighting games.</AutoColDescription>
+
+<AutoColDescription lang="pl">SEGA Model 2 (Arcade) było 3D arcade system board firmy SEGA, wprowadzonym w 1993 roku i opracowanym z technologią GE Aerospace oraz Martin Marietta. Biblioteka obejmuje ponad 40 oficjalnych gier, zaczynając od Virtua Fighter (1993), Daytona USA (1994), Virtua Cop (1994), Virtua Fighter 2 (1994) i Virtua Striker (1994).
+
+System stał się jedną z definiujących platform 3D arcade lat 1990, napędzając ważne gry wyścigowe, bijatyki, shootery i sport. Kluczowe wydania obejmują Sega Rally Championship (1995), Fighting Vipers (1995), Manx TT Super Bike (1995), Sonic the Fighters (1996), The House of the Dead (1996), Last Bronx (1996) i Dead or Alive (1996).
+
+Technicznie Model 2 używał Intel i960 CPU, Fujitsu TGP geometry processors, texture-mapped 3D graphics, hardware scaling, Gouraud shading i mocnego wsparcia sprites. Jego warianty, w tym Model 2A, 2B i 2C, pomogły SEGA dopracować 3D arcade visuals w różnych gatunkach i dedicated cabinets.
+
+Model 2 nastąpił po Model 1 i pojawił się przed Model 3, wyznaczając moment, w którym 3D arcade output SEGA stał się zarówno technicznie imponujący, jak i szeroko popularny. Jego wpływ pozostaje związany z płynną polygon graphics, linked racing cabinets, light-gun shooters i competitive 3D fighting games.</AutoColDescription>
+
+<AutoColDescription lang="ja">SEGA Model 2 (Arcade)は、1993年に導入されたSEGAの3Dアーケードシステム基板で、GE AerospaceとMartin Mariettaの技術を用いて開発されました。ライブラリは40本以上の公式ゲームを含み、Virtua Fighter (1993)、Daytona USA (1994)、Virtua Cop (1994)、Virtua Fighter 2 (1994)、Virtua Striker (1994)から始まりました。
+
+このシステムは1990年代を代表する3D arcade platformsの一つとなり、主要なレーシング、格闘、シューティング、スポーツゲームを支えました。代表作にはSega Rally Championship (1995)、Fighting Vipers (1995)、Manx TT Super Bike (1995)、Sonic the Fighters (1996)、The House of the Dead (1996)、Last Bronx (1996)、Dead or Alive (1996)があります。
+
+技術的には、Model 2はIntel i960 CPU、Fujitsu TGP geometry processors、texture-mapped 3D graphics、hardware scaling、Gouraud shading、強力なspriteサポートを使用しました。Model 2A、2B、2Cなどのバリエーションは、SEGAがさまざまなジャンルとdedicated cabinetsで3D arcade visualsを洗練させる助けとなりました。
+
+Model 2はModel 1の後に登場し、Model 3の前に位置するシステムで、SEGAの3D arcade outputが技術的にも人気面でも大きく成功した時期を示しています。その影響は滑らかなpolygon graphics、linked racing cabinets、light-gun shooters、competitive 3D fighting gamesに結びついています。</AutoColDescription>
+
+</variables>
+</theme>

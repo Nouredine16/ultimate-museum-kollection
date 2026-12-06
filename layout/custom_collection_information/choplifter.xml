@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Choplifter</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>Broderbund</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Choplifter is a rescue action game family launched by Broderbund in 1982. It is known for its side-scrolling helicopter gameplay, hostage rescues, and early mix of shooting and civilian evacuation rather than pure combat.
+
+The series began with Choplifter on Apple II before major ports to Atari 8-bit, Commodore 64, Atari 5200, ColecoVision, Master System, and NES. It later continued with Choplifter II on Game Boy, Choplifter III on Super Nintendo, Game Boy, and Game Gear, with the original remaining the landmark title.</CustomColDescription>
+
+<CustomColDescription lang="pl">Choplifter to rodzina gier akcji ratunkowej zapoczątkowana przez Broderbund w 1982 roku. Jest znana z przewijanej rozgrywki z helikopterem, ratowania zakładników oraz wczesnego połączenia strzelania i ewakuacji cywilów zamiast czystej walki.
+
+Seria zaczęła się od Choplifter na Apple II, a następnie doczekała się ważnych portów na Atari 8-bit, Commodore 64, Atari 5200, ColecoVision, Master System i NES. Później była kontynuowana przez Choplifter II na Game Boyu oraz Choplifter III na Super Nintendo, Game Boyu i Game Gear, przy czym oryginał pozostaje jej najbardziej przełomowym tytułem.</CustomColDescription>
+
+<CustomColDescription lang="ru">Choplifter - это семейство спасательных экшен-игр, начатое Broderbund в 1982 году. Серия известна своим сайд-скроллинговым геймплеем с вертолётом, спасением заложников и ранним сочетанием стрельбы с эвакуацией мирных людей, а не только боевыми действиями.
+
+Серия началась с Choplifter на Apple II, а затем получила важные порты на Atari 8-bit, Commodore 64, Atari 5200, ColecoVision, Master System и NES. Позже она была продолжена играми Choplifter II на Game Boy и Choplifter III на Super Nintendo, Game Boy и Game Gear, при этом оригинал остаётся её главным знаковым выпуском.</CustomColDescription>
+
+<CustomColDescription lang="es">Choplifter es una familia de juegos de acción y rescate lanzada por Broderbund en 1982. Es conocida por su jugabilidad lateral con helicóptero, el rescate de rehenes y su temprana mezcla de disparos y evacuación de civiles en lugar de centrarse solo en el combate.
+
+La serie comenzó con Choplifter en Apple II antes de recibir conversiones importantes para Atari 8-bit, Commodore 64, Atari 5200, ColecoVision, Master System y NES. Más tarde continuó con Choplifter II en Game Boy y Choplifter III en Super Nintendo, Game Boy y Game Gear, con el original como el título más emblemático de la serie.</CustomColDescription>
+
+<CustomColDescription lang="de">Choplifter ist eine Rettungs-Actionspielreihe, die 1982 von Broderbund gestartet wurde. Sie ist für ihr seitlich scrollendes Hubschrauber-Gameplay, Geiselrettungen und ihre frühe Mischung aus Schießen und Zivilevakuierung statt reinem Kampf bekannt.
+
+Die Reihe begann mit Choplifter für Apple II und erhielt anschließend wichtige Umsetzungen für Atari 8-bit, Commodore 64, Atari 5200, ColecoVision, Master System und NES. Später wurde sie mit Choplifter II für Game Boy und Choplifter III für Super Nintendo, Game Boy und Game Gear fortgesetzt, wobei das Original der prägende Haupttitel blieb.</CustomColDescription>
+
+<CustomColDescription lang="fr">Choplifter est une famille de jeux d’action et de sauvetage lancée par Broderbund en 1982. Elle est connue pour son gameplay à défilement horizontal en hélicoptère, ses sauvetages d’otages et son mélange précoce entre tir et évacuation de civils plutôt qu’un simple combat.
+
+La série débute avec Choplifter sur Apple II avant de connaître d’importants portages sur Atari 8-bit, Commodore 64, Atari 5200, ColecoVision, Master System et NES. Elle se poursuit ensuite avec Choplifter II sur Game Boy et Choplifter III sur Super Nintendo, Game Boy et Game Gear, l’original restant le titre repère de la série.</CustomColDescription>
+
+<CustomColDescription lang="it">Choplifter è una famiglia di giochi d’azione e salvataggio lanciata da Broderbund nel 1982. È nota per il suo gameplay a scorrimento laterale con elicottero, per i salvataggi di ostaggi e per il suo precoce mix di sparatorie ed evacuazione di civili invece di concentrarsi solo sul combattimento.
+
+La serie iniziò con Choplifter su Apple II prima di ricevere importanti conversioni per Atari 8-bit, Commodore 64, Atari 5200, ColecoVision, Master System e NES. In seguito proseguì con Choplifter II su Game Boy e Choplifter III su Super Nintendo, Game Boy e Game Gear, con l’originale che resta il titolo simbolo della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Choplifter é uma família de jogos de ação e resgate lançada pela Broderbund em 1982. É conhecida pela sua jogabilidade lateral com helicóptero, pelos resgates de reféns e pela mistura precoce de tiroteio e evacuação de civis, em vez de combate puro.
+
+A série começou com Choplifter em Apple II antes de receber conversões importantes para Atari 8-bit, Commodore 64, Atari 5200, ColecoVision, Master System e NES. Mais tarde continuou com Choplifter II em Game Boy e Choplifter III em Super Nintendo, Game Boy e Game Gear, mantendo o original como o título de referência da série.</CustomColDescription>
+
+<CustomColDescription lang="nl">Choplifter is een reddingsactie-gamereeks die in 1982 door Broderbund werd gelanceerd. De reeks staat bekend om haar side-scrolling helikoptergameplay, gijzelingsreddingen en vroege combinatie van schieten en evacuatie van burgers in plaats van pure gevechten.
+
+De reeks begon met Choplifter op Apple II en kreeg daarna belangrijke ports voor Atari 8-bit, Commodore 64, Atari 5200, ColecoVision, Master System en NES. Later werd ze voortgezet met Choplifter II op Game Boy en Choplifter III op Super Nintendo, Game Boy en Game Gear, waarbij het origineel de ijktitel van de reeks bleef.</CustomColDescription>
+
+<CustomColDescription lang="ja">Choplifterは、1982年にBroderbundが始めた救出アクションゲームシリーズです。横スクロールのヘリコプター操作、人質救出、そして純粋な戦闘だけでなく射撃と民間人救出を組み合わせた初期の作風で知られています。
+
+シリーズはApple IIのChoplifterから始まり、その後Atari 8-bit、Commodore 64、Atari 5200、ColecoVision、Master System、NESへ重要な移植が行われました。その後はGame BoyのChoplifter II、Super Nintendo、Game Boy、Game GearのChoplifter IIIへと続き、初代作品はいまもシリーズの代表作となっています。</CustomColDescription>
+
+</variables>
+</theme>

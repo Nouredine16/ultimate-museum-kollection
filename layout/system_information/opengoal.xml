@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>OpenGOAL is an open-source project that recreates Game Oriented Assembly Lisp (GOAL), the custom programming language Naughty Dog used to develop the Jak and Daxter games. By analyzing and reconstructing the original game code, the project recompiles the first three titles as native PC ports.
+
+The supported games are Jak and Daxter: The Precursor Legacy (2001, PlayStation 2), Jak II (2003, PlayStation 2), and Jak 3 (2004, PlayStation 2).
+
+OpenGOAL does not include the original game assets; each game requires files extracted from a PlayStation 2 copy.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">OpenGOAL est un projet open source qui recrée Game Oriented Assembly Lisp (GOAL), le langage de programmation spécifique que Naughty Dog a utilisé pour développer les jeux Jak and Daxter. En analysant et en reconstruisant le code original des jeux, le projet recompile les trois premiers titres afin d’en créer des portages natifs sur PC.
+
+Les jeux pris en charge sont Jak and Daxter: The Precursor Legacy (2001, PlayStation 2), Jak II (2003, PlayStation 2) et Jak 3 (2004, PlayStation 2).
+
+OpenGOAL ne fournit pas les fichiers originaux des jeux ; chaque titre nécessite les fichiers extraits d’une copie PlayStation 2.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">OpenGOAL ist ein Open-Source-Projekt, das Game Oriented Assembly Lisp (GOAL) rekonstruiert, die Programmiersprache, die Naughty Dog für die Entwicklung der Jak-and-Daxter-Spiele verwendete. Durch die Analyse und Rekonstruktion des ursprünglichen Spielcodes kompiliert das Projekt die ersten drei Titel neu und erstellt native PC-Portierungen.
+
+Zu den unterstützten Spielen gehören Jak and Daxter: The Precursor Legacy (2001, PlayStation 2), Jak II (2003, PlayStation 2) und Jak 3 (2004, PlayStation 2).
+
+OpenGOAL enthält keine Originaldateien der Spiele; für jeden Titel werden Dateien benötigt, die aus einer PlayStation-2-Kopie extrahiert wurden.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">OpenGOAL es un proyecto de código abierto que recrea Game Oriented Assembly Lisp (GOAL), el lenguaje de programación específico que Naughty Dog utilizó para desarrollar los juegos de Jak and Daxter. Mediante el análisis y la reconstrucción del código original, el proyecto recompila los tres primeros títulos para crear versiones nativas para PC.
+
+Los juegos compatibles son Jak and Daxter: The Precursor Legacy (2001, PlayStation 2), Jak II (2003, PlayStation 2) y Jak 3 (2004, PlayStation 2).
+
+OpenGOAL no incluye los archivos originales de los juegos; cada título requiere archivos extraídos de una copia de PlayStation 2.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">OpenGOAL è un progetto open source che ricrea Game Oriented Assembly Lisp (GOAL), il linguaggio di programmazione specifico usato da Naughty Dog per sviluppare i giochi di Jak and Daxter. Analizzando e ricostruendo il codice originale dei giochi, il progetto ricompila i primi tre titoli per crearne port nativi per PC.
+
+I giochi supportati sono Jak and Daxter: The Precursor Legacy (2001, PlayStation 2), Jak II (2003, PlayStation 2) e Jak 3 (2004, PlayStation 2).
+
+OpenGOAL non include i file originali dei giochi; per ogni titolo servono i file estratti da una copia per PlayStation 2.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">OpenGOAL é um projeto de código aberto que recria Game Oriented Assembly Lisp (GOAL), a linguagem de programação específica que a Naughty Dog utilizou para desenvolver os jogos Jak and Daxter. Ao analisar e reconstruir o código original dos jogos, o projeto recompila os três primeiros títulos para criar versões nativas para PC.
+
+Os jogos compatíveis são Jak and Daxter: The Precursor Legacy (2001, PlayStation 2), Jak II (2003, PlayStation 2) e Jak 3 (2004, PlayStation 2).
+
+OpenGOAL não inclui os ficheiros originais dos jogos; cada título requer ficheiros extraídos de uma cópia para PlayStation 2.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">OpenGOAL — это проект с открытым исходным кодом, воссоздающий Game Oriented Assembly Lisp (GOAL) — специальный язык программирования, который Naughty Dog использовала для разработки игр серии Jak and Daxter. Анализируя и восстанавливая исходный код игр, проект заново компилирует первые три части, создавая их нативные версии для ПК.
+
+Поддерживаются игры Jak and Daxter: The Precursor Legacy (2001, PlayStation 2), Jak II (2003, PlayStation 2) и Jak 3 (2004, PlayStation 2).
+
+OpenGOAL не содержит оригинальные игровые файлы; для каждой игры нужны файлы, извлечённые из копии для PlayStation 2.</SystemDescription>
+
+
+</variables>
+</theme>

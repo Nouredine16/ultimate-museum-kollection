@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dracula</CustomColName>
+
+<CustomColReleaseDate>1897</CustomColReleaseDate>
+
+<CustomColManufacturer>Archibald Constable and Company</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Dracula is a gothic adventure and action name tied to Bram Stoker’s vampire, built around haunted castles, horror settings, and adaptations that range from early computer games to later point-and-click releases. It is mainly known for Dracula (1983) on Intellivision, Dracula (1986) on C64, Dracula the Undead (1991) on Amiga, Atari ST, DOS, and GB, Bram Stoker’s Dracula (1993) on NES, SNES, GB, Game Gear, Master System, Mega Drive, Mega-CD, Amiga, and DOS, and Dracula: Resurrection (1999) on Windows and PlayStation.
+
+Later games kept the name active through Dracula 2: The Last Sanctuary, Dracula 3: The Path of the Dragon, Dracula 4: The Shadow of the Dragon, and Dracula 5: The Blood Legacy, mainly on Windows and later digital formats.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dracula to gotycka nazwa gier przygodowych i akcji związana z wampirem Brama Stokera, oparta na nawiedzonych zamkach, horrorowej atmosferze i adaptacjach sięgających od wczesnych gier komputerowych po późniejsze produkcje point-and-click. Najbardziej znana jest z Dracula (1983) na Intellivision, Dracula (1986) na C64, Dracula the Undead (1991) na Amidze, Atari ST, DOS i GB, Bram Stoker’s Dracula (1993) na NES, SNES, GB, Game Gear, Master System, Mega Drive, Mega-CD, Amidze i DOS oraz Dracula: Resurrection (1999) na Windows i PlayStation.
+
+Późniejsze gry podtrzymały tę nazwę dzięki Dracula 2: The Last Sanctuary, Dracula 3: The Path of the Dragon, Dracula 4: The Shadow of the Dragon i Dracula 5: The Blood Legacy, głównie na Windows i późniejszych formatach cyfrowych.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dracula - это готическое имя приключенческих и экшен-игр, связанное с вампиром Брэма Стокера и построенное вокруг haunted castles, хоррор-атмосферы и адаптаций, которые тянутся от ранних компьютерных игр до более поздних point-and-click релизов. Оно прежде всего известно по Dracula (1983) на Intellivision, Dracula (1986) на C64, Dracula the Undead (1991) на Amiga, Atari ST, DOS и GB, Bram Stoker’s Dracula (1993) на NES, SNES, GB, Game Gear, Master System, Mega Drive, Mega-CD, Amiga и DOS, а также Dracula: Resurrection (1999) на Windows и PlayStation.
+
+Более поздние игры поддерживали это имя через Dracula 2: The Last Sanctuary, Dracula 3: The Path of the Dragon, Dracula 4: The Shadow of the Dragon и Dracula 5: The Blood Legacy, главным образом на Windows и в более поздних цифровых форматах.</CustomColDescription>
+
+<CustomColDescription lang="es">Dracula es un nombre gótico de aventura y acción ligado al vampiro de Bram Stoker, construido alrededor de castillos embrujados, ambientaciones de terror y adaptaciones que van desde los primeros juegos de ordenador hasta lanzamientos posteriores de point-and-click. Es conocido sobre todo por Dracula (1983) en Intellivision, Dracula (1986) en C64, Dracula the Undead (1991) en Amiga, Atari ST, DOS y GB, Bram Stoker’s Dracula (1993) en NES, SNES, GB, Game Gear, Master System, Mega Drive, Mega-CD, Amiga y DOS, y Dracula: Resurrection (1999) en Windows y PlayStation.
+
+Los juegos posteriores mantuvieron activo el nombre con Dracula 2: The Last Sanctuary, Dracula 3: The Path of the Dragon, Dracula 4: The Shadow of the Dragon y Dracula 5: The Blood Legacy, sobre todo en Windows y más tarde en formatos digitales.</CustomColDescription>
+
+<CustomColDescription lang="de">Dracula ist ein gothic Abenteuer- und Action-Name rund um Bram Stokers Vampir, aufgebaut auf Spukschlössern, Horror-Settings und Adaptionen, die von frühen Computerspielen bis zu späteren Point-and-Click-Veröffentlichungen reichen. Bekannt ist er vor allem durch Dracula (1983) für Intellivision, Dracula (1986) für C64, Dracula the Undead (1991) für Amiga, Atari ST, DOS und GB, Bram Stoker’s Dracula (1993) für NES, SNES, GB, Game Gear, Master System, Mega Drive, Mega-CD, Amiga und DOS sowie Dracula: Resurrection (1999) für Windows und PlayStation.
+
+Spätere Spiele hielten den Namen mit Dracula 2: The Last Sanctuary, Dracula 3: The Path of the Dragon, Dracula 4: The Shadow of the Dragon und Dracula 5: The Blood Legacy aktiv, hauptsächlich auf Windows und späteren digitalen Formaten.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dracula est un nom gothique d’aventure et d’action lié au vampire de Bram Stoker, fondé sur des châteaux hantés, des ambiances horrifiques et des adaptations allant des premiers jeux micro aux sorties point-and-click plus tardives. Il est surtout connu pour Dracula (1983) sur Intellivision, Dracula (1986) sur C64, Dracula the Undead (1991) sur Amiga, Atari ST, DOS et GB, Bram Stoker’s Dracula (1993) sur NES, SNES, GB, Game Gear, Master System, Mega Drive, Mega-CD, Amiga et DOS, et Dracula: Resurrection (1999) sur Windows et PlayStation.
+
+Des jeux plus tardifs ont prolongé le nom avec Dracula 2: The Last Sanctuary, Dracula 3: The Path of the Dragon, Dracula 4: The Shadow of the Dragon et Dracula 5: The Blood Legacy, surtout sur Windows puis sur des formats numériques plus récents.</CustomColDescription>
+
+<CustomColDescription lang="it">Dracula è un nome gotico di avventura e azione legato al vampiro di Bram Stoker, costruito attorno a castelli infestati, atmosfere horror e adattamenti che vanno dai primi giochi per computer fino a uscite point-and-click più tarde. È conosciuto soprattutto per Dracula (1983) su Intellivision, Dracula (1986) su C64, Dracula the Undead (1991) su Amiga, Atari ST, DOS e GB, Bram Stoker’s Dracula (1993) su NES, SNES, GB, Game Gear, Master System, Mega Drive, Mega-CD, Amiga e DOS, e Dracula: Resurrection (1999) su Windows e PlayStation.
+
+I giochi successivi hanno mantenuto attivo il nome con Dracula 2: The Last Sanctuary, Dracula 3: The Path of the Dragon, Dracula 4: The Shadow of the Dragon e Dracula 5: The Blood Legacy, soprattutto su Windows e poi in formati digitali più recenti.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dracula é um nome gótico de aventura e ação ligado ao vampiro de Bram Stoker, construído em torno de castelos assombrados, cenários de terror e adaptações que vão dos primeiros jogos para computador até lançamentos point-and-click posteriores. É principalmente conhecido por Dracula (1983) na Intellivision, Dracula (1986) no C64, Dracula the Undead (1991) na Amiga, Atari ST, DOS e GB, Bram Stoker’s Dracula (1993) na NES, SNES, GB, Game Gear, Master System, Mega Drive, Mega-CD, Amiga e DOS, e Dracula: Resurrection (1999) em Windows e PlayStation.
+
+Jogos posteriores mantiveram o nome ativo através de Dracula 2: The Last Sanctuary, Dracula 3: The Path of the Dragon, Dracula 4: The Shadow of the Dragon e Dracula 5: The Blood Legacy, principalmente em Windows e depois em formatos digitais mais recentes.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dracula is een gotische avontuur- en actienaam die verbonden is met Bram Stokers vampier en draait om spookkastelen, horrorsettings en bewerkingen die lopen van vroege computerspellen tot latere point-and-click-releases. De naam is vooral bekend van Dracula (1983) op Intellivision, Dracula (1986) op C64, Dracula the Undead (1991) op Amiga, Atari ST, DOS en GB, Bram Stoker’s Dracula (1993) op NES, SNES, GB, Game Gear, Master System, Mega Drive, Mega-CD, Amiga en DOS, en Dracula: Resurrection (1999) op Windows en PlayStation.
+
+Latere games hielden de naam actief met Dracula 2: The Last Sanctuary, Dracula 3: The Path of the Dragon, Dracula 4: The Shadow of the Dragon en Dracula 5: The Blood Legacy, vooral op Windows en later in digitale formaten.</CustomColDescription>
+
+<CustomColDescription lang="ja">Draculaは、Bram Stokerの吸血鬼に結びついたゴシックなアドベンチャーとアクションの名義で、 haunted castles、ホラー調の舞台、そして初期のコンピュータゲームから後のpoint-and-click作品まで広がるアダプテーションを軸にしています。代表作はIntellivisionのDracula (1983)、C64のDracula (1986)、Amiga、Atari ST、DOS、GBのDracula the Undead (1991)、NES、SNES、GB、Game Gear、Master System、Mega Drive、Mega-CD、Amiga、DOSのBram Stoker’s Dracula (1993)、そしてWindowsとPlayStationのDracula: Resurrection (1999)です。
+
+その後もDracula 2: The Last Sanctuary、Dracula 3: The Path of the Dragon、Dracula 4: The Shadow of the Dragon、Dracula 5: The Blood Legacyによって名義は続き、主にWindowsや後のデジタル展開で受け継がれていきました。</CustomColDescription>
+
+</variables>
+</theme>

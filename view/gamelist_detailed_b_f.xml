@@ -1,0 +1,214 @@
+<theme>
+<formatVersion>7</formatVersion>
+
+
+<customView name="detailed_b_f" inherits="detailed" displayName="Detailed  (Box + Figurine)">
+
+	<!-- =============== -->
+	<!--   SYSTEM LOGO   -->
+	<!-- =============== -->
+	<container name="Container_SystemLogo">
+		<pos>0.118229 0.089815</pos>
+		<size>0.218229 0.155556</size>
+	</container>
+
+
+
+	<!-- ============= -->
+	<!-- GAMELIST AREA -->
+	<!-- ============= -->
+	<container name="Container_GameListFrame">		
+		<pos  ifSubset="background:whitemarble">0.118229 0.922222</pos>
+		<size ifSubset="background:whitemarble">0.221875 0.744444</size>
+
+		<pos  ifSubset="background:bluecardboard">0.118229 0.922222</pos>
+		<size ifSubset="background:bluecardboard">0.220833 0.744444</size>
+			
+		<pos  ifSubset="background:greengrass">0.118229 0.922222</pos>
+		<size ifSubset="background:greengrass">0.221875 0.744444</size>
+			
+		<pos  ifSubset="background:graywood">0.118229 0.922222</pos>
+		<size ifSubset="background:graywood">0.218750 0.744444</size>
+
+		<pos  ifSubset="background:carbonfiber">0.118229 0.922222</pos>
+		<size ifSubset="background:carbonfiber">0.218750 0.744444</size>
+
+		<pos  ifSubset="background:bluehexagons">0.118229 0.922222</pos>
+		<size ifSubset="background:bluehexagons">0.220833 0.744444</size>
+
+		<pos  ifSubset="background:windowsxp">0.118229 0.922222</pos>
+		<size ifSubset="background:windowsxp">0.220833 0.744444</size>
+	</container>
+
+
+	<textlist name="gamelist">
+		<pos>0.025000 0.210185</pos>
+		<size>0.183854 0.586111</size>
+		<fontSize>0.021</fontSize>
+		<selectorOffsetY>0.000</selectorOffsetY>
+		<lines>17</lines>
+	</textlist>
+
+
+
+	<!-- ==================== -->
+	<!-- GAMELIST STATS PANEL -->
+	<!-- ==================== -->
+	<image name="GameListStatsPanel">
+		<pos>0.118 0.846</pos>
+		<size>0.175 0.082</size>
+	</image>
+
+
+	<!-- Icon Player Number -->
+	<text name="md_players">
+		<pos>0.037 0.82</pos>
+	</text>
+
+	<!-- Game Rating -->
+	<rating name="md_rating">
+		<pos>0.140 0.825</pos>
+		<size>0 0.027</size>
+	</rating>
+
+	<image name="GameListStatsPanelOff">
+		<pos>0.118 0.846</pos>
+		<size>0.175 0.082</size>
+	</image>
+
+
+
+	<!-- ================= -->
+	<!-- STATISTICAL PANEL -->
+	<!-- ================= -->
+	<container name="Container_SystemStatsPanel" >
+		<pos>0.380208 0.922222</pos>
+	</container>
+
+
+	<!-- Game Region : Content in ${themePath}/layout/game_region.xml -->
+	<stackpanel name="GameRegion">
+		<pos>0.276 0.883</pos>
+	</stackpanel>
+
+
+
+	<!-- ============= -->
+	<!--    GAME BOX   -->
+	<!-- ============= -->
+	<image name="GameBox">
+		<pos>0.315 0.260185</pos>
+		<maxSize>0.150 0.482407</maxSize>
+    </image>
+
+
+
+	<!-- =============== -->
+	<!--    GAME IMAGE   -->
+	<!-- =============== -->
+	<image name="GameImage">
+		<pos>0.577083 0.260185</pos>
+		<maxSize>0.342188 0.482407</maxSize>
+	</image>
+
+
+
+	<!-- =============== -->
+	<!--    GAME VIDEO   -->
+	<!-- =============== -->
+	<container name="Container_GameVideo">
+		<pos>0.577083 0.260185</pos>
+		<size>0.342188 0.482407</size>
+	</container>
+
+
+	<!-- ================ -->
+	<!--   SYSTEM IMAGE   -->
+	<!-- ================ -->
+	<image name="SysImageGroup, SysImageGroupParentFolder, AutoColImage, CustomColImage">
+		<pos>0.490 0.501</pos>
+		<maxSize>0.500 0.482</maxSize>
+    </image>
+
+
+
+	<!-- =================== -->
+	<!--   SYSTEM FIGURINE   -->
+	<!-- =================== -->
+	<image name="FigSystemOrientationR, FigSystemOrientationLFlipX, FigSystemWaifuOrientationR, FigSystemWaifuOrientationLFlipX,
+				 FigAutoColOrientationR, FigAutoColOrientationLFlipX,
+				 FigCustomColOrientationR, FigCustomColOrientationLFlipX">
+		<maxSize>0 0</maxSize>
+	</image>
+
+	<image name="FigSystemOrientationL, FigSystemOrientationRFlipX, FigSystemWaifuOrientationL, FigSystemWaifuOrientationRFlipX,
+				 FigAutoColOrientationL, FigAutoColOrientationRFlipX,
+				 FigCustomColOrientationL, FigCustomColOrientationRFlipX" extra="true">
+		<pos>0.880 0.501</pos>
+		<maxSize>0.230 0.492</maxSize>
+	</image>
+
+
+	
+	<!-- ================== -->
+	<!--    GAME FIGURINE   -->
+	<!-- ================== -->
+	<image name="FigGameNameOrientationL, FigGameNameOrientationRFlipX, FigGameFamilyOrientationL, FigGameFamilyOrientationRFlipX" extra="true">
+		<pos>0.880 0.501</pos>
+		<maxSize>0.230 0.492</maxSize>	
+	</image>
+
+
+
+	<!-- ========================= -->
+	<!-- GAME NAME AND DESCRIPTION -->
+	<!-- ========================= -->
+	<container name="Container_BackgroundSynopsis">
+		<pos>0.761979 0.922222</pos>
+		<size>0.456771 0.395370</size>
+	</container>
+
+
+	<text name="md_name, NameDefaultSystem, NameDefaultAutoCol, NameDefaultCustomCol">
+		<pos>0.555 0.557</pos>
+		<size>0.414 0.030</size>
+	</text>
+
+
+	<!--  mask the default md_name to display Custum name depending on the case  -->
+	<image name="md_NameMask, md_NameMaskAutoCol">
+		<pos>0.761979 0.573</pos>
+		<size>0.424 0.034</size> 
+	</image>
+
+
+	<!-- Permenant Mast: Activated when system are grouped (like megadrive, msu-md & pico) and display folder is ON and xml exist -->
+	<!-- Temporary Mast: Activated when system are grouped (like megadrive, msu-md & pico) and display folder is ON and LOGO dont exist -->
+	<image name="md_description_Mask_Permanent, md_description_Mask_WaitingLogo">
+		<pos>0.761979 0.747</pos>
+		<size>0.424 0.300</size>
+	</image>
+
+
+
+	<!-- SYSTEM/COLLECTION DESCRIPTION --> 
+	<text name="md_description" if="${system.manufacturer} != 'Collections'">
+		<pos>0.554 0.602</pos>
+		<size>0.415 0.286</size>
+	</text>
+
+	<text name="DescColGame, DescInstantAutoColFolder, DescDelayedAutoColFolder, DescInstantCustomColFolder, DescDelayedCustomColFolder">
+		<pos>0.554 0.602</pos>
+		<size>0.415 0.286</size>
+	</text>
+
+
+
+	<!-- ========= -->
+	<!-- GAME LOGO -->
+	<!-- ========= -->
+	<image name="Marquee, MarqueeBackFolder, MarqueeGameCol, MarqueeSystemAutoCol, MarqueeSystemCustomCol">
+		<pos>0.762 0.744</pos>
+	</image>	
+</customView>
+</theme>

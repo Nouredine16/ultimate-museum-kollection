@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dead Cells</CustomColName>
+
+<CustomColReleaseDate>2018</CustomColReleaseDate>
+
+<CustomColManufacturer>Motion Twin</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Dead Cells is a fast-paced roguelite action-platform series known for blending Metroidvania exploration with tough, ever-changing runs. It is mainly associated with PC, PlayStation 4, Xbox One, Nintendo Switch, and later mobile and PlayStation 5 versions, with the original game released by French studio Motion Twin in 2018.
+
+The series stands out for its fluid combat, constant weapon variety, and its dark fantasy world built around repeated death and progression. It is also notable for becoming one of Motion Twin’s biggest successes, later expanded with major DLC by Evil Empire.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dead Cells to dynamiczna seria roguelite action-platformer znana z połączenia eksploracji w stylu Metroidvanii z wymagającymi, stale zmieniającymi się przebiegami rozgrywki. Jest głównie kojarzona z PC, PlayStation 4, Xbox One, Nintendo Switch, a później także z wersjami mobilnymi i PlayStation 5, a oryginalna gra ukazała się w 2018 roku dzięki francuskiemu studiu Motion Twin.
+
+Seria wyróżnia się płynną walką, dużą różnorodnością broni i mrocznym fantasy opartym na powtarzającej się śmierci oraz postępach gracza. Warto też wspomnieć, że stała się jednym z największych sukcesów Motion Twin, później rozwijanym o duże dodatki DLC przez Evil Empire.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dead Cells - это динамичная серия roguelite action-platformer, известная сочетанием исследования в духе Metroidvania с напряжёнными, постоянно меняющимися прохождениями. Серия прежде всего связана с PC, PlayStation 4, Xbox One, Nintendo Switch, а позднее также с мобильными версиями и PlayStation 5, при этом оригинальная игра была выпущена французской студией Motion Twin в 2018 году.
+
+Серия выделяется плавной боевой системой, большим разнообразием оружия и мрачным фэнтезийным миром, построенным вокруг постоянной смерти и прогресса. Также она примечательна тем, что стала одним из крупнейших успехов Motion Twin, а позднее получила крупные DLC от Evil Empire.</CustomColDescription>
+
+<CustomColDescription lang="es">Dead Cells es una dinámica serie roguelite de acción y plataformas conocida por combinar la exploración tipo Metroidvania con recorridos exigentes y siempre cambiantes. Se asocia principalmente con PC, PlayStation 4, Xbox One, Nintendo Switch y, más adelante, con versiones para móviles y PlayStation 5, con el juego original lanzado por el estudio francés Motion Twin en 2018.
+
+La serie destaca por su combate fluido, su variedad constante de armas y su oscuro universo de fantasía construido en torno a la muerte repetida y la progresión. También es notable por haberse convertido en uno de los mayores éxitos de Motion Twin, ampliado más tarde con importantes DLC por Evil Empire.</CustomColDescription>
+
+<CustomColDescription lang="de">Dead Cells ist eine rasante Roguelite-Action-Platformer-Reihe, die dafür bekannt ist, Metroidvania-Erkundung mit harten, sich ständig verändernden Durchläufen zu verbinden. Die Serie ist vor allem mit PC, PlayStation 4, Xbox One, Nintendo Switch sowie später auch mit Mobilversionen und PlayStation 5 verbunden, wobei das Originalspiel 2018 vom französischen Studio Motion Twin veröffentlicht wurde.
+
+Die Reihe zeichnet sich durch ihr flüssiges Kampfsystem, ihre große Waffenvielfalt und ihre düstere Fantasy-Welt aus, die auf wiederholtem Tod und Fortschritt basiert. Sie ist außerdem bemerkenswert, weil sie zu einem der größten Erfolge von Motion Twin wurde und später durch große DLCs von Evil Empire erweitert wurde.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dead Cells est une série d’action-plateforme roguelite nerveuse, connue pour son mélange d’exploration façon Metroidvania et de parties difficiles en constante évolution. Elle est principalement associée au PC, à la PlayStation 4, à la Xbox One, à la Nintendo Switch, puis aux versions mobiles et PlayStation 5, le jeu original ayant été lancé en 2018 par le studio français Motion Twin.
+
+La série se distingue par ses combats fluides, sa grande variété d’armes et son univers de dark fantasy construit autour de la mort répétée et de la progression. Elle est également notable pour être devenue l’un des plus grands succès de Motion Twin, puis pour avoir été enrichie par d’importants DLC développés par Evil Empire.</CustomColDescription>
+
+<CustomColDescription lang="it">Dead Cells è una serie roguelite action-platform dal ritmo serrato, nota per unire l’esplorazione in stile Metroidvania a partite difficili e sempre diverse. La serie è associata soprattutto a PC, PlayStation 4, Xbox One, Nintendo Switch e, più tardi, anche alle versioni mobile e PlayStation 5, con il gioco originale pubblicato nel 2018 dallo studio francese Motion Twin.
+
+La serie si distingue per il suo combattimento fluido, la costante varietà di armi e il suo mondo dark fantasy costruito attorno alla morte ripetuta e alla progressione. È inoltre notevole per essere diventata uno dei maggiori successi di Motion Twin, poi ampliata con importanti DLC da Evil Empire.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dead Cells é uma série roguelite de ação e plataformas em ritmo acelerado, conhecida por misturar exploração ao estilo Metroidvania com partidas difíceis e em constante mudança. Está principalmente associada a PC, PlayStation 4, Xbox One, Nintendo Switch e, mais tarde, também a versões mobile e PlayStation 5, com o jogo original lançado pelo estúdio francês Motion Twin em 2018.
+
+A série destaca-se pelo seu combate fluido, pela variedade constante de armas e pelo seu universo de fantasia sombria construído em torno da morte repetida e da progressão. Também é notável por se ter tornado um dos maiores sucessos da Motion Twin, sendo mais tarde expandida com grandes DLC por Evil Empire.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dead Cells is een snelle roguelite actie-platformreeks die bekendstaat om het combineren van Metroidvania-verkenning met zware, steeds veranderende speelrondes. De reeks wordt vooral geassocieerd met PC, PlayStation 4, Xbox One, Nintendo Switch en later ook mobiele versies en PlayStation 5, waarbij de originele game in 2018 werd uitgebracht door de Franse studio Motion Twin.
+
+De serie valt op door zijn vloeiende gevechten, constante variatie aan wapens en zijn duistere fantasywereld die draait om herhaalde dood en voortgang. Ook is de reeks opmerkelijk omdat ze uitgroeide tot een van de grootste successen van Motion Twin, later uitgebreid met grote DLC door Evil Empire.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dead Cellsは、Metroidvania型の探索と高難度で毎回変化するランを組み合わせた、スピード感のあるローグライトアクションプラットフォームシリーズです。主にPC、PlayStation 4、Xbox One、Nintendo Switchで知られ、後にモバイル版やPlayStation 5版も登場しました。オリジナル作品は2018年にフランスのスタジオMotion Twinから発売されました。
+
+このシリーズは、流れるような戦闘、多彩な武器、そして繰り返される死と成長を軸にしたダークファンタジーの世界観で際立っています。また、Motion Twin最大級の成功作となり、その後はEvil Empireによって大型DLCで拡張されたことでも知られています。</CustomColDescription>
+
+</variables>
+</theme>

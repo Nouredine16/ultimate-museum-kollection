@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Great Courts / Pro Tennis Tour</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Blue Byte</CustomColManufacturer>
+
+<CustomColRegion>de</CustomColRegion>
+
+<CustomColDescription>Great Courts is a tennis series developed by Blue Byte and published by Ubi Soft, known for helping establish a more simulation-oriented style on home computers. It began with Great Courts / Pro Tennis Tour (1989) on Amiga, Atari ST, DOS, Commodore 64, Amstrad CPC and ZX Spectrum, with later versions on Lynx and Super Nintendo, then continued with Great Courts 2 / Pro Tennis Tour 2 (1991) on Amiga, Atari ST and DOS, before a later 3D follow-up with Yannick Noah All-Star Tennis / Great Courts 3 (1998) on Windows.</CustomColDescription>
+
+<CustomColDescription lang="fr">Great Courts est une série de tennis développée par Blue Byte et publiée par Ubi Soft, connue pour avoir aidé à installer un style plus orienté simulation sur micro-ordinateurs. Elle débute avec Great Courts / Pro Tennis Tour (1989) sur Amiga, Atari ST, DOS, Commodore 64, Amstrad CPC et ZX Spectrum, avec des versions ultérieures sur Lynx et Super Nintendo, puis continue avec Great Courts 2 / Pro Tennis Tour 2 (1991) sur Amiga, Atari ST et DOS, avant un retour plus tardif en 3D avec Yannick Noah All-Star Tennis / Great Courts 3 (1998) sur Windows.</CustomColDescription>
+
+<CustomColDescription lang="es">Great Courts es una serie de tenis desarrollada por Blue Byte y publicada por Ubi Soft, conocida por ayudar a establecer un estilo más orientado a la simulación en ordenadores domésticos. Comenzó con Great Courts / Pro Tennis Tour (1989) en Amiga, Atari ST, DOS, Commodore 64, Amstrad CPC y ZX Spectrum, con versiones posteriores en Lynx y Super Nintendo, y luego continuó con Great Courts 2 / Pro Tennis Tour 2 (1991) en Amiga, Atari ST y DOS, antes de una continuación posterior en 3D con Yannick Noah All-Star Tennis / Great Courts 3 (1998) en Windows.</CustomColDescription>
+
+<CustomColDescription lang="it">Great Courts è una serie di tennis sviluppata da Blue Byte e pubblicata da Ubi Soft, nota per aver contribuito a definire uno stile più orientato alla simulazione sugli home computer. Iniziò con Great Courts / Pro Tennis Tour (1989) su Amiga, Atari ST, DOS, Commodore 64, Amstrad CPC e ZX Spectrum, con versioni successive su Lynx e Super Nintendo, poi continuò con Great Courts 2 / Pro Tennis Tour 2 (1991) su Amiga, Atari ST e DOS, prima di un seguito successivo in 3D con Yannick Noah All-Star Tennis / Great Courts 3 (1998) su Windows.</CustomColDescription>
+
+<CustomColDescription lang="pt">Great Courts é uma série de ténis desenvolvida pela Blue Byte e publicada pela Ubi Soft, conhecida por ajudar a estabelecer um estilo mais orientado para a simulação nos computadores domésticos. Começou com Great Courts / Pro Tennis Tour (1989) na Amiga, Atari ST, DOS, Commodore 64, Amstrad CPC e ZX Spectrum, com versões posteriores na Lynx e Super Nintendo, e depois continuou com Great Courts 2 / Pro Tennis Tour 2 (1991) na Amiga, Atari ST e DOS, antes de um seguimento posterior em 3D com Yannick Noah All-Star Tennis / Great Courts 3 (1998) no Windows.</CustomColDescription>
+
+<CustomColDescription lang="de">Great Courts ist eine Tennis-Reihe, die von Blue Byte entwickelt und von Ubi Soft veröffentlicht wurde und dafür bekannt ist, auf Heimcomputern einen stärker simulationsorientierten Stil mitgeprägt zu haben. Sie begann mit Great Courts / Pro Tennis Tour (1989) auf Amiga, Atari ST, DOS, Commodore 64, Amstrad CPC und ZX Spectrum, erhielt spätere Versionen für Lynx und Super Nintendo und wurde dann mit Great Courts 2 / Pro Tennis Tour 2 (1991) auf Amiga, Atari ST und DOS fortgesetzt, bevor mit Yannick Noah All-Star Tennis / Great Courts 3 (1998) auf Windows ein späterer 3D-Nachfolger erschien.</CustomColDescription>
+
+<CustomColDescription lang="ru">Great Courts - это теннисная серия, разработанная Blue Byte и изданная Ubi Soft, известная тем, что помогла утвердить более симуляционный стиль на домашних компьютерах. Она началась с Great Courts / Pro Tennis Tour (1989) на Amiga, Atari ST, DOS, Commodore 64, Amstrad CPC и ZX Spectrum, позже получила версии для Lynx и Super Nintendo, затем продолжилась в Great Courts 2 / Pro Tennis Tour 2 (1991) на Amiga, Atari ST и DOS, а позже получила 3D-продолжение в виде Yannick Noah All-Star Tennis / Great Courts 3 (1998) на Windows.</CustomColDescription>
+
+<CustomColDescription lang="pl">Great Courts to seria tenisowa stworzona przez Blue Byte i wydana przez Ubi Soft, znana z tego, że pomogła ugruntować bardziej symulacyjny styl na komputerach domowych. Zaczęła się od Great Courts / Pro Tennis Tour (1989) na Amiga, Atari ST, DOS, Commodore 64, Amstrad CPC i ZX Spectrum, z późniejszymi wersjami na Lynx i Super Nintendo, a następnie była kontynuowana przez Great Courts 2 / Pro Tennis Tour 2 (1991) na Amiga, Atari ST i DOS, zanim doczekała się późniejszego trójwymiarowego następcy w postaci Yannick Noah All-Star Tennis / Great Courts 3 (1998) na Windows.</CustomColDescription>
+
+<CustomColDescription lang="nl">Great Courts is een tennisreeks ontwikkeld door Blue Byte en uitgegeven door Ubi Soft, bekend omdat ze hielp een meer simulatiegerichte stijl op homecomputers te vestigen. De reeks begon met Great Courts / Pro Tennis Tour (1989) op Amiga, Atari ST, DOS, Commodore 64, Amstrad CPC en ZX Spectrum, met latere versies op Lynx en Super Nintendo, en ging daarna verder met Great Courts 2 / Pro Tennis Tour 2 (1991) op Amiga, Atari ST en DOS, voordat er later een 3D-vervolg kwam met Yannick Noah All-Star Tennis / Great Courts 3 (1998) op Windows.</CustomColDescription>
+
+<CustomColDescription lang="ja">Great Courtsは、Blue Byteが開発しUbi Softが発売したテニスシリーズで、ホームコンピュータ時代によりsimulation寄りのスタイルを築く一助となったことで知られています。1989年にAmiga、Atari ST、DOS、Commodore 64、Amstrad CPC、ZX Spectrum向けのGreat Courts / Pro Tennis Tourから始まり、その後LynxとSuper Nintendoにも展開され、続いてAmiga、Atari ST、DOS向けのGreat Courts 2 / Pro Tennis Tour 2 (1991) が登場しました。さらに後年には、Windows向けのYannick Noah All-Star Tennis / Great Courts 3 (1998) という3D続編も発売されました。</CustomColDescription>
+
+</variables>
+</theme>

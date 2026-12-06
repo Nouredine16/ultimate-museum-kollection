@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Darksiders</CustomColName>
+
+<CustomColReleaseDate>2010</CustomColReleaseDate>
+
+<CustomColManufacturer>Vigil Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Darksiders is an action-adventure game series launched in 2010, first shaped by Vigil Games and later continued under THQ Nordic. It is mainly known for its post-apocalyptic fantasy setting, its focus on the Four Horsemen of the Apocalypse, and its mix of melee combat, exploration, puzzles, and comic-book-inspired style.
+
+The series began with Darksiders on PlayStation 3, Xbox 360, and Windows, then continued with Darksiders II, Darksiders III, and the spin-off prequel Darksiders Genesis across platforms including PlayStation 4, Xbox One, Nintendo Switch, Stadia, and Windows. The original remains the foundation of the series, while later games expanded its identity through Death, Fury, and Strife, with Genesis bringing in the fourth horseman in playable form.</CustomColDescription>
+
+<CustomColDescription lang="pl">Darksiders to seria gier action-adventure zapoczątkowana w 2010 roku, najpierw ukształtowana przez Vigil Games, a później kontynuowana pod szyldem THQ Nordic. Jest głównie znana z postapokaliptycznego świata fantasy, skupienia na Czterech Jeźdźcach Apokalipsy oraz połączenia walki wręcz, eksploracji, zagadek i stylu inspirowanego komiksem.
+
+Seria zaczęła się od Darksiders na PlayStation 3, Xbox 360 i Windows, a następnie była kontynuowana przez Darksiders II, Darksiders III oraz spin-offowy prequel Darksiders Genesis na platformach takich jak PlayStation 4, Xbox One, Nintendo Switch, Stadia i Windows. Oryginał pozostaje fundamentem całej serii, podczas gdy późniejsze gry rozwinęły jej tożsamość przez Death, Fury i Strife, a Genesis wprowadziło czwartego jeźdźca jako grywalną postać.</CustomColDescription>
+
+<CustomColDescription lang="ru">Darksiders - это серия action-adventure игр, начатая в 2010 году, сначала сформированная Vigil Games, а позже продолженная под маркой THQ Nordic. Она в основном известна своим постапокалиптическим fantasy-миром, акцентом на Четырёх всадниках Апокалипсиса и сочетанием ближнего боя, исследования, головоломок и стиля, вдохновлённого комиксами.
+
+Серия началась с Darksiders на PlayStation 3, Xbox 360 и Windows, затем продолжилась Darksiders II, Darksiders III и спин-оффом-приквелом Darksiders Genesis на платформах, включая PlayStation 4, Xbox One, Nintendo Switch, Stadia и Windows. Оригинальная игра остаётся фундаментом серии, тогда как более поздние части расширили её идентичность через Death, Fury и Strife, а Genesis представила четвёртого всадника в качестве играбельного персонажа.</CustomColDescription>
+
+<CustomColDescription lang="es">Darksiders es una serie de juegos de action-adventure lanzada en 2010, primero moldeada por Vigil Games y más tarde continuada bajo THQ Nordic. Es conocida sobre todo por su ambientación de fantasía postapocalíptica, su enfoque en los Cuatro Jinetes del Apocalipsis y su mezcla de combate cuerpo a cuerpo, exploración, puzles y estilo inspirado en el cómic.
+
+La serie comenzó con Darksiders en PlayStation 3, Xbox 360 y Windows, y después continuó con Darksiders II, Darksiders III y la precuela derivada Darksiders Genesis en plataformas como PlayStation 4, Xbox One, Nintendo Switch, Stadia y Windows. El original sigue siendo la base de la serie, mientras que los juegos posteriores ampliaron su identidad a través de Death, Fury y Strife, con Genesis incorporando al cuarto jinete en forma jugable.</CustomColDescription>
+
+<CustomColDescription lang="de">Darksiders ist eine Action-Adventure-Spielreihe, die 2010 begann, zunächst von Vigil Games geprägt wurde und später unter THQ Nordic fortgesetzt wurde. Sie ist vor allem für ihr postapokalyptisches Fantasy-Setting, ihren Fokus auf die Vier Reiter der Apokalypse und ihre Mischung aus Nahkampf, Erkundung, Rätseln und comic-inspiriertem Stil bekannt.
+
+Die Reihe begann mit Darksiders auf PlayStation 3, Xbox 360 und Windows und wurde dann mit Darksiders II, Darksiders III und dem Spin-off-Prequel Darksiders Genesis auf Plattformen wie PlayStation 4, Xbox One, Nintendo Switch, Stadia und Windows fortgesetzt. Das Original bleibt das Fundament der Reihe, während spätere Spiele ihre Identität durch Death, Fury und Strife erweiterten, wobei Genesis den vierten Reiter in spielbarer Form einführte.</CustomColDescription>
+
+<CustomColDescription lang="fr">Darksiders est une série de jeux d’action-aventure lancée en 2010, d’abord façonnée par Vigil Games puis poursuivie sous THQ Nordic. Elle est surtout connue pour son univers fantasy post-apocalyptique, son accent sur les Quatre Cavaliers de l’Apocalypse et son mélange de combat au corps à corps, d’exploration, d’énigmes et de style inspiré des comics.
+
+La série débute avec Darksiders sur PlayStation 3, Xbox 360 et Windows, puis continue avec Darksiders II, Darksiders III et le préquel spin-off Darksiders Genesis sur des plateformes comme PlayStation 4, Xbox One, Nintendo Switch, Stadia et Windows. L’original reste la base fondatrice de la série, tandis que les jeux suivants ont étendu son identité à travers Death, Fury et Strife, Genesis introduisant le quatrième cavalier sous une forme jouable.</CustomColDescription>
+
+<CustomColDescription lang="it">Darksiders è una serie di giochi action-adventure lanciata nel 2010, inizialmente plasmata da Vigil Games e poi proseguita sotto THQ Nordic. È nota soprattutto per la sua ambientazione fantasy post-apocalittica, per l’attenzione ai Quattro Cavalieri dell’Apocalisse e per la miscela di combattimento corpo a corpo, esplorazione, enigmi e stile ispirato ai fumetti.
+
+La serie iniziò con Darksiders su PlayStation 3, Xbox 360 e Windows, per poi continuare con Darksiders II, Darksiders III e il prequel spin-off Darksiders Genesis su piattaforme come PlayStation 4, Xbox One, Nintendo Switch, Stadia e Windows. L’originale resta il fondamento della serie, mentre i giochi successivi ne hanno ampliato l’identità attraverso Death, Fury e Strife, con Genesis che ha introdotto il quarto cavaliere in forma giocabile.</CustomColDescription>
+
+<CustomColDescription lang="pt">Darksiders é uma série de jogos de action-adventure lançada em 2010, primeiro moldada pela Vigil Games e mais tarde continuada sob a THQ Nordic. É sobretudo conhecida pelo seu cenário fantasy pós-apocalíptico, pelo foco nos Quatro Cavaleiros do Apocalipse e pela mistura de combate corpo a corpo, exploração, puzzles e estilo inspirado em banda desenhada.
+
+A série começou com Darksiders na PlayStation 3, Xbox 360 e Windows, depois continuou com Darksiders II, Darksiders III e a prequela derivada Darksiders Genesis em plataformas como PlayStation 4, Xbox One, Nintendo Switch, Stadia e Windows. O original continua a ser a base da série, enquanto os jogos posteriores expandiram a sua identidade através de Death, Fury e Strife, com Genesis a introduzir o quarto cavaleiro em forma jogável.</CustomColDescription>
+
+<CustomColDescription lang="nl">Darksiders is een action-adventure-gamereeks die in 2010 begon, eerst werd gevormd door Vigil Games en later werd voortgezet onder THQ Nordic. De reeks staat vooral bekend om haar post-apocalyptische fantasysetting, haar focus op de Vier Ruiters van de Apocalyps en haar mix van mêleegevechten, verkenning, puzzels en een door strips geïnspireerde stijl.
+
+De reeks begon met Darksiders op PlayStation 3, Xbox 360 en Windows en ging daarna verder met Darksiders II, Darksiders III en de spin-off-prequel Darksiders Genesis op platforms zoals PlayStation 4, Xbox One, Nintendo Switch, Stadia en Windows. Het origineel blijft de basis van de reeks, terwijl latere games haar identiteit uitbreidden via Death, Fury en Strife, waarbij Genesis de vierde ruiter in speelbare vorm introduceerde.</CustomColDescription>
+
+<CustomColDescription lang="ja">Darksidersは、2010年に始まったaction-adventureゲームシリーズで、最初はVigil Gamesによって形作られ、その後はTHQ Nordicのもとで続けられました。ポストアポカリプスのfantasy世界、黙示録の四騎士を中心にした構成、そして近接戦闘、探索、謎解き、コミック風の作風を組み合わせた点で主に知られています。
+
+シリーズはPlayStation 3、Xbox 360、WindowsのDarksidersから始まり、その後Darksiders II、Darksiders III、そしてスピンオフ前日譚のDarksiders Genesisへと続きました。これらはPlayStation 4、Xbox One、Nintendo Switch、Stadia、Windowsなどでも展開されています。初代作品はいまもシリーズの土台であり、後続作はDeath、Fury、Strifeを通してその個性を広げ、Genesisでは第四の騎士がプレイアブルな形で登場しました。</CustomColDescription>
+
+</variables>
+</theme>

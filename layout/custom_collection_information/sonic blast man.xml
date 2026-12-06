@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sonic Blast Man</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Taito</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Sonic Blast Man is Taito’s superhero action line, unusual for starting as a strength-testing arcade machine before shifting into console beat ’em ups. It began with Sonic Blast Man (1990, arcade), where players physically punched the cabinet’s target pad, then was reworked as Sonic Blast Man (1992, SNES), a side-scrolling action game with a very different structure.
+
+The main follow-up was Sonic Blast Man II (1994, SNES), which expanded the console formula with extra playable characters and co-op play. More than a long-running franchise, the series is mainly defined by that unusual jump from a physical arcade concept to a short run of home beat ’em ups.</CustomColDescription>
+
+<CustomColDescription lang="fr">Sonic Blast Man est la série d’action super-héroïque de Taito, particulière pour avoir commencé comme une borne d’arcade de test de force avant de passer aux beat ’em ups sur console. Elle a débuté avec Sonic Blast Man (1990, arcade), où les joueurs frappaient physiquement la cible de la borne, avant d’être retravaillée en Sonic Blast Man (1992, SNES), un jeu d’action à défilement horizontal très différent dans sa structure.
+
+Sa suite principale est Sonic Blast Man II (1994, SNES), qui a développé la formule console avec davantage de personnages jouables et du jeu en coopération. Plus qu’une longue franchise, la série reste surtout définie par ce passage inhabituel d’un concept d’arcade physique à une courte lignée de beat ’em ups domestiques.</CustomColDescription>
+
+<CustomColDescription lang="es">Sonic Blast Man es la línea de acción superheroica de Taito, particular por haber comenzado como una máquina arcade de prueba de fuerza antes de pasar a los beat ’em ups de consola. Empezó con Sonic Blast Man (1990, arcade), donde los jugadores golpeaban físicamente la diana de la cabina, y luego fue rehecho como Sonic Blast Man (1992, SNES), un juego de acción de desplazamiento lateral con una estructura muy diferente.
+
+La secuela principal fue Sonic Blast Man II (1994, SNES), que amplió la fórmula de consola con más personajes jugables y juego cooperativo. Más que una franquicia de largo recorrido, la serie queda definida sobre todo por ese salto poco común desde un concepto arcade físico hasta una breve línea de beat ’em ups domésticos.</CustomColDescription>
+
+<CustomColDescription lang="it">Sonic Blast Man è la linea action supereroistica di Taito, particolare per essere nata come macchina arcade di prova di forza prima di passare ai beat ’em up su console. Iniziň con Sonic Blast Man (1990, arcade), dove i giocatori colpivano fisicamente il bersaglio del cabinato, poi fu rielaborato come Sonic Blast Man (1992, SNES), un gioco d’azione a scorrimento laterale dalla struttura molto diversa.
+
+Il seguito principale fu Sonic Blast Man II (1994, SNES), che ampliò la formula su console con più personaggi giocabili e cooperativa. Più che una lunga franchise, la serie resta definita soprattutto da quell’insolito passaggio da un concetto arcade fisico a una breve linea di beat ’em up domestici.</CustomColDescription>
+
+<CustomColDescription lang="pt">Sonic Blast Man é a linha de ação de super-herói da Taito, invulgar por ter começado como uma máquina arcade de teste de força antes de passar para beat ’em ups de consola. Começou com Sonic Blast Man (1990, arcade), onde os jogadores batiam fisicamente no alvo da máquina, e depois foi retrabalhado como Sonic Blast Man (1992, SNES), um jogo de ação de deslocamento lateral com uma estrutura muito diferente.
+
+A continuação principal foi Sonic Blast Man II (1994, SNES), que expandiu a fórmula de consola com mais personagens jogáveis e jogo cooperativo. Mais do que uma longa franquia, a série é definida sobretudo por essa transição invulgar de um conceito arcade físico para uma curta linha de beat ’em ups domésticos.</CustomColDescription>
+
+<CustomColDescription lang="de">Sonic Blast Man ist Taitos Superhelden-Action-Reihe, ungewöhnlich vor allem deshalb, weil sie als Krafttest-Arcadeautomat begann, bevor sie zu Konsolen-Beat-’em-ups wechselte. Sie startete mit Sonic Blast Man (1990, Arcade), bei dem die Spieler das Zielpolster des Automaten physisch schlugen, und wurde dann als Sonic Blast Man (1992, SNES) zu einem Side-Scrolling-Actionspiel mit sehr anderer Struktur umgearbeitet.
+
+Der wichtigste Nachfolger war Sonic Blast Man II (1994, SNES), das die Konsolenformel mit zusätzlichen spielbaren Figuren und Koop-Spiel erweiterte. Mehr als eine langlebige Franchise wird die Reihe vor allem durch diesen ungewöhnlichen Sprung von einem physischen Arcadekonzept zu einer kurzen Folge von Heim-Beat-’em-ups definiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Sonic Blast Man - это супергеройская экшен-линейка Taito, необычная тем, что началась как аркадный автомат на проверку силы, а затем перешла в консольные beat ’em up. Она началась с Sonic Blast Man (1990, arcade), где игроки физически били по мишени автомата, а затем была переосмыслена как Sonic Blast Man (1992, SNES), side-scrolling экшен с совсем другой структурой.
+
+Главным продолжением стала Sonic Blast Man II (1994, SNES), которая расширила консольную формулу за счёт дополнительных игровых персонажей и кооператива. Больше чем долгую франшизу, эту серию прежде всего определяет необычный переход от физической аркадной идеи к короткой линейке домашних beat ’em up.</CustomColDescription>
+
+<CustomColDescription lang="pl">Sonic Blast Man to superbohaterska seria akcji Taito, nietypowa dlatego, że zaczęła się jako arcade’owa maszyna do sprawdzania siły, zanim przeniosła się do konsolowych beat ’em upów. Zaczęła się od Sonic Blast Man (1990, arcade), gdzie gracze fizycznie uderzali w tarczę automatu, a następnie została przerobiona na Sonic Blast Man (1992, SNES), side-scrollowaną grę akcji o zupełnie innej strukturze.
+
+Główną kontynuacją było Sonic Blast Man II (1994, SNES), które rozwinęło konsolową formułę o dodatkowe grywalne postacie i tryb kooperacji. Bardziej niż długa franczyza, seria jest przede wszystkim definiowana przez ten nietypowy skok od fizycznego konceptu arcade do krótkiej linii domowych beat ’em upów.</CustomColDescription>
+
+<CustomColDescription lang="ja">Sonic Blast Manは、最初は力試しのアーケード筐体として始まり、その後に家庭用のbeat ’em upへ移ったという点で異色のTaito製スーパーヒーローアクションシリーズです。Sonic Blast Man (1990, arcade) ではプレイヤーが筐体のターゲットパッドを実際に殴る形式で、その後にSonic Blast Man (1992, SNES) として、まったく別構造の横スクロールアクションへ作り直されました。
+
+主な続編はSonic Blast Man II (1994, SNES) で、家庭用向けのゲーム性を、追加プレイアブルキャラクターと協力プレイで広げました。長期シリーズというより、この作品群は物理的なアーケード発想から短い家庭用beat ’em up路線へ移った点で主に特徴づけられます。</CustomColDescription>
+
+</variables>
+</theme>

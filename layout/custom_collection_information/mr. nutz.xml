@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mr. Nutz</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Ocean</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Mr. Nutz is a platform series built around colorful side-scrolling stages, precise jumping, item collecting, and cartoon-style action rather than mascot attitude alone. Created in France and published by Ocean, it is mainly associated with bright 16-bit visuals, animal mascots, and the contrast between its original console platformer and its separate Amiga branch.
+
+The series is centered on Mr. Nutz (1993, SNES; 1994, Mega Drive / Game Boy), later followed by portable reissues on Game Boy Color (1999) and Game Boy Advance (2001). It also includes Mr. Nutz: Hoppin' Mad (1994, Amiga), a distinct game using the same character but with a different structure and faster, more open platforming.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mr. Nutz est une série de platformers construite autour de stages colorés en défilement horizontal, de sauts précis, de collecte d'objets, et d'une action de cartoon platform plutôt que d'une simple attitude de mascotte. Créée en France et publiée par Ocean, elle reste surtout associée à ses visuels 16-bit très colorés, à son héros animalier, et au contraste entre son platformer console d'origine et sa branche Amiga séparée.
+
+La série s'articule autour de Mr. Nutz (1993, SNES; 1994, Mega Drive / Game Boy), puis de ses rééditions portables sur Game Boy Color (1999) et Game Boy Advance (2001). Elle comprend aussi Mr. Nutz: Hoppin' Mad (1994, Amiga), un jeu distinct utilisant le même personnage mais avec une structure différente et un platforming plus rapide et plus ouvert.</CustomColDescription>
+
+<CustomColDescription lang="es">Mr. Nutz es una serie de plataformas construida alrededor de fases laterales coloridas, saltos precisos, recolección de objetos y acción de estilo cartoon más que de una simple actitud de mascota. Creada en Francia y publicada por Ocean, se asocia sobre todo a sus brillantes gráficos de 16 bits, a sus protagonistas animales y al contraste entre su plataformas original de consola y su rama separada de Amiga.
+
+La serie se centra en Mr. Nutz (1993, SNES; 1994, Mega Drive / Game Boy), seguido más tarde por reediciones portátiles en Game Boy Color (1999) y Game Boy Advance (2001). También incluye Mr. Nutz: Hoppin' Mad (1994, Amiga), un juego distinto que usa el mismo personaje pero con una estructura diferente y un plataformas más rápido y más abierto.</CustomColDescription>
+
+<CustomColDescription lang="it">Mr. Nutz è una serie di platform costruita attorno a livelli laterali colorati, salti precisi, raccolta di oggetti e azione in stile cartoon più che a una semplice immagine da mascotte. Creata in Francia e pubblicata da Ocean, è soprattutto associata ai suoi vivaci colori a 16 bit, ai personaggi animali e al contrasto tra il platform originale per console e il suo ramo separato su Amiga.
+
+La serie ruota attorno a Mr. Nutz (1993, SNES; 1994, Mega Drive / Game Boy), seguito più tardi da riedizioni portatili su Game Boy Color (1999) e Game Boy Advance (2001). Include anche Mr. Nutz: Hoppin' Mad (1994, Amiga), un gioco distinto che usa lo stesso personaggio ma con una struttura diversa e un platforming più veloce e più aperto.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mr. Nutz é uma série de plataformas construída em torno de níveis laterais coloridos, saltos precisos, recolha de itens e ação em estilo cartoon mais do que de uma simples atitude de mascote. Criada em França e publicada pela Ocean, está sobretudo associada aos seus visuais 16-bit coloridos, às mascotes animais e ao contraste entre o platform original de consola e o seu ramo separado no Amiga.
+
+A série centra-se em Mr. Nutz (1993, SNES; 1994, Mega Drive / Game Boy), mais tarde seguido por reedições portáteis na Game Boy Color (1999) e na Game Boy Advance (2001). Inclui também Mr. Nutz: Hoppin' Mad (1994, Amiga), um jogo distinto que usa a mesma personagem, mas com uma estrutura diferente e um platforming mais rápido e mais aberto.</CustomColDescription>
+
+<CustomColDescription lang="de">Mr. Nutz ist eine Platform-Reihe, die auf farbenfrohe seitlich scrollende Stages, präzise Sprünge, Item-Sammeln und cartoonartige Action statt nur auf Maskottchen-Attitüde setzt. In Frankreich entwickelt und von Ocean veröffentlicht, wird sie vor allem mit ihren leuchtenden 16-Bit-Grafiken, tierischen Hauptfiguren und dem Kontrast zwischen dem ursprünglichen Konsolen-Platformer und dem separaten Amiga-Zweig verbunden.
+
+Im Zentrum der Reihe steht Mr. Nutz (1993, SNES; 1994, Mega Drive / Game Boy), gefolgt von späteren Handheld-Neuauflagen für Game Boy Color (1999) und Game Boy Advance (2001). Dazu kommt Mr. Nutz: Hoppin' Mad (1994, Amiga), ein eigenständiges Spiel mit derselben Figur, aber anderer Struktur und schnellerem, offenerem Platforming.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mr. Nutz - это серия платформеров, построенная вокруг ярких сайд-скроллинговых уровней, точных прыжков, сбора предметов и action в мультяшном стиле, а не только образа маскота. Созданная во Франции и изданная Ocean, она прежде всего ассоциируется с яркой 16-bit графикой, звериными героями и контрастом между оригинальным консольным платформером и отдельной веткой на Amiga.
+
+Серия строится вокруг Mr. Nutz (1993, SNES; 1994, Mega Drive / Game Boy), позже получившего портативные переиздания на Game Boy Color (1999) и Game Boy Advance (2001). В неё также входит Mr. Nutz: Hoppin' Mad (1994, Amiga) - отдельная игра с тем же персонажем, но с другой структурой и более быстрым, более открытым платформингом.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mr. Nutz to seria platformówek oparta na kolorowych bocznie scrollowanych planszach, precyzyjnych skokach, zbieraniu przedmiotów i kreskówkowej akcji zamiast samej tylko maskotkowej stylistyki. Stworzona we Francji i wydana przez Ocean, kojarzona jest głównie z jasną grafiką 16-bit, zwierzęcymi bohaterami oraz kontrastem między oryginalnym platformerem konsolowym a osobną gałęzią amigową.
+
+Seria koncentruje się wokół Mr. Nutz (1993, SNES; 1994, Mega Drive / Game Boy), później wznowionego na Game Boy Color (1999) i Game Boy Advance (2001). Obejmuje też Mr. Nutz: Hoppin' Mad (1994, Amiga), odrębną grę z tą samą postacią, ale o innej strukturze i szybszym, bardziej otwartym platformingu.</CustomColDescription>
+
+<CustomColDescription lang="ja">Mr. Nutzは、単なるマスコット性ではなく、色鮮やかな横スクロールステージ、正確なジャンプ、アイテム収集、そしてカートゥーン調のアクションを軸にしたplatformシリーズです。フランスで制作され、Oceanから発売されました。鮮やかな16-bit表現、動物マスコット的キャラクター、そしてオリジナルのコンソール版platformerと別系統のAmiga版との対比で特に知られています。
+
+シリーズの中心となるのはMr. Nutz (1993, SNES; 1994, Mega Drive / Game Boy) で、その後Game Boy Color (1999) とGame Boy Advance (2001) で携帯機向け再発売も行われました。さらに、同じキャラクターを使いながら、より異なる構成と、より速く開かれたplatformingを採用した別作品Mr. Nutz: Hoppin' Mad (1994, Amiga) も含まれます。</CustomColDescription>
+
+</variables>
+</theme>

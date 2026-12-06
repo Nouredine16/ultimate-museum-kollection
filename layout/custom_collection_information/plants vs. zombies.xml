@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Plants vs. Zombies</CustomColName>
+
+<CustomColReleaseDate>2009</CustomColReleaseDate>
+
+<CustomColManufacturer>PopCap Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Plants vs. Zombies is PopCap’s best-known strategy line, built around defending a suburban lawn with quirky plant units against waves of cartoon zombies. It began with Plants vs. Zombies (2009, Windows, MacOS), the original tower defense game created by George Fan, then expanded with Plants vs. Zombies 2 (2013, iOS, Android), which became the main mobile sequel.
+
+The series quickly grew beyond tower defense into other genres. Its most visible spin-offs include Plants vs. Zombies: Garden Warfare (2014, PS3, PS4, Xbox 360, Xbox One, Windows), Plants vs. Zombies: Garden Warfare 2 (2016, PS4, Xbox One, Windows), Plants vs. Zombies Heroes (2016, iOS, Android) and Plants vs. Zombies: Battle for Neighborville (2019, PS4, Xbox One, Switch, Windows), which pushed the license into shooter and card-game territory while keeping the same plant-versus-zombie identity.
+
+More than most PopCap properties, Plants vs. Zombies became a broad franchise defined by its playful style, its contrast between cute plants and absurd undead enemies, and its ability to move across strategy, shooter and mobile formats. A remake of the first game, Plants vs. Zombies: Replanted (2025, Switch, Switch 2, Windows, Xbox Series X|S, PS5), shows that the original formula still remains the core reference point for the series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Plants vs. Zombies est la ligne de stratégie la plus connue de PopCap, construite autour de la défense d’une pelouse de banlieue avec des plantes aux capacités décalées contre des vagues de zombies de dessin animé. Elle débute avec Plants vs. Zombies (2009, Windows, MacOS), le tower defense original créé par George Fan, puis s’étend avec Plants vs. Zombies 2 (2013, iOS, Android), devenu la suite mobile principale.
+
+La série a rapidement dépassé le simple tower defense pour aller vers d’autres genres. Ses spin-offs les plus visibles incluent Plants vs. Zombies: Garden Warfare (2014, PS3, PS4, Xbox 360, Xbox One, Windows), Plants vs. Zombies: Garden Warfare 2 (2016, PS4, Xbox One, Windows), Plants vs. Zombies Heroes (2016, iOS, Android) et Plants vs. Zombies: Battle for Neighborville (2019, PS4, Xbox One, Switch, Windows), qui ont poussé la licence vers le shooter et le jeu de cartes tout en conservant la même identité plantes contre zombies.
+
+Plus que la plupart des licences de PopCap, Plants vs. Zombies est devenu une franchise large, définie par son ton ludique, par le contraste entre plantes mignonnes et morts-vivants absurdes, et par sa capacité à passer entre stratégie, shooter et formats mobiles. Le remake du premier jeu, Plants vs. Zombies: Replanted (2025, Switch, Switch 2, Windows, Xbox Series X|S, PS5), montre que la formule d’origine reste encore la référence centrale de la série.</CustomColDescription>
+
+<CustomColDescription lang="es">Plants vs. Zombies es la línea de estrategia más conocida de PopCap, construida alrededor de defender un jardín suburbano con unidades vegetales excéntricas contra oleadas de zombis caricaturescos. Comenzó con Plants vs. Zombies (2009, Windows, MacOS), el tower defense original creado por George Fan, y luego se amplió con Plants vs. Zombies 2 (2013, iOS, Android), que se convirtió en la secuela móvil principal.
+
+La serie creció rápidamente más allá del tower defense hacia otros géneros. Sus spin-offs más visibles incluyen Plants vs. Zombies: Garden Warfare (2014, PS3, PS4, Xbox 360, Xbox One, Windows), Plants vs. Zombies: Garden Warfare 2 (2016, PS4, Xbox One, Windows), Plants vs. Zombies Heroes (2016, iOS, Android) y Plants vs. Zombies: Battle for Neighborville (2019, PS4, Xbox One, Switch, Windows), que llevaron la licencia hacia el shooter y el juego de cartas manteniendo la misma identidad de plantas contra zombis.
+
+Más que la mayoría de las propiedades de PopCap, Plants vs. Zombies se convirtió en una franquicia amplia, definida por su estilo juguetón, por el contraste entre plantas adorables y enemigos no muertos absurdos, y por su capacidad para moverse entre estrategia, shooter y formatos móviles. Un remake del primer juego, Plants vs. Zombies: Replanted (2025, Switch, Switch 2, Windows, Xbox Series X|S, PS5), muestra que la fórmula original sigue siendo el principal punto de referencia de la serie.</CustomColDescription>
+
+<CustomColDescription lang="it">Plants vs. Zombies è la linea strategica più conosciuta di PopCap, costruita attorno alla difesa di un prato suburbano con unità vegetali bizzarre contro ondate di zombi cartooneschi. Debuttò con Plants vs. Zombies (2009, Windows, MacOS), il tower defense originale creato da George Fan, per poi espandersi con Plants vs. Zombies 2 (2013, iOS, Android), diventato il principale seguito mobile.
+
+La serie è cresciuta rapidamente oltre il solo tower defense verso altri generi. I suoi spin-off più visibili includono Plants vs. Zombies: Garden Warfare (2014, PS3, PS4, Xbox 360, Xbox One, Windows), Plants vs. Zombies: Garden Warfare 2 (2016, PS4, Xbox One, Windows), Plants vs. Zombies Heroes (2016, iOS, Android) e Plants vs. Zombies: Battle for Neighborville (2019, PS4, Xbox One, Switch, Windows), che hanno spinto la licenza verso lo shooter e il gioco di carte mantenendo la stessa identità piante contro zombi.
+
+Più di molte altre proprietà PopCap, Plants vs. Zombies è diventata una franchise ampia, definita dal suo stile giocoso, dal contrasto tra piante carine e nemici non morti assurdi, e dalla sua capacità di muoversi tra strategia, shooter e formati mobili. Un remake del primo gioco, Plants vs. Zombies: Replanted (2025, Switch, Switch 2, Windows, Xbox Series X|S, PS5), mostra che la formula originale resta ancora il punto di riferimento centrale della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Plants vs. Zombies é a linha de estratégia mais conhecida da PopCap, construída em torno da defesa de um relvado suburbano com unidades vegetais excêntricas contra vagas de zombies cartunescos. Começou com Plants vs. Zombies (2009, Windows, MacOS), o tower defense original criado por George Fan, e depois expandiu-se com Plants vs. Zombies 2 (2013, iOS, Android), que se tornou a principal sequela mobile.
+
+A série cresceu rapidamente para além do tower defense e entrou noutros géneros. Os seus spin-offs mais visíveis incluem Plants vs. Zombies: Garden Warfare (2014, PS3, PS4, Xbox 360, Xbox One, Windows), Plants vs. Zombies: Garden Warfare 2 (2016, PS4, Xbox One, Windows), Plants vs. Zombies Heroes (2016, iOS, Android) e Plants vs. Zombies: Battle for Neighborville (2019, PS4, Xbox One, Switch, Windows), que levaram a licença para o shooter e para o jogo de cartas mantendo a mesma identidade de plantas contra zombies.
+
+Mais do que a maioria das propriedades da PopCap, Plants vs. Zombies tornou-se uma franquia ampla, definida pelo seu estilo descontraído, pelo contraste entre plantas adoráveis e inimigos mortos-vivos absurdos, e pela sua capacidade de atravessar estratégia, shooter e formatos mobile. Um remake do primeiro jogo, Plants vs. Zombies: Replanted (2025, Switch, Switch 2, Windows, Xbox Series X|S, PS5), mostra que a fórmula original continua a ser o principal ponto de referência da série.</CustomColDescription>
+
+<CustomColDescription lang="de">Plants vs. Zombies ist PopCaps bekannteste Strategie-Reihe und baut darauf auf, einen Vorstadt-Rasen mit skurrilen Pflanzeneinheiten gegen Wellen cartoonhafter Zombies zu verteidigen. Sie begann mit Plants vs. Zombies (2009, Windows, MacOS), dem ursprünglichen Tower-Defense-Spiel von George Fan, und wurde mit Plants vs. Zombies 2 (2013, iOS, Android) erweitert, das zur wichtigsten mobilen Fortsetzung wurde.
+
+Die Reihe wuchs schnell über Tower Defense hinaus in andere Genres hinein. Zu den sichtbarsten Spin-offs gehören Plants vs. Zombies: Garden Warfare (2014, PS3, PS4, Xbox 360, Xbox One, Windows), Plants vs. Zombies: Garden Warfare 2 (2016, PS4, Xbox One, Windows), Plants vs. Zombies Heroes (2016, iOS, Android) und Plants vs. Zombies: Battle for Neighborville (2019, PS4, Xbox One, Switch, Windows), die die Marke in Richtung Shooter und Kartenspiel erweiterten und dabei dieselbe Pflanzen-gegen-Zombies-Identität beibehielten.
+
+Mehr als die meisten PopCap-Marken wurde Plants vs. Zombies zu einer breiten Franchise, die durch ihren verspielten Stil, den Kontrast zwischen niedlichen Pflanzen und absurden Untoten und ihre Fähigkeit geprägt ist, sich über Strategie-, Shooter- und Mobile-Formate hinweg zu bewegen. Ein Remake des ersten Spiels, Plants vs. Zombies: Replanted (2025, Switch, Switch 2, Windows, Xbox Series X|S, PS5), zeigt, dass die ursprüngliche Formel weiterhin der zentrale Bezugspunkt der Reihe bleibt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Plants vs. Zombies - это самая известная стратегическая линия PopCap, построенная вокруг защиты пригородного газона с помощью необычных растительных юнитов от волн мультяшных зомби. Она началась с Plants vs. Zombies (2009, Windows, MacOS), оригинального tower defense от George Fan, а затем расширилась с Plants vs. Zombies 2 (2013, iOS, Android), ставшей основным мобильным продолжением.
+
+Серия быстро вышла за рамки tower defense и перешла в другие жанры. К её самым заметным spin-off относятся Plants vs. Zombies: Garden Warfare (2014, PS3, PS4, Xbox 360, Xbox One, Windows), Plants vs. Zombies: Garden Warfare 2 (2016, PS4, Xbox One, Windows), Plants vs. Zombies Heroes (2016, iOS, Android) и Plants vs. Zombies: Battle for Neighborville (2019, PS4, Xbox One, Switch, Windows), которые перенесли лицензию в область shooter и карточных игр, сохранив ту же идентичность противостояния растений и зомби.
+
+Больше чем большинство брендов PopCap, Plants vs. Zombies превратилась в широкую франшизу, определяемую игривым стилем, контрастом между милыми растениями и абсурдными undead-врагами и способностью существовать в форматах стратегии, shooter и mobile. Ремейк первой игры, Plants vs. Zombies: Replanted (2025, Switch, Switch 2, Windows, Xbox Series X|S, PS5), показывает, что исходная формула до сих пор остаётся главным ориентиром для серии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Plants vs. Zombies to najbardziej znana strategiczna linia PopCap, zbudowana wokół obrony podmiejskiego trawnika za pomocą dziwacznych roślinnych jednostek przed falami kreskówkowych zombie. Zaczęła się od Plants vs. Zombies (2009, Windows, MacOS), oryginalnej gry tower defense stworzonej przez George’a Fana, a potem rozwinęła się o Plants vs. Zombies 2 (2013, iOS, Android), która stała się główną mobilną kontynuacją.
+
+Seria szybko wyszła poza tower defense i weszła w inne gatunki. Do jej najbardziej widocznych spin-offów należą Plants vs. Zombies: Garden Warfare (2014, PS3, PS4, Xbox 360, Xbox One, Windows), Plants vs. Zombies: Garden Warfare 2 (2016, PS4, Xbox One, Windows), Plants vs. Zombies Heroes (2016, iOS, Android) oraz Plants vs. Zombies: Battle for Neighborville (2019, PS4, Xbox One, Switch, Windows), które przeniosły markę w stronę shooterów i gier karcianych, zachowując tę samą tożsamość starcia roślin z zombie.
+
+Bardziej niż większość marek PopCap, Plants vs. Zombies stało się szeroką franczyzą definiowaną przez swój zabawowy styl, kontrast między uroczymi roślinami a absurdalnymi nieumarłymi przeciwnikami oraz zdolność do przechodzenia między strategią, shooterem i formatami mobilnymi. Remake pierwszej gry, Plants vs. Zombies: Replanted (2025, Switch, Switch 2, Windows, Xbox Series X|S, PS5), pokazuje, że oryginalna formuła nadal pozostaje głównym punktem odniesienia dla serii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Plants vs. Zombiesは、PopCapを代表するstrategy lineで、郊外のlawnを個性的なplant unitで守り、cartoon風のzombieの波に立ち向かう構成を特徴としています。シリーズはGeorge Fanが手がけたオリジナルtower defenseであるPlants vs. Zombies (2009, Windows, MacOS)から始まり、その後Plants vs. Zombies 2 (2013, iOS, Android)へと広がり、こちらが主なmobile sequelになりました。
+
+シリーズはすぐにtower defenseの枠を越えて他ジャンルにも広がりました。もっとも目立つspin-offとしては、Plants vs. Zombies: Garden Warfare (2014, PS3, PS4, Xbox 360, Xbox One, Windows)、Plants vs. Zombies: Garden Warfare 2 (2016, PS4, Xbox One, Windows)、Plants vs. Zombies Heroes (2016, iOS, Android)、Plants vs. Zombies: Battle for Neighborville (2019, PS4, Xbox One, Switch, Windows)があり、plant versus zombieという核を保ったまま、shooterやcard game方面へも展開しました。
+
+PopCap作品の中でも、Plants vs. Zombiesはとくに幅広いfranchiseへ成長しました。遊び心のあるstyle、かわいらしいplantsとばかばかしいundead enemiesの対比、そしてstrategy、shooter、mobile formatをまたいで展開できる柔軟さが、その個性になっています。初代のremakeであるPlants vs. Zombies: Replanted (2025, Switch, Switch 2, Windows, Xbox Series X|S, PS5)も出ており、オリジナルのformulaが今なおシリーズの中心的な基準であることを示しています。</CustomColDescription>
+
+</variables>
+</theme>

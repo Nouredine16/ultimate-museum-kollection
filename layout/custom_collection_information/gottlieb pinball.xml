@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gottlieb Pinball</CustomColName>
+
+<CustomColReleaseDate>1927</CustomColReleaseDate>
+
+<CustomColManufacturer>Gottlieb</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Gottlieb Pinball is a pinball collection built around recreations of classic Gottlieb tables rather than a long standalone game series. It is best known through Pinball Hall of Fame: The Gottlieb Collection / Gottlieb Pinball Classics (2004-2006), released on PS2, PSP, Wii, Xbox and GameCube, with tables such as Ace High (1957), Big Shot (1973), Genie (1979), Black Hole (1981) and Tee'd Off (1993).
+
+Its identity is tied to digital versions of real Gottlieb machines, covering electro-mechanical and solid-state eras rather than original video game entries. Later versions expanded the table list, but the collection remains mainly associated with that mid-2000s Pinball Hall of Fame release.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gottlieb Pinball est une collection de flipper construite autour de recréations de tables classiques de Gottlieb plutôt qu'autour d'une longue série vidéoludique autonome. Elle est surtout connue à travers Pinball Hall of Fame: The Gottlieb Collection / Gottlieb Pinball Classics (2004-2006), sorti sur PS2, PSP, Wii, Xbox et GameCube, avec des tables comme Ace High (1957), Big Shot (1973), Genie (1979), Black Hole (1981) et Tee'd Off (1993).
+
+Son identité est liée à des versions numériques de véritables machines Gottlieb, couvrant les époques électromécanique et solid-state plutôt que des créations originales de jeux vidéo. Des versions ultérieures ont élargi la liste des tables, mais la collection reste surtout associée à cette sortie Pinball Hall of Fame du milieu des années 2000.</CustomColDescription>
+
+<CustomColDescription lang="es">Gottlieb Pinball es una colección de pinball construida alrededor de recreaciones de mesas clásicas de Gottlieb más que de una larga serie independiente de videojuegos. Es más conocida a través de Pinball Hall of Fame: The Gottlieb Collection / Gottlieb Pinball Classics (2004-2006), lanzado en PS2, PSP, Wii, Xbox y GameCube, con mesas como Ace High (1957), Big Shot (1973), Genie (1979), Black Hole (1981) y Tee'd Off (1993).
+
+Su identidad está ligada a versiones digitales de máquinas reales de Gottlieb, cubriendo las eras electromecánica y solid-state más que entradas originales de videojuegos. Las versiones posteriores ampliaron la lista de mesas, pero la colección sigue asociándose sobre todo a ese lanzamiento de Pinball Hall of Fame de mediados de los años 2000.</CustomColDescription>
+
+<CustomColDescription lang="it">Gottlieb Pinball è una raccolta di flipper costruita attorno a ricreazioni di tavoli classici Gottlieb piuttosto che a una lunga serie videoludica autonoma. È nota soprattutto attraverso Pinball Hall of Fame: The Gottlieb Collection / Gottlieb Pinball Classics (2004-2006), pubblicato su PS2, PSP, Wii, Xbox e GameCube, con tavoli come Ace High (1957), Big Shot (1973), Genie (1979), Black Hole (1981) e Tee'd Off (1993).
+
+La sua identità è legata a versioni digitali di vere macchine Gottlieb, che coprono le epoche elettromeccanica e solid-state più che giochi originali. Le versioni successive ampliarono la lista dei tavoli, ma la raccolta resta soprattutto associata a quell'uscita Pinball Hall of Fame della metà degli anni 2000.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gottlieb Pinball é uma coleção de pinball construída em torno de recriações de mesas clássicas da Gottlieb, em vez de uma longa série autónoma de videojogos. É mais conhecida através de Pinball Hall of Fame: The Gottlieb Collection / Gottlieb Pinball Classics (2004-2006), lançado na PS2, PSP, Wii, Xbox e GameCube, com mesas como Ace High (1957), Big Shot (1973), Genie (1979), Black Hole (1981) e Tee'd Off (1993).
+
+A sua identidade está ligada a versões digitais de máquinas reais da Gottlieb, cobrindo as eras eletromecânica e solid-state em vez de jogos originais. As versões posteriores ampliaram a lista de mesas, mas a coleção continua sobretudo associada a esse lançamento de Pinball Hall of Fame de meados dos anos 2000.</CustomColDescription>
+
+<CustomColDescription lang="de">Gottlieb Pinball ist eine Flipper-Sammlung, die auf Nachbildungen klassischer Gottlieb-Tische basiert und nicht auf einer langen eigenständigen Videospielreihe. Am bekanntesten ist sie durch Pinball Hall of Fame: The Gottlieb Collection / Gottlieb Pinball Classics (2004-2006), erschienen für PS2, PSP, Wii, Xbox und GameCube, mit Tischen wie Ace High (1957), Big Shot (1973), Genie (1979), Black Hole (1981) und Tee'd Off (1993).
+
+Ihre Identität ist mit digitalen Versionen echter Gottlieb-Maschinen verbunden und deckt elektromechanische sowie Solid-State-Epochen ab, statt originäre Videospiel-Einträge zu bieten. Spätere Versionen erweiterten die Tischliste, doch die Sammlung bleibt vor allem mit dieser Pinball-Hall-of-Fame-Veröffentlichung aus der Mitte der 2000er verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gottlieb Pinball - это коллекция пинбола, построенная вокруг цифровых воссозданий классических столов Gottlieb, а не вокруг одной длинной самостоятельной игровой серии. Наиболее известна она по Pinball Hall of Fame: The Gottlieb Collection / Gottlieb Pinball Classics (2004-2006), вышедшей на PS2, PSP, Wii, Xbox и GameCube, с такими столами, как Ace High (1957), Big Shot (1973), Genie (1979), Black Hole (1981) и Tee'd Off (1993).
+
+Её идентичность связана с цифровыми версиями реальных автоматов Gottlieb, охватывающих электромеханическую и solid-state эпохи, а не с оригинальными видеоигровыми проектами. Более поздние версии расширяли список столов, но коллекция в основном ассоциируется именно с этим выпуском Pinball Hall of Fame середины 2000-х.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gottlieb Pinball to kolekcja pinballa zbudowana wokół odtworzeń klasycznych stołów Gottlieb, a nie jednej długiej, samodzielnej serii gier. Najbardziej znana jest dzięki Pinball Hall of Fame: The Gottlieb Collection / Gottlieb Pinball Classics (2004-2006), wydanemu na PS2, PSP, Wii, Xbox i GameCube, z takimi stołami jak Ace High (1957), Big Shot (1973), Genie (1979), Black Hole (1981) i Tee'd Off (1993).
+
+Jej tożsamość jest związana z cyfrowymi wersjami prawdziwych maszyn Gottlieb, obejmujących erę elektromechaniczną i solid-state, a nie z oryginalnymi grami wideo. Późniejsze wersje rozszerzały listę stołów, ale kolekcja pozostaje głównie kojarzona z tym wydaniem Pinball Hall of Fame z połowy lat 2000.</CustomColDescription>
+
+<CustomColDescription lang="nl">Gottlieb Pinball is een pinballcollectie die draait om recreaties van klassieke Gottlieb-tafels in plaats van om één lange zelfstandige gameserie. Ze is het best bekend via Pinball Hall of Fame: The Gottlieb Collection / Gottlieb Pinball Classics (2004-2006), uitgebracht op PS2, PSP, Wii, Xbox en GameCube, met tafels zoals Ace High (1957), Big Shot (1973), Genie (1979), Black Hole (1981) en Tee'd Off (1993).
+
+Haar identiteit is verbonden met digitale versies van echte Gottlieb-machines, uit zowel de elektromechanische als de solid-state-periode, in plaats van met originele videogames. Latere versies breidden de tafellijst uit, maar de collectie blijft vooral verbonden met die Pinball Hall of Fame-uitgave uit het midden van de jaren 2000.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gottlieb Pinballは、長く続く独立したゲームシリーズというより、Gottliebのクラシックな実機テーブルをデジタルで再現したピンボールコレクションです。もっともよく知られているのは、PS2、PSP、Wii、Xbox、GameCubeで展開されたPinball Hall of Fame: The Gottlieb Collection / Gottlieb Pinball Classics (2004-2006) で、Ace High (1957)、Big Shot (1973)、Genie (1979)、Black Hole (1981)、Tee'd Off (1993) などの台が収録されています。
+
+このコレクションの個性は、オリジナルのゲーム作品ではなく、実在したGottliebマシンのデジタル版にあり、電気機械式からsolid-state時代までをカバーしている点にあります。後の版では収録テーブルが増えましたが、シリーズの中心として記憶されているのはやはり2000年代半ばのPinball Hall of Fame版です。</CustomColDescription>
+
+</variables>
+</theme>

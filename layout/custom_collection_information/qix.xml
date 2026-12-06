@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Qix</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Taito</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Qix is Taito’s classic territory-claiming puzzle-action series, built around drawing lines, enclosing space and avoiding contact with the abstract Qix itself. Launched in 1981, it stood out in arcades through its unusual risk-reward structure, diagonal movement and minimalist geometric style, becoming one of the most distinctive puzzle concepts of the early arcade era.
+
+The series later expanded through Qix (1981, Arcade, Atari 5200, Atari 8-bit, Commodore 64, Game Boy, NES, Lynx), Qix II: Tournament (1982, Arcade), Super Qix (1987, Arcade, PC) and Volfied / Ultimate Qix / Qix Neo (1989-2001, Arcade, Mega Drive, PC Engine, Amiga, Atari ST, PC, PlayStation). The original game remains the clear reference point of the collection, while Volfied is especially remembered for expanding the formula with a more elaborate sci-fi presentation.</CustomColDescription>
+
+<CustomColDescription lang="fr">Qix est la série classique de puzzle-action de conquête de territoire de Taito, construite autour du tracé de lignes, de l’encerclement de zones et de l’évitement du Qix abstrait lui-même. Lancée en 1981, elle s’est distinguée en arcade par sa structure risque-récompense inhabituelle, ses déplacements en diagonale et son style géométrique minimaliste, devenant l’un des concepts de puzzle les plus distinctifs du début de l’ère arcade.
+
+La série s’est ensuite développée à travers Qix (1981, Arcade, Atari 5200, Atari 8-bit, Commodore 64, Game Boy, NES, Lynx), Qix II: Tournament (1982, Arcade), Super Qix (1987, Arcade, PC) et Volfied / Ultimate Qix / Qix Neo (1989-2001, Arcade, Mega Drive, PC Engine, Amiga, Atari ST, PC, PlayStation). Le jeu original reste le point de référence évident de la collection, tandis que Volfied est surtout retenu pour avoir élargi la formule avec une présentation de science-fiction plus élaborée.</CustomColDescription>
+
+<CustomColDescription lang="es">Qix es la clásica serie de puzzle-acción de conquista de territorio de Taito, construida en torno a trazar líneas, encerrar espacio y evitar el contacto con el abstracto Qix. Lanzada en 1981, destacó en los arcades por su inusual estructura de riesgo y recompensa, su movimiento diagonal y su estilo geométrico minimalista, convirtiéndose en uno de los conceptos de puzle más distintivos de los primeros años del arcade.
+
+La serie se amplió después con Qix (1981, Arcade, Atari 5200, Atari 8-bit, Commodore 64, Game Boy, NES, Lynx), Qix II: Tournament (1982, Arcade), Super Qix (1987, Arcade, PC) y Volfied / Ultimate Qix / Qix Neo (1989-2001, Arcade, Mega Drive, PC Engine, Amiga, Atari ST, PC, PlayStation). El juego original sigue siendo el punto de referencia claro de la colección, mientras que Volfied es especialmente recordado por ampliar la fórmula con una presentación de ciencia ficción más elaborada.</CustomColDescription>
+
+<CustomColDescription lang="it">Qix è la classica serie puzzle-action di conquista territoriale di Taito, costruita attorno al tracciare linee, racchiudere spazi ed evitare il contatto con l’astratto Qix stesso. Lanciata nel 1981, si distinse nelle sale giochi per la sua insolita struttura rischio-ricompensa, il movimento diagonale e lo stile geometrico minimalista, diventando uno dei concetti puzzle più distintivi dei primi anni dell’arcade.
+
+La serie si è poi ampliata attraverso Qix (1981, Arcade, Atari 5200, Atari 8-bit, Commodore 64, Game Boy, NES, Lynx), Qix II: Tournament (1982, Arcade), Super Qix (1987, Arcade, PC) e Volfied / Ultimate Qix / Qix Neo (1989-2001, Arcade, Mega Drive, PC Engine, Amiga, Atari ST, PC, PlayStation). Il gioco originale resta il chiaro punto di riferimento della collection, mentre Volfied è ricordato soprattutto per aver ampliato la formula con una presentazione fantascientifica più elaborata.</CustomColDescription>
+
+<CustomColDescription lang="pt">Qix é a clássica série de puzzle-action de conquista de território da Taito, construída em torno de traçar linhas, cercar espaço e evitar contacto com o próprio Qix abstrato. Lançada em 1981, destacou-se nos arcades pela sua invulgar estrutura de risco e recompensa, pelo movimento diagonal e pelo estilo geométrico minimalista, tornando-se um dos conceitos de puzzle mais distintivos dos primeiros tempos da era arcade.
+
+A série expandiu-se depois através de Qix (1981, Arcade, Atari 5200, Atari 8-bit, Commodore 64, Game Boy, NES, Lynx), Qix II: Tournament (1982, Arcade), Super Qix (1987, Arcade, PC) e Volfied / Ultimate Qix / Qix Neo (1989-2001, Arcade, Mega Drive, PC Engine, Amiga, Atari ST, PC, PlayStation). O jogo original continua a ser o ponto de referência claro da coleção, enquanto Volfied é especialmente lembrado por expandir a fórmula com uma apresentação de ficção científica mais elaborada.</CustomColDescription>
+
+<CustomColDescription lang="de">Qix ist Taitos klassische Puzzle-Action-Reihe rund um Gebietsgewinnung, die auf dem Ziehen von Linien, dem Einschließen von Flächen und dem Vermeiden des abstrakten Qix selbst basiert. Seit ihrem Start 1981 hob sie sich in Arcades durch ihre ungewöhnliche Risiko-Belohnungs-Struktur, diagonale Bewegung und ihren minimalistischen geometrischen Stil ab und wurde zu einem der markantesten Puzzle-Konzepte der frühen Arcade-Zeit.
+
+Die Reihe wurde später mit Qix (1981, Arcade, Atari 5200, Atari 8-bit, Commodore 64, Game Boy, NES, Lynx), Qix II: Tournament (1982, Arcade), Super Qix (1987, Arcade, PC) und Volfied / Ultimate Qix / Qix Neo (1989-2001, Arcade, Mega Drive, PC Engine, Amiga, Atari ST, PC, PlayStation) erweitert. Das Originalspiel bleibt der klare Bezugspunkt der Sammlung, während Volfied besonders dafür in Erinnerung geblieben ist, die Formel mit einer aufwendigeren Science-Fiction-Präsentation erweitert zu haben.</CustomColDescription>
+
+<CustomColDescription lang="ru">Qix - это классическая серия puzzle-action о захвате территории от Taito, построенная вокруг рисования линий, захвата пространства и избегания контакта с самим абстрактным Qix. Запущенная в 1981 году, она выделялась в аркадах своей необычной структурой риска и награды, диагональным движением и минималистичным геометрическим стилем, став одной из самых самобытных puzzle-концепций ранней аркадной эпохи.
+
+Позднее серия расширилась за счёт Qix (1981, Arcade, Atari 5200, Atari 8-bit, Commodore 64, Game Boy, NES, Lynx), Qix II: Tournament (1982, Arcade), Super Qix (1987, Arcade, PC) и Volfied / Ultimate Qix / Qix Neo (1989-2001, Arcade, Mega Drive, PC Engine, Amiga, Atari ST, PC, PlayStation). Оригинальная игра остаётся очевидной точкой отсчёта для этой коллекции, а Volfied особенно запомнилась тем, что расширила формулу более проработанной научно-фантастической подачей.</CustomColDescription>
+
+<CustomColDescription lang="pl">Qix to klasyczna seria puzzle-action o przejmowaniu terytorium od Taito, zbudowana wokół rysowania linii, zamykania przestrzeni i unikania kontaktu z samym abstrakcyjnym Qixem. Uruchomiona w 1981 roku, wyróżniała się w salonach arcade nietypową strukturą ryzyka i nagrody, ruchem po przekątnej oraz minimalistycznym geometrycznym stylem, stając się jedną z najbardziej charakterystycznych koncepcji puzzle wczesnej ery arcade.
+
+Seria rozwinęła się później poprzez Qix (1981, Arcade, Atari 5200, Atari 8-bit, Commodore 64, Game Boy, NES, Lynx), Qix II: Tournament (1982, Arcade), Super Qix (1987, Arcade, PC) oraz Volfied / Ultimate Qix / Qix Neo (1989-2001, Arcade, Mega Drive, PC Engine, Amiga, Atari ST, PC, PlayStation). Oryginalna gra pozostaje wyraźnym punktem odniesienia tej kolekcji, a Volfied jest szczególnie pamiętane za rozwinięcie formuły o bardziej rozbudowaną oprawę science fiction.</CustomColDescription>
+
+<CustomColDescription lang="ja">Qixは、線を引き、空間を囲い、抽象的なQixそのものとの接触を避けることを軸にした、Taitoの古典的なterritory-claiming puzzle-actionシリーズです。1981年に登場し、独特なリスクとリターンの構造、斜め移動、そしてミニマルな幾何学スタイルによって、初期アーケード時代でもっとも個性的なpuzzleコンセプトのひとつになりました。
+
+その後シリーズは、Qix (1981, Arcade, Atari 5200, Atari 8-bit, Commodore 64, Game Boy, NES, Lynx)、Qix II: Tournament (1982, Arcade)、Super Qix (1987, Arcade, PC)、Volfied / Ultimate Qix / Qix Neo (1989-2001, Arcade, Mega Drive, PC Engine, Amiga, Atari ST, PC, PlayStation) へと広がっていきました。オリジナル作品はいまもこのコレクションの明確な基準作であり、Volfiedはとくに、より凝ったsf的演出でこの形式を広げた作品として記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

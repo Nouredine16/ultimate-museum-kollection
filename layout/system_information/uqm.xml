@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>The Ur-Quan Masters (UQM) is a free, open-source port of Star Control II, the science-fiction adventure created by Toys for Bob. Started in 2002, the project used the source code of the game’s 3DO version to bring it to modern computers and operating systems.
+
+The game combines interstellar exploration, encounters and diplomacy with resource gathering, ship upgrades, and real-time space combat. UQM also includes Super Melee, a mode for battles between fleets of alien ships.
+
+The main project provides builds for Windows and macOS, with Linux and BSD versions also available. Independent community ports have brought UQM to devices including Android systems, the GP2X, PSP, and Wii.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">The Ur-Quan Masters (UQM) est un port libre et open source de Star Control II, l’aventure de science-fiction créée par Toys for Bob. Lancé en 2002, le projet s’appuie sur le code source de la version 3DO du jeu pour l’adapter aux ordinateurs et systèmes d’exploitation modernes.
+
+Le jeu mêle exploration interstellaire, rencontres et diplomatie, collecte de ressources, améliorations du vaisseau et combats spatiaux en temps réel. UQM comprend aussi Super Melee, un mode permettant d’affronter des flottes de vaisseaux extraterrestres.
+
+Le projet principal propose des versions pour Windows et macOS, ainsi que des versions pour Linux et BSD. Des portages communautaires indépendants ont adapté UQM à des appareils comme les systèmes Android, la GP2X, la PSP et la Wii.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">The Ur-Quan Masters (UQM) ist ein kostenloser Open-Source-Port von Star Control II, dem Science-Fiction-Abenteuer von Toys for Bob. Das Projekt begann 2002 und nutzte den Quellcode der 3DO-Version des Spiels, um es auf moderne Computer und Betriebssysteme zu bringen.
+
+Das Spiel verbindet interstellare Erkundung, Begegnungen und Diplomatie mit dem Sammeln von Ressourcen, der Verbesserung des Raumschiffs und Echtzeit-Weltraumkämpfen. UQM enthält außerdem Super Melee, einen Modus für Gefechte zwischen Flotten außerirdischer Schiffe.
+
+Das Hauptprojekt bietet Versionen für Windows und macOS sowie Varianten für Linux und BSD. Unabhängige Community-Portierungen brachten UQM auch auf Geräte wie Android-Systeme, GP2X, PSP und Wii.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">The Ur-Quan Masters (UQM) es una adaptación libre y de código abierto de Star Control II, la aventura de ciencia ficción creada por Toys for Bob. El proyecto comenzó en 2002 y utilizó el código fuente de la versión de 3DO para llevar el juego a ordenadores y sistemas operativos modernos.
+
+El juego combina exploración interestelar, encuentros y diplomacia con la recolección de recursos, mejoras para la nave y combates espaciales en tiempo real. UQM también incluye Super Melee, un modo de batalla entre flotas de naves alienígenas.
+
+El proyecto principal ofrece versiones para Windows y macOS, además de versiones para Linux y BSD. Port comunitarios independientes llevaron UQM a dispositivos como sistemas Android, GP2X, PSP y Wii.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">The Ur-Quan Masters (UQM) è una conversione libera e open source di Star Control II, l’avventura fantascientifica creata da Toys for Bob. Il progetto è iniziato nel 2002 e ha utilizzato il codice sorgente della versione 3DO per portare il gioco sui computer e sui sistemi operativi moderni.
+
+Il gioco combina esplorazione interstellare, incontri e diplomazia con la raccolta di risorse, i potenziamenti dell’astronave e i combattimenti spaziali in tempo reale. UQM include anche Super Melee, una modalità di battaglia tra flotte di navi aliene.
+
+Il progetto principale offre versioni per Windows e macOS, oltre a versioni per Linux e BSD. Port indipendenti realizzati dalla comunità hanno portato UQM su dispositivi come sistemi Android, GP2X, PSP e Wii.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">The Ur-Quan Masters (UQM) é uma adaptação gratuita e de código aberto de Star Control II, a aventura de ficção científica criada pela Toys for Bob. O projeto começou em 2002 e utilizou o código-fonte da versão para 3DO para levar o jogo a computadores e sistemas operativos modernos.
+
+O jogo combina exploração interestelar, encontros e diplomacia com recolha de recursos, melhorias para a nave e combates espaciais em tempo real. UQM também inclui Super Melee, um modo de batalha entre frotas de naves alienígenas.
+
+O projeto principal disponibiliza versões para Windows e macOS, além de versões para Linux e BSD. Portes comunitários independentes levaram UQM a dispositivos como sistemas Android, GP2X, PSP e Wii.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">The Ur-Quan Masters (UQM) — это бесплатный порт Star Control II с открытым исходным кодом, научно-фантастической приключенческой игры, созданной Toys for Bob. Проект начался в 2002 году и использовал исходный код версии для 3DO, чтобы перенести игру на современные компьютеры и операционные системы.
+
+Игра сочетает межзвёздные исследования, встречи и дипломатию со сбором ресурсов, улучшением космического корабля и боями в реальном времени. В UQM также входит Super Melee — режим сражений между флотами инопланетных кораблей.
+
+Основной проект предлагает версии для Windows и macOS, а также для Linux и BSD. Независимые пользовательские порты адаптировали UQM для таких устройств, как Android-системы, GP2X, PSP и Wii.</SystemDescription>
+
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Hang-On</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Hang-On is a motorcycle racing series by SEGA, known for its Super Scaler visuals and its ride-on arcade cabinets designed by Yu Suzuki. It began with Hang-On (1985) in arcades, then reached Master System and other home formats, followed by Super Hang-On (1987) in arcades and on Mega Drive, with Enduro Racer (1986) as a close off-road counterpart built on the same arcade style.
+
+The key titles are Hang-On and Super Hang-On, which helped define SEGA's mid-1980s arcade identity with fast pseudo-3D bike racing and motion cabinet spectacle. Super Hang-On expanded the formula with multiple courses and remains the main sequel.</CustomColDescription>
+
+<CustomColDescription lang="fr">Hang-On est une série de course à moto par SEGA, connue pour ses visuels Super Scaler et ses bornes d'arcade à enfourcher conçues par Yu Suzuki. Elle débute avec Hang-On (1985) en arcade, puis arrive sur Master System et d'autres supports domestiques, suivie par Super Hang-On (1987) en arcade et sur Mega Drive, avec Enduro Racer (1986) comme proche équivalent off-road construit sur le même style arcade.
+
+Les titres clés sont Hang-On et Super Hang-On, qui ont aidé à définir l'identité arcade de SEGA au milieu des années 1980 avec leur course à moto pseudo-3D rapide et leur spectacle de borne en mouvement. Super Hang-On a élargi la formule avec plusieurs circuits et reste la suite principale.</CustomColDescription>
+
+<CustomColDescription lang="es">Hang-On es una serie de carreras de motos de SEGA, conocida por sus gráficos Super Scaler y sus cabinas arcade para montar diseñadas por Yu Suzuki. Comenzó con Hang-On (1985) en arcades, luego llegó a Master System y otros formatos domésticos, seguido por Super Hang-On (1987) en arcades y en Mega Drive, con Enduro Racer (1986) como un cercano equivalente off-road construido sobre el mismo estilo arcade.
+
+Los títulos clave son Hang-On y Super Hang-On, que ayudaron a definir la identidad arcade de SEGA a mediados de los años 1980 con sus rápidas carreras de motos pseudo-3D y el espectáculo de sus cabinas en movimiento. Super Hang-On amplió la fórmula con múltiples circuitos y sigue siendo la secuela principal.</CustomColDescription>
+
+<CustomColDescription lang="it">Hang-On è una serie di corse motociclistiche di SEGA, nota per la grafica Super Scaler e per i cabinati arcade cavalcabili progettati da Yu Suzuki. Iniziò con Hang-On (1985) nelle sale giochi, poi arrivò su Master System e altri formati domestici, seguito da Super Hang-On (1987) nelle sale giochi e su Mega Drive, con Enduro Racer (1986) come vicino equivalente off-road costruito sullo stesso stile arcade.
+
+I titoli chiave sono Hang-On e Super Hang-On, che contribuirono a definire l'identità arcade di SEGA a metà anni 1980 con corse motociclistiche pseudo-3D veloci e il grande spettacolo dei cabinati in movimento. Super Hang-On ampliò la formula con più percorsi e resta il seguito principale.</CustomColDescription>
+
+<CustomColDescription lang="pt">Hang-On é uma série de corrida de motos da SEGA, conhecida por seus visuais Super Scaler e por seus gabinetes arcade para montar projetados por Yu Suzuki. Começou com Hang-On (1985) nos arcades, depois chegou ao Master System e outros formatos domésticos, seguido por Super Hang-On (1987) nos arcades e no Mega Drive, com Enduro Racer (1986) como um equivalente off-road próximo construído sobre o mesmo estilo arcade.
+
+Os títulos principais são Hang-On e Super Hang-On, que ajudaram a definir a identidade arcade da SEGA em meados dos anos 1980 com corridas de moto pseudo-3D rápidas e o espetáculo dos gabinetes em movimento. Super Hang-On ampliou a fórmula com múltiplos percursos e continua sendo a sequência principal.</CustomColDescription>
+
+<CustomColDescription lang="de">Hang-On ist eine Motorradrennspiel-Reihe von SEGA, bekannt für ihre Super-Scaler-Grafik und ihre von Yu Suzuki entworfenen Ride-On-Arcade-Kabinen. Sie begann mit Hang-On (1985) in den Arcades, erschien danach für Master System und andere Heimformate und wurde mit Super Hang-On (1987) in den Arcades und auf Mega Drive fortgesetzt, während Enduro Racer (1986) als nah verwandtes Offroad-Gegenstück im gleichen Arcade-Stil gilt.
+
+Die wichtigsten Titel sind Hang-On und Super Hang-On, die mit schnellem Pseudo-3D-Motorradrennen und dem Spektakel beweglicher Kabinen SEGAs Arcade-Identität der Mitte der 1980er mitprägten. Super Hang-On erweiterte die Formel um mehrere Strecken und bleibt der Hauptnachfolger.</CustomColDescription>
+
+<CustomColDescription lang="ru">Hang-On - это серия мотогоночных игр от SEGA, известная своей графикой Super Scaler и аркадными кабинетами, на которые нужно садиться, созданными Ю Судзуки. Серия началась с Hang-On (1985) в аркадах, затем вышла на Master System и других домашних системах, после чего появилась Super Hang-On (1987) в аркадах и на Mega Drive, а Enduro Racer (1986) стала близкой внедорожной вариацией в том же аркадном стиле.
+
+Ключевыми играми остаются Hang-On и Super Hang-On, которые помогли сформировать аркадную идентичность SEGA середины 1980-х благодаря быстрому псевдо-3D мотогоночному действию и зрелищу движущихся кабинетов. Super Hang-On расширила формулу несколькими трассами и остается главным продолжением.</CustomColDescription>
+
+<CustomColDescription lang="pl">Hang-On to seria wyścigów motocyklowych od SEGA, znana z grafiki Super Scaler i arcade'owych kabinetów do jazdy zaprojektowanych przez Yu Suzukiego. Zaczęła się od Hang-On (1985) w arcade, potem trafiła na Master System i inne domowe platformy, a następnie była kontynuowana przez Super Hang-On (1987) w arcade i na Mega Drive, z Enduro Racer (1986) jako bliskim off-roadowym odpowiednikiem zbudowanym w tym samym arcade'owym stylu.
+
+Kluczowymi tytułami są Hang-On i Super Hang-On, które pomogły zdefiniować arcade'ową tożsamość SEGA z połowy lat 1980 dzięki szybkim pseudo-3D wyścigom motocyklowym i widowisku ruchomych kabinetów. Super Hang-On rozwinęło formułę o wiele tras i pozostaje główną kontynuacją.</CustomColDescription>
+
+<CustomColDescription lang="ja">Hang-On は、Yu Suzuki が手がけた乗り込み型の Arcade Cabinet と Super Scaler の映像表現で知られる、SEGA のバイクレースシリーズである。始まりは arcade の Hang-On (1985) で、その後 Master System などの家庭用機へ展開され、さらに arcade と Mega Drive の Super Hang-On (1987) へ続いた。Enduro Racer (1986) は、同じ arcade style を土台にした近い off-road 系の関連作といえる。
+
+中心となる作品は Hang-On と Super Hang-On で、どちらも高速な pseudo-3D バイクレースと可動筐体の演出によって、1980年代半ばの SEGA arcade identity を形作った。Super Hang-On は複数コースでその方式を広げた主な続編である。</CustomColDescription>
+
+</variables>
+</theme>

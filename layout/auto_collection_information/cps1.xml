@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>Capcom Play System / CPS-1 (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1988</AutoColReleaseDate>
+
+<AutoColManufacturer>Capcom Co., Ltd.</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>Capcom Play System, or CPS-1 (Arcade), was Capcom’s arcade system board introduced in 1988, built for colorful 2D action, scrolling backgrounds and stronger sprite handling. Its library includes around 30 official games, starting with Forgotten Worlds (1988), Ghouls ’n Ghosts / Dai Makaimura (1988) and Strider (1989).
+
+The hardware powered major beat ’em ups, shooters and platform-action games, including Final Fight (1989), U.N. Squadron / Area 88 (1989), Mercs / Senjō no Ōkami II (1990), Mega Twins / Chiki Chiki Boys (1990), Captain Commando (1991) and The King of Dragons (1991).
+
+Technically, CPS-1 used a Motorola 68000 main CPU with a Zilog Z80 for sound control, alongside Yamaha FM audio and Capcom custom chips for sprites, scrolling layers and tile-based graphics. Its modular board design helped Capcom reuse the platform across many genres while keeping a consistent arcade visual style.
+
+Its biggest impact came from fighting games, especially Street Fighter II: The World Warrior (1991), Street Fighter II’: Champion Edition (1992) and Street Fighter II’ Turbo: Hyper Fighting (1992). CPS-1 was later succeeded by CPS-2, but it remains one of Capcom’s most important arcade platforms.</AutoColDescription>
+
+<AutoColDescription lang="fr">Capcom Play System, ou CPS-1 (Arcade), était une carte système arcade de Capcom introduite en 1988, conçue pour l’action 2D colorée, les décors à défilement et une meilleure gestion des sprites. Sa ludothèque comprend environ 30 jeux officiels, en commençant par Forgotten Worlds (1988), Ghouls ’n Ghosts / Dai Makaimura (1988) et Strider (1989).
+
+Le hardware a alimenté de grands beat ’em ups, shoot ’em ups et jeux d’action-plateforme, dont Final Fight (1989), U.N. Squadron / Area 88 (1989), Mercs / Senjō no Ōkami II (1990), Mega Twins / Chiki Chiki Boys (1990), Captain Commando (1991) et The King of Dragons (1991).
+
+Techniquement, le CPS-1 utilisait un CPU principal Motorola 68000 avec un Zilog Z80 pour le contrôle sonore, ainsi qu’un audio Yamaha FM et des puces custom Capcom pour les sprites, les couches de défilement et les graphismes à base de tuiles. Sa conception modulaire a aidé Capcom à réutiliser la plateforme sur de nombreux genres tout en gardant un style visuel arcade cohérent.
+
+Son plus grand impact vint des jeux de combat, surtout Street Fighter II: The World Warrior (1991), Street Fighter II’: Champion Edition (1992) et Street Fighter II’ Turbo: Hyper Fighting (1992). Le CPS-1 fut ensuite remplacé par le CPS-2, mais il reste l’une des plateformes arcade les plus importantes de Capcom.</AutoColDescription>
+
+<AutoColDescription lang="es">Capcom Play System, o CPS-1 (Arcade), fue una placa de sistema arcade de Capcom introducida en 1988, diseñada para acción 2D colorida, fondos con desplazamiento y un manejo de sprites más potente. Su catálogo incluye alrededor de 30 juegos oficiales, empezando por Forgotten Worlds (1988), Ghouls ’n Ghosts / Dai Makaimura (1988) y Strider (1989).
+
+El hardware impulsó grandes beat ’em ups, shoot ’em ups y juegos de acción-plataformas, incluyendo Final Fight (1989), U.N. Squadron / Area 88 (1989), Mercs / Senjō no Ōkami II (1990), Mega Twins / Chiki Chiki Boys (1990), Captain Commando (1991) y The King of Dragons (1991).
+
+Técnicamente, CPS-1 usaba una CPU principal Motorola 68000 con un Zilog Z80 para el control de sonido, junto con audio Yamaha FM y chips personalizados de Capcom para sprites, capas de desplazamiento y gráficos basados en tiles. Su diseño modular ayudó a Capcom a reutilizar la plataforma en muchos géneros manteniendo un estilo visual arcade coherente.
+
+Su mayor impacto llegó con los juegos de lucha, especialmente Street Fighter II: The World Warrior (1991), Street Fighter II’: Champion Edition (1992) y Street Fighter II’ Turbo: Hyper Fighting (1992). CPS-1 fue sucedido después por CPS-2, pero sigue siendo una de las plataformas arcade más importantes de Capcom.</AutoColDescription>
+
+<AutoColDescription lang="it">Capcom Play System, o CPS-1 (Arcade), era una scheda di sistema arcade di Capcom introdotta nel 1988, progettata per azione 2D colorata, sfondi a scorrimento e una gestione degli sprite più potente. La sua libreria include circa 30 giochi ufficiali, a partire da Forgotten Worlds (1988), Ghouls ’n Ghosts / Dai Makaimura (1988) e Strider (1989).
+
+L’hardware alimentò importanti beat ’em up, shoot ’em up e giochi action-platform, tra cui Final Fight (1989), U.N. Squadron / Area 88 (1989), Mercs / Senjō no Ōkami II (1990), Mega Twins / Chiki Chiki Boys (1990), Captain Commando (1991) e The King of Dragons (1991).
+
+Tecnicamente, CPS-1 usava una CPU principale Motorola 68000 con uno Zilog Z80 per il controllo audio, insieme ad audio Yamaha FM e chip custom Capcom per sprite, livelli di scorrimento e grafica basata su tile. Il design modulare aiutò Capcom a riutilizzare la piattaforma in molti generi mantenendo uno stile visivo arcade coerente.
+
+Il suo impatto maggiore arrivò dai giochi di combattimento, soprattutto Street Fighter II: The World Warrior (1991), Street Fighter II’: Champion Edition (1992) e Street Fighter II’ Turbo: Hyper Fighting (1992). CPS-1 fu poi seguito da CPS-2, ma resta una delle piattaforme arcade più importanti di Capcom.</AutoColDescription>
+
+<AutoColDescription lang="pt">Capcom Play System, ou CPS-1 (Arcade), foi uma placa de sistema arcade da Capcom introduzida em 1988, criada para ação 2D colorida, cenários com rolagem e melhor controle de sprites. Sua biblioteca inclui cerca de 30 jogos oficiais, começando com Forgotten Worlds (1988), Ghouls ’n Ghosts / Dai Makaimura (1988) e Strider (1989).
+
+O hardware impulsionou grandes beat ’em ups, shoot ’em ups e jogos de ação-plataforma, incluindo Final Fight (1989), U.N. Squadron / Area 88 (1989), Mercs / Senjō no Ōkami II (1990), Mega Twins / Chiki Chiki Boys (1990), Captain Commando (1991) e The King of Dragons (1991).
+
+Tecnicamente, o CPS-1 usava uma CPU principal Motorola 68000 com um Zilog Z80 para controle de som, junto com áudio Yamaha FM e chips customizados da Capcom para sprites, camadas de rolagem e gráficos baseados em tiles. Seu design modular ajudou a Capcom a reutilizar a plataforma em muitos gêneros mantendo um estilo visual arcade consistente.
+
+Seu maior impacto veio dos jogos de luta, especialmente Street Fighter II: The World Warrior (1991), Street Fighter II’: Champion Edition (1992) e Street Fighter II’ Turbo: Hyper Fighting (1992). O CPS-1 foi depois sucedido pelo CPS-2, mas continua sendo uma das plataformas arcade mais importantes da Capcom.</AutoColDescription>
+
+<AutoColDescription lang="de">Capcom Play System, oder CPS-1 (Arcade), war ein Arcade-Systemboard von Capcom, das 1988 eingeführt wurde und für farbenreiche 2D-Action, scrollende Hintergründe und stärkere Sprite-Verarbeitung gebaut war. Die Bibliothek umfasst rund 30 offizielle Spiele, beginnend mit Forgotten Worlds (1988), Ghouls ’n Ghosts / Dai Makaimura (1988) und Strider (1989).
+
+Die Hardware trieb große Beat ’em ups, Shoot ’em ups und Action-Plattformspiele an, darunter Final Fight (1989), U.N. Squadron / Area 88 (1989), Mercs / Senjō no Ōkami II (1990), Mega Twins / Chiki Chiki Boys (1990), Captain Commando (1991) und The King of Dragons (1991).
+
+Technisch nutzte CPS-1 eine Motorola 68000-Haupt-CPU mit einem Zilog Z80 für die Soundsteuerung, zusammen mit Yamaha-FM-Audio und Capcom-Custom-Chips für Sprites, Scrolling-Ebenen und tilebasierte Grafik. Das modulare Boarddesign half Capcom, die Plattform über viele Genres hinweg wiederzuverwenden und dabei einen konsistenten Arcade-Look zu behalten.
+
+Den größten Einfluss hatte es bei Kampfspielen, besonders Street Fighter II: The World Warrior (1991), Street Fighter II’: Champion Edition (1992) und Street Fighter II’ Turbo: Hyper Fighting (1992). CPS-1 wurde später von CPS-2 abgelöst, bleibt aber eine der wichtigsten Arcade-Plattformen von Capcom.</AutoColDescription>
+
+<AutoColDescription lang="ru">Capcom Play System, или CPS-1 (Arcade), - аркадная системная плата Capcom, представленная в 1988 году и созданная для красочной 2D-акции, прокручивающихся фонов и более сильной обработки спрайтов. Ее библиотека включает около 30 официальных игр, начиная с Forgotten Worlds (1988), Ghouls ’n Ghosts / Dai Makaimura (1988) и Strider (1989).
+
+Hardware использовался для крупных beat ’em up, shoot ’em up и action-platform игр, включая Final Fight (1989), U.N. Squadron / Area 88 (1989), Mercs / Senjō no Ōkami II (1990), Mega Twins / Chiki Chiki Boys (1990), Captain Commando (1991) и The King of Dragons (1991).
+
+Технически CPS-1 использовала основной CPU Motorola 68000 с Zilog Z80 для управления звуком, а также Yamaha FM audio и custom-чипы Capcom для спрайтов, слоев прокрутки и tile-based графики. Модульная конструкция платы помогала Capcom повторно использовать платформу в разных жанрах, сохраняя единый arcade-визуальный стиль.
+
+Наибольшее влияние система оказала через файтинги, особенно Street Fighter II: The World Warrior (1991), Street Fighter II’: Champion Edition (1992) и Street Fighter II’ Turbo: Hyper Fighting (1992). CPS-1 позже была сменена CPS-2, но остается одной из самых важных arcade-платформ Capcom.</AutoColDescription>
+
+<AutoColDescription lang="pl">Capcom Play System, czyli CPS-1 (Arcade), było płytą systemową arcade firmy Capcom wprowadzoną w 1988 roku, stworzoną z myślą o kolorowej akcji 2D, przewijanych tłach i lepszej obsłudze sprite’ów. Biblioteka obejmuje około 30 oficjalnych gier, zaczynając od Forgotten Worlds (1988), Ghouls ’n Ghosts / Dai Makaimura (1988) i Strider (1989).
+
+Hardware napędzał ważne beat ’em upy, shoot ’em upy i gry action-platform, w tym Final Fight (1989), U.N. Squadron / Area 88 (1989), Mercs / Senjō no Ōkami II (1990), Mega Twins / Chiki Chiki Boys (1990), Captain Commando (1991) i The King of Dragons (1991).
+
+Technicznie CPS-1 używał głównego CPU Motorola 68000 z Zilog Z80 do kontroli dźwięku, obok audio Yamaha FM i customowych chipów Capcom do sprite’ów, warstw przewijania i grafiki opartej na tile’ach. Modułowa konstrukcja płyty pomogła Capcom wykorzystywać platformę w wielu gatunkach, zachowując spójny styl wizualny arcade.
+
+Największy wpływ system miał dzięki bijatykom, zwłaszcza Street Fighter II: The World Warrior (1991), Street Fighter II’: Champion Edition (1992) i Street Fighter II’ Turbo: Hyper Fighting (1992). CPS-1 został później zastąpiony przez CPS-2, ale pozostaje jedną z najważniejszych platform arcade Capcom.</AutoColDescription>
+
+<AutoColDescription lang="ja">Capcom Play System、またはCPS-1 (Arcade)は、1988年に導入されたCapcomのアーケードシステム基板で、色彩豊かな2Dアクション、スクロール背景、強化されたスプライト処理のために作られました。ライブラリは約30本の公式ゲームを含み、Forgotten Worlds (1988)、Ghouls ’n Ghosts / Dai Makaimura (1988)、Strider (1989)から始まりました。
+
+このhardwareは、Final Fight (1989)、U.N. Squadron / Area 88 (1989)、Mercs / Senjō no Ōkami II (1990)、Mega Twins / Chiki Chiki Boys (1990)、Captain Commando (1991)、The King of Dragons (1991)など、主要なbeat ’em up、shoot ’em up、action-platformゲームを支えました。
+
+技術的には、CPS-1はメインCPUにMotorola 68000、サウンド制御にZilog Z80を使用し、Yamaha FM audioと、スプライト、スクロールレイヤー、tile-basedグラフィック用のCapcom custom chipsを備えていました。モジュール式の基板設計により、Capcomは多くのジャンルでこのプラットフォームを再利用しながら、一貫したアーケードのビジュアルスタイルを維持できました。
+
+最大の影響は格闘ゲームから生まれ、特にStreet Fighter II: The World Warrior (1991)、Street Fighter II’: Champion Edition (1992)、Street Fighter II’ Turbo: Hyper Fighting (1992)が重要でした。CPS-1は後にCPS-2へ引き継がれましたが、Capcomの最重要アーケードプラットフォームの一つであり続けています。</AutoColDescription>
+
+</variables>
+</theme>

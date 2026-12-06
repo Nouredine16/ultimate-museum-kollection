@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Heimdall</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Core Design</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Heimdall is a small action-RPG series by The 8th Day and Core Design, built around Norse mythology, isometric exploration, puzzle-solving, and real-time combat. It began with Heimdall (1991) on Amiga, then expanded to Atari ST, DOS, Archimedes, and later Mega-CD, followed by Heimdall 2 (1994) on Amiga, Amiga CD32, and DOS.
+
+The first game established the series with its search for the gods' lost weapons across Midgard, Utgard, and Asgard, while Heimdall 2 remained the main sequel. The series is mainly remembered as part of the early-1990s Amiga action-RPG scene, with a comic Norse tone and a mix of adventure and combat.</CustomColDescription>
+
+<CustomColDescription lang="fr">Heimdall est une petite série d'action-RPG par The 8th Day et Core Design, construite autour de la mythologie nordique, de l'exploration isométrique, de la résolution d'énigmes et du combat en temps réel. Elle débute avec Heimdall (1991) sur Amiga, puis s'étend à Atari ST, DOS, Archimedes, et plus tard Mega-CD, suivie par Heimdall 2 (1994) sur Amiga, Amiga CD32 et DOS.
+
+Le premier jeu pose les bases de la série avec sa quête des armes perdues des dieux à travers Midgard, Utgard et Asgard, tandis que Heimdall 2 reste la suite principale. La série est surtout retenue comme faisant partie de la scène action-RPG Amiga du début des années 1990, avec un ton nordique comique et un mélange d'aventure et de combat.</CustomColDescription>
+
+<CustomColDescription lang="es">Heimdall es una pequeña serie de action-RPG de The 8th Day y Core Design, construida alrededor de la mitología nórdica, la exploración isométrica, la resolución de puzles y el combate en tiempo real. Comenzó con Heimdall (1991) en Amiga, luego se expandió a Atari ST, DOS, Archimedes, y más tarde Mega-CD, seguida por Heimdall 2 (1994) en Amiga, Amiga CD32 y DOS.
+
+El primer juego estableció la serie con su búsqueda de las armas perdidas de los dioses a través de Midgard, Utgard y Asgard, mientras que Heimdall 2 siguió siendo la secuela principal. La serie se recuerda sobre todo como parte de la escena action-RPG de Amiga de comienzos de los años 1990, con un tono nórdico cómico y una mezcla de aventura y combate.</CustomColDescription>
+
+<CustomColDescription lang="it">Heimdall è una piccola serie action-RPG di The 8th Day e Core Design, costruita attorno alla mitologia nordica, all'esplorazione isometrica, alla risoluzione di enigmi e al combattimento in tempo reale. Iniziò con Heimdall (1991) su Amiga, poi si espanse a Atari ST, DOS, Archimedes, e più tardi Mega-CD, seguita da Heimdall 2 (1994) su Amiga, Amiga CD32 e DOS.
+
+Il primo gioco stabilì la serie con la sua ricerca delle armi perdute degli dei attraverso Midgard, Utgard e Asgard, mentre Heimdall 2 rimase il seguito principale. La serie è ricordata soprattutto come parte della scena action-RPG Amiga dei primi anni 1990, con un tono nordico comico e un mix di avventura e combattimento.</CustomColDescription>
+
+<CustomColDescription lang="pt">Heimdall é uma pequena série de action-RPG da The 8th Day e Core Design, construída em torno da mitologia nórdica, exploração isométrica, resolução de puzzles e combate em tempo real. Começou com Heimdall (1991) no Amiga, depois se expandiu para Atari ST, DOS, Archimedes, e mais tarde Mega-CD, seguida por Heimdall 2 (1994) no Amiga, Amiga CD32 e DOS.
+
+O primeiro jogo estabeleceu a série com sua busca pelas armas perdidas dos deuses por Midgard, Utgard e Asgard, enquanto Heimdall 2 permaneceu como a principal sequência. A série é lembrada principalmente como parte da cena action-RPG de Amiga do início dos anos 1990, com um tom nórdico cômico e uma mistura de aventura e combate.</CustomColDescription>
+
+<CustomColDescription lang="de">Heimdall ist eine kleine Action-RPG-Reihe von The 8th Day und Core Design, die auf nordischer Mythologie, isometrischer Erkundung, Rätsellösen und Echtzeitkampf basiert. Sie begann mit Heimdall (1991) auf Amiga, wurde dann auf Atari ST, DOS, Archimedes und später Mega-CD ausgeweitet, gefolgt von Heimdall 2 (1994) auf Amiga, Amiga CD32 und DOS.
+
+Das erste Spiel etablierte die Reihe mit seiner Suche nach den verlorenen Waffen der Götter durch Midgard, Utgard und Asgard, während Heimdall 2 der wichtigste Nachfolger blieb. Die Reihe wird vor allem als Teil der frühen 1990er-Amiga-Action-RPG-Szene erinnert, mit einem komischen nordischen Ton und einer Mischung aus Abenteuer und Kampf.</CustomColDescription>
+
+<CustomColDescription lang="ru">Heimdall - это небольшая серия action-RPG от The 8th Day и Core Design, построенная вокруг скандинавской мифологии, изометрического исследования, решения головоломок и боя в реальном времени. Серия началась с Heimdall (1991) на Amiga, затем вышла на Atari ST, DOS, Archimedes и позже Mega-CD, после чего появилась Heimdall 2 (1994) на Amiga, Amiga CD32 и DOS.
+
+Первая игра задала основу серии своим поиском утраченного оружия богов в Midgard, Utgard и Asgard, а Heimdall 2 осталась главным продолжением. Серию в основном помнят как часть action-RPG сцены Amiga начала 1990-х, с комическим северным тоном и сочетанием приключения и сражений.</CustomColDescription>
+
+<CustomColDescription lang="pl">Heimdall to mała seria action-RPG od The 8th Day i Core Design, zbudowana wokół mitologii nordyckiej, eksploracji izometrycznej, rozwiązywania zagadek i walki w czasie rzeczywistym. Zaczęła się od Heimdall (1991) na Amiga, potem trafiła na Atari ST, DOS, Archimedes i później Mega-CD, a następnie pojawiło się Heimdall 2 (1994) na Amiga, Amiga CD32 i DOS.
+
+Pierwsza gra ustanowiła serię przez poszukiwanie utraconej broni bogów w Midgardzie, Utgardzie i Asgardzie, a Heimdall 2 pozostało główną kontynuacją. Seria jest pamiętana głównie jako część sceny action-RPG na Amidze z początku lat 1990, z komicznym nordyckim tonem i połączeniem przygody oraz walki.</CustomColDescription>
+
+<CustomColDescription lang="ja">Heimdall は、Norse Mythology、Isometric Exploration、Puzzle-Solving、そして Real-Time Combat を軸にした The 8th Day と Core Design の小規模な Action-RPG Series である。始まりは Amiga の Heimdall (1991) で、その後 Atari ST、DOS、Archimedes、さらに Mega-CD へ広がり、続いて Heimdall 2 (1994) が Amiga、Amiga CD32、DOS で発売された。
+
+第1作は、Midgard、Utgard、Asgard を巡って神々の失われた武器を探す内容でシリーズの基礎を築き、Heimdall 2 が主な続編となった。このシリーズは、コミカルな北欧調の雰囲気と Adventure と Combat の混合を持つ、1990年代前半の Amiga Action-RPG Scene の一部として主に記憶されている。</CustomColDescription>
+
+</variables>
+</theme>

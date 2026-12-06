@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Tecmo World Cup / Tehkan World Cup</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Tecmo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Tecmo World Cup is Tecmo’s arcade football line, built around fast matches, exaggerated shots and national teams rather than simulation depth. Its foundation is Tehkan World Cup (1985, arcade), then Tecmo World Cup ’90 (1989, arcade, Mega Drive), which gave the series its best-known name and style.
+
+The line later continued with Tecmo World Cup ’92 (1992, Mega Drive), Tecmo World Cup ’93 (1993, Master System), Tecmo World Cup ’94 (1994, arcade), Tecmo World Cup ’98 (1998, arcade) and Tecmo World Cup Millennium (2000, arcade). Across these games, the series stayed tied to short-form arcade football and World Cup branding rather than a deep console franchise.</CustomColDescription>
+
+<CustomColDescription lang="fr">Tecmo World Cup est la série de football arcade de Tecmo, construite autour de matchs rapides, de tirs exagérés et d’équipes nationales plutôt que d’une vraie profondeur de simulation. Sa base repose sur Tehkan World Cup (1985, arcade), puis Tecmo World Cup ’90 (1989, arcade, Mega Drive), qui a donné à la série son nom et son style les plus connus.
+
+La lignée s’est ensuite poursuivie avec Tecmo World Cup ’92 (1992, Mega Drive), Tecmo World Cup ’93 (1993, Master System), Tecmo World Cup ’94 (1994, arcade), Tecmo World Cup ’98 (1998, arcade) et Tecmo World Cup Millennium (2000, arcade). À travers ces jeux, la série est restée liée à un football arcade au format court et au branding Coupe du monde plutôt qu’à une franchise console plus profonde.</CustomColDescription>
+
+<CustomColDescription lang="es">Tecmo World Cup es la línea de fútbol arcade de Tecmo, construida alrededor de partidos rápidos, tiros exagerados y selecciones nacionales más que de una gran profundidad de simulación. Su base la forman Tehkan World Cup (1985, arcade) y luego Tecmo World Cup ’90 (1989, arcade, Mega Drive), que dio a la serie su nombre y estilo más conocidos.
+
+La línea continuó después con Tecmo World Cup ’92 (1992, Mega Drive), Tecmo World Cup ’93 (1993, Master System), Tecmo World Cup ’94 (1994, arcade), Tecmo World Cup ’98 (1998, arcade) y Tecmo World Cup Millennium (2000, arcade). A lo largo de estos juegos, la serie siguió ligada al fútbol arcade de formato corto y a la marca de la Copa del Mundo más que a una franquicia profunda de consola.</CustomColDescription>
+
+<CustomColDescription lang="it">Tecmo World Cup è la linea calcistica arcade di Tecmo, costruita attorno a partite veloci, tiri esagerati e nazionali più che su una profonda simulazione. Le sue basi sono Tehkan World Cup (1985, arcade) e poi Tecmo World Cup ’90 (1989, arcade, Mega Drive), che diede alla serie il suo nome e stile più noti.
+
+La linea proseguì poi con Tecmo World Cup ’92 (1992, Mega Drive), Tecmo World Cup ’93 (1993, Master System), Tecmo World Cup ’94 (1994, arcade), Tecmo World Cup ’98 (1998, arcade) e Tecmo World Cup Millennium (2000, arcade). Attraverso questi giochi, la serie rimase legata a un calcio arcade in formato breve e al marchio World Cup più che a una profonda franchise da console.</CustomColDescription>
+
+<CustomColDescription lang="pt">Tecmo World Cup é a linha de futebol arcade da Tecmo, construída em torno de partidas rápidas, remates exagerados e seleções nacionais em vez de grande profundidade de simulação. A sua base é formada por Tehkan World Cup (1985, arcade) e depois Tecmo World Cup ’90 (1989, arcade, Mega Drive), que deu à série o seu nome e estilo mais conhecidos.
+
+A linha continuou depois com Tecmo World Cup ’92 (1992, Mega Drive), Tecmo World Cup ’93 (1993, Master System), Tecmo World Cup ’94 (1994, arcade), Tecmo World Cup ’98 (1998, arcade) e Tecmo World Cup Millennium (2000, arcade). Ao longo destes jogos, a série manteve-se ligada ao futebol arcade de formato curto e à marca World Cup mais do que a uma profunda franquia de consola.</CustomColDescription>
+
+<CustomColDescription lang="de">Tecmo World Cup ist Tecmos Arcade-Fußballreihe, aufgebaut auf schnellen Partien, übertriebenen Schüssen und Nationalteams statt auf großer Simulationstiefe. Ihr Fundament bilden Tehkan World Cup (1985, arcade) und danach Tecmo World Cup ’90 (1989, arcade, Mega Drive), das der Reihe ihren bekanntesten Namen und Stil gab.
+
+Die Linie wurde später mit Tecmo World Cup ’92 (1992, Mega Drive), Tecmo World Cup ’93 (1993, Master System), Tecmo World Cup ’94 (1994, arcade), Tecmo World Cup ’98 (1998, arcade) und Tecmo World Cup Millennium (2000, arcade) fortgesetzt. Über diese Spiele hinweg blieb die Reihe eher mit kurzformatigem Arcade-Fußball und World-Cup-Branding verbunden als mit einer tiefen Konsolenfranchise.</CustomColDescription>
+
+<CustomColDescription lang="ru">Tecmo World Cup - это аркадная футбольная серия Tecmo, построенная вокруг быстрых матчей, преувеличенных ударов и национальных сборных, а не глубокой симуляции. Её основу составляют Tehkan World Cup (1985, arcade), а затем Tecmo World Cup ’90 (1989, arcade, Mega Drive), давшая серии её самое известное имя и стиль.
+
+Позже линия продолжилась в Tecmo World Cup ’92 (1992, Mega Drive), Tecmo World Cup ’93 (1993, Master System), Tecmo World Cup ’94 (1994, arcade), Tecmo World Cup ’98 (1998, arcade) и Tecmo World Cup Millennium (2000, arcade). Во всех этих играх серия оставалась связанной с коротким аркадным футболом и брендом World Cup, а не с глубокой консольной франшизой.</CustomColDescription>
+
+<CustomColDescription lang="pl">Tecmo World Cup to arcade’owa seria piłkarska Tecmo, oparta na szybkich meczach, przesadzonych strzałach i reprezentacjach narodowych zamiast na głębokiej symulacji. Jej fundament stanowią Tehkan World Cup (1985, arcade), a następnie Tecmo World Cup ’90 (1989, arcade, Mega Drive), które nadało serii jej najbardziej znaną nazwę i styl.
+
+Linia była później kontynuowana przez Tecmo World Cup ’92 (1992, Mega Drive), Tecmo World Cup ’93 (1993, Master System), Tecmo World Cup ’94 (1994, arcade), Tecmo World Cup ’98 (1998, arcade) i Tecmo World Cup Millennium (2000, arcade). Na przestrzeni tych gier seria pozostała związana z krótką formą arcade’owego futbolu i marką World Cup, a nie z rozbudowaną franczyzą konsolową.</CustomColDescription>
+
+<CustomColDescription lang="ja">Tecmo World Cupは、深いsimulationよりも、速いmatch展開、大げさなshot、そしてnational teamを軸にしたTecmoのarcade footballシリーズです。その基盤となるのはTehkan World Cup (1985, arcade) で、その後のTecmo World Cup ’90 (1989, arcade, Mega Drive) がシリーズでもっとも知られた名前と作風を定着させました。
+
+その後のラインは、Tecmo World Cup ’92 (1992, Mega Drive)、Tecmo World Cup ’93 (1993, Master System)、Tecmo World Cup ’94 (1994, arcade)、Tecmo World Cup ’98 (1998, arcade)、Tecmo World Cup Millennium (2000, arcade) へと続きました。これらの作品を通して、シリーズは奥深いconsole franchiseというより、short-formのarcade footballとWorld Cup brandingに強く結びついたままでした。</CustomColDescription>
+
+</variables>
+</theme>

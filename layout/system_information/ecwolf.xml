@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>ECWolf is an advanced source port for Wolfenstein 3D, Spear of Destiny, and Super 3D Noah's Ark based off of the Wolf4SDL code base. ECWolf pulls a substantial amount of code from ZDoom and aims to provide a wide array of mod editing capabilities without the need to modify the source code.
+
+Expanding upon Wolf4SDL, ECWolf opens up yet even more possibilities for the world of Wolfenstein modding. Starting in 2015, numerous sets have been released exclusively for the ECWolf port, most notably projects by AstroCreep and Executor.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">ECWolf jest zaawansowanym portem źródłowym dla Wolfenstein 3D, Spear of Destiny i Super 3D Noah's Ark opartym na bazie kodu Wolf4SDL. ECWolf czerpie znaczną część kodu z ZDooma i ma na celu zapewnienie szerokiego wachlarza możliwości edycji modów bez konieczności modyfikowania kodu źródłowego.
+
+Rozszerzając Wolf4SDL, ECWolf otwiera jeszcze więcej możliwości dla świata modowania Wolfensteina. Począwszy od 2015 roku, liczne zestawy zostały wydane wyłącznie dla portu ECWolf, w szczególności projekty AstroCreep i Executor.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Порт Wolfenstein-3D под современные ОС
+
+ECWolf предоставляет много полезных функций, таких как улучшенное управление (и возможность его настройки), поддержка больших разрешений и снятие ограничений с количества слотов для сохранений. Сама же игра начинает выглядеть крайне респектабельно: сглаженные углы и грамотно растянутые текстуры без какой-либо фильтрации.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">ECWolf es un port de código avanzado para Wolfenstein 3D, Spear of Destiny y Super 3D Noah's Ark basado en el código Wolf4SDL. ECWolf extrae una cantidad sustancial de código de ZDoom y tiene como objetivo proporcionar una amplia gama de capacidades de edición de mods sin necesidad de modificar el código fuente.
+
+Ampliando Wolf4SDL, ECWolf abre aún más posibilidades para el mundo del modding de Wolfenstein. A partir de 2015, se han lanzado numerosos sets en exclusiva para el port ECWolf, entre los que destacan los proyectos de AstroCreep y Executor.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">ECWolf ist eine erweiterte Quellcode-Portierung für Wolfenstein 3D, Spear of Destiny und Super 3D Noah's Ark, die auf der Wolf4SDL-Codebasis basiert. ECWolf zieht eine beträchtliche Menge an Code aus ZDoom und zielt darauf ab, eine breite Palette von Mod-Bearbeitungsmöglichkeiten zu bieten, ohne die Notwendigkeit, den Quellcode zu ändern.
+
+Durch die Erweiterung von Wolf4SDL eröffnet ECWolf noch mehr Möglichkeiten für die Welt des Wolfenstein-Modding. Seit 2015 wurden zahlreiche Sets exklusiv für die ECWolf-Portierung veröffentlicht, vor allem die Projekte von AstroCreep und Executor.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">ECWolf est un portage avancé de Wolfenstein 3D, Spear of Destiny et Super 3D Noah's Ark basé sur le code Wolf4SDL. ECWolf reprend une grande partie du code de ZDoom et vise à fournir un large éventail de capacités d'édition de mods sans avoir à modifier le code source.
+
+En s'appuyant sur Wolf4SDL, ECWolf ouvre encore plus de possibilités pour le monde du modding Wolfenstein. Depuis 2015, de nombreux sets ont été publiés exclusivement pour le portage ECWolf, notamment les projets d'AstroCreep et d'Executor.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">ECWolf è un port sorgente avanzato per Wolfenstein 3D, Spear of Destiny e Super 3D Noah's Ark basato sulla base di codice Wolf4SDL. ECWolf estrae una quantità sostanziale di codice da ZDoom e mira a fornire un'ampia gamma di capacità di modifica delle mod senza la necessità di modificare il codice sorgente.
+
+Espandendo Wolf4SDL, ECWolf apre ancora più possibilità al mondo del modding di Wolfenstein. A partire dal 2015, sono stati rilasciati numerosi set esclusivamente per il port ECWolf, in particolare i progetti di AstroCreep ed Executor.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">ECWolf é um port avançado de código fonte para Wolfenstein 3D, Spear of Destiny e Super 3D Noah's Ark baseado no código fonte do Wolf4SDL. O ECWolf deriva uma parte significativa do seu código do ZDoom e visa fornecer uma ampla gama de recursos de edição de mods sem a necessidade de modificar o código fonte.
+
+Expandindo o Wolf4SDL, o ECWolf abre ainda mais possibilidades para o mundo da modificação de Wolfenstein. Desde 2015, vários conjuntos foram lançados exclusivamente para o port ECWolf, especialmente os projetos AstroCreep e Executor.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">ECWolf is een port van de Wolfenstein 3D engine gebaseerd op Wolf4SDL. Het combineert de originele Wolfenstein 3D-engine met de gebruikerservaring van ZDoom om de meest gebruikers- en modauteursvriendelijke Wolf3D source-port te maken.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">ECWolfは、Wolf4SDLをベースにしたWolfenstein 3Dエンジンの移植版です。オリジナルのWolfenstein 3DエンジンとZDoomのユーザーエクスペリエンスを組み合わせ、最もユーザーとMod作者に優しいWolf3Dソースの移植を実現しました。</SystemDescription>
+
+</variables>
+</theme>

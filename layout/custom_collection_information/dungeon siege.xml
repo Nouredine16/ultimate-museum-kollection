@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dungeon Siege</CustomColName>
+
+<CustomColReleaseDate>2002</CustomColReleaseDate>
+
+<CustomColManufacturer>Gas Powered Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Dungeon Siege is an action RPG name built around party-based hack-and-slash combat, loot gathering, and long real-time journeys through the Kingdom of Ehb. It is mainly known for Dungeon Siege (2002) on Windows and Mac OS X, Dungeon Siege II (2005) on Windows, and Dungeon Siege III (2011) on Windows, PS3, and Xbox 360.
+
+The name stayed especially tied to PC action RPG design in its first two games, before Dungeon Siege III shifted the line toward a more console-oriented structure while keeping the same fantasy setting.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dungeon Siege to nazwa action RPG oparta na drużynowej walce hack-and-slash, zbieraniu łupów i długich podróżach w czasie rzeczywistym przez Kingdom of Ehb. Najbardziej znana jest z Dungeon Siege (2002) na Windows i Mac OS X, Dungeon Siege II (2005) na Windows oraz Dungeon Siege III (2011) na Windows, PS3 i Xbox 360.
+
+Nazwa pozostała szczególnie związana z pecetowym stylem action RPG w dwóch pierwszych grach, zanim Dungeon Siege III przesunęło serię w stronę bardziej konsolowej struktury, zachowując jednak to samo fantasyowe tło.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dungeon Siege - это название action RPG, построенное вокруг партийного hack-and-slash-боя, сбора добычи и долгих путешествий в реальном времени по Kingdom of Ehb. Оно прежде всего известно по Dungeon Siege (2002) на Windows и Mac OS X, Dungeon Siege II (2005) на Windows и Dungeon Siege III (2011) на Windows, PS3 и Xbox 360.
+
+Это имя особенно тесно связано с PC-дизайном action RPG в первых двух играх, прежде чем Dungeon Siege III сместила линию в сторону более консольной структуры, сохранив тот же fantasy-мир.</CustomColDescription>
+
+<CustomColDescription lang="es">Dungeon Siege es un nombre de action RPG construido alrededor de combate hack-and-slash en grupo, recolección de botín y largos viajes en tiempo real por el Kingdom of Ehb. Es conocido sobre todo por Dungeon Siege (2002) en Windows y Mac OS X, Dungeon Siege II (2005) en Windows, y Dungeon Siege III (2011) en Windows, PS3 y Xbox 360.
+
+El nombre siguió especialmente ligado al diseño de action RPG para PC en sus dos primeros juegos, antes de que Dungeon Siege III desplazara la línea hacia una estructura más orientada a consola manteniendo el mismo entorno fantasy.</CustomColDescription>
+
+<CustomColDescription lang="de">Dungeon Siege ist ein Action-RPG-Name, der auf gruppenbasiertem Hack-and-Slash-Kampf, Beutesammeln und langen Echtzeit-Reisen durch das Kingdom of Ehb aufbaut. Bekannt ist er vor allem durch Dungeon Siege (2002) für Windows und Mac OS X, Dungeon Siege II (2005) für Windows sowie Dungeon Siege III (2011) für Windows, PS3 und Xbox 360.
+
+Der Name blieb besonders eng mit dem PC-Action-RPG-Design der ersten beiden Spiele verbunden, bevor Dungeon Siege III die Reihe in Richtung einer stärker konsolenorientierten Struktur verschob und dabei das gleiche Fantasy-Setting beibehielt.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dungeon Siege est un nom de action RPG fondé sur des combats hack-and-slash en groupe, la collecte de loot et de longs voyages en temps réel à travers le Kingdom of Ehb. Il est surtout connu pour Dungeon Siege (2002) sur Windows et Mac OS X, Dungeon Siege II (2005) sur Windows, et Dungeon Siege III (2011) sur Windows, PS3 et Xbox 360.
+
+Le nom est resté particulièrement lié au design des action RPG PC dans ses deux premiers épisodes, avant que Dungeon Siege III n’oriente la lignée vers une structure plus console tout en conservant le même univers fantasy.</CustomColDescription>
+
+<CustomColDescription lang="it">Dungeon Siege è un nome action RPG costruito attorno a combattimento hack-and-slash di gruppo, raccolta di bottino e lunghi viaggi in tempo reale attraverso il Kingdom of Ehb. È conosciuto soprattutto per Dungeon Siege (2002) su Windows e Mac OS X, Dungeon Siege II (2005) su Windows, e Dungeon Siege III (2011) su Windows, PS3 e Xbox 360.
+
+Il nome è rimasto particolarmente legato al design action RPG per PC nei suoi primi due giochi, prima che Dungeon Siege III spostasse la linea verso una struttura più orientata alle console mantenendo la stessa ambientazione fantasy.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dungeon Siege é um nome de action RPG construído em torno de combate hack-and-slash em grupo, recolha de loot e longas jornadas em tempo real pelo Kingdom of Ehb. É principalmente conhecido por Dungeon Siege (2002) em Windows e Mac OS X, Dungeon Siege II (2005) em Windows, e Dungeon Siege III (2011) em Windows, PS3 e Xbox 360.
+
+O nome manteve-se especialmente ligado ao design de action RPG para PC nos seus dois primeiros jogos, antes de Dungeon Siege III deslocar a linha para uma estrutura mais orientada para consola, mantendo o mesmo cenário fantasy.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dungeon Siege is een action RPG-naam die draait om party-based hack-and-slash-gevechten, loot verzamelen en lange realtime reizen door het Kingdom of Ehb. De naam is vooral bekend van Dungeon Siege (2002) op Windows en Mac OS X, Dungeon Siege II (2005) op Windows, en Dungeon Siege III (2011) op Windows, PS3 en Xbox 360.
+
+De naam bleef vooral verbonden met pc-action RPG-ontwerp in de eerste twee games, voordat Dungeon Siege III de lijn verschoof naar een meer consolegerichte structuur terwijl dezelfde fantasysetting behouden bleef.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dungeon Siegeは、パーティ制のhack-and-slash戦闘、loot収集、そしてKingdom of Ehbをめぐる長いリアルタイムの旅を軸にしたaction RPG名義です。代表作はWindowsとMac OS XのDungeon Siege (2002)、WindowsのDungeon Siege II (2005)、そしてWindows、PS3、Xbox 360のDungeon Siege III (2011)です。
+
+この名前は最初の2作では特にPC向けaction RPGらしい作りと強く結びついていましたが、Dungeon Siege IIIでは同じfantasy世界観を保ちながら、よりコンソール寄りの構成へと移っていきました。</CustomColDescription>
+
+</variables>
+</theme>

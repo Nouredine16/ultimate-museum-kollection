@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Berzerk</CustomColName>
+
+<CustomColReleaseDate>1980</CustomColReleaseDate>
+
+<CustomColManufacturer>Stern Electronics</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Berzerk is an arcade shooter game series developed and published by Stern Electronics, debuting in 1980.
+
+The series includes Berzerk (1980) and its sequel Frenzy (1982), released in arcades and later ported to platforms such as the Atari 2600, Atari 5200, and home computers. The games feature maze-based gameplay where players navigate rooms filled with hostile robots while avoiding the invincible enemy Evil Otto, making it one of the earliest examples of speech synthesis and persistent enemy mechanics in video games.</CustomColDescription>
+
+<CustomColDescription lang="pl">Berzerk to seria strzelanek arcade opracowana i wydana przez Stern Electronics, która zadebiutowała w 1980 roku.
+
+Seria obejmuje Berzerk (1980) oraz jego kontynuację Frenzy (1982), wydane w salonach arcade i na Atari 2600 oraz Atari 5200. Gry polegają na eksploracji labiryntów pełnych robotów.</CustomColDescription>
+
+<CustomColDescription lang="ru">Berzerk — это серия аркадных шутеров, разработанная и изданная Stern Electronics, дебютировавшая в 1980 году.
+
+В серию входят Berzerk (1980) и его продолжение Frenzy (1982), выпущенные для аркад и платформ Atari. Игры предлагают лабиринтный геймплей с роботами-врагами.</CustomColDescription>
+
+<CustomColDescription lang="es">Berzerk es una serie de juegos de disparos arcade desarrollada y publicada por Stern Electronics, que debutó en 1980.
+
+La serie incluye Berzerk (1980) y su secuela Frenzy (1982), lanzados en recreativas y sistemas Atari. Los juegos presentan laberintos llenos de robots enemigos.</CustomColDescription>
+
+<CustomColDescription lang="de">Berzerk ist eine Arcade-Shooter-Reihe, die von Stern Electronics entwickelt und veröffentlicht wurde und 1980 debütierte.
+
+Zur Serie gehören Berzerk (1980) und die Fortsetzung Frenzy (1982), erschienen in Arcades und für Atari-Systeme. Die Spiele bieten labyrinthartige Level mit Robotern als Gegner.</CustomColDescription>
+
+<CustomColDescription lang="fr">Berzerk est une série de jeux de tir arcade développée et éditée par Stern Electronics, lancée en 1980.
+
+La série comprend Berzerk (1980) et sa suite Frenzy (1982), sortis en arcade et sur les systèmes Atari. Les jeux proposent des niveaux en labyrinthe remplis de robots ennemis.</CustomColDescription>
+
+<CustomColDescription lang="it">Berzerk è una serie di giochi sparatutto arcade sviluppata e pubblicata da Stern Electronics, che ha debuttato nel 1980.
+
+La serie include Berzerk (1980) e il seguito Frenzy (1982), usciti in sala giochi e su sistemi Atari. I giochi presentano labirinti pieni di robot nemici.</CustomColDescription>
+
+<CustomColDescription lang="pt">Berzerk é uma série de jogos de tiro arcade desenvolvida e publicada pela Stern Electronics, que estreou em 1980.
+
+A série inclui Berzerk (1980) e a sua sequela Frenzy (1982), lançados em arcades e sistemas Atari. Os jogos apresentam labirintos com robôs inimigos.</CustomColDescription>
+
+<CustomColDescription lang="nl">Berzerk is een arcade shooter-reeks ontwikkeld en uitgegeven door Stern Electronics, die in 1980 debuteerde.
+
+De serie omvat Berzerk (1980) en het vervolg Frenzy (1982), uitgebracht voor arcades en Atari-systemen. De games bevatten doolhofachtige levels met vijandige robots.</CustomColDescription>
+
+<CustomColDescription lang="ja">バーザークは、Stern Electronicsが開発・発売したアーケードシューティングゲームシリーズで、1980年に登場しました。
+
+シリーズにはBerzerk（1980年）と続編のFrenzy（1982年）があり、アーケードやAtari機種で展開されました。迷路内でロボットと戦うゲームです。</CustomColDescription>
+
+</variables>
+</theme>

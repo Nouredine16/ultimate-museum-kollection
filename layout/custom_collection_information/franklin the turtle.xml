@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Franklin the Turtle</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Paulette Bourgeois</CustomColManufacturer>
+
+<CustomColRegion>ca</CustomColRegion>
+
+<CustomColDescription>Franklin the Turtle was a small children's game line based on the books and TV series, mostly focused on educational PC releases. Notable titles include Franklin's Reading World (1995), Franklin's Activity Center (1996), Franklin the Turtle: Clubhouse Adventures (2000), and Franklin's Great Adventures (2006) on GBA and DS.</CustomColDescription>
+
+<CustomColDescription lang="fr">Franklin the Turtle fut une petite collection de jeux pour enfants tirée des livres et de la série TV, surtout centrée sur des sorties éducatives sur PC. Parmi les titres notables figurent Franklin's Reading World (1995), Franklin's Activity Center (1996), Franklin the Turtle: Clubhouse Adventures (2000), et Franklin's Great Adventures (2006) sur GBA et DS.</CustomColDescription>
+
+<CustomColDescription lang="es">Franklin the Turtle fue una pequeña colección de juegos infantiles basada en los libros y la serie de TV, centrada sobre todo en lanzamientos educativos para PC. Entre los títulos destacados están Franklin's Reading World (1995), Franklin's Activity Center (1996), Franklin the Turtle: Clubhouse Adventures (2000), y Franklin's Great Adventures (2006) en GBA y DS.</CustomColDescription>
+
+<CustomColDescription lang="it">Franklin the Turtle fu una piccola raccolta di giochi per bambini tratta dai libri e dalla serie TV, concentrata soprattutto su uscite educative per PC. Tra i titoli più noti ci sono Franklin's Reading World (1995), Franklin's Activity Center (1996), Franklin the Turtle: Clubhouse Adventures (2000), e Franklin's Great Adventures (2006) su GBA e DS.</CustomColDescription>
+
+<CustomColDescription lang="pt">Franklin the Turtle foi uma pequena coleção de jogos infantis baseada nos livros e na série de TV, focada sobretudo em lançamentos educativos para PC. Entre os títulos mais conhecidos estão Franklin's Reading World (1995), Franklin's Activity Center (1996), Franklin the Turtle: Clubhouse Adventures (2000), e Franklin's Great Adventures (2006) na GBA e DS.</CustomColDescription>
+
+<CustomColDescription lang="de">Franklin the Turtle war eine kleine Spielesammlung für Kinder, basierend auf den Büchern und der TV-Serie, die sich vor allem auf Lernspiele für den PC konzentrierte. Zu den bekanntesten Titeln zählen Franklin's Reading World (1995), Franklin's Activity Center (1996), Franklin the Turtle: Clubhouse Adventures (2000) und Franklin's Great Adventures (2006) für GBA und DS.</CustomColDescription>
+
+<CustomColDescription lang="ru">Franklin the Turtle был небольшой детской игровой подборкой по книгам и телесериалу, в основном сосредоточенной на обучающих PC-релизах. Среди заметных игр - Franklin's Reading World (1995), Franklin's Activity Center (1996), Franklin the Turtle: Clubhouse Adventures (2000) и Franklin's Great Adventures (2006) на GBA и DS.</CustomColDescription>
+
+<CustomColDescription lang="pl">Franklin the Turtle był małą kolekcją gier dla dzieci opartą na książkach i serialu TV, skupioną głównie na edukacyjnych wydaniach na PC. Do bardziej znanych tytułów należą Franklin's Reading World (1995), Franklin's Activity Center (1996), Franklin the Turtle: Clubhouse Adventures (2000) oraz Franklin's Great Adventures (2006) na GBA i DS.</CustomColDescription>
+
+<CustomColDescription lang="nl">Franklin the Turtle was een kleine kinderspelcollectie gebaseerd op de boeken en de tv-serie, vooral gericht op educatieve pc-releases. Bekende titels zijn Franklin's Reading World (1995), Franklin's Activity Center (1996), Franklin the Turtle: Clubhouse Adventures (2000), en Franklin's Great Adventures (2006) op GBA en DS.</CustomColDescription>
+
+<CustomColDescription lang="ja">Franklin the Turtleは、絵本とTVシリーズを原作とした小規模な子ども向けゲームコレクションで、主に教育系PC作品を中心に展開されました。代表的な作品には Franklin's Reading World (1995)、Franklin's Activity Center (1996)、Franklin the Turtle: Clubhouse Adventures (2000)、そしてGBAとDSで発売された Franklin's Great Adventures (2006) があります。</CustomColDescription>
+
+</variables>
+</theme>

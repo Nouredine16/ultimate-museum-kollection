@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>Taito introduced the Type X² in 2006 as a successor to the original Type X, with games appearing in arcades from 2007. It used a Windows XP Embedded PC architecture, with PCI Express graphics and support for HD displays. A Satellite Terminal version enabled networked multiplayer.
+
+Technical specifications:
+&#160;&#160;&#160;&#160; - Processor: Selectable Intel Celeron D, Pentium 4 or Core 2 Duo
+&#160;&#160;&#160;&#160; - Graphics: Selectable PCI Express x16 ATI Radeon or Nvidia GeForce cards
+&#160;&#160;&#160;&#160; - Memory: 512 MB or 1 GB DDR2, expandable to 4 GB
+&#160;&#160;&#160;&#160; - Storage: SATA hard drive
+&#160;&#160;&#160;&#160; - Game media: Hard drive with a USB security dongle
+&#160;&#160;&#160;&#160; - Video output: VGA 640 × 480 or HD 1280 × 720
+&#160;&#160;&#160;&#160; - Audio: Onboard HD audio, up to 5.1 channels
+&#160;&#160;&#160;&#160; - Arcade I/O: JVS
+
+Notable games, ranked approximately by notoriety:
+&#160;&#160;&#160;&#160; - Super Street Fighter IV: Arcade Edition (2010)
+&#160;&#160;&#160;&#160; - Street Fighter IV (2008)
+&#160;&#160;&#160;&#160; - BlazBlue: Calamity Trigger (2008)
+&#160;&#160;&#160;&#160; - The King of Fighters XII (2009)
+&#160;&#160;&#160;&#160; - BlazBlue: Continuum Shift (2009)
+&#160;&#160;&#160;&#160; - Dariusburst Another Chronicle (2010)
+
+Later successors in the Type X line included Type X Zero (2011), Type X³ (2012) and Type X4 (2016). Taito joined the Square Enix group in 2005. The Type X² competed with platforms such as Sega’s Lindbergh.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Annoncé en 2006 par Taito comme successeur du Type X d’origine, le Type X² fait son apparition dans les salles d’arcade à partir de 2007. Basé sur une architecture PC sous Windows XP Embedded, il remplace l’AGP par une carte graphique PCI Express et prend en charge l’affichage HD. Une version Satellite Terminal permet les parties multijoueur en réseau.
+
+Caractéristiques techniques :
+&#160;&#160;&#160;&#160; - Processeur : Intel Celeron D, Pentium 4 ou Core 2 Duo au choix
+&#160;&#160;&#160;&#160; - Graphismes : cartes ATI Radeon ou Nvidia GeForce au format PCI Express x16, au choix
+&#160;&#160;&#160;&#160; - Mémoire : 512 Mo ou 1 Go de DDR2, extensible jusqu’à 4 Go
+&#160;&#160;&#160;&#160; - Stockage : disque dur SATA
+&#160;&#160;&#160;&#160; - Support des jeux : disque dur avec dongle de sécurité USB
+&#160;&#160;&#160;&#160; - Sortie vidéo : VGA en 640 × 480 ou HD en 1280 × 720
+&#160;&#160;&#160;&#160; - Audio : audio HD intégré, jusqu’à 5.1 canaux
+&#160;&#160;&#160;&#160; - Entrées-sorties arcade : JVS
+
+Jeux marquants, classés approximativement par notoriété :
+&#160;&#160;&#160;&#160; - Super Street Fighter IV: Arcade Edition (2010)
+&#160;&#160;&#160;&#160; - Street Fighter IV (2008)
+&#160;&#160;&#160;&#160; - BlazBlue: Calamity Trigger (2008)
+&#160;&#160;&#160;&#160; - The King of Fighters XII (2009)
+&#160;&#160;&#160;&#160; - BlazBlue: Continuum Shift (2009)
+&#160;&#160;&#160;&#160; - Dariusburst Another Chronicle (2010)
+
+Les successeurs du Type X² dans la gamme furent le Type X Zero (2011), le Type X³ (2012) et le Type X4 (2016). Taito a rejoint le groupe Square Enix en 2005. Le Type X² était en concurrence avec des plateformes comme le Lindbergh de Sega.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Taito stellte das Type X² 2006 als Nachfolger des ursprünglichen Type X vor; die ersten Spiele erschienen ab 2007 in Spielhallen. Das System basierte auf einem PC mit Windows XP Embedded, nutzte PCI-Express-Grafik und unterstützte HD-Bildausgabe. Eine Satellite-Terminal-Version ermöglichte vernetzte Mehrspielerpartien.
+
+Technische Daten:
+&#160;&#160;&#160;&#160; - Prozessor: Wahlweise Intel Celeron D, Pentium 4 oder Core 2 Duo
+&#160;&#160;&#160;&#160; - Grafik: Wahlweise ATI-Radeon- oder Nvidia-GeForce-Karten mit PCI Express x16
+&#160;&#160;&#160;&#160; - Arbeitsspeicher: 512 MB oder 1 GB DDR2, erweiterbar auf bis zu 4 GB
+&#160;&#160;&#160;&#160; - Speicher: SATA-Festplatte
+&#160;&#160;&#160;&#160; - Spielmedium: Festplatte mit USB-Sicherheitsschlüssel
+&#160;&#160;&#160;&#160; - Videoausgang: VGA mit 640 × 480 oder HD mit 1280 × 720
+&#160;&#160;&#160;&#160; - Audio: Integriertes HD-Audio mit bis zu 5.1 Kanälen
+&#160;&#160;&#160;&#160; - Arcade-Ein-/Ausgänge: JVS
+
+Bekannte Spiele, ungefähr nach Bekanntheit geordnet:
+&#160;&#160;&#160;&#160; - Super Street Fighter IV: Arcade Edition (2010)
+&#160;&#160;&#160;&#160; - Street Fighter IV (2008)
+&#160;&#160;&#160;&#160; - BlazBlue: Calamity Trigger (2008)
+&#160;&#160;&#160;&#160; - The King of Fighters XII (2009)
+&#160;&#160;&#160;&#160; - BlazBlue: Continuum Shift (2009)
+&#160;&#160;&#160;&#160; - Dariusburst Another Chronicle (2010)
+
+Spätere Nachfolger in der Type-X-Reihe waren Type X Zero (2011), Type X³ (2012) und Type X4 (2016). Taito wurde 2005 Teil der Square-Enix-Gruppe. Das Type X² konkurrierte mit Plattformen wie Segas Lindbergh.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Taito presentó el Type X² en 2006 como sucesor del Type X original; sus primeros juegos llegaron a los salones recreativos a partir de 2007. Utilizaba una arquitectura de PC con Windows XP Embedded, gráficos PCI Express y compatibilidad con pantallas HD. Una versión Satellite Terminal permitía partidas multijugador en red.
+
+Características técnicas:
+&#160;&#160;&#160;&#160; - Procesador: Intel Celeron D, Pentium 4 o Core 2 Duo, a elección
+&#160;&#160;&#160;&#160; - Gráficos: tarjetas ATI Radeon o Nvidia GeForce con PCI Express x16, a elección
+&#160;&#160;&#160;&#160; - Memoria: 512 MB o 1 GB de DDR2, ampliable hasta 4 GB
+&#160;&#160;&#160;&#160; - Almacenamiento: disco duro SATA
+&#160;&#160;&#160;&#160; - Medio de juego: disco duro con un dongle de seguridad USB
+&#160;&#160;&#160;&#160; - Salida de vídeo: VGA a 640 × 480 o HD a 1280 × 720
+&#160;&#160;&#160;&#160; - Audio: audio HD integrado, hasta 5.1 canales
+&#160;&#160;&#160;&#160; - Entradas y salidas arcade: JVS
+
+Juegos destacados, ordenados aproximadamente por notoriedad:
+&#160;&#160;&#160;&#160; - Super Street Fighter IV: Arcade Edition (2010)
+&#160;&#160;&#160;&#160; - Street Fighter IV (2008)
+&#160;&#160;&#160;&#160; - BlazBlue: Calamity Trigger (2008)
+&#160;&#160;&#160;&#160; - The King of Fighters XII (2009)
+&#160;&#160;&#160;&#160; - BlazBlue: Continuum Shift (2009)
+&#160;&#160;&#160;&#160; - Dariusburst Another Chronicle (2010)
+
+Entre los sucesores posteriores de la línea Type X estuvieron Type X Zero (2011), Type X³ (2012) y Type X4 (2016). Taito se incorporó al grupo Square Enix en 2005. El Type X² compitió con plataformas como Lindbergh de Sega.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Nel 2006 Taito presentò il Type X² come successore del Type X originale; i primi giochi arrivarono nelle sale giochi dal 2007. Utilizzava un’architettura PC con Windows XP Embedded, grafica PCI Express e supporto per schermi HD. Una versione Satellite Terminal consentiva partite multigiocatore in rete.
+
+Caratteristiche tecniche:
+&#160;&#160;&#160;&#160; - Processore: Intel Celeron D, Pentium 4 o Core 2 Duo selezionabile
+&#160;&#160;&#160;&#160; - Grafica: schede ATI Radeon o Nvidia GeForce PCI Express x16 selezionabili
+&#160;&#160;&#160;&#160; - Memoria: 512 MB o 1 GB di DDR2, espandibile fino a 4 GB
+&#160;&#160;&#160;&#160; - Archiviazione: disco rigido SATA
+&#160;&#160;&#160;&#160; - Supporto dei giochi: disco rigido con dongle di sicurezza USB
+&#160;&#160;&#160;&#160; - Uscita video: VGA a 640 × 480 oppure HD a 1280 × 720
+&#160;&#160;&#160;&#160; - Audio: audio HD integrato, fino a 5.1 canali
+&#160;&#160;&#160;&#160; - Ingressi e uscite arcade: JVS
+
+Giochi di rilievo, ordinati approssimativamente per notorietà:
+&#160;&#160;&#160;&#160; - Super Street Fighter IV: Arcade Edition (2010)
+&#160;&#160;&#160;&#160; - Street Fighter IV (2008)
+&#160;&#160;&#160;&#160; - BlazBlue: Calamity Trigger (2008)
+&#160;&#160;&#160;&#160; - The King of Fighters XII (2009)
+&#160;&#160;&#160;&#160; - BlazBlue: Continuum Shift (2009)
+&#160;&#160;&#160;&#160; - Dariusburst Another Chronicle (2010)
+
+Tra i successori successivi della linea Type X figuravano Type X Zero (2011), Type X³ (2012) e Type X4 (2016). Taito entrò nel gruppo Square Enix nel 2005. Il Type X² era in concorrenza con piattaforme come Lindbergh di Sega.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">A Taito apresentou o Type X² em 2006 como sucessor do Type X original; os primeiros jogos chegaram aos salões de jogos a partir de 2007. O sistema utilizava uma arquitetura de PC com Windows XP Embedded, gráficos PCI Express e suporte para ecrãs HD. Uma versão Satellite Terminal permitia partidas multijogador em rede.
+
+Características técnicas:
+&#160;&#160;&#160;&#160; - Processador: Intel Celeron D, Pentium 4 ou Core 2 Duo selecionável
+&#160;&#160;&#160;&#160; - Gráficos: placas ATI Radeon ou Nvidia GeForce PCI Express x16 selecionáveis
+&#160;&#160;&#160;&#160; - Memória: 512 MB ou 1 GB de DDR2, expansível até 4 GB
+&#160;&#160;&#160;&#160; - Armazenamento: disco rígido SATA
+&#160;&#160;&#160;&#160; - Suporte dos jogos: disco rígido com dongle de segurança USB
+&#160;&#160;&#160;&#160; - Saída de vídeo: VGA a 640 × 480 ou HD a 1280 × 720
+&#160;&#160;&#160;&#160; - Áudio: áudio HD integrado, até 5.1 canais
+&#160;&#160;&#160;&#160; - Entradas e saídas arcade: JVS
+
+Jogos marcantes, ordenados aproximadamente por notoriedade:
+&#160;&#160;&#160;&#160; - Super Street Fighter IV: Arcade Edition (2010)
+&#160;&#160;&#160;&#160; - Street Fighter IV (2008)
+&#160;&#160;&#160;&#160; - BlazBlue: Calamity Trigger (2008)
+&#160;&#160;&#160;&#160; - The King of Fighters XII (2009)
+&#160;&#160;&#160;&#160; - BlazBlue: Continuum Shift (2009)
+&#160;&#160;&#160;&#160; - Dariusburst Another Chronicle (2010)
+
+Entre os sucessores posteriores da linha Type X estavam Type X Zero (2011), Type X³ (2012) e Type X4 (2016). A Taito passou a integrar o grupo Square Enix em 2005. O Type X² competiu com plataformas como o Lindbergh, da Sega.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">В 2006 году Taito представила Type X² как преемника оригинальной Type X; первые игры появились в игровых залах с 2007 года. Система использовала архитектуру ПК с Windows XP Embedded, графику PCI Express и поддерживала HD-дисплеи. Версия Satellite Terminal обеспечивала сетевую многопользовательскую игру.
+
+Технические характеристики:
+&#160;&#160;&#160;&#160; - Процессор: на выбор Intel Celeron D, Pentium 4 или Core 2 Duo
+&#160;&#160;&#160;&#160; - Графика: на выбор видеокарты ATI Radeon или Nvidia GeForce с интерфейсом PCI Express x16
+&#160;&#160;&#160;&#160; - Память: 512 МБ или 1 ГБ DDR2, с возможностью расширения до 4 ГБ
+&#160;&#160;&#160;&#160; - Хранилище: жёсткий диск SATA
+&#160;&#160;&#160;&#160; - Носитель игр: жёсткий диск и USB-ключ безопасности
+&#160;&#160;&#160;&#160; - Видеовыход: VGA с разрешением 640 × 480 или HD 1280 × 720
+&#160;&#160;&#160;&#160; - Звук: встроенный HD-аудиокодек, до 5.1 канала
+&#160;&#160;&#160;&#160; - Аркадные интерфейсы ввода-вывода: JVS
+
+Заметные игры, приблизительно расположенные по известности:
+&#160;&#160;&#160;&#160; - Super Street Fighter IV: Arcade Edition (2010)
+&#160;&#160;&#160;&#160; - Street Fighter IV (2008)
+&#160;&#160;&#160;&#160; - BlazBlue: Calamity Trigger (2008)
+&#160;&#160;&#160;&#160; - The King of Fighters XII (2009)
+&#160;&#160;&#160;&#160; - BlazBlue: Continuum Shift (2009)
+&#160;&#160;&#160;&#160; - Dariusburst Another Chronicle (2010)
+
+Позднее преемниками Type X стали Type X Zero (2011), Type X³ (2012) и Type X4 (2016). В 2005 году Taito вошла в группу Square Enix. Type X² конкурировала с такими платформами, как Lindbergh от Sega.</SystemDescription>
+
+
+</variables>
+</theme>

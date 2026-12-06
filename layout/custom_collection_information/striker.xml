@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Striker</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Rage Software</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Striker is Rage Software’s football line, built around a fast pseudo-3D pitch view, simple controls and a more arcade-driven style than contemporary simulations. It began with Striker (1992, Amiga, Atari ST, DOS, Mega Drive, SNES), one of the early football games to push a 3D-style viewpoint.
+
+The series continued with Striker '95 and Striker '96, which refined the same formula with updated presentation, camera options and team editing. The later line then moved toward Striker Pro 2000 / UEFA Striker (1999, PlayStation, Dreamcast), a more licensed and modernized continuation of Rage’s football style.</CustomColDescription>
+
+<CustomColDescription lang="fr">Striker est la lignée football de Rage Software, construite autour d’une vue pseudo-3D rapide du terrain, de commandes simples et d’un style plus arcade que les simulations sportives contemporaines. Elle a commencé avec Striker (1992, Amiga, Atari ST, DOS, Mega Drive, SNES), l’un des premiers jeux de football à pousser une perspective de type 3D.
+
+La série s’est poursuivie avec Striker '95 et Striker '96, qui ont affiné la même formule avec une présentation mise à jour, des options de caméra et l’édition des équipes. La lignée a ensuite évolué vers Striker Pro 2000 / UEFA Striker (1999, PlayStation, Dreamcast), une continuation plus moderne et davantage sous licence du style football de Rage.</CustomColDescription>
+
+<CustomColDescription lang="es">Striker es la línea de fútbol de Rage Software, construida alrededor de una vista pseudo-3D rápida del campo, controles simples y un estilo más arcade que las simulaciones deportivas contemporáneas. Comenzó con Striker (1992, Amiga, Atari ST, DOS, Mega Drive, SNES), uno de los primeros juegos de fútbol en impulsar una perspectiva de estilo 3D.
+
+La serie continuó con Striker '95 y Striker '96, que refinaron la misma fórmula con una presentación actualizada, opciones de cámara y edición de equipos. La línea evolucionó después hacia Striker Pro 2000 / UEFA Striker (1999, PlayStation, Dreamcast), una continuación más moderna y con más licencias del estilo futbolístico de Rage.</CustomColDescription>
+
+<CustomColDescription lang="it">Striker è la linea calcistica di Rage Software, costruita attorno a una visuale pseudo-3D veloce del campo, controlli semplici e uno stile più arcade rispetto alle simulazioni sportive contemporanee. Iniziň con Striker (1992, Amiga, Atari ST, DOS, Mega Drive, SNES), uno dei primi giochi di calcio a spingere una prospettiva in stile 3D.
+
+La serie proseguì con Striker '95 e Striker '96, che affinarono la stessa formula con presentazione aggiornata, opzioni di camera e modifica delle squadre. La linea evolse poi verso Striker Pro 2000 / UEFA Striker (1999, PlayStation, Dreamcast), una continuazione più moderna e maggiormente su licenza dello stile calcistico di Rage.</CustomColDescription>
+
+<CustomColDescription lang="pt">Striker é a linha de futebol da Rage Software, construída em torno de uma vista pseudo-3D rápida do campo, controlos simples e um estilo mais arcade do que as simulações desportivas contemporâneas. Começou com Striker (1992, Amiga, Atari ST, DOS, Mega Drive, SNES), um dos primeiros jogos de futebol a apostar numa perspetiva de estilo 3D.
+
+A série continuou com Striker '95 e Striker '96, que refinaram a mesma fórmula com apresentação atualizada, opções de câmara e edição de equipas. A linha evoluiu depois para Striker Pro 2000 / UEFA Striker (1999, PlayStation, Dreamcast), uma continuação mais moderna e mais licenciada do estilo futebolístico da Rage.</CustomColDescription>
+
+<CustomColDescription lang="de">Striker ist Rage Softwares Fußball-Reihe, aufgebaut um eine schnelle pseudo-3D-Spielfeldansicht, einfache Steuerung und einen stärker arcadeorientierten Stil als zeitgenössische Sportsimulationen. Sie begann mit Striker (1992, Amiga, Atari ST, DOS, Mega Drive, SNES), einem der frühen Fußballspiele mit einer 3D-artigen Perspektive.
+
+Die Reihe wurde mit Striker '95 und Striker '96 fortgesetzt, die dieselbe Formel mit aktualisierter Präsentation, Kameraoptionen und Team-Editing verfeinerten. Später entwickelte sich die Linie zu Striker Pro 2000 / UEFA Striker (1999, PlayStation, Dreamcast), einer moderneren und stärker lizenzierten Fortsetzung von Rages Fußballstil.</CustomColDescription>
+
+<CustomColDescription lang="ru">Striker - это футбольная линейка Rage Software, построенная вокруг быстрой псевдо-3D-перспективы поля, простого управления и более аркадного стиля, чем у современных ей спортивных симуляторов. Она началась с Striker (1992, Amiga, Atari ST, DOS, Mega Drive, SNES), одной из ранних футбольных игр с упором на перспективу в духе 3D.
+
+Серия продолжилась в Striker '95 и Striker '96, которые отточили ту же формулу за счёт обновлённой подачи, вариантов камеры и редактирования команд. Позже линия перешла к Striker Pro 2000 / UEFA Striker (1999, PlayStation, Dreamcast), более современной и лицензированной версии футбольного стиля Rage.</CustomColDescription>
+
+<CustomColDescription lang="pl">Striker to piłkarska seria Rage Software, zbudowana wokół szybkiego pseudo-3D widoku boiska, prostego sterowania i bardziej arcade’owego stylu niż współczesne jej symulacje sportowe. Zaczęła się od Striker (1992, Amiga, Atari ST, DOS, Mega Drive, SNES), jednej z wczesnych gier piłkarskich stawiających na perspektywę w stylu 3D.
+
+Seria była kontynuowana przez Striker '95 i Striker '96, które dopracowały tę samą formułę dzięki odświeżonej prezentacji, opcjom kamery i edycji drużyn. Później linia przeszła w Striker Pro 2000 / UEFA Striker (1999, PlayStation, Dreamcast), bardziej nowoczesną i licencjonowaną kontynuację piłkarskiego stylu Rage.</CustomColDescription>
+
+<CustomColDescription lang="ja">Strikerは、素早い疑似3Dのピッチ視点、シンプルな操作、そして同時代のスポーツシミュレーションよりもアーケード寄りの作りを軸にしたRage Softwareのサッカーシリーズです。Striker (1992, Amiga, Atari ST, DOS, Mega Drive, SNES) から始まり、3D風の視点を強く打ち出した初期のサッカーゲームのひとつとなりました。
+
+シリーズは Striker '95 と Striker '96 へ続き、同じ基本路線を、更新された演出、カメラオプション、チーム編集によって磨きました。その後、この流れは Striker Pro 2000 / UEFA Striker (1999, PlayStation, Dreamcast) へ進み、より現代的で、よりライセンス色の強いRageのサッカースタイルへ発展しました。</CustomColDescription>
+
+</variables>
+</theme>

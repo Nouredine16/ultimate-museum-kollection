@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Skate or Die</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Electronic Arts</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Skate or Die is Electronic Arts’ skateboarding series, built around arcade-style events rather than full simulation. It began with Skate or Die! (1987, Commodore 64, Apple II, DOS, Amstrad CPC, ZX Spectrum, NES), mixing downhill races, ramp events, and jousting-style competition.
+
+The best-known follow-up is Skate or Die 2: The Search for Double Trouble (1990, NES), which shifted the formula toward side-scrolling action and a stronger story setup. The line also branched with Skate or Die: Bad 'N Rad (1991, Game Boy), a more platform-oriented spin-off.</CustomColDescription>
+
+<CustomColDescription lang="fr">Skate or Die est la série de skateboard d'Electronic Arts, construite autour d'épreuves de style arcade plutôt que d'une simulation complète. Elle débute avec Skate or Die! (1987, Commodore 64, Apple II, DOS, Amstrad CPC, ZX Spectrum, NES), mêlant descentes, épreuves sur rampe et affrontements de type joute.
+
+Sa suite la plus connue est Skate or Die 2: The Search for Double Trouble (1990, NES), qui réoriente la formule vers une action en défilement horizontal et une mise en scène plus marquée. La gamme s'étend aussi avec Skate or Die: Bad 'N Rad (1991, Game Boy), un spin-off davantage tourné vers la plateforme.</CustomColDescription>
+
+<CustomColDescription lang="es">Skate or Die es la serie de monopatín de Electronic Arts, construida en torno a pruebas de estilo arcade más que a una simulación completa. Comenzó con Skate or Die! (1987, Commodore 64, Apple II, DOS, Amstrad CPC, ZX Spectrum, NES), mezclando descensos, eventos en rampa y competición tipo justa.
+
+Su secuela más conocida es Skate or Die 2: The Search for Double Trouble (1990, NES), que llevó la fórmula hacia la acción con desplazamiento lateral y una propuesta más marcada a nivel narrativo. La línea también se amplió con Skate or Die: Bad 'N Rad (1991, Game Boy), un spin-off más orientado a las plataformas.</CustomColDescription>
+
+<CustomColDescription lang="it">Skate or Die è la serie di skateboard di Electronic Arts, costruita attorno a prove in stile arcade più che a una simulazione completa. Iniziò con Skate or Die! (1987, Commodore 64, Apple II, DOS, Amstrad CPC, ZX Spectrum, NES), mescolando discese, eventi su rampa e competizioni in stile giostra.
+
+Il seguito più noto è Skate or Die 2: The Search for Double Trouble (1990, NES), che spostò la formula verso l'azione a scorrimento laterale e una struttura più marcata sul piano narrativo. La linea si ampliò anche con Skate or Die: Bad 'N Rad (1991, Game Boy), uno spin-off più orientato alla piattaforma.</CustomColDescription>
+
+<CustomColDescription lang="pt">Skate or Die é a série de skate da Electronic Arts, construída em torno de provas em estilo arcade em vez de uma simulação completa. Começou com Skate or Die! (1987, Commodore 64, Apple II, DOS, Amstrad CPC, ZX Spectrum, NES), misturando descidas, eventos em rampa e competição em estilo de justa.
+
+A continuação mais conhecida é Skate or Die 2: The Search for Double Trouble (1990, NES), que levou a fórmula para a ação de deslocação lateral e uma estrutura narrativa mais marcada. A linha também se expandiu com Skate or Die: Bad 'N Rad (1991, Game Boy), um spin-off mais virado para as plataformas.</CustomColDescription>
+
+<CustomColDescription lang="de">Skate or Die ist die Skateboard-Reihe von Electronic Arts, die eher auf Arcade-Wettbewerbe als auf vollständige Simulation setzt. Sie begann mit Skate or Die! (1987, Commodore 64, Apple II, DOS, Amstrad CPC, ZX Spectrum, NES) und verband Abfahrten, Rampen-Events und Wettkämpfe im Lanzenstechen-Stil.
+
+Die bekannteste Fortsetzung ist Skate or Die 2: The Search for Double Trouble (1990, NES), das die Formel stärker in Richtung Side-Scrolling-Action und eine ausgeprägtere Handlung verschob. Die Reihe verzweigte sich außerdem mit Skate or Die: Bad 'N Rad (1991, Game Boy), einem stärker plattformorientierten Spin-off.</CustomColDescription>
+
+<CustomColDescription lang="ru">Skate or Die - это серия о скейтбординге от Electronic Arts, построенная вокруг испытаний в arcade-стиле, а не полноценной симуляции. Она началась с Skate or Die! (1987, Commodore 64, Apple II, DOS, Amstrad CPC, ZX Spectrum, NES), сочетая скоростные спуски, рамповые дисциплины и состязания в духе рыцарских поединков.
+
+Самым известным продолжением стала Skate or Die 2: The Search for Double Trouble (1990, NES), которая сместила формулу в сторону side-scrolling action и более выраженной сюжетной подачи. Линейка также расширилась за счёт Skate or Die: Bad 'N Rad (1991, Game Boy), более платформенного spin-off.</CustomColDescription>
+
+<CustomColDescription lang="pl">Skate or Die to seria skateboardowa od Electronic Arts, oparta bardziej na zawodach w stylu arcade niż na pełnej symulacji. Zaczęła się od Skate or Die! (1987, Commodore 64, Apple II, DOS, Amstrad CPC, ZX Spectrum, NES), łącząc zjazdy, konkurencje na rampie i rywalizację w stylu pojedynków.
+
+Najbardziej znaną kontynuacją jest Skate or Die 2: The Search for Double Trouble (1990, NES), które przesunęło formułę w stronę side-scrollingu i wyraźniej zarysowanej oprawy fabularnej. Seria rozgałęziła się także o Skate or Die: Bad 'N Rad (1991, Game Boy), spin-off bardziej nastawiony na platformową rozgrywkę.</CustomColDescription>
+
+<CustomColDescription lang="ja">Skate or Dieは、Electronic Artsによるskateboardingシリーズで、フルシミュレーションではなくarcade-styleの競技構成を軸としている。始まりはSkate or Die! (1987, Commodore 64, Apple II, DOS, Amstrad CPC, ZX Spectrum, NES)で、ダウンヒル、ランプ競技、そして決闘風の対戦を組み合わせていた。
+
+もっともよく知られる続編はSkate or Die 2: The Search for Double Trouble (1990, NES)で、シリーズの方向性をside-scrolling actionとより強い物語性へ移した。さらにSkate or Die: Bad 'N Rad (1991, Game Boy)では、よりplatform-orientedなspin-offへと広がっている。</CustomColDescription>
+
+</variables>
+</theme>

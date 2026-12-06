@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>World Rally</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Gaelco</CustomColManufacturer>
+
+<CustomColRegion>es</CustomColRegion>
+
+<CustomColDescription>World Rally is a Gaelco arcade racing series built around fast overhead rally driving, checkpoints and tight stage memorization. It began with World Rally: Championship (1993, arcade), a compact and demanding rally game that became one of Gaelco's best-known releases.
+
+The series continued with World Rally 2: Twin Racing (1995, arcade), adding two-player competition and new stages while keeping the same direct, top-down rally format. Its identity stayed close to early 1990s arcade racing, with short runs, sharp handling and quick restarts.</CustomColDescription>
+
+<CustomColDescription lang="fr">World Rally est une série de course arcade de Gaelco construite autour du rallye rapide en vue de dessus, des checkpoints et d'une forte mémorisation des spéciales. Elle débute avec World Rally: Championship (1993, arcade), un jeu de rallye compact et exigeant devenu l'une des sorties les plus connues de Gaelco.
+
+La série continue avec World Rally 2: Twin Racing (1995, arcade), ajoutant la compétition à deux joueurs et de nouvelles spéciales tout en gardant le même format de rallye direct en vue de dessus. Son identité reste proche de la course arcade du début des années 1990, avec runs courts, conduite précise et redémarrages rapides.</CustomColDescription>
+
+<CustomColDescription lang="es">World Rally es una serie de carreras arcade de Gaelco construida alrededor de conducción de rally rápida en vista cenital, checkpoints y memorización ajustada de etapas. Comenzó con World Rally: Championship (1993, arcade), un juego de rally compacto y exigente que se convirtió en uno de los lanzamientos más conocidos de Gaelco.
+
+La serie continuó con World Rally 2: Twin Racing (1995, arcade), añadiendo competición para dos jugadores y nuevas etapas mientras mantenía el mismo formato de rally directo con vista cenital. Su identidad se mantuvo cercana a las carreras arcade de principios de los años 1990, con recorridos cortos, manejo preciso y reinicios rápidos.</CustomColDescription>
+
+<CustomColDescription lang="it">World Rally è una serie di corse arcade di Gaelco costruita su guida rally veloce con visuale dall'alto, checkpoints e forte memorizzazione delle prove. Inizia con World Rally: Championship (1993, arcade), un gioco di rally compatto e impegnativo diventato una delle uscite più note di Gaelco.
+
+La serie continua con World Rally 2: Twin Racing (1995, arcade), aggiungendo competizione a due giocatori e nuove prove mantenendo lo stesso formato rally diretto con visuale dall'alto. La sua identità resta vicina alle corse arcade dei primi anni 1990, con run brevi, guida precisa e riavvii rapidi.</CustomColDescription>
+
+<CustomColDescription lang="pt">World Rally é uma série de corridas arcade da Gaelco construída em torno de condução rápida de rally vista de cima, checkpoints e forte memorização das etapas. Começou com World Rally: Championship (1993, arcade), um jogo de rally compacto e exigente que se tornou uma das obras mais conhecidas da Gaelco.
+
+A série continuou com World Rally 2: Twin Racing (1995, arcade), adicionando competição para dois jogadores e novas etapas enquanto mantinha o mesmo formato direto de rally visto de cima. A sua identidade permaneceu próxima das corridas arcade do início dos anos 1990, com percursos curtos, condução precisa e reinícios rápidos.</CustomColDescription>
+
+<CustomColDescription lang="de">World Rally ist eine Arcade-Rennspielserie von Gaelco, aufgebaut auf schnellem Rallyefahren aus der Draufsicht, Checkpoints und genauer Streckenkenntnis. Sie begann mit World Rally: Championship (1993, Arcade), einem kompakten und anspruchsvollen Rallyespiel, das zu Gaelcos bekanntesten Veröffentlichungen wurde.
+
+Die Serie wurde mit World Rally 2: Twin Racing (1995, Arcade) fortgesetzt, mit Zwei-Spieler-Wettbewerb und neuen Strecken, während das direkte Top-down-Rallyeformat erhalten blieb. Ihre Identität blieb nah an Arcade-Rennspielen der frühen 1990er Jahre, mit kurzen Läufen, scharfem Handling und schnellen Neustarts.</CustomColDescription>
+
+<CustomColDescription lang="ru">World Rally - это аркадная гоночная серия Gaelco, построенная вокруг быстрого ралли с видом сверху, checkpoints и точного запоминания этапов. Она началась с World Rally: Championship (1993, arcade), компактной и требовательной раллийной игры, ставшей одним из самых известных релизов Gaelco.
+
+Серия продолжилась World Rally 2: Twin Racing (1995, arcade), добавив соревнование для двух игроков и новые этапы, но сохранив тот же прямой top-down rally format. Ее идентичность осталась близкой к аркадным гонкам начала 1990-х, с короткими заездами, резким управлением и быстрыми рестартами.</CustomColDescription>
+
+<CustomColDescription lang="pl">World Rally to arcade'owa seria wyścigowa od Gaelco, zbudowana wokół szybkiej jazdy rajdowej z widoku z góry, checkpoints i dokładnego zapamiętywania etapów. Rozpoczęła się od World Rally: Championship (1993, arcade), kompaktowej i wymagającej gry rajdowej, która stała się jednym z najbardziej znanych wydań Gaelco.
+
+Seria była kontynuowana przez World Rally 2: Twin Racing (1995, arcade), dodając rywalizację dla dwóch graczy i nowe etapy przy zachowaniu tego samego bezpośredniego top-down rally format. Jej tożsamość pozostała bliska arcade'owym wyścigom z początku lat 1990., z krótkimi przejazdami, ostrym prowadzeniem i szybkimi restartami.</CustomColDescription>
+
+<CustomColDescription lang="ja">World Rallyは、Gaelcoによるアーケードレースシリーズで、見下ろし視点の高速ラリー、checkpoints、正確なステージ記憶を軸にしている。World Rally: Championship (1993, arcade)から始まり、コンパクトで要求度の高いラリーゲームとしてGaelcoの代表作の一つとなった。
+
+シリーズはWorld Rally 2: Twin Racing (1995, arcade)へ続き、2人対戦と新しいステージを追加しながら、同じ直接的なtop-down rally formatを保った。その個性は、短い走行、鋭い操作、素早いリスタートを備えた1990年代初期のアーケードレースに近い。</CustomColDescription>
+
+</variables>
+</theme>

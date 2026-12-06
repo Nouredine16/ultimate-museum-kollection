@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Adult</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Adulte</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Adulto</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Adulto</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Adulto</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Erwachsene</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Для Взрослых</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Dla Dorosłych</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">大人向け</AutoColName>
+
+<AutoColDescription>Auto gamelist.
+Keep out of the reach of children... ;)</AutoColDescription>
+
+<AutoColDescription lang="fr">Liste de jeux automatique.
+À garder hors de portée des enfants... ;)</AutoColDescription>
+
+<AutoColDescription lang="es">Lista de juegos automática.
+Mantener fuera del alcance de los niños... ;)</AutoColDescription>
+
+<AutoColDescription lang="de">Automatische Spieleliste.
+Außerhalb der Reichweite von Kindern aufbewahren... ;)</AutoColDescription>
+
+<AutoColDescription lang="it">Elenco giochi automatico.
+Tenere fuori dalla portata dei bambini... ;)</AutoColDescription>
+
+<AutoColDescription lang="pt">Lista de jogos automática.
+Manter fora do alcance das crianças... ;)</AutoColDescription>
+
+<AutoColDescription lang="ru">Автоматический список игр.
+Держать вне досягаемости детей... ;)</AutoColDescription>
+
+<AutoColDescription lang="pl">Automatyczna lista gier.
+Trzymać poza zasięgiem dzieci... ;)</AutoColDescription>
+
+<AutoColDescription lang="nl">Automatische spellenlijst.
+Buiten het bereik van kinderen houden... ;)</AutoColDescription>
+
+<AutoColDescription lang="ja">自動ゲームリスト。
+子供の手の届かないところに保管してください… ;)</AutoColDescription>
+
+</variables>
+</theme>

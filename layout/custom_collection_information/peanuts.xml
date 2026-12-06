@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Peanuts</CustomColName>
+
+<CustomColReleaseDate>1950</CustomColReleaseDate>
+
+<CustomColManufacturer>United Feature Syndicate</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Peanuts is a broad licensed game line based on Charles M. Schulz’s comic strip, centered on Charlie Brown, Snoopy and the rest of the cast rather than on one consistent game genre. The license itself began in 1950, while its video game history started with Snoopy and the Red Baron (1983, Atari 2600), then later reached systems such as Game Boy with Snoopy (1990, Game Boy). :contentReference[oaicite:0]{index=0}
+
+Later releases ranged from Japan-only titles like Snoopy Concert (1995, Super Famicom) to mobile games such as Snoopy’s Street Fair (2011, iOS, Android) and movie tie-ins like The Peanuts Movie: Snoopy’s Grand Adventure (2015, PS4, Xbox One, Xbox 360, Wii U, 3DS). More than most comic-strip licenses, Peanuts is defined by its adaptability across decades and platforms, with Snoopy usually remaining the best-known face of its game adaptations. :contentReference[oaicite:1]{index=1}</CustomColDescription>
+
+<CustomColDescription lang="fr">Peanuts est une vaste ligne de jeux sous licence basée sur le comic strip de Charles M. Schulz, centrée sur Charlie Brown, Snoopy et le reste de la bande plutôt que sur un genre vidéoludique unique. La licence elle-même débute en 1950, tandis que son histoire vidéoludique commence avec Snoopy and the Red Baron (1983, Atari 2600), puis arrive ensuite sur des supports comme la Game Boy avec Snoopy (1990, Game Boy).</CustomColDescription>
+
+<CustomColDescription lang="es">Peanuts es una amplia línea de juegos licenciados basada en la tira cómica de Charles M. Schulz, centrada en Charlie Brown, Snoopy y el resto del elenco más que en un único género de juego. La licencia en sí comenzó en 1950, mientras que su historia en los videojuegos empezó con Snoopy and the Red Baron (1983, Atari 2600), y más tarde llegó a sistemas como Game Boy con Snoopy (1990, Game Boy).</CustomColDescription>
+
+<CustomColDescription lang="it">Peanuts è un’ampia linea di giochi su licenza basata sulla striscia a fumetti di Charles M. Schulz, incentrata su Charlie Brown, Snoopy e il resto del cast più che su un genere videoludico preciso. La licenza stessa iniziò nel 1950, mentre la sua storia nei videogiochi partì con Snoopy and the Red Baron (1983, Atari 2600), per poi arrivare su sistemi come Game Boy con Snoopy (1990, Game Boy).</CustomColDescription>
+
+<CustomColDescription lang="pt">Peanuts é uma ampla linha de jogos licenciados baseada na banda desenhada de Charles M. Schulz, centrada em Charlie Brown, Snoopy e no resto do elenco em vez de num género de jogo único. A licença em si começou em 1950, enquanto a sua história nos videojogos arrancou com Snoopy and the Red Baron (1983, Atari 2600), chegando depois a sistemas como a Game Boy com Snoopy (1990, Game Boy).</CustomColDescription>
+
+<CustomColDescription lang="de">Peanuts ist eine breite lizenzierte Spielreihe auf Basis des Comicstrips von Charles M. Schulz, die sich auf Charlie Brown, Snoopy und die übrigen Figuren konzentriert statt auf ein einheitliches Spielgenre. Die Lizenz selbst begann 1950, während ihre Videospielgeschichte mit Snoopy and the Red Baron (1983, Atari 2600) einsetzte und später Systeme wie den Game Boy mit Snoopy (1990, Game Boy) erreichte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Peanuts - это широкая линия лицензированных игр по комиксу Charles M. Schulz, сосредоточенная на Charlie Brown, Snoopy и остальных персонажах, а не на одном конкретном игровом жанре. Сама лицензия началась в 1950 году, а её история в видеоиграх стартовала с Snoopy and the Red Baron (1983, Atari 2600), а позже добралась и до таких систем, как Game Boy, с игрой Snoopy (1990, Game Boy).</CustomColDescription>
+
+<CustomColDescription lang="pl">Peanuts to szeroka linia gier licencyjnych oparta na komiksowym pasku Charlesa M. Schulza, skupiona na Charlie Brownie, Snoopym i reszcie bohaterów, a nie na jednym spójnym gatunku gier. Sama licencja zaczęła się w 1950 roku, a jej historia w grach wideo wystartowała od Snoopy and the Red Baron (1983, Atari 2600), po czym trafiła też na takie systemy jak Game Boy wraz z Snoopy (1990, Game Boy).</CustomColDescription>
+
+<CustomColDescription lang="ja">Peanutsは、Charles M. Schulzのコミックストリップを原作とした幅広いゲームライセンス群で、ひとつの決まったジャンルではなく、Charlie Brown、Snoopy、そしておなじみの登場人物たちを中心に展開されています。ライセンス自体は1950年に始まり、ゲーム展開はSnoopy and the Red Baron (1983, Atari 2600)から始まり、その後はSnoopy (1990, Game Boy)のようにGame Boyにも広がりました。</CustomColDescription>
+
+</variables>
+</theme>

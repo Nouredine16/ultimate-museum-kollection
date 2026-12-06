@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>NBA All-Star Challenge</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Acclaim Entertainment</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>NBA All-Star is a small Acclaim basketball line built around one-on-one matchups, shooting contests, and all-star-style events rather than full season-based NBA simulation. Tied to early 1990s rosters and superstar-focused presentation, it stood apart from larger five-on-five series by centering more on exhibition-style challenges and compact arcade-like play.
+
+Its short run covers NBA All-Star Challenge (1991, Game Boy), NBA All-Star Challenge (1992, Genesis / SNES), and NBA All-Star Challenge 2 (1992, Game Boy). The series is mostly remembered for its unusual focus on half-court one-on-one play, H-O-R-S-E, free-throw contests, and three-point shooting instead of standard full-team NBA structure.</CustomColDescription>
+
+<CustomColDescription lang="fr">NBA All-Star est une petite gamme de jeux de basket d’Acclaim construite autour de duels en un contre un, de concours de tir et d’épreuves de type all-star plutôt que d’une simulation NBA complète basée sur les saisons. Liée aux effectifs du début des années 1990 et à une mise en avant des vedettes, elle se distinguait des grandes séries en cinq contre cinq par une approche plus centrée sur les défis d’exhibition et sur un style plus compact et plus arcade.
+
+Sa courte série comprend NBA All-Star Challenge (1991, Game Boy), NBA All-Star Challenge (1992, Genesis / SNES) et NBA All-Star Challenge 2 (1992, Game Boy). La série reste surtout connue pour son accent inhabituel sur le un contre un en demi-terrain, le H-O-R-S-E, les concours de lancers francs et les concours à trois points plutôt que sur une structure NBA classique en équipes complètes.</CustomColDescription>
+
+<CustomColDescription lang="es">NBA All-Star es una pequeña línea de baloncesto de Acclaim construida en torno a enfrentamientos uno contra uno, concursos de tiro y pruebas de estilo all-star, en lugar de una simulación completa de la NBA basada en temporadas. Ligada a las plantillas de comienzos de los años 1990 y a una presentación centrada en las superestrellas, se apartaba de las grandes series de cinco contra cinco al enfocarse más en desafíos de exhibición y en un estilo más compacto y arcade.
+
+Su breve recorrido incluye NBA All-Star Challenge (1991, Game Boy), NBA All-Star Challenge (1992, Genesis / SNES) y NBA All-Star Challenge 2 (1992, Game Boy). La serie es recordada sobre todo por su enfoque poco habitual en el uno contra uno a media cancha, H-O-R-S-E, concursos de tiros libres y concursos de triples en lugar de una estructura NBA clásica de equipos completos.</CustomColDescription>
+
+<CustomColDescription lang="it">NBA All-Star è una piccola linea cestistica di Acclaim costruita attorno a sfide uno contro uno, gare di tiro ed eventi in stile all-star, invece di una simulazione NBA completa basata sulle stagioni. Legata ai roster dei primi anni 1990 e a una presentazione incentrata sulle superstar, si distingueva dalle serie più grandi a cinque contro cinque per un’impostazione più orientata a prove da esibizione e a un gioco più compatto e arcade.
+
+La sua breve serie comprende NBA All-Star Challenge (1991, Game Boy), NBA All-Star Challenge (1992, Genesis / SNES) e NBA All-Star Challenge 2 (1992, Game Boy). La serie è ricordata soprattutto per l’insolita enfasi sul gioco uno contro uno a metà campo, su H-O-R-S-E, sui contest di tiri liberi e sulle gare da tre punti invece che su una classica struttura NBA a squadre complete.</CustomColDescription>
+
+<CustomColDescription lang="pt">NBA All-Star é uma pequena linha de jogos de basquetebol da Acclaim construída em torno de confrontos um contra um, concursos de lançamento e eventos em estilo all-star, em vez de uma simulação completa da NBA baseada em épocas. Ligada aos plantéis do início dos anos 1990 e a uma apresentação centrada nas superestrelas, distinguia-se das séries maiores de cinco contra cinco por apostar mais em desafios de exibição e num estilo mais compacto e arcade.
+
+O seu curto percurso inclui NBA All-Star Challenge (1991, Game Boy), NBA All-Star Challenge (1992, Genesis / SNES) e NBA All-Star Challenge 2 (1992, Game Boy). A série é lembrada sobretudo pelo seu foco invulgar no um contra um a meio campo, em H-O-R-S-E, em concursos de lançamentos livres e em concursos de três pontos, em vez de uma estrutura clássica de equipas completas da NBA.</CustomColDescription>
+
+<CustomColDescription lang="de">NBA All-Star ist eine kleine Basketballreihe von Acclaim, die auf Eins-gegen-eins-Duelle, Wurfwettbewerbe und All-Star-ähnliche Events statt auf eine vollständige saisonbasierte NBA-Simulation setzt. Mit frühen 1990er-Kadern und einer auf Superstars ausgerichteten Präsentation hob sie sich von größeren Fünf-gegen-fünf-Reihen ab, indem sie stärker auf Ausstellungs-Herausforderungen und ein kompakteres, arcadelastiges Spielgefühl setzte.
+
+Ihr kurzer Lauf umfasst NBA All-Star Challenge (1991, Game Boy), NBA All-Star Challenge (1992, Genesis / SNES) und NBA All-Star Challenge 2 (1992, Game Boy). Die Reihe ist vor allem wegen ihres ungewöhnlichen Fokus auf Halbfeld-Eins-gegen-eins, H-O-R-S-E, Freiwurfwettbewerbe und Dreipunkt-Wettbewerbe bekannt, statt auf eine klassische NBA-Struktur mit vollständigen Teams.</CustomColDescription>
+
+<CustomColDescription lang="ru">NBA All-Star - это небольшая баскетбольная линейка Acclaim, построенная вокруг матчей один на один, конкурсов бросков и событий в стиле all-star, а не вокруг полноценной сезонной симуляции NBA. Связанная с составами начала 1990-х и с подачей, ориентированной на звёзд, она выделялась на фоне более крупных серий пять на пять за счёт большего упора на выставочные испытания и более компактный аркадный стиль.
+
+Её короткая линейка включает NBA All-Star Challenge (1991, Game Boy), NBA All-Star Challenge (1992, Genesis / SNES) и NBA All-Star Challenge 2 (1992, Game Boy). Серия запомнилась прежде всего необычным акцентом на игре один на один на половине площадки, H-O-R-S-E, конкурсах штрафных и трёхочковых, а не на классической структуре NBA с полными командами.</CustomColDescription>
+
+<CustomColDescription lang="pl">NBA All-Star to niewielka koszykarska linia Acclaim oparta na pojedynkach jeden na jednego, konkursach rzutowych i wydarzeniach w stylu all-star, zamiast na pełnej sezonowej symulacji NBA. Powiązana ze składami z początku lat 1990. i prezentacją skupioną na gwiazdach, odróżniała się od większych serii pięciu na pięciu większym naciskiem na pokazowe wyzwania oraz bardziej zwartą, zręcznościową formułę.
+
+Jej krótki dorobek obejmuje NBA All-Star Challenge (1991, Game Boy), NBA All-Star Challenge (1992, Genesis / SNES) oraz NBA All-Star Challenge 2 (1992, Game Boy). Seria jest pamiętana głównie ze względu na nietypowy nacisk na grę jeden na jednego na połowie boiska, H-O-R-S-E, konkursy rzutów wolnych i konkursy za trzy punkty zamiast klasycznej struktury NBA z pełnymi drużynami.</CustomColDescription>
+
+<CustomColDescription lang="ja">NBA All-Starは、シーズン制の本格的なNBAシミュレーションではなく、1対1の対戦、シュートコンテスト、そしてオールスター風イベントを軸にしたAcclaimの小規模なバスケットボールシリーズです。1990年代初頭のロスターとスター選手重視の演出に結び付いており、一般的な5対5の大型シリーズとは異なり、エキシビション色の強いチャレンジ要素と、よりコンパクトでアーケード寄りの作りで差別化されていました。
+
+その短い展開は、NBA All-Star Challenge (1991, Game Boy)、NBA All-Star Challenge (1992, Genesis / SNES)、そしてNBA All-Star Challenge 2 (1992, Game Boy)で構成されています。シリーズは、通常のフルチーム制NBA構成ではなく、ハーフコートでの1対1、H-O-R-S-E、フリースローコンテスト、3ポイントコンテストに重点を置いた点で主に知られています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Micro Machines</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Codemasters</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Micro Machines is a top-down racing series built around miniature toy vehicles, everyday household tracks, and fast multiplayer competition. Created by Codemasters from the Galoob toy line, it became one of the studio's best-known brands thanks to its tabletop perspective, tight handling, and strong local multiplayer focus.
+
+Key titles include Micro Machines (1991, NES / Amiga / Game Gear / Master System / Mega Drive / MS-DOS / Game Boy / SNES), Micro Machines 2: Turbo Tournament (1994, Mega Drive / MS-DOS / Game Gear / SNES / Game Boy), Micro Machines V3 (1997, PlayStation / Windows / N64 / Game Boy Color), and Micro Machines V4 (2006, PS2 / PSP / DS / Windows). The series later returned with Micro Machines World Series (2017, PS4 / Xbox One / Windows).</CustomColDescription>
+
+<CustomColDescription lang="fr">Micro Machines est une série de course vue de dessus construite autour de petits véhicules-jouets, de circuits installés dans des environnements du quotidien, et d'une compétition multijoueur rapide. Créée par Codemasters à partir de la gamme de jouets Galoob, elle est devenue l'une des marques les plus connues du studio grâce à sa vue façon plateau de jeu, sa conduite précise, et son fort accent sur le multijoueur local.
+
+Parmi les titres marquants figurent Micro Machines (1991, NES / Amiga / Game Gear / Master System / Mega Drive / MS-DOS / Game Boy / SNES), Micro Machines 2: Turbo Tournament (1994, Mega Drive / MS-DOS / Game Gear / SNES / Game Boy), Micro Machines V3 (1997, PlayStation / Windows / N64 / Game Boy Color), et Micro Machines V4 (2006, PS2 / PSP / DS / Windows). La série est ensuite revenue avec Micro Machines World Series (2017, PS4 / Xbox One / Windows).</CustomColDescription>
+
+<CustomColDescription lang="es">Micro Machines es una serie de carreras con vista cenital construida alrededor de vehículos de juguete en miniatura, circuitos domésticos y competición multijugador rápida. Creada por Codemasters a partir de la línea de juguetes Galoob, se convirtió en una de las marcas más conocidas del estudio gracias a su perspectiva de tablero, su manejo preciso y su fuerte enfoque en el multijugador local.
+
+Entre los títulos clave están Micro Machines (1991, NES / Amiga / Game Gear / Master System / Mega Drive / MS-DOS / Game Boy / SNES), Micro Machines 2: Turbo Tournament (1994, Mega Drive / MS-DOS / Game Gear / SNES / Game Boy), Micro Machines V3 (1997, PlayStation / Windows / N64 / Game Boy Color), y Micro Machines V4 (2006, PS2 / PSP / DS / Windows). La serie regresó después con Micro Machines World Series (2017, PS4 / Xbox One / Windows).</CustomColDescription>
+
+<CustomColDescription lang="it">Micro Machines è una serie di corse con visuale dall'alto costruita attorno a veicoli giocattolo in miniatura, piste ricavate in ambienti domestici e competizione multigiocatore veloce. Creata da Codemasters a partire dalla linea di giocattoli Galoob, divenne uno dei marchi più noti dello studio grazie alla sua prospettiva da tavolo, alla guida precisa e al forte focus sul multigiocatore locale.
+
+Tra i titoli principali ci sono Micro Machines (1991, NES / Amiga / Game Gear / Master System / Mega Drive / MS-DOS / Game Boy / SNES), Micro Machines 2: Turbo Tournament (1994, Mega Drive / MS-DOS / Game Gear / SNES / Game Boy), Micro Machines V3 (1997, PlayStation / Windows / N64 / Game Boy Color), e Micro Machines V4 (2006, PS2 / PSP / DS / Windows). La serie tornò poi con Micro Machines World Series (2017, PS4 / Xbox One / Windows).</CustomColDescription>
+
+<CustomColDescription lang="pt">Micro Machines é uma série de corridas com vista de cima construída em torno de veículos de brinquedo em miniatura, pistas em cenários do quotidiano e competição multijogador rápida. Criada pela Codemasters a partir da linha de brinquedos Galoob, tornou-se uma das marcas mais conhecidas do estúdio graças à sua perspetiva de mesa, condução precisa e forte foco no multijogador local.
+
+Os títulos principais incluem Micro Machines (1991, NES / Amiga / Game Gear / Master System / Mega Drive / MS-DOS / Game Boy / SNES), Micro Machines 2: Turbo Tournament (1994, Mega Drive / MS-DOS / Game Gear / SNES / Game Boy), Micro Machines V3 (1997, PlayStation / Windows / N64 / Game Boy Color), e Micro Machines V4 (2006, PS2 / PSP / DS / Windows). A série regressou mais tarde com Micro Machines World Series (2017, PS4 / Xbox One / Windows).</CustomColDescription>
+
+<CustomColDescription lang="de">Micro Machines ist eine Top-Down-Rennspielreihe, die auf Miniatur-Spielzeugfahrzeuge, Alltagsstrecken im Haushalt und schnelle Mehrspieler-Wettkämpfe setzt. Von Codemasters auf Basis der Galoob-Spielzeuglinie entwickelt, wurde sie dank ihrer Tischperspektive, des präzisen Fahrgefühls und des starken Fokus auf lokalen Mehrspieler zu einer der bekanntesten Marken des Studios.
+
+Zu den wichtigsten Titeln zählen Micro Machines (1991, NES / Amiga / Game Gear / Master System / Mega Drive / MS-DOS / Game Boy / SNES), Micro Machines 2: Turbo Tournament (1994, Mega Drive / MS-DOS / Game Gear / SNES / Game Boy), Micro Machines V3 (1997, PlayStation / Windows / N64 / Game Boy Color) und Micro Machines V4 (2006, PS2 / PSP / DS / Windows). Später kehrte die Reihe mit Micro Machines World Series (2017, PS4 / Xbox One / Windows) zurück.</CustomColDescription>
+
+<CustomColDescription lang="ru">Micro Machines - это серия гоночных игр с видом сверху, построенная вокруг миниатюрных игрушечных машинок, трасс в бытовых декорациях и быстрого многопользовательского соревнования. Созданная Codemasters по мотивам игрушечной линейки Galoob, она стала одной из самых известных марок студии благодаря настольной перспективе, точному управлению и сильному акценту на локальный мультиплеер.
+
+К ключевым играм относятся Micro Machines (1991, NES / Amiga / Game Gear / Master System / Mega Drive / MS-DOS / Game Boy / SNES), Micro Machines 2: Turbo Tournament (1994, Mega Drive / MS-DOS / Game Gear / SNES / Game Boy), Micro Machines V3 (1997, PlayStation / Windows / N64 / Game Boy Color), и Micro Machines V4 (2006, PS2 / PSP / DS / Windows). Позже серия вернулась с Micro Machines World Series (2017, PS4 / Xbox One / Windows).</CustomColDescription>
+
+<CustomColDescription lang="pl">Micro Machines to seria wyścigów z widokiem z góry oparta na miniaturowych pojazdach-zabawkach, torach osadzonych w codziennych miejscach i szybkiej rywalizacji wieloosobowej. Stworzona przez Codemasters na bazie linii zabawek Galoob, stała się jedną z najbardziej znanych marek studia dzięki perspektywie stołowej, precyzyjnemu prowadzeniu i mocnemu naciskowi na lokalny multiplayer.
+
+Do kluczowych tytułów należą Micro Machines (1991, NES / Amiga / Game Gear / Master System / Mega Drive / MS-DOS / Game Boy / SNES), Micro Machines 2: Turbo Tournament (1994, Mega Drive / MS-DOS / Game Gear / SNES / Game Boy), Micro Machines V3 (1997, PlayStation / Windows / N64 / Game Boy Color), oraz Micro Machines V4 (2006, PS2 / PSP / DS / Windows). Seria powróciła później wraz z Micro Machines World Series (2017, PS4 / Xbox One / Windows).</CustomColDescription>
+
+<CustomColDescription lang="ja">Micro Machinesは、ミニチュアの玩具車両、日常空間を使ったコース、そしてテンポの速いマルチプレイヤー対戦を軸にした見下ろし型レースシリーズです。CodemastersがGaloobの玩具ラインをもとに制作し、テーブルトップのような視点、引き締まった操作感、そしてローカルマルチプレイヤー重視によって、スタジオを代表するシリーズのひとつになりました。
+
+主な作品には、Micro Machines (1991, NES / Amiga / Game Gear / Master System / Mega Drive / MS-DOS / Game Boy / SNES)、Micro Machines 2: Turbo Tournament (1994, Mega Drive / MS-DOS / Game Gear / SNES / Game Boy)、Micro Machines V3 (1997, PlayStation / Windows / N64 / Game Boy Color)、そしてMicro Machines V4 (2006, PS2 / PSP / DS / Windows) があります。その後、Micro Machines World Series (2017, PS4 / Xbox One / Windows) でシリーズは再登場しました。</CustomColDescription>
+
+</variables>
+</theme>

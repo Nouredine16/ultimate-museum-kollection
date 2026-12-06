@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Halo</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Bungie</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Halo is a military sci-fi FPS series that began with Halo: Combat Evolved (2001) on Xbox, then expanded with Halo 2 (2004) on Xbox, Halo 3 (2007) on Xbox 360, Halo 3: ODST (2009) on Xbox 360, Halo: Reach (2010) on Xbox 360, Halo 4 (2012) on Xbox 360, Halo 5: Guardians (2015) on Xbox One, and Halo Infinite (2021) on Xbox One, Xbox Series X/S, and PC. It was created by Bungie, then continued by 343 Industries.
+
+The series is best known for Master Chief, the Covenant, the ringworld setting, and its mix of vehicle combat, large-scale battles, and console FPS design. The key titles are usually Halo: Combat Evolved, Halo 2, Halo 3, and Halo: Reach.</CustomColDescription>
+
+<CustomColDescription lang="fr">Halo est une série de FPS militaire sci-fi qui débute avec Halo: Combat Evolved (2001) sur Xbox, puis s'étend avec Halo 2 (2004) sur Xbox, Halo 3 (2007) sur Xbox 360, Halo 3: ODST (2009) sur Xbox 360, Halo: Reach (2010) sur Xbox 360, Halo 4 (2012) sur Xbox 360, Halo 5: Guardians (2015) sur Xbox One, et Halo Infinite (2021) sur Xbox One, Xbox Series X/S et PC. Elle a été créée par Bungie, puis reprise par 343 Industries.
+
+La série est surtout connue pour Master Chief, le Covenant, son univers d'anneau-monde, et son mélange de combats en véhicules, de batailles à grande échelle et de design FPS console. Les titres clés sont généralement Halo: Combat Evolved, Halo 2, Halo 3 et Halo: Reach.</CustomColDescription>
+
+<CustomColDescription lang="es">Halo es una serie de FPS militar sci-fi que comenzó con Halo: Combat Evolved (2001) en Xbox, y luego se expandió con Halo 2 (2004) en Xbox, Halo 3 (2007) en Xbox 360, Halo 3: ODST (2009) en Xbox 360, Halo: Reach (2010) en Xbox 360, Halo 4 (2012) en Xbox 360, Halo 5: Guardians (2015) en Xbox One, y Halo Infinite (2021) en Xbox One, Xbox Series X/S y PC. Fue creada por Bungie y más tarde continuada por 343 Industries.
+
+La serie es más conocida por Master Chief, el Covenant, el escenario de anillo-mundo y su mezcla de combate con vehículos, batallas a gran escala y diseño de FPS para consola. Los títulos clave suelen ser Halo: Combat Evolved, Halo 2, Halo 3 y Halo: Reach.</CustomColDescription>
+
+<CustomColDescription lang="it">Halo è una serie FPS militare sci-fi che iniziò con Halo: Combat Evolved (2001) su Xbox, poi si espanse con Halo 2 (2004) su Xbox, Halo 3 (2007) su Xbox 360, Halo 3: ODST (2009) su Xbox 360, Halo: Reach (2010) su Xbox 360, Halo 4 (2012) su Xbox 360, Halo 5: Guardians (2015) su Xbox One, e Halo Infinite (2021) su Xbox One, Xbox Series X/S e PC. Fu creata da Bungie e poi continuata da 343 Industries.
+
+La serie è ricordata soprattutto per Master Chief, il Covenant, l'ambientazione ad anello e il suo mix di combattimento con veicoli, battaglie su larga scala e design FPS per console. I titoli chiave sono di solito Halo: Combat Evolved, Halo 2, Halo 3 e Halo: Reach.</CustomColDescription>
+
+<CustomColDescription lang="pt">Halo é uma série de FPS militar sci-fi que começou com Halo: Combat Evolved (2001) no Xbox, depois se expandiu com Halo 2 (2004) no Xbox, Halo 3 (2007) no Xbox 360, Halo 3: ODST (2009) no Xbox 360, Halo: Reach (2010) no Xbox 360, Halo 4 (2012) no Xbox 360, Halo 5: Guardians (2015) no Xbox One, e Halo Infinite (2021) no Xbox One, Xbox Series X/S e PC. Foi criada pela Bungie e depois continuada pela 343 Industries.
+
+A série é mais conhecida por Master Chief, o Covenant, o cenário de anel-mundo e sua mistura de combate com veículos, batalhas em grande escala e design de FPS para consoles. Os títulos-chave costumam ser Halo: Combat Evolved, Halo 2, Halo 3 e Halo: Reach.</CustomColDescription>
+
+<CustomColDescription lang="de">Halo ist eine militärische Sci-Fi-FPS-Reihe, die mit Halo: Combat Evolved (2001) auf Xbox begann und später mit Halo 2 (2004) auf Xbox, Halo 3 (2007) auf Xbox 360, Halo 3: ODST (2009) auf Xbox 360, Halo: Reach (2010) auf Xbox 360, Halo 4 (2012) auf Xbox 360, Halo 5: Guardians (2015) auf Xbox One sowie Halo Infinite (2021) auf Xbox One, Xbox Series X/S und PC erweitert wurde. Sie wurde von Bungie erschaffen und später von 343 Industries fortgeführt.
+
+Die Reihe ist vor allem für Master Chief, den Covenant, das Ringwelt-Setting und ihre Mischung aus Fahrzeugkämpfen, groß angelegten Schlachten und Konsolen-FPS-Design bekannt. Die wichtigsten Titel sind meist Halo: Combat Evolved, Halo 2, Halo 3 und Halo: Reach.</CustomColDescription>
+
+<CustomColDescription lang="ru">Halo - это военно-фантастическая серия FPS, начавшаяся с Halo: Combat Evolved (2001) на Xbox, а затем продолжившаяся Halo 2 (2004) на Xbox, Halo 3 (2007) на Xbox 360, Halo 3: ODST (2009) на Xbox 360, Halo: Reach (2010) на Xbox 360, Halo 4 (2012) на Xbox 360, Halo 5: Guardians (2015) на Xbox One и Halo Infinite (2021) на Xbox One, Xbox Series X/S и PC. Серия была создана Bungie, а затем продолжена 343 Industries.
+
+Серия больше всего известна благодаря Master Chief, Covenant, миру-кольцу и сочетанию боев на технике, масштабных сражений и консольного FPS-дизайна. Ключевыми играми обычно считаются Halo: Combat Evolved, Halo 2, Halo 3 и Halo: Reach.</CustomColDescription>
+
+<CustomColDescription lang="pl">Halo to militarna seria sci-fi FPS, która zaczęła się od Halo: Combat Evolved (2001) na Xboxie, a potem rozwinęła się przez Halo 2 (2004) na Xboxie, Halo 3 (2007) na Xbox 360, Halo 3: ODST (2009) na Xbox 360, Halo: Reach (2010) na Xbox 360, Halo 4 (2012) na Xbox 360, Halo 5: Guardians (2015) na Xbox One oraz Halo Infinite (2021) na Xbox One, Xbox Series X/S i PC. Seria została stworzona przez Bungie, a później była kontynuowana przez 343 Industries.
+
+Seria jest najbardziej znana z Master Chiefa, Covenant, świata pierścienia oraz połączenia walk pojazdami, dużych bitew i konsolowego projektu FPS. Kluczowymi tytułami są zwykle Halo: Combat Evolved, Halo 2, Halo 3 i Halo: Reach.</CustomColDescription>
+
+<CustomColDescription lang="ja">Halo は、Halo: Combat Evolved (2001) の Xbox 版から始まり、その後 Halo 2 (2004) の Xbox 版、Halo 3 (2007) の Xbox 360 版、Halo 3: ODST (2009) の Xbox 360 版、Halo: Reach (2010) の Xbox 360 版、Halo 4 (2012) の Xbox 360 版、Halo 5: Guardians (2015) の Xbox One 版、そして Halo Infinite (2021) の Xbox One、Xbox Series X/S、PC 版へと広がった Military Sci-Fi FPS シリーズである。シリーズは Bungie によって生み出され、その後は 343 Industries が引き継いだ。
+
+このシリーズは、Master Chief、Covenant、リングワールドの設定、そして Vehicle Combat、大規模戦闘、Console FPS Design の組み合わせで特によく知られている。中心的な作品として挙げられるのは、通常 Halo: Combat Evolved、Halo 2、Halo 3、そして Halo: Reach である。</CustomColDescription>
+
+</variables>
+</theme>

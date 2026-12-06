@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The New Zealand Story</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Taito</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>The New Zealand Story is a Taito platform series starring Tiki, a kiwi who rescues other birds through maze-like stages filled with enemies, balloons and vehicles. The New Zealand Story (1988, arcade, Taito X System, Amiga, Atari ST, Commodore 64, ZX Spectrum, Mega Drive, PC Engine) became its defining entry.
+
+The game later returned through ports and compilations, with The New Zealand Story Revolution (2007, Nintendo DS) reworking the arcade formula for dual-screen play. Its bright presentation, branching routes and unusual airborne mechanics made it one of Taito's distinctive late-1980s platform games.</CustomColDescription>
+
+<CustomColDescription lang="fr">The New Zealand Story est une série de plateforme de Taito avec Tiki, un kiwi qui sauve d'autres oiseaux dans des niveaux labyrinthiques remplis d'ennemis, de ballons et de véhicules. The New Zealand Story (1988, arcade, Taito X System, Amiga, Atari ST, Commodore 64, ZX Spectrum, Mega Drive, PC Engine) en est l'épisode principal.
+
+Le jeu est ensuite revenu à travers des portages et compilations, avec The New Zealand Story Revolution (2007, Nintendo DS), qui retravaillait la formule arcade pour le double écran. Sa présentation colorée, ses routes multiples et ses mécaniques aériennes inhabituelles en ont fait l'un des jeux de plateforme Taito distinctifs de la fin des années 1980.</CustomColDescription>
+
+<CustomColDescription lang="es">The New Zealand Story es una serie de plataformas de Taito protagonizada por Tiki, un kiwi que rescata a otros pájaros en fases laberínticas llenas de enemigos, globos y vehículos. The New Zealand Story (1988, arcade, Taito X System, Amiga, Atari ST, Commodore 64, ZX Spectrum, Mega Drive, PC Engine) fue su entrega definitoria.
+
+El juego volvió más tarde mediante ports y recopilaciones, con The New Zealand Story Revolution (2007, Nintendo DS) rehaciendo la fórmula arcade para el juego en doble pantalla. Su presentación colorida, rutas ramificadas y mecánicas aéreas inusuales lo convirtieron en uno de los juegos de plataformas distintivos de Taito de finales de los años 1980.</CustomColDescription>
+
+<CustomColDescription lang="it">The New Zealand Story è una serie platform di Taito con protagonista Tiki, un kiwi che salva altri uccelli attraverso livelli labirintici pieni di nemici, palloncini e veicoli. The New Zealand Story (1988, arcade, Taito X System, Amiga, Atari ST, Commodore 64, ZX Spectrum, Mega Drive, PC Engine) divenne il suo episodio principale.
+
+Il gioco tornò in seguito attraverso port e compilation, con The New Zealand Story Revolution (2007, Nintendo DS) che rielaborava la formula arcade per il doppio schermo. La sua presentazione colorata, i percorsi ramificati e le meccaniche aeree insolite lo resero uno dei platform distintivi di Taito della fine degli anni 1980.</CustomColDescription>
+
+<CustomColDescription lang="pt">The New Zealand Story é uma série de plataformas da Taito protagonizada por Tiki, um kiwi que resgata outros pássaros em fases labirínticas cheias de inimigos, balões e veículos. The New Zealand Story (1988, arcade, Taito X System, Amiga, Atari ST, Commodore 64, ZX Spectrum, Mega Drive, PC Engine) tornou-se a sua entrada principal.
+
+O jogo regressou mais tarde através de ports e compilações, com The New Zealand Story Revolution (2007, Nintendo DS) a retrabalhar a fórmula arcade para jogo em dois ecrãs. A sua apresentação colorida, rotas ramificadas e mecânicas aéreas invulgares fizeram dele um dos jogos de plataformas distintivos da Taito do final dos anos 1980.</CustomColDescription>
+
+<CustomColDescription lang="de">The New Zealand Story ist eine Plattform-Serie von Taito mit Tiki, einem Kiwi, der andere Vögel durch labyrinthartige Stufen voller Gegner, Ballons und Fahrzeuge rettet. The New Zealand Story (1988, arcade, Taito X System, Amiga, Atari ST, Commodore 64, ZX Spectrum, Mega Drive, PC Engine) wurde ihr prägender Eintrag.
+
+Das Spiel kehrte später durch Portierungen und Compilations zurück, wobei The New Zealand Story Revolution (2007, Nintendo DS) die Arcade-Formel für Dual-Screen-Spiel überarbeitete. Die helle Präsentation, verzweigten Routen und ungewöhnlichen Flugmechaniken machten es zu einem der markanten Taito-Plattformspiele der späten 1980er.</CustomColDescription>
+
+<CustomColDescription lang="ru">The New Zealand Story - платформенная серия Taito с Tiki, киви, который спасает других птиц в лабиринтных уровнях, полных врагов, воздушных шаров и транспортных средств. The New Zealand Story (1988, arcade, Taito X System, Amiga, Atari ST, Commodore 64, ZX Spectrum, Mega Drive, PC Engine) стала ее ключевой игрой.
+
+Позже игра возвращалась через порты и сборники, а The New Zealand Story Revolution (2007, Nintendo DS) переработала arcade-формулу для игры на двух экранах. Яркая подача, разветвленные маршруты и необычные воздушные механики сделали ее одной из характерных платформенных игр Taito конца 1980-х.</CustomColDescription>
+
+<CustomColDescription lang="pl">The New Zealand Story to platformowa seria Taito z Tiki, kiwi ratującym inne ptaki przez labiryntowe etapy pełne wrogów, balonów i pojazdów. The New Zealand Story (1988, arcade, Taito X System, Amiga, Atari ST, Commodore 64, ZX Spectrum, Mega Drive, PC Engine) stało się jej najważniejszą odsłoną.
+
+Gra później wracała przez porty i kompilacje, a The New Zealand Story Revolution (2007, Nintendo DS) przerobiło formułę arcade pod rozgrywkę na dwóch ekranach. Jasna oprawa, rozgałęzione trasy i nietypowe mechaniki powietrzne uczyniły ją jedną z charakterystycznych platformówek Taito z końca lat 1980.</CustomColDescription>
+
+<CustomColDescription lang="ja">The New Zealand StoryはTaitoによるplatformシリーズで、Tikiというキウイが敵、風船、乗り物で満ちた迷路状のステージを進み、ほかの鳥たちを救う。The New Zealand Story (1988, arcade, Taito X System, Amiga, Atari ST, Commodore 64, ZX Spectrum, Mega Drive, PC Engine)が代表作となった。
+
+その後、移植やコンピレーションを通じて再登場し、The New Zealand Story Revolution (2007, Nintendo DS)ではarcade版の形式をデュアルスクリーン向けに作り直した。明るい表現、分岐するルート、独特の空中メカニクスにより、Taitoの1980年代後期を代表するplatformゲームの一つとなった。</CustomColDescription>
+
+</variables>
+</theme>

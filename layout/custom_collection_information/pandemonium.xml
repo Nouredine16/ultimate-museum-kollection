@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pandemonium!</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>Toys for Bob</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Pandemonium is a small fantasy platform line built around 2.5D movement, circus-like characters, and bright surreal worlds rather than mascot-style exploration. Developed by Toys for Bob, it became one of the more visible early polygonal platform series of the late 1990s, especially on PlayStation and Saturn.
+
+Its main titles are Pandemonium! (1996, PlayStation / Saturn / Windows) and Pandemonium 2 (1997, PlayStation / Windows). The first game remains the clear reference point for the name, while Pandemonium 2 is the main follow-up and the other core pillar of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pandemonium est une petite série de plateformes fantasy construite autour d’un déplacement en 2.5D, de personnages au style de cirque, et de mondes surréalistes colorés plutôt que d’une exploration de type mascotte. Développée par Toys for Bob, elle est devenue l’une des séries de plateformes polygonales des débuts les plus visibles de la fin des années 1990, surtout sur PlayStation et Saturn.
+
+Ses principaux titres sont Pandemonium! (1996, PlayStation / Saturn / Windows) et Pandemonium 2 (1997, PlayStation / Windows). Le premier jeu reste la référence la plus claire du nom, tandis que Pandemonium 2 constitue la suite principale et l’autre pilier central de la série.</CustomColDescription>
+
+<CustomColDescription lang="es">Pandemonium es una pequeña serie de plataformas de fantasía construida en torno a movimiento en 2.5D, personajes de estilo circense y mundos surrealistas y coloridos más que a una exploración de tipo mascota. Desarrollada por Toys for Bob, se convirtió en una de las series de plataformas poligonales tempranas más visibles de finales de los años 1990, especialmente en PlayStation y Saturn.
+
+Sus títulos principales son Pandemonium! (1996, PlayStation / Saturn / Windows) y Pandemonium 2 (1997, PlayStation / Windows). El primer juego sigue siendo la referencia más clara del nombre, mientras que Pandemonium 2 representa la secuela principal y el otro pilar central de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">Pandemonium è una piccola serie platform fantasy costruita attorno a movimenti in 2.5D, personaggi dal gusto circense e mondi surreali e colorati più che a un’esplorazione in stile mascotte. Sviluppata da Toys for Bob, è diventata una delle serie platform poligonali dei primi tempi più visibili della fine degli anni 1990, soprattutto su PlayStation e Saturn.
+
+I suoi titoli principali sono Pandemonium! (1996, PlayStation / Saturn / Windows) e Pandemonium 2 (1997, PlayStation / Windows). Il primo gioco resta il punto di riferimento più chiaro del nome, mentre Pandemonium 2 rappresenta il seguito principale e l’altro pilastro centrale della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pandemonium é uma pequena série de plataformas de fantasia construída em torno de movimento em 2.5D, personagens com estilo circense e mundos surreais e coloridos mais do que de exploração em estilo mascote. Desenvolvida pela Toys for Bob, tornou-se uma das séries de plataformas poligonais iniciais mais visíveis do final dos anos 1990, especialmente na PlayStation e Saturn.
+
+Os seus títulos principais são Pandemonium! (1996, PlayStation / Saturn / Windows) e Pandemonium 2 (1997, PlayStation / Windows). O primeiro jogo continua a ser a referência mais clara do nome, enquanto Pandemonium 2 representa a sequela principal e o outro pilar central da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Pandemonium ist eine kleine Fantasy-Platform-Reihe, die auf 2.5D-Bewegung, zirkusartige Figuren und helle surreale Welten statt auf maskottchenhafte Erkundung setzt. Entwickelt von Toys for Bob, wurde sie zu einer der sichtbareren frühen polygonalen Platform-Serien der späten 1990er-Jahre, besonders auf PlayStation und Saturn.
+
+Zu den Haupttiteln gehören Pandemonium! (1996, PlayStation / Saturn / Windows) und Pandemonium 2 (1997, PlayStation / Windows). Das erste Spiel bleibt der klarste Bezugspunkt des Namens, während Pandemonium 2 die Hauptfortsetzung und die andere zentrale Säule der Reihe darstellt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pandemonium - это небольшая фэнтезийная платформенная серия, построенная вокруг перемещения в 2.5D, персонажей с цирковым оттенком и ярких сюрреалистических миров, а не исследования в духе маскотов. Разработанная Toys for Bob, она стала одной из самых заметных ранних полигональных платформенных серий конца 1990-х, особенно на PlayStation и Saturn.
+
+Её основные игры - Pandemonium! (1996, PlayStation / Saturn / Windows) и Pandemonium 2 (1997, PlayStation / Windows). Первая игра остаётся самым ясным ориентиром для этого названия, тогда как Pandemonium 2 представляет собой главное продолжение и другой центральный столп этой линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pandemonium to niewielka fantastyczna seria platformowa oparta na ruchu w 2.5D, postaciach o cyrkowym charakterze i jasnych surrealistycznych światach zamiast eksploracji w stylu maskotek. Stworzona przez Toys for Bob, stała się jedną z bardziej widocznych wczesnych poligonalnych serii platformowych końca lat 1990., szczególnie na PlayStation i Saturnie.
+
+Jej główne tytuły to Pandemonium! (1996, PlayStation / Saturn / Windows) oraz Pandemonium 2 (1997, PlayStation / Windows). Pierwsza gra pozostaje najczytelniejszym punktem odniesienia dla tej nazwy, podczas gdy Pandemonium 2 stanowi główną kontynuację i drugi centralny filar tej serii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pandemoniumは、マスコット系の探索ではなく、2.5Dの移動、サーカス風のキャラクター、そして明るくシュールな世界を軸にした小規模なファンタジープラットフォームシリーズです。Toys for Bobによって開発され、1990年代後半の初期ポリゴンプラットフォーム作品の中でも比較的目立つシリーズとなり、とくにPlayStationとSaturnで知られました。
+
+主な作品は、Pandemonium! (1996, PlayStation / Saturn / Windows) と Pandemonium 2 (1997, PlayStation / Windows) です。初代作がこの名前のもっとも明確な代表作であり、Pandemonium 2は主要な続編であり、もうひとつの中核作品でもあります。</CustomColDescription>
+
+</variables>
+</theme>

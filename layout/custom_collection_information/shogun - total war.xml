@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Shogun: Total War</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Creative Assembly</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Shogun: Total War is the first major branch of the Total War series, developed by Creative Assembly and built around turn-based campaign management and large real-time battles in Sengoku Japan. Its core releases are Shogun: Total War (2000, Windows) and the Mongol Invasion expansion (2001, Windows), which together established the formula that later defined the whole franchise.
+
+The original game remains the key title, introducing clan management, diplomacy, religion, espionage and battlefield tactics in feudal Japan. Mongol Invasion expanded the same structure with a new historical setting and is usually treated as the direct extension of the first game rather than a separate long-running sub-series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Shogun: Total War est la première grande branche de la série Total War, développée par Creative Assembly et construite autour de la gestion de campagne au tour par tour et de grandes batailles en temps réel dans le Japon Sengoku. Ses sorties centrales sont Shogun: Total War (2000, Windows) et l'extension Mongol Invasion (2001, Windows), qui ont ensemble établi la formule qui définira ensuite toute la franchise.
+
+Le jeu original reste le titre clé, introduisant gestion de clan, diplomatie, religion, espionnage et tactiques de champ de bataille dans le Japon féodal. Mongol Invasion a étendu cette même structure avec un nouveau cadre historique et est généralement considéré comme l'extension directe du premier jeu plutôt que comme une sous-série durable séparée.</CustomColDescription>
+
+<CustomColDescription lang="es">Shogun: Total War es la primera gran rama de la serie Total War, desarrollada por Creative Assembly y construida en torno a la gestión de campaña por turnos y grandes batallas en tiempo real en el Japón Sengoku. Sus lanzamientos centrales son Shogun: Total War (2000, Windows) y la expansión Mongol Invasion (2001, Windows), que juntos establecieron la fórmula que más tarde definiría toda la franquicia.
+
+El juego original sigue siendo el título clave, introduciendo gestión de clanes, diplomacia, religión, espionaje y tácticas de batalla en el Japón feudal. Mongol Invasion amplió la misma estructura con un nuevo contexto histórico y suele considerarse la extensión directa del primer juego más que una subsaga separada y duradera.</CustomColDescription>
+
+<CustomColDescription lang="it">Shogun: Total War è il primo grande ramo della serie Total War, sviluppato da Creative Assembly e costruito attorno alla gestione della campagna a turni e a grandi battaglie in tempo reale nel Giappone Sengoku. Le sue uscite centrali sono Shogun: Total War (2000, Windows) e l'espansione Mongol Invasion (2001, Windows), che insieme hanno stabilito la formula poi diventata il modello dell'intera franchise.
+
+Il gioco originale resta il titolo chiave, introducendo gestione dei clan, diplomazia, religione, spionaggio e tattiche di battaglia nel Giappone feudale. Mongol Invasion ha ampliato la stessa struttura con un nuovo contesto storico ed è generalmente considerato l'estensione diretta del primo gioco più che una sotto-serie separata e duratura.</CustomColDescription>
+
+<CustomColDescription lang="pt">Shogun: Total War é o primeiro grande ramo da série Total War, desenvolvido pela Creative Assembly e construído em torno da gestão de campanha por turnos e de grandes batalhas em tempo real no Japão Sengoku. Os seus lançamentos centrais são Shogun: Total War (2000, Windows) e a expansão Mongol Invasion (2001, Windows), que juntos estabeleceram a fórmula que mais tarde definiria toda a franquia.
+
+O jogo original continua a ser o título-chave, introduzindo gestão de clãs, diplomacia, religião, espionagem e táticas de campo de batalha no Japão feudal. Mongol Invasion expandiu a mesma estrutura com um novo contexto histórico e é normalmente visto como a extensão direta do primeiro jogo, mais do que como uma sub-série separada e duradoura.</CustomColDescription>
+
+<CustomColDescription lang="de">Shogun: Total War ist der erste große Zweig der Total-War-Reihe, entwickelt von Creative Assembly und aufgebaut um rundenbasierte Kampagnenverwaltung und große Echtzeitschlachten im Sengoku-Japan. Die zentralen Veröffentlichungen sind Shogun: Total War (2000, Windows) und die Erweiterung Mongol Invasion (2001, Windows), die zusammen die Formel etablierten, welche später die gesamte Franchise prägte.
+
+Das Original bleibt der Schlüsseltitel und führte Clanverwaltung, Diplomatie, Religion, Spionage und Schlachtfeldtaktik im feudalen Japan ein. Mongol Invasion erweiterte dieselbe Struktur um ein neues historisches Szenario und wird meist als direkte Fortsetzung des ersten Spiels statt als eigenständige langlebige Unterreihe betrachtet.</CustomColDescription>
+
+<CustomColDescription lang="ru">Shogun: Total War - это первая крупная ветвь серии Total War, разработанная Creative Assembly и построенная вокруг пошагового управления кампанией и крупных сражений в реальном времени в Японии эпохи Сэнгоку. Её основные релизы - Shogun: Total War (2000, Windows) и дополнение Mongol Invasion (2001, Windows), которые вместе заложили формулу, позже определившую всю франшизу.
+
+Оригинальная игра остаётся ключевым тайтлом, введя управление кланами, дипломатию, религию, шпионаж и тактику боя в феодальной Японии. Mongol Invasion расширило ту же структуру новым историческим контекстом и обычно рассматривается как прямое продолжение первой игры, а не как отдельная долгоживущая подсерия.</CustomColDescription>
+
+<CustomColDescription lang="pl">Shogun: Total War to pierwsza duża gałąź serii Total War, stworzona przez Creative Assembly i oparta na turowym zarządzaniu kampanią oraz wielkich bitwach czasu rzeczywistego w Japonii epoki Sengoku. Jej główne wydania to Shogun: Total War (2000, Windows) oraz dodatek Mongol Invasion (2001, Windows), które razem ustanowiły formułę definiującą później całą franczyzę.
+
+Oryginalna gra pozostaje kluczowym tytułem, wprowadzając zarządzanie klanami, dyplomację, religię, szpiegostwo i taktykę pola bitwy w feudalnej Japonii. Mongol Invasion rozwinęło tę samą strukturę o nowe tło historyczne i zwykle traktowane jest jako bezpośrednie rozszerzenie pierwszej gry, a nie oddzielna długowieczna podseria.</CustomColDescription>
+
+<CustomColDescription lang="ja">Shogun: Total War は、Creative Assembly が開発した Total War シリーズ最初の大きな branch で、Sengoku Japan を舞台にした turn-based campaign management と大規模な real-time battle を軸にしています。中心となる作品は Shogun: Total War (2000, Windows) と拡張版の Mongol Invasion (2001, Windows) で、この 2 作が後の franchise 全体を形作る formula を確立しました。
+
+初代は今も key title であり、feudal Japan を舞台に clan management、diplomacy、religion、espionage、battlefield tactics を導入した作品です。Mongol Invasion は同じ structure を新しい historical setting で広げたもので、独立した long-running sub-series というより、初代の直接的な extension と見なされることが多いです。</CustomColDescription>
+
+</variables>
+</theme>

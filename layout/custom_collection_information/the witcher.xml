@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Witcher</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Fantastyka</CustomColManufacturer>
+
+<CustomColRegion>pl</CustomColRegion>
+
+<CustomColDescription>The Witcher games adapt Andrzej Sapkowski's Polish fantasy saga, following Geralt of Rivia through monster hunting, political conflict and choice-driven RPG storytelling. CD Projekt RED launched the game series with The Witcher (2007, PC), then expanded it with The Witcher 2: Assassins of Kings (2011, PC, Xbox 360).
+
+The Witcher 3: Wild Hunt (2015, PC, PS4, Xbox One, Switch, PS5, Xbox Series) became the defining entry, with a large open world and expansions Hearts of Stone and Blood and Wine. Spin-offs include Gwent: The Witcher Card Game (2018, PC, PS4, Xbox One, mobile) and Thronebreaker: The Witcher Tales (2018, PC, PS4, Xbox One, Switch).</CustomColDescription>
+
+<CustomColDescription lang="fr">Les jeux The Witcher adaptent la saga fantasy polonaise d'Andrzej Sapkowski, suivant Geralt de Riv dans la chasse aux monstres, les conflits politiques et une narration RPG fondée sur les choix. CD Projekt RED a lancé la série vidéoludique avec The Witcher (2007, PC), puis l'a développée avec The Witcher 2: Assassins of Kings (2011, PC, Xbox 360).
+
+The Witcher 3: Wild Hunt (2015, PC, PS4, Xbox One, Switch, PS5, Xbox Series) est devenu l'épisode emblématique, avec un vaste monde ouvert et les extensions Hearts of Stone et Blood and Wine. Les spin-offs incluent Gwent: The Witcher Card Game (2018, PC, PS4, Xbox One, mobile) et Thronebreaker: The Witcher Tales (2018, PC, PS4, Xbox One, Switch).</CustomColDescription>
+
+<CustomColDescription lang="es">Los juegos de The Witcher adaptan la saga de fantasía polaca de Andrzej Sapkowski, siguiendo a Geralt de Rivia entre caza de monstruos, conflicto político y narrativa RPG basada en decisiones. CD Projekt RED lanzó la serie de videojuegos con The Witcher (2007, PC), y después la amplió con The Witcher 2: Assassins of Kings (2011, PC, Xbox 360).
+
+The Witcher 3: Wild Hunt (2015, PC, PS4, Xbox One, Switch, PS5, Xbox Series) se convirtió en la entrega definitoria, con un gran mundo abierto y las expansiones Hearts of Stone y Blood and Wine. Los spin-offs incluyen Gwent: The Witcher Card Game (2018, PC, PS4, Xbox One, mobile) y Thronebreaker: The Witcher Tales (2018, PC, PS4, Xbox One, Switch).</CustomColDescription>
+
+<CustomColDescription lang="it">I giochi di The Witcher adattano la saga fantasy polacca di Andrzej Sapkowski, seguendo Geralt di Rivia tra caccia ai mostri, conflitto politico e narrazione RPG basata sulle scelte. CD Projekt RED lanciò la serie videoludica con The Witcher (2007, PC), poi la ampliò con The Witcher 2: Assassins of Kings (2011, PC, Xbox 360).
+
+The Witcher 3: Wild Hunt (2015, PC, PS4, Xbox One, Switch, PS5, Xbox Series) divenne l'episodio simbolo, con un grande mondo aperto e le espansioni Hearts of Stone e Blood and Wine. Gli spin-off includono Gwent: The Witcher Card Game (2018, PC, PS4, Xbox One, mobile) e Thronebreaker: The Witcher Tales (2018, PC, PS4, Xbox One, Switch).</CustomColDescription>
+
+<CustomColDescription lang="pt">Os jogos de The Witcher adaptam a saga de fantasia polaca de Andrzej Sapkowski, seguindo Geralt of Rivia através de caça a monstros, conflitos políticos e narrativa RPG baseada em escolhas. A CD Projekt RED lançou a série de jogos com The Witcher (2007, PC), depois expandiu-a com The Witcher 2: Assassins of Kings (2011, PC, Xbox 360).
+
+The Witcher 3: Wild Hunt (2015, PC, PS4, Xbox One, Switch, PS5, Xbox Series) tornou-se a entrada principal, com um grande mundo aberto e as expansões Hearts of Stone e Blood and Wine. Os spin-offs incluem Gwent: The Witcher Card Game (2018, PC, PS4, Xbox One, mobile) e Thronebreaker: The Witcher Tales (2018, PC, PS4, Xbox One, Switch).</CustomColDescription>
+
+<CustomColDescription lang="de">Die Spiele zu The Witcher adaptieren Andrzej Sapkowskis polnische Fantasy-Saga und folgen Geralt von Riva durch Monsterjagd, politische Konflikte und entscheidungsgetriebenes RPG-Erzählen. CD Projekt RED startete die Spielserie mit The Witcher (2007, PC) und erweiterte sie mit The Witcher 2: Assassins of Kings (2011, PC, Xbox 360).
+
+The Witcher 3: Wild Hunt (2015, PC, PS4, Xbox One, Switch, PS5, Xbox Series) wurde zum prägenden Eintrag, mit großer offener Welt und den Erweiterungen Hearts of Stone und Blood and Wine. Spin-offs umfassen Gwent: The Witcher Card Game (2018, PC, PS4, Xbox One, mobile) und Thronebreaker: The Witcher Tales (2018, PC, PS4, Xbox One, Switch).</CustomColDescription>
+
+<CustomColDescription lang="ru">Игры The Witcher адаптируют польскую fantasy-сагу Andrzej Sapkowski, следуя за Geralt of Rivia через охоту на монстров, политические конфликты и RPG-повествование, основанное на выборе. CD Projekt RED запустила игровую серию с The Witcher (2007, PC), затем расширила ее The Witcher 2: Assassins of Kings (2011, PC, Xbox 360).
+
+The Witcher 3: Wild Hunt (2015, PC, PS4, Xbox One, Switch, PS5, Xbox Series) стала определяющей частью, с большим открытым миром и дополнениями Hearts of Stone и Blood and Wine. Спин-оффы включают Gwent: The Witcher Card Game (2018, PC, PS4, Xbox One, mobile) и Thronebreaker: The Witcher Tales (2018, PC, PS4, Xbox One, Switch).</CustomColDescription>
+
+<CustomColDescription lang="pl">Gry The Witcher adaptują polską sagę fantasy Andrzej Sapkowski, śledząc Geralt of Rivia przez polowanie na potwory, konflikt polityczny i narrację RPG opartą na wyborach. CD Projekt RED rozpoczęło serię gier od The Witcher (2007, PC), a następnie rozwinęło ją przez The Witcher 2: Assassins of Kings (2011, PC, Xbox 360).
+
+The Witcher 3: Wild Hunt (2015, PC, PS4, Xbox One, Switch, PS5, Xbox Series) stało się kluczową odsłoną, z dużym otwartym światem i dodatkami Hearts of Stone oraz Blood and Wine. Spin-offy obejmują Gwent: The Witcher Card Game (2018, PC, PS4, Xbox One, mobile) i Thronebreaker: The Witcher Tales (2018, PC, PS4, Xbox One, Switch).</CustomColDescription>
+
+<CustomColDescription lang="ja">The WitcherのゲームはAndrzej Sapkowskiのポーランド製fantasyサーガを原作とし、Geralt of Riviaが怪物退治、政治的対立、選択重視のRPG物語を進む。CD Projekt REDはThe Witcher (2007, PC)でゲームシリーズを開始し、The Witcher 2: Assassins of Kings (2011, PC, Xbox 360)で拡張した。
+
+The Witcher 3: Wild Hunt (2015, PC, PS4, Xbox One, Switch, PS5, Xbox Series)は、大きなオープンワールドとHearts of Stone、Blood and Wineの拡張で代表作となった。スピンオフにはGwent: The Witcher Card Game (2018, PC, PS4, Xbox One, mobile)とThronebreaker: The Witcher Tales (2018, PC, PS4, Xbox One, Switch)がある。</CustomColDescription>
+
+</variables>
+</theme>

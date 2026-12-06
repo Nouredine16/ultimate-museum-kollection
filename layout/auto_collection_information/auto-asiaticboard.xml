@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Asiatic Board Game</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Jeu de Plateau Asiatique</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Juego de Mesa Asiático</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Gioco da Tavolo Asiatico</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Jogo de Tabuleiro Asiático</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Asiatisches Brettspiel</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Азиатская Настольная Игра</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Azjatycka Gra Planszowa</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">アジアのボードゲーム</AutoColName>
+
+<AutoColDescription lang="es,gl">Basicamente son juegos de mahjong y variantes de este clásico juego de mesa de origen chino.</AutoColDescription>
+
+<AutoColDescription lang="ca">Bàsicament són jocs de mahjong i variants d'aquest clàssic joc de taula d'origen xinès.</AutoColDescription>
+
+<AutoColDescription lang="eu">Oinezko joko klasiko txinarraren mahjong jokoak eta aldaketak dira funtsezki.</AutoColDescription>
+
+<AutoColDescription lang="fr">Essentiellement, ce sont des jeux de mahjong et des variantes de ce jeu de plateau classique d'origine chinoise.</AutoColDescription>
+
+<AutoColDescription lang="pt">Basicamente, são jogos de mahjong e variações deste jogo de tabuleiro clássico de origem chinesa.</AutoColDescription>
+
+<AutoColDescription lang="it">In pratica, si tratta di giochi di mahjong e varianti di questo classico gioco da tavolo di origine cinese.</AutoColDescription>
+
+<AutoColDescription lang="de">Im Grunde sind es Mahjong-Spiele und Varianten dieses klassischen chinesischen Brettspiels.</AutoColDescription>
+
+<AutoColDescription lang="pl">Są to w zasadzie gry Mahjong i ich warianty, tego klasycznego chińskiego gry planszowej.</AutoColDescription>
+
+<AutoColDescription lang="ru">В основном это игры маджонга и его варианты, классической китайской настольной игры.</AutoColDescription>
+
+<AutoColDescription lang="zh">基本上它们是麻将游戏和这个源自中国的经典桌游的变种。</AutoColDescription>
+
+<AutoColDescription lang="ja">基本的には、麻雀のゲームと、この中国のクラシックなボードゲームのバリエーションです。</AutoColDescription>
+
+<AutoColDescription lang="nl">Auto gamelist. Het zijn mahjongspellen en varianten van dit klassieke Chinese bordspel.</AutoColDescription>
+
+</variables>
+</theme>

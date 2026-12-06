@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pole Position</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Pole Position is Namco’s landmark racing line, one of the defining arcade driving series of the early 1980s and a major foundation for the whole racing genre. It began with Pole Position (1982, arcade), built around a qualifying lap followed by a Grand Prix race on a circuit inspired by Fuji Speedway, then continued with Pole Position II (1983, arcade), which expanded the formula with additional tracks.
+
+The series remained small but hugely influential, with the two arcade games spawning many home conversions on Atari, Commodore, DOS and other systems rather than a long chain of sequels. More than a broad franchise, Pole Position is remembered for establishing key racing conventions such as the behind-the-car viewpoint, checkpoint structure and qualifying format, which helped make it one of Namco’s most important arcade lines.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pole Position est la lignée de course emblématique de Namco, l’une des séries d’arcade de conduite les plus marquantes du début des années 1980 et une base majeure pour l’ensemble du genre. Elle débute avec Pole Position (1982, arcade), construit autour d’un tour de qualification suivi d’une course de Grand Prix sur un circuit inspiré du Fuji Speedway, puis continue avec Pole Position II (1983, arcade), qui étend la formule avec des circuits supplémentaires.
+
+La série est restée petite mais extrêmement influente, les deux jeux d’arcade ayant engendré de nombreuses conversions domestiques sur Atari, Commodore, DOS et d’autres supports plutôt qu’une longue suite d’épisodes. Plus qu’une vaste franchise, Pole Position reste surtout marquant pour avoir fixé des conventions majeures du jeu de course comme la vue derrière la voiture, la structure par checkpoints et le format de qualification, ce qui en fait l’une des lignées arcade les plus importantes de Namco.</CustomColDescription>
+
+<CustomColDescription lang="es">Pole Position es la línea de carreras emblemática de Namco, una de las series arcade de conducción más definitorias de comienzos de los años 1980 y una base mayor para todo el género. Comenzó con Pole Position (1982, arcade), construido alrededor de una vuelta de clasificación seguida por una carrera de Grand Prix en un circuito inspirado en Fuji Speedway, y luego continuó con Pole Position II (1983, arcade), que amplió la fórmula con pistas adicionales.
+
+La serie siguió siendo pequeña pero enormemente influyente, y los dos juegos arcade dieron lugar a muchas conversiones domésticas en Atari, Commodore, DOS y otros sistemas más que a una larga cadena de secuelas. Más que una gran franquicia, Pole Position se recuerda sobre todo por establecer convenciones clave del género de carreras como la vista tras el coche, la estructura por checkpoints y el formato de clasificación, ayudando a convertirla en una de las líneas arcade más importantes de Namco.</CustomColDescription>
+
+<CustomColDescription lang="it">Pole Position è la linea di corse simbolo di Namco, una delle serie arcade di guida più importanti dei primi anni 1980 e una base fondamentale per l’intero genere. Debuttò con Pole Position (1982, arcade), costruito attorno a un giro di qualificazione seguito da una gara di Grand Prix su un circuito ispirato al Fuji Speedway, per poi continuare con Pole Position II (1983, arcade), che ampliò la formula con tracciati aggiuntivi.
+
+La serie è rimasta piccola ma enormemente influente, con i due giochi arcade che generarono numerose conversioni domestiche su Atari, Commodore, DOS e altri sistemi più che una lunga catena di seguiti. Più che una vasta franchise, Pole Position è ricordata soprattutto per aver fissato convenzioni chiave dei giochi di guida come la visuale dietro l’auto, la struttura a checkpoint e il formato delle qualificazioni, contribuendo a renderla una delle linee arcade più importanti di Namco.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pole Position é a linha de corridas emblemática da Namco, uma das séries arcade de condução mais definidoras do início dos anos 1980 e uma base maior para todo o género. Começou com Pole Position (1982, arcade), construído em torno de uma volta de qualificação seguida por uma corrida de Grand Prix num circuito inspirado em Fuji Speedway, e depois continuou com Pole Position II (1983, arcade), que expandiu a fórmula com pistas adicionais.
+
+A série manteve-se pequena mas enormemente influente, com os dois jogos arcade a gerarem muitas conversões domésticas em Atari, Commodore, DOS e outros sistemas em vez de uma longa cadeia de sequelas. Mais do que uma grande franquia, Pole Position é lembrado sobretudo por estabelecer convenções-chave dos jogos de corridas como a vista atrás do carro, a estrutura por checkpoints e o formato de qualificação, ajudando a torná-lo uma das linhas arcade mais importantes da Namco.</CustomColDescription>
+
+<CustomColDescription lang="de">Pole Position ist Namcos legendäre Rennspielreihe, eine der prägenden Arcade-Fahrserien der frühen 1980er Jahre und ein wichtiger Grundstein für das gesamte Rennspielgenre. Sie begann mit Pole Position (1982, Arcade), das auf einer Qualifikationsrunde basiert, gefolgt von einem Grand-Prix-Rennen auf einer Strecke nach dem Vorbild des Fuji Speedway, und wurde mit Pole Position II (1983, Arcade) fortgesetzt, das die Formel um weitere Strecken erweiterte.
+
+Die Reihe blieb klein, war aber enorm einflussreich, da die beiden Arcade-Spiele viele Heimversionen für Atari, Commodore, DOS und andere Systeme hervorbrachten statt einer langen Kette von Fortsetzungen. Mehr als eine breite Franchise wird Pole Position vor allem dafür erinnert, wichtige Rennspielkonventionen wie die Perspektive hinter dem Wagen, die Checkpoint-Struktur und das Qualifikationsformat etabliert zu haben, was es zu einer der wichtigsten Arcade-Reihen von Namco machte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pole Position - это знаковая гоночная линия Namco, одна из самых определяющих аркадных серий о вождении начала 1980-х и важная основа для всего гоночного жанра. Она началась с Pole Position (1982, arcade), построенной вокруг квалификационного круга, за которым следовала гонка Grand Prix на трассе, вдохновлённой Fuji Speedway, а затем продолжилась в Pole Position II (1983, arcade), расширившей формулу дополнительными трассами.
+
+Серия осталась небольшой, но чрезвычайно влиятельной: две аркадные игры породили множество домашних версий для Atari, Commodore, DOS и других систем вместо длинной цепочки прямых продолжений. Больше чем широкая франшиза, Pole Position прежде всего запомнилась тем, что закрепила ключевые гоночные конвенции, такие как вид из-за машины, структура с checkpoint и формат квалификации, благодаря чему она стала одной из важнейших аркадных линий Namco.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pole Position to przełomowa linia wyścigowa Namco, jedna z najbardziej definiujących arcade’owych serii o jeździe z początku lat 1980 i ważny fundament dla całego gatunku wyścigowego. Zaczęła się od Pole Position (1982, arcade), zbudowanego wokół okrążenia kwalifikacyjnego, po którym następował wyścig Grand Prix na torze inspirowanym Fuji Speedway, a następnie była kontynuowana przez Pole Position II (1983, arcade), które rozszerzyło formułę o dodatkowe trasy.
+
+Seria pozostała niewielka, ale miała ogromny wpływ, a dwie gry arcade doczekały się wielu domowych konwersji na Atari, Commodore, DOS i inne systemy zamiast długiego łańcucha sequeli. Bardziej niż szeroką franczyzę, Pole Position pamięta się przede wszystkim za ustanowienie kluczowych konwencji gier wyścigowych, takich jak kamera zza samochodu, struktura checkpointów i format kwalifikacji, co pomogło uczynić ją jedną z najważniejszych linii arcade Namco.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pole Positionは、Namcoを代表するracing lineであり、1980年代前半のarcade driving seriesを象徴する作品群のひとつで、racing genre全体の大きな土台にもなりました。シリーズはPole Position (1982, arcade)から始まり、Fuji Speedwayをもとにしたcircuitで予選lapのあとにGrand Prix raceを行う構成を採用し、その後Pole Position II (1983, arcade)へと続いて追加trackによってformulaが広げられました。
+
+このシリーズは小規模なままでしたが非常に大きな影響力を持ち、2本のarcade作品はAtari、Commodore、DOSなど多くのhome conversionを生み出しました。長い続編系列というより、Pole Positionはbehind-the-car viewpoint、checkpoint structure、qualifying formatといったracing gameの重要な約束事を確立した作品として記憶されており、そのことがNamcoにおけるもっとも重要なarcade lineのひとつにしています。</CustomColDescription>
+
+</variables>
+</theme>

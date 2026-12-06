@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Casio PV-2000, also marketed as “RakuGaki”, is a home computer manufactured by Casio and released exclusively in Japan in October 1983 for 29,800 yen. It was Casio's attempt to enter the home computer market before fully adopting the MSX standard.
+
+The PV-2000 uses a Z80-compatible NEC D780C CPU at 3.579 MHz, a TI TMS9918A video chip with 256×192 resolution, 15 colors and 32 sprites, plus a TI SN76489AN sound chip with 3 tone channels and one noise channel. It includes a built-in rubber membrane keyboard, two controller ports, a cartridge slot and a cassette interface with built-in BASIC.
+
+Although released alongside the Casio PV-1000, the two systems are internally unrelated and their games are not compatible. The PV-1000 is a dedicated game console with a custom CPU, while the PV-2000 is a complete home computer, though PV-1000 joysticks can physically be used on the PV-2000.
+
+The PV-2000 is close to MSX1 machines in architecture, sharing the same CPU family and TMS9918A video chip, but it is not MSX compatible because it uses a different sound chip and BIOS. Casio soon moved on to true MSX-compatible computers such as the PV-7 and MX-10, effectively abandoning the PV-2000. Only 11 games were released, making it one of the most obscure gaming platforms of the early 1980s.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Casio PV-2000, sprzedawany także jako “RakuGaki”, to komputer domowy wyprodukowany przez Casio i wydany wyłącznie w Japonii w październiku 1983 roku w cenie 29 800 jenów. Była to próba wejścia Casio na rynek komputerów domowych przed pełnym przyjęciem standardu MSX.
+
+PV-2000 wykorzystuje zgodny z Z80 procesor NEC D780C taktowany zegarem 3,579 MHz, układ graficzny TI TMS9918A o rozdzielczości 256×192, 15 kolorach i 32 sprite'ach, a także układ dźwiękowy TI SN76489AN z 3 kanałami tonalnymi i jednym kanałem szumu. Ma wbudowaną gumową klawiaturę membranową, dwa porty kontrolerów, slot kartridży oraz interfejs kasetowy z wbudowanym BASIC-iem.
+
+Choć został wydany równolegle z Casio PV-1000, oba systemy są wewnętrznie niepowiązane, a ich gry nie są kompatybilne. PV-1000 to dedykowana konsola do gier z własnym procesorem, podczas gdy PV-2000 jest pełnym komputerem domowym, choć joysticki z PV-1000 można fizycznie używać z PV-2000.
+
+PV-2000 jest architektonicznie zbliżony do maszyn MSX1, ponieważ używa tej samej rodziny procesorów i układu graficznego TMS9918A, ale nie jest zgodny z MSX, gdyż korzysta z innego układu dźwiękowego i BIOS-u. Casio szybko przeszło do prawdziwych komputerów zgodnych z MSX, takich jak PV-7 i MX-10, skutecznie porzucając PV-2000. Wydano tylko 11 gier, co czyni go jedną z najbardziej nieznanych platform do gier z początku lat 80.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Casio PV-2000, также продававшийся как “RakuGaki”, - домашний компьютер, выпущенный Casio эксклюзивно в Японии в октябре 1983 года по цене 29 800 иен. Это была попытка Casio выйти на рынок домашних компьютеров до полного перехода к стандарту MSX.
+
+PV-2000 использует совместимый с Z80 процессор NEC D780C с частотой 3,579 МГц, видеочип TI TMS9918A с разрешением 256×192, 15 цветами и 32 спрайтами, а также звуковой чип TI SN76489AN с 3 тональными каналами и одним шумовым каналом. Он оснащен встроенной резиновой мембранной клавиатурой, двумя портами контроллеров, слотом для картриджей и кассетным интерфейсом со встроенным BASIC.
+
+Хотя он вышел одновременно с Casio PV-1000, эти две системы внутренне не связаны, а их игры несовместимы. PV-1000 - специализированная игровая консоль с собственным процессором, тогда как PV-2000 является полноценным домашним компьютером, хотя джойстики PV-1000 физически можно использовать на PV-2000.
+
+По архитектуре PV-2000 близок к машинам MSX1, так как использует ту же семью процессоров и видеочип TMS9918A, но он не совместим с MSX, поскольку имеет другой звуковой чип и BIOS. Casio вскоре перешла к настоящим MSX-совместимым компьютерам, таким как PV-7 и MX-10, фактически отказавшись от PV-2000. Было выпущено всего 11 игр, что делает его одной из самых малоизвестных игровых платформ начала 1980-х годов.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El Casio PV-2000, comercializado también como “RakuGaki”, es un ordenador doméstico fabricado por Casio y lanzado exclusivamente en Japón en octubre de 1983 por 29.800 yenes. Fue el intento de Casio de entrar en el mercado de los ordenadores domésticos antes de adoptar plenamente el estándar MSX.
+
+El PV-2000 utiliza una CPU NEC D780C compatible con Z80 a 3,579 MHz, un chip de vídeo TI TMS9918A con resolución de 256×192, 15 colores y 32 sprites, además de un chip de sonido TI SN76489AN con 3 canales de tono y un canal de ruido. Incluye un teclado de membrana de goma integrado, dos puertos para mandos, una ranura para cartuchos y una interfaz de casete con BASIC integrado.
+
+Aunque fue lanzado junto al Casio PV-1000, los dos sistemas no tienen relación interna y sus juegos no son compatibles. El PV-1000 es una consola de juegos dedicada con una CPU propia, mientras que el PV-2000 es un ordenador doméstico completo, aunque los joysticks del PV-1000 pueden usarse físicamente en el PV-2000.
+
+El PV-2000 es cercano a las máquinas MSX1 en arquitectura, ya que comparte la misma familia de CPU y el chip de vídeo TMS9918A, pero no es compatible con MSX porque utiliza un chip de sonido y una BIOS diferentes. Casio pasó pronto a fabricar verdaderos ordenadores compatibles con MSX, como el PV-7 y el MX-10, abandonando de hecho el PV-2000. Solo se lanzaron 11 juegos, lo que lo convierte en una de las plataformas de juego más oscuras de principios de los años 80.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der Casio PV-2000, auch als “RakuGaki” vermarktet, ist ein von Casio hergestellter Heimcomputer, der im Oktober 1983 exklusiv in Japan für 29.800 Yen veröffentlicht wurde. Er war Casios Versuch, in den Heimcomputermarkt einzusteigen, bevor das Unternehmen den MSX-Standard vollständig übernahm.
+
+Der PV-2000 nutzt eine Z80-kompatible NEC D780C CPU mit 3,579 MHz, einen TI TMS9918A Grafikchip mit 256×192 Auflösung, 15 Farben und 32 Sprites sowie einen TI SN76489AN Soundchip mit 3 Tonkanälen und einem Rauschkanal. Er besitzt eine eingebaute Gummimembran-Tastatur, zwei Controller-Anschlüsse, einen Cartridge-Steckplatz und eine Kassetten-Schnittstelle mit integriertem BASIC.
+
+Obwohl er zusammen mit dem Casio PV-1000 erschien, sind die beiden Systeme intern nicht verwandt und ihre Spiele nicht kompatibel. Der PV-1000 ist eine reine Spielkonsole mit eigener CPU, während der PV-2000 ein vollständiger Heimcomputer ist, auch wenn PV-1000-Joysticks physisch am PV-2000 funktionieren.
+
+Architektonisch steht der PV-2000 MSX1-Maschinen nahe, da er dieselbe CPU-Familie und den TMS9918A Grafikchip verwendet, ist aber nicht MSX-kompatibel, weil er einen anderen Soundchip und ein anderes BIOS nutzt. Casio wechselte bald zu echten MSX-kompatiblen Computern wie dem PV-7 und dem MX-10 und gab den PV-2000 damit praktisch auf. Nur 11 Spiele wurden veröffentlicht, was ihn zu einer der unbekanntesten Spieleplattformen der frühen 1980er Jahre macht.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le Casio PV-2000, également commercialisé sous le nom “RakuGaki”, est un ordinateur domestique fabriqué par Casio et sorti exclusivement au Japon en octobre 1983 au prix de 29 800 yens. Il représente la tentative de Casio d’entrer sur le marché des ordinateurs domestiques avant d’adopter pleinement le standard MSX.
+
+Le PV-2000 utilise un processeur NEC D780C compatible Z80 cadencé à 3,579 MHz, une puce vidéo TI TMS9918A avec une résolution de 256×192, 15 couleurs et 32 sprites, ainsi qu’une puce sonore TI SN76489AN avec 3 canaux tonaux et un canal de bruit. Il intègre un clavier à membrane en caoutchouc, deux ports manette, un port cartouche et une interface cassette avec BASIC intégré.
+
+Bien qu’il soit sorti en même temps que le Casio PV-1000, les deux systèmes sont totalement différents en interne et leurs jeux ne sont pas compatibles. Le PV-1000 est une console de jeu dédiée avec un processeur propriétaire, tandis que le PV-2000 est un véritable ordinateur domestique, même si les joysticks du PV-1000 fonctionnent physiquement sur le PV-2000.
+
+Le PV-2000 est proche des machines MSX1 sur le plan architectural, puisqu’il partage la même famille de processeurs et la puce vidéo TMS9918A, mais il n’est pas compatible MSX car il utilise une puce sonore et un BIOS différents. Casio est rapidement passé à de vrais ordinateurs compatibles MSX comme le PV-7 et le MX-10, abandonnant de fait le PV-2000. Seulement 11 jeux sont sortis, ce qui en fait l’une des plateformes de jeu les plus obscures du début des années 1980.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Casio PV-2000, commercializzato anche come “RakuGaki”, è un home computer prodotto da Casio e pubblicato esclusivamente in Giappone nell’ottobre 1983 al prezzo di 29.800 yen. Fu il tentativo di Casio di entrare nel mercato degli home computer prima di adottare pienamente lo standard MSX.
+
+Il PV-2000 utilizza una CPU NEC D780C compatibile con Z80 a 3,579 MHz, un chip video TI TMS9918A con risoluzione 256×192, 15 colori e 32 sprite, oltre a un chip audio TI SN76489AN con 3 canali tonali e un canale di rumore. Include una tastiera a membrana in gomma integrata, due porte per controller, uno slot per cartucce e un’interfaccia cassette con BASIC integrato.
+
+Sebbene sia stato pubblicato insieme al Casio PV-1000, i due sistemi sono internamente indipendenti e i loro giochi non sono compatibili. Il PV-1000 è una console da gioco dedicata con una CPU proprietaria, mentre il PV-2000 è un home computer completo, anche se i joystick del PV-1000 possono essere fisicamente usati sul PV-2000.
+
+Il PV-2000 è vicino alle macchine MSX1 dal punto di vista architetturale, poiché condivide la stessa famiglia di CPU e il chip video TMS9918A, ma non è compatibile con MSX perché utilizza un chip audio e un BIOS diversi. Casio passò presto a veri computer compatibili con MSX, come il PV-7 e l’MX-10, abbandonando di fatto il PV-2000. Furono pubblicati solo 11 giochi, rendendolo una delle piattaforme da gioco più oscure dei primi anni 80.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O Casio PV-2000, também comercializado como “RakuGaki”, é um computador doméstico fabricado pela Casio e lançado exclusivamente no Japão em outubro de 1983 por 29.800 ienes. Foi a tentativa da Casio de entrar no mercado de computadores domésticos antes de adotar totalmente o padrão MSX.
+
+O PV-2000 usa uma CPU NEC D780C compatível com Z80 a 3,579 MHz, um chip de vídeo TI TMS9918A com resolução de 256×192, 15 cores e 32 sprites, além de um chip de som TI SN76489AN com 3 canais de tom e um canal de ruído. Ele inclui um teclado de membrana de borracha integrado, duas portas para controles, um slot para cartuchos e uma interface de cassete com BASIC integrado.
+
+Embora tenha sido lançado junto com o Casio PV-1000, os dois sistemas não têm relação interna e seus jogos não são compatíveis. O PV-1000 é um console de jogos dedicado com uma CPU própria, enquanto o PV-2000 é um computador doméstico completo, embora os joysticks do PV-1000 possam ser usados fisicamente no PV-2000.
+
+O PV-2000 é próximo das máquinas MSX1 em arquitetura, pois compartilha a mesma família de CPU e o chip de vídeo TMS9918A, mas não é compatível com MSX porque usa um chip de som e uma BIOS diferentes. A Casio logo passou a produzir computadores realmente compatíveis com MSX, como o PV-7 e o MX-10, abandonando efetivamente o PV-2000. Apenas 11 jogos foram lançados, tornando-o uma das plataformas de jogos mais obscuras do início dos anos 80.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Casio PV-2000, ook verkocht als “RakuGaki”, is een homecomputer die door Casio werd geproduceerd en in oktober 1983 exclusief in Japan werd uitgebracht voor 29.800 yen. Het was Casio's poging om de homecomputermarkt te betreden voordat het bedrijf volledig overstapte op de MSX-standaard.
+
+De PV-2000 gebruikt een Z80-compatibele NEC D780C CPU op 3,579 MHz, een TI TMS9918A videochip met een resolutie van 256×192, 15 kleuren en 32 sprites, plus een TI SN76489AN geluidschip met 3 toonkanalen en één ruiskanaal. Hij heeft een ingebouwd rubberen membraantoetsenbord, twee controllerpoorten, een cartridgeslot en een cassette-interface met ingebouwde BASIC.
+
+Hoewel hij tegelijk met de Casio PV-1000 werd uitgebracht, zijn de twee systemen intern niet verwant en zijn hun spellen niet compatibel. De PV-1000 is een speciale spelconsole met een eigen CPU, terwijl de PV-2000 een volledige homecomputer is, al kunnen PV-1000-joysticks fysiek wel op de PV-2000 worden gebruikt.
+
+De PV-2000 staat qua architectuur dicht bij MSX1-machines, omdat hij dezelfde CPU-familie en de TMS9918A videochip gebruikt, maar hij is niet MSX-compatibel omdat hij een andere geluidschip en BIOS gebruikt. Casio stapte al snel over op echte MSX-compatibele computers zoals de PV-7 en MX-10, waarmee de PV-2000 feitelijk werd opgegeven. Er verschenen slechts 11 spellen, waardoor het een van de meest obscure spelplatforms uit het begin van de jaren 80 is.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Casio PV-2000は、“RakuGaki”としても販売されたCasio製の家庭用コンピューターで、1983年10月に日本限定で29,800円で発売されました。これは、CasioがMSX規格へ本格的に移行する前に家庭用コンピューター市場へ参入しようとした機種です。
+
+PV-2000は、3.579 MHzで動作するZ80互換のNEC D780C CPU、256×192解像度、15色、32スプライトに対応するTI TMS9918Aビデオチップ、さらに3つのトーンチャンネルと1つのノイズチャンネルを備えたTI SN76489ANサウンドチップを搭載しています。本体にはゴム製メンブレンキーボード、2つのコントローラーポート、カートリッジスロット、内蔵BASIC対応のカセットインターフェースが備わっています。
+
+Casio PV-1000と同時期に発売されましたが、両機は内部構造がまったく異なり、ゲームにも互換性はありません。PV-1000は独自CPUを搭載したゲーム専用機であるのに対し、PV-2000は完全な家庭用コンピューターです。ただし、PV-1000用ジョイスティックは物理的にはPV-2000で使用できます。
+
+PV-2000は、同じCPU系統とTMS9918Aビデオチップを共有しているため、構造的にはMSX1マシンに近いものの、異なるサウンドチップとBIOSを使用しているためMSX互換ではありません。Casioはその後すぐにPV-7やMX-10などの実際のMSX互換機へ移行し、PV-2000は事実上放棄されました。発売されたゲームはわずか11本で、1980年代初期のゲームプラットフォームの中でも特に知名度の低い存在です。</SystemDescription>
+
+</variables>
+</theme>

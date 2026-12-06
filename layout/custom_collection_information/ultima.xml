@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Ultima</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Origin Systems</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Ultima is a foundational computer RPG series by Origin Systems and Richard Garriott, built around Britannia, open-ended exploration, moral choices and party-based adventure. Ultima I: The First Age of Darkness (1981, Apple II, Atari 8-bit, Commodore 64, PC) began the line, while Ultima IV: Quest of the Avatar (1985, Apple II, Commodore 64, Atari 8-bit, PC) became a key entry for its virtue system.
+
+The main series continued with Ultima V: Warriors of Destiny (1988, Apple II, Commodore 64, PC), Ultima VI: The False Prophet (1990, PC, Amiga, SNES), Ultima VII: The Black Gate (1992, PC) and Ultima VII Part Two: Serpent Isle (1993, PC), expanding its living-world design.
+
+Major spin-offs include Ultima Underworld: The Stygian Abyss (1992, PC), an influential first-person immersive RPG, and Ultima Online (1997, PC), one of the defining early MMORPGs. The series remains closely tied to open-world RPG design, player freedom and persistent online worlds.</CustomColDescription>
+
+<CustomColDescription lang="fr">Ultima est une série fondatrice de computer RPG par Origin Systems et Richard Garriott, construite autour de Britannia, de l'exploration ouverte, des choix moraux et de l'aventure en groupe. Ultima I: The First Age of Darkness (1981, Apple II, Atari 8-bit, Commodore 64, PC) a lancé la série, tandis que Ultima IV: Quest of the Avatar (1985, Apple II, Commodore 64, Atari 8-bit, PC) est devenu un épisode clé grâce à son système de vertus.
+
+La série principale a continué avec Ultima V: Warriors of Destiny (1988, Apple II, Commodore 64, PC), Ultima VI: The False Prophet (1990, PC, Amiga, SNES), Ultima VII: The Black Gate (1992, PC) et Ultima VII Part Two: Serpent Isle (1993, PC), élargissant son design de monde vivant.
+
+Les principaux spin-offs incluent Ultima Underworld: The Stygian Abyss (1992, PC), un first-person immersive RPG influent, et Ultima Online (1997, PC), l'un des premiers MMORPGs majeurs. La série reste étroitement liée au design RPG open-world, à la liberté du joueur et aux mondes en ligne persistants.</CustomColDescription>
+
+<CustomColDescription lang="es">Ultima es una serie fundamental de computer RPG de Origin Systems y Richard Garriott, construida alrededor de Britannia, exploración abierta, decisiones morales y aventura en grupo. Ultima I: The First Age of Darkness (1981, Apple II, Atari 8-bit, Commodore 64, PC) inició la línea, mientras que Ultima IV: Quest of the Avatar (1985, Apple II, Commodore 64, Atari 8-bit, PC) se convirtió en una entrega clave por su sistema de virtudes.
+
+La serie principal continuó con Ultima V: Warriors of Destiny (1988, Apple II, Commodore 64, PC), Ultima VI: The False Prophet (1990, PC, Amiga, SNES), Ultima VII: The Black Gate (1992, PC) y Ultima VII Part Two: Serpent Isle (1993, PC), expandiendo su diseño de mundo vivo.
+
+Los principales spin-offs incluyen Ultima Underworld: The Stygian Abyss (1992, PC), un influyente first-person immersive RPG, y Ultima Online (1997, PC), uno de los primeros MMORPGs definitorios. La serie sigue estrechamente ligada al diseño RPG open-world, la libertad del jugador y los mundos online persistentes.</CustomColDescription>
+
+<CustomColDescription lang="it">Ultima è una serie fondamentale di computer RPG di Origin Systems e Richard Garriott, costruita attorno a Britannia, esplorazione aperta, scelte morali e avventura di gruppo. Ultima I: The First Age of Darkness (1981, Apple II, Atari 8-bit, Commodore 64, PC) avviò la linea, mentre Ultima IV: Quest of the Avatar (1985, Apple II, Commodore 64, Atari 8-bit, PC) divenne un episodio chiave per il suo sistema delle virtù.
+
+La serie principale continuò con Ultima V: Warriors of Destiny (1988, Apple II, Commodore 64, PC), Ultima VI: The False Prophet (1990, PC, Amiga, SNES), Ultima VII: The Black Gate (1992, PC) e Ultima VII Part Two: Serpent Isle (1993, PC), ampliando il suo design di mondo vivo.
+
+Gli spin-off principali includono Ultima Underworld: The Stygian Abyss (1992, PC), un influente first-person immersive RPG, e Ultima Online (1997, PC), uno dei primi MMORPGs più importanti. La serie resta strettamente legata al design RPG open-world, alla libertà del giocatore e ai mondi online persistenti.</CustomColDescription>
+
+<CustomColDescription lang="pt">Ultima é uma série fundamental de computer RPG da Origin Systems e Richard Garriott, construída em torno de Britannia, exploração aberta, escolhas morais e aventura em grupo. Ultima I: The First Age of Darkness (1981, Apple II, Atari 8-bit, Commodore 64, PC) iniciou a linha, enquanto Ultima IV: Quest of the Avatar (1985, Apple II, Commodore 64, Atari 8-bit, PC) se tornou uma entrada chave pelo seu sistema de virtudes.
+
+A série principal continuou com Ultima V: Warriors of Destiny (1988, Apple II, Commodore 64, PC), Ultima VI: The False Prophet (1990, PC, Amiga, SNES), Ultima VII: The Black Gate (1992, PC) e Ultima VII Part Two: Serpent Isle (1993, PC), expandindo o seu design de mundo vivo.
+
+Os principais spin-offs incluem Ultima Underworld: The Stygian Abyss (1992, PC), um influente first-person immersive RPG, e Ultima Online (1997, PC), um dos primeiros MMORPGs definidores. A série continua intimamente ligada ao design RPG open-world, à liberdade do jogador e aos mundos online persistentes.</CustomColDescription>
+
+<CustomColDescription lang="de">Ultima ist eine grundlegende Computer-RPG-Serie von Origin Systems und Richard Garriott, aufgebaut rund um Britannia, offene Erkundung, moralische Entscheidungen und gruppenbasierte Abenteuer. Ultima I: The First Age of Darkness (1981, Apple II, Atari 8-bit, Commodore 64, PC) begann die Linie, während Ultima IV: Quest of the Avatar (1985, Apple II, Commodore 64, Atari 8-bit, PC) durch sein Tugendsystem zu einem Schlüsseleintrag wurde.
+
+Die Hauptserie wurde mit Ultima V: Warriors of Destiny (1988, Apple II, Commodore 64, PC), Ultima VI: The False Prophet (1990, PC, Amiga, SNES), Ultima VII: The Black Gate (1992, PC) und Ultima VII Part Two: Serpent Isle (1993, PC) fortgesetzt und erweiterte ihr Living-World-Design.
+
+Wichtige Spin-offs sind Ultima Underworld: The Stygian Abyss (1992, PC), ein einflussreiches First-Person-Immersive-RPG, und Ultima Online (1997, PC), eines der prägenden frühen MMORPGs. Die Serie bleibt eng mit Open-World-RPG-Design, Spielerfreiheit und persistenten Online-Welten verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Ultima - foundational computer RPG series от Origin Systems и Richard Garriott, построенная вокруг Britannia, open-ended exploration, moral choices и party-based adventure. Ultima I: The First Age of Darkness (1981, Apple II, Atari 8-bit, Commodore 64, PC) начала линию, а Ultima IV: Quest of the Avatar (1985, Apple II, Commodore 64, Atari 8-bit, PC) стала ключевой игрой благодаря virtue system.
+
+Основная серия продолжилась Ultima V: Warriors of Destiny (1988, Apple II, Commodore 64, PC), Ultima VI: The False Prophet (1990, PC, Amiga, SNES), Ultima VII: The Black Gate (1992, PC) и Ultima VII Part Two: Serpent Isle (1993, PC), расширяя свой living-world design.
+
+Крупные spin-offs включают Ultima Underworld: The Stygian Abyss (1992, PC), влиятельную first-person immersive RPG, и Ultima Online (1997, PC), один из определяющих ранних MMORPGs. Серия остается тесно связанной с open-world RPG design, свободой игрока и persistent online worlds.</CustomColDescription>
+
+<CustomColDescription lang="pl">Ultima to foundational computer RPG series od Origin Systems i Richard Garriott, zbudowana wokół Britannia, open-ended exploration, moral choices i party-based adventure. Ultima I: The First Age of Darkness (1981, Apple II, Atari 8-bit, Commodore 64, PC) rozpoczęło linię, a Ultima IV: Quest of the Avatar (1985, Apple II, Commodore 64, Atari 8-bit, PC) stało się kluczową odsłoną dzięki virtue system.
+
+Główna seria była kontynuowana przez Ultima V: Warriors of Destiny (1988, Apple II, Commodore 64, PC), Ultima VI: The False Prophet (1990, PC, Amiga, SNES), Ultima VII: The Black Gate (1992, PC) i Ultima VII Part Two: Serpent Isle (1993, PC), rozszerzając living-world design.
+
+Główne spin-offs obejmują Ultima Underworld: The Stygian Abyss (1992, PC), wpływowe first-person immersive RPG, oraz Ultima Online (1997, PC), jedno z definiujących wczesnych MMORPGs. Seria pozostaje silnie związana z open-world RPG design, wolnością gracza i persistent online worlds.</CustomColDescription>
+
+<CustomColDescription lang="ja">UltimaはOrigin SystemsとRichard Garriottによるfoundational computer RPG seriesで、Britannia、open-ended exploration、moral choices、party-based adventureを中心にしている。Ultima I: The First Age of Darkness (1981, Apple II, Atari 8-bit, Commodore 64, PC)がシリーズを始め、Ultima IV: Quest of the Avatar (1985, Apple II, Commodore 64, Atari 8-bit, PC)はvirtue systemによって重要作となった。
+
+メインシリーズはUltima V: Warriors of Destiny (1988, Apple II, Commodore 64, PC)、Ultima VI: The False Prophet (1990, PC, Amiga, SNES)、Ultima VII: The Black Gate (1992, PC)、Ultima VII Part Two: Serpent Isle (1993, PC)へ続き、living-world designを広げた。
+
+主なspin-offsには、影響力の大きいfirst-person immersive RPGであるUltima Underworld: The Stygian Abyss (1992, PC)と、初期MMORPGsを定義した作品の一つであるUltima Online (1997, PC)がある。シリーズはopen-world RPG design、プレイヤーの自由、persistent online worldsと強く結び付いている。</CustomColDescription>
+
+</variables>
+</theme>

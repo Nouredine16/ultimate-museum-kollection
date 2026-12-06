@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Superfrog</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Team17</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Superfrog is a short Team17 platform line built around fast 2D movement, cartoon animation and the fairy-tale setup of a prince turned into a frog. Its foundation is Superfrog (1993, Amiga, Amiga CD32, DOS), the original game that became one of Team17’s best-known non-Worms releases.
+
+The name later returned with Superfrog HD (2013, PS3, PS Vita, Windows, iOS, Android), a remake that updated the original with HD visuals and modern platforms rather than extending it into a long sequel-based series. As a collection, Superfrog is therefore small and mostly defined by the 1993 original and its remake.</CustomColDescription>
+
+<CustomColDescription lang="fr">Superfrog est une petite série de plateforme de Team17, construite autour de déplacements 2D rapides, d’une animation cartoon et du point de départ de conte de fées d’un prince transformé en grenouille. Sa base est Superfrog (1993, Amiga, Amiga CD32, DOS), le jeu original devenu l’une des productions non-Worms les plus connues de Team17.
+
+Le nom est revenu plus tard avec Superfrog HD (2013, PS3, PS Vita, Windows, iOS, Android), un remake qui a modernisé l’original avec des graphismes HD et des supports plus récents, au lieu d’en faire une longue série à suites. Comme collection, Superfrog reste donc réduite et surtout définie par le jeu de 1993 et son remake.</CustomColDescription>
+
+<CustomColDescription lang="es">Superfrog es una pequeña serie de plataformas de Team17, construida alrededor de movimiento 2D rápido, animación de estilo cartoon y la base de cuento de hadas de un príncipe convertido en rana. Su fundamento es Superfrog (1993, Amiga, Amiga CD32, DOS), el juego original que se convirtió en uno de los lanzamientos no relacionados con Worms más conocidos de Team17.
+
+El nombre regresó después con Superfrog HD (2013, PS3, PS Vita, Windows, iOS, Android), un remake que actualizó el original con gráficos HD y plataformas modernas en lugar de ampliarlo como una larga serie basada en secuelas. Como colección, Superfrog es por tanto pequeña y queda definida sobre todo por el original de 1993 y su remake.</CustomColDescription>
+
+<CustomColDescription lang="it">Superfrog è una piccola serie platform di Team17, costruita attorno a movimento 2D veloce, animazione cartoon e all’impostazione fiabesca di un principe trasformato in rana. Il suo fondamento è Superfrog (1993, Amiga, Amiga CD32, DOS), il gioco originale che divenne una delle uscite non legate a Worms più note di Team17.
+
+Il nome tornò più tardi con Superfrog HD (2013, PS3, PS Vita, Windows, iOS, Android), un remake che aggiornò l’originale con grafica HD e piattaforme moderne invece di trasformarlo in una lunga serie di seguiti. Come raccolta, Superfrog resta quindi piccola ed è definita soprattutto dall’originale del 1993 e dal suo remake.</CustomColDescription>
+
+<CustomColDescription lang="pt">Superfrog é uma pequena série de plataformas da Team17, construída em torno de movimento 2D rápido, animação cartoon e da base de conto de fadas de um príncipe transformado em sapo. A sua base é Superfrog (1993, Amiga, Amiga CD32, DOS), o jogo original que se tornou um dos lançamentos não relacionados com Worms mais conhecidos da Team17.
+
+O nome regressou mais tarde com Superfrog HD (2013, PS3, PS Vita, Windows, iOS, Android), um remake que atualizou o original com visuais HD e plataformas modernas em vez de o transformar numa longa série de sequelas. Como coleção, Superfrog é assim pequena e definida sobretudo pelo original de 1993 e pelo seu remake.</CustomColDescription>
+
+<CustomColDescription lang="de">Superfrog ist eine kleine Platform-Reihe von Team17, aufgebaut auf schneller 2D-Bewegung, Cartoon-Animation und dem märchenhaften Ansatz eines in einen Frosch verwandelten Prinzen. Ihr Fundament ist Superfrog (1993, Amiga, Amiga CD32, DOS), das Originalspiel, das zu einer der bekanntesten Nicht-Worms-Veröffentlichungen von Team17 wurde.
+
+Der Name kehrte später mit Superfrog HD (2013, PS3, PS Vita, Windows, iOS, Android) zurück, einem Remake, das das Original mit HD-Grafik und modernen Plattformen aktualisierte, statt daraus eine lange Fortsetzungsreihe zu machen. Als Sammlung bleibt Superfrog daher klein und wird vor allem durch das Original von 1993 und sein Remake definiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Superfrog - это небольшая платформенная серия Team17, построенная вокруг быстрого 2D-движения, мультяшной анимации и сказочной завязки о принце, превращённом в лягушку. Её основа - Superfrog (1993, Amiga, Amiga CD32, DOS), оригинальная игра, ставшая одной из самых известных работ Team17 вне серии Worms.
+
+Позже название вернулось в виде Superfrog HD (2013, PS3, PS Vita, Windows, iOS, Android) - ремейка, который обновил оригинал с помощью HD-графики и современных платформ, а не превратил его в длинную серию сиквелов. Как коллекция, Superfrog остаётся небольшой и в основном определяется оригиналом 1993 года и его ремейком.</CustomColDescription>
+
+<CustomColDescription lang="pl">Superfrog to niewielka seria platformowa Team17, oparta na szybkim ruchu 2D, kreskówkowej animacji i baśniowym punkcie wyjścia o księciu zamienionym w żabę. Jej fundament stanowi Superfrog (1993, Amiga, Amiga CD32, DOS), oryginalna gra, która stała się jedną z najbardziej znanych produkcji Team17 poza Worms.
+
+Nazwa powróciła później wraz z Superfrog HD (2013, PS3, PS Vita, Windows, iOS, Android), remakiem, który odświeżył oryginał grafiką HD i nowocześniejszymi platformami, zamiast rozwijać go w długą serię sequeli. Jako kolekcja Superfrog pozostaje więc niewielkie i definiowane głównie przez oryginał z 1993 roku oraz jego remake.</CustomColDescription>
+
+<CustomColDescription lang="ja">Superfrogは、素早い2D移動、cartoon調のアニメーション、そしてカエルに変えられた王子というおとぎ話的な設定を軸にした、Team17の小規模なplatformシリーズです。その基盤となるのはSuperfrog (1993, Amiga, Amiga CD32, DOS) で、これはTeam17の非Worms作品の中でも特によく知られた作品になりました。
+
+その後、名前はSuperfrog HD (2013, PS3, PS Vita, Windows, iOS, Android) として戻り、長い続編シリーズに広がるのではなく、HDビジュアルと現代的な対応機種で原作を作り直したremakeとなりました。コレクションとしてのSuperfrogは小規模で、主に1993年の原作とそのremakeによって定義されています。</CustomColDescription>
+
+</variables>
+</theme>

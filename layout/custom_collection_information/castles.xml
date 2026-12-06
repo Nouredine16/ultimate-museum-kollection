@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Castles</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Interplay</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Castles is a medieval strategy game family launched by Interplay in 1991. It blends castle building, resource management, and political decisions in a historical setting.
+
+The series began with Castles on MS-DOS, Atari ST, Amiga, FM Towns, PC-98, and X68000, followed by Castles II: Siege and Conquest on MS-DOS, Amiga CD32, Macintosh, FM Towns, and PC-98. The original remains the key entry, while the sequel expanded the formula with a broader focus on conquest and diplomacy.</CustomColDescription>
+
+<CustomColDescription lang="pl">Castles to rodzina średniowiecznych gier strategicznych zapoczątkowana przez Interplay w 1991 roku. Łączy budowę zamków, zarządzanie zasobami i decyzje polityczne w historycznej scenerii.
+
+Seria rozpoczęła się od Castles na MS-DOS, Atari ST, Amidze, FM Towns, PC-98 i X68000, a następnie pojawiło się Castles II: Siege and Conquest na MS-DOS, Amiga CD32, Macintosh, FM Towns i PC-98. Oryginał pozostaje najważniejszą odsłoną, podczas gdy sequel rozwinął formułę o szerszy nacisk na podbój i dyplomację.</CustomColDescription>
+
+<CustomColDescription lang="ru">Castles - это семейство средневековых стратегических игр, начавшееся у Interplay в 1991 году. Серия сочетает строительство замков, управление ресурсами и политические решения в историческом антураже.
+
+Серия началась с Castles на MS-DOS, Atari ST, Amiga, FM Towns, PC-98 и X68000, а затем продолжилась Castles II: Siege and Conquest на MS-DOS, Amiga CD32, Macintosh, FM Towns и PC-98. Оригинальная игра остаётся ключевой частью серии, тогда как сиквел расширил формулу за счёт более сильного акцента на завоевания и дипломатию.</CustomColDescription>
+
+<CustomColDescription lang="es">Castles es una familia de juegos de estrategia medieval lanzada por Interplay en 1991. Combina construcción de castillos, gestión de recursos y decisiones políticas dentro de un contexto histórico.
+
+La serie comenzó con Castles en MS-DOS, Atari ST, Amiga, FM Towns, PC-98 y X68000, seguida por Castles II: Siege and Conquest en MS-DOS, Amiga CD32, Macintosh, FM Towns y PC-98. El original sigue siendo la entrega clave, mientras que la secuela amplió la fórmula con un enfoque más amplio en la conquista y la diplomacia.</CustomColDescription>
+
+<CustomColDescription lang="de">Castles ist eine mittelalterliche Strategiespiel-Reihe, die 1991 von Interplay gestartet wurde. Sie verbindet Burgenbau, Ressourcenverwaltung und politische Entscheidungen in einem historischen Rahmen.
+
+Die Reihe begann mit Castles für MS-DOS, Atari ST, Amiga, FM Towns, PC-98 und X68000, gefolgt von Castles II: Siege and Conquest für MS-DOS, Amiga CD32, Macintosh, FM Towns und PC-98. Das Original bleibt der wichtigste Teil, während die Fortsetzung die Formel mit einem stärkeren Fokus auf Eroberung und Diplomatie erweiterte.</CustomColDescription>
+
+<CustomColDescription lang="fr">Castles est une famille de jeux de stratégie médiévale lancée par Interplay en 1991. Elle mêle construction de châteaux, gestion des ressources et décisions politiques dans un cadre historique.
+
+La série débute avec Castles sur MS-DOS, Atari ST, Amiga, FM Towns, PC-98 et X68000, puis se poursuit avec Castles II: Siege and Conquest sur MS-DOS, Amiga CD32, Macintosh, FM Towns et PC-98. L’original reste l’épisode clé, tandis que sa suite élargit la formule avec un accent plus marqué sur la conquête et la diplomatie.</CustomColDescription>
+
+<CustomColDescription lang="it">Castles è una famiglia di giochi di strategia medievale lanciata da Interplay nel 1991. Unisce costruzione di castelli, gestione delle risorse e decisioni politiche in un contesto storico.
+
+La serie iniziò con Castles su MS-DOS, Atari ST, Amiga, FM Towns, PC-98 e X68000, seguita da Castles II: Siege and Conquest su MS-DOS, Amiga CD32, Macintosh, FM Towns e PC-98. L’originale resta l’episodio chiave, mentre il seguito ampliò la formula con un’attenzione più ampia alla conquista e alla diplomazia.</CustomColDescription>
+
+<CustomColDescription lang="pt">Castles é uma família de jogos de estratégia medieval lançada pela Interplay em 1991. Mistura construção de castelos, gestão de recursos e decisões políticas num contexto histórico.
+
+A série começou com Castles em MS-DOS, Atari ST, Amiga, FM Towns, PC-98 e X68000, seguida por Castles II: Siege and Conquest em MS-DOS, Amiga CD32, Macintosh, FM Towns e PC-98. O original continua a ser a entrada-chave, enquanto a sequela expandiu a fórmula com um foco mais amplo na conquista e na diplomacia.</CustomColDescription>
+
+<CustomColDescription lang="nl">Castles is een middeleeuwse strategiegamereeks die in 1991 door Interplay werd gelanceerd. De reeks combineert kasteelbouw, grondstoffenbeheer en politieke beslissingen in een historische setting.
+
+De reeks begon met Castles op MS-DOS, Atari ST, Amiga, FM Towns, PC-98 en X68000, gevolgd door Castles II: Siege and Conquest op MS-DOS, Amiga CD32, Macintosh, FM Towns en PC-98. Het origineel blijft de belangrijkste titel, terwijl het vervolg de formule uitbreidde met een bredere focus op verovering en diplomatie.</CustomColDescription>
+
+<CustomColDescription lang="ja">Castlesは、1991年にInterplayが始めた中世ストラテジーゲームシリーズです。歴史的な舞台の中で、城の建設、資源管理、政治的な判断を組み合わせています。
+
+シリーズはMS-DOS、Atari ST、Amiga、FM Towns、PC-98、X68000のCastlesから始まり、その後MS-DOS、Amiga CD32、Macintosh、FM Towns、PC-98でCastles II: Siege and Conquestが続きました。初代は今も中心的な作品であり、続編は征服と外交により広く重点を置くことでシリーズの内容を発展させました。</CustomColDescription>
+
+</variables>
+</theme>

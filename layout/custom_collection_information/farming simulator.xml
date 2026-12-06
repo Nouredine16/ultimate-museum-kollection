@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Farming Simulator</CustomColName>
+
+<CustomColReleaseDate>2008</CustomColReleaseDate>
+
+<CustomColManufacturer>GIANTS Software</CustomColManufacturer>
+
+<CustomColRegion>ch</CustomColRegion>
+
+<CustomColDescription>Farming Simulator is a farming simulation series from GIANTS Software that began with Farming Simulator 2008 (2008) on PC and later expanded across PC, PlayStation, Xbox, Nintendo systems and mobile. Its main games include Farming Simulator 2008 (2008), Farming Simulator 2009 (2009), Farming Simulator 2011 (2010), Farming Simulator 2013 (2012), Farming Simulator 15 (2014), Farming Simulator 17 (2016), Farming Simulator 19 (2018), Farming Simulator 22 (2021) and Farming Simulator 25 (2024).
+
+The series is mainly remembered for its licensed machinery, crop and livestock management, modding community and relaxed sandbox structure, becoming one of the defining modern simulation game lines.</CustomColDescription>
+
+<CustomColDescription lang="fr">Farming Simulator est une série de simulation agricole de GIANTS Software commencée avec Farming Simulator 2008 (2008) sur PC, puis étendue au PC, à la PlayStation, à la Xbox, aux consoles Nintendo et au mobile. Ses principaux jeux incluent Farming Simulator 2008 (2008), Farming Simulator 2009 (2009), Farming Simulator 2011 (2010), Farming Simulator 2013 (2012), Farming Simulator 15 (2014), Farming Simulator 17 (2016), Farming Simulator 19 (2018), Farming Simulator 22 (2021) et Farming Simulator 25 (2024).
+
+La série est surtout retenue pour ses machines sous licence, sa gestion des cultures et de l'élevage, sa communauté de mods et sa structure sandbox détendue, ce qui en fait l'une des grandes lignées modernes du jeu de simulation.</CustomColDescription>
+
+<CustomColDescription lang="es">Farming Simulator es una serie de simulación agrícola de GIANTS Software iniciada con Farming Simulator 2008 (2008) en PC, y ampliada después a PC, PlayStation, Xbox, sistemas Nintendo y móvil. Sus juegos principales incluyen Farming Simulator 2008 (2008), Farming Simulator 2009 (2009), Farming Simulator 2011 (2010), Farming Simulator 2013 (2012), Farming Simulator 15 (2014), Farming Simulator 17 (2016), Farming Simulator 19 (2018), Farming Simulator 22 (2021) y Farming Simulator 25 (2024).
+
+La serie se recuerda sobre todo por su maquinaria con licencia, la gestión de cultivos y ganado, su comunidad de mods y su estructura sandbox relajada, convirtiéndose en una de las grandes líneas modernas de juegos de simulación.</CustomColDescription>
+
+<CustomColDescription lang="it">Farming Simulator è una serie di simulazione agricola di GIANTS Software iniziata con Farming Simulator 2008 (2008) su PC, poi ampliata a PC, PlayStation, Xbox, sistemi Nintendo e mobile. I suoi giochi principali includono Farming Simulator 2008 (2008), Farming Simulator 2009 (2009), Farming Simulator 2011 (2010), Farming Simulator 2013 (2012), Farming Simulator 15 (2014), Farming Simulator 17 (2016), Farming Simulator 19 (2018), Farming Simulator 22 (2021) e Farming Simulator 25 (2024).
+
+La serie è ricordata soprattutto per i suoi mezzi su licenza, la gestione di colture e allevamento, la comunità di modding e la struttura sandbox rilassata, diventando una delle grandi linee moderne della simulazione videoludica.</CustomColDescription>
+
+<CustomColDescription lang="pt">Farming Simulator é uma série de simulação agrícola da GIANTS Software iniciada com Farming Simulator 2008 (2008) no PC, e depois expandida para PC, PlayStation, Xbox, sistemas Nintendo e mobile. Os seus principais jogos incluem Farming Simulator 2008 (2008), Farming Simulator 2009 (2009), Farming Simulator 2011 (2010), Farming Simulator 2013 (2012), Farming Simulator 15 (2014), Farming Simulator 17 (2016), Farming Simulator 19 (2018), Farming Simulator 22 (2021) e Farming Simulator 25 (2024).
+
+A série é sobretudo lembrada pela maquinaria licenciada, pela gestão de culturas e gado, pela comunidade de mods e pela sua estrutura sandbox descontraída, tornando-se uma das grandes linhas modernas de jogos de simulação.</CustomColDescription>
+
+<CustomColDescription lang="de">Farming Simulator ist eine Landwirtschafts-Simulationsreihe von GIANTS Software, die mit Farming Simulator 2008 (2008) auf dem PC begann und später auf PC, PlayStation, Xbox, Nintendo-Systeme und Mobilgeräte ausgeweitet wurde. Zu den wichtigsten Spielen gehören Farming Simulator 2008 (2008), Farming Simulator 2009 (2009), Farming Simulator 2011 (2010), Farming Simulator 2013 (2012), Farming Simulator 15 (2014), Farming Simulator 17 (2016), Farming Simulator 19 (2018), Farming Simulator 22 (2021) und Farming Simulator 25 (2024).
+
+Die Reihe ist vor allem für ihre lizenzierten Maschinen, ihr Management von Feldern und Vieh, ihre Modding-Community und ihre entspannte Sandbox-Struktur bekannt und wurde damit zu einer der prägenden modernen Simulationsspielreihen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Farming Simulator - это серия сельскохозяйственных симуляторов от GIANTS Software, начавшаяся с Farming Simulator 2008 (2008) на PC, а затем расширившаяся на PC, PlayStation, Xbox, системы Nintendo и мобильные устройства. К её основным играм относятся Farming Simulator 2008 (2008), Farming Simulator 2009 (2009), Farming Simulator 2011 (2010), Farming Simulator 2013 (2012), Farming Simulator 15 (2014), Farming Simulator 17 (2016), Farming Simulator 19 (2018), Farming Simulator 22 (2021) и Farming Simulator 25 (2024).
+
+Серия прежде всего запомнилась лицензированной техникой, управлением посевами и скотом, сообществом моддеров и расслабленной sandbox-структурой, став одной из определяющих современных линеек симуляторов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Farming Simulator to seria symulatorów rolniczych od GIANTS Software, zapoczątkowana przez Farming Simulator 2008 (2008) na PC, a następnie rozwinięta na PC, PlayStation, Xbox, systemy Nintendo i urządzenia mobilne. Jej główne odsłony to Farming Simulator 2008 (2008), Farming Simulator 2009 (2009), Farming Simulator 2011 (2010), Farming Simulator 2013 (2012), Farming Simulator 15 (2014), Farming Simulator 17 (2016), Farming Simulator 19 (2018), Farming Simulator 22 (2021) oraz Farming Simulator 25 (2024).
+
+Seria jest przede wszystkim pamiętana za licencjonowane maszyny, zarządzanie uprawami i hodowlą, społeczność modderską oraz luźną strukturę sandbox, stając się jedną z najważniejszych nowoczesnych linii gier symulacyjnych.</CustomColDescription>
+
+<CustomColDescription lang="nl">Farming Simulator is een landbouwsimulatiereeks van GIANTS Software die begon met Farming Simulator 2008 (2008) op PC en later werd uitgebreid naar PC, PlayStation, Xbox, Nintendo-systemen en mobiel. De belangrijkste games zijn Farming Simulator 2008 (2008), Farming Simulator 2009 (2009), Farming Simulator 2011 (2010), Farming Simulator 2013 (2012), Farming Simulator 15 (2014), Farming Simulator 17 (2016), Farming Simulator 19 (2018), Farming Simulator 22 (2021) en Farming Simulator 25 (2024).
+
+De reeks wordt vooral herinnerd om haar gelicentieerde machines, beheer van gewassen en vee, moddinggemeenschap en ontspannen sandbox-structuur, waardoor ze een van de bepalende moderne simulatiereeksen is geworden.</CustomColDescription>
+
+<CustomColDescription lang="ja">Farming Simulatorは、PCのFarming Simulator 2008 (2008) から始まり、その後PC、PlayStation、Xbox、Nintendo系ハード、モバイルへと広がったGIANTS Softwareの農業シミュレーションシリーズです。主な作品にはFarming Simulator 2008 (2008)、Farming Simulator 2009 (2009)、Farming Simulator 2011 (2010)、Farming Simulator 2013 (2012)、Farming Simulator 15 (2014)、Farming Simulator 17 (2016)、Farming Simulator 19 (2018)、Farming Simulator 22 (2021)、Farming Simulator 25 (2024) があります。
+
+このシリーズは、ライセンスを受けた農業機械、作物と家畜の管理、活発なmodコミュニティ、そして落ち着いたsandbox構造で主に知られており、現代を代表するシミュレーションゲーム系統のひとつになりました。</CustomColDescription>
+
+</variables>
+</theme>

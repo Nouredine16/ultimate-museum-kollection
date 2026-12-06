@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Deus Ex</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Eidos Interactive</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Deus Ex is a cyberpunk action RPG series built around first-person stealth, shooting, hacking, and player choice in conspiracy-driven futures. It is mainly known for Deus Ex on Windows, Mac, and PS2, Deus Ex: Invisible War on Windows and Xbox, Deus Ex: Human Revolution on Windows, PS3, Xbox 360, and Wii U, and Deus Ex: Mankind Divided on Windows, PS4, and Xbox One.
+
+The series is closely tied to the original Ion Storm games and the later Eidos-Montréal revival, with Human Revolution and Mankind Divided shifting the focus to Adam Jensen while keeping the same mix of augmentation, infiltration, and multiple-path mission design.</CustomColDescription>
+
+<CustomColDescription lang="pl">Deus Ex to cyberpunkowa seria action RPG oparta na skradaniu z perspektywy pierwszej osoby, strzelaniu, hakowaniu i wyborach gracza w futurystycznych światach pełnych spisków. Najbardziej znana jest z Deus Ex na Windows, Mac i PS2, Deus Ex: Invisible War na Windows i Xbox, Deus Ex: Human Revolution na Windows, PS3, Xbox 360 i Wii U oraz Deus Ex: Mankind Divided na Windows, PS4 i Xbox One.
+
+Seria jest mocno związana z oryginalnymi grami Ion Storm i późniejszym odrodzeniem pod szyldem Eidos-Montréal, a Human Revolution i Mankind Divided przeniosły środek ciężkości na Adama Jensena, zachowując ten sam miks augmentacji, infiltracji i projektowania misji z wieloma ścieżkami.</CustomColDescription>
+
+<CustomColDescription lang="ru">Deus Ex - это cyberpunk action RPG-серия, построенная вокруг стелса от первого лица, стрельбы, взлома и выбора игрока в будущих мирах, наполненных заговорами. Она прежде всего известна по Deus Ex на Windows, Mac и PS2, Deus Ex: Invisible War на Windows и Xbox, Deus Ex: Human Revolution на Windows, PS3, Xbox 360 и Wii U, а также Deus Ex: Mankind Divided на Windows, PS4 и Xbox One.
+
+Серия тесно связана с оригинальными играми Ion Storm и более поздним возрождением от Eidos-Montréal, а Human Revolution и Mankind Divided сместили фокус на Адама Дженсена, сохранив ту же смесь аугментаций, скрытного прохождения и миссий с несколькими путями.</CustomColDescription>
+
+<CustomColDescription lang="es">Deus Ex es una serie cyberpunk de action RPG construida alrededor del sigilo en primera persona, los disparos, el hackeo y la libertad de elección del jugador en futuros marcados por conspiraciones. Es conocida sobre todo por Deus Ex en Windows, Mac y PS2, Deus Ex: Invisible War en Windows y Xbox, Deus Ex: Human Revolution en Windows, PS3, Xbox 360 y Wii U, y Deus Ex: Mankind Divided en Windows, PS4 y Xbox One.
+
+La serie está estrechamente ligada a los juegos originales de Ion Storm y al posterior renacimiento de Eidos-Montréal, con Human Revolution y Mankind Divided desplazando el foco hacia Adam Jensen mientras mantenían la misma mezcla de aumentaciones, infiltración y diseño de misiones con múltiples caminos.</CustomColDescription>
+
+<CustomColDescription lang="de">Deus Ex ist eine Cyberpunk-Action-RPG-Reihe, die auf First-Person-Stealth, Schusswaffen, Hacking und Spielerfreiheit in von Verschwörungen geprägten Zukunftsszenarien basiert. Bekannt ist sie vor allem durch Deus Ex für Windows, Mac und PS2, Deus Ex: Invisible War für Windows und Xbox, Deus Ex: Human Revolution für Windows, PS3, Xbox 360 und Wii U sowie Deus Ex: Mankind Divided für Windows, PS4 und Xbox One.
+
+Die Reihe ist eng mit den ursprünglichen Spielen von Ion Storm und der späteren Wiederbelebung durch Eidos-Montréal verbunden, wobei Human Revolution und Mankind Divided den Fokus auf Adam Jensen verlagerten und zugleich die gleiche Mischung aus Augmentierungen, Infiltration und Missionsdesign mit mehreren Wegen beibehielten.</CustomColDescription>
+
+<CustomColDescription lang="fr">Deus Ex est une série de cyberpunk action RPG fondée sur l’infiltration à la première personne, le tir, le piratage et les choix du joueur dans des futurs marqués par les conspirations. Elle est surtout connue pour Deus Ex sur Windows, Mac et PS2, Deus Ex: Invisible War sur Windows et Xbox, Deus Ex: Human Revolution sur Windows, PS3, Xbox 360 et Wii U, et Deus Ex: Mankind Divided sur Windows, PS4 et Xbox One.
+
+La série reste étroitement liée aux jeux originaux d’Ion Storm et au renouveau mené plus tard par Eidos-Montréal, Human Revolution et Mankind Divided recentrant la franchise sur Adam Jensen tout en conservant le même mélange d’augmentations, d’infiltration et de missions à chemins multiples.</CustomColDescription>
+
+<CustomColDescription lang="it">Deus Ex è una serie cyberpunk action RPG costruita attorno a furtività in prima persona, sparatorie, hacking e libertà di scelta del giocatore in futuri dominati da cospirazioni. È conosciuta soprattutto per Deus Ex su Windows, Mac e PS2, Deus Ex: Invisible War su Windows e Xbox, Deus Ex: Human Revolution su Windows, PS3, Xbox 360 e Wii U, e Deus Ex: Mankind Divided su Windows, PS4 e Xbox One.
+
+La serie è strettamente legata ai giochi originali di Ion Storm e al successivo rilancio firmato Eidos-Montréal, con Human Revolution e Mankind Divided che hanno spostato il focus su Adam Jensen mantenendo lo stesso mix di augmentazioni, infiltrazione e missioni a percorsi multipli.</CustomColDescription>
+
+<CustomColDescription lang="pt">Deus Ex é uma série cyberpunk de action RPG construída em torno de furtividade na primeira pessoa, tiroteios, hacking e escolhas do jogador em futuros marcados por conspirações. É principalmente conhecida por Deus Ex em Windows, Mac e PS2, Deus Ex: Invisible War em Windows e Xbox, Deus Ex: Human Revolution em Windows, PS3, Xbox 360 e Wii U, e Deus Ex: Mankind Divided em Windows, PS4 e Xbox One.
+
+A série está fortemente ligada aos jogos originais da Ion Storm e ao renascimento posterior da Eidos-Montréal, com Human Revolution e Mankind Divided a deslocarem o foco para Adam Jensen, mantendo a mesma mistura de augmentations, infiltração e design de missões com múltiplos caminhos.</CustomColDescription>
+
+<CustomColDescription lang="nl">Deus Ex is een cyberpunk action RPG-reeks die draait om first-person stealth, schieten, hacken en keuzes van de speler in toekomstwerelden vol samenzweringen. De reeks is vooral bekend van Deus Ex op Windows, Mac en PS2, Deus Ex: Invisible War op Windows en Xbox, Deus Ex: Human Revolution op Windows, PS3, Xbox 360 en Wii U, en Deus Ex: Mankind Divided op Windows, PS4 en Xbox One.
+
+De serie is nauw verbonden met de oorspronkelijke games van Ion Storm en de latere heropleving door Eidos-Montréal, waarbij Human Revolution en Mankind Divided de focus naar Adam Jensen verlegden en tegelijk dezelfde mix van augmentaties, infiltratie en missieontwerp met meerdere routes behielden.</CustomColDescription>
+
+<CustomColDescription lang="ja">Deus Exは、一人称視点のステルス、銃撃、ハッキング、そして陰謀に満ちた未来世界でのプレイヤーの選択を軸にした、cyberpunk action RPGシリーズです。代表作はWindows、Mac、PS2のDeus Ex、WindowsとXboxのDeus Ex: Invisible War、Windows、PS3、Xbox 360、Wii UのDeus Ex: Human Revolution、そしてWindows、PS4、Xbox OneのDeus Ex: Mankind Dividedです。
+
+このシリーズは、初期のIon Storm作品と、その後のEidos-Montréalによる再始動と強く結びついています。Human RevolutionとMankind DividedではAdam Jensenが中心になりましたが、人体拡張、潜入、複数ルートのミッション設計という核はそのまま受け継がれています。</CustomColDescription>
+
+</variables>
+</theme>

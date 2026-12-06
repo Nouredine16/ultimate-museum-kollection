@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Silent Scope</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>KONAMI</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Silent Scope is KONAMI’s sniper shooter series, built around precision shooting through a mounted rifle scope rather than standard run-and-gun action. It began with Silent Scope (1999, Arcade, Konami Hornet), then reached Dreamcast, PS2, and GBA.
+
+The main follow-ups are Silent Scope 2 (2000, Arcade), Silent Scope EX (2001, Arcade), Silent Scope 3 (2002, PS2), and Silent Scope Complete (2004, Xbox), which compiles the earlier games with added content. The series is best known for its dedicated sniper cabinet and zoom-scope play.</CustomColDescription>
+
+<CustomColDescription lang="fr">Silent Scope est la série de sniper shooters de KONAMI, construite autour du tir de précision à travers une lunette de fusil montée plutôt que d’une action run-and-gun classique. Elle débute avec Silent Scope (1999, Arcade, Konami Hornet), puis arrive sur Dreamcast, PS2 et GBA.
+
+Les principaux épisodes suivants sont Silent Scope 2 (2000, Arcade), Silent Scope EX (2001, Arcade), Silent Scope 3 (2002, PS2) et Silent Scope Complete (2004, Xbox), qui compile les jeux précédents avec du contenu ajouté. La série reste surtout connue pour sa borne dédiée avec fusil de sniper et son jeu centré sur le zoom.</CustomColDescription>
+
+<CustomColDescription lang="es">Silent Scope es la serie de sniper shooters de KONAMI, construida en torno al disparo de precisión con un rifle con mira montada, en lugar de la acción run-and-gun tradicional. Comenzó con Silent Scope (1999, Arcade, Konami Hornet), y luego llegó a Dreamcast, PS2 y GBA.
+
+Las secuelas principales son Silent Scope 2 (2000, Arcade), Silent Scope EX (2001, Arcade), Silent Scope 3 (2002, PS2) y Silent Scope Complete (2004, Xbox), que recopila los juegos anteriores con contenido añadido. La serie es conocida sobre todo por su cabina dedicada de francotirador y su juego basado en la mira con zoom.</CustomColDescription>
+
+<CustomColDescription lang="it">Silent Scope è la serie di sniper shooter di KONAMI, costruita attorno al tiro di precisione attraverso un fucile con mirino montato invece della classica azione run-and-gun. Iniziò con Silent Scope (1999, Arcade, Konami Hornet), per poi arrivare su Dreamcast, PS2 e GBA.
+
+I principali seguiti sono Silent Scope 2 (2000, Arcade), Silent Scope EX (2001, Arcade), Silent Scope 3 (2002, PS2) e Silent Scope Complete (2004, Xbox), che raccoglie i giochi precedenti con contenuti aggiuntivi. La serie è ricordata soprattutto per il cabinato dedicato da cecchino e per il gameplay basato sullo zoom del mirino.</CustomColDescription>
+
+<CustomColDescription lang="pt">Silent Scope é a série de sniper shooters da KONAMI, construída em torno de tiros de precisão com uma espingarda de mira montada, em vez da ação run-and-gun tradicional. Começou com Silent Scope (1999, Arcade, Konami Hornet), chegando depois a Dreamcast, PS2 e GBA.
+
+As principais continuações são Silent Scope 2 (2000, Arcade), Silent Scope EX (2001, Arcade), Silent Scope 3 (2002, PS2) e Silent Scope Complete (2004, Xbox), que compila os jogos anteriores com conteúdo adicional. A série é mais conhecida pelo seu cabinet dedicado de sniper e pela jogabilidade centrada na mira com zoom.</CustomColDescription>
+
+<CustomColDescription lang="de">Silent Scope ist KONAMIs Sniper-Shooter-Reihe, die auf Präzisionsschüsse durch ein montiertes Zielfernrohr statt auf klassische Run-and-Gun-Action setzt. Sie begann mit Silent Scope (1999, Arcade, Konami Hornet) und erschien später auch für Dreamcast, PS2 und GBA.
+
+Die wichtigsten Fortsetzungen sind Silent Scope 2 (2000, Arcade), Silent Scope EX (2001, Arcade), Silent Scope 3 (2002, PS2) und Silent Scope Complete (2004, Xbox), das die früheren Spiele mit zusätzlichen Inhalten zusammenfasst. Bekannt ist die Reihe vor allem für ihren speziellen Sniper-Automaten und das Spielen mit Zoom-Visier.</CustomColDescription>
+
+<CustomColDescription lang="ru">Silent Scope - это серия sniper shooter от KONAMI, построенная вокруг точной стрельбы через установленный оптический прицел, а не стандартного run-and-gun экшена. Серия началась с Silent Scope (1999, Arcade, Konami Hornet), а затем вышла на Dreamcast, PS2 и GBA.
+
+Основными продолжениями стали Silent Scope 2 (2000, Arcade), Silent Scope EX (2001, Arcade), Silent Scope 3 (2002, PS2) и Silent Scope Complete (2004, Xbox), которая объединяет ранние игры с дополнительным контентом. Серия наиболее известна своей специальной снайперской кабиной и механикой игры через зум-прицел.</CustomColDescription>
+
+<CustomColDescription lang="pl">Silent Scope to seria sniper shooterów od KONAMI, oparta na precyzyjnym strzelaniu przez zamontowaną lunetę karabinu zamiast klasycznej akcji run-and-gun. Zaczęła się od Silent Scope (1999, Arcade, Konami Hornet), a później trafiła na Dreamcast, PS2 i GBA.
+
+Główne kontynuacje to Silent Scope 2 (2000, Arcade), Silent Scope EX (2001, Arcade), Silent Scope 3 (2002, PS2) oraz Silent Scope Complete (2004, Xbox), które zbiera wcześniejsze gry i dodaje nową zawartość. Seria jest najbardziej znana z dedykowanego automatu snajperskiego i rozgrywki opartej na przybliżeniu lunety.</CustomColDescription>
+
+<CustomColDescription lang="ja">Silent Scopeは、通常のrun-and-gun actionではなく、搭載されたライフルスコープを使った精密射撃を軸にしたKONAMIのsniper shooterシリーズである。始まりはSilent Scope (1999, Arcade, Konami Hornet)で、その後Dreamcast、PS2、GBAへ展開された。
+
+主な続編はSilent Scope 2 (2000, Arcade)、Silent Scope EX (2001, Arcade)、Silent Scope 3 (2002, PS2)、そして追加要素付きで過去作をまとめたSilent Scope Complete (2004, Xbox)である。このシリーズは、専用のスナイパー筐体とズームスコープを使ったプレイで特によく知られている。</CustomColDescription>
+
+</variables>
+</theme>

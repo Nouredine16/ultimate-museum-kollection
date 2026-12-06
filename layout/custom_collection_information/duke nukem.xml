@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Duke Nukem</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Apogee Software</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Duke Nukem is an action shooter name built around alien invasions, swaggering anti-hero attitude, and the shift from early side-scrolling action to first-person shooting. It is mainly known for Duke Nukem (1991) on DOS, Duke Nukem II (1993) on DOS, Duke Nukem 3D (1996) on DOS, later on PS1, Saturn, N64, and other ports, Duke Nukem: Time to Kill (1998) on PS1, Duke Nukem: Manhattan Project (2002) on Windows, and Duke Nukem Forever (2011) on Windows, PS3, and Xbox 360.
+
+The name stays especially tied to Duke Nukem 3D and its late-1990s spin-offs, while the earlier games established the character in 2D and later releases pushed him into 3D console action and long-delayed comeback territory.</CustomColDescription>
+
+<CustomColDescription lang="pl">Duke Nukem to nazwa action shootera oparta na inwazjach obcych, zadziornym stylu antybohatera i przejściu od wczesnej akcji side-scrolling do strzelania z perspektywy pierwszej osoby. Najbardziej znana jest z Duke Nukem (1991) na DOS, Duke Nukem II (1993) na DOS, Duke Nukem 3D (1996) na DOS, później także na PS1, Saturnie, N64 i w innych portach, Duke Nukem: Time to Kill (1998) na PS1, Duke Nukem: Manhattan Project (2002) na Windows oraz Duke Nukem Forever (2011) na Windows, PS3 i Xbox 360.
+
+Nazwa pozostaje szczególnie związana z Duke Nukem 3D i jego spin-offami z końca lat 90., podczas gdy wcześniejsze gry ustanowiły postać w 2D, a późniejsze odsłony przeniosły ją do akcji 3D na konsolach i do długo odkładanego powrotu.</CustomColDescription>
+
+<CustomColDescription lang="ru">Duke Nukem - это название action shooter, построенное вокруг вторжений пришельцев, вызывающей манеры антигероя и перехода от раннего side-scrolling-экшена к шутеру от первого лица. Оно прежде всего известно по Duke Nukem (1991) на DOS, Duke Nukem II (1993) на DOS, Duke Nukem 3D (1996) на DOS, позже также на PS1, Saturn, N64 и других портах, Duke Nukem: Time to Kill (1998) на PS1, Duke Nukem: Manhattan Project (2002) на Windows и Duke Nukem Forever (2011) на Windows, PS3 и Xbox 360.
+
+Это имя особенно тесно связано с Duke Nukem 3D и его spin-off-играми конца 1990-х, тогда как ранние части утвердили персонажа в 2D, а более поздние релизы перенесли его в 3D-консольный экшен и в сферу долгожданного возвращения.</CustomColDescription>
+
+<CustomColDescription lang="es">Duke Nukem es un nombre de action shooter construido alrededor de invasiones alienígenas, la actitud fanfarrona de un antihéroe y el paso de la acción side-scrolling temprana al disparo en primera persona. Es conocido sobre todo por Duke Nukem (1991) en DOS, Duke Nukem II (1993) en DOS, Duke Nukem 3D (1996) en DOS, más tarde también en PS1, Saturn, N64 y otros ports, Duke Nukem: Time to Kill (1998) en PS1, Duke Nukem: Manhattan Project (2002) en Windows, y Duke Nukem Forever (2011) en Windows, PS3 y Xbox 360.
+
+El nombre sigue especialmente ligado a Duke Nukem 3D y a sus spin-offs de finales de los años 90, mientras que los juegos anteriores establecieron al personaje en 2D y los posteriores lo llevaron hacia la acción 3D en consolas y a un territorio de regreso largamente retrasado.</CustomColDescription>
+
+<CustomColDescription lang="de">Duke Nukem ist ein Action-Shooter-Name, der auf Alien-Invasionen, der großspurigen Antihelden-Attitüde und dem Übergang von früher Side-Scrolling-Action zu Ego-Shooter-Spielweise aufbaut. Bekannt ist er vor allem durch Duke Nukem (1991) für DOS, Duke Nukem II (1993) für DOS, Duke Nukem 3D (1996) für DOS, später auch für PS1, Saturn, N64 und weitere Portierungen, Duke Nukem: Time to Kill (1998) für PS1, Duke Nukem: Manhattan Project (2002) für Windows sowie Duke Nukem Forever (2011) für Windows, PS3 und Xbox 360.
+
+Der Name bleibt besonders eng mit Duke Nukem 3D und seinen Spin-offs der späten 1990er Jahre verbunden, während die früheren Spiele die Figur in 2D etablierten und spätere Veröffentlichungen ihn in 3D-Konsolen-Action und in ein Terrain des lange verzögerten Comebacks führten.</CustomColDescription>
+
+<CustomColDescription lang="fr">Duke Nukem est un nom de action shooter fondé sur les invasions extraterrestres, l’attitude bravache d’un anti-héros et le passage de l’action side-scrolling des débuts au tir à la première personne. Il est surtout connu pour Duke Nukem (1991) sur DOS, Duke Nukem II (1993) sur DOS, Duke Nukem 3D (1996) sur DOS, puis sur PS1, Saturn, N64 et d’autres portages, Duke Nukem: Time to Kill (1998) sur PS1, Duke Nukem: Manhattan Project (2002) sur Windows, et Duke Nukem Forever (2011) sur Windows, PS3 et Xbox 360.
+
+Le nom reste particulièrement lié à Duke Nukem 3D et à ses spin-offs de la fin des années 1990, tandis que les premiers jeux ont installé le personnage en 2D et que les sorties plus tardives l’ont poussé vers l’action 3D sur consoles et un retour longtemps retardé.</CustomColDescription>
+
+<CustomColDescription lang="it">Duke Nukem è un nome action shooter costruito attorno a invasioni aliene, all’atteggiamento spaccone da anti-eroe e al passaggio dalla prima azione side-scrolling agli spari in prima persona. È conosciuto soprattutto per Duke Nukem (1991) su DOS, Duke Nukem II (1993) su DOS, Duke Nukem 3D (1996) su DOS, più tardi anche su PS1, Saturn, N64 e altri porting, Duke Nukem: Time to Kill (1998) su PS1, Duke Nukem: Manhattan Project (2002) su Windows, e Duke Nukem Forever (2011) su Windows, PS3 e Xbox 360.
+
+Il nome resta particolarmente legato a Duke Nukem 3D e ai suoi spin-off di fine anni 90, mentre i giochi precedenti hanno stabilito il personaggio in 2D e le uscite successive lo hanno portato verso l’azione 3D su console e nel territorio del ritorno a lungo rimandato.</CustomColDescription>
+
+<CustomColDescription lang="pt">Duke Nukem é um nome de action shooter construído em torno de invasões alienígenas, da atitude fanfarrona de um anti-herói e da passagem da ação side-scrolling inicial para o tiro na primeira pessoa. É principalmente conhecido por Duke Nukem (1991) em DOS, Duke Nukem II (1993) em DOS, Duke Nukem 3D (1996) em DOS, mais tarde também em PS1, Saturn, N64 e outros ports, Duke Nukem: Time to Kill (1998) na PS1, Duke Nukem: Manhattan Project (2002) em Windows, e Duke Nukem Forever (2011) em Windows, PS3 e Xbox 360.
+
+O nome mantém-se especialmente ligado a Duke Nukem 3D e aos seus spin-offs do final dos anos 90, enquanto os jogos anteriores estabeleceram a personagem em 2D e os lançamentos posteriores empurraram-no para a ação 3D em consolas e para um território de regresso longamente adiado.</CustomColDescription>
+
+<CustomColDescription lang="nl">Duke Nukem is een action shooter-naam die draait om buitenaardse invasies, een opschepperige antiheldhouding en de verschuiving van vroege side-scrolling-actie naar first-person shooting. De naam is vooral bekend van Duke Nukem (1991) op DOS, Duke Nukem II (1993) op DOS, Duke Nukem 3D (1996) op DOS, later ook op PS1, Saturn, N64 en andere ports, Duke Nukem: Time to Kill (1998) op PS1, Duke Nukem: Manhattan Project (2002) op Windows, en Duke Nukem Forever (2011) op Windows, PS3 en Xbox 360.
+
+De naam blijft vooral verbonden met Duke Nukem 3D en zijn spin-offs uit de late jaren 90, terwijl de eerdere games het personage in 2D vestigden en latere releases hem naar 3D-consoleactie en een lang uitgestelde comeback brachten.</CustomColDescription>
+
+<CustomColDescription lang="ja">Duke Nukemは、エイリアン侵略、ふてぶてしいアンチヒーロー像、そして初期のside-scrolling actionから一人称shooterへの移行を軸にしたaction shooter名義です。代表作はDOSのDuke Nukem (1991)、DOSのDuke Nukem II (1993)、DOSのDuke Nukem 3D (1996)、その後のPS1、Saturn、N64などへの移植、PS1のDuke Nukem: Time to Kill (1998)、WindowsのDuke Nukem: Manhattan Project (2002)、そしてWindows、PS3、Xbox 360のDuke Nukem Forever (2011)です。
+
+この名前は特にDuke Nukem 3Dと1990年代後半のspin-off群と強く結びついており、初期作品が2Dでキャラクター像を確立し、その後の作品が3Dコンソールアクションと長い開発延期の末の復帰へとつなげました。</CustomColDescription>
+
+</variables>
+</theme>

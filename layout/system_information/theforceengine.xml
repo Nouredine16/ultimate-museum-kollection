@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Force Engine is an open-source game engine designed to run classic Star Wars games such as Jedi Knight: Dark Forces and Jedi Knight II: Jedi Outcast on modern platforms. The engine retains the essence of the original games, while enabling mods, control customization and improved gameplay fluidity.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">The Force Engine est un moteur de jeu open-source conçu pour exécuter des jeux classiques Star Wars tels que Jedi Knight: Dark Forces et Jedi Knight II: Jedi Outcast sur des plateformes modernes. Le moteur conserve l’essence des jeux originaux, tout en permettant l’ajout de mods, la personnalisation des contrôles et une meilleure fluidité du gameplay.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">The Force Engine es un motor de juego de código abierto diseñado para ejecutar juegos clásicos de Star Wars como Jedi Knight: Dark Forces y Jedi Knight II: Jedi Outcast en plataformas modernas. El motor conserva la esencia de los juegos originales, al tiempo que permite mods, personalización de controles y una mejor fluidez en el gameplay.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">The Force Engine ist eine Open-Source-Spiel-Engine, die entwickelt wurde, um klassische Star Wars-Spiele wie Jedi Knight: Dark Forces und Jedi Knight II: Jedi Outcast auf modernen Plattformen auszuführen. Die Engine bewahrt die Essenz der Originalspiele und ermöglicht gleichzeitig Mods, Anpassungen der Steuerung und eine verbesserte Spiel-Flüssigkeit.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">The Force Engine è un motore di gioco open-source progettato per eseguire giochi classici di Star Wars come Jedi Knight: Dark Forces e Jedi Knight II: Jedi Outcast su piattaforme moderne. Il motore conserva l’essenza dei giochi originali, consentendo allo stesso tempo mod, personalizzazione dei controlli e una maggiore fluidità di gioco.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">The Force Engine é um motor de jogo open-source projetado para executar jogos clássicos de Star Wars como Jedi Knight: Dark Forces e Jedi Knight II: Jedi Outcast em plataformas modernas. O motor mantém a essência dos jogos originais, ao mesmo tempo que permite mods, personalização de controles e melhor fluidez de jogabilidade.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">The Force Engine — это игровой движок с открытым исходным кодом, предназначенный для запуска классических игр Star Wars, таких как Jedi Knight: Dark Forces и Jedi Knight II: Jedi Outcast, на современных платформах. Движок сохраняет дух оригинальных игр, одновременно позволяя использовать моды, настраивать управление и улучшать плавность игрового процесса.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">The Force Engine to silnik gier open-source zaprojektowany do uruchamiania klasycznych gier Star Wars, takich jak Jedi Knight: Dark Forces oraz Jedi Knight II: Jedi Outcast, na nowoczesnych platformach. Silnik zachowuje esencję oryginalnych gier, umożliwiając jednocześnie korzystanie z modów, dostosowanie sterowania oraz poprawę płynności rozgrywki.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">The Force Engine is een open-source game-engine die is ontworpen om klassieke Star Wars-games zoals Jedi Knight: Dark Forces en Jedi Knight II: Jedi Outcast op moderne platforms te draaien. De engine behoudt de essentie van de originele games en maakt tegelijkertijd mods, aanpassing van besturing en verbeterde gameplay-vloeiendheid mogelijk.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">The Force Engineは、Jedi Knight: Dark ForcesやJedi Knight II: Jedi OutcastなどのクラシックなStar Warsゲームを現代のプラットフォームで動作させるために設計されたオープンソースのゲームエンジンです。このエンジンはオリジナル作品の本質を保ちながら、MODの追加、操作のカスタマイズ、そしてゲームプレイの滑らかさの向上を可能にします。</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">The Force Engine est un moteur de jeu open-source conçu pour faire tourner les jeux Star Wars classiques comme Jedi Knight: Dark Forces et Jedi Knight II: Jedi Outcast sur des plateformes modernes. Le moteur conserve l'essence des jeux originaux tout en permettant des mods, une personnalisation des contrôles et une meilleure fluidité de jeu.</SystemDescription>
+
+</variables>
+</theme>

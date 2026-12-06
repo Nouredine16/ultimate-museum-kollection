@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>The Visual Memory Unit (VMU) is a memory card and portable mini-game device developed by SEGA for the Dreamcast. Released in Japan as the Visual Memory, it fits into a Dreamcast controller and displays game information on its LCD screen, including private information that other players cannot see.
+
+Away from the console, the VMU can manage saved files and run mini-games downloaded from compatible Dreamcast titles. In Sonic Adventure, players can take a Chao with them, care for it, and play with it on the VMU. Two units can also connect to exchange data or play against each other.
+
+Technical specifications:
+&#160;&#160;&#160;&#160; - Processor: Sanyo LC8670 8-bit CPU
+&#160;&#160;&#160;&#160; - Memory: 128 KB flash memory; 200 blocks available for saves and applications
+&#160;&#160;&#160;&#160; - Display: monochrome LCD, 48 × 32 pixels
+&#160;&#160;&#160;&#160; - Controls: directional pad, A and B buttons, sleep and reset buttons
+&#160;&#160;&#160;&#160; - Audio: built-in speaker
+&#160;&#160;&#160;&#160; - Power: two CR2032 batteries
+
+Notable games with VMU features:
+&#160;&#160;&#160;&#160; - Sonic Adventure (1998)
+&#160;&#160;&#160;&#160; - Power Stone (1999)
+&#160;&#160;&#160;&#160; - SEGA GT (1999)
+&#160;&#160;&#160;&#160; - Sonic Adventure 2 (2001)
+
+Sony’s PocketStation was the VMU’s closest competing device, but it was released only in Japan. The VMU was also sold in North America and Europe.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">La Visual Memory Unit (VMU) est une carte mémoire et un appareil portable de mini-jeux développé par SEGA pour la Dreamcast. Commercialisée au Japon sous le nom Visual Memory, elle s’insère dans une manette Dreamcast et affiche des informations de jeu sur son écran LCD, notamment des informations privées invisibles aux autres joueurs.
+
+Déconnectée de la console, la VMU permet de gérer les sauvegardes et de lancer des mini-jeux téléchargés depuis des jeux Dreamcast compatibles. Dans Sonic Adventure, les joueurs peuvent emporter un Chao, s’en occuper et jouer avec lui sur la VMU. Deux unités peuvent aussi se connecter pour échanger des données ou s’affronter.
+
+Caractéristiques techniques :
+&#160;&#160;&#160;&#160; - Processeur : Sanyo LC8670 8 bits
+&#160;&#160;&#160;&#160; - Mémoire : mémoire flash de 128 Ko ; 200 blocs disponibles pour les sauvegardes et les applications
+&#160;&#160;&#160;&#160; - Écran : LCD monochrome de 48 × 32 pixels
+&#160;&#160;&#160;&#160; - Commandes : croix directionnelle, boutons A et B, boutons de veille et de réinitialisation
+&#160;&#160;&#160;&#160; - Audio : haut-parleur intégré
+&#160;&#160;&#160;&#160; - Alimentation : deux piles CR2032
+
+Jeux notables utilisant la VMU :
+&#160;&#160;&#160;&#160; - Sonic Adventure (1998)
+&#160;&#160;&#160;&#160; - Power Stone (1999)
+&#160;&#160;&#160;&#160; - SEGA GT (1999)
+&#160;&#160;&#160;&#160; - Sonic Adventure 2 (2001)
+
+La PocketStation de Sony était l’appareil concurrent le plus proche de la VMU, mais elle n’est sortie qu’au Japon. La VMU a également été commercialisée en Amérique du Nord et en Europe.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Die Visual Memory Unit (VMU) ist eine von SEGA für die Dreamcast entwickelte Speicherkarte und ein tragbares Mini-Spielgerät. In Japan wurde sie als Visual Memory veröffentlicht. Sie wird in einen Dreamcast-Controller eingesetzt und zeigt Spielinformationen auf ihrem LCD-Bildschirm an, darunter private Informationen, die andere Spieler nicht sehen können.
+
+Außerhalb der Konsole kann die VMU gespeicherte Dateien verwalten und Mini-Spiele ausführen, die von kompatiblen Dreamcast-Spielen übertragen wurden. In Sonic Adventure können Spieler einen Chao mitnehmen, sich um ihn kümmern und auf der VMU mit ihm spielen. Zwei Geräte lassen sich außerdem verbinden, um Daten auszutauschen oder gegeneinander zu spielen.
+
+Technische Daten:
+&#160;&#160;&#160;&#160; - Prozessor: 8-Bit-CPU Sanyo LC8670
+&#160;&#160;&#160;&#160; - Speicher: 128 KB Flash-Speicher; 200 Blöcke für Spielstände und Anwendungen verfügbar
+&#160;&#160;&#160;&#160; - Bildschirm: monochromes LCD mit 48 × 32 Pixeln
+&#160;&#160;&#160;&#160; - Bedienelemente: Steuerkreuz, A- und B-Tasten sowie Schlaf- und Reset-Taste
+&#160;&#160;&#160;&#160; - Audio: integrierter Lautsprecher
+&#160;&#160;&#160;&#160; - Stromversorgung: zwei CR2032-Batterien
+
+Bemerkenswerte Spiele mit VMU-Funktionen:
+&#160;&#160;&#160;&#160; - Sonic Adventure (1998)
+&#160;&#160;&#160;&#160; - Power Stone (1999)
+&#160;&#160;&#160;&#160; - SEGA GT (1999)
+&#160;&#160;&#160;&#160; - Sonic Adventure 2 (2001)
+
+Sonys PocketStation war das ähnlichste Konkurrenzgerät zur VMU, wurde jedoch nur in Japan veröffentlicht. Die VMU wurde auch in Nordamerika und Europa verkauft.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">La Visual Memory Unit (VMU) es una tarjeta de memoria y un dispositivo portátil de minijuegos desarrollado por SEGA para Dreamcast. Lanzada en Japón como Visual Memory, se conecta a un mando de Dreamcast y muestra información del juego en su pantalla LCD, incluidos datos privados que los demás jugadores no pueden ver.
+
+Fuera de la consola, la VMU permite administrar archivos guardados y ejecutar minijuegos descargados de títulos compatibles de Dreamcast. En Sonic Adventure, los jugadores pueden llevarse un Chao, cuidarlo y jugar con él en la VMU. También es posible conectar dos unidades para intercambiar datos o competir entre sí.
+
+Especificaciones técnicas:
+&#160;&#160;&#160;&#160; - Procesador: CPU Sanyo LC8670 de 8 bits
+&#160;&#160;&#160;&#160; - Memoria: memoria flash de 128 KB; 200 bloques disponibles para partidas guardadas y aplicaciones
+&#160;&#160;&#160;&#160; - Pantalla: LCD monocroma de 48 × 32 píxeles
+&#160;&#160;&#160;&#160; - Controles: cruceta, botones A y B, botones de suspensión y reinicio
+&#160;&#160;&#160;&#160; - Audio: altavoz integrado
+&#160;&#160;&#160;&#160; - Alimentación: dos pilas CR2032
+
+Juegos destacados con funciones para la VMU:
+&#160;&#160;&#160;&#160; - Sonic Adventure (1998)
+&#160;&#160;&#160;&#160; - Power Stone (1999)
+&#160;&#160;&#160;&#160; - SEGA GT (1999)
+&#160;&#160;&#160;&#160; - Sonic Adventure 2 (2001)
+
+La PocketStation de Sony fue el dispositivo competidor más parecido a la VMU, pero solo se comercializó en Japón. La VMU también se vendió en Norteamérica y Europa.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">La Visual Memory Unit (VMU) è una scheda di memoria e un dispositivo portatile per minigiochi sviluppato da SEGA per Dreamcast. In Giappone fu distribuita con il nome Visual Memory. Si inserisce in un controller Dreamcast e mostra informazioni di gioco sul display LCD, comprese informazioni private che gli altri giocatori non possono vedere.
+
+Lontano dalla console, la VMU consente di gestire i file di salvataggio e avviare minigiochi scaricati dai titoli Dreamcast compatibili. In Sonic Adventure, i giocatori possono portare con sé un Chao, prendersene cura e giocarci sulla VMU. È inoltre possibile collegare due unità per scambiare dati o sfidarsi.
+
+Specifiche tecniche:
+&#160;&#160;&#160;&#160; - Processore: CPU Sanyo LC8670 a 8 bit
+&#160;&#160;&#160;&#160; - Memoria: memoria flash da 128 KB; 200 blocchi disponibili per salvataggi e applicazioni
+&#160;&#160;&#160;&#160; - Display: LCD monocromatico da 48 × 32 pixel
+&#160;&#160;&#160;&#160; - Comandi: croce direzionale, pulsanti A e B, pulsanti di sospensione e ripristino
+&#160;&#160;&#160;&#160; - Audio: altoparlante integrato
+&#160;&#160;&#160;&#160; - Alimentazione: due batterie CR2032
+
+Giochi notevoli con funzioni VMU:
+&#160;&#160;&#160;&#160; - Sonic Adventure (1998)
+&#160;&#160;&#160;&#160; - Power Stone (1999)
+&#160;&#160;&#160;&#160; - SEGA GT (1999)
+&#160;&#160;&#160;&#160; - Sonic Adventure 2 (2001)
+
+La PocketStation di Sony era il dispositivo concorrente più simile alla VMU, ma fu distribuita solo in Giappone. La VMU fu venduta anche in Nord America e in Europa.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">A Visual Memory Unit (VMU) é um cartão de memória e um dispositivo portátil de minijogos desenvolvido pela SEGA para o Dreamcast. Lançada no Japão como Visual Memory, ela se conecta a um controle do Dreamcast e exibe informações do jogo em sua tela LCD, incluindo dados privados que os outros jogadores não conseguem ver.
+
+Fora do console, a VMU permite gerenciar arquivos salvos e executar minijogos transferidos de títulos compatíveis do Dreamcast. Em Sonic Adventure, os jogadores podem levar um Chao consigo, cuidar dele e jogar com ele na VMU. Duas unidades também podem ser conectadas para trocar dados ou competir entre si.
+
+Especificações técnicas:
+&#160;&#160;&#160;&#160; - Processador: CPU Sanyo LC8670 de 8 bits
+&#160;&#160;&#160;&#160; - Memória: memória flash de 128 KB; 200 blocos disponíveis para jogos salvos e aplicativos
+&#160;&#160;&#160;&#160; - Tela: LCD monocromático de 48 × 32 pixels
+&#160;&#160;&#160;&#160; - Controles: direcional, botões A e B, botões de suspensão e reinicialização
+&#160;&#160;&#160;&#160; - Áudio: alto-falante integrado
+&#160;&#160;&#160;&#160; - Alimentação: duas baterias CR2032
+
+Jogos notáveis com recursos para VMU:
+&#160;&#160;&#160;&#160; - Sonic Adventure (1998)
+&#160;&#160;&#160;&#160; - Power Stone (1999)
+&#160;&#160;&#160;&#160; - SEGA GT (1999)
+&#160;&#160;&#160;&#160; - Sonic Adventure 2 (2001)
+
+A PocketStation da Sony era o dispositivo concorrente mais parecido com a VMU, mas foi lançada somente no Japão. A VMU também foi vendida na América do Norte e na Europa.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Visual Memory Unit (VMU) — карта памяти и портативное устройство для мини-игр, разработанное SEGA для Dreamcast. В Японии она выпускалась под названием Visual Memory. Устройство вставляется в контроллер Dreamcast и отображает игровую информацию на ЖК-экране, включая сведения, скрытые от других игроков.
+
+Вне консоли VMU позволяет управлять файлами сохранений и запускать мини-игры, загруженные из совместимых игр Dreamcast. В Sonic Adventure игроки могут взять с собой Чао, ухаживать за ним и играть с ним на VMU. Два устройства также можно соединить для обмена данными или состязаний.
+
+Технические характеристики:
+&#160;&#160;&#160;&#160; - Процессор: 8-разрядный Sanyo LC8670
+&#160;&#160;&#160;&#160; - Память: 128 КБ флеш-памяти; 200 блоков доступны для сохранений и приложений
+&#160;&#160;&#160;&#160; - Дисплей: монохромный ЖК-экран, 48 × 32 пикселя
+&#160;&#160;&#160;&#160; - Управление: крестовина, кнопки A и B, кнопки сна и сброса
+&#160;&#160;&#160;&#160; - Звук: встроенный динамик
+&#160;&#160;&#160;&#160; - Питание: две батарейки CR2032
+
+Заметные игры с функциями VMU:
+&#160;&#160;&#160;&#160; - Sonic Adventure (1998)
+&#160;&#160;&#160;&#160; - Power Stone (1999)
+&#160;&#160;&#160;&#160; - SEGA GT (1999)
+&#160;&#160;&#160;&#160; - Sonic Adventure 2 (2001)
+
+PocketStation от Sony была ближайшим аналогом VMU среди конкурирующих устройств, но выпускалась только в Японии. VMU также продавалась в Северной Америке и Европе.</SystemDescription>
+
+
+</variables>
+</theme>

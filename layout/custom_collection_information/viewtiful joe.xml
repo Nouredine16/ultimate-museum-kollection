@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Viewtiful Joe</CustomColName>
+
+<CustomColReleaseDate>2003</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Viewtiful Joe is a Capcom action series created by Clover Studio, mixing side-scrolling beat 'em up combat with comic-book staging and movie-inspired VFX powers. It began with Viewtiful Joe (2003, GameCube, PS2), followed by Viewtiful Joe 2 (2004, GameCube, PS2).
+
+The series also expanded with Viewtiful Joe: Red Hot Rumble (2005, GameCube, PSP) and Viewtiful Joe: Double Trouble! (2005, DS), keeping its stylized cel-shaded look and fast rhythm while adapting the formula to multiplayer and portable formats.</CustomColDescription>
+
+<CustomColDescription lang="fr">Viewtiful Joe est une série d'action de Capcom créée par Clover Studio, mêlant combat beat 'em up en défilement horizontal, mise en scène de comic-book et pouvoirs VFX inspirés du cinéma. Elle débute avec Viewtiful Joe (2003, GameCube, PS2), suivi de Viewtiful Joe 2 (2004, GameCube, PS2).
+
+La série s'étend aussi avec Viewtiful Joe: Red Hot Rumble (2005, GameCube, PSP) et Viewtiful Joe: Double Trouble! (2005, DS), en gardant son style cel-shading très marqué et son rythme rapide, tout en adaptant la formule au multijoueur et aux formats portables.</CustomColDescription>
+
+<CustomColDescription lang="es">Viewtiful Joe es una serie de acción de Capcom creada por Clover Studio, que mezcla combate beat 'em up de desplazamiento lateral con puesta en escena de cómic y poderes VFX inspirados en el cine. Comenzó con Viewtiful Joe (2003, GameCube, PS2), seguido de Viewtiful Joe 2 (2004, GameCube, PS2).
+
+La serie también se amplió con Viewtiful Joe: Red Hot Rumble (2005, GameCube, PSP) y Viewtiful Joe: Double Trouble! (2005, DS), manteniendo su marcado aspecto cel-shading y su ritmo rápido mientras adaptaba la fórmula al multijugador y a los formatos portátiles.</CustomColDescription>
+
+<CustomColDescription lang="it">Viewtiful Joe è una serie d'azione di Capcom creata da Clover Studio, che unisce combattimenti beat 'em up a scorrimento laterale, messa in scena da comic-book e poteri VFX ispirati al cinema. Inizia con Viewtiful Joe (2003, GameCube, PS2), seguito da Viewtiful Joe 2 (2004, GameCube, PS2).
+
+La serie si è ampliata anche con Viewtiful Joe: Red Hot Rumble (2005, GameCube, PSP) e Viewtiful Joe: Double Trouble! (2005, DS), mantenendo il suo stile cel-shading marcato e il ritmo veloce, adattando la formula al multiplayer e ai formati portatili.</CustomColDescription>
+
+<CustomColDescription lang="pt">Viewtiful Joe é uma série de ação da Capcom criada pela Clover Studio, misturando combate beat 'em up de deslocamento lateral com encenação de comic-book e poderes VFX inspirados no cinema. Começou com Viewtiful Joe (2003, GameCube, PS2), seguido por Viewtiful Joe 2 (2004, GameCube, PS2).
+
+A série também se expandiu com Viewtiful Joe: Red Hot Rumble (2005, GameCube, PSP) e Viewtiful Joe: Double Trouble! (2005, DS), mantendo o seu visual cel-shading estilizado e ritmo rápido enquanto adaptava a fórmula ao multijogador e aos formatos portáteis.</CustomColDescription>
+
+<CustomColDescription lang="de">Viewtiful Joe ist eine Action-Serie von Capcom, entwickelt von Clover Studio, die seitlich scrollende Beat-'em-up-Kämpfe mit Comic-Inszenierung und filmisch inspirierten VFX-Kräften verbindet. Sie begann mit Viewtiful Joe (2003, GameCube, PS2), gefolgt von Viewtiful Joe 2 (2004, GameCube, PS2).
+
+Die Serie wurde außerdem mit Viewtiful Joe: Red Hot Rumble (2005, GameCube, PSP) und Viewtiful Joe: Double Trouble! (2005, DS) erweitert, wobei sie ihren stilisierten Cel-Shading-Look und ihr schnelles Tempo beibehielt und die Formel an Multiplayer- und Handheld-Formate anpasste.</CustomColDescription>
+
+<CustomColDescription lang="ru">Viewtiful Joe - это экшен-серия Capcom, созданная Clover Studio, сочетающая боковой beat 'em up, постановку в духе комиксов и вдохновленные кино способности VFX. Она началась с Viewtiful Joe (2003, GameCube, PS2), за которым последовал Viewtiful Joe 2 (2004, GameCube, PS2).
+
+Серия также расширилась за счет Viewtiful Joe: Red Hot Rumble (2005, GameCube, PSP) и Viewtiful Joe: Double Trouble! (2005, DS), сохранив выразительный cel-shaded стиль и быстрый ритм, но адаптировав формулу к мультиплееру и портативным форматам.</CustomColDescription>
+
+<CustomColDescription lang="pl">Viewtiful Joe to seria akcji Capcom stworzona przez Clover Studio, łącząca boczne walki beat 'em up z komiksową inscenizacją i filmowymi mocami VFX. Rozpoczęła się od Viewtiful Joe (2003, GameCube, PS2), po którym ukazało się Viewtiful Joe 2 (2004, GameCube, PS2).
+
+Seria rozwinęła się także przez Viewtiful Joe: Red Hot Rumble (2005, GameCube, PSP) i Viewtiful Joe: Double Trouble! (2005, DS), zachowując swój stylizowany wygląd cel-shading i szybkie tempo, a jednocześnie dostosowując formułę do multiplayera i formatów przenośnych.</CustomColDescription>
+
+<CustomColDescription lang="ja">Viewtiful Joeは、Clover Studioが制作したCapcomのアクションシリーズで、横スクロールのbeat 'em upアクション、コミック風の演出、映画に着想を得たVFX能力を組み合わせている。Viewtiful Joe (2003, GameCube, PS2)から始まり、Viewtiful Joe 2 (2004, GameCube, PS2)へ続いた。
+
+シリーズはViewtiful Joe: Red Hot Rumble (2005, GameCube, PSP)とViewtiful Joe: Double Trouble! (2005, DS)にも広がり、特徴的なcel-shaded表現と速いテンポを保ちながら、マルチプレイや携帯機向けに形式を変えた。</CustomColDescription>
+
+</variables>
+</theme>

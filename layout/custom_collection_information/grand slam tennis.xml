@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Grand Slam Tennis</CustomColName>
+
+<CustomColReleaseDate>2009</CustomColReleaseDate>
+
+<CustomColManufacturer>EA Sports</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Grand Slam Tennis is EA Sports' tennis series built around all four Grand Slam tournaments, mixing licensed players, motion controls and a more accessible style than most tennis sims. It began with Grand Slam Tennis (2009) on Wii, then continued with Grand Slam Tennis 2 (2012) on PS3 and Xbox 360.
+
+The series is especially known for its debut with Wii MotionPlus, its official Grand Slam presentation and its focus on licensed major tournaments. Even with only two main entries, the Wii original and Grand Slam Tennis 2 remain the core of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Grand Slam Tennis est la série de tennis de EA Sports, construite autour des quatre tournois du Grand Chelem, mêlant joueurs sous licence, contrôles par mouvements et style plus accessible que la plupart des simulations de tennis. Elle débute avec Grand Slam Tennis (2009) sur Wii, puis continue avec Grand Slam Tennis 2 (2012) sur PS3 et Xbox 360.
+
+La série est surtout connue pour ses débuts avec Wii MotionPlus, sa présentation officielle du Grand Chelem et son accent sur les grands tournois sous licence. Même avec seulement deux épisodes principaux, l'original sur Wii et Grand Slam Tennis 2 restent le cœur de la lignée.</CustomColDescription>
+
+<CustomColDescription lang="es">Grand Slam Tennis es la serie de tenis de EA Sports, construida alrededor de los cuatro torneos del Grand Slam, mezclando jugadores con licencia, controles por movimiento y un estilo más accesible que la mayoría de los simuladores de tenis. Comenzó con Grand Slam Tennis (2009) en Wii, y luego continuó con Grand Slam Tennis 2 (2012) en PS3 y Xbox 360.
+
+La serie es especialmente conocida por su debut con Wii MotionPlus, su presentación oficial del Grand Slam y su enfoque en los grandes torneos con licencia. Incluso con solo dos entregas principales, el original de Wii y Grand Slam Tennis 2 siguen siendo el núcleo de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">Grand Slam Tennis è la serie di tennis di EA Sports, costruita attorno ai quattro tornei del Grande Slam, mescolando giocatori su licenza, controlli di movimento e uno stile più accessibile rispetto alla maggior parte delle simulazioni di tennis. Iniziò con Grand Slam Tennis (2009) su Wii, poi continuò con Grand Slam Tennis 2 (2012) su PS3 e Xbox 360.
+
+La serie è soprattutto nota per il suo debutto con Wii MotionPlus, per la sua presentazione ufficiale del Grande Slam e per l'attenzione ai grandi tornei su licenza. Anche con soli due episodi principali, l'originale su Wii e Grand Slam Tennis 2 restano il cuore della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Grand Slam Tennis é a série de ténis da EA Sports, construída em torno dos quatro torneios do Grand Slam, misturando jogadores licenciados, controlos por movimento e um estilo mais acessível do que a maioria das simulações de ténis. Começou com Grand Slam Tennis (2009) na Wii, e depois continuou com Grand Slam Tennis 2 (2012) na PS3 e Xbox 360.
+
+A série é especialmente conhecida pela estreia com Wii MotionPlus, pela apresentação oficial do Grand Slam e pelo foco nos grandes torneios licenciados. Mesmo com apenas duas entradas principais, o original da Wii e Grand Slam Tennis 2 continuam a ser o núcleo da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Grand Slam Tennis ist die Tennis-Reihe von EA Sports, aufgebaut rund um alle vier Grand-Slam-Turniere und mit lizenzierten Spielern, Bewegungssteuerung und einem zugänglicheren Stil als die meisten Tennis-Simulationen. Sie begann mit Grand Slam Tennis (2009) auf Wii und wurde dann mit Grand Slam Tennis 2 (2012) auf PS3 und Xbox 360 fortgesetzt.
+
+Die Reihe ist besonders für ihr Debüt mit Wii MotionPlus, ihre offizielle Grand-Slam-Präsentation und ihren Fokus auf lizenzierte große Turniere bekannt. Auch mit nur zwei Haupteinträgen bleiben das Wii-Original und Grand Slam Tennis 2 der Kern der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="ru">Grand Slam Tennis - это теннисная серия EA Sports, построенная вокруг всех четырёх турниров Большого шлема и сочетающая лицензированных игроков, управление движением и более доступный стиль, чем у большинства теннисных симуляторов. Она началась с Grand Slam Tennis (2009) на Wii, а затем продолжилась в Grand Slam Tennis 2 (2012) на PS3 и Xbox 360.
+
+Серия особенно известна своим дебютом с Wii MotionPlus, официальной подачей турниров Большого шлема и акцентом на лицензированные крупные соревнования. Даже при наличии всего двух основных игр, оригинал на Wii и Grand Slam Tennis 2 остаются ядром этой линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Grand Slam Tennis to tenisowa seria EA Sports, zbudowana wokół wszystkich czterech turniejów Wielkiego Szlema, łącząca licencjonowanych zawodników, sterowanie ruchowe i bardziej przystępny styl niż większość symulacji tenisa. Zaczęła się od Grand Slam Tennis (2009) na Wii, a następnie była kontynuowana przez Grand Slam Tennis 2 (2012) na PS3 i Xbox 360.
+
+Seria jest szczególnie znana z debiutu z Wii MotionPlus, oficjalnej oprawy Wielkiego Szlema i skupienia na licencjonowanych największych turniejach. Nawet przy zaledwie dwóch głównych odsłonach, oryginał z Wii i Grand Slam Tennis 2 pozostają trzonem tej linii.</CustomColDescription>
+
+<CustomColDescription lang="nl">Grand Slam Tennis is de tennisreeks van EA Sports, opgebouwd rond alle vier de Grand-Slam-toernooien, met gelicentieerde spelers, bewegingsbesturing en een toegankelijkere stijl dan de meeste tennissimulaties. De reeks begon met Grand Slam Tennis (2009) op Wii en ging daarna verder met Grand Slam Tennis 2 (2012) op PS3 en Xbox 360.
+
+De serie staat vooral bekend om haar debuut met Wii MotionPlus, haar officiële Grand-Slam-presentatie en haar focus op gelicentieerde grote toernooien. Zelfs met slechts twee hoofdgames blijven het Wii-origineel en Grand Slam Tennis 2 de kern van de reeks.</CustomColDescription>
+
+<CustomColDescription lang="ja">Grand Slam Tennisは、4大Grand Slam大会を軸に、ライセンス選手、モーション操作、そして多くのテニスsimulationより遊びやすい作りを組み合わせたEA Sportsのテニスシリーズです。2009年にWiiのGrand Slam Tennisから始まり、その後はPS3とXbox 360のGrand Slam Tennis 2 (2012) へと続きました。
+
+このシリーズは、Wii MotionPlus対応での登場、公式Grand Slamらしい演出、そしてライセンスされた主要大会への強い焦点で特によく知られています。メイン作品は2本だけですが、シリーズの中心にあるのは今もWii版初代とGrand Slam Tennis 2です。</CustomColDescription>
+
+</variables>
+</theme>

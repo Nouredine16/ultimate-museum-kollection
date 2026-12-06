@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Hugo the TV Troll</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>ITE</CustomColManufacturer>
+
+<CustomColRegion>dk</CustomColRegion>
+
+<CustomColDescription>Hugo the TV Troll is a game collection based on the Danish interactive TV character, built around simple arcade-style minigames, obstacle courses, and rescue scenarios. It began with early Hugo computer games in the early 1990s on Amiga and DOS, then expanded through many PC releases, with later versions on PlayStation, Game Boy, and Game Boy Color.
+
+The collection is mainly known for adapting the TV show's mine cart, plane, forest, and rope sequences into family games, with Hugo, Hugo 2, and the later PC compilations forming the core of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Hugo the TV Troll est une collection de jeux basée sur le personnage danois de télévision interactive, construite autour de mini-jeux de style arcade, de parcours d'obstacles et de scénarios de sauvetage. Elle débute avec les premiers jeux Hugo sur Amiga et DOS au début des années 1990, puis s'étend à de nombreuses sorties sur PC, avec plus tard des versions sur PlayStation, Game Boy et Game Boy Color.
+
+La collection est surtout connue pour adapter les séquences de wagonnet, d'avion, de forêt et de corde de l'émission télé en jeux familiaux, avec Hugo, Hugo 2 et les compilations PC plus tardives comme cœur de la ligne.</CustomColDescription>
+
+<CustomColDescription lang="es">Hugo the TV Troll es una colección de juegos basada en el personaje danés de televisión interactiva, construida alrededor de minijuegos de estilo arcade, recorridos con obstáculos y escenarios de rescate. Comenzó con los primeros juegos de Hugo en Amiga y DOS a comienzos de los años 1990, y luego se expandió a numerosas entregas para PC, con versiones posteriores en PlayStation, Game Boy y Game Boy Color.
+
+La colección es conocida sobre todo por adaptar las secuencias televisivas de vagoneta, avión, bosque y cuerda en juegos familiares, con Hugo, Hugo 2 y las compilaciones posteriores de PC como núcleo de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">Hugo the TV Troll è una raccolta di giochi basata sul personaggio danese della televisione interattiva, costruita attorno a minigiochi in stile arcade, percorsi a ostacoli e scenari di salvataggio. Iniziò con i primi giochi di Hugo su Amiga e DOS all'inizio degli anni 1990, poi si espanse con molte uscite per PC, con versioni successive su PlayStation, Game Boy e Game Boy Color.
+
+La raccolta è ricordata soprattutto per aver adattato in giochi per famiglie le sequenze televisive del carrello da miniera, dell'aereo, della foresta e della corda, con Hugo, Hugo 2 e le successive compilation per PC come cuore della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Hugo the TV Troll é uma coleção de jogos baseada no personagem dinamarquês de TV interativa, construída em torno de minijogos em estilo arcade, percursos de obstáculos e cenários de resgate. Começou com os primeiros jogos de Hugo no Amiga e DOS no início dos anos 1990, depois se expandiu por muitos lançamentos para PC, com versões posteriores no PlayStation, Game Boy e Game Boy Color.
+
+A coleção é mais conhecida por adaptar as sequências do programa de TV com vagonete, avião, floresta e corda em jogos para toda a família, com Hugo, Hugo 2 e as compilações posteriores de PC formando o núcleo da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Hugo the TV Troll ist eine Spielesammlung auf Basis der dänischen interaktiven TV-Figur und setzt auf einfache Arcade-Minispiele, Hindernisparcours und Rettungsszenarien. Sie begann mit den frühen Hugo-Computerspielen Anfang der 1990er auf Amiga und DOS und wurde dann mit vielen PC-Veröffentlichungen erweitert, später auch mit Versionen für PlayStation, Game Boy und Game Boy Color.
+
+Die Sammlung ist vor allem dafür bekannt, die Loren-, Flugzeug-, Wald- und Seil-Sequenzen der TV-Show in Familienspiele umzusetzen, wobei Hugo, Hugo 2 und die späteren PC-Kompilationen den Kern der Reihe bilden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Hugo the TV Troll - это игровая коллекция по мотивам датского персонажа интерактивного телевидения, построенная вокруг простых мини-игр в arcade-стиле, полос препятствий и спасательных сценариев. Серия началась с ранних игр Hugo на Amiga и DOS в начале 1990-х, затем расширилась множеством релизов на PC, а позже появились версии на PlayStation, Game Boy и Game Boy Color.
+
+Коллекция больше всего известна тем, что превращала телевизионные сцены с вагонеткой, самолетом, лесом и веревкой в семейные игры, а Hugo, Hugo 2 и более поздние PC-компиляции составляют ядро этой линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Hugo the TV Troll to kolekcja gier oparta na duńskiej postaci z interaktywnej telewizji, zbudowana wokół prostych minigier arcade, torów przeszkód i scenariuszy ratunkowych. Zaczęła się od wczesnych gier Hugo na Amigę i DOS na początku lat 1990, a potem rozrosła się o wiele wydań na PC, z późniejszymi wersjami na PlayStation, Game Boy i Game Boy Color.
+
+Kolekcja jest najbardziej znana z przeniesienia telewizyjnych sekwencji z wagonikiem, samolotem, lasem i liną do rodzinnych gier, a Hugo, Hugo 2 i późniejsze kompilacje PC tworzą rdzeń tej linii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Hugo the TV Troll は、デンマークの interactive TV character をもとにした game collection で、simple arcade-style minigames、obstacle courses、rescue scenarios を軸にしている。始まりは 1990 年代初頭の Amiga と DOS 向け Hugo game 群で、その後は多くの PC release へ広がり、さらに PlayStation、Game Boy、Game Boy Color にも展開された。
+
+この collection は、TV show の mine cart、plane、forest、rope sequence を family game に落とし込んだことで主に知られており、Hugo、Hugo 2、そして後期の PC compilation がその中心をなしている。</CustomColDescription>
+
+</variables>
+</theme>

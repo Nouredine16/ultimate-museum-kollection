@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Tetris</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Alexey Pajitnov</CustomColManufacturer>
+
+<CustomColRegion>ru</CustomColRegion>
+
+<CustomColDescription>Tetris is the defining falling-block puzzle line, built around rotating tetrominoes, line clears and a ruleset simple enough to survive across almost every hardware era. Its foundation is the original game by Alexey Pajitnov (1984, Electronika 60), then the breakthrough Tetris (1989, GB), whose bundle with Game Boy made it the series’ most iconic early version.
+
+The collection quickly expanded through major console branches such as Tetris 2 / Tetris Flash (1993, NES, GB, SNES), Tetris DX (1998, Game Boy Color) and Tetris Worlds (2001, GBA, GameCube, PS2, Xbox, Windows), while keeping the same core identity across many publishers and regional editions. Rather than one narrative series, Tetris became a platform-spanning format that kept being reinterpreted.
+
+Its modern prestige line is best represented by Tetris Effect (2018, PS4, Windows) and Tetris Effect: Connected (2020, Xbox One, Xbox Series X|S, Windows; later PS4, PS5, Switch), which pushed the brand toward audiovisual immersion and expanded multiplayer. Across all these releases, Tetris has remained one of the most durable and recognizable puzzle collections in video game history.</CustomColDescription>
+
+<CustomColDescription lang="fr">Tetris est la collection de puzzle à blocs la plus emblématique, construite autour de la rotation des tétriminos, des lignes à effacer et d’une règle assez simple pour traverser presque toutes les générations de hardware. Sa base repose sur le jeu original d’Alexey Pajitnov (1984, Electronika 60), puis sur Tetris (1989, GB), dont le bundle avec la Game Boy en a fait la version fondatrice la plus iconique.
+
+La collection s’est rapidement élargie avec de grandes branches console comme Tetris 2 / Tetris Flash (1993, NES, GB, SNES), Tetris DX (1998, Game Boy Color) et Tetris Worlds (2001, GBA, GameCube, PS2, Xbox, Windows), tout en conservant la même identité centrale à travers de nombreux éditeurs et variantes régionales. Plus qu’une série narrative, Tetris est devenu un format trans-plateformes sans cesse réinterprété.
+
+Sa branche moderne la plus prestigieuse est surtout représentée par Tetris Effect (2018, PS4, Windows) et Tetris Effect: Connected (2020, Xbox One, Xbox Series X|S, Windows; plus tard PS4, PS5, Switch), qui ont orienté la marque vers une immersion audiovisuelle plus forte et un multijoueur élargi. À travers toutes ces sorties, Tetris est resté l’une des collections de puzzle les plus durables et les plus reconnaissables de l’histoire du jeu vidéo.</CustomColDescription>
+
+<CustomColDescription lang="es">Tetris es la colección de puzles de bloques descendentes más emblemática, construida alrededor de la rotación de tetrominós, las líneas completas y una regla lo bastante simple para sobrevivir a casi todas las eras del hardware. Su base la forman el juego original de Alexey Pajitnov (1984, Electronika 60) y después Tetris (1989, GB), cuyo pack con Game Boy lo convirtió en la versión temprana más icónica de la serie.
+
+La colección se expandió rápidamente mediante grandes ramas de consola como Tetris 2 / Tetris Flash (1993, NES, GB, SNES), Tetris DX (1998, Game Boy Color) y Tetris Worlds (2001, GBA, GameCube, PS2, Xbox, Windows), manteniendo la misma identidad central a través de muchos editores y variantes regionales. Más que una serie narrativa, Tetris se convirtió en un formato multiplataforma constantemente reinterpretado.
+
+Su línea moderna de mayor prestigio está mejor representada por Tetris Effect (2018, PS4, Windows) y Tetris Effect: Connected (2020, Xbox One, Xbox Series X|S, Windows; más tarde PS4, PS5, Switch), que llevaron la marca hacia una mayor inmersión audiovisual y un multijugador ampliado. A lo largo de todos estos lanzamientos, Tetris ha seguido siendo una de las colecciones de puzles más duraderas y reconocibles de la historia del videojuego.</CustomColDescription>
+
+<CustomColDescription lang="it">Tetris è la collezione di puzzle a blocchi cadenti più iconica, costruita attorno alla rotazione dei tetramini, alle linee da completare e a un regolamento abbastanza semplice da attraversare quasi ogni era dell’hardware. Le sue basi sono il gioco originale di Alexey Pajitnov (1984, Electronika 60), poi Tetris (1989, GB), il cui bundle con Game Boy ne fece la versione iniziale più iconica della serie.
+
+La collezione si espanse rapidamente attraverso grandi rami console come Tetris 2 / Tetris Flash (1993, NES, GB, SNES), Tetris DX (1998, Game Boy Color) e Tetris Worlds (2001, GBA, GameCube, PS2, Xbox, Windows), mantenendo la stessa identità centrale attraverso molti editori e varianti regionali. Più che una serie narrativa, Tetris divenne un formato multipiattaforma continuamente reinterpretato.
+
+La sua linea moderna di maggior prestigio è rappresentata soprattutto da Tetris Effect (2018, PS4, Windows) e Tetris Effect: Connected (2020, Xbox One, Xbox Series X|S, Windows; poi PS4, PS5, Switch), che hanno spinto il marchio verso una maggiore immersione audiovisiva e un multiplayer ampliato. Attraverso tutte queste uscite, Tetris è rimasto una delle collezioni puzzle più durature e riconoscibili della storia dei videogiochi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Tetris é a coleção de puzzle de blocos descendentes mais emblemática, construída em torno da rotação dos tetraminós, das linhas completas e de um conjunto de regras suficientemente simples para sobreviver a quase todas as eras do hardware. A sua base é formada pelo jogo original de Alexey Pajitnov (1984, Electronika 60), depois por Tetris (1989, GB), cujo bundle com a Game Boy o tornou a versão inicial mais icónica da série.
+
+A coleção expandiu-se rapidamente através de grandes ramos de consola como Tetris 2 / Tetris Flash (1993, NES, GB, SNES), Tetris DX (1998, Game Boy Color) e Tetris Worlds (2001, GBA, GameCube, PS2, Xbox, Windows), mantendo a mesma identidade central através de muitos editores e variantes regionais. Mais do que uma série narrativa, Tetris tornou-se um formato multi-plataforma constantemente reinterpretado.
+
+A sua linha moderna de maior prestígio é melhor representada por Tetris Effect (2018, PS4, Windows) e Tetris Effect: Connected (2020, Xbox One, Xbox Series X|S, Windows; mais tarde PS4, PS5, Switch), que levaram a marca para uma maior imersão audiovisual e um multijogador expandido. Ao longo de todos estes lançamentos, Tetris continuou a ser uma das coleções de puzzle mais duradouras e reconhecíveis da história dos videojogos.</CustomColDescription>
+
+<CustomColDescription lang="de">Tetris ist die prägendste Falling-Block-Puzzle-Sammlung, aufgebaut auf rotierenden Tetrominos, Linienräumung und einem Regelsystem, das schlicht genug ist, um nahezu jede Hardware-Ära zu überdauern. Ihr Fundament bilden das Originalspiel von Alexey Pajitnov (1984, Electronika 60) und danach Tetris (1989, GB), dessen Bundle mit dem Game Boy zur ikonischsten frühen Version der Reihe wurde.
+
+Die Sammlung weitete sich schnell über große Konsolenzweige wie Tetris 2 / Tetris Flash (1993, NES, GB, SNES), Tetris DX (1998, Game Boy Color) und Tetris Worlds (2001, GBA, GameCube, PS2, Xbox, Windows) aus und behielt dabei über viele Publisher und Regionalvarianten hinweg dieselbe Kernidentität. Mehr als eine narrative Reihe wurde Tetris zu einem plattformübergreifenden Format, das immer wieder neu interpretiert wurde.
+
+Ihre moderne Prestigelinie wird am besten durch Tetris Effect (2018, PS4, Windows) und Tetris Effect: Connected (2020, Xbox One, Xbox Series X|S, Windows; später PS4, PS5, Switch) repräsentiert, die die Marke in Richtung audiovisueller Immersion und erweiterten Mehrspieler ausbauten. Über all diese Veröffentlichungen hinweg blieb Tetris eine der langlebigsten und wiedererkennbarsten Puzzle-Sammlungen der Videospielgeschichte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Tetris - это самая знаковая коллекция головоломок с падающими блоками, построенная вокруг вращения тетрамино, заполнения линий и набора правил, достаточно простого, чтобы пережить почти любую эпоху hardware. Её основу составляют оригинальная игра Алексея Пажитнова (1984, Electronika 60), а затем Tetris (1989, GB), чей bundle с Game Boy сделал её самой культовой ранней версией серии.
+
+Коллекция быстро расширилась через крупные консольные ветви, такие как Tetris 2 / Tetris Flash (1993, NES, GB, SNES), Tetris DX (1998, Game Boy Color) и Tetris Worlds (2001, GBA, GameCube, PS2, Xbox, Windows), сохраняя ту же центральную идентичность у множества издателей и региональных вариантов. Вместо одной сюжетной серии Tetris стала мультиплатформенным форматом, который постоянно переосмысливался.
+
+Её современная престижная линия лучше всего представлена Tetris Effect (2018, PS4, Windows) и Tetris Effect: Connected (2020, Xbox One, Xbox Series X|S, Windows; позднее PS4, PS5, Switch), которые сдвинули бренд в сторону аудиовизуального погружения и расширенного мультиплеера. Во всех этих релизах Tetris оставалась одной из самых долговечных и узнаваемых puzzle-коллекций в истории видеоигр.</CustomColDescription>
+
+<CustomColDescription lang="pl">Tetris to najbardziej ikoniczna kolekcja łamigłówek z opadającymi blokami, oparta na obracaniu tetromin, czyszczeniu linii i zasadach na tyle prostych, by przetrwać niemal każdą erę hardware. Jej fundament stanowią oryginalna gra Aleksieja Pażytnowa (1984, Electronika 60), a następnie Tetris (1989, GB), którego bundle z Game Boyem uczynił go najbardziej kultową wczesną wersją serii.
+
+Kolekcja szybko rozszerzyła się poprzez duże gałęzie konsolowe, takie jak Tetris 2 / Tetris Flash (1993, NES, GB, SNES), Tetris DX (1998, Game Boy Color) i Tetris Worlds (2001, GBA, GameCube, PS2, Xbox, Windows), zachowując tę samą centralną tożsamość u wielu wydawców i odmian regionalnych. Zamiast jednej serii fabularnej Tetris stało się wieloplatformowym formatem stale reinterpretowanym.
+
+Jej współczesną linię prestiżową najlepiej reprezentują Tetris Effect (2018, PS4, Windows) oraz Tetris Effect: Connected (2020, Xbox One, Xbox Series X|S, Windows; później PS4, PS5, Switch), które przesunęły markę w stronę immersji audiowizualnej i rozszerzonego multiplayera. Na przestrzeni wszystkich tych wydań Tetris pozostało jedną z najbardziej trwałych i rozpoznawalnych kolekcji puzzle w historii gier wideo.</CustomColDescription>
+
+<CustomColDescription lang="ja">Tetrisは、tetrominoの回転、line clear、そしてほぼすべてのhardware eraを生き残れるほど単純なrule setを軸にした、もっとも象徴的なfalling-block puzzle collectionです。その基盤となるのはAlexey Pajitnovによるオリジナル作品 (1984, Electronika 60) と、その後のTetris (1989, GB) で、後者はGame Boyとのbundleによってシリーズでもっとも象徴的な初期版になりました。
+
+このコレクションは、Tetris 2 / Tetris Flash (1993, NES, GB, SNES)、Tetris DX (1998, Game Boy Color)、Tetris Worlds (2001, GBA, GameCube, PS2, Xbox, Windows) といった大きなconsole branchを通じて急速に広がり、多くのpublisherやregional editionをまたいでも同じcore identityを保ち続けました。ひとつのnarrative seriesというより、Tetrisは繰り返し再解釈されるplatform-spanning formatになっていきました。
+
+現代のprestige lineを代表するのはTetris Effect (2018, PS4, Windows) と Tetris Effect: Connected (2020, Xbox One, Xbox Series X|S, Windows; later PS4, PS5, Switch) で、これらはbrandをaudiovisual immersionとexpanded multiplayerの方向へ押し広げました。これらすべての作品を通して、Tetrisはvideo game historyにおけるもっともdurableかつrecognizableなpuzzle collectionのひとつであり続けています。</CustomColDescription>
+
+</variables>
+</theme>

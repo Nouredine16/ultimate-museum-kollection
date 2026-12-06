@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>DOOM</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>id Software</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>DOOM is an FPS name built around demon-slaying, brutal gunplay, labyrinthine levels, and id Software’s defining role in the rise of the genre. It is mainly known for DOOM (1993) on DOS, DOOM II (1994) on DOS, DOOM 64 (1997) on N64, DOOM 3 (2004) on Windows and Xbox, DOOM (2016) on Windows, PS4, Xbox One, and Switch, and DOOM Eternal (2020) on Windows, PS4, Xbox One, Switch, PS5, and Xbox Series X/S.
+
+Later releases kept the modern side active with DOOM Eternal and DOOM: The Dark Ages (2025) on Windows, PS5, and Xbox Series X/S, while the classic games remained central through re-releases and anthologies.</CustomColDescription>
+
+<CustomColDescription lang="pl">DOOM to nazwa FPS zbudowana wokół eksterminacji demonów, brutalnej strzelaniny, labiryntowych poziomów i kluczowej roli id Software w rozwoju gatunku. Najbardziej znana jest z DOOM (1993) na DOS, DOOM II (1994) na DOS, DOOM 64 (1997) na N64, DOOM 3 (2004) na Windows i Xbox, DOOM (2016) na Windows, PS4, Xbox One i Switch oraz DOOM Eternal (2020) na Windows, PS4, Xbox One, Switch, PS5 i Xbox Series X/S.
+
+Późniejsze odsłony utrzymały nowoczesną gałąź przy życiu dzięki DOOM Eternal i DOOM: The Dark Ages (2025) na Windows, PS5 i Xbox Series X/S, podczas gdy klasyczne gry pozostały centralne dzięki wznowieniom i kompilacjom.</CustomColDescription>
+
+<CustomColDescription lang="ru">DOOM - это имя FPS, построенное вокруг истребления демонов, жестокой стрельбы, лабиринтных уровней и ключевой роли id Software в становлении жанра. Оно прежде всего известно по DOOM (1993) на DOS, DOOM II (1994) на DOS, DOOM 64 (1997) на N64, DOOM 3 (2004) на Windows и Xbox, DOOM (2016) на Windows, PS4, Xbox One и Switch, а также DOOM Eternal (2020) на Windows, PS4, Xbox One, Switch, PS5 и Xbox Series X/S.
+
+Более поздние релизы поддерживали современную ветку через DOOM Eternal и DOOM: The Dark Ages (2025) на Windows, PS5 и Xbox Series X/S, тогда как классические игры оставались центральными благодаря переизданиям и антологиям.</CustomColDescription>
+
+<CustomColDescription lang="es">DOOM es un nombre de FPS construido alrededor de la caza de demonios, el gunplay brutal, los niveles laberínticos y el papel decisivo de id Software en el ascenso del género. Es conocido sobre todo por DOOM (1993) en DOS, DOOM II (1994) en DOS, DOOM 64 (1997) en N64, DOOM 3 (2004) en Windows y Xbox, DOOM (2016) en Windows, PS4, Xbox One y Switch, y DOOM Eternal (2020) en Windows, PS4, Xbox One, Switch, PS5 y Xbox Series X/S.
+
+Las entregas posteriores mantuvieron activa la vertiente moderna con DOOM Eternal y DOOM: The Dark Ages (2025) en Windows, PS5 y Xbox Series X/S, mientras que los juegos clásicos siguieron siendo centrales gracias a reediciones y recopilatorios.</CustomColDescription>
+
+<CustomColDescription lang="de">DOOM ist ein FPS-Name, der auf Dämonenjagd, brutales Gunplay, labyrinthartige Levels und id Softwares prägende Rolle beim Aufstieg des Genres aufbaut. Bekannt ist er vor allem durch DOOM (1993) für DOS, DOOM II (1994) für DOS, DOOM 64 (1997) für N64, DOOM 3 (2004) für Windows und Xbox, DOOM (2016) für Windows, PS4, Xbox One und Switch sowie DOOM Eternal (2020) für Windows, PS4, Xbox One, Switch, PS5 und Xbox Series X/S.
+
+Spätere Veröffentlichungen hielten die moderne Seite mit DOOM Eternal und DOOM: The Dark Ages (2025) für Windows, PS5 und Xbox Series X/S aktiv, während die klassischen Spiele durch Neuauflagen und Anthologien zentral blieben.</CustomColDescription>
+
+<CustomColDescription lang="fr">DOOM est un nom de FPS fondé sur le massacre de démons, un gunplay brutal, des niveaux labyrinthiques et le rôle déterminant d’id Software dans l’essor du genre. Il est surtout connu pour DOOM (1993) sur DOS, DOOM II (1994) sur DOS, DOOM 64 (1997) sur N64, DOOM 3 (2004) sur Windows et Xbox, DOOM (2016) sur Windows, PS4, Xbox One et Switch, et DOOM Eternal (2020) sur Windows, PS4, Xbox One, Switch, PS5 et Xbox Series X/S.
+
+Les sorties plus récentes ont maintenu la branche moderne avec DOOM Eternal et DOOM: The Dark Ages (2025) sur Windows, PS5 et Xbox Series X/S, tandis que les jeux classiques sont restés centraux à travers les rééditions et les anthologies.</CustomColDescription>
+
+<CustomColDescription lang="it">DOOM è un nome FPS costruito attorno a massacri di demoni, gunplay brutale, livelli labirintici e al ruolo decisivo di id Software nella crescita del genere. È conosciuto soprattutto per DOOM (1993) su DOS, DOOM II (1994) su DOS, DOOM 64 (1997) su N64, DOOM 3 (2004) su Windows e Xbox, DOOM (2016) su Windows, PS4, Xbox One e Switch, e DOOM Eternal (2020) su Windows, PS4, Xbox One, Switch, PS5 e Xbox Series X/S.
+
+Le uscite successive hanno mantenuto attivo il lato moderno con DOOM Eternal e DOOM: The Dark Ages (2025) su Windows, PS5 e Xbox Series X/S, mentre i giochi classici sono rimasti centrali attraverso riedizioni e antologie.</CustomColDescription>
+
+<CustomColDescription lang="pt">DOOM é um nome de FPS construído em torno de matança de demónios, gunplay brutal, níveis labirínticos e do papel decisivo da id Software na ascensão do género. É principalmente conhecido por DOOM (1993) em DOS, DOOM II (1994) em DOS, DOOM 64 (1997) em N64, DOOM 3 (2004) em Windows e Xbox, DOOM (2016) em Windows, PS4, Xbox One e Switch, e DOOM Eternal (2020) em Windows, PS4, Xbox One, Switch, PS5 e Xbox Series X/S.
+
+Lançamentos posteriores mantiveram o lado moderno ativo com DOOM Eternal e DOOM: The Dark Ages (2025) em Windows, PS5 e Xbox Series X/S, enquanto os jogos clássicos permaneceram centrais através de reedições e antologias.</CustomColDescription>
+
+<CustomColDescription lang="nl">DOOM is een FPS-naam die draait om het afslachten van demonen, brute gunplay, labyrintachtige levels en de bepalende rol van id Software in de opkomst van het genre. De naam is vooral bekend van DOOM (1993) op DOS, DOOM II (1994) op DOS, DOOM 64 (1997) op N64, DOOM 3 (2004) op Windows en Xbox, DOOM (2016) op Windows, PS4, Xbox One en Switch, en DOOM Eternal (2020) op Windows, PS4, Xbox One, Switch, PS5 en Xbox Series X/S.
+
+Latere releases hielden de moderne kant actief met DOOM Eternal en DOOM: The Dark Ages (2025) op Windows, PS5 en Xbox Series X/S, terwijl de klassieke games centraal bleven via heruitgaven en anthologieën.</CustomColDescription>
+
+<CustomColDescription lang="ja">DOOMは、悪魔との戦い、 brutal な gunplay、迷路のようなステージ構成、そして id Software がジャンルの発展に果たした決定的な役割を軸にした FPS 名義です。代表作は DOS の DOOM (1993)、DOS の DOOM II (1994)、N64 の DOOM 64 (1997)、Windows と Xbox の DOOM 3 (2004)、Windows、PS4、Xbox One、Switch の DOOM (2016)、そして Windows、PS4、Xbox One、Switch、PS5、Xbox Series X/S の DOOM Eternal (2020) です。
+
+その後も DOOM Eternal と DOOM: The Dark Ages (2025) が Windows、PS5、Xbox Series X/S で現代路線を支え、クラシック作品群は再発売やアンソロジーを通じて中心的な存在であり続けています。</CustomColDescription>
+
+</variables>
+</theme>

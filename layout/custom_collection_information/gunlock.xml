@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gunlock / RayForce / Layer Section / Galactic Attack</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>TAITO</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Gunlock is the European arcade title of TAITO's RayForce, a vertical shoot'em up known for its lock-on laser system, layered targeting, and futuristic military style. It began with Gunlock / RayForce (1994) on TAITO F3 System arcade hardware, then reached Sega Saturn as Layer Section in Japan and Galactic Attack in the West.
+
+Rather than a separate long-running brand, Gunlock is mainly remembered as one regional name within TAITO's Ray series, alongside RayStorm (1996) on arcade, PlayStation, and Sega Saturn, and RayCrisis (1998) on arcade and PlayStation.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gunlock est le titre arcade européen de RayForce de TAITO, un shoot'em up vertical connu pour son système de laser à verrouillage, son ciblage sur plusieurs plans et son style militaire futuriste. Il débute avec Gunlock / RayForce (1994) sur hardware arcade TAITO F3 System, puis arrive sur Sega Saturn sous le nom Layer Section au Japon et Galactic Attack en Occident.
+
+Plutôt qu'une marque distincte sur la durée, Gunlock reste surtout connu comme l'un des noms régionaux de la série Ray de TAITO, aux côtés de RayStorm (1996) sur arcade, PlayStation et Sega Saturn, et RayCrisis (1998) sur arcade et PlayStation.</CustomColDescription>
+
+<CustomColDescription lang="es">Gunlock es el título arcade europeo de RayForce de TAITO, un shoot'em up vertical conocido por su sistema de láser con fijación, su apuntado por capas y su estilo militar futurista. Comenzó con Gunlock / RayForce (1994) en hardware arcade TAITO F3 System, y luego llegó a Sega Saturn como Layer Section en Japón y Galactic Attack en Occidente.
+
+Más que una marca independiente de largo recorrido, Gunlock se recuerda sobre todo como uno de los nombres regionales dentro de la serie Ray de TAITO, junto a RayStorm (1996) en arcade, PlayStation y Sega Saturn, y RayCrisis (1998) en arcade y PlayStation.</CustomColDescription>
+
+<CustomColDescription lang="it">Gunlock è il titolo arcade europeo di RayForce di TAITO, uno shoot'em up verticale noto per il suo sistema di laser con aggancio, il puntamento su più livelli e lo stile militare futuristico. Iniziò con Gunlock / RayForce (1994) su hardware arcade TAITO F3 System, poi arrivò su Sega Saturn come Layer Section in Giappone e Galactic Attack in Occidente.
+
+Più che un marchio separato di lunga durata, Gunlock è ricordato soprattutto come uno dei nomi regionali della serie Ray di TAITO, accanto a RayStorm (1996) su arcade, PlayStation e Sega Saturn, e RayCrisis (1998) su arcade e PlayStation.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gunlock é o título arcade europeu de RayForce da TAITO, um shoot'em up vertical conhecido por seu sistema de laser com travamento, mira em camadas e estilo militar futurista. Começou com Gunlock / RayForce (1994) no hardware arcade TAITO F3 System, depois chegou ao Sega Saturn como Layer Section no Japão e Galactic Attack no Ocidente.
+
+Mais do que uma marca separada de longa duração, Gunlock é lembrado principalmente como um dos nomes regionais dentro da série Ray da TAITO, ao lado de RayStorm (1996) no arcade, PlayStation e Sega Saturn, e RayCrisis (1998) no arcade e PlayStation.</CustomColDescription>
+
+<CustomColDescription lang="de">Gunlock ist der europäische Arcade-Titel von TAITOs RayForce, einem vertikalen Shoot'em up, das für sein Lock-on-Lasersystem, sein mehrschichtiges Zielsystem und seinen futuristischen Militärstil bekannt ist. Es begann mit Gunlock / RayForce (1994) auf TAITO F3 System-Arcade-Hardware und erschien später für Sega Saturn als Layer Section in Japan und Galactic Attack im Westen.
+
+Statt einer eigenständigen langlebigen Marke wird Gunlock vor allem als einer der regionalen Namen innerhalb von TAITOs Ray-Reihe erinnert, neben RayStorm (1996) für Arcade, PlayStation und Sega Saturn sowie RayCrisis (1998) für Arcade und PlayStation.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gunlock - это европейское аркадное название RayForce от TAITO, вертикального shoot'em up, известного системой lock-on laser, многоуровневым прицеливанием и футуристическим военным стилем. Серия началась с Gunlock / RayForce (1994) на arcade hardware TAITO F3 System, а затем вышла на Sega Saturn как Layer Section в Японии и Galactic Attack на Западе.
+
+Вместо отдельного долгого бренда Gunlock в основном запомнился как одно из региональных названий внутри серии Ray от TAITO, наряду с RayStorm (1996) на arcade, PlayStation и Sega Saturn, и RayCrisis (1998) на arcade и PlayStation.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gunlock to europejski tytuł arcade'owy gry RayForce od TAITO, pionowego shoot'em upa znanego z systemu lock-on laser, warstwowego celowania i futurystycznego militarnego stylu. Zaczęło się od Gunlock / RayForce (1994) na arcade hardware TAITO F3 System, a potem trafiło na Sega Saturn jako Layer Section w Japonii i Galactic Attack na Zachodzie.
+
+Zamiast osobnej, długiej marki, Gunlock jest pamiętane głównie jako jedna z regionalnych nazw w ramach serii Ray od TAITO, obok RayStorm (1996) na arcade, PlayStation i Sega Saturn, oraz RayCrisis (1998) na arcade i PlayStation.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gunlock は、TAITO の RayForce に付けられた欧州アーケード版タイトルであり、ロックオンレーザー、多層的なターゲットシステム、そして未来的なミリタリースタイルで知られる縦スクロール Shoot'em Up である。始まりは TAITO F3 System 基板の Gunlock / RayForce (1994) で、その後 Sega Saturn では日本で Layer Section、西洋圏で Galactic Attack の名で展開された。
+
+Gunlock は独立した長期ブランドというより、TAITO の Ray シリーズにおける地域名のひとつとして主に記憶されており、arcade、PlayStation、Sega Saturn の RayStorm (1996) や、arcade、PlayStation の RayCrisis (1998) と並ぶ存在となっている。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Missile Command / Missile Defense</CustomColName>
+
+<CustomColReleaseDate>1980</CustomColReleaseDate>
+
+<CustomColManufacturer>Atari</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Missile Command is an arcade action line built around defending cities from incoming missiles through fast aiming, limited resources, and escalating pressure, with a strong Cold War-era atmosphere. Created by Atari, it became one of the most recognizable arcade concepts of the early 1980s and is especially known for its trackball controls, score-driven survival, and simple but intense defensive gameplay.
+
+Key titles include Missile Command (1980, arcade), the Atari 2600 version of Missile Command (1981, Atari 2600), Missile Command 3D (1995, Atari Jaguar), the 3D remake Missile Command (1999, Windows / PlayStation), and Missile Command: Recharged (2020, Switch / Windows / mobile / Atari VCS). The series is especially associated with how a very direct arcade formula was repeatedly updated across generations while keeping the same city-defense concept.</CustomColDescription>
+
+<CustomColDescription lang="fr">Missile Command est une lignée de jeux d'action arcade fondée sur la défense de villes contre des missiles entrants, avec une visée rapide, des ressources limitées et une pression croissante, dans une atmosphère fortement marquée par la guerre froide. Créée par Atari, elle est devenue l'un des concepts arcade les plus reconnaissables du début des années 1980 et reste particulièrement connue pour son contrôle à la trackball, sa survie basée sur le score, et son gameplay défensif simple mais intense.
+
+Parmi les titres marquants figurent Missile Command (1980, arcade), la version Atari 2600 de Missile Command (1981, Atari 2600), Missile Command 3D (1995, Atari Jaguar), le remake 3D Missile Command (1999, Windows / PlayStation), et Missile Command: Recharged (2020, Switch / Windows / mobile / Atari VCS). La série reste surtout associée à la manière dont une formule arcade très directe a été remise à jour à travers les générations tout en conservant le même principe de défense de villes.</CustomColDescription>
+
+<CustomColDescription lang="es">Missile Command es una línea de acción arcade construida alrededor de la defensa de ciudades frente a misiles entrantes mediante apuntado rápido, recursos limitados y una presión creciente, con una fuerte atmósfera de la era de la Guerra Fría. Creada por Atari, se convirtió en uno de los conceptos arcade más reconocibles de comienzos de los años 1980 y es especialmente conocida por sus controles con trackball, su supervivencia basada en puntuación y su jugabilidad defensiva simple pero intensa.
+
+Entre los títulos clave están Missile Command (1980, arcade), la versión de Atari 2600 de Missile Command (1981, Atari 2600), Missile Command 3D (1995, Atari Jaguar), el remake 3D Missile Command (1999, Windows / PlayStation), y Missile Command: Recharged (2020, Switch / Windows / mobile / Atari VCS). La serie está especialmente asociada a cómo una fórmula arcade muy directa fue actualizada repetidamente a lo largo de las generaciones manteniendo el mismo concepto de defensa de ciudades.</CustomColDescription>
+
+<CustomColDescription lang="it">Missile Command è una linea arcade d'azione costruita attorno alla difesa di città da missili in arrivo tramite mira rapida, risorse limitate e pressione crescente, con una forte atmosfera da Guerra Fredda. Creata da Atari, divenne uno dei concetti arcade più riconoscibili dei primi anni 1980 ed è particolarmente nota per i suoi controlli con trackball, la sopravvivenza basata sul punteggio e un gameplay difensivo semplice ma intenso.
+
+Tra i titoli principali ci sono Missile Command (1980, arcade), la versione Atari 2600 di Missile Command (1981, Atari 2600), Missile Command 3D (1995, Atari Jaguar), il remake 3D Missile Command (1999, Windows / PlayStation), e Missile Command: Recharged (2020, Switch / Windows / mobile / Atari VCS). La serie è particolarmente associata al modo in cui una formula arcade molto diretta è stata aggiornata più volte attraverso le generazioni mantenendo lo stesso concetto di difesa delle città.</CustomColDescription>
+
+<CustomColDescription lang="pt">Missile Command é uma linha arcade de ação construída em torno da defesa de cidades contra mísseis em queda, com mira rápida, recursos limitados e pressão crescente, num ambiente fortemente marcado pela Guerra Fria. Criada pela Atari, tornou-se um dos conceitos arcade mais reconhecíveis do início dos anos 1980 e é especialmente conhecida pelos seus controlos com trackball, pela sobrevivência baseada em pontuação e pela jogabilidade defensiva simples mas intensa.
+
+Os títulos principais incluem Missile Command (1980, arcade), a versão Atari 2600 de Missile Command (1981, Atari 2600), Missile Command 3D (1995, Atari Jaguar), o remake 3D Missile Command (1999, Windows / PlayStation), e Missile Command: Recharged (2020, Switch / Windows / mobile / Atari VCS). A série está especialmente associada à forma como uma fórmula arcade muito direta foi repetidamente atualizada ao longo das gerações, mantendo o mesmo conceito de defesa de cidades.</CustomColDescription>
+
+<CustomColDescription lang="de">Missile Command ist eine Arcade-Action-Reihe, die auf die Verteidigung von Städten gegen einfliegende Raketen durch schnelles Zielen, begrenzte Ressourcen und steigenden Druck setzt und dabei eine starke Atmosphäre der Zeit des Kalten Krieges vermittelt. Erschaffen von Atari, wurde sie zu einem der bekanntesten Arcade-Konzepte der frühen 1980er Jahre und ist besonders für ihre Trackball-Steuerung, ihr punktzahlbasiertes Überleben und ihr einfaches, aber intensives Verteidigungs-Gameplay bekannt.
+
+Zu den wichtigsten Titeln zählen Missile Command (1980, arcade), die Atari-2600-Version von Missile Command (1981, Atari 2600), Missile Command 3D (1995, Atari Jaguar), das 3D-Remake Missile Command (1999, Windows / PlayStation) und Missile Command: Recharged (2020, Switch / Windows / mobile / Atari VCS). Die Reihe wird besonders damit verbunden, wie eine sehr direkte Arcade-Formel über mehrere Generationen hinweg immer wieder aktualisiert wurde, ohne das Grundkonzept der Städteverteidigung zu verlieren.</CustomColDescription>
+
+<CustomColDescription lang="ru">Missile Command - это аркадная линейка action-игр, построенная вокруг защиты городов от летящих ракет с помощью быстрого прицеливания, ограниченных ресурсов и нарастающего давления, с сильной атмосферой эпохи холодной войны. Созданная Atari, она стала одной из самых узнаваемых аркадных концепций начала 1980-х и особенно известна своим управлением с trackball, выживанием на очки и простым, но напряжённым оборонительным геймплеем.
+
+К ключевым играм относятся Missile Command (1980, arcade), версия Missile Command для Atari 2600 (1981, Atari 2600), Missile Command 3D (1995, Atari Jaguar), 3D-ремейк Missile Command (1999, Windows / PlayStation), и Missile Command: Recharged (2020, Switch / Windows / mobile / Atari VCS). Серия особенно ассоциируется с тем, как очень прямая аркадная формула многократно обновлялась на протяжении поколений, сохраняя при этом ту же идею обороны городов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Missile Command to arcade'owa linia gier akcji oparta na obronie miast przed nadlatującymi rakietami poprzez szybkie celowanie, ograniczone zasoby i rosnącą presję, z silną atmosferą ery zimnej wojny. Stworzona przez Atari, stała się jednym z najbardziej rozpoznawalnych konceptów arcade początku lat 1980 i jest szczególnie znana z obsługi trackballem, przetrwania opartego na wyniku i prostego, ale intensywnego defensywnego gameplayu.
+
+Do kluczowych tytułów należą Missile Command (1980, arcade), wersja Missile Command na Atari 2600 (1981, Atari 2600), Missile Command 3D (1995, Atari Jaguar), remake 3D Missile Command (1999, Windows / PlayStation), oraz Missile Command: Recharged (2020, Switch / Windows / mobile / Atari VCS). Seria jest szczególnie kojarzona z tym, jak bardzo bezpośrednia formuła arcade była wielokrotnie odświeżana przez kolejne generacje przy zachowaniu tej samej koncepcji obrony miast.</CustomColDescription>
+
+<CustomColDescription lang="ja">Missile Commandは、素早い照準合わせ、限られた資源、そして高まっていく圧力の中で都市を飛来するミサイルから守ることを軸にしたアーケードアクション系統で、冷戦時代らしい強い雰囲気を持っています。Atariによって生み出され、1980年代初頭を代表するもっとも認知度の高いアーケード作品コンセプトのひとつとなりました。特に、trackball操作、スコア重視のサバイバル性、そして単純ながら緊張感の強い防衛型ゲームプレイで知られています。
+
+主な作品には、Missile Command (1980, arcade)、Atari 2600版のMissile Command (1981, Atari 2600)、Missile Command 3D (1995, Atari Jaguar)、3Dリメイク版のMissile Command (1999, Windows / PlayStation)、そしてMissile Command: Recharged (2020, Switch / Windows / mobile / Atari VCS) があります。シリーズは特に、非常に直接的なアーケード公式を保ったまま、同じ都市防衛コンセプトで世代をまたいで更新され続けた点で知られています。</CustomColDescription>
+
+</variables>
+</theme>

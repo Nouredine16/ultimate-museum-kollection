@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Zaxxon</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Zaxxon is a SEGA isometric shooter series known for diagonal scrolling, altitude control and fortress-style stages. It began with Zaxxon (1982, arcade), later adapted to ColecoVision, Atari 2600, Atari 5200, Commodore 64, MSX, ZX Spectrum and several home computers.
+
+The series continued with Super Zaxxon (1982, arcade) and Zaxxon 3-D (1987, Master System), which used the console's 3-D glasses support. Later revivals include Zaxxon Motherbase 2000 (1995, 32X) and Zaxxon Escape (2012, mobile), reworking the name with polygonal and tunnel-based shooting.</CustomColDescription>
+
+<CustomColDescription lang="fr">Zaxxon est une série de shoot 'em up isométriques de SEGA connue pour son scrolling diagonal, le contrôle de l'altitude et ses niveaux de type forteresse. Elle débute avec Zaxxon (1982, arcade), ensuite adapté sur ColecoVision, Atari 2600, Atari 5200, Commodore 64, MSX, ZX Spectrum et plusieurs ordinateurs domestiques.
+
+La série continue avec Super Zaxxon (1982, arcade) et Zaxxon 3-D (1987, Master System), qui utilise les lunettes 3-D de la console. Les retours plus tardifs incluent Zaxxon Motherbase 2000 (1995, 32X) et Zaxxon Escape (2012, mobile), retravaillant le nom avec du tir polygonal et en tunnel.</CustomColDescription>
+
+<CustomColDescription lang="es">Zaxxon es una serie de shooters isométricos de SEGA conocida por el scroll diagonal, control de altitud y fases de estilo fortaleza. Comenzó con Zaxxon (1982, arcade), después adaptado a ColecoVision, Atari 2600, Atari 5200, Commodore 64, MSX, ZX Spectrum y varios ordenadores domésticos.
+
+La serie continuó con Super Zaxxon (1982, arcade) y Zaxxon 3-D (1987, Master System), que usaba el soporte de gafas 3-D de la consola. Los regresos posteriores incluyen Zaxxon Motherbase 2000 (1995, 32X) y Zaxxon Escape (2012, mobile), reelaborando el nombre con disparos poligonales y basados en túneles.</CustomColDescription>
+
+<CustomColDescription lang="it">Zaxxon è una serie di shooter isometrici di SEGA nota per scrolling diagonale, controllo dell'altitudine e livelli in stile fortezza. Inizia con Zaxxon (1982, arcade), poi adattato per ColecoVision, Atari 2600, Atari 5200, Commodore 64, MSX, ZX Spectrum e diversi home computer.
+
+La serie continua con Super Zaxxon (1982, arcade) e Zaxxon 3-D (1987, Master System), che usa il supporto degli occhiali 3-D della console. I ritorni successivi includono Zaxxon Motherbase 2000 (1995, 32X) e Zaxxon Escape (2012, mobile), rielaborando il nome con sparatorie poligonali e basate su tunnel.</CustomColDescription>
+
+<CustomColDescription lang="pt">Zaxxon é uma série de shooters isométricos da SEGA conhecida pelo scrolling diagonal, controlo de altitude e fases ao estilo fortaleza. Começou com Zaxxon (1982, arcade), depois adaptado para ColecoVision, Atari 2600, Atari 5200, Commodore 64, MSX, ZX Spectrum e vários computadores domésticos.
+
+A série continuou com Super Zaxxon (1982, arcade) e Zaxxon 3-D (1987, Master System), que usava o suporte dos óculos 3-D da consola. Os regressos posteriores incluem Zaxxon Motherbase 2000 (1995, 32X) e Zaxxon Escape (2012, mobile), retrabalhando o nome com tiros poligonais e baseados em túneis.</CustomColDescription>
+
+<CustomColDescription lang="de">Zaxxon ist eine isometrische Shooter-Serie von SEGA, bekannt für diagonales Scrolling, Höhenkontrolle und festungsartige Stages. Sie begann mit Zaxxon (1982, Arcade) und wurde später auf ColecoVision, Atari 2600, Atari 5200, Commodore 64, MSX, ZX Spectrum und mehrere Heimcomputer umgesetzt.
+
+Die Serie wurde mit Super Zaxxon (1982, Arcade) und Zaxxon 3-D (1987, Master System) fortgesetzt, das die 3-D-Brillen-Unterstützung der Konsole nutzte. Spätere Rückkehrer umfassen Zaxxon Motherbase 2000 (1995, 32X) und Zaxxon Escape (2012, mobile), die den Namen mit polygonalem und tunnelbasiertem Schießen neu interpretierten.</CustomColDescription>
+
+<CustomColDescription lang="ru">Zaxxon - это изометрическая shooter серия SEGA, известная диагональным scrolling, контролем высоты и fortress-style stages. Она началась с Zaxxon (1982, arcade), позже адаптированной для ColecoVision, Atari 2600, Atari 5200, Commodore 64, MSX, ZX Spectrum и нескольких домашних компьютеров.
+
+Серия продолжилась Super Zaxxon (1982, arcade) и Zaxxon 3-D (1987, Master System), где использовалась поддержка 3-D очков консоли. Поздние возвращения включают Zaxxon Motherbase 2000 (1995, 32X) и Zaxxon Escape (2012, mobile), переосмыслившие название через polygonal и tunnel-based shooting.</CustomColDescription>
+
+<CustomColDescription lang="pl">Zaxxon to izometryczna seria shooterów od SEGA, znana z diagonalnego scrolling, kontroli wysokości i fortress-style stages. Rozpoczęła się od Zaxxon (1982, arcade), później przeniesionego na ColecoVision, Atari 2600, Atari 5200, Commodore 64, MSX, ZX Spectrum i kilka komputerów domowych.
+
+Seria była kontynuowana przez Super Zaxxon (1982, arcade) i Zaxxon 3-D (1987, Master System), które używało wsparcia okularów 3-D konsoli. Późniejsze powroty obejmują Zaxxon Motherbase 2000 (1995, 32X) i Zaxxon Escape (2012, mobile), przerabiające nazwę przez polygonal i tunnel-based shooting.</CustomColDescription>
+
+<CustomColDescription lang="ja">Zaxxonは、SEGAによるisometric shooterシリーズで、斜めscrolling、高度操作、fortress-style stagesで知られる。Zaxxon (1982, arcade)から始まり、その後ColecoVision、Atari 2600、Atari 5200、Commodore 64、MSX、ZX Spectrum、複数の家庭用コンピューターへ移植された。
+
+シリーズはSuper Zaxxon (1982, arcade)と、コンソールの3-D glasses supportを使用したZaxxon 3-D (1987, Master System)へ続いた。後の復活作にはZaxxon Motherbase 2000 (1995, 32X)とZaxxon Escape (2012, mobile)があり、polygonalとtunnel-based shootingで名称を再構成した。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Army of Two</CustomColName>
+
+<CustomColReleaseDate>2008</CustomColReleaseDate>
+
+<CustomColManufacturer>Electronic Arts</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Army of Two is a third-person shooter series developed by EA Montreal and published by Electronic Arts, debuting in 2008 on PlayStation 3 and Xbox 360.
+
+The series includes Army of Two (2008), Army of Two: The 40th Day (2010), and Army of Two: The Devil’s Cartel (2013). It focuses on cooperative gameplay, with two-player mechanics built around teamwork, tactical coordination, and an “aggro” system that influences enemy behavior.
+
+The games are set in modern military conflicts and emphasize partnership between the two protagonists, often requiring coordinated actions to progress.</CustomColDescription>
+
+<CustomColDescription lang="pl">Army of Two to seria strzelanek z perspektywy trzeciej osoby opracowana przez EA Montreal i wydana przez Electronic Arts, która zadebiutowała w 2008 roku na PlayStation 3 i Xbox 360.
+
+Seria obejmuje Army of Two (2008), Army of Two: The 40th Day (2010) oraz Army of Two: The Devil’s Cartel (2013). Skupia się na rozgrywce kooperacyjnej, z mechanikami opartymi na współpracy, taktyce i systemie „aggro” wpływającym na zachowanie przeciwników.
+
+Akcja gier rozgrywa się w realiach współczesnych konfliktów militarnych i podkreśla współpracę między dwoma bohaterami.</CustomColDescription>
+
+<CustomColDescription lang="ru">Army of Two — это серия шутеров от третьего лица, разработанная EA Montreal и изданная Electronic Arts, дебютировавшая в 2008 году на PlayStation 3 и Xbox 360.
+
+В серию входят Army of Two (2008), Army of Two: The 40th Day (2010) и Army of Two: The Devil’s Cartel (2013). Игры сосредоточены на кооперативном прохождении, с механиками, основанными на взаимодействии двух игроков и системе «агро», влияющей на поведение врагов.
+
+Действие разворачивается в современных военных конфликтах и делает акцент на сотрудничестве между двумя главными героями.</CustomColDescription>
+
+<CustomColDescription lang="es">Army of Two es una serie de juegos de disparos en tercera persona desarrollada por EA Montreal y publicada por Electronic Arts, que debutó en 2008 en PlayStation 3 y Xbox 360.
+
+La serie incluye Army of Two (2008), Army of Two: The 40th Day (2010) y Army of Two: The Devil’s Cartel (2013). Se centra en la jugabilidad cooperativa, con mecánicas basadas en el trabajo en equipo, la coordinación táctica y un sistema de “aggro” que influye en los enemigos.
+
+Los juegos están ambientados en conflictos militares modernos y destacan la colaboración entre los dos protagonistas.</CustomColDescription>
+
+<CustomColDescription lang="de">Army of Two ist eine Third-Person-Shooter-Reihe, die von EA Montreal entwickelt und von Electronic Arts veröffentlicht wurde und 2008 auf PlayStation 3 und Xbox 360 debütierte.
+
+Zur Serie gehören Army of Two (2008), Army of Two: The 40th Day (2010) und Army of Two: The Devil’s Cartel (2013). Der Fokus liegt auf kooperativem Gameplay mit Mechaniken rund um Teamarbeit, taktische Koordination und ein „Aggro“-System, das das Verhalten der Gegner beeinflusst.
+
+Die Spiele sind in modernen Militärkonflikten angesiedelt und betonen die Zusammenarbeit zwischen den beiden Hauptfiguren.</CustomColDescription>
+
+<CustomColDescription lang="fr">Army of Two est une série de jeux de tir à la troisième personne développée par EA Montreal et éditée par Electronic Arts, lancée en 2008 sur PlayStation 3 et Xbox 360.
+
+La série comprend Army of Two (2008), Army of Two: The 40th Day (2010) et Army of Two: The Devil’s Cartel (2013). Elle met l’accent sur la coopération, avec des mécaniques basées sur le travail d’équipe, la coordination tactique et un système d’« aggro » influençant le comportement des ennemis.
+
+Les jeux se déroulent dans des conflits militaires contemporains et insistent sur la collaboration entre les deux protagonistes.</CustomColDescription>
+
+<CustomColDescription lang="it">Army of Two è una serie di sparatutto in terza persona sviluppata da EA Montreal e pubblicata da Electronic Arts, che ha debuttato nel 2008 su PlayStation 3 e Xbox 360.
+
+La serie include Army of Two (2008), Army of Two: The 40th Day (2010) e Army of Two: The Devil’s Cartel (2013). Si concentra sul gioco cooperativo, con meccaniche basate sul lavoro di squadra, la coordinazione tattica e un sistema di “aggro” che influenza i nemici.
+
+I giochi sono ambientati in conflitti militari moderni e enfatizzano la collaborazione tra i due protagonisti.</CustomColDescription>
+
+<CustomColDescription lang="pt">Army of Two é uma série de jogos de tiro na terceira pessoa desenvolvida pela EA Montreal e publicada pela Electronic Arts, que estreou em 2008 na PlayStation 3 e Xbox 360.
+
+A série inclui Army of Two (2008), Army of Two: The 40th Day (2010) e Army of Two: The Devil’s Cartel (2013). Foca-se na jogabilidade cooperativa, com mecânicas baseadas no trabalho em equipa, coordenação tática e um sistema de “aggro” que influencia os inimigos.
+
+Os jogos decorrem em conflitos militares modernos e enfatizam a parceria entre os dois protagonistas.</CustomColDescription>
+
+<CustomColDescription lang="nl">Army of Two is een third-person shooterreeks ontwikkeld door EA Montreal en uitgegeven door Electronic Arts, die in 2008 debuteerde op de PlayStation 3 en Xbox 360.
+
+De serie omvat Army of Two (2008), Army of Two: The 40th Day (2010) en Army of Two: The Devil’s Cartel (2013). De nadruk ligt op coöperatieve gameplay met mechanieken rond teamwork, tactische coördinatie en een “aggro”-systeem dat vijandgedrag beïnvloedt.
+
+De spellen spelen zich af in moderne militaire conflicten en benadrukken de samenwerking tussen de twee hoofdpersonages.</CustomColDescription>
+
+<CustomColDescription lang="ja">Army of Twoは、EA Montrealによって開発され、Electronic Artsから発売された三人称視点シューティングゲームシリーズで、2008年にPlayStation 3およびXbox 360で登場しました。
+
+シリーズにはArmy of Two（2008年）、Army of Two: The 40th Day（2010年）、Army of Two: The Devil’s Cartel（2013年）などがあります。2人協力プレイを重視しており、チームワークや戦術的連携、「アグロ」システムによって敵の行動が変化する点が特徴です。
+
+現代の軍事紛争を舞台に、2人の主人公の協力関係が重視されています。</CustomColDescription>
+
+</variables>
+</theme>

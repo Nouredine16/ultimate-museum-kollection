@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Cars</CustomColName>
+
+<CustomColReleaseDate>2006</CustomColReleaseDate>
+
+<CustomColManufacturer>THQ</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Cars is a racing game family based on Pixar’s franchise, launched in 2006. It centers on arcade driving, character-based events, and the world of Lightning McQueen rather than realistic simulation.
+
+The key games include Cars on PlayStation 2, GameCube, Xbox, Windows, Game Boy Advance, Nintendo DS, PSP, Xbox 360, and Wii, followed by Cars Mater-National Championship, Cars Race-O-Rama, Cars 2, and Cars 3: Driven to Win across later Nintendo, PlayStation, Xbox, and PC systems. The original remained the standout hit, with more than 8 million copies sold by May 2007.</CustomColDescription>
+
+<CustomColDescription lang="pl">Cars to rodzina gier wyścigowych oparta na serii Pixara, zapoczątkowana w 2006 roku. Skupia się na zręcznościowej jeździe, wydarzeniach opartych na postaciach i świecie Lightninga McQueena zamiast na realistycznej symulacji.
+
+Do najważniejszych gier należą Cars na PlayStation 2, GameCube, Xbox, Windows, Game Boy Advance, Nintendo DS, PSP, Xbox 360 i Wii, a następnie Cars Mater-National Championship, Cars Race-O-Rama, Cars 2 i Cars 3: Driven to Win na późniejszych systemach Nintendo, PlayStation, Xbox i PC. Oryginał pozostał największym przebojem serii, przekraczając 8 milionów sprzedanych egzemplarzy do maja 2007 roku.</CustomColDescription>
+
+<CustomColDescription lang="ru">Cars - это семейство гоночных игр по франшизе Pixar, начавшееся в 2006 году. Серия делает ставку на аркадное вождение, события с участием персонажей и мир Lightning McQueen, а не на реалистичную симуляцию.
+
+Ключевые игры включают Cars для PlayStation 2, GameCube, Xbox, Windows, Game Boy Advance, Nintendo DS, PSP, Xbox 360 и Wii, а затем Cars Mater-National Championship, Cars Race-O-Rama, Cars 2 и Cars 3: Driven to Win на более поздних системах Nintendo, PlayStation, Xbox и PC. Оригинальная игра осталась главным хитом серии, разойдясь тиражом более 8 миллионов копий к маю 2007 года.</CustomColDescription>
+
+<CustomColDescription lang="es">Cars es una familia de juegos de carreras basada en la franquicia de Pixar, lanzada en 2006. Se centra en la conducción arcade, las pruebas basadas en personajes y el mundo de Lightning McQueen, más que en una simulación realista.
+
+Entre los juegos clave están Cars en PlayStation 2, GameCube, Xbox, Windows, Game Boy Advance, Nintendo DS, PSP, Xbox 360 y Wii, seguido de Cars Mater-National Championship, Cars Race-O-Rama, Cars 2 y Cars 3: Driven to Win en sistemas posteriores de Nintendo, PlayStation, Xbox y PC. El juego original siguió siendo el gran éxito de la serie, con más de 8 millones de copias vendidas en mayo de 2007.</CustomColDescription>
+
+<CustomColDescription lang="de">Cars ist eine Rennspiel-Reihe auf Basis der Pixar-Franchise, die 2006 begann. Sie setzt auf Arcade-Fahrgefühl, charakterbezogene Events und die Welt von Lightning McQueen statt auf realistische Simulation.
+
+Zu den wichtigsten Spielen gehören Cars für PlayStation 2, GameCube, Xbox, Windows, Game Boy Advance, Nintendo DS, PSP, Xbox 360 und Wii, gefolgt von Cars Mater-National Championship, Cars Race-O-Rama, Cars 2 und Cars 3: Driven to Win auf späteren Nintendo-, PlayStation-, Xbox- und PC-Systemen. Das Original blieb der größte Erfolg der Reihe und verkaufte sich bis Mai 2007 mehr als 8 Millionen Mal.</CustomColDescription>
+
+<CustomColDescription lang="fr">Cars est une famille de jeux de course basée sur la franchise Pixar, lancée en 2006. Elle mise sur une conduite arcade, des épreuves centrées sur les personnages et l’univers de Lightning McQueen plutôt que sur une simulation réaliste.
+
+Parmi les jeux majeurs figurent Cars sur PlayStation 2, GameCube, Xbox, Windows, Game Boy Advance, Nintendo DS, PSP, Xbox 360 et Wii, puis Cars Mater-National Championship, Cars Race-O-Rama, Cars 2 et Cars 3: Driven to Win sur les générations suivantes de systèmes Nintendo, PlayStation, Xbox et PC. Le premier jeu reste le plus grand succès de la série, avec plus de 8 millions d’exemplaires vendus en mai 2007.</CustomColDescription>
+
+<CustomColDescription lang="it">Cars è una famiglia di giochi di guida basata sulla franchise Pixar, lanciata nel 2006. Si concentra su una guida arcade, eventi legati ai personaggi e sul mondo di Lightning McQueen più che su una simulazione realistica.
+
+Tra i giochi principali ci sono Cars su PlayStation 2, GameCube, Xbox, Windows, Game Boy Advance, Nintendo DS, PSP, Xbox 360 e Wii, seguito da Cars Mater-National Championship, Cars Race-O-Rama, Cars 2 e Cars 3: Driven to Win sui successivi sistemi Nintendo, PlayStation, Xbox e PC. L’originale è rimasto il maggior successo della serie, con oltre 8 milioni di copie vendute entro maggio 2007.</CustomColDescription>
+
+<CustomColDescription lang="pt">Cars é uma família de jogos de corridas baseada na franquia da Pixar, lançada em 2006. Centra-se na condução arcade, em eventos ligados às personagens e no mundo de Lightning McQueen, em vez de numa simulação realista.
+
+Os jogos principais incluem Cars na PlayStation 2, GameCube, Xbox, Windows, Game Boy Advance, Nintendo DS, PSP, Xbox 360 e Wii, seguido por Cars Mater-National Championship, Cars Race-O-Rama, Cars 2 e Cars 3: Driven to Win em sistemas Nintendo, PlayStation, Xbox e PC posteriores. O original continuou a ser o maior êxito da série, com mais de 8 milhões de cópias vendidas até maio de 2007.</CustomColDescription>
+
+<CustomColDescription lang="nl">Cars is een racegamereeks gebaseerd op de Pixar-franchise en begon in 2006. De reeks draait om arcade-achtig rijden, personagegerichte evenementen en de wereld van Lightning McQueen in plaats van realistische simulatie.
+
+Belangrijke spellen zijn Cars op PlayStation 2, GameCube, Xbox, Windows, Game Boy Advance, Nintendo DS, PSP, Xbox 360 en Wii, gevolgd door Cars Mater-National Championship, Cars Race-O-Rama, Cars 2 en Cars 3: Driven to Win op latere Nintendo-, PlayStation-, Xbox- en pc-systemen. Het origineel bleef de grootste hit van de reeks, met meer dan 8 miljoen verkochte exemplaren tegen mei 2007.</CustomColDescription>
+
+<CustomColDescription lang="ja">Carsは、2006年に始まったPixar作品を原作とするレースゲームシリーズです。リアル志向のシミュレーションではなく、アーケード寄りのドライビング、キャラクター中心のイベント、そしてLightning McQueenの世界観を軸にしています。
+
+代表作には、PlayStation 2、GameCube、Xbox、Windows、Game Boy Advance、Nintendo DS、PSP、Xbox 360、Wiiで発売されたCarsがあり、その後もCars Mater-National Championship、Cars Race-O-Rama、Cars 2、Cars 3: Driven to Winが後年のNintendo、PlayStation、Xbox、PC向けに展開されました。初代作品はシリーズ最大のヒットとなり、2007年5月までに800万本以上を売り上げました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>TrackMania</CustomColName>
+
+<CustomColReleaseDate>2003</CustomColReleaseDate>
+
+<CustomColManufacturer>Nadeo</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<!-- English, by default -->
+<CustomColDescription>TrackMania is a racing series created by Nadeo, built around high-speed time trials, precision driving, and user-generated content. It debuted with TrackMania (2003, PC), introducing stunt-inspired tracks, a powerful track editor, and online leaderboards.
+
+The series rapidly expanded with TrackMania Sunrise (2005, PC), TrackMania United (2006, PC), and TrackMania Nations Forever (2008, PC), the latter becoming one of the most popular free-to-play competitive racing games through its worldwide online community and esports scene.
+
+Console entries included TrackMania DS (2008, Nintendo DS), TrackMania Wii (2010, Wii), and TrackMania Turbo (2016, PS4, Xbox One, PC), bringing the franchise's fast arcade handling and creative track design to new platforms.
+
+A complete reboot arrived with Trackmania (2020, PC), featuring seasonal official campaigns, regular competitive events, and continuous community creations. The series remains defined by its accessible driving model, speed-focused gameplay, and virtually limitless custom track building.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">TrackMania est une série de jeux de course créée par Nadeo, centrée sur les contre-la-montre à haute vitesse, la précision de pilotage et les contenus créés par les joueurs. Elle débute avec TrackMania (2003, PC), introduisant des circuits spectaculaires, un puissant éditeur de pistes et des classements en ligne.
+
+La série s'étend rapidement avec TrackMania Sunrise (2005, PC), TrackMania United (2006, PC) et TrackMania Nations Forever (2008, PC), ce dernier devenant l'un des jeux de course compétitifs gratuits les plus populaires grâce à sa communauté mondiale et à sa scène e-sport.
+
+Les versions consoles comprennent TrackMania DS (2008, Nintendo DS), TrackMania Wii (2010, Wii) et TrackMania Turbo (2016, PS4, Xbox One, PC), adaptant la conduite arcade et les circuits créatifs de la série à de nouvelles plateformes.
+
+Un reboot complet voit le jour avec Trackmania (2020, PC), proposant des campagnes saisonnières officielles, des compétitions régulières et un flux continu de créations communautaires. La série reste reconnue pour sa conduite accessible, sa recherche permanente de vitesse et son éditeur de circuits quasiment sans limites.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">TrackMania es una serie de juegos de carreras creada por Nadeo, centrada en contrarrelojes de alta velocidad, conducción de precisión y contenido generado por los jugadores. Debutó con TrackMania (2003, PC), introduciendo circuitos espectaculares, un potente editor de pistas y clasificaciones en línea.
+
+La serie creció rápidamente con TrackMania Sunrise (2005, PC), TrackMania United (2006, PC) y TrackMania Nations Forever (2008, PC), este último convertido en uno de los juegos de carreras competitivos gratuitos más populares gracias a su comunidad mundial y su escena de deportes electrónicos.
+
+Las versiones para consola incluyen TrackMania DS (2008, Nintendo DS), TrackMania Wii (2010, Wii) y TrackMania Turbo (2016, PS4, Xbox One, PC), llevando la conducción arcade y los circuitos creativos de la serie a nuevas plataformas.
+
+Un reinicio completo llegó con Trackmania (2020, PC), incorporando campañas oficiales de temporada, competiciones regulares y un flujo constante de creaciones de la comunidad. La serie sigue destacando por su conducción accesible, su velocidad y un editor de circuitos prácticamente ilimitado.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">TrackMania è una serie di giochi di guida creata da Nadeo, basata su prove a tempo ad alta velocità, guida di precisione e contenuti creati dagli utenti. Ha debuttato con TrackMania (2003, PC), introducendo tracciati spettacolari, un potente editor di piste e classifiche online.
+
+La serie si è rapidamente ampliata con TrackMania Sunrise (2005, PC), TrackMania United (2006, PC) e TrackMania Nations Forever (2008, PC), quest'ultimo diventato uno dei giochi di corse competitivi gratuiti più popolari grazie alla sua comunità internazionale e alla scena esport.
+
+Le versioni console comprendono TrackMania DS (2008, Nintendo DS), TrackMania Wii (2010, Wii) e TrackMania Turbo (2016, PS4, Xbox One, PC), portando la guida arcade e i circuiti creativi della serie su nuove piattaforme.
+
+Un reboot completo è arrivato con Trackmania (2020, PC), introducendo campagne stagionali ufficiali, competizioni regolari e continue creazioni della comunità. La serie continua a distinguersi per la guida accessibile, la velocità e un editor di piste praticamente senza limiti.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">TrackMania é uma série de jogos de corrida criada pela Nadeo, centrada em provas contra o relógio de alta velocidade, condução precisa e conteúdos criados pela comunidade. Estreou com TrackMania (2003, PC), introduzindo pistas espetaculares, um poderoso editor de circuitos e classificações online.
+
+A série expandiu-se rapidamente com TrackMania Sunrise (2005, PC), TrackMania United (2006, PC) e TrackMania Nations Forever (2008, PC), este último tornando-se um dos jogos de corrida competitivos gratuitos mais populares graças à sua comunidade mundial e ao cenário de esports.
+
+As versões para consola incluem TrackMania DS (2008, Nintendo DS), TrackMania Wii (2010, Wii) e TrackMania Turbo (2016, PS4, Xbox One, PC), levando a condução arcade e os circuitos criativos da série a novas plataformas.
+
+Um reboot completo chegou com Trackmania (2020, PC), trazendo campanhas sazonais oficiais, competições regulares e um fluxo contínuo de criações da comunidade. A série continua a destacar-se pelo modelo de condução acessível, pela velocidade e pelo editor de pistas praticamente ilimitado.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">TrackMania ist eine Rennspielreihe von Nadeo, die auf schnelle Zeitrennen, präzises Fahren und von der Community erstellte Inhalte setzt. Sie begann mit TrackMania (2003, PC) und führte spektakuläre Strecken, einen leistungsstarken Streckeneditor und Online-Bestenlisten ein.
+
+Die Reihe wurde mit TrackMania Sunrise (2005, PC), TrackMania United (2006, PC) und TrackMania Nations Forever (2008, PC) schnell erweitert. Letzteres entwickelte sich dank seiner weltweiten Community und der Esports-Szene zu einem der erfolgreichsten kostenlosen Rennspiele.
+
+Zu den Konsolenversionen zählen TrackMania DS (2008, Nintendo DS), TrackMania Wii (2010, Wii) und TrackMania Turbo (2016, PS4, Xbox One, PC), die das schnelle Arcade-Fahrgefühl und die kreativen Strecken auf weitere Plattformen brachten.
+
+Mit Trackmania (2020, PC) erschien ein kompletter Neustart mit saisonalen Kampagnen, regelmäßigen Wettbewerben und ständig neuen Community-Strecken. Die Reihe steht bis heute für zugängliche Fahrphysik, hohe Geschwindigkeit und nahezu grenzenlosen Streckenbau.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">TrackMania — серия гоночных игр, созданная Nadeo, основанная на скоростных заездах на время, точном управлении и пользовательском контенте. Она дебютировала с TrackMania (2003, PC), представив зрелищные трассы, мощный редактор уровней и онлайн-таблицы лидеров.
+
+Серия быстро получила развитие в TrackMania Sunrise (2005, PC), TrackMania United (2006, PC) и TrackMania Nations Forever (2008, PC), последняя из которых стала одной из самых популярных бесплатных соревновательных гоночных игр благодаря мировому сообществу и киберспортивной сцене.
+
+Консольные версии включают TrackMania DS (2008, Nintendo DS), TrackMania Wii (2010, Wii) и TrackMania Turbo (2016, PS4, Xbox One, PC), перенёсшие фирменную аркадную управляемость и творческий подход к трассам на новые платформы.
+
+Полный перезапуск состоялся с выходом Trackmania (2020, PC), предложившим сезонные кампании, регулярные соревнования и постоянный поток пользовательских трасс. Серия остаётся эталоном доступного управления, высокой скорости и практически безграничного конструктора трасс.</CustomColDescription>
+
+</variables>
+</theme>
+

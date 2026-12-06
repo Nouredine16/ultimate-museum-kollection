@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Favorites</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Favoris</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Favoritos</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Preferiti</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Favoritos</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Favoriten</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Избранное</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Ulubione</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">お気に入り</AutoColName>
+
+<AutoColDescription>Here's a collection of all games, from all systems, that have been added to favorites.</AutoColDescription>
+
+<AutoColDescription lang="pl">Oto kolekcja wszystkich gier, z wszystkich systemów, które zostały dodane do ulubionych.</AutoColDescription>
+
+<AutoColDescription lang="ru">Здесь собраны все игры со всех систем, которые были добавлены в избранное.</AutoColDescription>
+
+<AutoColDescription lang="es">Aquí tienes una recopilación de todos los juegos, de todos los sistemas, que se han añadido a favoritos.</AutoColDescription>
+
+<AutoColDescription lang="de">Hier ist eine Sammlung aller Spiele von allen Systemen, die zu den Favoriten hinzugefügt wurden.</AutoColDescription>
+
+<AutoColDescription lang="fr">Voici une collection de tous les jeux, tous systèmes confondus, qui ont été ajoutés aux favoris.</AutoColDescription>
+
+<AutoColDescription lang="it">Ecco una raccolta di tutti i giochi, di tutti i sistemi, che sono stati aggiunti ai preferiti.</AutoColDescription>
+
+<AutoColDescription lang="pt">Esta é a coleção de todos os jogos, de todos os sistemas, que foram adicionados aos favoritos.</AutoColDescription>
+
+<AutoColDescription lang="nl">Dus hier heb je al je favorieten opgeslagen! We moeten er eens aan denken om ze af te maken, nietwaar?</AutoColDescription>
+
+<AutoColDescription lang="ja">ここにお気に入りが収納されているんですね！？いつか完成させることを考えないといけませんよね？</AutoColDescription>
+
+</variables>
+</theme>

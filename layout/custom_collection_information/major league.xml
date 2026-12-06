@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Major League</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Major League in games is a small baseball collection tied either to Major League Baseball licensing or, in one case, the 1989 film adaptation, rather than a true long-running series. The main titles are Major League Baseball (1988) on NES, one of the first officially MLB-licensed baseball games, and Major League (1989) on Famicom, a Japan-only adaptation of the film.
+
+The clearest reference point is Major League Baseball (1988), notable for using official team names and lineups while lacking the MLBPA license for player names, so players were identified by number instead.</CustomColDescription>
+
+<CustomColDescription lang="fr">Major League dans le jeu vidéo est une petite collection de baseball liée soit à la licence Major League Baseball, soit, dans un cas, à l’adaptation du film de 1989, plutôt qu’à une véritable série suivie. Les principaux titres sont Major League Baseball (1988) sur NES, l’un des premiers jeux de baseball avec licence officielle MLB, et Major League (1989) sur Famicom, une adaptation japonaise du film.
+
+Le point de repère le plus clair reste Major League Baseball (1988), notable pour l’utilisation des noms d’équipes et des effectifs officiels, mais sans licence MLBPA pour les noms des joueurs, qui étaient donc identifiés par numéro.</CustomColDescription>
+
+<CustomColDescription lang="es">Major League en los videojuegos es una pequeña colección de béisbol ligada tanto a la licencia de Major League Baseball como, en un caso, a la adaptación cinematográfica de 1989, más que a una serie continua real. Los títulos principales son Major League Baseball (1988) en NES, uno de los primeros juegos de béisbol con licencia oficial de MLB, y Major League (1989) en Famicom, una adaptación japonesa de la película.
+
+La referencia más clara es Major League Baseball (1988), notable por usar nombres oficiales de equipos y alineaciones, pero sin la licencia MLBPA para los nombres de los jugadores, por lo que estos se identificaban por número.</CustomColDescription>
+
+<CustomColDescription lang="it">Major League nei videogiochi è una piccola raccolta di baseball legata sia alla licenza Major League Baseball sia, in un caso, all’adattamento del film del 1989, più che a una vera serie continuativa. I titoli principali sono Major League Baseball (1988) su NES, uno dei primi giochi di baseball con licenza ufficiale MLB, e Major League (1989) su Famicom, un adattamento giapponese del film.
+
+Il riferimento più chiaro resta Major League Baseball (1988), notevole per l’uso di nomi ufficiali delle squadre e roster, ma senza la licenza MLBPA per i nomi dei giocatori, che quindi venivano identificati tramite numero.</CustomColDescription>
+
+<CustomColDescription lang="pt">Major League nos videojogos é uma pequena coleção de basebol ligada tanto à licença da Major League Baseball como, num caso, à adaptação cinematográfica de 1989, mais do que a uma verdadeira série contínua. Os principais títulos são Major League Baseball (1988) na NES, um dos primeiros jogos de basebol com licença oficial da MLB, e Major League (1989) na Famicom, uma adaptação japonesa do filme.
+
+A referência mais clara é Major League Baseball (1988), notável por usar nomes oficiais de equipas e alinhamentos, mas sem a licença MLBPA para os nomes dos jogadores, que por isso eram identificados por número.</CustomColDescription>
+
+<CustomColDescription lang="de">Major League ist im Videospielbereich eine kleine Baseball-Sammlung, die entweder mit der Major League Baseball-Lizenz oder, in einem Fall, mit der Verfilmung von 1989 verbunden ist, und keine echte langlebige Spielereihe. Die wichtigsten Titel sind Major League Baseball (1988) für NES, eines der ersten offiziell MLB-lizenzierten Baseballspiele, sowie Major League (1989) für Famicom, eine nur in Japan erschienene Umsetzung des Films.
+
+Der klarste Bezugspunkt ist Major League Baseball (1988), bemerkenswert durch offizielle Teamnamen und Aufstellungen, jedoch ohne MLBPA-Lizenz für Spielernamen, sodass die Spieler stattdessen über Nummern gekennzeichnet wurden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Major League в видеоиграх - это небольшая бейсбольная коллекция, связанная либо с лицензией Major League Baseball, либо, в одном случае, с экранизацией фильма 1989 года, а не настоящая длительная игровая серия. Основные игры - Major League Baseball (1988) на NES, одна из первых бейсбольных игр с официальной лицензией MLB, и Major League (1989) на Famicom, японская адаптация фильма.
+
+Самой понятной точкой отсчета остается Major League Baseball (1988), примечательная использованием официальных названий команд и составов, но без лицензии MLBPA на имена игроков, поэтому игроки обозначались номерами.</CustomColDescription>
+
+<CustomColDescription lang="pl">Major League w grach to niewielka kolekcja baseballowa związana albo z licencją Major League Baseball, albo, w jednym przypadku, z filmową adaptacją z 1989 roku, a nie prawdziwa długa seria. Najważniejsze tytuły to Major League Baseball (1988) na NES, jedna z pierwszych gier baseballowych z oficjalną licencją MLB, oraz Major League (1989) na Famicom, japońska adaptacja filmu.
+
+Najbardziej czytelnym punktem odniesienia pozostaje Major League Baseball (1988), wyróżniające się użyciem oficjalnych nazw drużyn i składów, ale bez licencji MLBPA na nazwiska graczy, dlatego zawodnicy byli oznaczani numerami.</CustomColDescription>
+
+<CustomColDescription lang="ja">Major Leagueのゲーム作品は、主にMajor League Baseballのライセンス、または一部では1989年の映画版に結び付いた小規模な野球コレクションであり、長く続いた統一シリーズではありません。主な作品は、NESのMajor League Baseball (1988) と、FamicomのMajor League (1989) です。前者は初期の公式MLBライセンス作品のひとつで、後者は映画版の日本向けゲーム化でした。
+
+最もわかりやすい中心作はMajor League Baseball (1988) で、公式チーム名と実際のロースターを使っていた一方、MLBPAライセンスがなかったため、選手名は番号表記になっていました。</CustomColDescription>
+
+</variables>
+</theme>

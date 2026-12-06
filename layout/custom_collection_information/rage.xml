@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>RAGE</CustomColName>
+
+<CustomColReleaseDate>2011</CustomColReleaseDate>
+
+<CustomColManufacturer>id Software</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>RAGE is id Software’s post-apocalyptic first-person shooter series, built around wasteland exploration, vehicular combat and a heavier emphasis on open environments than the studio’s DOOM or Quake lines. Launched in 2011, it stood out through its mix of shooting, driving and scavenger-style worldbuilding in a mutant-filled future wasteland.
+
+The line is mainly represented by RAGE (2011, PC, PS3, Xbox 360) and RAGE 2 (2019, PC, PS4, Xbox One, Stadia). Rather than a large long-running franchise, it is mostly remembered as a short id Software series, with the original game as the main reference point and RAGE 2 pushing the formula further into open-world action.</CustomColDescription>
+
+<CustomColDescription lang="fr">RAGE est la série de first-person shooter post-apocalyptique d’id Software, construite autour de l’exploration de terres désolées, du combat en véhicule et d’une insistance plus marquée sur les environnements ouverts que dans les séries DOOM ou Quake du studio. Lancée en 2011, elle s’est distinguée par son mélange de tir, de conduite et de worldbuilding de récupération dans un futur ravagé peuplé de mutants.
+
+La ligne est principalement représentée par RAGE (2011, PC, PS3, Xbox 360) et RAGE 2 (2019, PC, PS4, Xbox One, Stadia). Plutôt qu’une grande franchise de longue durée, elle est surtout retenue comme une courte série d’id Software, avec le jeu original comme principal point de référence et RAGE 2 poussant davantage la formule vers l’action en monde ouvert.</CustomColDescription>
+
+<CustomColDescription lang="es">RAGE es la serie postapocalíptica de first-person shooter de id Software, construida en torno a la exploración de páramos, el combate vehicular y un mayor énfasis en los entornos abiertos que las series DOOM o Quake del estudio. Lanzada en 2011, destacó por su mezcla de disparos, conducción y worldbuilding de supervivencia en un futuro devastado lleno de mutantes.
+
+La línea está representada principalmente por RAGE (2011, PC, PS3, Xbox 360) y RAGE 2 (2019, PC, PS4, Xbox One, Stadia). Más que una gran franquicia de larga duración, se recuerda sobre todo como una breve serie de id Software, con el juego original como principal punto de referencia y con RAGE 2 llevando la fórmula más lejos hacia la acción de mundo abierto.</CustomColDescription>
+
+<CustomColDescription lang="it">RAGE è la serie post-apocalittica di first-person shooter di id Software, costruita attorno all’esplorazione di lande desolate, al combattimento veicolare e a una maggiore enfasi sugli ambienti aperti rispetto alle linee DOOM o Quake dello studio. Lanciata nel 2011, si distinse per il suo mix di sparatorie, guida e worldbuilding da recupero in un futuro devastato pieno di mutanti.
+
+La linea è rappresentata soprattutto da RAGE (2011, PC, PS3, Xbox 360) e RAGE 2 (2019, PC, PS4, Xbox One, Stadia). Più che una grande franchise di lunga durata, è ricordata soprattutto come una breve serie di id Software, con il gioco originale come principale punto di riferimento e con RAGE 2 che spinge la formula più avanti verso l’azione open world.</CustomColDescription>
+
+<CustomColDescription lang="pt">RAGE é a série pós-apocalíptica de first-person shooter da id Software, construída em torno da exploração de terras devastadas, do combate veicular e de uma ênfase maior em ambientes abertos do que nas linhas DOOM ou Quake do estúdio. Lançada em 2011, destacou-se pela sua mistura de tiro, condução e worldbuilding de sobrevivência num futuro devastado cheio de mutantes.
+
+A linha é representada principalmente por RAGE (2011, PC, PS3, Xbox 360) e RAGE 2 (2019, PC, PS4, Xbox One, Stadia). Em vez de uma grande franquia de longa duração, é sobretudo lembrada como uma curta série da id Software, com o jogo original como principal ponto de referência e com RAGE 2 a levar a fórmula mais longe na direção da ação em mundo aberto.</CustomColDescription>
+
+<CustomColDescription lang="de">RAGE ist id Softwares postapokalyptische first-person shooter-Reihe, die auf Ödland-Erkundung, Fahrzeugkampf und einen stärkeren Fokus auf offene Umgebungen setzt als die DOOM- oder Quake-Reihen des Studios. Die Reihe startete 2011 und fiel durch ihre Mischung aus Schießen, Fahren und einer auf Plünderung ausgerichteten Weltgestaltung in einem von Mutanten bevölkerten Zukunftsödland auf.
+
+Die Reihe wird hauptsächlich durch RAGE (2011, PC, PS3, Xbox 360) und RAGE 2 (2019, PC, PS4, Xbox One, Stadia) repräsentiert. Statt einer großen langlebigen Franchise ist sie vor allem als kurze Reihe von id Software in Erinnerung geblieben, mit dem Originalspiel als wichtigstem Bezugspunkt und RAGE 2 als stärker in Richtung Open-World-Action gehender Fortsetzung.</CustomColDescription>
+
+<CustomColDescription lang="ru">RAGE - это постапокалиптическая серия first-person shooter от id Software, построенная вокруг исследования пустошей, боёв на транспорте и более сильного акцента на открытые пространства, чем в линиях DOOM или Quake у студии. Запущенная в 2011 году, она выделялась сочетанием стрельбы, вождения и worldbuilding в духе выживания в полном мутантов будущем пустошей.
+
+Линия в основном представлена RAGE (2011, PC, PS3, Xbox 360) и RAGE 2 (2019, PC, PS4, Xbox One, Stadia). Вместо большой долгоживущей франшизы она в основном запомнилась как короткая серия id Software, где оригинальная игра остаётся главным ориентиром, а RAGE 2 ещё сильнее смещает формулу в сторону open-world action.</CustomColDescription>
+
+<CustomColDescription lang="pl">RAGE to postapokaliptyczna seria first-person shooter od id Software, zbudowana wokół eksploracji pustkowi, walki pojazdami i silniejszego nacisku na otwarte środowiska niż w liniach DOOM czy Quake tego studia. Uruchomiona w 2011 roku, wyróżniała się połączeniem strzelania, jazdy i worldbuildingu opartego na przetrwaniu w przyszłych pustkowiach pełnych mutantów.
+
+Serię reprezentują głównie RAGE (2011, PC, PS3, Xbox 360) oraz RAGE 2 (2019, PC, PS4, Xbox One, Stadia). Zamiast dużej, długowiecznej franczyzy jest ona pamiętana przede wszystkim jako krótka seria id Software, z oryginalną grą jako głównym punktem odniesienia i z RAGE 2 rozwijającym formułę mocniej w stronę akcji open world.</CustomColDescription>
+
+<CustomColDescription lang="ja">RAGEは、荒廃した土地の探索、車両戦闘、そしてDOOMやQuakeの系譜よりも強く開かれた環境を重視した、id Softwareのポストアポカリプス系first-person shooterシリーズです。2011年に始まり、射撃、運転、そしてミュータントに満ちた未来の荒野を舞台にした scavenger 的な worldbuilding を組み合わせた作風で際立っていました。
+
+このラインを主に代表するのは、RAGE (2011, PC, PS3, Xbox 360) と RAGE 2 (2019, PC, PS4, Xbox One, Stadia) です。大きく長く続くフランチャイズというよりは、短い id Software シリーズとして主に記憶されており、初代が中心的な基準作であり、RAGE 2 はその形式をさらに open-world action 寄りへ押し広げた作品です。</CustomColDescription>
+
+</variables>
+</theme>

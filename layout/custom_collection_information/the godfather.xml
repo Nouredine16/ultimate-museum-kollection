@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Godfather</CustomColName>
+
+<CustomColReleaseDate>1969</CustomColReleaseDate>
+
+<CustomColManufacturer>G. P. Putnam's Sons</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>The Godfather games adapt Mario Puzo's mafia saga and the Paramount Pictures films, focusing on the Corleone family, organized crime and 1940s New York. Early adaptations include The Godfather (1991, Amiga, Atari ST, NES, PC), a side-scrolling action game published by U.S. Gold.
+
+The license returned with Electronic Arts' The Godfather (2006, PS2, Xbox, Xbox 360, PS3, Wii, PSP, PC), an open-world crime game set around the first film. The Godfather II (2009, PS3, Xbox 360, PC) added crew management and strategy elements inspired by the second film.</CustomColDescription>
+
+<CustomColDescription lang="fr">Les jeux The Godfather adaptent la saga mafieuse de Mario Puzo et les films de Paramount Pictures, centrés sur la famille Corleone, le crime organisé et le New York des années 1940. Les premières adaptations incluent The Godfather (1991, Amiga, Atari ST, NES, PC), un jeu d'action à défilement horizontal publié par U.S. Gold.
+
+La licence est revenue avec The Godfather (2006, PS2, Xbox, Xbox 360, PS3, Wii, PSP, PC) d'Electronic Arts, un jeu de crime en monde ouvert situé autour du premier film. The Godfather II (2009, PS3, Xbox 360, PC) a ajouté de la gestion d'équipe et des éléments de stratégie inspirés du second film.</CustomColDescription>
+
+<CustomColDescription lang="es">Los juegos de The Godfather adaptan la saga mafiosa de Mario Puzo y las películas de Paramount Pictures, centradas en la familia Corleone, el crimen organizado y el Nueva York de los años 1940. Las primeras adaptaciones incluyen The Godfather (1991, Amiga, Atari ST, NES, PC), un juego de acción de desplazamiento lateral publicado por U.S. Gold.
+
+La licencia volvió con The Godfather (2006, PS2, Xbox, Xbox 360, PS3, Wii, PSP, PC) de Electronic Arts, un juego de crimen en mundo abierto situado alrededor de la primera película. The Godfather II (2009, PS3, Xbox 360, PC) añadió gestión de equipo y elementos de estrategia inspirados en la segunda película.</CustomColDescription>
+
+<CustomColDescription lang="it">I giochi di The Godfather adattano la saga mafiosa di Mario Puzo e i film di Paramount Pictures, concentrandosi sulla famiglia Corleone, sul crimine organizzato e sulla New York degli anni 1940. Le prime trasposizioni includono The Godfather (1991, Amiga, Atari ST, NES, PC), un gioco d'azione a scorrimento laterale pubblicato da U.S. Gold.
+
+La licenza tornò con The Godfather (2006, PS2, Xbox, Xbox 360, PS3, Wii, PSP, PC) di Electronic Arts, un gioco criminale open-world ambientato attorno al primo film. The Godfather II (2009, PS3, Xbox 360, PC) aggiunse gestione della squadra ed elementi strategici ispirati al secondo film.</CustomColDescription>
+
+<CustomColDescription lang="pt">Os jogos de The Godfather adaptam a saga mafiosa de Mario Puzo e os filmes da Paramount Pictures, centrados na família Corleone, no crime organizado e na Nova Iorque dos anos 1940. As primeiras adaptações incluem The Godfather (1991, Amiga, Atari ST, NES, PC), um jogo de ação com deslocamento lateral publicado pela U.S. Gold.
+
+A licença regressou com The Godfather (2006, PS2, Xbox, Xbox 360, PS3, Wii, PSP, PC) da Electronic Arts, um jogo de crime em mundo aberto situado em torno do primeiro filme. The Godfather II (2009, PS3, Xbox 360, PC) adicionou gestão de equipa e elementos de estratégia inspirados no segundo filme.</CustomColDescription>
+
+<CustomColDescription lang="de">Die Spiele zu The Godfather adaptieren Mario Puzos Mafia-Saga und die Filme von Paramount Pictures, mit Fokus auf die Corleone-Familie, organisiertes Verbrechen und das New York der 1940er. Zu den frühen Adaptionen gehört The Godfather (1991, Amiga, Atari ST, NES, PC), ein seitlich scrollendes Actionspiel von U.S. Gold.
+
+Die Lizenz kehrte mit Electronic Arts' The Godfather (2006, PS2, Xbox, Xbox 360, PS3, Wii, PSP, PC) zurück, einem Open-World-Krimispiel rund um den ersten Film. The Godfather II (2009, PS3, Xbox 360, PC) ergänzte Crew-Management und Strategieelemente, inspiriert vom zweiten Film.</CustomColDescription>
+
+<CustomColDescription lang="ru">Игры The Godfather адаптируют мафиозную сагу Mario Puzo и фильмы Paramount Pictures, сосредоточенные на семье Corleone, организованной преступности и Нью-Йорке 1940-х годов. Среди ранних адаптаций - The Godfather (1991, Amiga, Atari ST, NES, PC), сайд-скроллинговый экшен, изданный U.S. Gold.
+
+Лицензия вернулась с The Godfather (2006, PS2, Xbox, Xbox 360, PS3, Wii, PSP, PC) от Electronic Arts, криминальной игрой с открытым миром, связанной с первым фильмом. The Godfather II (2009, PS3, Xbox 360, PC) добавила управление командой и элементы стратегии, вдохновленные вторым фильмом.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gry The Godfather adaptują mafijną sagę Mario Puzo i filmy Paramount Pictures, skupiając się na rodzinie Corleone, przestępczości zorganizowanej i Nowym Jorku lat 1940. Wczesne adaptacje obejmują The Godfather (1991, Amiga, Atari ST, NES, PC), boczną grę akcji wydaną przez U.S. Gold.
+
+Licencja powróciła wraz z The Godfather (2006, PS2, Xbox, Xbox 360, PS3, Wii, PSP, PC) od Electronic Arts, grą kryminalną z otwartym światem osadzoną wokół pierwszego filmu. The Godfather II (2009, PS3, Xbox 360, PC) dodało zarządzanie ekipą i elementy strategii inspirowane drugim filmem.</CustomColDescription>
+
+<CustomColDescription lang="ja">The Godfatherのゲームは、Mario Puzoのマフィア小説とParamount Picturesの映画を原作とし、Corleone一家、組織犯罪、1940年代のニューヨークを中心にしている。初期のゲーム化には、U.S. Gold発売の横スクロールアクションThe Godfather (1991, Amiga, Atari ST, NES, PC)がある。
+
+ライセンスはElectronic ArtsのThe Godfather (2006, PS2, Xbox, Xbox 360, PS3, Wii, PSP, PC)で戻り、第一作映画を軸にしたオープンワールド犯罪ゲームになった。The Godfather II (2009, PS3, Xbox 360, PC)は、第二作映画に着想を得たクルー管理と戦略要素を追加した。</CustomColDescription>
+
+</variables>
+</theme>

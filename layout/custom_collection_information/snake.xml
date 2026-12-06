@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Snake</CustomColName>
+
+<CustomColReleaseDate>1976</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>wr</CustomColRegion>
+
+<CustomColDescription>Snake covers a broad family of games built on the same idea: guiding a growing line or serpent while avoiding walls, obstacles or its own body. The concept appeared early in arcade and computer forms such as Blockade (1976, arcade) and was adapted across many systems in countless official and unofficial variations.
+
+Later versions kept the same core rule while adding mazes, competitive modes, scrolling play or new visual themes. Rather than a single fixed series, Snake became one of the most widely reused game concepts in the medium, spanning arcade, computers, consoles, calculators, mobile phones and web browsers.</CustomColDescription>
+
+<CustomColDescription lang="fr">Snake regroupe une vaste famille de jeux reposant sur la même idée : diriger une ligne ou un serpent qui grandit tout en évitant les murs, les obstacles ou son propre corps. Le concept est apparu tôt sous des formes arcade et informatique comme Blockade (1976, arcade), avant d’être adapté sur de très nombreux supports à travers d’innombrables variantes officielles ou non.
+
+Les versions suivantes ont conservé cette règle centrale en y ajoutant des labyrinthes, des modes compétitifs, du défilement ou de nouveaux habillages visuels. Plus qu’une série unique, Snake est devenu l’un des concepts de jeu les plus repris du média, présent sur arcade, ordinateurs, consoles, calculatrices, téléphones mobiles et navigateurs web.</CustomColDescription>
+
+<CustomColDescription lang="es">Snake reúne una amplia familia de juegos construidos sobre la misma idea: guiar una línea o serpiente creciente mientras se evitan muros, obstáculos o su propio cuerpo. El concepto apareció pronto en formas de arcade e informática como Blockade (1976, arcade), y fue adaptado a muchos sistemas en innumerables variantes oficiales y no oficiales.
+
+Las versiones posteriores mantuvieron esa regla central mientras añadían laberintos, modos competitivos, desplazamiento o nuevos temas visuales. Más que una serie fija, Snake se convirtió en uno de los conceptos de juego más reutilizados del medio, presente en arcade, ordenadores, consolas, calculadoras, teléfonos móviles y navegadores web.</CustomColDescription>
+
+<CustomColDescription lang="it">Snake copre una vasta famiglia di giochi costruiti sulla stessa idea: guidare una linea o un serpente in crescita evitando muri, ostacoli o il proprio corpo. Il concetto apparve presto in forma arcade e informatica con titoli come Blockade (1976, arcade), e fu adattato su molti sistemi in innumerevoli varianti ufficiali e non ufficiali.
+
+Le versioni successive hanno mantenuto questa regola centrale aggiungendo labirinti, modalità competitive, scorrimento o nuovi temi visivi. Più che una singola serie fissa, Snake è diventato uno dei concetti di gioco più riutilizzati del medium, presente su arcade, computer, console, calcolatrici, telefoni cellulari e browser web.</CustomColDescription>
+
+<CustomColDescription lang="pt">Snake reúne uma vasta família de jogos construída sobre a mesma ideia: guiar uma linha ou serpente em crescimento enquanto se evitam paredes, obstáculos ou o próprio corpo. O conceito surgiu cedo em formas de arcade e informática como Blockade (1976, arcade), e foi adaptado para muitos sistemas em inúmeras variações oficiais e não oficiais.
+
+As versões posteriores mantiveram essa regra central, acrescentando labirintos, modos competitivos, deslocamento ou novos temas visuais. Mais do que uma série fixa, Snake tornou-se um dos conceitos de jogo mais reutilizados do meio, presente em arcade, computadores, consoles, calculadoras, telemóveis e navegadores web.</CustomColDescription>
+
+<CustomColDescription lang="de">Snake umfasst eine breite Familie von Spielen, die auf derselben Idee beruhen: eine wachsende Linie oder Schlange zu steuern und dabei Wänden, Hindernissen oder dem eigenen Körper auszuweichen. Das Konzept erschien früh in Arcade- und Computerformen wie Blockade (1976, Arcade) und wurde in zahllosen offiziellen und inoffiziellen Varianten auf viele Systeme übertragen.
+
+Spätere Versionen behielten dieselbe Grundregel bei und ergänzten Labyrinthe, Wettkampfmodi, Scrollen oder neue visuelle Themen. Statt einer einzelnen festen Reihe wurde Snake zu einem der am häufigsten wiederverwendeten Spielkonzepte des Mediums und erschien auf Arcade-Systemen, Computern, Konsolen, Taschenrechnern, Mobiltelefonen und in Webbrowsern.</CustomColDescription>
+
+<CustomColDescription lang="ru">Snake охватывает широкое семейство игр, построенных на одной и той же идее: управлять растущей линией или змеёй, избегая стен, препятствий и собственного тела. Концепция рано появилась в аркадной и компьютерной форме в играх вроде Blockade (1976, arcade), а затем была адаптирована для множества систем в бесчисленных официальных и неофициальных вариантах.
+
+Поздние версии сохранили то же базовое правило, добавляя лабиринты, соревновательные режимы, прокрутку или новые визуальные темы. Вместо одной фиксированной серии Snake стал одной из самых часто переиспользуемых игровых концепций, распространившись на аркады, компьютеры, консоли, калькуляторы, мобильные телефоны и веб-браузеры.</CustomColDescription>
+
+<CustomColDescription lang="pl">Snake obejmuje szeroką rodzinę gier opartych na tym samym pomyśle: kierowaniu rosnącą linią lub wężem przy jednoczesnym unikaniu ścian, przeszkód i własnego ciała. Koncepcja pojawiła się wcześnie w formach arcade i komputerowych, jak Blockade (1976, arcade), a później została przeniesiona na wiele systemów w niezliczonych oficjalnych i nieoficjalnych odmianach.
+
+Późniejsze wersje zachowały tę samą podstawową zasadę, dodając labirynty, tryby rywalizacji, przewijanie lub nowe motywy wizualne. Zamiast jednej stałej serii, Snake stał się jednym z najczęściej wykorzystywanych pomysłów w grach, obecnym na automatach, komputerach, konsolach, kalkulatorach, telefonach komórkowych i w przeglądarkach internetowych.</CustomColDescription>
+
+<CustomColDescription lang="ja">Snakeは、伸び続ける線やヘビを操作しながら、壁や障害物、自分自身の体を避けていくという同じ発想に基づく幅広いゲーム群を指します。この概念はBlockade (1976, arcade) のようなアーケードやコンピュータ作品として早くから登場し、その後は数え切れないほどの公式版と非公式版として多くの機種に広がりました。
+
+後の作品でも基本ルールは維持され、迷路、対戦モード、スクロール、新しい見た目のテーマなどが加えられていきました。単一の固定シリーズというより、Snakeはゲーム史の中でも特に再利用の多い概念のひとつとなり、アーケード、コンピュータ、家庭用機、電卓、携帯電話、Webブラウザにまで広がりました。</CustomColDescription>
+
+</variables>
+</theme>

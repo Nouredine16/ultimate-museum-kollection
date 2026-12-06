@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Snow Bros.</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Toaplan</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Snow Bros. is Toaplan’s platform series built around Nick and Tom, two snowmen who trap enemies in snowballs and clear single-screen stages in a style close to Bubble Bobble. It began with Snow Bros. Nick & Tom (1990, arcade), then received console versions on NES, Game Boy and Mega Drive.
+
+The series returned with Snow Bros. 2: With New Elves / Otenki Paradise (1994, arcade), which kept the same fixed-screen action but introduced new playable characters and elemental attacks. Later revivals such as Snow Bros Special (2022, Switch) and Snow Bros. Wonderland (2024, Switch, PS4, PS5) expanded the brand beyond Toaplan’s original arcade era.</CustomColDescription>
+
+<CustomColDescription lang="fr">Snow Bros. est la série de plates-formes de Toaplan centrée sur Nick et Tom, deux bonshommes de neige qui emprisonnent les ennemis dans des boules de neige et nettoient des stages sur écran fixe dans un style proche de Bubble Bobble. Elle a commencé avec Snow Bros. Nick & Tom (1990, arcade), puis a reçu des versions console sur NES, Game Boy et Mega Drive.
+
+La série est revenue avec Snow Bros. 2: With New Elves / Otenki Paradise (1994, arcade), qui conservait la même action sur écran fixe tout en ajoutant de nouveaux personnages jouables et des attaques élémentaires. Des retours plus récents comme Snow Bros Special (2022, Switch) et Snow Bros. Wonderland (2024, Switch, PS4, PS5) ont prolongé la licence au-delà de l’époque arcade originale de Toaplan.</CustomColDescription>
+
+<CustomColDescription lang="es">Snow Bros. es la serie de plataformas de Toaplan centrada en Nick y Tom, dos muñecos de nieve que atrapan a los enemigos en bolas de nieve y limpian fases de una sola pantalla en un estilo cercano a Bubble Bobble. Comenzó con Snow Bros. Nick & Tom (1990, arcade), y luego recibió versiones de consola en NES, Game Boy y Mega Drive.
+
+La serie regresó con Snow Bros. 2: With New Elves / Otenki Paradise (1994, arcade), que mantuvo la misma acción de pantalla fija pero añadió nuevos personajes jugables y ataques elementales. Regresos posteriores como Snow Bros Special (2022, Switch) y Snow Bros. Wonderland (2024, Switch, PS4, PS5) ampliaron la marca más allá de la era arcade original de Toaplan.</CustomColDescription>
+
+<CustomColDescription lang="it">Snow Bros. è la serie platform di Toaplan costruita attorno a Nick e Tom, due pupazzi di neve che intrappolano i nemici in palle di neve e ripuliscono livelli a schermata fissa in uno stile vicino a Bubble Bobble. Iniziň con Snow Bros. Nick & Tom (1990, arcade), per poi ricevere versioni console su NES, Game Boy e Mega Drive.
+
+La serie tornò con Snow Bros. 2: With New Elves / Otenki Paradise (1994, arcade), che mantenne la stessa azione a schermata fissa introducendo però nuovi personaggi giocabili e attacchi elementali. Revival successivi come Snow Bros Special (2022, Switch) e Snow Bros. Wonderland (2024, Switch, PS4, PS5) hanno esteso il marchio oltre l’era arcade originale di Toaplan.</CustomColDescription>
+
+<CustomColDescription lang="pt">Snow Bros. é a série de plataformas da Toaplan centrada em Nick e Tom, dois bonecos de neve que prendem os inimigos em bolas de neve e limpam fases de ecrã fixo num estilo próximo de Bubble Bobble. Começou com Snow Bros. Nick & Tom (1990, arcade), e depois recebeu versões para consola em NES, Game Boy e Mega Drive.
+
+A série regressou com Snow Bros. 2: With New Elves / Otenki Paradise (1994, arcade), que manteve a mesma ação de ecrã fixo mas introduziu novas personagens jogáveis e ataques elementais. Regressos posteriores como Snow Bros Special (2022, Switch) e Snow Bros. Wonderland (2024, Switch, PS4, PS5) expandiram a marca para além da era arcade original da Toaplan.</CustomColDescription>
+
+<CustomColDescription lang="de">Snow Bros. ist Toaplans Platform-Reihe rund um Nick und Tom, zwei Schneemänner, die Gegner in Schneebällen einschließen und Ein-Bildschirm-Levels in einem Stil nahe Bubble Bobble räumen. Sie begann mit Snow Bros. Nick & Tom (1990, Arcade) und erhielt später Konsolenfassungen für NES, Game Boy und Mega Drive.
+
+Die Reihe kehrte mit Snow Bros. 2: With New Elves / Otenki Paradise (1994, Arcade) zurück, das die gleiche Bildschirm-feste Action beibehielt, aber neue spielbare Figuren und Elementarangriffe einführte. Spätere Wiederbelebungen wie Snow Bros Special (2022, Switch) und Snow Bros. Wonderland (2024, Switch, PS4, PS5) erweiterten die Marke über Toaplans ursprüngliche Arcade-Ära hinaus.</CustomColDescription>
+
+<CustomColDescription lang="ru">Snow Bros. - это платформенная серия Toaplan о Nick и Tom, двух снеговиках, которые заключают врагов в снежные шары и проходят однокранные уровни в духе Bubble Bobble. Она началась с Snow Bros. Nick & Tom (1990, arcade), а затем получила консольные версии на NES, Game Boy и Mega Drive.
+
+Серия вернулась с Snow Bros. 2: With New Elves / Otenki Paradise (1994, arcade), сохранив ту же фиксированную экранную структуру, но добавив новых игровых персонажей и стихийные атаки. Более поздние возвращения, такие как Snow Bros Special (2022, Switch) и Snow Bros. Wonderland (2024, Switch, PS4, PS5), расширили бренд за пределы оригинальной аркадной эпохи Toaplan.</CustomColDescription>
+
+<CustomColDescription lang="pl">Snow Bros. to platformowa seria Toaplan o Nicku i Tomie, dwóch bałwanach, którzy zamykają przeciwników w śnieżnych kulach i czyszczą jednoekranowe poziomy w stylu zbliżonym do Bubble Bobble. Zaczęła się od Snow Bros. Nick & Tom (1990, arcade), a później otrzymała wersje konsolowe na NES, Game Boy i Mega Drive.
+
+Seria wróciła wraz z Snow Bros. 2: With New Elves / Otenki Paradise (1994, arcade), które zachowało tę samą akcję na stałym ekranie, ale dodało nowych grywalnych bohaterów i ataki żywiołów. Późniejsze powroty, takie jak Snow Bros Special (2022, Switch) i Snow Bros. Wonderland (2024, Switch, PS4, PS5), rozszerzyły markę poza oryginalną erę arcade Toaplan.</CustomColDescription>
+
+<CustomColDescription lang="ja">Snow Bros.は、NickとTomという2人の雪だるまを中心にしたToaplanのプラットフォームシリーズで、敵を雪玉に閉じ込めながらBubble Bobbleに近いスタイルの1画面ステージをクリアしていきます。Snow Bros. Nick & Tom (1990, arcade) から始まり、その後にNES、Game Boy、Mega Driveへ移植されました。
+
+シリーズはSnow Bros. 2: With New Elves / Otenki Paradise (1994, arcade) で再登場し、同じ固定画面アクションを保ちながら、新しいプレイアブルキャラクターと属性攻撃を加えました。さらにSnow Bros Special (2022, Switch) やSnow Bros. Wonderland (2024, Switch, PS4, PS5) といった後年の復活作によって、Toaplanのオリジナルアーケード時代を超えてブランドが広がりました。</CustomColDescription>
+
+</variables>
+</theme>

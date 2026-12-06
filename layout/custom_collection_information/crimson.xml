@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Crimson</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Xtalsoft</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Crimson is a small Japanese role-playing game series launched by Xtalsoft in 1987. It is mainly remembered as an early computer RPG line in a medieval fantasy setting, with overhead exploration and turn-based battles in the style of Dragon Quest.
+
+The series began with Crimson, then continued with Crimson II and Crimson III on Japanese home computers. The original remains the key entry, while the sequels kept close to the same classic computer RPG formula and gave the series its short but distinct identity.</CustomColDescription>
+
+<CustomColDescription lang="pl">Crimson to niewielka japońska seria gier role-playing zapoczątkowana przez Xtalsoft w 1987 roku. Jest głównie pamiętana jako wczesna komputerowa linia RPG w średniowiecznym świecie fantasy, z eksploracją z góry i turowymi walkami w stylu Dragon Quest.
+
+Seria zaczęła się od Crimson, a następnie była kontynuowana przez Crimson II i Crimson III na japońskich komputerach domowych. Oryginał pozostaje najważniejszą odsłoną, podczas gdy sequele trzymały się tej samej klasycznej formuły komputerowego RPG i nadały serii jej krótką, ale wyraźną tożsamość.</CustomColDescription>
+
+<CustomColDescription lang="ru">Crimson - это небольшая японская серия ролевых игр, начатая Xtalsoft в 1987 году. Она в основном запомнилась как ранняя линия компьютерных RPG в средневековом фэнтезийном сеттинге с видом сверху и пошаговыми боями в духе Dragon Quest.
+
+Серия началась с Crimson, а затем продолжилась играми Crimson II и Crimson III на японских домашних компьютерах. Оригинальная игра остаётся ключевой частью серии, тогда как продолжения придерживались той же классической формулы компьютерной RPG и придали серии её короткую, но узнаваемую индивидуальность.</CustomColDescription>
+
+<CustomColDescription lang="es">Crimson es una pequeña serie japonesa de juegos de rol lanzada por Xtalsoft en 1987. Se recuerda sobre todo como una temprana línea de RPG para ordenador ambientada en una fantasía medieval, con exploración en vista cenital y combates por turnos al estilo de Dragon Quest.
+
+La serie comenzó con Crimson y continuó con Crimson II y Crimson III en ordenadores domésticos japoneses. El original sigue siendo la entrega clave, mientras que las secuelas se mantuvieron cerca de la misma fórmula clásica de RPG para ordenador y dieron a la serie su identidad breve pero distintiva.</CustomColDescription>
+
+<CustomColDescription lang="de">Crimson ist eine kleine japanische Rollenspiel-Reihe, die 1987 von Xtalsoft gestartet wurde. Sie wird vor allem als frühe Computer-RPG-Linie in einem mittelalterlichen Fantasy-Setting in Erinnerung behalten, mit Draufsicht-Erkundung und rundenbasierten Kämpfen im Stil von Dragon Quest.
+
+Die Reihe begann mit Crimson und wurde dann mit Crimson II und Crimson III auf japanischen Heimcomputern fortgesetzt. Das Original bleibt der wichtigste Teil, während die Fortsetzungen nah an derselben klassischen Computer-RPG-Formel blieben und der Reihe ihre kurze, aber eigenständige Identität gaben.</CustomColDescription>
+
+<CustomColDescription lang="fr">Crimson est une petite série japonaise de jeux de rôle lancée par Xtalsoft en 1987. Elle est surtout retenue comme une première lignée de RPG informatiques dans un cadre de fantasy médiévale, avec exploration en vue de dessus et combats au tour par tour dans le style de Dragon Quest.
+
+La série débute avec Crimson, puis continue avec Crimson II et Crimson III sur ordinateurs personnels japonais. L’original reste l’épisode clé, tandis que les suites sont restées proches de la même formule classique du RPG sur ordinateur et ont donné à la série son identité courte mais distincte.</CustomColDescription>
+
+<CustomColDescription lang="it">Crimson è una piccola serie giapponese di giochi di ruolo lanciata da Xtalsoft nel 1987. È ricordata soprattutto come una prima linea di RPG per computer in un’ambientazione fantasy medievale, con esplorazione dall’alto e battaglie a turni nello stile di Dragon Quest.
+
+La serie iniziò con Crimson, poi continuò con Crimson II e Crimson III sui computer domestici giapponesi. L’originale resta il capitolo chiave, mentre i seguiti rimasero vicini alla stessa classica formula dei computer RPG e diedero alla serie la sua identità breve ma distinta.</CustomColDescription>
+
+<CustomColDescription lang="pt">Crimson é uma pequena série japonesa de jogos de role-playing lançada pela Xtalsoft em 1987. É sobretudo lembrada como uma linha inicial de RPG para computador num cenário de fantasia medieval, com exploração vista de cima e batalhas por turnos ao estilo de Dragon Quest.
+
+A série começou com Crimson e depois continuou com Crimson II e Crimson III em computadores domésticos japoneses. O original continua a ser a entrada-chave, enquanto as sequelas se mantiveram próximas da mesma fórmula clássica de RPG para computador e deram à série a sua identidade curta mas distinta.</CustomColDescription>
+
+<CustomColDescription lang="nl">Crimson is een kleine Japanse rollenspelreeks die in 1987 door Xtalsoft werd gelanceerd. De reeks wordt vooral herinnerd als een vroege computer-RPG-lijn in een middeleeuwse fantasysetting, met verkenning van bovenaf en turn-based gevechten in de stijl van Dragon Quest.
+
+De reeks begon met Crimson en ging daarna verder met Crimson II en Crimson III op Japanse homecomputers. Het origineel blijft de belangrijkste titel, terwijl de vervolgen dicht bij dezelfde klassieke computer-RPG-formule bleven en de reeks haar korte maar duidelijke identiteit gaven.</CustomColDescription>
+
+<CustomColDescription lang="ja">Crimsonは、1987年にXtalsoftが始めた小規模な日本製ロールプレイングゲームシリーズです。中世ファンタジー世界を舞台に、見下ろし型の探索とDragon Quest風のターン制バトルを備えた、初期のコンピュータRPGシリーズとして主に知られています。
+
+シリーズはCrimsonから始まり、その後日本のホームコンピュータ向けにCrimson II、Crimson IIIへと続きました。初代作品はいまもシリーズの中心作であり、続編も同じクラシックなコンピュータRPGの形式を保ちながら、この短いシリーズに独自の個性を与えました。</CustomColDescription>
+
+</variables>
+</theme>

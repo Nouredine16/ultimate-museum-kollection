@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>pop'n music</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>KONAMI</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>pop'n music is a BEMANI rhythm game series published by Konami, beginning with pop'n music (1998, Arcade – Konami DJ Main). Players hit nine large colored buttons as matching Pop-kun notes reach the judgment line, accompanied by colorful characters and music spanning numerous genres.
+
+pop'n music 4 (2000, Arcade – Konami FireBeat) marked a major hardware upgrade, with the platform continuing through pop'n music 8 (2002, Arcade – Konami FireBeat). pop'n music 9 (2002, Arcade – Konami BEMANI Viper) introduced e-Amusement support and began another generation of arcade releases.
+
+pop'n music (1999, PS1, Dreamcast) brought the series to home consoles, followed by numerous sequels and append discs. Later console installments continued primarily on PS1 and PS2, alongside releases for Game Boy Color, PSP and Wii.
+
+pop'n music 15 ADVENTURE (2007, Arcade – BEMANI PC) moved the arcade series to PC-based hardware. Later entries included pop'n music 20 fantasia (2011, Arcade – BEMANI PC), pop'n music Sunny Park (2012, Arcade – BEMANI PC) and pop'n music peace (2018, Arcade – BEMANI PC).
+
+pop'n music UniLab (2022, Arcade – BEMANI PC) and pop'n music Jam&amp;Fizz (2024, Arcade – BEMANI PC) continued the long-running series. pop'n music High☆Cheers!! (2025, Arcade) introduced a redesigned cabinet, new controls and modes while retaining the series' distinctive nine-button rhythm gameplay.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">pop'n music est une série de jeux de rythme BEMANI éditée par Konami, débutant avec pop'n music (1998, Arcade – Konami DJ Main). Les joueurs frappent neuf grands boutons colorés lorsque les notes Pop-kun correspondantes atteignent la ligne de validation, accompagnées de personnages hauts en couleur et de musiques couvrant de nombreux genres.
+
+pop'n music 4 (2000, Arcade – Konami FireBeat) a marqué une importante évolution matérielle, cette plateforme étant utilisée jusqu'à pop'n music 8 (2002, Arcade – Konami FireBeat). pop'n music 9 (2002, Arcade – Konami BEMANI Viper) a introduit la prise en charge d'e-Amusement et inauguré une nouvelle génération de sorties arcade.
+
+pop'n music (1999, PS1, Dreamcast) a porté la série sur consoles de salon, suivi de nombreuses suites et disques append. Les épisodes console suivants sont principalement sortis sur PS1 et PS2, aux côtés de versions pour Game Boy Color, PSP et Wii.
+
+pop'n music 15 ADVENTURE (2007, Arcade – BEMANI PC) a fait passer la série arcade sur du matériel basé sur PC. Parmi les épisodes suivants figurent pop'n music 20 fantasia (2011, Arcade – BEMANI PC), pop'n music Sunny Park (2012, Arcade – BEMANI PC) et pop'n music peace (2018, Arcade – BEMANI PC).
+
+pop'n music UniLab (2022, Arcade – BEMANI PC) et pop'n music Jam&amp;Fizz (2024, Arcade – BEMANI PC) ont poursuivi cette longue série. pop'n music High☆Cheers!! (2025, Arcade) a introduit une borne repensée, de nouvelles commandes et de nouveaux modes tout en conservant le gameplay rythmique distinctif à neuf boutons de la série.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">pop'n music es una serie de juegos de ritmo BEMANI publicada por Konami, que comenzó con pop'n music (1998, Arcade – Konami DJ Main). Los jugadores pulsan nueve grandes botones de colores cuando las notas Pop-kun correspondientes alcanzan la línea de juicio, acompañadas por coloridos personajes y música de numerosos géneros.
+
+pop'n music 4 (2000, Arcade – Konami FireBeat) supuso una importante actualización de hardware, plataforma que continuó utilizándose hasta pop'n music 8 (2002, Arcade – Konami FireBeat). pop'n music 9 (2002, Arcade – Konami BEMANI Viper) introdujo compatibilidad con e-Amusement e inició otra generación de lanzamientos arcade.
+
+pop'n music (1999, PS1, Dreamcast) llevó la serie a las consolas domésticas, seguido de numerosas secuelas y discos append. Las entregas posteriores para consola continuaron principalmente en PS1 y PS2, junto con versiones para Game Boy Color, PSP y Wii.
+
+pop'n music 15 ADVENTURE (2007, Arcade – BEMANI PC) trasladó la serie arcade a hardware basado en PC. Entre las entregas posteriores se encuentran pop'n music 20 fantasia (2011, Arcade – BEMANI PC), pop'n music Sunny Park (2012, Arcade – BEMANI PC) y pop'n music peace (2018, Arcade – BEMANI PC).
+
+pop'n music UniLab (2022, Arcade – BEMANI PC) y pop'n music Jam&amp;Fizz (2024, Arcade – BEMANI PC) continuaron la longeva serie. pop'n music High☆Cheers!! (2025, Arcade) introdujo una cabina rediseñada, nuevos controles y modos, manteniendo la característica jugabilidad rítmica de nueve botones de la serie.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">pop'n music è una serie di giochi ritmici BEMANI pubblicata da Konami, iniziata con pop'n music (1998, Arcade – Konami DJ Main). I giocatori premono nove grandi pulsanti colorati quando le corrispondenti note Pop-kun raggiungono la linea di giudizio, accompagnate da personaggi colorati e musica appartenente a numerosi generi.
+
+pop'n music 4 (2000, Arcade – Konami FireBeat) segnò un importante aggiornamento hardware, con la piattaforma utilizzata fino a pop'n music 8 (2002, Arcade – Konami FireBeat). pop'n music 9 (2002, Arcade – Konami BEMANI Viper) introdusse il supporto e-Amusement e inaugurò un'altra generazione di uscite arcade.
+
+pop'n music (1999, PS1, Dreamcast) portò la serie sulle console domestiche, seguito da numerosi sequel e dischi append. I successivi capitoli per console continuarono principalmente su PS1 e PS2, insieme a versioni per Game Boy Color, PSP e Wii.
+
+pop'n music 15 ADVENTURE (2007, Arcade – BEMANI PC) trasferì la serie arcade su hardware basato su PC. Tra i capitoli successivi figurano pop'n music 20 fantasia (2011, Arcade – BEMANI PC), pop'n music Sunny Park (2012, Arcade – BEMANI PC) e pop'n music peace (2018, Arcade – BEMANI PC).
+
+pop'n music UniLab (2022, Arcade – BEMANI PC) e pop'n music Jam&amp;Fizz (2024, Arcade – BEMANI PC) continuarono la longeva serie. pop'n music High☆Cheers!! (2025, Arcade) introdusse un cabinato ridisegnato, nuovi controlli e modalità, mantenendo il caratteristico gameplay ritmico a nove pulsanti della serie.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">pop'n music é uma série de jogos de ritmo BEMANI publicada pela Konami, iniciada com pop'n music (1998, Arcade – Konami DJ Main). Os jogadores pressionam nove grandes botões coloridos quando as notas Pop-kun correspondentes atingem a linha de julgamento, acompanhadas por personagens coloridas e música de inúmeros géneros.
+
+pop'n music 4 (2000, Arcade – Konami FireBeat) marcou uma importante evolução de hardware, com a plataforma a continuar até pop'n music 8 (2002, Arcade – Konami FireBeat). pop'n music 9 (2002, Arcade – Konami BEMANI Viper) introduziu suporte para e-Amusement e iniciou outra geração de lançamentos arcade.
+
+pop'n music (1999, PS1, Dreamcast) levou a série às consolas domésticas, seguido por numerosas sequelas e discos append. Os lançamentos posteriores para consola continuaram principalmente na PS1 e PS2, juntamente com versões para Game Boy Color, PSP e Wii.
+
+pop'n music 15 ADVENTURE (2007, Arcade – BEMANI PC) transferiu a série arcade para hardware baseado em PC. Entre os títulos posteriores estão pop'n music 20 fantasia (2011, Arcade – BEMANI PC), pop'n music Sunny Park (2012, Arcade – BEMANI PC) e pop'n music peace (2018, Arcade – BEMANI PC).
+
+pop'n music UniLab (2022, Arcade – BEMANI PC) e pop'n music Jam&amp;Fizz (2024, Arcade – BEMANI PC) continuaram a longa série. pop'n music High☆Cheers!! (2025, Arcade) introduziu uma máquina redesenhada, novos controlos e modos, mantendo a característica jogabilidade de ritmo com nove botões da série.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">pop'n music ist eine von Konami veröffentlichte BEMANI-Rhythmusspielserie, die mit pop'n music (1998, Arcade – Konami DJ Main) begann. Die Spieler drücken neun große farbige Tasten, wenn die entsprechenden Pop-kun-Noten die Wertungslinie erreichen, begleitet von farbenfrohen Charakteren und Musik aus zahlreichen Genres.
+
+pop'n music 4 (2000, Arcade – Konami FireBeat) markierte eine bedeutende Hardware-Aufrüstung, wobei die Plattform bis pop'n music 8 (2002, Arcade – Konami FireBeat) verwendet wurde. pop'n music 9 (2002, Arcade – Konami BEMANI Viper) führte e-Amusement-Unterstützung ein und begann eine weitere Generation von Arcade-Veröffentlichungen.
+
+pop'n music (1999, PS1, Dreamcast) brachte die Serie auf Heimkonsolen, gefolgt von zahlreichen Fortsetzungen und Append-Discs. Spätere Konsolenteile erschienen hauptsächlich für PS1 und PS2 sowie für Game Boy Color, PSP und Wii.
+
+pop'n music 15 ADVENTURE (2007, Arcade – BEMANI PC) stellte die Arcade-Serie auf PC-basierte Hardware um. Zu den späteren Teilen gehörten pop'n music 20 fantasia (2011, Arcade – BEMANI PC), pop'n music Sunny Park (2012, Arcade – BEMANI PC) und pop'n music peace (2018, Arcade – BEMANI PC).
+
+pop'n music UniLab (2022, Arcade – BEMANI PC) und pop'n music Jam&amp;Fizz (2024, Arcade – BEMANI PC) führten die langjährige Serie fort. pop'n music High☆Cheers!! (2025, Arcade) führte ein neu gestaltetes Gehäuse, neue Bedienelemente und Modi ein, behielt jedoch das charakteristische Neun-Tasten-Rhythmus-Gameplay der Serie bei.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">pop'n music — серия ритм-игр BEMANI, издаваемая Konami и начавшаяся с pop'n music (1998, Arcade – Konami DJ Main). Игроки нажимают девять больших цветных кнопок, когда соответствующие ноты Pop-kun достигают линии оценки, а игровой процесс сопровождают яркие персонажи и музыка самых разных жанров.
+
+pop'n music 4 (2000, Arcade – Konami FireBeat) ознаменовала значительное обновление аппаратной платформы, которая использовалась вплоть до pop'n music 8 (2002, Arcade – Konami FireBeat). pop'n music 9 (2002, Arcade – Konami BEMANI Viper) добавила поддержку e-Amusement и положила начало новому поколению аркадных выпусков.
+
+pop'n music (1999, PS1, Dreamcast) перенесла серию на домашние консоли, после чего последовали многочисленные продолжения и append-диски. Более поздние консольные выпуски выходили преимущественно на PS1 и PS2, а также на Game Boy Color, PSP и Wii.
+
+pop'n music 15 ADVENTURE (2007, Arcade – BEMANI PC) перевела аркадную серию на аппаратную платформу на базе PC. Среди последующих частей были pop'n music 20 fantasia (2011, Arcade – BEMANI PC), pop'n music Sunny Park (2012, Arcade – BEMANI PC) и pop'n music peace (2018, Arcade – BEMANI PC).
+
+pop'n music UniLab (2022, Arcade – BEMANI PC) и pop'n music Jam&amp;Fizz (2024, Arcade – BEMANI PC) продолжили многолетнюю серию. pop'n music High☆Cheers!! (2025, Arcade) представила обновлённый аркадный автомат, новые элементы управления и режимы, сохранив характерный для серии ритмический игровой процесс с девятью кнопками.</CustomColDescription>
+
+
+</variables>
+</theme>

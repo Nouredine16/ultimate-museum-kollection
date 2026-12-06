@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Battle B-Daman</CustomColName>
+
+<CustomColReleaseDate>2002</CustomColReleaseDate>
+
+<CustomColManufacturer>Shogakukan</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Battle B-Daman is a video game series based on the B-Legend! Battle B-Daman manga and anime branch of Takara’s B-Daman franchise. It follows Yamato and his rivals through competitive marble-shooting battles, with customizable B-Daman machines and tournament-based gameplay.
+
+B-Legend! Battle B-Daman: Moero! B-Damashi!! (2004, GBA), developed by Zero One and published by Atlus, was later released in North America as Battle B-Daman. Its sequel, B-Legend! Battle B-Daman 2 (2005, GBA), was released internationally as Battle B-Daman: Fire Spirits!, continuing the same characters and battle system.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Battle B-Daman est une série de jeux vidéo basée sur la branche manga et anime B-Legend! Battle B-Daman de la franchise B-Daman de Takara. Elle suit Yamato et ses rivaux dans des combats compétitifs de tir de billes, avec des B-Daman personnalisables et un gameplay centré sur les tournois.
+
+B-Legend! Battle B-Daman: Moero! B-Damashi!! (2004, GBA), développé par Zero One et édité par Atlus, est ensuite sorti en Amérique du Nord sous le titre Battle B-Daman. Sa suite, B-Legend! Battle B-Daman 2 (2005, GBA), est sortie à l’international sous le titre Battle B-Daman: Fire Spirits!, avec les mêmes personnages et le même système de combat.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Battle B-Daman es una serie de videojuegos basada en la rama de manga y anime B-Legend! Battle B-Daman de la franquicia B-Daman de Takara. Sigue a Yamato y sus rivales en combates competitivos de lanzamiento de canicas, con B-Daman personalizables y una jugabilidad centrada en torneos.
+
+B-Legend! Battle B-Daman: Moero! B-Damashi!! (2004, GBA), desarrollado por Zero One y publicado por Atlus, se lanzó posteriormente en Norteamérica como Battle B-Daman. Su secuela, B-Legend! Battle B-Daman 2 (2005, GBA), apareció internacionalmente como Battle B-Daman: Fire Spirits!, manteniendo los mismos personajes y sistema de combate.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Battle B-Daman è una serie di videogiochi basata sul ramo manga e anime B-Legend! Battle B-Daman della franchise B-Daman di Takara. Segue Yamato e i suoi rivali in battaglie competitive con biglie, utilizzando B-Daman personalizzabili e un gameplay incentrato sui tornei.
+
+B-Legend! Battle B-Daman: Moero! B-Damashi!! (2004, GBA), sviluppato da Zero One e pubblicato da Atlus, fu successivamente distribuito in Nord America come Battle B-Daman. Il seguito, B-Legend! Battle B-Daman 2 (2005, GBA), uscì a livello internazionale come Battle B-Daman: Fire Spirits!, mantenendo gli stessi personaggi e il sistema di combattimento.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Battle B-Daman é uma série de videojogos baseada no ramo de manga e anime B-Legend! Battle B-Daman da franquia B-Daman da Takara. Acompanha Yamato e os seus rivais em batalhas competitivas de lançamento de berlindes, com B-Daman personalizáveis e uma jogabilidade centrada em torneios.
+
+B-Legend! Battle B-Daman: Moero! B-Damashi!! (2004, GBA), desenvolvido pela Zero One e publicado pela Atlus, foi posteriormente lançado na América do Norte como Battle B-Daman. A sua sequela, B-Legend! Battle B-Daman 2 (2005, GBA), foi lançada internacionalmente como Battle B-Daman: Fire Spirits!, mantendo as mesmas personagens e o sistema de combate.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Battle B-Daman ist eine Videospielreihe, die auf dem Manga- und Anime-Zweig B-Legend! Battle B-Daman von Takaras B-Daman-Franchise basiert. Sie begleitet Yamato und seine Rivalen bei wettbewerbsorientierten Murmelschuss-Kämpfen mit anpassbaren B-Daman und einem auf Turnieren basierenden Spielablauf.
+
+B-Legend! Battle B-Daman: Moero! B-Damashi!! (2004, GBA), entwickelt von Zero One und veröffentlicht von Atlus, erschien später in Nordamerika als Battle B-Daman. Der Nachfolger B-Legend! Battle B-Daman 2 (2005, GBA) wurde international als Battle B-Daman: Fire Spirits! veröffentlicht und führte dieselben Charaktere und das Kampfsystem fort.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Battle B-Daman — серия видеоигр, основанная на манге и аниме B-Legend! Battle B-Daman, являющихся отдельной ветвью франшизы B-Daman компании Takara. Она рассказывает о Ямато и его соперниках, участвующих в соревнованиях по стрельбе шариками с использованием настраиваемых B-Daman и турнирной системой игры.
+
+B-Legend! Battle B-Daman: Moero! B-Damashi!! (2004, GBA), разработанная Zero One и изданная Atlus, позднее вышла в Северной Америке под названием Battle B-Daman. Её продолжение, B-Legend! Battle B-Daman 2 (2005, GBA), было выпущено на международном рынке как Battle B-Daman: Fire Spirits!, сохранив тех же персонажей и систему сражений.</CustomColDescription>
+
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Maxis Sim</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Maxis</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Maxis Sim is a broad simulation collection built around the classic Maxis "Sim" line rather than one single continuous series. The main titles include SimCity (1989), SimEarth: The Living Planet (1990), SimAnt (1991), SimLife (1992), SimCity 2000 (1993), SimFarm (1993), SimTower (1994), SimIsle (1995), SimTown (1995), SimCopter (1996), Streets of SimCity (1997), SimCity 3000 (1999), The Sims (2000), and SimCity 4 (2003).
+
+The collection is defined by management, building and system simulation across cities, ecosystems, animals, towns and everyday life, with SimCity (1989), SimCity 2000 (1993), The Sims (2000) and SimCity 4 (2003) as the main pillars.</CustomColDescription>
+
+<CustomColDescription lang="fr">Maxis Sim est une vaste collection de simulation construite autour de la ligne classique "Sim" de Maxis plutôt que d’une seule série continue. Les titres principaux incluent SimCity (1989), SimEarth: The Living Planet (1990), SimAnt (1991), SimLife (1992), SimCity 2000 (1993), SimFarm (1993), SimTower (1994), SimIsle (1995), SimTown (1995), SimCopter (1996), Streets of SimCity (1997), The Sims (2000), et SimCity 4 (2003).
+
+La collection se définit par la gestion, la construction et la simulation de systèmes appliquées aux villes, aux écosystèmes, aux animaux, aux petites communautés et à la vie quotidienne, avec SimCity (1989), SimCity 2000 (1993), The Sims (2000) et SimCity 4 (2003) comme piliers principaux.</CustomColDescription>
+
+<CustomColDescription lang="es">Maxis Sim es una amplia colección de simulación construida en torno a la clásica línea "Sim" de Maxis más que a una sola serie continua. Los títulos principales incluyen SimCity (1989), SimEarth: The Living Planet (1990), SimAnt (1991), SimLife (1992), SimCity 2000 (1993), SimFarm (1993), SimTower (1994), SimIsle (1995), SimTown (1995), SimCopter (1996), Streets of SimCity (1997), The Sims (2000), y SimCity 4 (2003).
+
+La colección se define por la gestión, la construcción y la simulación de sistemas aplicadas a ciudades, ecosistemas, animales, pueblos y vida cotidiana, con SimCity (1989), SimCity 2000 (1993), The Sims (2000) y SimCity 4 (2003) como pilares principales.</CustomColDescription>
+
+<CustomColDescription lang="it">Maxis Sim è un’ampia raccolta di simulazione costruita attorno alla classica linea "Sim" di Maxis più che a una singola serie continua. I titoli principali includono SimCity (1989), SimEarth: The Living Planet (1990), SimAnt (1991), SimLife (1992), SimCity 2000 (1993), SimFarm (1993), SimTower (1994), SimIsle (1995), SimTown (1995), SimCopter (1996), Streets of SimCity (1997), The Sims (2000), e SimCity 4 (2003).
+
+La raccolta si definisce attraverso gestione, costruzione e simulazione di sistemi applicate a città, ecosistemi, animali, comunità e vita quotidiana, con SimCity (1989), SimCity 2000 (1993), The Sims (2000) e SimCity 4 (2003) come pilastri principali.</CustomColDescription>
+
+<CustomColDescription lang="pt">Maxis Sim é uma ampla coleção de simulação construída em torno da clássica linha "Sim" da Maxis, mais do que de uma única série contínua. Os principais títulos incluem SimCity (1989), SimEarth: The Living Planet (1990), SimAnt (1991), SimLife (1992), SimCity 2000 (1993), SimFarm (1993), SimTower (1994), SimIsle (1995), SimTown (1995), SimCopter (1996), Streets of SimCity (1997), The Sims (2000), e SimCity 4 (2003).
+
+A coleção define-se por gestão, construção e simulação de sistemas aplicadas a cidades, ecossistemas, animais, comunidades e vida quotidiana, com SimCity (1989), SimCity 2000 (1993), The Sims (2000) e SimCity 4 (2003) como os principais pilares.</CustomColDescription>
+
+<CustomColDescription lang="de">Maxis Sim ist eine breite Simulationssammlung, die auf der klassischen "Sim"-Linie von Maxis basiert und keine einzelne durchgehende Reihe bildet. Zu den wichtigsten Titeln gehören SimCity (1989), SimEarth: The Living Planet (1990), SimAnt (1991), SimLife (1992), SimCity 2000 (1993), SimFarm (1993), SimTower (1994), SimIsle (1995), SimTown (1995), SimCopter (1996), Streets of SimCity (1997), The Sims (2000) und SimCity 4 (2003).
+
+Die Sammlung wird durch Management, Aufbau und Systemsimulation in Städten, Ökosystemen, Tierwelten, Gemeinden und dem Alltagsleben geprägt, mit SimCity (1989), SimCity 2000 (1993), The Sims (2000) und SimCity 4 (2003) als wichtigste Pfeiler.</CustomColDescription>
+
+<CustomColDescription lang="ru">Maxis Sim - это широкая коллекция симуляторов, построенная вокруг классической линейки Maxis "Sim", а не одной непрерывной серии. К основным играм относятся SimCity (1989), SimEarth: The Living Planet (1990), SimAnt (1991), SimLife (1992), SimCity 2000 (1993), SimFarm (1993), SimTower (1994), SimIsle (1995), SimTown (1995), SimCopter (1996), Streets of SimCity (1997), The Sims (2000) и SimCity 4 (2003).
+
+Коллекцию определяют управление, строительство и системное моделирование, примененные к городам, экосистемам, животным, небольшим сообществам и повседневной жизни, а главными опорами остаются SimCity (1989), SimCity 2000 (1993), The Sims (2000) и SimCity 4 (2003).</CustomColDescription>
+
+<CustomColDescription lang="pl">Maxis Sim to szeroka kolekcja symulacyjna zbudowana wokół klasycznej linii "Sim" od Maxis, a nie jednej ciągłej serii. Najważniejsze tytuły to SimCity (1989), SimEarth: The Living Planet (1990), SimAnt (1991), SimLife (1992), SimCity 2000 (1993), SimFarm (1993), SimTower (1994), SimIsle (1995), SimTown (1995), SimCopter (1996), Streets of SimCity (1997), The Sims (2000) oraz SimCity 4 (2003).
+
+Kolekcję definiują zarządzanie, budowanie i symulacja systemów odnoszące się do miast, ekosystemów, zwierząt, miasteczek i codziennego życia, a głównymi filarami pozostają SimCity (1989), SimCity 2000 (1993), The Sims (2000) i SimCity 4 (2003).</CustomColDescription>
+
+<CustomColDescription lang="ja">Maxis Simは、ひとつの連続したシリーズというより、Maxisの古典的な"Sim"ラインを軸にした幅広いシミュレーションコレクションです。主要作品には、SimCity (1989)、SimEarth: The Living Planet (1990)、SimAnt (1991)、SimLife (1992)、SimCity 2000 (1993)、SimFarm (1993)、SimTower (1994)、SimIsle (1995)、SimTown (1995)、SimCopter (1996)、Streets of SimCity (1997)、The Sims (2000)、SimCity 4 (2003) があります。
+
+このコレクションは、都市、生態系、動物、町、そして日常生活に向けられた管理、建設、システムシミュレーションによって特徴づけられ、中心となるのはSimCity (1989)、SimCity 2000 (1993)、The Sims (2000)、SimCity 4 (2003) です。</CustomColDescription>
+
+</variables>
+</theme>

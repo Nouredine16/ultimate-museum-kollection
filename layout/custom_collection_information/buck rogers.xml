@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Buck Rogers</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Strategic Simulations</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Buck Rogers is a science-fiction role-playing game line developed and published by Strategic Simulations, first released in 1990 on MS-DOS, Amiga, Commodore 64, and later Sega Genesis. The games are based on the Buck Rogers XXVC setting and are especially tied to SSI's Gold Box style of tactical RPG design.
+
+The collection is mainly associated with Buck Rogers: Countdown to Doomsday (1990) and Buck Rogers: Matrix Cubed (1992). The MS-DOS, Amiga, Commodore 64, and Genesis releases remain the main versions tied to the name.</CustomColDescription>
+
+<CustomColDescription lang="pl">Buck Rogers to linia science-fiction gier RPG stworzona i wydana przez Strategic Simulations, zapoczątkowana w 1990 roku na MS-DOS, Amidze, Commodore 64, a później także na Sega Genesis. Gry opierają się na uniwersum Buck Rogers XXVC i są szczególnie związane z taktycznym stylem RPG Gold Box studia SSI.
+
+Kolekcja jest głównie kojarzona z Buck Rogers: Countdown to Doomsday (1990) oraz Buck Rogers: Matrix Cubed (1992). Wersje na MS-DOS, Amidze, Commodore 64 i Genesis pozostają głównymi wydaniami związanymi z tą nazwą.</CustomColDescription>
+
+<CustomColDescription lang="ru">Buck Rogers - это линия научно-фантастических ролевых игр, созданная и изданная Strategic Simulations, начавшаяся в 1990 году на MS-DOS, Amiga, Commodore 64, а позже и на Sega Genesis. Игры основаны на вселенной Buck Rogers XXVC и особенно связаны с тактическим стилем RPG Gold Box от SSI.
+
+Коллекция в основном ассоциируется с Buck Rogers: Countdown to Doomsday (1990) и Buck Rogers: Matrix Cubed (1992). Версии для MS-DOS, Amiga, Commodore 64 и Genesis остаются основными релизами, связанными с этим названием.</CustomColDescription>
+
+<CustomColDescription lang="es">Buck Rogers es una línea de juegos de rol de ciencia ficción desarrollada y publicada por Strategic Simulations, lanzada por primera vez en 1990 para MS-DOS, Amiga, Commodore 64 y más tarde Sega Genesis. Los juegos se basan en el universo Buck Rogers XXVC y están especialmente ligados al estilo táctico de RPG Gold Box de SSI.
+
+La colección se asocia principalmente con Buck Rogers: Countdown to Doomsday (1990) y Buck Rogers: Matrix Cubed (1992). Las versiones de MS-DOS, Amiga, Commodore 64 y Genesis siguen siendo las principales ediciones ligadas al nombre.</CustomColDescription>
+
+<CustomColDescription lang="de">Buck Rogers ist eine Science-Fiction-Rollenspielreihe von Strategic Simulations, die 1990 erstmals für MS-DOS, Amiga, Commodore 64 und später auch Sega Genesis erschien. Die Spiele basieren auf dem Buck Rogers XXVC-Setting und sind besonders mit dem taktischen Gold-Box-RPG-Stil von SSI verbunden.
+
+Die Sammlung wird vor allem mit Buck Rogers: Countdown to Doomsday (1990) und Buck Rogers: Matrix Cubed (1992) verbunden. Die Versionen für MS-DOS, Amiga, Commodore 64 und Genesis bleiben die wichtigsten Veröffentlichungen unter diesem Namen.</CustomColDescription>
+
+<CustomColDescription lang="fr">Buck Rogers est une ligne de jeux de rôle de science-fiction développée et publiée par Strategic Simulations, sortie pour la première fois en 1990 sur MS-DOS, Amiga, Commodore 64, puis plus tard sur Sega Genesis. Les jeux sont basés sur l’univers Buck Rogers XXVC et restent particulièrement liés au style tactique des RPG Gold Box de SSI.
+
+La collection est surtout associée à Buck Rogers: Countdown to Doomsday (1990) et Buck Rogers: Matrix Cubed (1992). Les versions MS-DOS, Amiga, Commodore 64 et Genesis restent les principales sorties liées à ce nom.</CustomColDescription>
+
+<CustomColDescription lang="it">Buck Rogers è una linea di giochi di ruolo fantascientifici sviluppata e pubblicata da Strategic Simulations, uscita per la prima volta nel 1990 su MS-DOS, Amiga, Commodore 64 e successivamente Sega Genesis. I giochi si basano sull’ambientazione Buck Rogers XXVC e sono particolarmente legati allo stile tattico dei giochi di ruolo Gold Box di SSI.
+
+La raccolta è principalmente associata a Buck Rogers: Countdown to Doomsday (1990) e Buck Rogers: Matrix Cubed (1992). Le versioni per MS-DOS, Amiga, Commodore 64 e Genesis restano le principali pubblicazioni legate al nome.</CustomColDescription>
+
+<CustomColDescription lang="pt">Buck Rogers é uma linha de jogos de RPG de ficção científica desenvolvida e publicada pela Strategic Simulations, lançada pela primeira vez em 1990 para MS-DOS, Amiga, Commodore 64 e mais tarde Sega Genesis. Os jogos são baseados no universo Buck Rogers XXVC e estão especialmente ligados ao estilo tático de RPG Gold Box da SSI.
+
+A coleção está principalmente associada a Buck Rogers: Countdown to Doomsday (1990) e Buck Rogers: Matrix Cubed (1992). As versões para MS-DOS, Amiga, Commodore 64 e Genesis continuam a ser os principais lançamentos ligados ao nome.</CustomColDescription>
+
+<CustomColDescription lang="nl">Buck Rogers is een sciencefiction-rollenspellijn ontwikkeld en uitgegeven door Strategic Simulations, voor het eerst uitgebracht in 1990 op MS-DOS, Amiga, Commodore 64 en later ook Sega Genesis. De games zijn gebaseerd op de Buck Rogers XXVC-setting en worden vooral geassocieerd met SSI's tactische Gold Box-RPG-stijl.
+
+De collectie wordt vooral geassocieerd met Buck Rogers: Countdown to Doomsday (1990) en Buck Rogers: Matrix Cubed (1992). De versies op MS-DOS, Amiga, Commodore 64 en Genesis blijven de belangrijkste uitgaven die met deze naam verbonden zijn.</CustomColDescription>
+
+<CustomColDescription lang="ja">Buck Rogersは、Strategic Simulationsが開発・発売したsfロールプレイングゲーム作品群で、1990年にMS-DOS、Amiga、Commodore 64で初めて登場し、その後Sega Genesisにも展開されました。作品はBuck Rogers XXVCの世界観をもとにしており、SSIのGold Box系タクティカルrpgの流れと特に強く結びついています。
+
+このコレクションは、Buck Rogers: Countdown to Doomsday（1990年）とBuck Rogers: Matrix Cubed（1992年）を中心としています。MS-DOS、Amiga、Commodore 64、Genesis版が、この名前に結びつく主要なバージョンです。</CustomColDescription>
+
+</variables>
+</theme>

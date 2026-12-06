@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Super Monkey Ball</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Super Monkey Ball is SEGA’s obstacle-course series built around tilting stages rather than moving the monkey directly, mixing precision platforming with bright arcade presentation. Its core began with Monkey Ball (2001, arcade), then took shape with Super Monkey Ball (2001, GameCube), Super Monkey Ball 2 (2002, GameCube) and Super Monkey Ball Deluxe (2005, PS2, Xbox).
+
+The portable and side branches expanded it with Super Monkey Ball Jr. (2002, GBA), Super Monkey Ball: Touch &amp; Roll (2005, DS) and Super Monkey Ball Adventure (2006, PS2, GameCube, PSP), while the Wii era pushed motion controls with Super Monkey Ball: Banana Blitz (2006, Wii) and Super Monkey Ball: Step &amp; Roll (2010, Wii).
+
+Later revivals included Super Monkey Ball: Banana Blitz HD (2019, Switch, PS4, Xbox One, Windows), Super Monkey Ball Banana Mania (2021, Switch, PS5, PS4, Xbox Series X|S, Xbox One, Windows) and Super Monkey Ball Banana Rumble (2024, Switch), showing how the series kept returning through remasters, collections and new entries.</CustomColDescription>
+
+<CustomColDescription lang="fr">Super Monkey Ball est la série de parcours d’obstacles de SEGA, construite autour de niveaux à incliner plutôt que du déplacement direct du singe, en mêlant plateforme de précision et présentation arcade colorée. Son noyau commence avec Monkey Ball (2001, arcade), puis prend forme avec Super Monkey Ball (2001, GameCube), Super Monkey Ball 2 (2002, GameCube) et Super Monkey Ball Deluxe (2005, PS2, Xbox).
+
+Les branches portables et parallèles l’ont étendue avec Super Monkey Ball Jr. (2002, GBA), Super Monkey Ball: Touch &amp; Roll (2005, DS) et Super Monkey Ball Adventure (2006, PS2, GameCube, PSP), tandis que l’ère Wii a mis en avant les contrôles par mouvements avec Super Monkey Ball: Banana Blitz (2006, Wii) et Super Monkey Ball: Step &amp; Roll (2010, Wii).
+
+Les retours plus récents incluent Super Monkey Ball: Banana Blitz HD (2019, Switch, PS4, Xbox One, Windows), Super Monkey Ball Banana Mania (2021, Switch, PS5, PS4, Xbox Series X|S, Xbox One, Windows) et Super Monkey Ball Banana Rumble (2024, Switch), montrant comment la série est revenue régulièrement via des remasters, des compilations et de nouveaux épisodes.</CustomColDescription>
+
+<CustomColDescription lang="es">Super Monkey Ball es la serie de circuitos de obstáculos de SEGA, construida alrededor de inclinar los escenarios en lugar de mover al mono directamente, mezclando plataformas de precisión con una presentación arcade colorida. Su núcleo comenzó con Monkey Ball (2001, arcade), y luego tomó forma con Super Monkey Ball (2001, GameCube), Super Monkey Ball 2 (2002, GameCube) y Super Monkey Ball Deluxe (2005, PS2, Xbox).
+
+Las ramas portátiles y paralelas la ampliaron con Super Monkey Ball Jr. (2002, GBA), Super Monkey Ball: Touch &amp; Roll (2005, DS) y Super Monkey Ball Adventure (2006, PS2, GameCube, PSP), mientras que la era Wii impulsó los controles por movimiento con Super Monkey Ball: Banana Blitz (2006, Wii) y Super Monkey Ball: Step &amp; Roll (2010, Wii).
+
+Los regresos posteriores incluyeron Super Monkey Ball: Banana Blitz HD (2019, Switch, PS4, Xbox One, Windows), Super Monkey Ball Banana Mania (2021, Switch, PS5, PS4, Xbox Series X|S, Xbox One, Windows) y Super Monkey Ball Banana Rumble (2024, Switch), mostrando cómo la serie siguió regresando mediante remasters, recopilaciones y nuevas entregas.</CustomColDescription>
+
+<CustomColDescription lang="it">Super Monkey Ball è la serie di percorsi a ostacoli di SEGA, costruita attorno all’inclinazione dei livelli invece del movimento diretto della scimmia, mescolando platform di precisione e una presentazione arcade vivace. Il suo nucleo iniziò con Monkey Ball (2001, arcade), poi prese forma con Super Monkey Ball (2001, GameCube), Super Monkey Ball 2 (2002, GameCube) e Super Monkey Ball Deluxe (2005, PS2, Xbox).
+
+I rami portatili e paralleli la ampliarono con Super Monkey Ball Jr. (2002, GBA), Super Monkey Ball: Touch &amp; Roll (2005, DS) e Super Monkey Ball Adventure (2006, PS2, GameCube, PSP), mentre l’era Wii spinse sui controlli di movimento con Super Monkey Ball: Banana Blitz (2006, Wii) e Super Monkey Ball: Step &amp; Roll (2010, Wii).
+
+I ritorni successivi hanno incluso Super Monkey Ball: Banana Blitz HD (2019, Switch, PS4, Xbox One, Windows), Super Monkey Ball Banana Mania (2021, Switch, PS5, PS4, Xbox Series X|S, Xbox One, Windows) e Super Monkey Ball Banana Rumble (2024, Switch), mostrando come la serie sia tornata più volte tramite remaster, raccolte e nuovi episodi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Super Monkey Ball é a série de percursos de obstáculos da SEGA, construída em torno de inclinar os níveis em vez de mover o macaco diretamente, misturando plataformas de precisão com uma apresentação arcade colorida. O seu núcleo começou com Monkey Ball (2001, arcade), e depois ganhou forma com Super Monkey Ball (2001, GameCube), Super Monkey Ball 2 (2002, GameCube) e Super Monkey Ball Deluxe (2005, PS2, Xbox).
+
+As vertentes portáteis e paralelas expandiram-na com Super Monkey Ball Jr. (2002, GBA), Super Monkey Ball: Touch &amp; Roll (2005, DS) e Super Monkey Ball Adventure (2006, PS2, GameCube, PSP), enquanto a era Wii destacou os controlos por movimento com Super Monkey Ball: Banana Blitz (2006, Wii) e Super Monkey Ball: Step &amp; Roll (2010, Wii).
+
+Os regressos posteriores incluíram Super Monkey Ball: Banana Blitz HD (2019, Switch, PS4, Xbox One, Windows), Super Monkey Ball Banana Mania (2021, Switch, PS5, PS4, Xbox Series X|S, Xbox One, Windows) e Super Monkey Ball Banana Rumble (2024, Switch), mostrando como a série continuou a regressar através de remasters, coletâneas e novas entradas.</CustomColDescription>
+
+<CustomColDescription lang="de">Super Monkey Ball ist SEGAs Hindernisparcours-Reihe, die auf dem Kippen der Level statt auf direkter Affensteuerung basiert und präzises Platforming mit bunter Arcade-Präsentation verbindet. Ihr Kern begann mit Monkey Ball (2001, Arcade) und nahm dann mit Super Monkey Ball (2001, GameCube), Super Monkey Ball 2 (2002, GameCube) und Super Monkey Ball Deluxe (2005, PS2, Xbox) Gestalt an.
+
+Die Handheld- und Nebenreihen erweiterten sie mit Super Monkey Ball Jr. (2002, GBA), Super Monkey Ball: Touch &amp; Roll (2005, DS) und Super Monkey Ball Adventure (2006, PS2, GameCube, PSP), während die Wii-Ära Bewegungssteuerung mit Super Monkey Ball: Banana Blitz (2006, Wii) und Super Monkey Ball: Step &amp; Roll (2010, Wii) in den Vordergrund rückte.
+
+Spätere Rückkehrer waren Super Monkey Ball: Banana Blitz HD (2019, Switch, PS4, Xbox One, Windows), Super Monkey Ball Banana Mania (2021, Switch, PS5, PS4, Xbox Series X|S, Xbox One, Windows) und Super Monkey Ball Banana Rumble (2024, Switch), was zeigt, wie die Reihe durch Remaster, Sammlungen und neue Teile immer wieder zurückkehrte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Super Monkey Ball - это серия полос препятствий от SEGA, построенная вокруг наклона уровней вместо прямого управления обезьянкой, сочетая точный платформинг с яркой аркадной подачей. Её основа началась с Monkey Ball (2001, arcade), а затем оформилась в Super Monkey Ball (2001, GameCube), Super Monkey Ball 2 (2002, GameCube) и Super Monkey Ball Deluxe (2005, PS2, Xbox).
+
+Портативные и боковые ветви расширили серию играми Super Monkey Ball Jr. (2002, GBA), Super Monkey Ball: Touch &amp; Roll (2005, DS) и Super Monkey Ball Adventure (2006, PS2, GameCube, PSP), а эпоха Wii сделала акцент на управлении движением в Super Monkey Ball: Banana Blitz (2006, Wii) и Super Monkey Ball: Step &amp; Roll (2010, Wii).
+
+Поздние возвращения включали Super Monkey Ball: Banana Blitz HD (2019, Switch, PS4, Xbox One, Windows), Super Monkey Ball Banana Mania (2021, Switch, PS5, PS4, Xbox Series X|S, Xbox One, Windows) и Super Monkey Ball Banana Rumble (2024, Switch), показывая, как серия продолжала возвращаться через ремастеры, сборники и новые игры.</CustomColDescription>
+
+<CustomColDescription lang="pl">Super Monkey Ball to seria torów przeszkód od SEGA, oparta na przechylaniu plansz zamiast bezpośredniego sterowania małpką, łącząca precyzyjne platformowanie z barwną oprawą arcade. Jej trzon zaczął się od Monkey Ball (2001, arcade), a następnie nabrał kształtu w Super Monkey Ball (2001, GameCube), Super Monkey Ball 2 (2002, GameCube) i Super Monkey Ball Deluxe (2005, PS2, Xbox).
+
+Gałęzie przenośne i poboczne rozszerzyły serię o Super Monkey Ball Jr. (2002, GBA), Super Monkey Ball: Touch &amp; Roll (2005, DS) i Super Monkey Ball Adventure (2006, PS2, GameCube, PSP), a era Wii postawiła na sterowanie ruchem w Super Monkey Ball: Banana Blitz (2006, Wii) oraz Super Monkey Ball: Step &amp; Roll (2010, Wii).
+
+Późniejsze powroty obejmowały Super Monkey Ball: Banana Blitz HD (2019, Switch, PS4, Xbox One, Windows), Super Monkey Ball Banana Mania (2021, Switch, PS5, PS4, Xbox Series X|S, Xbox One, Windows) i Super Monkey Ball Banana Rumble (2024, Switch), pokazując, jak seria wracała dzięki remasterom, składankom i nowym odsłonom.</CustomColDescription>
+
+<CustomColDescription lang="ja">Super Monkey Ballは、サルを直接動かすのではなくステージそのものを傾けることを軸にしたSEGAの障害物コースシリーズで、精密なplatformingと明るいarcade的な演出を組み合わせています。核となる流れはMonkey Ball (2001, arcade) から始まり、Super Monkey Ball (2001, GameCube)、Super Monkey Ball 2 (2002, GameCube)、Super Monkey Ball Deluxe (2005, PS2, Xbox) で形を整えました。
+
+携帯機や派生の流れでは、Super Monkey Ball Jr. (2002, GBA)、Super Monkey Ball: Touch &amp; Roll (2005, DS)、Super Monkey Ball Adventure (2006, PS2, GameCube, PSP) が加わり、Wii時代にはSuper Monkey Ball: Banana Blitz (2006, Wii) と Super Monkey Ball: Step &amp; Roll (2010, Wii) でモーション操作が前面に出ました。
+
+その後の復活作には、Super Monkey Ball: Banana Blitz HD (2019, Switch, PS4, Xbox One, Windows)、Super Monkey Ball Banana Mania (2021, Switch, PS5, PS4, Xbox Series X|S, Xbox One, Windows)、Super Monkey Ball Banana Rumble (2024, Switch) があり、シリーズがremaster、collection、新作を通じて繰り返し戻ってきたことを示しています。</CustomColDescription>
+
+</variables>
+</theme>

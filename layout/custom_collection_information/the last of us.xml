@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Last of Us</CustomColName>
+
+<CustomColReleaseDate>2013</CustomColReleaseDate>
+
+<CustomColManufacturer>Naughty Dog</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>The Last of Us is Naughty Dog's cinematic action-adventure series, set in a post-pandemic United States shaped by survival, infected enemies and human conflict. The Last of Us (2013, PS3, PS4, PS5, PC) follows Joel and Ellie across a story-driven mix of stealth, combat and exploration.
+
+The Last of Us Part II (2020, PS4, PS5, PC) expanded the series with dual perspectives, larger environments and heavier melee and stealth systems. The Last of Us: Left Behind (2014, PS3, PS4, PS5, PC) serves as a story expansion focused on Ellie and Riley.</CustomColDescription>
+
+<CustomColDescription lang="fr">The Last of Us est la série d'action-aventure cinématographique de Naughty Dog, située dans des États-Unis post-pandémiques marqués par la survie, les infectés et les conflits humains. The Last of Us (2013, PS3, PS4, PS5, PC) suit Joel et Ellie dans un mélange narratif d'infiltration, de combat et d'exploration.
+
+The Last of Us Part II (2020, PS4, PS5, PC) a élargi la série avec deux perspectives, des environnements plus vastes et des systèmes de mêlée et d'infiltration plus lourds. The Last of Us: Left Behind (2014, PS3, PS4, PS5, PC) sert d'extension narrative centrée sur Ellie et Riley.</CustomColDescription>
+
+<CustomColDescription lang="es">The Last of Us es la serie de acción y aventura cinematográfica de Naughty Dog, ambientada en unos Estados Unidos pospandémicos marcados por la supervivencia, los infectados y los conflictos humanos. The Last of Us (2013, PS3, PS4, PS5, PC) sigue a Joel y Ellie en una mezcla narrativa de sigilo, combate y exploración.
+
+The Last of Us Part II (2020, PS4, PS5, PC) amplió la serie con dos perspectivas, entornos más grandes y sistemas de combate cuerpo a cuerpo y sigilo más pesados. The Last of Us: Left Behind (2014, PS3, PS4, PS5, PC) funciona como una expansión narrativa centrada en Ellie y Riley.</CustomColDescription>
+
+<CustomColDescription lang="it">The Last of Us è la serie action-adventure cinematografica di Naughty Dog, ambientata in Stati Uniti post-pandemici segnati dalla sopravvivenza, dagli infetti e dal conflitto umano. The Last of Us (2013, PS3, PS4, PS5, PC) segue Joel ed Ellie in un mix narrativo di furtività, combattimento ed esplorazione.
+
+The Last of Us Part II (2020, PS4, PS5, PC) ampliò la serie con due prospettive, ambienti più grandi e sistemi di corpo a corpo e furtività più pesanti. The Last of Us: Left Behind (2014, PS3, PS4, PS5, PC) funge da espansione narrativa incentrata su Ellie e Riley.</CustomColDescription>
+
+<CustomColDescription lang="pt">The Last of Us é a série de ação e aventura cinematográfica da Naughty Dog, ambientada em Estados Unidos pós-pandémicos marcados pela sobrevivência, infetados e conflitos humanos. The Last of Us (2013, PS3, PS4, PS5, PC) segue Joel e Ellie numa mistura narrativa de furtividade, combate e exploração.
+
+The Last of Us Part II (2020, PS4, PS5, PC) expandiu a série com duas perspetivas, ambientes maiores e sistemas de combate corpo a corpo e furtividade mais pesados. The Last of Us: Left Behind (2014, PS3, PS4, PS5, PC) serve como expansão narrativa centrada em Ellie e Riley.</CustomColDescription>
+
+<CustomColDescription lang="de">The Last of Us ist Naughty Dogs filmische Action-Adventure-Serie, angesiedelt in postpandemischen Vereinigten Staaten, geprägt von Überleben, Infizierten und menschlichen Konflikten. The Last of Us (2013, PS3, PS4, PS5, PC) folgt Joel und Ellie in einer storyorientierten Mischung aus Schleichpassagen, Kampf und Erkundung.
+
+The Last of Us Part II (2020, PS4, PS5, PC) erweiterte die Serie mit zwei Perspektiven, größeren Umgebungen und schwereren Nahkampf- und Schleichsystemen. The Last of Us: Left Behind (2014, PS3, PS4, PS5, PC) dient als Story-Erweiterung mit Fokus auf Ellie und Riley.</CustomColDescription>
+
+<CustomColDescription lang="ru">The Last of Us - кинематографическая серия action-adventure от Naughty Dog, действие которой происходит в постпандемических США, где все определяют выживание, зараженные враги и человеческие конфликты. The Last of Us (2013, PS3, PS4, PS5, PC) следует за Joel и Ellie в сюжетной смеси скрытности, боя и исследования.
+
+The Last of Us Part II (2020, PS4, PS5, PC) расширила серию двумя перспективами, более крупными локациями и более тяжелыми системами ближнего боя и скрытности. The Last of Us: Left Behind (2014, PS3, PS4, PS5, PC) служит сюжетным дополнением, сосредоточенным на Ellie и Riley.</CustomColDescription>
+
+<CustomColDescription lang="pl">The Last of Us to filmowa seria action-adventure od Naughty Dog, osadzona w postpandemicznych Stanach Zjednoczonych ukształtowanych przez przetrwanie, zainfekowanych wrogów i ludzkie konflikty. The Last of Us (2013, PS3, PS4, PS5, PC) śledzi Joel i Ellie w fabularnym połączeniu skradania, walki i eksploracji.
+
+The Last of Us Part II (2020, PS4, PS5, PC) rozwinęło serię przez dwie perspektywy, większe środowiska oraz cięższe systemy walki wręcz i skradania. The Last of Us: Left Behind (2014, PS3, PS4, PS5, PC) służy jako fabularne rozszerzenie skupione na Ellie i Riley.</CustomColDescription>
+
+<CustomColDescription lang="ja">The Last of UsはNaughty Dogによる映画的なaction-adventureシリーズで、生存、感染者、人間同士の衝突に支配されたパンデミック後のアメリカを舞台にしている。The Last of Us (2013, PS3, PS4, PS5, PC)は、ステルス、戦闘、探索を物語主導で組み合わせながらJoelとEllieを追う。
+
+The Last of Us Part II (2020, PS4, PS5, PC)は、二つの視点、より広い環境、重みのある近接戦闘とステルスシステムでシリーズを拡張した。The Last of Us: Left Behind (2014, PS3, PS4, PS5, PC)は、EllieとRileyに焦点を当てたストーリー拡張として機能する。</CustomColDescription>
+
+</variables>
+</theme>

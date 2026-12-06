@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Windjammers / Flying Power Disc</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Data East</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Windjammers is a Data East arcade sports series mixing disc throwing, air hockey-style angles and fighting game-like character matchups. It began with Windjammers / Flying Power Disc (1994, Neo-Geo), becoming a cult competitive game through its fast rallies and simple but demanding rules.
+
+The series returned decades later with Windjammers 2 (2022, Switch, PS4, Xbox One, PC), developed by Dotemu, adding new characters, courts and moves while keeping the original's direct arcade structure.</CustomColDescription>
+
+<CustomColDescription lang="fr">Windjammers est une série de sport arcade de Data East mêlant lancer de disque, angles proches de l'air hockey et oppositions de personnages façon jeu de combat. Elle débute avec Windjammers / Flying Power Disc (1994, Neo-Geo), devenant un jeu compétitif culte grâce à ses échanges rapides et ses règles simples mais exigeantes.
+
+La série revient des décennies plus tard avec Windjammers 2 (2022, Switch, PS4, Xbox One, PC), développé par Dotemu, ajoutant de nouveaux personnages, terrains et mouvements tout en conservant la structure arcade directe de l'original.</CustomColDescription>
+
+<CustomColDescription lang="es">Windjammers es una serie deportiva arcade de Data East que mezcla lanzamiento de disco, ángulos de air hockey y enfrentamientos de personajes cercanos a un juego de lucha. Comenzó con Windjammers / Flying Power Disc (1994, Neo-Geo), convirtiéndose en un juego competitivo de culto por sus peloteos rápidos y reglas simples pero exigentes.
+
+La serie regresó décadas después con Windjammers 2 (2022, Switch, PS4, Xbox One, PC), desarrollado por Dotemu, añadiendo nuevos personajes, pistas y movimientos mientras mantenía la estructura arcade directa del original.</CustomColDescription>
+
+<CustomColDescription lang="it">Windjammers è una serie sportiva arcade di Data East che mescola lancio del disco, angoli in stile air hockey e scontri tra personaggi vicini a un picchiaduro. Inizia con Windjammers / Flying Power Disc (1994, Neo-Geo), diventando un gioco competitivo di culto grazie agli scambi rapidi e a regole semplici ma impegnative.
+
+La serie ritorna decenni dopo con Windjammers 2 (2022, Switch, PS4, Xbox One, PC), sviluppato da Dotemu, aggiungendo nuovi personaggi, campi e mosse mantenendo la struttura arcade diretta dell'originale.</CustomColDescription>
+
+<CustomColDescription lang="pt">Windjammers é uma série desportiva arcade da Data East que mistura lançamento de disco, ângulos ao estilo air hockey e confrontos de personagens próximos de um jogo de luta. Começou com Windjammers / Flying Power Disc (1994, Neo-Geo), tornando-se um jogo competitivo de culto graças às trocas rápidas e regras simples mas exigentes.
+
+A série regressou décadas depois com Windjammers 2 (2022, Switch, PS4, Xbox One, PC), desenvolvido pela Dotemu, adicionando novas personagens, campos e movimentos enquanto mantinha a estrutura arcade direta do original.</CustomColDescription>
+
+<CustomColDescription lang="de">Windjammers ist eine Arcade-Sportspielserie von Data East, die Scheibenwerfen, Winkel im Stil von Air Hockey und charakterbasierte Duelle wie in Kampfspielen verbindet. Sie begann mit Windjammers / Flying Power Disc (1994, Neo-Geo) und wurde durch schnelle Ballwechsel sowie einfache, aber anspruchsvolle Regeln zum kompetitiven Kultspiel.
+
+Die Serie kehrte Jahrzehnte später mit Windjammers 2 (2022, Switch, PS4, Xbox One, PC) zurück, entwickelt von Dotemu, mit neuen Figuren, Spielfeldern und Bewegungen, während die direkte Arcade-Struktur des Originals erhalten blieb.</CustomColDescription>
+
+<CustomColDescription lang="ru">Windjammers - это аркадная спортивная серия Data East, сочетающая метание диска, углы в стиле air hockey и противостояния персонажей, похожие на файтинг. Она началась с Windjammers / Flying Power Disc (1994, Neo-Geo), став культовой соревновательной игрой благодаря быстрым розыгрышам и простым, но требовательным правилам.
+
+Серия вернулась спустя десятилетия с Windjammers 2 (2022, Switch, PS4, Xbox One, PC), разработанной Dotemu, добавив новых персонажей, площадки и приемы, но сохранив прямую аркадную структуру оригинала.</CustomColDescription>
+
+<CustomColDescription lang="pl">Windjammers to arcade'owa seria sportowa od Data East, łącząca rzucanie dyskiem, kąty w stylu air hockey i pojedynki postaci przypominające bijatyki. Rozpoczęła się od Windjammers / Flying Power Disc (1994, Neo-Geo), stając się kultową grą rywalizacyjną dzięki szybkim wymianom i prostym, ale wymagającym zasadom.
+
+Seria powróciła po dekadach jako Windjammers 2 (2022, Switch, PS4, Xbox One, PC), opracowane przez Dotemu, dodając nowe postacie, boiska i ruchy przy zachowaniu bezpośredniej arcade'owej struktury oryginału.</CustomColDescription>
+
+<CustomColDescription lang="ja">Windjammersは、Data Eastによるアーケードスポーツシリーズで、ディスク投げ、air hockey風の角度、格闘ゲームのようなキャラクター対戦を組み合わせている。Windjammers / Flying Power Disc (1994, Neo-Geo)から始まり、高速なラリーと単純ながら要求度の高いルールで、カルト的な対戦ゲームとなった。
+
+シリーズは数十年後にDotemu開発のWindjammers 2 (2022, Switch, PS4, Xbox One, PC)で復活し、新キャラクター、コート、技を追加しながら、原作の直接的なアーケード構造を保っている。</CustomColDescription>
+
+</variables>
+</theme>

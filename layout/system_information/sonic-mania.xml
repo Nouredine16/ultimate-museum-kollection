@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>au</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>Sonic Mania is a game engine designed to recreate the classic Sonic experience of the '90s, with modern enhancements. It supports high-definition graphics, fluid gameplay and detailed levels, while retaining the retro feel of the original games. Sonic Mania combines elements from Sonic 1, 2 and 3.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Sonic Mania est un moteur de jeu conçu pour recréer l’expérience classique des Sonic des années 90 tout en apportant des améliorations modernes. Il supporte des graphismes en haute définition, un gameplay fluide et des niveaux détaillés tout en conservant la sensation rétro des jeux originaux. Sonic Mania combine des éléments de Sonic 1, 2 et 3.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Sonic Mania es un motor de juego diseñado para recrear la experiencia clásica de Sonic de los años 90, con mejoras modernas. Es compatible con gráficos en alta definición, una jugabilidad fluida y niveles detallados, manteniendo el estilo retro de los juegos originales. Sonic Mania combina elementos de Sonic 1, 2 y 3.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Sonic Mania ist eine Spiel-Engine, die entwickelt wurde, um das klassische Sonic-Erlebnis der 90er Jahre mit modernen Verbesserungen nachzubilden. Sie unterstützt hochauflösende Grafiken, flüssiges Gameplay und detaillierte Level, während das Retro-Gefühl der Originalspiele erhalten bleibt. Sonic Mania kombiniert Elemente aus Sonic 1, 2 und 3.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Sonic Mania è un motore di gioco progettato per ricreare l’esperienza classica di Sonic degli anni '90, con miglioramenti moderni. Supporta grafica in alta definizione, gameplay fluido e livelli dettagliati, mantenendo lo stile retrò dei giochi originali. Sonic Mania combina elementi di Sonic 1, 2 e 3.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Sonic Mania é um motor de jogo projetado para recriar a experiência clássica de Sonic dos anos 90, com melhorias modernas. Ele oferece suporte a gráficos em alta definição, jogabilidade fluida e níveis detalhados, mantendo o estilo retrô dos jogos originais. Sonic Mania combina elementos de Sonic 1, 2 e 3.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Sonic Mania — это игровой движок, созданный для воссоздания классического опыта Sonic 90-х годов с современными улучшениями. Он поддерживает графику высокого разрешения, плавный геймплей и детализированные уровни, сохраняя при этом ретро-стиль оригинальных игр. Sonic Mania объединяет элементы Sonic 1, 2 и 3.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Sonic Mania to silnik gier zaprojektowany w celu odtworzenia klasycznego doświadczenia Sonic z lat 90., z nowoczesnymi ulepszeniami. Obsługuje grafikę w wysokiej rozdzielczości, płynną rozgrywkę i szczegółowe poziomy, zachowując retro styl oryginalnych gier. Sonic Mania łączy elementy z Sonic 1, 2 i 3.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">Sonic Mania is een game-engine die is ontworpen om de klassieke Sonic-ervaring uit de jaren 90 te recreëren, met moderne verbeteringen. Het ondersteunt high-definition graphics, vloeiende gameplay en gedetailleerde levels, terwijl het retrogevoel van de originele games behouden blijft. Sonic Mania combineert elementen uit Sonic 1, 2 en 3.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Sonic Maniaは、90年代のクラシックなSonic体験を現代的な改良とともに再現するために設計されたゲームエンジンです。高解像度グラフィック、滑らかなゲームプレイ、詳細なステージに対応しつつ、オリジナル作品のレトロな雰囲気を維持しています。Sonic ManiaはSonic 1、2、3の要素を組み合わせています。</SystemDescription>
+
+</variables>
+</theme>

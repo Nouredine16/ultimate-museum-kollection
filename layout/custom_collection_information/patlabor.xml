@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Patlabor / Kidō Keisatsu Patlabor</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Shogakukan</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Patlabor is a Japanese mecha license created by Headgear, centered on police units using Labor robots in a more grounded urban setting than most giant robot series. Its games were all released only in Japan, beginning with Kidō Keisatsu Patlabor (1989, Famicom Disk System), followed by Kidō Keisatsu Patlabor: Nerawareta Machi 1990 (1990, Game Boy), Kidō Keisatsu Patlabor: 98-Shiki Kidou Seyo! (1992, Mega Drive) and Kidō Keisatsu Patlabor: Griffon-hen (1993, PC Engine Super CD-ROM²).
+
+Later games included Kidō Keisatsu Patlabor (1994, Super Famicom) and Kidō Keisatsu Patlabor: Game Edition (2000, PlayStation), showing how the license stayed active across several hardware generations without becoming a major long-running game franchise. Compared with bigger anime game lines, Patlabor remained a smaller, more collectible series tied to the broader manga, OVA and film property rather than to one defining hit game.</CustomColDescription>
+
+<CustomColDescription lang="fr">Patlabor est une licence japonaise de mecha créée par Headgear, centrée sur des unités de police utilisant des robots Labor dans un cadre urbain plus réaliste que la plupart des séries de robots géants. Tous ses jeux sont sortis uniquement au Japon, à commencer par Kidō Keisatsu Patlabor (1989, Famicom Disk System), suivi de Kidō Keisatsu Patlabor: Nerawareta Machi 1990 (1990, Game Boy), Kidō Keisatsu Patlabor: 98-Shiki Kidou Seyo! (1992, Mega Drive) et Kidō Keisatsu Patlabor: Griffon-hen (1993, PC Engine Super CD-ROM²).
+
+Les jeux suivants incluent Kidō Keisatsu Patlabor (1994, Super Famicom) et Kidō Keisatsu Patlabor: Game Edition (2000, PlayStation), montrant comment la licence est restée active sur plusieurs générations de hardware sans devenir une grande franchise vidéoludique durable. Comparée aux plus grandes séries tirées d’anime, Patlabor est restée une collection plus modeste et plus recherchée, liée avant tout à l’ensemble manga, OVA et films plutôt qu’à un jeu phare unique.</CustomColDescription>
+
+<CustomColDescription lang="es">Patlabor es una licencia japonesa de mechas creada por Headgear, centrada en unidades policiales que utilizan robots Labor en un entorno urbano más realista que el de la mayoría de las series de robots gigantes. Todos sus juegos se lanzaron solo en Japón, comenzando con Kidō Keisatsu Patlabor (1989, Famicom Disk System), seguido por Kidō Keisatsu Patlabor: Nerawareta Machi 1990 (1990, Game Boy), Kidō Keisatsu Patlabor: 98-Shiki Kidou Seyo! (1992, Mega Drive) y Kidō Keisatsu Patlabor: Griffon-hen (1993, PC Engine Super CD-ROM²).
+
+Los juegos posteriores incluyen Kidō Keisatsu Patlabor (1994, Super Famicom) y Kidō Keisatsu Patlabor: Game Edition (2000, PlayStation), mostrando cómo la licencia siguió activa a lo largo de varias generaciones de hardware sin convertirse en una gran franquicia de videojuegos de larga duración. Frente a otras series mayores basadas en anime, Patlabor siguió siendo una colección más pequeña y más de culto, ligada sobre todo al conjunto formado por manga, OVA y películas, más que a un único juego emblemático.</CustomColDescription>
+
+<CustomColDescription lang="it">Patlabor è una licenza mecha giapponese creata da Headgear, incentrata su unità di polizia che utilizzano robot Labor in un contesto urbano più realistico rispetto alla maggior parte delle serie di robot giganti. Tutti i suoi giochi uscirono solo in Giappone, iniziando con Kidō Keisatsu Patlabor (1989, Famicom Disk System), seguito da Kidō Keisatsu Patlabor: Nerawareta Machi 1990 (1990, Game Boy), Kidō Keisatsu Patlabor: 98-Shiki Kidou Seyo! (1992, Mega Drive) e Kidō Keisatsu Patlabor: Griffon-hen (1993, PC Engine Super CD-ROM²).
+
+I giochi successivi includono Kidō Keisatsu Patlabor (1994, Super Famicom) e Kidō Keisatsu Patlabor: Game Edition (2000, PlayStation), mostrando come la licenza sia rimasta attiva attraverso diverse generazioni di hardware senza diventare una grande franchise videoludica di lunga durata. Rispetto a linee tratte da anime più importanti, Patlabor è rimasta una serie più piccola e più ricercata, legata soprattutto all’insieme formato da manga, OVA e film piuttosto che a un singolo gioco simbolo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Patlabor é uma licença japonesa de mecha criada por Headgear, centrada em unidades policiais que usam robôs Labor num cenário urbano mais realista do que a maioria das séries de robôs gigantes. Todos os seus jogos foram lançados apenas no Japão, começando com Kidō Keisatsu Patlabor (1989, Famicom Disk System), seguido por Kidō Keisatsu Patlabor: Nerawareta Machi 1990 (1990, Game Boy), Kidō Keisatsu Patlabor: 98-Shiki Kidou Seyo! (1992, Mega Drive) e Kidō Keisatsu Patlabor: Griffon-hen (1993, PC Engine Super CD-ROM²).
+
+Os jogos seguintes incluem Kidō Keisatsu Patlabor (1994, Super Famicom) e Kidō Keisatsu Patlabor: Game Edition (2000, PlayStation), mostrando como a licença se manteve ativa ao longo de várias gerações de hardware sem se tornar numa grande franquia de videojogos de longa duração. Em comparação com outras linhas maiores baseadas em anime, Patlabor manteve-se como uma série menor e mais de culto, ligada sobretudo ao conjunto de manga, OVA e filmes, mais do que a um único jogo marcante.</CustomColDescription>
+
+<CustomColDescription lang="de">Patlabor ist eine japanische Mecha-Lizenz von Headgear, die sich auf Polizeieinheiten mit Labor-Robotern in einem bodenständigeren urbanen Umfeld konzentriert als die meisten Reihen mit riesigen Robotern. Alle Spiele erschienen nur in Japan, beginnend mit Kidō Keisatsu Patlabor (1989, Famicom Disk System), gefolgt von Kidō Keisatsu Patlabor: Nerawareta Machi 1990 (1990, Game Boy), Kidō Keisatsu Patlabor: 98-Shiki Kidou Seyo! (1992, Mega Drive) und Kidō Keisatsu Patlabor: Griffon-hen (1993, PC Engine Super CD-ROM²).
+
+Spätere Spiele umfassen Kidō Keisatsu Patlabor (1994, Super Famicom) und Kidō Keisatsu Patlabor: Game Edition (2000, PlayStation), was zeigt, dass die Lizenz über mehrere Hardware-Generationen aktiv blieb, ohne zu einer großen langlebigen Videospielreihe zu werden. Im Vergleich zu größeren Anime-Spielreihen blieb Patlabor eine kleinere, sammelwürdigere Serie, die eher mit dem breiteren Manga-, OVA- und Film-Franchise verbunden war als mit einem einzelnen prägenden Hit-Spiel.</CustomColDescription>
+
+<CustomColDescription lang="ru">Patlabor - это японская mecha-лицензия, созданная Headgear и сосредоточенная на полицейских подразделениях, использующих роботов Labor в более приземлённой городской среде, чем в большинстве сериалов о гигантских роботах. Все её игры выходили только в Японии, начиная с Kidō Keisatsu Patlabor (1989, Famicom Disk System), затем Kidō Keisatsu Patlabor: Nerawareta Machi 1990 (1990, Game Boy), Kidō Keisatsu Patlabor: 98-Shiki Kidou Seyo! (1992, Mega Drive) и Kidō Keisatsu Patlabor: Griffon-hen (1993, PC Engine Super CD-ROM²).
+
+Поздние игры включали Kidō Keisatsu Patlabor (1994, Super Famicom) и Kidō Keisatsu Patlabor: Game Edition (2000, PlayStation), что показывает, как лицензия оставалась активной на протяжении нескольких поколений hardware, так и не став крупной долгоживущей игровой франшизой. По сравнению с более крупными линейками игр по anime, Patlabor осталась меньшей и более коллекционной серией, связанной прежде всего с более широкой мангой, OVA и фильмами, а не с одной определяющей хитовой игрой.</CustomColDescription>
+
+<CustomColDescription lang="pl">Patlabor to japońska licencja mecha stworzona przez Headgear, skupiona na policyjnych jednostkach używających robotów Labor w bardziej przyziemnym miejskim otoczeniu niż w większości serii o gigantycznych robotach. Wszystkie jej gry ukazały się wyłącznie w Japonii, zaczynając od Kidō Keisatsu Patlabor (1989, Famicom Disk System), po którym pojawiły się Kidō Keisatsu Patlabor: Nerawareta Machi 1990 (1990, Game Boy), Kidō Keisatsu Patlabor: 98-Shiki Kidou Seyo! (1992, Mega Drive) oraz Kidō Keisatsu Patlabor: Griffon-hen (1993, PC Engine Super CD-ROM²).
+
+Późniejsze gry obejmowały Kidō Keisatsu Patlabor (1994, Super Famicom) i Kidō Keisatsu Patlabor: Game Edition (2000, PlayStation), pokazując, że marka pozostawała aktywna przez kilka generacji hardware’u, nie stając się jednak dużą długowieczną franczyzą grową. W porównaniu z większymi seriami gier opartymi na anime, Patlabor pozostało mniejszą, bardziej kolekcjonerską serią związaną przede wszystkim z szerszą marką manga, OVA i filmów, a nie z jednym przełomowym hitem.</CustomColDescription>
+
+<CustomColDescription lang="ja">Patlaborは、Headgearによって生み出された日本のmechaライセンスで、巨大ロボット物の多くよりも地に足のついた都市型世界観の中で、警察部隊がLaborロボットを運用する点を特徴としています。ゲーム作品はすべて日本のみで発売されており、Kidō Keisatsu Patlabor (1989, Famicom Disk System)から始まり、Kidō Keisatsu Patlabor: Nerawareta Machi 1990 (1990, Game Boy)、Kidō Keisatsu Patlabor: 98-Shiki Kidou Seyo! (1992, Mega Drive)、Kidō Keisatsu Patlabor: Griffon-hen (1993, PC Engine Super CD-ROM²)へと続きました。
+
+その後もKidō Keisatsu Patlabor (1994, Super Famicom)やKidō Keisatsu Patlabor: Game Edition (2000, PlayStation)が登場し、複数のhardware世代にわたって展開されたものの、大規模な長期ゲームシリーズにはなりませんでした。より大きなanimeゲーム系統と比べると、Patlaborはひとつの決定的ヒット作よりも、manga、OVA、映画を含む広い作品群に結びついた、より小規模でコレクター性の高いシリーズとして残りました。</CustomColDescription>
+
+</variables>
+</theme>

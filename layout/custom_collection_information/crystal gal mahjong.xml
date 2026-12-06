@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Crystal Gal Mahjong</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Nichibutsu</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Crystal Gal Mahjong is a Japanese arcade mahjong series published by Nichibutsu, beginning with Crystal Gal (1986, Arcade). The game combines traditional Japanese mahjong with an adult-oriented presentation in which successful matches reveal increasingly suggestive images of female opponents.
+
+Crystal Gal 2 (1986, Arcade) followed shortly afterward, retaining the same mahjong structure and character-focused presentation with a new selection of female opponents.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Crystal Gal Mahjong est une série japonaise de jeux de mahjong d'arcade éditée par Nichibutsu, débutant avec Crystal Gal (1986, Arcade). Le jeu associe le mahjong japonais traditionnel à une présentation destinée aux adultes, dans laquelle les parties remportées dévoilent des images de plus en plus suggestives des adversaires féminines.
+
+Crystal Gal 2 (1986, Arcade) a suivi peu après, conservant la même structure de mahjong et une présentation centrée sur les personnages avec une nouvelle sélection d'adversaires féminines.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Crystal Gal Mahjong es una serie japonesa de juegos de mahjong para arcade publicada por Nichibutsu, que comenzó con Crystal Gal (1986, Arcade). El juego combina el mahjong japonés tradicional con una presentación orientada a adultos, en la que las partidas ganadas revelan imágenes cada vez más sugerentes de las oponentes femeninas.
+
+Crystal Gal 2 (1986, Arcade) llegó poco después, manteniendo la misma estructura de mahjong y una presentación centrada en los personajes con una nueva selección de oponentes femeninas.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Crystal Gal Mahjong è una serie giapponese di giochi di mahjong arcade pubblicata da Nichibutsu, iniziata con Crystal Gal (1986, Arcade). Il gioco combina il tradizionale mahjong giapponese con una presentazione rivolta a un pubblico adulto, in cui le partite vinte rivelano immagini progressivamente più suggestive delle avversarie.
+
+Crystal Gal 2 (1986, Arcade) seguì poco dopo, mantenendo la stessa struttura del mahjong e una presentazione incentrata sui personaggi con una nuova selezione di avversarie.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Crystal Gal Mahjong é uma série japonesa de jogos de mahjong para arcade publicada pela Nichibutsu, iniciada com Crystal Gal (1986, Arcade). O jogo combina o mahjong japonês tradicional com uma apresentação destinada a adultos, na qual as partidas vencidas revelam imagens progressivamente mais sugestivas das adversárias.
+
+Crystal Gal 2 (1986, Arcade) surgiu pouco depois, mantendo a mesma estrutura de mahjong e uma apresentação centrada nas personagens com uma nova seleção de adversárias.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Crystal Gal Mahjong ist eine japanische Arcade-Mahjong-Reihe von Nichibutsu, die mit Crystal Gal (1986, Arcade) begann. Das Spiel kombiniert traditionelles japanisches Mahjong mit einer auf Erwachsene ausgerichteten Präsentation, bei der erfolgreiche Partien zunehmend freizügige Bilder der weiblichen Gegnerinnen enthüllen.
+
+Crystal Gal 2 (1986, Arcade) folgte kurz darauf und behielt die gleiche Mahjong-Struktur sowie die charakterorientierte Präsentation mit einer neuen Auswahl weiblicher Gegnerinnen bei.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Crystal Gal Mahjong — японская серия аркадных игр в маджонг, изданная Nichibutsu и начавшаяся с Crystal Gal (1986, Arcade). Игра сочетает традиционный японский маджонг с ориентированной на взрослую аудиторию подачей, в которой успешные партии открывают всё более откровенные изображения соперниц.
+
+Crystal Gal 2 (1986, Arcade) вышла вскоре после первой части, сохранив ту же структуру маджонга и ориентированную на персонажей подачу с новым набором соперниц.</CustomColDescription>
+
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Jeopardy!</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Merv Griffin</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Jeopardy! brings quiz-show gameplay, category selection, and clue-based trivia across Apple II, Commodore 64, NES, Game Boy, SNES, Mega Drive / Genesis, Game Gear, N64, PlayStation, PS2, PS3, Wii, DS, Wii U, Xbox 360, PS4, Xbox One, Switch, PC, and mobile. Key titles include Jeopardy! (1987) on Apple II and Commodore 64, the NES run from 1988 to 1991, later editions on PlayStation and PC in 1998 and 2000, Jeopardy! 2003 on PS2 and PC, the THQ games on Wii and DS in 2010, and the Ubisoft version on PS4, Xbox One, and later Switch in 2017.
+
+TV-style trivia rounds, clue phrasing in the form of answers, and a long console history define the line more than one single standout subseries. The NES games, the late-1990s PlayStation versions, and the Wii / DS era form the core of its video game identity.</CustomColDescription>
+
+<CustomColDescription lang="fr">Jeopardy! réunit gameplay de jeu télévisé, sélection de catégories, et quiz à base d'indices sur Apple II, Commodore 64, NES, Game Boy, SNES, Mega Drive / Genesis, Game Gear, N64, PlayStation, PS2, PS3, Wii, DS, Wii U, Xbox 360, PS4, Xbox One, Switch, PC, et mobile. Les titres majeurs incluent Jeopardy! (1987) sur Apple II et Commodore 64, la période NES de 1988 à 1991, des éditions plus tardives sur PlayStation et PC en 1998 et 2000, Jeopardy! 2003 sur PS2 et PC, les jeux THQ sur Wii et DS en 2010, et la version Ubisoft sur PS4, Xbox One, puis plus tard Switch en 2017.
+
+Des manches de quiz au style télévisé, la formulation des indices sous forme de réponses, et une longue histoire sur consoles définissent la ligne plus qu'une seule sous-série marquante. Les jeux NES, les versions PlayStation de la fin des années 1990, et l'ère Wii / DS en forment le cœur.</CustomColDescription>
+
+<CustomColDescription lang="es">Jeopardy! reúne jugabilidad de concurso televisivo, selección de categorías y trivia basada en pistas en Apple II, Commodore 64, NES, Game Boy, SNES, Mega Drive / Genesis, Game Gear, N64, PlayStation, PS2, PS3, Wii, DS, Wii U, Xbox 360, PS4, Xbox One, Switch, PC y mobile. Entre los títulos clave están Jeopardy! (1987) en Apple II y Commodore 64, la etapa de NES entre 1988 y 1991, ediciones posteriores en PlayStation y PC en 1998 y 2000, Jeopardy! 2003 en PS2 y PC, los juegos de THQ en Wii y DS en 2010, y la versión de Ubisoft en PS4, Xbox One y más tarde Switch en 2017.
+
+Las rondas de trivia al estilo televisivo, la formulación de pistas en forma de respuestas y una larga historia en consolas definen la línea más que una sola subserie destacada. Los juegos de NES, las versiones de PlayStation de finales de los años 1990 y la era Wii / DS forman el núcleo de su identidad en videojuego.</CustomColDescription>
+
+<CustomColDescription lang="it">Jeopardy! riunisce gameplay da quiz televisivo, selezione di categorie e trivia basata su indizi su Apple II, Commodore 64, NES, Game Boy, SNES, Mega Drive / Genesis, Game Gear, N64, PlayStation, PS2, PS3, Wii, DS, Wii U, Xbox 360, PS4, Xbox One, Switch, PC e mobile. I titoli principali includono Jeopardy! (1987) su Apple II e Commodore 64, il periodo NES dal 1988 al 1991, edizioni successive su PlayStation e PC nel 1998 e 2000, Jeopardy! 2003 su PS2 e PC, i giochi THQ su Wii e DS nel 2010, e la versione Ubisoft su PS4, Xbox One e più tardi Switch nel 2017.
+
+Round di trivia in stile TV, formulazione degli indizi sotto forma di risposte e una lunga storia su console definiscono la linea più di una singola sotto-serie di rilievo. I giochi NES, le versioni PlayStation di fine anni 1990 e l'era Wii / DS ne formano il cuore videoludico.</CustomColDescription>
+
+<CustomColDescription lang="pt">Jeopardy! reúne jogabilidade de game show, seleção de categorias e trivia baseada em pistas em Apple II, Commodore 64, NES, Game Boy, SNES, Mega Drive / Genesis, Game Gear, N64, PlayStation, PS2, PS3, Wii, DS, Wii U, Xbox 360, PS4, Xbox One, Switch, PC e mobile. Entre os principais títulos estão Jeopardy! (1987) no Apple II e Commodore 64, a fase do NES entre 1988 e 1991, edições posteriores no PlayStation e PC em 1998 e 2000, Jeopardy! 2003 no PS2 e PC, os jogos da THQ no Wii e DS em 2010, e a versão da Ubisoft no PS4, Xbox One e depois no Switch em 2017.
+
+Rodadas de trivia em estilo televisivo, pistas formuladas na forma de respostas e uma longa história nos consoles definem a linha mais do que uma única subsérie marcante. Os jogos de NES, as versões de PlayStation do fim dos anos 1990 e a era Wii / DS formam o núcleo de sua identidade nos videogames.</CustomColDescription>
+
+<CustomColDescription lang="de">Jeopardy! vereint Quizshow-Gameplay, Kategorienauswahl und hinweisbasierte Trivia auf Apple II, Commodore 64, NES, Game Boy, SNES, Mega Drive / Genesis, Game Gear, N64, PlayStation, PS2, PS3, Wii, DS, Wii U, Xbox 360, PS4, Xbox One, Switch, PC und mobile. Zu den wichtigsten Titeln gehören Jeopardy! (1987) auf Apple II und Commodore 64, die NES-Phase von 1988 bis 1991, spätere Versionen auf PlayStation und PC in 1998 und 2000, Jeopardy! 2003 auf PS2 und PC, die THQ-Spiele auf Wii und DS im Jahr 2010 sowie die Ubisoft-Version auf PS4, Xbox One und später Switch im Jahr 2017.
+
+TV-artige Trivia-Runden, die Formulierung der Hinweise in Form von Antworten und eine lange Konsolengeschichte prägen die Linie stärker als eine einzelne herausragende Unterreihe. Die NES-Spiele, die PlayStation-Versionen der späten 1990er und die Wii / DS-Ära bilden den Kern ihrer Videospiel-Identität.</CustomColDescription>
+
+<CustomColDescription lang="ru">Jeopardy! объединяет игровой процесс телевикторины, выбор категорий и викторину на основе подсказок на Apple II, Commodore 64, NES, Game Boy, SNES, Mega Drive / Genesis, Game Gear, N64, PlayStation, PS2, PS3, Wii, DS, Wii U, Xbox 360, PS4, Xbox One, Switch, PC и mobile. Ключевые игры включают Jeopardy! (1987) на Apple II и Commodore 64, период NES с 1988 по 1991 год, более поздние версии на PlayStation и PC в 1998 и 2000 годах, Jeopardy! 2003 на PS2 и PC, игры THQ на Wii и DS в 2010 году, а также версию Ubisoft на PS4, Xbox One и позже на Switch в 2017 году.
+
+Телевизионные раунды викторины, формулировка подсказок в виде ответов и длинная история на консолях определяют эту линию сильнее, чем одна отдельная заметная подсерия. Игры на NES, версии для PlayStation конца 1990-х и эпоха Wii / DS составляют ядро ее видеоигровой идентичности.</CustomColDescription>
+
+<CustomColDescription lang="pl">Jeopardy! łączy rozgrywkę teleturniejową, wybór kategorii i quiz oparty na wskazówkach na Apple II, Commodore 64, NES, Game Boy, SNES, Mega Drive / Genesis, Game Gear, N64, PlayStation, PS2, PS3, Wii, DS, Wii U, Xbox 360, PS4, Xbox One, Switch, PC i mobile. Do kluczowych tytułów należą Jeopardy! (1987) na Apple II i Commodore 64, okres NES od 1988 do 1991 roku, późniejsze wersje na PlayStation i PC z 1998 i 2000 roku, Jeopardy! 2003 na PS2 i PC, gry THQ na Wii i DS z 2010 roku oraz wersja Ubisoft na PS4, Xbox One, a później także na Switch w 2017 roku.
+
+Teleturniejowe rundy wiedzy, formułowanie wskazówek w formie odpowiedzi i długa historia na konsolach definiują tę linię bardziej niż jedna wyróżniająca się podseria. Gry na NES, wersje PlayStation z końca lat 1990 i era Wii / DS tworzą rdzeń jej tożsamości growej.</CustomColDescription>
+
+<CustomColDescription lang="ja">Jeopardy! は、Apple II、Commodore 64、NES、Game Boy、SNES、Mega Drive / Genesis、Game Gear、N64、PlayStation、PS2、PS3、Wii、DS、Wii U、Xbox 360、PS4、Xbox One、Switch、PC、mobile にわたって、quiz-show gameplay、category selection、そして clue-based trivia を展開している。主な作品には Apple II と Commodore 64 の Jeopardy! (1987)、1988 年から 1991 年の NES 作品群、1998 年と 2000 年の PlayStation / PC 版、Jeopardy! 2003、2010 年の Wii / DS 向け THQ 版、そして 2017 年の PS4、Xbox One、後の Switch 向け Ubisoft 版がある。
+
+TV-style の trivia round、answer の形で phrasing される clue、そして長い console history が、このラインを単一の standout subseries 以上に特徴づけている。NES 作品群、1990年代後半の PlayStation 版、そして Wii / DS 時代が、その video game identity の中心となっている。</CustomColDescription>
+
+</variables>
+</theme>

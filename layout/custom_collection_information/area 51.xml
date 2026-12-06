@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Area 51</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Midway Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Area 51 is a light gun shooter game series developed and published by Midway Games, debuting in 1995 in arcades.
+
+The series includes Area 51 (1995), followed by Maximum Force (1997), which shares a similar gameplay style, and a later reboot, Area 51 (2005), released on PlayStation 2, Xbox, and PC. The original game features digitized graphics and live-action elements, with players fighting alien threats in a secret military facility.
+
+Known for its fast-paced shooting, cooperative gameplay, and sci-fi theme, Area 51 became one of the most popular arcade light gun shooters of the mid-1990s.</CustomColDescription>
+
+<CustomColDescription lang="pl">Area 51 to seria gier typu light gun shooter opracowana i wydana przez Midway Games, która zadebiutowała w 1995 roku w salonach arcade.
+
+Seria obejmuje Area 51 (1995), następnie Maximum Force (1997), o podobnym stylu rozgrywki, oraz reboot Area 51 (2005) wydany na PlayStation 2, Xbox i PC. Oryginalna gra wykorzystuje zdigitalizowaną grafikę i elementy aktorskie, przedstawiając walkę z obcymi w tajnej bazie wojskowej.
+
+Seria znana jest z dynamicznej akcji, trybu kooperacji i klimatu science fiction, będąc jednym z najpopularniejszych shooterów arcade lat 90.</CustomColDescription>
+
+<CustomColDescription lang="ru">Area 51 — это серия игр в жанре светового тир-шутера, разработанная и изданная Midway Games, дебютировавшая в 1995 году в аркадных автоматах.
+
+В серию входят Area 51 (1995), затем Maximum Force (1997) с похожим игровым процессом, а также перезапуск Area 51 (2005) для PlayStation 2, Xbox и PC. Оригинальная игра использует оцифрованную графику и элементы живого видео, где игроки сражаются с инопланетянами на секретной военной базе.
+
+Серия известна быстрым геймплеем, кооперативом и научно-фантастической тематикой и стала одной из самых популярных аркадных стрелялок 1990-х годов.</CustomColDescription>
+
+<CustomColDescription lang="es">Area 51 es una serie de juegos de disparos con pistola óptica desarrollada y publicada por Midway Games, que debutó en 1995 en recreativas.
+
+La serie incluye Area 51 (1995), seguida de Maximum Force (1997), con un estilo de juego similar, y un reinicio posterior, Area 51 (2005), lanzado en PlayStation 2, Xbox y PC. El juego original utiliza gráficos digitalizados y elementos de acción real, con jugadores enfrentándose a amenazas alienígenas en una base militar secreta.
+
+La serie es conocida por su acción rápida, modo cooperativo y temática de ciencia ficción, siendo uno de los shooters arcade más populares de los años 90.</CustomColDescription>
+
+<CustomColDescription lang="de">Area 51 ist eine Lightgun-Shooter-Spielreihe, die von Midway Games entwickelt und veröffentlicht wurde und 1995 in Spielhallen debütierte.
+
+Zur Serie gehören Area 51 (1995), gefolgt von Maximum Force (1997) mit ähnlichem Gameplay, sowie ein späteres Reboot, Area 51 (2005), für PlayStation 2, Xbox und PC. Das Originalspiel nutzt digitalisierte Grafiken und Live-Action-Elemente und zeigt Kämpfe gegen außerirdische Bedrohungen in einer geheimen Militärbasis.
+
+Die Reihe ist bekannt für ihr schnelles Gameplay, Koop-Modus und Sci-Fi-Thema und wurde zu einem der beliebtesten Arcade-Shooter der 1990er Jahre.</CustomColDescription>
+
+<CustomColDescription lang="fr">Area 51 est une série de jeux de tir au pistolet optique développée et éditée par Midway Games, lancée en 1995 en arcade.
+
+La série comprend Area 51 (1995), suivi de Maximum Force (1997) au gameplay similaire, ainsi qu’un reboot, Area 51 (2005), sorti sur PlayStation 2, Xbox et PC. Le jeu original utilise des graphismes digitalisés et des séquences filmées, mettant en scène des combats contre des extraterrestres dans une base militaire secrète.
+
+La série est connue pour son action rapide, son mode coopératif et son thème de science-fiction, devenant l’un des shooters arcade les plus populaires des années 1990.</CustomColDescription>
+
+<CustomColDescription lang="it">Area 51 è una serie di giochi sparatutto con light gun sviluppata e pubblicata da Midway Games, che ha debuttato nel 1995 nelle sale giochi.
+
+La serie include Area 51 (1995), seguita da Maximum Force (1997), con uno stile di gioco simile, e un reboot successivo, Area 51 (2005), uscito su PlayStation 2, Xbox e PC. Il gioco originale utilizza grafica digitalizzata ed elementi live-action, con combattimenti contro minacce aliene in una base militare segreta.
+
+La serie è nota per l’azione veloce, la modalità cooperativa e il tema fantascientifico, diventando uno degli shooter arcade più popolari degli anni '90.</CustomColDescription>
+
+<CustomColDescription lang="pt">Area 51 é uma série de jogos de tiro com pistola ótica desenvolvida e publicada pela Midway Games, que estreou em 1995 nas arcades.
+
+A série inclui Area 51 (1995), seguida de Maximum Force (1997), com jogabilidade semelhante, e um reboot posterior, Area 51 (2005), lançado para PlayStation 2, Xbox e PC. O jogo original utiliza gráficos digitalizados e elementos de ação real, com jogadores a combater ameaças alienígenas numa base militar secreta.
+
+A série é conhecida pela ação rápida, modo cooperativo e temática de ficção científica, tornando-se um dos shooters arcade mais populares dos anos 90.</CustomColDescription>
+
+<CustomColDescription lang="nl">Area 51 is een reeks lightgun-shooters ontwikkeld en uitgegeven door Midway Games, die in 1995 debuteerde in arcades.
+
+De serie omvat Area 51 (1995), gevolgd door Maximum Force (1997) met vergelijkbare gameplay, en een latere reboot, Area 51 (2005), uitgebracht voor PlayStation 2, Xbox en pc. Het originele spel maakt gebruik van gedigitaliseerde graphics en live-action elementen, waarbij spelers vechten tegen buitenaardse bedreigingen in een geheime militaire basis.
+
+De reeks staat bekend om zijn snelle actie, coöperatieve gameplay en sciencefictionthema en werd een van de populairste arcade-shooters van de jaren 90.</CustomColDescription>
+
+<CustomColDescription lang="ja">Area 51は、Midway Gamesによって開発・発売されたガンシューティングゲームシリーズで、1995年にアーケードで登場しました。
+
+シリーズにはArea 51（1995年）、類似したゲームプレイを持つMaximum Force（1997年）、そしてPlayStation 2、Xbox、PC向けのリブート作品Area 51（2005年）があります。初代は実写取り込みのグラフィックを特徴とし、秘密軍事施設でエイリアンと戦う内容となっています。
+
+高速なアクションや協力プレイ、SFテーマで知られ、1990年代を代表する人気アーケードシューティングの一つとなりました。</CustomColDescription>
+
+</variables>
+</theme>

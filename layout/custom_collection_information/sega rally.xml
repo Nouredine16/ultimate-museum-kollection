@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>SEGA Rally</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>SEGA Rally is SEGA's off-road racing series, created by SEGA AM3 and built around drifting, changing surface grip and point-to-point rally stages. The key entries are SEGA Rally Championship (1994, arcade, SEGA Model 2; later Saturn, Windows), SEGA Rally 2 (1998, arcade, SEGA Model 3; later Dreamcast, Windows) and SEGA Rally 3 / SEGA Rally Revo (2005-2007, arcade; Windows, PS3, Xbox 360). The first two arcade games are the core of the series and among SEGA's most important racing titles of the 1990s.
+
+The original game set the template with its responsive drift handling and dirt, gravel and asphalt transitions, while SEGA Rally 2 expanded the formula with longer tracks and more cars. Later versions kept the name active, but the Model 2 and Model 3 entries remain the most iconic, especially in arcades.</CustomColDescription>
+
+<CustomColDescription lang="fr">SEGA Rally est la série de course tout-terrain de SEGA, créée par SEGA AM3 et construite autour de la glisse, de l'adhérence variable selon les surfaces et de spéciales en point à point. Les épisodes clés sont SEGA Rally Championship (1994, arcade, SEGA Model 2 ; puis Saturn, Windows), SEGA Rally 2 (1998, arcade, SEGA Model 3 ; puis Dreamcast, Windows) et SEGA Rally 3 / SEGA Rally Revo (2005-2007, arcade ; Windows, PS3, Xbox 360). Les deux premiers jeux arcade forment le cœur de la série et comptent parmi les titres de course les plus importants de SEGA dans les années 1990.
+
+Le premier jeu a fixé la formule avec sa glisse réactive et ses transitions entre terre, gravier et asphalte, tandis que SEGA Rally 2 l'a développée avec des circuits plus longs et davantage de voitures. Les épisodes suivants ont maintenu le nom en activité, mais les versions Model 2 et Model 3 restent les plus emblématiques, surtout en arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">SEGA Rally es la serie de carreras off-road de SEGA, creada por SEGA AM3 y construida en torno al derrape, el cambio de agarre según la superficie y los tramos de rally punto a punto. Las entregas clave son SEGA Rally Championship (1994, arcade, SEGA Model 2; más tarde Saturn, Windows), SEGA Rally 2 (1998, arcade, SEGA Model 3; más tarde Dreamcast, Windows) y SEGA Rally 3 / SEGA Rally Revo (2005-2007, arcade; Windows, PS3, Xbox 360). Los dos primeros arcades forman el núcleo de la serie y están entre los títulos de conducción más importantes de SEGA de los años 1990.
+
+El juego original fijó la fórmula con su derrape reactivo y sus transiciones entre tierra, grava y asfalto, mientras que SEGA Rally 2 amplió la propuesta con circuitos más largos y más coches. Las versiones posteriores mantuvieron viva la marca, pero las entregas de Model 2 y Model 3 siguen siendo las más icónicas, especialmente en arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">SEGA Rally è la serie di corse off-road di SEGA, creata da SEGA AM3 e costruita attorno alle derapate, al grip variabile delle superfici e alle prove rally da punto a punto. I capitoli chiave sono SEGA Rally Championship (1994, arcade, SEGA Model 2; poi Saturn, Windows), SEGA Rally 2 (1998, arcade, SEGA Model 3; poi Dreamcast, Windows) e SEGA Rally 3 / SEGA Rally Revo (2005-2007, arcade; Windows, PS3, Xbox 360). I primi due giochi arcade sono il cuore della serie e tra i titoli di guida più importanti di SEGA degli anni 1990.
+
+Il gioco originale ha definito la formula con la sua derapata reattiva e le transizioni tra terra, ghiaia e asfalto, mentre SEGA Rally 2 l'ha ampliata con tracciati più lunghi e più vetture. Le versioni successive hanno mantenuto attivo il nome, ma gli episodi Model 2 e Model 3 restano i più iconici, soprattutto in arcade.</CustomColDescription>
+
+<CustomColDescription lang="pt">SEGA Rally é a série de corridas off-road da SEGA, criada pela SEGA AM3 e construída em torno das derrapagens, da variação de aderência entre superfícies e de etapas de rally ponto a ponto. As entradas principais são SEGA Rally Championship (1994, arcade, SEGA Model 2; depois Saturn, Windows), SEGA Rally 2 (1998, arcade, SEGA Model 3; depois Dreamcast, Windows) e SEGA Rally 3 / SEGA Rally Revo (2005-2007, arcade; Windows, PS3, Xbox 360). Os dois primeiros jogos arcade formam o núcleo da série e estão entre os títulos de corrida mais importantes da SEGA dos anos 1990.
+
+O jogo original definiu a fórmula com a sua derrapagem responsiva e as transições entre terra, gravilha e asfalto, enquanto SEGA Rally 2 expandiu a proposta com pistas mais longas e mais carros. As versões posteriores mantiveram o nome ativo, mas as entradas de Model 2 e Model 3 continuam a ser as mais icónicas, especialmente nos arcades.</CustomColDescription>
+
+<CustomColDescription lang="de">SEGA Rally ist SEGAs Offroad-Rennspielreihe, erschaffen von SEGA AM3 und aufgebaut um Drifts, wechselnden Grip auf verschiedenen Untergründen und Rallye-Strecken von Punkt zu Punkt. Die wichtigsten Teile sind SEGA Rally Championship (1994, Arcade, SEGA Model 2; später Saturn, Windows), SEGA Rally 2 (1998, Arcade, SEGA Model 3; später Dreamcast, Windows) und SEGA Rally 3 / SEGA Rally Revo (2005-2007, Arcade; Windows, PS3, Xbox 360). Die ersten beiden Arcade-Spiele bilden den Kern der Reihe und gehören zu SEGAs wichtigsten Rennspielen der 1990er Jahre.
+
+Das Original legte die Formel mit seinem reaktionsschnellen Driftverhalten und den Übergängen zwischen Erde, Schotter und Asphalt fest, während SEGA Rally 2 sie mit längeren Strecken und mehr Fahrzeugen ausbaute. Spätere Versionen hielten den Namen präsent, doch die Model-2- und Model-3-Teile bleiben die ikonischsten, besonders in den Arcades.</CustomColDescription>
+
+<CustomColDescription lang="ru">SEGA Rally - это внедорожная гоночная серия SEGA, созданная SEGA AM3 и построенная вокруг дрифта, меняющегося сцепления на разных покрытиях и раллийных этапов от точки к точке. Ключевые части серии - SEGA Rally Championship (1994, arcade, SEGA Model 2; позже Saturn, Windows), SEGA Rally 2 (1998, arcade, SEGA Model 3; позже Dreamcast, Windows) и SEGA Rally 3 / SEGA Rally Revo (2005-2007, arcade; Windows, PS3, Xbox 360). Первые две аркадные игры составляют ядро серии и относятся к важнейшим гоночным играм SEGA 1990-х годов.
+
+Оригинальная игра задала формулу благодаря отзывчивому дрифту и переходам между грунтом, гравием и асфальтом, тогда как SEGA Rally 2 расширила её более длинными трассами и большим числом машин. Более поздние версии сохраняли активность бренда, но именно части на Model 2 и Model 3 остаются самыми знаковыми, особенно в arcade.</CustomColDescription>
+
+<CustomColDescription lang="pl">SEGA Rally to terenowa seria wyścigowa firmy SEGA, stworzona przez SEGA AM3 i oparta na driftowaniu, zmiennej przyczepności nawierzchni oraz rajdowych odcinkach point-to-point. Najważniejsze odsłony to SEGA Rally Championship (1994, arcade, SEGA Model 2; później Saturn, Windows), SEGA Rally 2 (1998, arcade, SEGA Model 3; później Dreamcast, Windows) oraz SEGA Rally 3 / SEGA Rally Revo (2005-2007, arcade; Windows, PS3, Xbox 360). Dwie pierwsze gry arcade tworzą trzon serii i należą do najważniejszych wyścigowych tytułów SEGA z lat 1990.
+
+Oryginalna gra ustaliła formułę dzięki responsywnemu driftowi i przejściom między ziemią, szutrem i asfaltem, podczas gdy SEGA Rally 2 rozwinęło ją, dodając dłuższe trasy i więcej samochodów. Późniejsze wersje utrzymywały markę przy życiu, ale to odsłony na Model 2 i Model 3 pozostają najbardziej ikoniczne, zwłaszcza w arcade.</CustomColDescription>
+
+<CustomColDescription lang="ja">SEGA Rally は、SEGA AM3 が手がけた SEGA の off-road racing シリーズで、drift、路面によって変わる grip、そして point-to-point 形式の rally stage を軸にしています。主な作品は SEGA Rally Championship (1994, arcade, SEGA Model 2; のちに Saturn, Windows)、SEGA Rally 2 (1998, arcade, SEGA Model 3; のちに Dreamcast, Windows)、SEGA Rally 3 / SEGA Rally Revo (2005-2007, arcade; Windows, PS3, Xbox 360) です。最初の 2 作の arcade 版がシリーズの核であり、1990年代の SEGA を代表する racing title のひとつです。
+
+初代は、反応の良い drift 操作と dirt、gravel、asphalt の切り替わりによってシリーズの型を作りました。SEGA Rally 2 はそれをより長い course と多い car で広げました。その後の作品群もシリーズ名を継続させましたが、いまも最も象徴的なのは Model 2 と Model 3 の時代で、とくに arcade での存在感が大きいです。</CustomColDescription>
+
+</variables>
+</theme>

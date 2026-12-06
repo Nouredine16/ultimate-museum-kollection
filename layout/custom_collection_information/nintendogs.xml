@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Nintendogs</CustomColName>
+
+<CustomColReleaseDate>2005</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Nintendogs is a pet simulation line built around touch-based care, voice commands, and everyday interaction rather than traditional progression or action. Created by Nintendo, it became one of the defining Nintendo DS successes through its accessible virtual-pet formula, then returned on 3DS with the addition of cats and a stronger hardware showcase angle.
+
+Its main titles are Nintendogs (2005, Nintendo DS) and Nintendogs + Cats (2011, Nintendo 3DS). The first game remains the clear landmark of the series, especially as one of the signature early DS titles, while Nintendogs + Cats served as the short-lived follow-up and 3DS revival.</CustomColDescription>
+
+<CustomColDescription lang="fr">Nintendogs est une série de simulation animale construite autour des soins au stylet, des commandes vocales, et de l’interaction du quotidien plutôt que d’une progression classique ou de l’action. Créée par Nintendo, elle est devenue l’un des grands succès emblématiques de la Nintendo DS grâce à sa formule de compagnon virtuel très accessible, avant de revenir sur 3DS avec l’ajout des chats et un rôle plus marqué de vitrine technique.
+
+Ses principaux titres sont Nintendogs (2005, Nintendo DS) et Nintendogs + Cats (2011, Nintendo 3DS). Le premier jeu reste de très loin le repère central de la série, notamment comme l’un des titres marquants des débuts de la DS, tandis que Nintendogs + Cats a servi de suite brève et de revival sur 3DS.</CustomColDescription>
+
+<CustomColDescription lang="es">Nintendogs es una serie de simulación de mascotas construida en torno al cuidado táctil, los comandos de voz y la interacción cotidiana, más que a una progresión tradicional o a la acción. Creada por Nintendo, se convirtió en uno de los grandes éxitos emblemáticos de Nintendo DS gracias a su fórmula de mascota virtual accesible, y regresó después en 3DS con la incorporación de gatos y un papel más claro como demostración del hardware.
+
+Sus títulos principales son Nintendogs (2005, Nintendo DS) y Nintendogs + Cats (2011, Nintendo 3DS). El primer juego sigue siendo el gran punto de referencia de la serie, especialmente como uno de los títulos más representativos de los primeros años de DS, mientras que Nintendogs + Cats fue la breve continuación y el revival en 3DS.</CustomColDescription>
+
+<CustomColDescription lang="it">Nintendogs è una serie di simulazione di animali domestici costruita attorno alla cura tramite touch, ai comandi vocali e all’interazione quotidiana più che a una progressione tradizionale o all’azione. Creata da Nintendo, è diventata uno dei grandi successi simbolo di Nintendo DS grazie alla sua formula di animale virtuale molto accessibile, per poi tornare su 3DS con l’aggiunta dei gatti e un ruolo più evidente come vetrina hardware.
+
+I suoi titoli principali sono Nintendogs (2005, Nintendo DS) e Nintendogs + Cats (2011, Nintendo 3DS). Il primo gioco resta il chiaro punto di riferimento della serie, soprattutto come uno dei titoli simbolo dei primi anni di DS, mentre Nintendogs + Cats ha rappresentato il breve seguito e il revival su 3DS.</CustomColDescription>
+
+<CustomColDescription lang="pt">Nintendogs é uma série de simulação de animais de estimação construída em torno de cuidados por toque, comandos de voz e interação do dia a dia, mais do que de progressão tradicional ou ação. Criada pela Nintendo, tornou-se um dos grandes sucessos emblemáticos da Nintendo DS graças à sua fórmula acessível de animal virtual, e regressou mais tarde na 3DS com a adição de gatos e um papel mais forte como demonstração do hardware.
+
+Os seus títulos principais são Nintendogs (2005, Nintendo DS) e Nintendogs + Cats (2011, Nintendo 3DS). O primeiro jogo continua a ser a principal referência da série, sobretudo como um dos títulos mais marcantes do início da DS, enquanto Nintendogs + Cats serviu como a continuação breve e o revival na 3DS.</CustomColDescription>
+
+<CustomColDescription lang="de">Nintendogs ist eine Haustier-Simulationsreihe, die auf berührungsbasierte Pflege, Sprachbefehle und alltägliche Interaktion statt auf traditionelle Progression oder Action setzt. Entwickelt von Nintendo, wurde sie durch ihre zugängliche Virtual-Pet-Formel zu einem der prägenden Erfolge des Nintendo DS und kehrte später auf dem 3DS mit Katzen und stärkerem Hardware-Schaufenstercharakter zurück.
+
+Zu den Haupttiteln gehören Nintendogs (2005, Nintendo DS) und Nintendogs + Cats (2011, Nintendo 3DS). Das erste Spiel bleibt der klare Meilenstein der Reihe, besonders als einer der typischen frühen DS-Titel, während Nintendogs + Cats als kurze Fortsetzung und 3DS-Revival diente.</CustomColDescription>
+
+<CustomColDescription lang="ru">Nintendogs - это серия симуляторов питомцев, построенная вокруг сенсорного ухода, голосовых команд и повседневного взаимодействия, а не вокруг традиционного прогресса или экшена. Созданная Nintendo, она стала одним из главных символических успехов Nintendo DS благодаря своей доступной формуле виртуального питомца, а затем вернулась на 3DS с добавлением кошек и более выраженной ролью демонстрации возможностей системы.
+
+Её основные игры - Nintendogs (2005, Nintendo DS) и Nintendogs + Cats (2011, Nintendo 3DS). Первая часть остаётся главным ориентиром серии, особенно как одна из характерных ранних игр для DS, тогда как Nintendogs + Cats стала коротким продолжением и возрождением на 3DS.</CustomColDescription>
+
+<CustomColDescription lang="pl">Nintendogs to seria symulacji zwierząt domowych oparta na dotykowej opiece, komendach głosowych i codziennej interakcji zamiast na tradycyjnym rozwoju lub akcji. Stworzona przez Nintendo, stała się jednym z najbardziej charakterystycznych sukcesów Nintendo DS dzięki przystępnej formule wirtualnego pupila, a później wróciła na 3DS z dodatkiem kotów i wyraźniejszą rolą demonstracji możliwości sprzętu.
+
+Jej główne tytuły to Nintendogs (2005, Nintendo DS) oraz Nintendogs + Cats (2011, Nintendo 3DS). Pierwsza gra pozostaje wyraźnym punktem odniesienia dla całej serii, zwłaszcza jako jeden z najbardziej charakterystycznych wczesnych tytułów DS, podczas gdy Nintendogs + Cats było krótką kontynuacją i odświeżeniem na 3DS.</CustomColDescription>
+
+<CustomColDescription lang="ja">Nintendogsは、従来型の進行やアクションではなく、タッチ操作による世話、音声コマンド、そして日常的なふれあいを軸にしたペットシミュレーションシリーズです。Nintendoによって生み出され、親しみやすいバーチャルペットの仕組みによってNintendo DSを代表する成功作のひとつとなり、その後は猫を加えた形で3DSにも展開され、ハードの特徴を見せる作品としての側面も強めました。
+
+主な作品は、Nintendogs (2005, Nintendo DS) と Nintendogs + Cats (2011, Nintendo 3DS) です。初代作がシリーズの決定的な代表作であり、特にDS初期を象徴するタイトルのひとつとしてよく知られています。一方でNintendogs + Catsは、短命な続編であり3DSでの復活作として位置付けられます。</CustomColDescription>
+
+</variables>
+</theme>

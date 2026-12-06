@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>OutRun</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>OutRun is a driving line built around open-road Ferrari racing, branching routes, and pure arcade sensation rather than simulation. Created by SEGA, it became one of the defining racing series of the arcade era through its sense of speed, bright coastal style, and emphasis on carefree driving over direct competition.
+
+Its major entries include OutRun (1986, Arcade), Turbo OutRun (1989, Arcade and later home systems), OutRunners (1993, Arcade), OutRun 2 (2003, Arcade / Xbox), and OutRun 2006: Coast 2 Coast (2006, PS2 / PSP / Xbox / Windows). The original game remains the clear landmark of the series, while OutRun 2 and Coast 2 Coast represent its main modern revival.</CustomColDescription>
+
+<CustomColDescription lang="fr">OutRun est une série de conduite construite autour de la course Ferrari sur route ouverte, des embranchements de parcours, et d’une sensation arcade pure plutôt que d’une simulation. Créée par SEGA, elle est devenue l’une des grandes séries de course de l’ère arcade grâce à sa sensation de vitesse, à son style côtier lumineux, et à son accent mis sur le plaisir de conduire plus que sur la compétition directe.
+
+Ses épisodes majeurs incluent OutRun (1986, Arcade), Turbo OutRun (1989, Arcade puis systèmes domestiques), OutRunners (1993, Arcade), OutRun 2 (2003, Arcade / Xbox), et OutRun 2006: Coast 2 Coast (2006, PS2 / PSP / Xbox / Windows). Le jeu original reste le grand repère central de la série, tandis que OutRun 2 et Coast 2 Coast représentent sa principale relance moderne.</CustomColDescription>
+
+<CustomColDescription lang="es">OutRun es una serie de conducción construida en torno a carreras Ferrari a campo abierto, rutas ramificadas y una sensación arcade pura más que a una simulación. Creada por SEGA, se convirtió en una de las grandes series de carreras de la era arcade gracias a su sensación de velocidad, su brillante estilo costero y su énfasis en la conducción despreocupada por encima de la competición directa.
+
+Sus entregas principales incluyen OutRun (1986, Arcade), Turbo OutRun (1989, Arcade y más tarde sistemas domésticos), OutRunners (1993, Arcade), OutRun 2 (2003, Arcade / Xbox), y OutRun 2006: Coast 2 Coast (2006, PS2 / PSP / Xbox / Windows). El juego original sigue siendo el gran punto de referencia de la serie, mientras que OutRun 2 y Coast 2 Coast representan su principal renacimiento moderno.</CustomColDescription>
+
+<CustomColDescription lang="it">OutRun è una serie di guida costruita attorno alle corse Ferrari su strada aperta, ai percorsi ramificati e a una pura sensazione arcade più che a una simulazione. Creata da SEGA, è diventata una delle grandi serie di corse dell’era arcade grazie al suo senso della velocità, al suo luminoso stile costiero e all’enfasi su una guida spensierata più che sulla competizione diretta.
+
+I suoi capitoli principali includono OutRun (1986, Arcade), Turbo OutRun (1989, Arcade e poi sistemi domestici), OutRunners (1993, Arcade), OutRun 2 (2003, Arcade / Xbox), e OutRun 2006: Coast 2 Coast (2006, PS2 / PSP / Xbox / Windows). Il gioco originale resta il grande punto di riferimento della serie, mentre OutRun 2 e Coast 2 Coast rappresentano la sua principale rinascita moderna.</CustomColDescription>
+
+<CustomColDescription lang="pt">OutRun é uma série de condução construída em torno de corridas Ferrari em estrada aberta, percursos ramificados e uma sensação arcade pura em vez de simulação. Criada pela SEGA, tornou-se uma das grandes séries de corridas da era arcade graças à sua sensação de velocidade, ao seu estilo costeiro luminoso e à ênfase numa condução despreocupada acima da competição direta.
+
+As suas entradas principais incluem OutRun (1986, Arcade), Turbo OutRun (1989, Arcade e mais tarde sistemas domésticos), OutRunners (1993, Arcade), OutRun 2 (2003, Arcade / Xbox), e OutRun 2006: Coast 2 Coast (2006, PS2 / PSP / Xbox / Windows). O jogo original continua a ser o grande marco da série, enquanto OutRun 2 e Coast 2 Coast representam o seu principal renascimento moderno.</CustomColDescription>
+
+<CustomColDescription lang="de">OutRun ist eine Rennspielreihe, die auf offene Straßenfahrten mit Ferrari, verzweigte Strecken und pures Arcade-Gefühl statt auf Simulation setzt. Entwickelt von SEGA, wurde sie durch ihr Tempogefühl, ihren hellen Küstenstil und ihren Fokus auf unbeschwertes Fahren statt auf direkten Wettbewerb zu einer der prägenden Rennserien der Arcade-Ära.
+
+Zu den wichtigsten Teilen gehören OutRun (1986, Arcade), Turbo OutRun (1989, Arcade und später Heimversionen), OutRunners (1993, Arcade), OutRun 2 (2003, Arcade / Xbox) und OutRun 2006: Coast 2 Coast (2006, PS2 / PSP / Xbox / Windows). Das Originalspiel bleibt der klare Meilenstein der Reihe, während OutRun 2 und Coast 2 Coast ihre wichtigste moderne Wiederbelebung darstellen.</CustomColDescription>
+
+<CustomColDescription lang="ru">OutRun - это серия гоночных игр, построенная вокруг открытых трасс, гонок на Ferrari, разветвлённых маршрутов и чистого аркадного ощущения, а не симуляции. Созданная SEGA, она стала одной из определяющих гоночных серий аркадной эпохи благодаря чувству скорости, яркому прибрежному стилю и акценту на беззаботном вождении вместо прямого соперничества.
+
+К её главным играм относятся OutRun (1986, Arcade), Turbo OutRun (1989, Arcade и позже домашние системы), OutRunners (1993, Arcade), OutRun 2 (2003, Arcade / Xbox) и OutRun 2006: Coast 2 Coast (2006, PS2 / PSP / Xbox / Windows). Оригинальная игра остаётся главным ориентиром серии, тогда как OutRun 2 и Coast 2 Coast представляют её основное современное возрождение.</CustomColDescription>
+
+<CustomColDescription lang="pl">OutRun to seria gier wyścigowych oparta na otwartych drogach, wyścigach Ferrari, rozgałęzionych trasach i czystym zręcznościowym odczuciu zamiast symulacji. Stworzona przez SEGA, stała się jedną z najbardziej charakterystycznych serii wyścigowych epoki arcade dzięki poczuciu prędkości, jasnemu nadmorskiemu stylowi i naciskowi na beztroską jazdę zamiast bezpośredniej rywalizacji.
+
+Do jej najważniejszych odsłon należą OutRun (1986, Arcade), Turbo OutRun (1989, Arcade i później systemy domowe), OutRunners (1993, Arcade), OutRun 2 (2003, Arcade / Xbox) oraz OutRun 2006: Coast 2 Coast (2006, PS2 / PSP / Xbox / Windows). Oryginalna gra pozostaje głównym punktem odniesienia dla serii, podczas gdy OutRun 2 i Coast 2 Coast reprezentują jej najważniejsze nowoczesne odrodzenie.</CustomColDescription>
+
+<CustomColDescription lang="ja">OutRunは、シミュレーションではなく、オープンロードでのFerrariレース、分岐ルート、そして純粋なアーケード感覚を軸にしたレースゲームシリーズです。SEGAによって生み出され、速度感、明るい海岸沿いの雰囲気、そして直接的な競争よりも気ままなドライブ感を重視した作風によって、アーケード時代を代表するレースシリーズのひとつになりました。
+
+主な作品には、OutRun (1986, Arcade)、Turbo OutRun (1989, Arcade、その後家庭用機にも展開)、OutRunners (1993, Arcade)、OutRun 2 (2003, Arcade / Xbox)、そして OutRun 2006: Coast 2 Coast (2006, PS2 / PSP / Xbox / Windows) があります。初代作がシリーズのもっとも明確な代表作であり、OutRun 2 と Coast 2 Coast はその現代的な再興を示す主要作品です。</CustomColDescription>
+
+</variables>
+</theme>

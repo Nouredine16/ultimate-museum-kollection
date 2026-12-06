@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Guilty Gear</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Arc System Works</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Guilty Gear is a fighting game series created by Arc System Works, known for its fast pace, air dashes, heavy-metal style, and characters designed by Daisuke Ishiwatari. It began with Guilty Gear (1998) on PlayStation, then expanded with Guilty Gear X (2000) on arcade and Dreamcast, Guilty Gear XX (2002) on arcade and PS2, Guilty Gear Xrd -Sign- (2014) on arcade, PS3, and PS4, and Guilty Gear Strive (2021) on PS4, PS5, and PC.
+
+The series became one of Arc System Works' signature franchises thanks to its technical gameplay, striking 2D and later 2.5D presentation, and its rock soundtrack. Guilty Gear 2: Overture (2007) on Xbox 360 is the main exception, shifting the formula toward action and strategy rather than a traditional one-on-one fighter.</CustomColDescription>
+
+<CustomColDescription lang="fr">Guilty Gear est une série de jeux de combat créée par Arc System Works, connue pour son rythme rapide, ses air dashes, son style heavy metal et ses personnages conçus par Daisuke Ishiwatari. Elle débute avec Guilty Gear (1998) sur PlayStation, puis s'étend avec Guilty Gear X (2000) sur arcade et Dreamcast, Guilty Gear XX (2002) sur arcade et PS2, Guilty Gear Xrd -Sign- (2014) sur arcade, PS3 et PS4, ainsi que Guilty Gear Strive (2021) sur PS4, PS5 et PC.
+
+La série est devenue l'une des franchises emblématiques d'Arc System Works grâce à son gameplay technique, sa présentation marquante en 2D puis en 2.5D, et sa bande-son rock. Guilty Gear 2: Overture (2007) sur Xbox 360 reste la principale exception, en orientant la formule vers l'action et la stratégie plutôt que vers un jeu de combat traditionnel en un contre un.</CustomColDescription>
+
+<CustomColDescription lang="es">Guilty Gear es una serie de juegos de lucha creada por Arc System Works, conocida por su ritmo rápido, sus air dashes, su estilo heavy metal y sus personajes diseñados por Daisuke Ishiwatari. Comenzó con Guilty Gear (1998) en PlayStation, y luego se amplió con Guilty Gear X (2000) en arcade y Dreamcast, Guilty Gear XX (2002) en arcade y PS2, Guilty Gear Xrd -Sign- (2014) en arcade, PS3 y PS4, y Guilty Gear Strive (2021) en PS4, PS5 y PC.
+
+La serie se convirtió en una de las franquicias más representativas de Arc System Works gracias a su jugabilidad técnica, su llamativa presentación en 2D y más tarde en 2.5D, y su banda sonora rock. Guilty Gear 2: Overture (2007) en Xbox 360 es la principal excepción, al llevar la fórmula hacia la acción y la estrategia en lugar de un juego de lucha tradicional uno contra uno.</CustomColDescription>
+
+<CustomColDescription lang="it">Guilty Gear è una serie di giochi di combattimento creata da Arc System Works, nota per il suo ritmo veloce, gli air dash, lo stile heavy metal e i personaggi disegnati da Daisuke Ishiwatari. Iniziò con Guilty Gear (1998) su PlayStation, per poi espandersi con Guilty Gear X (2000) su arcade e Dreamcast, Guilty Gear XX (2002) su arcade e PS2, Guilty Gear Xrd -Sign- (2014) su arcade, PS3 e PS4, e Guilty Gear Strive (2021) su PS4, PS5 e PC.
+
+La serie è diventata una delle franchise simbolo di Arc System Works grazie al suo gameplay tecnico, alla sua forte presentazione in 2D e poi in 2.5D, e alla sua colonna sonora rock. Guilty Gear 2: Overture (2007) su Xbox 360 rappresenta l'eccezione principale, spostando la formula verso l'azione e la strategia invece che verso un tradizionale picchiaduro uno contro uno.</CustomColDescription>
+
+<CustomColDescription lang="pt">Guilty Gear é uma série de jogos de luta criada pela Arc System Works, conhecida pelo seu ritmo rápido, air dashes, estilo heavy metal e personagens desenhados por Daisuke Ishiwatari. Começou com Guilty Gear (1998) no PlayStation, depois se expandiu com Guilty Gear X (2000) no arcade e Dreamcast, Guilty Gear XX (2002) no arcade e PS2, Guilty Gear Xrd -Sign- (2014) no arcade, PS3 e PS4, e Guilty Gear Strive (2021) no PS4, PS5 e PC.
+
+A série se tornou uma das franquias marcantes da Arc System Works graças à sua jogabilidade técnica, à sua apresentação forte em 2D e depois em 2.5D, e à sua trilha sonora rock. Guilty Gear 2: Overture (2007) no Xbox 360 é a principal exceção, levando a fórmula para a ação e a estratégia em vez de um jogo de luta tradicional um contra um.</CustomColDescription>
+
+<CustomColDescription lang="de">Guilty Gear ist eine Fighting-Game-Reihe von Arc System Works, bekannt für ihr hohes Tempo, Air Dashes, ihren Heavy-Metal-Stil und die von Daisuke Ishiwatari entworfenen Charaktere. Sie begann mit Guilty Gear (1998) auf PlayStation und wurde dann mit Guilty Gear X (2000) für Arcade und Dreamcast, Guilty Gear XX (2002) für Arcade und PS2, Guilty Gear Xrd -Sign- (2014) für Arcade, PS3 und PS4 sowie Guilty Gear Strive (2021) für PS4, PS5 und PC ausgebaut.
+
+Die Reihe wurde durch ihr technisches Gameplay, ihre markante 2D- und später 2.5D-Präsentation sowie ihren Rock-Soundtrack zu einer der wichtigsten Marken von Arc System Works. Guilty Gear 2: Overture (2007) auf Xbox 360 ist die große Ausnahme und verlagert die Formel stärker in Richtung Action und Strategie statt auf einen klassischen Eins-gegen-eins-Prügler.</CustomColDescription>
+
+<CustomColDescription lang="ru">Guilty Gear - это серия файтингов от Arc System Works, известная своим быстрым темпом, air dash, стилем heavy metal и персонажами, созданными Дайсукэ Исиватари. Серия началась с Guilty Gear (1998) на PlayStation, затем продолжилась Guilty Gear X (2000) на arcade и Dreamcast, Guilty Gear XX (2002) на arcade и PS2, Guilty Gear Xrd -Sign- (2014) на arcade, PS3 и PS4, а также Guilty Gear Strive (2021) на PS4, PS5 и PC.
+
+Серия стала одной из ключевых франшиз Arc System Works благодаря своему техничному игровому процессу, яркой 2D, а позже и 2.5D графике, а также рок-саундтреку. Guilty Gear 2: Overture (2007) на Xbox 360 является главным исключением, смещая формулу в сторону экшена и стратегии, а не традиционного поединка один на один.</CustomColDescription>
+
+<CustomColDescription lang="pl">Guilty Gear to seria bijatyk stworzona przez Arc System Works, znana z szybkiego tempa, air dashy, stylu heavy metal i postaci zaprojektowanych przez Daisuke Ishiwatariego. Zaczęła się od Guilty Gear (1998) na PlayStation, a potem rozwinęła się przez Guilty Gear X (2000) na arcade i Dreamcast, Guilty Gear XX (2002) na arcade i PS2, Guilty Gear Xrd -Sign- (2014) na arcade, PS3 i PS4, oraz Guilty Gear Strive (2021) na PS4, PS5 i PC.
+
+Seria stała się jedną z najważniejszych marek Arc System Works dzięki technicznej rozgrywce, efektownej oprawie 2D, a później 2.5D, oraz rockowej ścieżce dźwiękowej. Guilty Gear 2: Overture (2007) na Xbox 360 pozostaje głównym wyjątkiem, przesuwając formułę w stronę akcji i strategii zamiast klasycznej walki jeden na jednego.</CustomColDescription>
+
+<CustomColDescription lang="ja">Guilty Gear は Arc System Works による対戦格闘ゲームシリーズで、スピード感、Air Dash、ヘヴィメタル調のスタイル、そして石渡太輔が手がけたキャラクターで知られている。シリーズは PlayStation の Guilty Gear (1998) から始まり、その後は arcade と Dreamcast の Guilty Gear X (2000)、arcade と PS2 の Guilty Gear XX (2002)、arcade と PS3、PS4 の Guilty Gear Xrd -Sign- (2014)、そして PS4、PS5、PC の Guilty Gear Strive (2021) へと展開した。
+
+このシリーズは、テクニカルなゲームプレイ、印象的な 2D と後の 2.5D 表現、そしてロック調のサウンドトラックによって、Arc System Works を代表するシリーズのひとつとなった。Xbox 360 の Guilty Gear 2: Overture (2007) は大きな例外で、伝統的な 1 対 1 の格闘ではなく、アクションと戦略寄りの内容になっている。</CustomColDescription>
+
+</variables>
+</theme>

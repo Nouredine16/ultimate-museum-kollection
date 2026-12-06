@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>MDK</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Shiny Entertainment</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>MDK is a sci-fi action series built around third-person shooting, long-distance sniping, aerial sequences and a surreal sense of humor. The key titles are MDK (1997) on DOS, Windows, Mac OS and PlayStation, and MDK2 (2000) on Dreamcast and Windows, later reworked for PlayStation 2 as MDK 2: Armageddon (2001).
+
+The series is especially associated with Kurt Hectic, Dr. Hawkins and Max, and with its unusual mix of fast action, strange world design and technical ambition. A notable detail is that a third game was discussed, but never released.</CustomColDescription>
+
+<CustomColDescription lang="fr">MDK est une série d’action sci-fi construite autour du tir à la troisième personne, du sniping à longue distance, de séquences aériennes et d’un humour surréaliste. Les titres principaux sont MDK (1997) sur DOS, Windows, Mac OS et PlayStation, et MDK2 (2000) sur Dreamcast et Windows, ensuite retravaillé sur PlayStation 2 sous le nom MDK 2: Armageddon (2001).
+
+La série reste surtout associée à Kurt Hectic, Dr. Hawkins et Max, ainsi qu’à son mélange inhabituel d’action rapide, de design étrange et d’ambition technique. Un détail notable est qu’un troisième jeu a été envisagé, sans jamais sortir.</CustomColDescription>
+
+<CustomColDescription lang="es">MDK es una serie de acción sci-fi construida en torno al disparo en tercera persona, el francotirador a larga distancia, las secuencias aéreas y un sentido del humor surrealista. Los títulos principales son MDK (1997) en DOS, Windows, Mac OS y PlayStation, y MDK2 (2000) en Dreamcast y Windows, más tarde rehecho para PlayStation 2 como MDK 2: Armageddon (2001).
+
+La serie está especialmente asociada a Kurt Hectic, Dr. Hawkins y Max, así como a su mezcla poco habitual de acción rápida, diseño extraño de mundos y ambición técnica. Un detalle notable es que se habló de un tercer juego, pero nunca llegó a lanzarse.</CustomColDescription>
+
+<CustomColDescription lang="it">MDK è una serie action sci-fi costruita attorno al tiro in terza persona, al cecchinaggio a lunga distanza, alle sequenze aeree e a un senso dell’umorismo surreale. I titoli principali sono MDK (1997) su DOS, Windows, Mac OS e PlayStation, e MDK2 (2000) su Dreamcast e Windows, poi rielaborato su PlayStation 2 come MDK 2: Armageddon (2001).
+
+La serie è soprattutto associata a Kurt Hectic, Dr. Hawkins e Max, oltre che al suo insolito mix di azione veloce, design bizzarro dei mondi e ambizione tecnica. Un dettaglio notevole è che un terzo gioco fu discusso, ma non venne mai pubblicato.</CustomColDescription>
+
+<CustomColDescription lang="pt">MDK é uma série de ação sci-fi construída em torno de tiros na terceira pessoa, sniping a longa distância, sequências aéreas e um sentido de humor surreal. Os títulos principais são MDK (1997) em DOS, Windows, Mac OS e PlayStation, e MDK2 (2000) em Dreamcast e Windows, mais tarde retrabalhado para PlayStation 2 como MDK 2: Armageddon (2001).
+
+A série está especialmente associada a Kurt Hectic, Dr. Hawkins e Max, bem como à sua mistura invulgar de ação rápida, design estranho de mundos e ambição técnica. Um detalhe notável é que um terceiro jogo chegou a ser discutido, mas nunca foi lançado.</CustomColDescription>
+
+<CustomColDescription lang="de">MDK ist eine Sci-Fi-Action-Reihe, die auf Third-Person-Shooting, Scharfschützenpassagen auf große Distanz, Flugsequenzen und einen surrealen Humor setzt. Die wichtigsten Titel sind MDK (1997) für DOS, Windows, Mac OS und PlayStation sowie MDK2 (2000) für Dreamcast und Windows, das später für PlayStation 2 als MDK 2: Armageddon (2001) überarbeitet wurde.
+
+Die Reihe ist besonders mit Kurt Hectic, Dr. Hawkins und Max verbunden sowie mit ihrer ungewöhnlichen Mischung aus schneller Action, seltsamem Weltdesign und technischem Ehrgeiz. Bemerkenswert ist, dass ein drittes Spiel zwar diskutiert wurde, aber nie erschien.</CustomColDescription>
+
+<CustomColDescription lang="ru">MDK - это sci-fi action-серия, построенная вокруг стрельбы от третьего лица, дальнего снайпинга, воздушных эпизодов и сюрреалистического чувства юмора. Основные игры серии - MDK (1997) на DOS, Windows, Mac OS и PlayStation, а также MDK2 (2000) на Dreamcast и Windows, позже переработанная для PlayStation 2 как MDK 2: Armageddon (2001).
+
+Серия особенно связана с Kurt Hectic, Dr. Hawkins и Max, а также с ее необычным сочетанием быстрого экшена, странного дизайна мира и технических амбиций. Примечательно, что третья игра обсуждалась, но так и не была выпущена.</CustomColDescription>
+
+<CustomColDescription lang="pl">MDK to seria action sci-fi oparta na strzelaniu z perspektywy trzeciej osoby, dalekim snajperstwie, sekwencjach powietrznych i surrealistycznym poczuciu humoru. Najważniejsze tytuły to MDK (1997) na DOS, Windows, Mac OS i PlayStation oraz MDK2 (2000) na Dreamcast i Windows, później przerobione na PlayStation 2 jako MDK 2: Armageddon (2001).
+
+Seria jest szczególnie kojarzona z Kurtem Hectikiem, Dr. Hawkinsem i Maxem, a także z niezwykłym połączeniem szybkiej akcji, dziwnego projektu świata i technicznej ambicji. Warto dodać, że planowano trzecią grę, ale nigdy jej nie wydano.</CustomColDescription>
+
+<CustomColDescription lang="ja">MDKは、三人称視点のシューティング、長距離スナイプ、空中シークエンス、そしてシュールなユーモアを軸にしたSci-Fiアクションシリーズです。主要作品は、DOS、Windows、Mac OS、PlayStationのMDK (1997) と、DreamcastとWindowsのMDK2 (2000) で、後者はのちにPlayStation 2でMDK 2: Armageddon (2001) として再構成されました。
+
+このシリーズは、Kurt Hectic、Dr. Hawkins、Maxという面々と、スピード感のあるアクション、奇妙な世界設計、技術的な野心の混合で特に知られています。特筆すべき点として、第3作の構想はありましたが、実現には至りませんでした。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Educational</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Éducatif</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Educativo</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Educativo</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Educativo</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Bildung</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Обучающие</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Edukacyjne</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">教育</AutoColName>
+
+<AutoColDescription>Video games that focus on teaching skills, knowledge, and concepts. They are usually designed for different age groups and/or skill levels. In addition, they can use different gameplay mechanics to achieve their educational objectives, such as questions and answers, puzzles, simulations, and more.</AutoColDescription>
+
+<AutoColDescription lang="es,gl">Videojuegos que se centran en enseñar habilidades, conocimientos y conceptos. Suelen estar diseñados para diferentes grupos de edad y/o niveles de habilidad. Además, pueden utilizar diferentes mecánicas de juego para lograr sus objetivos educativos, como preguntas y respuestas, rompecabezas, simulaciones y más.</AutoColDescription>
+
+<AutoColDescription lang="ca">Videojocs que es centren en ensenyar habilitats, coneixements i conceptes. Solen estar dissenyats per a diferents grups d'edat i/o nivells d'habilitat. A més, poden utilitzar diferents mecàniques de joc per aconseguir els seus objectius educatius, com ara preguntes i respostes, trencaclosques, simulacions i més.</AutoColDescription>
+
+<AutoColDescription lang="eu">Joko bideoak trebetasunak, ezagutzak eta kontzeptuak irakasten duten jokoak dira. Normaltasun nabarmen batzuei egokituta daude, eta jokalariek ahalmen maila ezberdinetan daude. Gainera, jolas mekanika ezberdinak erabil ditzakete helburu didaktikoak lortzeko, hala nola galderak eta erantzunak, puzzle-ak, simulazioak eta abar.</AutoColDescription>
+
+<AutoColDescription lang="fr">Jeux vidéo axés sur l'enseignement de compétences, de connaissances et de concepts. Ils sont généralement conçus pour différents groupes d'âge et/ou niveaux de compétence. De plus, ils peuvent utiliser différentes mécaniques de jeu pour atteindre leurs objectifs éducatifs, comme des questions-réponses, des puzzles, des simulations et plus encore.</AutoColDescription>
+
+<AutoColDescription lang="pt">Jogos eletrônicos que se concentram em ensinar habilidades, conhecimentos e conceitos. Eles geralmente são projetados para diferentes grupos etários e/ou níveis de habilidade. Além disso, eles podem utilizar diferentes mecânicas de jogo para atingir seus objetivos educacionais, como perguntas e respostas, quebra-cabeças, simulações e muito mais.</AutoColDescription>
+
+<AutoColDescription lang="it">Videogiochi che si concentrano nell'insegnamento di abilità, conoscenze e concetti. Sono solitamente progettati per diversi gruppi di età e/o livelli di abilità. Inoltre, possono utilizzare diverse meccaniche di gioco per raggiungere i loro obiettivi educativi, come domande e risposte, puzzle, simulazioni e altro ancora.</AutoColDescription>
+
+<AutoColDescription lang="de">Videospiele, die sich auf das Lehren von Fähigkeiten, Wissen und Konzepten konzentrieren. Sie sind in der Regel für verschiedene Altersgruppen und/oder Fähigkeitsniveaus konzipiert. Darüber hinaus können sie verschiedene Spielmechaniken nutzen, um ihre Bildungsziele zu erreichen, wie Fragen und Antworten, Rätsel, Simulationen und mehr.</AutoColDescription>
+
+<AutoColDescription lang="pl">Gry komputerowe skupiające się na nauczaniu umiejętności, wiedzy i koncepcji. Zwykle są projektowane dla różnych grup wiekowych i / lub poziomów umiejętności. Mogą również wykorzystywać różne mechaniki gry do osiągnięcia celów edukacyjnych, takie jak pytania i odpowiedzi, łamigłówki, symulacje i wiele więcej.</AutoColDescription>
+
+<AutoColDescription lang="ru">Видеоигры, которые сосредоточены на обучении навыкам, знаниям и концепциям. Они обычно разработаны для разных возрастных групп и / или уровней умения. Кроме того, они могут использовать различные игровые механики для достижения своих образовательных целей, такие как вопросы и ответы, головоломки, симуляции и многое другое.</AutoColDescription>
+
+<AutoColDescription lang="zh">着重于教授技能、知识和概念的电子游戏。通常针对不同年龄组和/或技能水平进行设计。此外，它们可以利用各种游戏机制来实现其教育目标，例如问答、拼图、模拟等等。</AutoColDescription>
+
+<AutoColDescription lang="ja">スキル、知識、コンセプトを教えることに焦点を当てたビデオゲーム。通常、さまざまな年齢層や/またはスキルレベルに合わせて設計されています。さらに、質問と回答、パズル、シミュレーションなど、さまざまなゲームメカニックを使用して教育目標を達成することができます。</AutoColDescription>
+
+<AutoColDescription lang="nl">Lijst van automatische spelletjes. Een educatief videospel biedt spelers een leer- of trainingswaarde. Zeer populair bij ouders die nog iets met hun kinderen willen doen.</AutoColDescription>
+
+</variables>
+</theme>

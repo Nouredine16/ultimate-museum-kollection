@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>LocoRoco</CustomColName>
+
+<CustomColReleaseDate>2006</CustomColReleaseDate>
+
+<CustomColManufacturer>Sony Interactive Entertainment</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>LocoRoco is a quirky PlayStation platform-puzzle series created by Japan Studio, built around tilting the world rather than moving the character directly. The key games are LocoRoco (2006) on PSP, LocoRoco 2 (2008) on PSP and LocoRoco Midnight Carnival (2009) on PSP, with later remasters bringing the main entries to PS4.
+
+The series is especially known for its bright visual style, musical identity and simple but unusual controls. Despite remaining fairly small, it became one of the most distinctive PSP families, with the original LocoRoco and LocoRoco 2 as the core titles.</CustomColDescription>
+
+<CustomColDescription lang="fr">LocoRoco est une série PlayStation atypique mêlant plateforme et puzzle, créée par Japan Studio et construite autour d’un principe de bascule du décor plutôt que de déplacement direct du personnage. Les jeux principaux sont LocoRoco (2006) sur PSP, LocoRoco 2 (2008) sur PSP et LocoRoco Midnight Carnival (2009) sur PSP, avant l’arrivée de remasters des épisodes principaux sur PS4.
+
+La série est surtout connue pour son style visuel coloré, son identité musicale et ses commandes simples mais inhabituelles. Malgré sa taille modeste, elle est devenue l’une des familles les plus marquantes de la PSP, avec LocoRoco et LocoRoco 2 comme titres centraux.</CustomColDescription>
+
+<CustomColDescription lang="es">LocoRoco es una peculiar serie de plataformas y puzles de PlayStation creada por Japan Studio, construida en torno a inclinar el mundo en lugar de mover al personaje directamente. Los títulos principales son LocoRoco (2006) en PSP, LocoRoco 2 (2008) en PSP y LocoRoco Midnight Carnival (2009) en PSP, con posteriores remasterizaciones de las entregas principales en PS4.
+
+La serie es especialmente conocida por su estilo visual colorido, su identidad musical y sus controles simples pero poco habituales. Aunque siguió siendo relativamente pequeña, se convirtió en una de las familias más distintivas de PSP, con LocoRoco y LocoRoco 2 como títulos principales.</CustomColDescription>
+
+<CustomColDescription lang="it">LocoRoco è una bizzarra serie PlayStation tra platform e puzzle creata da Japan Studio, costruita attorno all’idea di inclinare il mondo invece di muovere direttamente il personaggio. I titoli principali sono LocoRoco (2006) su PSP, LocoRoco 2 (2008) su PSP e LocoRoco Midnight Carnival (2009) su PSP, con successivi remaster degli episodi principali su PS4.
+
+La serie è conosciuta soprattutto per il suo stile visivo vivace, la sua identità musicale e i controlli semplici ma insoliti. Pur restando abbastanza piccola, è diventata una delle famiglie più distintive di PSP, con LocoRoco e LocoRoco 2 come titoli centrali.</CustomColDescription>
+
+<CustomColDescription lang="pt">LocoRoco é uma série peculiar de plataforma e puzzle da PlayStation criada pela Japan Studio, construída em torno de inclinar o mundo em vez de mover a personagem diretamente. Os jogos principais são LocoRoco (2006) na PSP, LocoRoco 2 (2008) na PSP e LocoRoco Midnight Carnival (2009) na PSP, com remasterizações posteriores das entradas principais na PS4.
+
+A série é especialmente conhecida pelo seu estilo visual colorido, identidade musical e controlos simples mas invulgares. Apesar de ter permanecido relativamente pequena, tornou-se uma das famílias mais distintas da PSP, com LocoRoco e LocoRoco 2 como títulos centrais.</CustomColDescription>
+
+<CustomColDescription lang="de">LocoRoco ist eine ungewöhnliche PlayStation-Reihe zwischen Jump'n'Run und Puzzle von Japan Studio, die darauf basiert, die Welt zu kippen, statt die Figur direkt zu steuern. Die wichtigsten Spiele sind LocoRoco (2006) für PSP, LocoRoco 2 (2008) für PSP und LocoRoco Midnight Carnival (2009) für PSP, später kamen Remaster der Hauptteile für PS4 hinzu.
+
+Die Reihe ist besonders für ihren farbenfrohen Grafikstil, ihre musikalische Identität und ihre einfachen, aber ungewöhnlichen Steuerungsmechaniken bekannt. Trotz ihres überschaubaren Umfangs wurde sie zu einer der markantesten PSP-Reihen, wobei LocoRoco und LocoRoco 2 die zentralen Titel bleiben.</CustomColDescription>
+
+<CustomColDescription lang="ru">LocoRoco - это необычная серия PlayStation на стыке платформера и головоломки, созданная Japan Studio и построенная вокруг наклона мира вместо прямого управления персонажем. Основные игры серии - LocoRoco (2006) на PSP, LocoRoco 2 (2008) на PSP и LocoRoco Midnight Carnival (2009) на PSP, а позже главные части получили ремастеры на PS4.
+
+Серия особенно известна своим ярким визуальным стилем, музыкальной индивидуальностью и простым, но необычным управлением. Несмотря на скромные масштабы, она стала одной из самых самобытных серий для PSP, а LocoRoco и LocoRoco 2 остаются ее ключевыми играми.</CustomColDescription>
+
+<CustomColDescription lang="pl">LocoRoco to nietypowa seria PlayStation łącząca platformówkę i grę logiczną, stworzona przez Japan Studio i oparta na przechylaniu świata zamiast bezpośredniego sterowania postacią. Najważniejsze gry to LocoRoco (2006) na PSP, LocoRoco 2 (2008) na PSP i LocoRoco Midnight Carnival (2009) na PSP, a później główne odsłony doczekały się remasterów na PS4.
+
+Seria jest szczególnie znana z barwnej oprawy wizualnej, muzycznej tożsamości i prostego, ale nietypowego sterowania. Choć pozostała raczej niewielka, stała się jedną z najbardziej charakterystycznych rodzin gier na PSP, a LocoRoco i LocoRoco 2 pozostają jej najważniejszymi tytułami.</CustomColDescription>
+
+<CustomColDescription lang="ja">LocoRocoは、Japan Studioが手がけた個性的なPlayStationのプラットフォームパズルシリーズで、キャラクターを直接動かすのではなく、世界そのものを傾けて進める仕組みが特徴です。主要作品はPSPのLocoRoco (2006)、LocoRoco 2 (2008)、LocoRoco Midnight Carnival (2009) で、その後は主な作品がPS4でリマスターされました。
+
+シリーズは、明るいビジュアル表現、音楽的な個性、そしてシンプルながら独特な操作感で特に知られています。規模は大きくないものの、PSPを代表する個性的なシリーズのひとつとなり、中心となるのは初代LocoRocoとLocoRoco 2です。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Quest for Infamy</CustomColName>
+
+<CustomColReleaseDate>2014</CustomColReleaseDate>
+
+<CustomColManufacturer>Infamous Quests</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Quest for Infamy is Infamous Quests’ adventure-RPG line, built around a morally gray antihero, class-based progression, puzzle solving and a comic fantasy tone inspired by classic Sierra design. Released in 2014, it stood out by reworking the Quest for Glory style around a roguish lead and a more deliberately villain-shaped point of view.
+
+The line is mainly represented by Quest for Infamy (2014, PC) and its later console release (2022, Switch, PS4, PS5, Xbox One, Xbox Series X|S). Rather than a large ongoing franchise, it is mostly remembered as a one-game cult property, especially for its class choices, humor and its clear homage to the adventure-RPG format that inspired it.</CustomColDescription>
+
+<CustomColDescription lang="fr">Quest for Infamy est la gamme d’aventure-RPG d’Infamous Quests, construite autour d’un antihéros moralement ambigu, d’une progression par classes, de résolution d’énigmes et d’un ton de fantasy comique inspiré du style classique de Sierra. Sorti en 2014, le jeu s’est distingué en retravaillant la formule de Quest for Glory autour d’un protagoniste plus canaille et d’un point de vue volontairement plus tourné vers l’infamie.
+
+La gamme est principalement représentée par Quest for Infamy (2014, PC) et sa sortie console plus tardive (2022, Switch, PS4, PS5, Xbox One, Xbox Series X|S). Plutôt qu’une grande franchise continue, elle est surtout retenue comme une licence culte à un seul jeu, notamment pour ses choix de classes, son humour et son hommage évident au format aventure-RPG qui l’a inspirée.</CustomColDescription>
+
+<CustomColDescription lang="es">Quest for Infamy es la línea de aventura-RPG de Infamous Quests, construida en torno a un antihéroe moralmente ambiguo, progresión por clases, resolución de puzles y un tono de fantasía cómica inspirado en el diseño clásico de Sierra. Lanzado en 2014, destacó por reformular el estilo de Quest for Glory alrededor de un protagonista más pícaro y de un punto de vista deliberadamente más inclinado hacia la villanía.
+
+La línea está representada principalmente por Quest for Infamy (2014, PC) y su posterior lanzamiento en consolas (2022, Switch, PS4, PS5, Xbox One, Xbox Series X|S). Más que una gran franquicia continua, se recuerda sobre todo como una propiedad de culto de un solo juego, especialmente por sus elecciones de clases, su humor y su claro homenaje al formato de aventura-RPG que lo inspiró.</CustomColDescription>
+
+<CustomColDescription lang="it">Quest for Infamy è la linea adventure-RPG di Infamous Quests, costruita attorno a un antieroe moralmente ambiguo, a una progressione a classi, alla risoluzione di enigmi e a un tono fantasy comico ispirato al design classico di Sierra. Pubblicato nel 2014, si distinse per aver rielaborato lo stile di Quest for Glory attorno a un protagonista più canagliesco e a un punto di vista deliberatamente più vicino alla figura del cattivo.
+
+La linea è rappresentata soprattutto da Quest for Infamy (2014, PC) e dalla sua successiva uscita su console (2022, Switch, PS4, PS5, Xbox One, Xbox Series X|S). Più che una grande franchise continuativa, è ricordata soprattutto come una proprietà cult di un solo gioco, in particolare per le sue classi, il suo umorismo e il chiaro omaggio al formato adventure-RPG che l’ha ispirata.</CustomColDescription>
+
+<CustomColDescription lang="pt">Quest for Infamy é a linha de aventura-RPG da Infamous Quests, construída em torno de um anti-herói moralmente ambíguo, progressão por classes, resolução de puzzles e um tom de fantasia cómica inspirado no design clássico da Sierra. Lançado em 2014, destacou-se por reformular o estilo de Quest for Glory em torno de um protagonista mais malandro e de um ponto de vista deliberadamente mais virado para a vilania.
+
+A linha é representada principalmente por Quest for Infamy (2014, PC) e pelo seu lançamento posterior em consolas (2022, Switch, PS4, PS5, Xbox One, Xbox Series X|S). Em vez de uma grande franquia contínua, é sobretudo lembrada como uma propriedade cult de um só jogo, especialmente pelas suas escolhas de classes, pelo humor e pela homenagem clara ao formato de aventura-RPG que a inspirou.</CustomColDescription>
+
+<CustomColDescription lang="de">Quest for Infamy ist Infamous Quests’ Adventure-RPG-Reihe, die um einen moralisch grauen Antihelden, klassenbasierte Entwicklung, Rätsellösen und einen komödiantischen Fantasy-Ton aufgebaut ist, der vom klassischen Sierra-Design inspiriert wurde. Das 2014 veröffentlichte Spiel fiel dadurch auf, den Stil von Quest for Glory um einen schurkischeren Protagonisten und eine bewusst stärker auf Schurkerei ausgerichtete Perspektive herum neu zu interpretieren.
+
+Die Reihe wird hauptsächlich durch Quest for Infamy (2014, PC) und seine spätere Konsolenveröffentlichung (2022, Switch, PS4, PS5, Xbox One, Xbox Series X|S) repräsentiert. Statt einer großen fortlaufenden Franchise wird sie vor allem als Kultmarke mit nur einem Spiel in Erinnerung behalten, besonders wegen ihrer Klassenwahl, ihres Humors und ihrer klaren Hommage an das Adventure-RPG-Format, das sie inspiriert hat.</CustomColDescription>
+
+<CustomColDescription lang="ru">Quest for Infamy - это adventure-RPG-линия от Infamous Quests, построенная вокруг морально неоднозначного антигероя, классового развития, решения головоломок и комедийного фэнтезийного тона, вдохновлённого классическим стилем Sierra. Выпущенная в 2014 году, она выделялась тем, что переосмысливала стиль Quest for Glory через более плутоватого героя и намеренно более злодейскую точку зрения.
+
+Эта линия в основном представлена Quest for Infamy (2014, PC) и её более поздним консольным выпуском (2022, Switch, PS4, PS5, Xbox One, Xbox Series X|S). Вместо большой продолжающейся франшизы она в основном запомнилась как культовая собственность одного-единственного проекта, особенно благодаря выбору классов, юмору и явной данью формату adventure-RPG, который её вдохновил.</CustomColDescription>
+
+<CustomColDescription lang="pl">Quest for Infamy to linia adventure-RPG od Infamous Quests, zbudowana wokół moralnie niejednoznacznego antybohatera, rozwoju opartego na klasach, rozwiązywania zagadek oraz komediowego tonu fantasy inspirowanego klasycznym stylem Sierra. Wydana w 2014 roku, wyróżniała się tym, że przetwarzała styl Quest for Glory wokół bardziej łotrzykowskiego protagonisty i perspektywy celowo mocniej skierowanej ku niegodziwości.
+
+Linię tę reprezentują głównie Quest for Infamy (2014, PC) oraz jego późniejsze wydanie konsolowe (2022, Switch, PS4, PS5, Xbox One, Xbox Series X|S). Zamiast dużej, rozwijanej franczyzy jest ona pamiętana przede wszystkim jako kultowa marka jednego tytułu, zwłaszcza za wybór klas, humor i wyraźny hołd dla formatu adventure-RPG, który ją zainspirował.</CustomColDescription>
+
+<CustomColDescription lang="ja">Quest for Infamyは、Infamous Questsによるadventure-RPGラインで、道徳的に曖昧なアンチヒーロー、クラス制の成長、パズル解決、そしてクラシックなSierra作品に影響を受けたコミカルなファンタジー調を軸にしています。2014年に登場し、Quest for Glory風の構造を、よりならず者的な主人公と、意図的に悪役寄りの視点で作り直した作品として際立っていました。
+
+このラインを主に代表するのは、Quest for Infamy (2014, PC) と、その後の家庭用機版 (2022, Switch, PS4, PS5, Xbox One, Xbox Series X|S) です。大きく続くフランチャイズというより、クラス選択、ユーモア、そしてそれに影響を与えたadventure-RPG形式への明確なオマージュによって、一作のみのカルト的作品として主に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

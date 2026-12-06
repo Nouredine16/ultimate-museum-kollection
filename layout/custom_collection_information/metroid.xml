@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Metroid</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Metroid is an action-adventure series built around isolation, nonlinear exploration, power-up-based progression, and sci-fi combat, following Samus Aran against Space Pirates, Metroids, and other bio-weapon threats. It began with Metroid (1986, Famicom Disk System / NES) and became one of Nintendo's defining series, giving its name to the "metroidvania" style through its emphasis on backtracking, hidden routes, and gradual map mastery.
+
+Key titles include Metroid II: Return of Samus (1991, Game Boy), Super Metroid (1994, SNES), Metroid Fusion (2002, GBA), Metroid Prime (2002, GameCube), Metroid: Zero Mission (2004, GBA), Metroid Prime 3: Corruption (2007, Wii), Metroid: Samus Returns (2017, 3DS), and Metroid Dread (2021, Switch). Together they define the series through two main branches: the side-scrolling line and the first-person Metroid Prime line.
+
+Later releases kept both branches active with Metroid Prime Remastered (2023, Switch) and Metroid Prime 4: Beyond (2025, Switch / Switch 2).</CustomColDescription>
+
+<CustomColDescription lang="fr">Metroid est une série d'action-aventure fondée sur l'isolement, l'exploration non linéaire, la progression par améliorations et le combat de science-fiction, suivant Samus Aran face aux Space Pirates, aux Metroids et à d'autres menaces bio-mécaniques. Elle a débuté avec Metroid (1986, Famicom Disk System / NES) et est devenue l'une des grandes séries de Nintendo, au point de donner son nom au style "metroidvania" grâce à son usage du backtracking, des passages cachés et de la maîtrise progressive de la carte.
+
+Parmi les titres marquants figurent Metroid II: Return of Samus (1991, Game Boy), Super Metroid (1994, SNES), Metroid Fusion (2002, GBA), Metroid Prime (2002, GameCube), Metroid: Zero Mission (2004, GBA), Metroid Prime 3: Corruption (2007, Wii), Metroid: Samus Returns (2017, 3DS), et Metroid Dread (2021, Switch). Ensemble, ils définissent la série à travers deux grandes branches : la lignée en défilement latéral et la lignée en vue subjective Metroid Prime.
+
+Les sorties récentes ont maintenu ces deux branches actives avec Metroid Prime Remastered (2023, Switch) et Metroid Prime 4: Beyond (2025, Switch / Switch 2).</CustomColDescription>
+
+<CustomColDescription lang="es">Metroid es una serie de acción-aventura construida alrededor del aislamiento, la exploración no lineal, la progresión basada en mejoras y el combate de ciencia ficción, siguiendo a Samus Aran contra Space Pirates, Metroids y otras amenazas bioarmamentísticas. Comenzó con Metroid (1986, Famicom Disk System / NES) y se convirtió en una de las series más importantes de Nintendo, hasta dar nombre al estilo "metroidvania" por su énfasis en el backtracking, las rutas ocultas y el dominio progresivo del mapa.
+
+Entre los títulos clave están Metroid II: Return of Samus (1991, Game Boy), Super Metroid (1994, SNES), Metroid Fusion (2002, GBA), Metroid Prime (2002, GameCube), Metroid: Zero Mission (2004, GBA), Metroid Prime 3: Corruption (2007, Wii), Metroid: Samus Returns (2017, 3DS), y Metroid Dread (2021, Switch). En conjunto, definen la serie a través de dos ramas principales: la línea de desplazamiento lateral y la línea en primera persona de Metroid Prime.
+
+Los lanzamientos posteriores mantuvieron activas ambas ramas con Metroid Prime Remastered (2023, Switch) y Metroid Prime 4: Beyond (2025, Switch / Switch 2).</CustomColDescription>
+
+<CustomColDescription lang="it">Metroid è una serie action-adventure costruita attorno a isolamento, esplorazione non lineare, progressione basata sui potenziamenti e combattimento fantascientifico, seguendo Samus Aran contro gli Space Pirates, i Metroids e altre minacce bio-arma. Iniziò con Metroid (1986, Famicom Disk System / NES) e divenne una delle serie più rappresentative di Nintendo, dando il proprio nome allo stile "metroidvania" grazie all'enfasi sul backtracking, sui percorsi nascosti e sulla progressiva padronanza della mappa.
+
+Tra i titoli principali ci sono Metroid II: Return of Samus (1991, Game Boy), Super Metroid (1994, SNES), Metroid Fusion (2002, GBA), Metroid Prime (2002, GameCube), Metroid: Zero Mission (2004, GBA), Metroid Prime 3: Corruption (2007, Wii), Metroid: Samus Returns (2017, 3DS), e Metroid Dread (2021, Switch). Insieme definiscono la serie attraverso due grandi rami: la linea a scorrimento laterale e la linea in prima persona di Metroid Prime.
+
+Le uscite successive hanno mantenuto attivi entrambi i rami con Metroid Prime Remastered (2023, Switch) e Metroid Prime 4: Beyond (2025, Switch / Switch 2).</CustomColDescription>
+
+<CustomColDescription lang="pt">Metroid é uma série de ação e aventura construída em torno de isolamento, exploração não linear, progressão baseada em melhorias e combate de ficção científica, acompanhando Samus Aran contra Space Pirates, Metroids e outras ameaças bioarmamentísticas. Começou com Metroid (1986, Famicom Disk System / NES) e tornou-se uma das séries mais marcantes da Nintendo, ao ponto de dar nome ao estilo "metroidvania" pelo seu foco em backtracking, rotas escondidas e domínio progressivo do mapa.
+
+Entre os títulos principais estão Metroid II: Return of Samus (1991, Game Boy), Super Metroid (1994, SNES), Metroid Fusion (2002, GBA), Metroid Prime (2002, GameCube), Metroid: Zero Mission (2004, GBA), Metroid Prime 3: Corruption (2007, Wii), Metroid: Samus Returns (2017, 3DS), e Metroid Dread (2021, Switch). Em conjunto, definem a série através de dois grandes ramos: a linha de deslocamento lateral e a linha em primeira pessoa de Metroid Prime.
+
+Os lançamentos posteriores mantiveram ambos os ramos ativos com Metroid Prime Remastered (2023, Switch) e Metroid Prime 4: Beyond (2025, Switch / Switch 2).</CustomColDescription>
+
+<CustomColDescription lang="de">Metroid ist eine Action-Adventure-Reihe, die auf Isolation, nichtlineare Erkundung, fortschrittsbestimmende Power-ups und Science-Fiction-Kampf setzt und Samus Aran im Kampf gegen Space Pirates, Metroids und andere biologische Waffenbedrohungen begleitet. Sie begann mit Metroid (1986, Famicom Disk System / NES) und wurde zu einer der prägenden Serien von Nintendo, sodass ihr Name durch den Fokus auf Backtracking, versteckte Wege und schrittweise Kartenbeherrschung sogar den Stilbegriff "metroidvania" prägte.
+
+Zu den wichtigsten Titeln zählen Metroid II: Return of Samus (1991, Game Boy), Super Metroid (1994, SNES), Metroid Fusion (2002, GBA), Metroid Prime (2002, GameCube), Metroid: Zero Mission (2004, GBA), Metroid Prime 3: Corruption (2007, Wii), Metroid: Samus Returns (2017, 3DS) und Metroid Dread (2021, Switch). Zusammen definieren sie die Reihe über zwei Hauptzweige: die Side-Scrolling-Linie und die First-Person-Linie von Metroid Prime.
+
+Spätere Veröffentlichungen hielten beide Zweige mit Metroid Prime Remastered (2023, Switch) und Metroid Prime 4: Beyond (2025, Switch / Switch 2) aktiv.</CustomColDescription>
+
+<CustomColDescription lang="ru">Metroid - это серия action-adventure, построенная вокруг изоляции, нелинейного исследования, прогресса через улучшения и научно-фантастического боя, в которой Samus Aran противостоит Space Pirates, Metroids и другим биологическим угрозам-оружию. Она началась с Metroid (1986, Famicom Disk System / NES) и стала одной из ключевых серий Nintendo, дав своё имя стилю "metroidvania" благодаря акценту на backtracking, скрытых маршрутах и постепенном освоении карты.
+
+К ключевым играм относятся Metroid II: Return of Samus (1991, Game Boy), Super Metroid (1994, SNES), Metroid Fusion (2002, GBA), Metroid Prime (2002, GameCube), Metroid: Zero Mission (2004, GBA), Metroid Prime 3: Corruption (2007, Wii), Metroid: Samus Returns (2017, 3DS), и Metroid Dread (2021, Switch). Вместе они определяют серию через две основные ветви: сайд-скроллинговую линию и линию Metroid Prime от первого лица.
+
+Поздние релизы поддержали обе ветви с выходом Metroid Prime Remastered (2023, Switch) и Metroid Prime 4: Beyond (2025, Switch / Switch 2).</CustomColDescription>
+
+<CustomColDescription lang="pl">Metroid to seria action-adventure oparta na izolacji, nieliniowej eksploracji, progresji przez ulepszenia i walce science fiction, śledząca Samus Aran w starciach z Space Pirates, Metroids i innymi bio-broniami. Rozpoczęła się od Metroid (1986, Famicom Disk System / NES) i stała się jedną z najważniejszych serii Nintendo, nadając nazwę stylowi "metroidvania" dzięki naciskowi na backtracking, ukryte ścieżki i stopniowe opanowywanie mapy.
+
+Do kluczowych tytułów należą Metroid II: Return of Samus (1991, Game Boy), Super Metroid (1994, SNES), Metroid Fusion (2002, GBA), Metroid Prime (2002, GameCube), Metroid: Zero Mission (2004, GBA), Metroid Prime 3: Corruption (2007, Wii), Metroid: Samus Returns (2017, 3DS), oraz Metroid Dread (2021, Switch). Razem definiują serię poprzez dwa główne nurty: linię side-scrolling oraz pierwszoosobową linię Metroid Prime.
+
+Późniejsze odsłony utrzymały aktywność obu gałęzi dzięki Metroid Prime Remastered (2023, Switch) i Metroid Prime 4: Beyond (2025, Switch / Switch 2).</CustomColDescription>
+
+<CustomColDescription lang="ja">Metroidは、孤独感、非線形探索、パワーアップによる進行、そしてsf戦闘を軸にしたアクションアドベンチャーシリーズで、Samus AranがSpace Pirates、Metroids、そしてその他の生体兵器的脅威と戦う物語です。Metroid (1986, Famicom Disk System / NES) から始まり、Nintendoを代表するシリーズのひとつとなりました。そして、バックトラッキング、隠しルート、段階的なマップ把握を重視したことで、"metroidvania"というスタイル名の由来にもなりました。
+
+主な作品には、Metroid II: Return of Samus (1991, Game Boy)、Super Metroid (1994, SNES)、Metroid Fusion (2002, GBA)、Metroid Prime (2002, GameCube)、Metroid: Zero Mission (2004, GBA)、Metroid Prime 3: Corruption (2007, Wii)、Metroid: Samus Returns (2017, 3DS)、そしてMetroid Dread (2021, Switch) があります。これらは、横スクロール路線と一人称視点のMetroid Prime路線という2つの大きな流れによってシリーズを形作っています。
+
+その後も、Metroid Prime Remastered (2023, Switch) とMetroid Prime 4: Beyond (2025, Switch / Switch 2) によって、両方の系統が継続しています。</CustomColDescription>
+
+</variables>
+</theme>

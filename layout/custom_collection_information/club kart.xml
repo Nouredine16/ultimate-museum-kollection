@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Club Kart</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Sega</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Club Kart is a small arcade racing game family launched by Sega in 2001. It is known for its kart-style racing, Europe-themed presentation, and its focus on linked arcade competition rather than a home console format.
+
+The series centers on Club Kart on Sega NAOMI 2 arcade hardware, followed by Club Kart: European Session in 2002, then spin-offs such as Club Kart Prize and Club Kart Cycraft in 2003. With no major home versions, the original arcade line remains the core identity of the series.</CustomColDescription>
+
+<CustomColDescription lang="pl">Club Kart to niewielka rodzina arcade’owych gier wyścigowych zapoczątkowana przez Segę w 2001 roku. Jest znana z kartingowego stylu jazdy, europejskiej oprawy i nacisku na połączoną rywalizację arcade zamiast formatu domowej konsoli.
+
+Seria koncentruje się wokół Club Kart na arcade’owym sprzęcie Sega NAOMI 2, następnie Club Kart: European Session z 2002 roku, a potem spin-offów takich jak Club Kart Prize i Club Kart Cycraft z 2003 roku. Bez większych wersji domowych to właśnie oryginalna linia arcade pozostaje główną tożsamością serii.</CustomColDescription>
+
+<CustomColDescription lang="ru">Club Kart - это небольшое семейство аркадных гоночных игр, начатое Sega в 2001 году. Серия известна картинговым стилем гонок, европейским оформлением и акцентом на связанную аркадную соревновательность, а не на домашний консольный формат.
+
+Серия строится вокруг Club Kart на аркадном железе Sega NAOMI 2, затем Club Kart: European Session 2002 года и спин-оффов вроде Club Kart Prize и Club Kart Cycraft 2003 года. Поскольку крупных домашних версий не было, именно оригинальная аркадная линейка остаётся основной идентичностью серии.</CustomColDescription>
+
+<CustomColDescription lang="es">Club Kart es una pequeña familia de juegos de carreras arcade lanzada por Sega en 2001. Es conocida por su estilo de conducción tipo kart, su presentación de temática europea y su enfoque en la competición arcade conectada más que en un formato de consola doméstica.
+
+La serie se centra en Club Kart sobre hardware arcade Sega NAOMI 2, seguido por Club Kart: European Session en 2002, y después por spin-offs como Club Kart Prize y Club Kart Cycraft en 2003. Sin grandes versiones domésticas, la línea arcade original sigue siendo la identidad central de la serie.</CustomColDescription>
+
+<CustomColDescription lang="de">Club Kart ist eine kleine Arcade-Rennspielreihe, die 2001 von Sega gestartet wurde. Sie ist bekannt für ihr kartartiges Fahrgefühl, ihre europäisch geprägte Präsentation und ihren Fokus auf vernetzten Arcade-Wettbewerb statt auf ein Heimkonsolenformat.
+
+Die Reihe dreht sich um Club Kart auf Sega-NAOMI-2-Arcade-Hardware, gefolgt von Club Kart: European Session im Jahr 2002 und später Spin-offs wie Club Kart Prize und Club Kart Cycraft im Jahr 2003. Da es keine bedeutenden Heimversionen gab, bleibt die ursprüngliche Arcade-Linie die zentrale Identität der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="fr">Club Kart est une petite famille de jeux de course arcade lancée par Sega en 2001. Elle est connue pour son style de course en kart, sa présentation à thème européen et son accent sur la compétition arcade en réseau plutôt que sur un format console de salon.
+
+La série s’articule autour de Club Kart sur le hardware arcade Sega NAOMI 2, suivi de Club Kart: European Session en 2002, puis de spin-offs comme Club Kart Prize et Club Kart Cycraft en 2003. En l’absence de grandes versions domestiques, la lignée arcade originale reste l’identité centrale de la série.</CustomColDescription>
+
+<CustomColDescription lang="it">Club Kart è una piccola famiglia di giochi di corse arcade lanciata da Sega nel 2001. È nota per il suo stile di guida da kart, per la presentazione a tema europeo e per l’attenzione alla competizione arcade collegata più che a un formato da console domestica.
+
+La serie ruota attorno a Club Kart su hardware arcade Sega NAOMI 2, seguito da Club Kart: European Session nel 2002 e poi da spin-off come Club Kart Prize e Club Kart Cycraft nel 2003. Senza vere grandi versioni domestiche, la linea arcade originale resta l’identità centrale della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Club Kart é uma pequena família de jogos de corridas arcade lançada pela Sega em 2001. É conhecida pelo seu estilo de corrida tipo kart, pela apresentação com tema europeu e pelo foco na competição arcade em rede em vez de um formato de consola doméstica.
+
+A série centra-se em Club Kart no hardware arcade Sega NAOMI 2, seguido por Club Kart: European Session em 2002, e depois por spin-offs como Club Kart Prize e Club Kart Cycraft em 2003. Sem grandes versões domésticas, a linha arcade original continua a ser a identidade central da série.</CustomColDescription>
+
+<CustomColDescription lang="nl">Club Kart is een kleine arcade-racegamereeks die in 2001 door Sega werd gelanceerd. De reeks staat bekend om haar kartachtige races, Europees getinte presentatie en focus op gekoppelde arcadecompetitie in plaats van een thuisconsoleformaat.
+
+De reeks draait om Club Kart op Sega NAOMI 2-arcadehardware, gevolgd door Club Kart: European Session in 2002 en daarna spin-offs zoals Club Kart Prize en Club Kart Cycraft in 2003. Zonder grote thuisversies blijft de oorspronkelijke arcadelijn de kernidentiteit van de reeks.</CustomColDescription>
+
+<CustomColDescription lang="ja">Club Kartは、2001年にSegaが始めた小規模なアーケードレースゲームシリーズです。カート風のレーススタイル、ヨーロッパを意識した演出、そして家庭用ではなくネットワーク対応アーケード対戦を重視した作りで知られています。
+
+シリーズはSega NAOMI 2基板のClub Kartを中心に、2002年のClub Kart: European Session、さらに2003年のClub Kart PrizeやClub Kart Cycraftへと展開しました。大きな家庭用移植がないため、オリジナルのアーケード展開そのものがシリーズの中心的な個性になっています。</CustomColDescription>
+
+</variables>
+</theme>

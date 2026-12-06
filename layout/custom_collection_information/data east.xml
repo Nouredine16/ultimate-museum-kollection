@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Data East</CustomColName>
+
+<CustomColReleaseDate>1976</CustomColReleaseDate>
+
+<CustomColManufacturer>Data East</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Data East was founded in Japan in 1976 by Tetsuo Fukuda, first as an electronic engineering company before moving into arcade systems and games. Early releases included Astro Fighter (1980, arcade), BurgerTime (1982, arcade), Bump 'n' Jump (1982, arcade) and Karate Champ (1984, arcade).
+
+The company became a familiar arcade and console publisher through action-heavy titles such as Commando (1985, arcade, licensed from Capcom), Karnov (1987, arcade), Bad Dudes Vs. DragonNinja (1988, arcade), Heavy Barrel (1987, arcade) and RoboCop (1988, arcade), with ports across NES, Master System, Game Boy and home computers.
+
+Data East's 1990s catalogue mixed arcade, console and pinball activity, including Joe & Mac (1991, arcade), Fighter's History (1993, arcade), Windjammers (1994, Neo-Geo), Magical Drop (1995, arcade) and Street Hoop (1994, Neo-Geo).
+
+The company left the arcade business in the late 1990s, filed for reorganization in 1999, and went bankrupt in 2003. Its catalogue was later acquired by G-Mode, keeping names such as BurgerTime, Bad Dudes, Magical Drop and Windjammers available through reissues and revivals.</CustomColDescription>
+
+<CustomColDescription lang="fr">Data East a été fondé au Japon en 1976 par Tetsuo Fukuda, d'abord comme société d'ingénierie électronique avant de passer aux systèmes et jeux d'arcade. Les premières sorties incluent Astro Fighter (1980, arcade), BurgerTime (1982, arcade), Bump 'n' Jump (1982, arcade) et Karate Champ (1984, arcade).
+
+La société est devenue un éditeur arcade et console familier grâce à des titres très orientés action comme Commando (1985, arcade, sous licence Capcom), Karnov (1987, arcade), Bad Dudes Vs. DragonNinja (1988, arcade), Heavy Barrel (1987, arcade) et RoboCop (1988, arcade), avec des portages sur NES, Master System, Game Boy et ordinateurs familiaux.
+
+Le catalogue de Data East dans les années 1990 mélangeait arcade, console et flipper, avec Joe & Mac (1991, arcade), Fighter's History (1993, arcade), Windjammers (1994, Neo-Geo), Magical Drop (1995, arcade) et Street Hoop (1994, Neo-Geo).
+
+La société a quitté l'arcade à la fin des années 1990, a demandé une réorganisation en 1999, puis a fait faillite en 2003. Son catalogue a ensuite été acquis par G-Mode, gardant des noms comme BurgerTime, Bad Dudes, Magical Drop et Windjammers disponibles à travers des rééditions et reprises.</CustomColDescription>
+
+<CustomColDescription lang="es">Data East fue fundada en Japón en 1976 por Tetsuo Fukuda, primero como empresa de ingeniería electrónica antes de pasar a sistemas y juegos arcade. Los primeros lanzamientos incluyeron Astro Fighter (1980, arcade), BurgerTime (1982, arcade), Bump 'n' Jump (1982, arcade) y Karate Champ (1984, arcade).
+
+La compañía se convirtió en un editor conocido de arcade y consola mediante títulos muy orientados a la acción como Commando (1985, arcade, con licencia de Capcom), Karnov (1987, arcade), Bad Dudes Vs. DragonNinja (1988, arcade), Heavy Barrel (1987, arcade) y RoboCop (1988, arcade), con ports en NES, Master System, Game Boy y ordenadores domésticos.
+
+El catálogo de Data East en los años 1990 mezcló arcade, consola y pinball, incluyendo Joe & Mac (1991, arcade), Fighter's History (1993, arcade), Windjammers (1994, Neo-Geo), Magical Drop (1995, arcade) y Street Hoop (1994, Neo-Geo).
+
+La compañía dejó el negocio arcade a finales de los años 1990, solicitó reorganización en 1999, y quebró en 2003. Su catálogo fue adquirido después por G-Mode, manteniendo nombres como BurgerTime, Bad Dudes, Magical Drop y Windjammers disponibles mediante reediciones y revivals.</CustomColDescription>
+
+<CustomColDescription lang="it">Data East fu fondata in Giappone nel 1976 da Tetsuo Fukuda, inizialmente come azienda di ingegneria elettronica prima di passare a sistemi e giochi arcade. Le prime uscite inclusero Astro Fighter (1980, arcade), BurgerTime (1982, arcade), Bump 'n' Jump (1982, arcade) e Karate Champ (1984, arcade).
+
+La compagnia divenne un editore arcade e console familiare attraverso titoli fortemente orientati all'azione come Commando (1985, arcade, su licenza Capcom), Karnov (1987, arcade), Bad Dudes Vs. DragonNinja (1988, arcade), Heavy Barrel (1987, arcade) e RoboCop (1988, arcade), con port su NES, Master System, Game Boy e home computer.
+
+Il catalogo Data East degli anni 1990 mescolò arcade, console e flipper, includendo Joe & Mac (1991, arcade), Fighter's History (1993, arcade), Windjammers (1994, Neo-Geo), Magical Drop (1995, arcade) e Street Hoop (1994, Neo-Geo).
+
+La compagnia lasciò il business arcade alla fine degli anni 1990, presentò richiesta di riorganizzazione nel 1999, e fallì nel 2003. Il suo catalogo fu poi acquisito da G-Mode, mantenendo nomi come BurgerTime, Bad Dudes, Magical Drop e Windjammers disponibili tramite riedizioni e riprese.</CustomColDescription>
+
+<CustomColDescription lang="pt">A Data East foi fundada no Japão em 1976 por Tetsuo Fukuda, primeiro como empresa de engenharia eletrónica antes de passar para sistemas e jogos arcade. Os primeiros lançamentos incluíram Astro Fighter (1980, arcade), BurgerTime (1982, arcade), Bump 'n' Jump (1982, arcade) e Karate Champ (1984, arcade).
+
+A empresa tornou-se uma editora familiar de arcade e consola através de títulos muito orientados para ação como Commando (1985, arcade, licenciado pela Capcom), Karnov (1987, arcade), Bad Dudes Vs. DragonNinja (1988, arcade), Heavy Barrel (1987, arcade) e RoboCop (1988, arcade), com ports para NES, Master System, Game Boy e computadores domésticos.
+
+O catálogo da Data East nos anos 1990 misturou arcade, consola e pinball, incluindo Joe & Mac (1991, arcade), Fighter's History (1993, arcade), Windjammers (1994, Neo-Geo), Magical Drop (1995, arcade) e Street Hoop (1994, Neo-Geo).
+
+A empresa saiu do negócio arcade no fim dos anos 1990, pediu reorganização em 1999, e declarou falência em 2003. O seu catálogo foi depois adquirido pela G-Mode, mantendo nomes como BurgerTime, Bad Dudes, Magical Drop e Windjammers disponíveis através de reedições e revivals.</CustomColDescription>
+
+<CustomColDescription lang="de">Data East wurde 1976 in Japan von Tetsuo Fukuda gegründet, zunächst als Elektronik-Engineering-Unternehmen, bevor es zu Arcade-Systemen und Spielen wechselte. Frühe Veröffentlichungen waren Astro Fighter (1980, arcade), BurgerTime (1982, arcade), Bump 'n' Jump (1982, arcade) und Karate Champ (1984, arcade).
+
+Das Unternehmen wurde durch actionlastige Titel wie Commando (1985, arcade, von Capcom lizenziert), Karnov (1987, arcade), Bad Dudes Vs. DragonNinja (1988, arcade), Heavy Barrel (1987, arcade) und RoboCop (1988, arcade) zu einem bekannten Arcade- und Konsolen-Publisher, mit Ports für NES, Master System, Game Boy und Heimcomputer.
+
+Data Easts Katalog der 1990er mischte Arcade-, Konsolen- und Flipperaktivität, darunter Joe & Mac (1991, arcade), Fighter's History (1993, arcade), Windjammers (1994, Neo-Geo), Magical Drop (1995, arcade) und Street Hoop (1994, Neo-Geo).
+
+Das Unternehmen verließ Ende der 1990er das Arcade-Geschäft, beantragte 1999 eine Reorganisation und ging 2003 bankrott. Der Katalog wurde später von G-Mode übernommen, wodurch Namen wie BurgerTime, Bad Dudes, Magical Drop und Windjammers durch Neuauflagen und Wiederbelebungen verfügbar blieben.</CustomColDescription>
+
+<CustomColDescription lang="ru">Data East была основана в Японии в 1976 году Тэцуо Фукудой, сначала как электронно-инженерная компания, прежде чем перейти к аркадным системам и играм. Ранние релизы включали Astro Fighter (1980, arcade), BurgerTime (1982, arcade), Bump 'n' Jump (1982, arcade) и Karate Champ (1984, arcade).
+
+Компания стала известным издателем для arcade и консолей благодаря насыщенным action играм, таким как Commando (1985, arcade, лицензирована у Capcom), Karnov (1987, arcade), Bad Dudes Vs. DragonNinja (1988, arcade), Heavy Barrel (1987, arcade) и RoboCop (1988, arcade), с портами на NES, Master System, Game Boy и домашние компьютеры.
+
+Каталог Data East 1990-х смешивал arcade, console и pinball, включая Joe & Mac (1991, arcade), Fighter's History (1993, arcade), Windjammers (1994, Neo-Geo), Magical Drop (1995, arcade) и Street Hoop (1994, Neo-Geo).
+
+Компания покинула arcade-бизнес в конце 1990-х, подала на реорганизацию в 1999 году и обанкротилась в 2003 году. Ее каталог позже был приобретен G-Mode, сохранив такие имена, как BurgerTime, Bad Dudes, Magical Drop и Windjammers, доступными через переиздания и возрождения.</CustomColDescription>
+
+<CustomColDescription lang="pl">Data East zostało założone w Japonii w 1976 roku przez Tetsuo Fukudę, najpierw jako firma inżynierii elektronicznej, zanim przeszło do systemów arcade i gier. Wczesne wydania obejmowały Astro Fighter (1980, arcade), BurgerTime (1982, arcade), Bump 'n' Jump (1982, arcade) i Karate Champ (1984, arcade).
+
+Firma stała się znanym wydawcą arcade i konsolowym dzięki mocno akcyjnym tytułom, takim jak Commando (1985, arcade, licencjonowane od Capcom), Karnov (1987, arcade), Bad Dudes Vs. DragonNinja (1988, arcade), Heavy Barrel (1987, arcade) i RoboCop (1988, arcade), z portami na NES, Master System, Game Boy i komputery domowe.
+
+Katalog Data East z lat 1990 łączył arcade, konsole i pinball, w tym Joe & Mac (1991, arcade), Fighter's History (1993, arcade), Windjammers (1994, Neo-Geo), Magical Drop (1995, arcade) i Street Hoop (1994, Neo-Geo).
+
+Firma opuściła biznes arcade pod koniec lat 1990, złożyła wniosek o reorganizację w 1999 roku i zbankrutowała w 2003 roku. Jej katalog został później przejęty przez G-Mode, zachowując nazwy takie jak BurgerTime, Bad Dudes, Magical Drop i Windjammers przez reedycje i powroty.</CustomColDescription>
+
+<CustomColDescription lang="ja">Data Eastは1976年にTetsuo Fukudaによって日本で設立され、当初は電子工学会社として始まり、その後アーケードシステムとゲームへ移った。初期作には Astro Fighter (1980, arcade)、BurgerTime (1982, arcade)、Bump 'n' Jump (1982, arcade)、Karate Champ (1984, arcade) がある。
+
+同社は Commando (1985, arcade, licensed from Capcom)、Karnov (1987, arcade)、Bad Dudes Vs. DragonNinja (1988, arcade)、Heavy Barrel (1987, arcade)、RoboCop (1988, arcade) などのアクション色の強い作品で、アーケードとコンソールのよく知られたパブリッシャーとなり、NES、Master System、Game Boy、家庭用コンピューターへ移植された。
+
+Data Eastの1990年代のカタログはアーケード、コンソール、ピンボール事業を混ぜたもので、Joe & Mac (1991, arcade)、Fighter's History (1993, arcade)、Windjammers (1994, Neo-Geo)、Magical Drop (1995, arcade)、Street Hoop (1994, Neo-Geo) が含まれる。
+
+同社は1990年代後半にアーケード事業から撤退し、1999年に再建を申請し、2003年に破産した。カタログは後にG-Modeが取得し、BurgerTime、Bad Dudes、Magical Drop、Windjammersなどの名前は再発や復活作を通じて残った。</CustomColDescription>
+
+</variables>
+</theme>

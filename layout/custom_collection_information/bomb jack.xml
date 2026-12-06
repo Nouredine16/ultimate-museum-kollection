@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Bomb Jack</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Tehkan</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Bomb Jack is a platform game series originally developed by Tehkan, later Tecmo, first released in 1984 in arcades. It became one of the publisher's early signature arcade titles before expanding to home systems through follow-ups and ports.
+
+The series includes Bomb Jack (1984) in arcades, Mighty Bomb Jack (1986) on NES, and Bomb Jack Twin (1993) in arcades. The games are built around fast platform action, bomb collection, and score-chasing gameplay, with the 1984 arcade original remaining the defining entry and Mighty Bomb Jack serving as the best-known console follow-up.</CustomColDescription>
+
+<CustomColDescription lang="pl">Bomb Jack to seria gier platformowych stworzona początkowo przez Tehkan, później Tecmo, zapoczątkowana w 1984 roku w salonach arcade. Stała się jednym z pierwszych ważnych hitów arcade tego wydawcy, zanim trafiła także na systemy domowe poprzez kontynuacje i porty.
+
+Seria obejmuje Bomb Jack (1984) w arcade, Mighty Bomb Jack (1986) na NES oraz Bomb Jack Twin (1993) w arcade. Gry opierają się na szybkiej platformowej akcji, zbieraniu bomb i walce o wysoki wynik, przy czym oryginalny Bomb Jack z 1984 roku pozostaje najbardziej charakterystyczną odsłoną.</CustomColDescription>
+
+<CustomColDescription lang="ru">Bomb Jack - это серия платформеров, изначально созданная Tehkan, а позже Tecmo, впервые выпущенная в 1984 году в аркадных автоматах. Она стала одним из ранних знаковых аркадных проектов издателя, прежде чем расшириться на домашние системы через продолжения и порты.
+
+В серию входят Bomb Jack (1984) для arcade, Mighty Bomb Jack (1986) для NES и Bomb Jack Twin (1993) для arcade. Игры строятся вокруг быстрого платформенного действия, сбора бомб и набора очков, а оригинальная аркадная игра 1984 года остаётся определяющей частью серии.</CustomColDescription>
+
+<CustomColDescription lang="es">Bomb Jack es una serie de juegos de plataformas desarrollada originalmente por Tehkan y más tarde por Tecmo, lanzada por primera vez en 1984 en recreativas. Se convirtió en uno de los primeros títulos arcade emblemáticos de la compañía antes de expandirse a sistemas domésticos mediante secuelas y conversiones.
+
+La serie incluye Bomb Jack (1984) en arcade, Mighty Bomb Jack (1986) en NES y Bomb Jack Twin (1993) en arcade. Los juegos se basan en acción de plataformas rápida, recolección de bombas y búsqueda de puntuaciones altas, con el original arcade de 1984 como entrega más representativa.</CustomColDescription>
+
+<CustomColDescription lang="de">Bomb Jack ist eine Plattformspielreihe, die ursprünglich von Tehkan und später von Tecmo entwickelt wurde und 1984 erstmals in Spielhallen erschien. Sie wurde zu einem der frühen prägenden Arcade-Titel des Unternehmens, bevor sie durch Fortsetzungen und Portierungen auch auf Heimsysteme kam.
+
+Zur Serie gehören Bomb Jack (1984) in der Arcade, Mighty Bomb Jack (1986) für NES und Bomb Jack Twin (1993) in der Arcade. Die Spiele setzen auf schnelle Plattform-Action, das Einsammeln von Bomben und Highscore-Jagd, wobei das Arcade-Original von 1984 der prägende Teil der Reihe bleibt.</CustomColDescription>
+
+<CustomColDescription lang="fr">Bomb Jack est une série de jeux de plateforme développée à l’origine par Tehkan, puis par Tecmo, sortie pour la première fois en 1984 en arcade. Elle est devenue l’un des premiers titres arcade marquants de l’éditeur avant de s’étendre aux systèmes domestiques par le biais de suites et de portages.
+
+La série comprend Bomb Jack (1984) en arcade, Mighty Bomb Jack (1986) sur NES, et Bomb Jack Twin (1993) en arcade. Les jeux reposent sur une action de plateforme rapide, la collecte de bombes et la chasse au score, l’original arcade de 1984 restant l’épisode le plus emblématique.</CustomColDescription>
+
+<CustomColDescription lang="it">Bomb Jack è una serie di giochi platform sviluppata originariamente da Tehkan e in seguito da Tecmo, pubblicata per la prima volta nel 1984 nelle sale arcade. Divenne uno dei primi titoli arcade più rappresentativi dell'editore prima di espandersi ai sistemi domestici tramite seguiti e conversioni.
+
+La serie include Bomb Jack (1984) nelle sale arcade, Mighty Bomb Jack (1986) su NES e Bomb Jack Twin (1993) nelle sale arcade. I giochi si basano su azione platform veloce, raccolta di bombe e ricerca del punteggio, con l'originale arcade del 1984 che resta l'episodio più rappresentativo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Bomb Jack é uma série de jogos de plataformas desenvolvida originalmente pela Tehkan e mais tarde pela Tecmo, lançada pela primeira vez em 1984 nos arcades. Tornou-se um dos primeiros títulos arcade mais marcantes da editora antes de chegar também aos sistemas domésticos através de continuações e ports.
+
+A série inclui Bomb Jack (1984) nos arcades, Mighty Bomb Jack (1986) no NES e Bomb Jack Twin (1993) nos arcades. Os jogos são baseados em ação de plataformas rápida, coleta de bombas e busca por pontuações altas, com o original de arcade de 1984 permanecendo como a entrada mais marcante.</CustomColDescription>
+
+<CustomColDescription lang="nl">Bomb Jack is een platformspelreeks die oorspronkelijk werd ontwikkeld door Tehkan en later door Tecmo, en voor het eerst verscheen in 1984 in arcades. Het werd een van de vroege kenmerkende arcadegames van de uitgever voordat de reeks via vervolgen en ports ook naar homeplatforms kwam.
+
+De serie omvat Bomb Jack (1984) in arcades, Mighty Bomb Jack (1986) op de NES en Bomb Jack Twin (1993) in arcades. De games draaien om snelle platformactie, het verzamelen van bommen en het najagen van highscores, waarbij het arcade-origineel uit 1984 de bepalende titel van de reeks blijft.</CustomColDescription>
+
+<CustomColDescription lang="ja">Bomb Jackは、もともとTehkan、のちにTecmoが手がけたプラットフォームゲームシリーズで、1984年にアーケードで初めて登場しました。初期の代表的なアーケード作品のひとつとなり、その後は続編や移植によって家庭用機にも広がりました。
+
+シリーズには、アーケードのBomb Jack（1984年）、NESのMighty Bomb Jack（1986年）、そしてアーケードのBomb Jack Twin（1993年）が含まれます。作品は、素早いプラットフォームアクション、爆弾の回収、高得点狙いのゲーム性を特徴としており、1984年のアーケード版がシリーズを代表する存在です。</CustomColDescription>
+
+</variables>
+</theme>

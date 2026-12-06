@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Photo Y2K / Real and Fake</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>IGS</CustomColManufacturer>
+
+<CustomColRegion>tw</CustomColRegion>
+
+<CustomColDescription>Photo Y2K is a small IGS arcade puzzle series on the PolyGame Master hardware, built around spot-the-difference gameplay using photo-based images rather than traditional animated sprites. It began with Photo Y2K / Real and Fake (1999, arcade), a one- or two-player release where players race to find visual differences before the timer runs out.
+
+The line stayed very limited, with Photo Y2K 2 / Real or Fake 2 (2001, arcade) as its main follow-up. More than a broad franchise, Photo Y2K is defined by that brief late-1990s arcade niche: a photographic puzzle format, PGM hardware, and a style closer to novelty coin-op design than to a long-running character-driven series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Photo Y2K est une petite série de puzzle arcade de IGS sur hardware PolyGame Master, construite autour d’un gameplay de jeu des différences utilisant des images photographiques plutôt que des sprites animés traditionnels. Elle débute avec Photo Y2K / Real and Fake (1999, arcade), un jeu à un ou deux joueurs où il faut repérer les différences visuelles avant la fin du temps.
+
+La série est restée très limitée, avec Photo Y2K 2 / Real or Fake 2 (2001, arcade) comme principal suivi. Plus qu’une large franchise, Photo Y2K se définit par cette petite niche arcade de la fin des années 1990 : un format de puzzle photographique, le hardware PGM et un style plus proche du coin-op de curiosité que d’une longue série à personnages.</CustomColDescription>
+
+<CustomColDescription lang="es">Photo Y2K es una pequeña serie arcade de puzles de IGS en hardware PolyGame Master, construida alrededor de una jugabilidad de buscar diferencias usando imágenes fotográficas en lugar de sprites animados tradicionales. Comenzó con Photo Y2K / Real and Fake (1999, arcade), un lanzamiento para uno o dos jugadores en el que hay que encontrar diferencias visuales antes de que se acabe el tiempo.
+
+La línea siguió siendo muy limitada, con Photo Y2K 2 / Real or Fake 2 (2001, arcade) como su principal continuación. Más que una gran franquicia, Photo Y2K queda definida por ese pequeño nicho arcade de finales de los años 1990: un formato de puzle fotográfico, hardware PGM y un estilo más cercano al diseño de coin-op de curiosidad que a una larga serie basada en personajes.</CustomColDescription>
+
+<CustomColDescription lang="it">Photo Y2K è una piccola serie arcade puzzle di IGS su hardware PolyGame Master, costruita attorno a un gameplay cerca-le-differenze con immagini fotografiche invece dei tradizionali sprite animati. Debuttò con Photo Y2K / Real and Fake (1999, arcade), un gioco per uno o due giocatori in cui bisogna trovare le differenze visive prima che il tempo scada.
+
+La linea è rimasta molto limitata, con Photo Y2K 2 / Real or Fake 2 (2001, arcade) come principale seguito. Più che una grande franchise, Photo Y2K è definita da quella breve nicchia arcade di fine anni 1990: un formato puzzle fotografico, hardware PGM e uno stile più vicino al coin-op di curiosità che a una lunga serie basata su personaggi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Photo Y2K é uma pequena série arcade de puzzle da IGS em hardware PolyGame Master, construída em torno de jogabilidade de encontrar diferenças usando imagens fotográficas em vez de sprites animados tradicionais. Começou com Photo Y2K / Real and Fake (1999, arcade), um lançamento para um ou dois jogadores em que é preciso encontrar diferenças visuais antes do tempo acabar.
+
+A linha manteve-se muito limitada, com Photo Y2K 2 / Real or Fake 2 (2001, arcade) como principal continuação. Mais do que uma grande franquia, Photo Y2K define-se por esse breve nicho arcade do fim dos anos 1990: um formato de puzzle fotográfico, hardware PGM e um estilo mais próximo do coin-op de curiosidade do que de uma longa série centrada em personagens.</CustomColDescription>
+
+<CustomColDescription lang="de">Photo Y2K ist eine kleine Arcade-Puzzle-Reihe von IGS auf der PolyGame-Master-Hardware, aufgebaut um Suchbild-Gameplay mit fotografischen Bildern statt mit traditionellen animierten Sprites. Sie begann mit Photo Y2K / Real and Fake (1999, Arcade), einem Spiel für ein oder zwei Spieler, bei dem vor Ablauf der Zeit visuelle Unterschiede gefunden werden müssen.
+
+Die Reihe blieb sehr klein, mit Photo Y2K 2 / Real or Fake 2 (2001, Arcade) als wichtigster Fortsetzung. Mehr als eine breite Franchise wird Photo Y2K durch diese kurze Arcade-Nische der späten 1990er geprägt: ein fotografisches Puzzle-Format, PGM-Hardware und ein Stil, der stärker an kuriose Coin-op-Entwürfe als an eine langlebige charaktergetriebene Reihe erinnert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Photo Y2K - это небольшая аркадная puzzle-серия от IGS на hardware PolyGame Master, построенная вокруг геймплея на поиск отличий с использованием фотографических изображений вместо традиционных анимированных спрайтов. Она началась с Photo Y2K / Real and Fake (1999, arcade), игры для одного или двух игроков, где нужно находить визуальные различия до истечения времени.
+
+Линейка осталась очень небольшой, а её главным продолжением стала Photo Y2K 2 / Real or Fake 2 (2001, arcade). Больше чем широкая франшиза, Photo Y2K определяется этой краткой аркадной нишей конца 1990-х: фотографическим puzzle-форматом, hardware PGM и стилем, который ближе к необычным coin-op-автоматам, чем к длинной серии с персонажами.</CustomColDescription>
+
+<CustomColDescription lang="pl">Photo Y2K to niewielka arcade’owa seria puzzle od IGS na sprzęcie PolyGame Master, oparta na rozgrywce typu znajdź różnice z użyciem zdjęć zamiast tradycyjnych animowanych sprite’ów. Zaczęła się od Photo Y2K / Real and Fake (1999, arcade), gry dla jednego lub dwóch graczy, w której trzeba odnajdywać wizualne różnice przed upływem czasu.
+
+Seria pozostała bardzo mała, a jej główną kontynuacją było Photo Y2K 2 / Real or Fake 2 (2001, arcade). Bardziej niż szeroką franczyzą, Photo Y2K definiuje ta krótka nisza arcade końca lat 1990: fotograficzny format puzzle, sprzęt PGM i styl bliższy ciekawostkowym projektom coin-op niż długiej serii opartej na postaciach.</CustomColDescription>
+
+<CustomColDescription lang="ja">Photo Y2Kは、PolyGame Master基板で展開されたIGSの小規模なarcade puzzle系統で、従来のアニメーションspriteではなく写真ベースの画像を使った間違い探し型ゲームプレイを特徴としています。シリーズはPhoto Y2K / Real and Fake (1999, arcade)から始まり、1人または2人で時間切れまでに視覚的な違いを探していく内容でした。
+
+その後の展開は非常に小規模で、主な続編はPhoto Y2K 2 / Real or Fake 2 (2001, arcade)にとどまりました。大きなフランチャイズというより、Photo Y2Kは1990年代末の短いarcade nicheを象徴する存在で、写真系puzzle形式、PGM hardware、そして長期的なキャラクターシリーズよりも珍作寄りのcoin-op的な作風によって特徴づけられています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Excitebike</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Excitebike is a Nintendo motocross series that began with Excitebike (1984) on NES/Famicom, later followed by Excitebike: Bun Bun Mario Battle Stadium (1997), Excitebike 64 (2000) on N64, and Excitebike: World Rally (2009) on WiiWare. The original game remains the key entry, known for its side-scrolling bike racing, overheating boost system and track editor.</CustomColDescription>
+
+<CustomColDescription lang="fr">Excitebike est une série de motocross de Nintendo commencée avec Excitebike (1984) sur NES/Famicom, puis suivie de Excitebike: Bun Bun Mario Battle Stadium (1997), Excitebike 64 (2000) sur N64, et Excitebike: World Rally (2009) sur WiiWare. Le jeu original reste l'épisode central, connu pour ses courses de moto en défilement horizontal, son boost avec surchauffe et son éditeur de circuits.</CustomColDescription>
+
+<CustomColDescription lang="es">Excitebike es una serie de motocross de Nintendo iniciada con Excitebike (1984) en NES/Famicom, seguida después por Excitebike: Bun Bun Mario Battle Stadium (1997), Excitebike 64 (2000) en N64 y Excitebike: World Rally (2009) en WiiWare. El juego original sigue siendo la entrega clave, conocida por sus carreras de motos con desplazamiento lateral, su sistema de turbo con sobrecalentamiento y su editor de pistas.</CustomColDescription>
+
+<CustomColDescription lang="it">Excitebike è una serie di motocross di Nintendo iniziata con Excitebike (1984) su NES/Famicom, poi seguita da Excitebike: Bun Bun Mario Battle Stadium (1997), Excitebike 64 (2000) su N64 ed Excitebike: World Rally (2009) su WiiWare. Il gioco originale resta il capitolo principale, noto per le corse motociclistiche a scorrimento laterale, il sistema di turbo con surriscaldamento e l'editor di tracciati.</CustomColDescription>
+
+<CustomColDescription lang="pt">Excitebike é uma série de motocross da Nintendo iniciada com Excitebike (1984) na NES/Famicom, seguida mais tarde por Excitebike: Bun Bun Mario Battle Stadium (1997), Excitebike 64 (2000) na N64 e Excitebike: World Rally (2009) no WiiWare. O jogo original continua a ser a entrada principal, conhecida pelas corridas de mota em deslocamento lateral, pelo sistema de turbo com sobreaquecimento e pelo editor de pistas.</CustomColDescription>
+
+<CustomColDescription lang="de">Excitebike ist eine Motocross-Reihe von Nintendo, die mit Excitebike (1984) für NES/Famicom begann und später mit Excitebike: Bun Bun Mario Battle Stadium (1997), Excitebike 64 (2000) für N64 und Excitebike: World Rally (2009) für WiiWare fortgesetzt wurde. Das Originalspiel bleibt der wichtigste Teil und ist für sein seitlich scrollendes Motorradrennen, sein Boost-System mit Überhitzung und seinen Streckeneditor bekannt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Excitebike - это серия мотокроссовых игр Nintendo, начавшаяся с Excitebike (1984) на NES/Famicom, а позже продолженная играми Excitebike: Bun Bun Mario Battle Stadium (1997), Excitebike 64 (2000) на N64 и Excitebike: World Rally (2009) на WiiWare. Оригинальная игра остаётся ключевой частью серии и запомнилась гонками на мотоциклах с боковой прокруткой, системой ускорения с перегревом и редактором трасс.</CustomColDescription>
+
+<CustomColDescription lang="pl">Excitebike to seria motocrossowych gier Nintendo, zapoczątkowana przez Excitebike (1984) na NES/Famicom, a później rozwinięta w Excitebike: Bun Bun Mario Battle Stadium (1997), Excitebike 64 (2000) na N64 oraz Excitebike: World Rally (2009) na WiiWare. Oryginalna gra pozostaje najważniejszą częścią serii, znaną z bocznie przewijanych wyścigów motocyklowych, systemu dopalacza z przegrzewaniem i edytora tras.</CustomColDescription>
+
+<CustomColDescription lang="nl">Excitebike is een motocrossreeks van Nintendo die begon met Excitebike (1984) op NES/Famicom en later werd gevolgd door Excitebike: Bun Bun Mario Battle Stadium (1997), Excitebike 64 (2000) op N64 en Excitebike: World Rally (2009) op WiiWare. De oorspronkelijke game blijft het belangrijkste deel, bekend om zijn zijwaarts scrollende motorraces, oververhittende boostsysteem en parcourseditor.</CustomColDescription>
+
+<CustomColDescription lang="ja">Excitebikeは、NES/FamicomのExcitebike (1984) から始まり、その後Excitebike: Bun Bun Mario Battle Stadium (1997)、N64のExcitebike 64 (2000)、WiiWareのExcitebike: World Rally (2009) へと続いたNintendoのモトクロスシリーズです。中心となるのはやはりオリジナル作品で、横スクロールのバイクレース、オーバーヒートするブースト、そしてコースエディット機能で知られています。</CustomColDescription>
+
+</variables>
+</theme>

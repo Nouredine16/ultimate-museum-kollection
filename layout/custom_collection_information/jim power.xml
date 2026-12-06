@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Jim Power</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Loriciel</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Jim Power began with Jim Power in Mutant Planet (1992), a French action-platform game developed by Digital Concept and published by Loriciel for Amiga, Atari ST and Amstrad CPC, before reaching PC Engine Super CD-ROM² in Japan in 1993. The series is best known for its heavy parallax scrolling, large sprites, high difficulty and Chris Hülsbeck soundtrack, mixing platform action with shooting sequences.
+
+The main follow-up is Jim Power: The Lost Dimension in 3-D (1993) on SNES and DOS, a notably different reinterpretation rather than a direct port. An important detail is that a Mega Drive/Genesis version was completed but cancelled at the time, only resurfacing decades later through Piko Interactive.</CustomColDescription>
+
+<CustomColDescription lang="fr">Jim Power débute avec Jim Power in Mutant Planet (1992), un jeu d'action-plateforme français développé par Digital Concept et édité par Loriciel sur Amiga, Atari ST et Amstrad CPC, avant d'arriver sur PC Engine Super CD-ROM² au Japon en 1993. La série est surtout connue pour son important défilement parallaxe, ses grands sprites, sa difficulté élevée et la bande-son de Chris Hülsbeck, mêlant action-plateforme et séquences de tir.
+
+La suite principale est Jim Power: The Lost Dimension in 3-D (1993) sur SNES et DOS, une réinterprétation sensiblement différente plutôt qu'un portage direct. Un détail important est qu'une version Mega Drive/Genesis a été terminée puis annulée à l'époque, avant de réapparaître des décennies plus tard via Piko Interactive.</CustomColDescription>
+
+<CustomColDescription lang="es">Jim Power comenzó con Jim Power in Mutant Planet (1992), un juego francés de acción y plataformas desarrollado por Digital Concept y publicado por Loriciel para Amiga, Atari ST y Amstrad CPC, antes de llegar a PC Engine Super CD-ROM² en Japón en 1993. La serie es conocida sobre todo por su marcado parallax scrolling, sus sprites grandes, su alta dificultad y la banda sonora de Chris Hülsbeck, mezclando acción de plataformas con secuencias de disparo.
+
+La continuación principal es Jim Power: The Lost Dimension in 3-D (1993) en SNES y DOS, una reinterpretación bastante diferente más que un port directo. Un detalle importante es que se completó una versión para Mega Drive/Genesis, pero fue cancelada en su momento y solo reapareció décadas después a través de Piko Interactive.</CustomColDescription>
+
+<CustomColDescription lang="it">Jim Power iniziò con Jim Power in Mutant Planet (1992), un gioco francese d'azione e piattaforme sviluppato da Digital Concept e pubblicato da Loriciel per Amiga, Atari ST e Amstrad CPC, prima di arrivare su PC Engine Super CD-ROM² in Giappone nel 1993. La serie è nota soprattutto per il forte parallax scrolling, gli sprite grandi, l'elevata difficoltà e la colonna sonora di Chris Hülsbeck, combinando azione platform e sequenze di sparo.
+
+Il seguito principale è Jim Power: The Lost Dimension in 3-D (1993) su SNES e DOS, una reinterpretazione sensibilmente diversa più che una conversione diretta. Un dettaglio importante è che una versione Mega Drive/Genesis fu completata ma cancellata all'epoca, riemergendo solo decenni dopo tramite Piko Interactive.</CustomColDescription>
+
+<CustomColDescription lang="pt">Jim Power começou com Jim Power in Mutant Planet (1992), um jogo francês de ação e plataforma desenvolvido pela Digital Concept e publicado pela Loriciel para Amiga, Atari ST e Amstrad CPC, antes de chegar ao PC Engine Super CD-ROM² no Japão em 1993. A série é mais conhecida pelo forte parallax scrolling, sprites grandes, alta dificuldade e pela trilha sonora de Chris Hülsbeck, misturando ação de plataforma com sequências de tiro.
+
+A principal continuação é Jim Power: The Lost Dimension in 3-D (1993) no SNES e DOS, uma releitura bastante diferente em vez de um port direto. Um detalhe importante é que uma versão para Mega Drive/Genesis foi concluída, mas cancelada na época, só reaparecendo décadas depois através da Piko Interactive.</CustomColDescription>
+
+<CustomColDescription lang="de">Jim Power begann mit Jim Power in Mutant Planet (1992), einem französischen Action-Plattformspiel von Digital Concept, veröffentlicht von Loriciel für Amiga, Atari ST und Amstrad CPC, bevor es 1993 in Japan für PC Engine Super CD-ROM² erschien. Die Reihe ist vor allem für starkes Parallax-Scrolling, große Sprites, hohen Schwierigkeitsgrad und den Soundtrack von Chris Hülsbeck bekannt und verbindet Plattform-Action mit Shoot-'em-up-Sequenzen.
+
+Der wichtigste Nachfolger ist Jim Power: The Lost Dimension in 3-D (1993) für SNES und DOS, eine deutlich andere Neuinterpretation statt einer direkten Umsetzung. Ein wichtiges Detail ist, dass eine Mega-Drive/Genesis-Version fertiggestellt, damals aber eingestellt wurde und erst Jahrzehnte später über Piko Interactive wieder auftauchte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Jim Power началась с Jim Power in Mutant Planet (1992), французской action-platform игры, разработанной Digital Concept и изданной Loriciel для Amiga, Atari ST и Amstrad CPC, а затем вышедшей в Японии на PC Engine Super CD-ROM² в 1993 году. Серия больше всего известна своим выраженным параллакс-скроллингом, крупными спрайтами, высокой сложностью и саундтреком Криса Хюльсбека, сочетая платформенный экшен с эпизодами стрельбы.
+
+Основным продолжением стала Jim Power: The Lost Dimension in 3-D (1993) на SNES и DOS, заметно отличающаяся переосмыслённая версия, а не прямой порт. Важная деталь в том, что версия для Mega Drive/Genesis была завершена, но тогда отменена и появилась вновь лишь спустя десятилетия благодаря Piko Interactive.</CustomColDescription>
+
+<CustomColDescription lang="pl">Jim Power rozpoczęło się od Jim Power in Mutant Planet (1992), francuskiej gry akcji i platformowej stworzonej przez Digital Concept i wydanej przez Loriciel na Amigę, Atari ST i Amstrad CPC, zanim trafiła w 1993 roku na PC Engine Super CD-ROM² w Japonii. Seria jest najbardziej znana z wyraźnego parallax scrollingu, dużych sprite'ów, wysokiego poziomu trudności i ścieżki dźwiękowej Chrisa Hülsbecka, łącząc platformową akcję z sekwencjami strzelania.
+
+Główną kontynuacją jest Jim Power: The Lost Dimension in 3-D (1993) na SNES i DOS, wyraźnie odmienna reinterpretacja, a nie bezpośredni port. Ważnym szczegółem jest to, że wersja na Mega Drive/Genesis została ukończona, lecz wówczas anulowana, i powróciła dopiero po dekadach dzięki Piko Interactive.</CustomColDescription>
+
+<CustomColDescription lang="ja">Jim Power は、Digital Concept が開発し Loriciel が発売したフランス産アクションプラットフォーム作品 Jim Power in Mutant Planet (1992) から始まり、Amiga、Atari ST、Amstrad CPC で展開された後、1993 年には日本で PC Engine Super CD-ROM² 版も登場しました。シリーズは、強いパララックススクロール、大きなスプライト、高い難易度、そして Chris Hülsbeck の音楽で知られ、プラットフォームアクションとシューティング要素を組み合わせています。
+
+主な続編は SNES と DOS の Jim Power: The Lost Dimension in 3-D (1993) で、単なる移植ではなく大きく再解釈された作品です。重要な点として、Mega Drive/Genesis 版は完成していながら当時は発売中止となり、数十年後に Piko Interactive を通じて再び姿を現しました。</CustomColDescription>
+
+</variables>
+</theme>

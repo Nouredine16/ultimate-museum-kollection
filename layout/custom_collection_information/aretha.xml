@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Aretha</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Japan Art Media</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Aretha is a role-playing game series developed by Japan Art Media and published by Yanoman, debuting in 1990 on the Game Boy.
+
+The series includes Aretha (1990), Aretha II: Arianrhod no Nazo (1991), and Aretha III (1992), all released on Game Boy, along with a related title, Aretha Gaiden. The games feature traditional turn-based combat and fantasy storytelling, following a young heroine on her journey.
+
+Primarily released in Japan, the series is known for its early presence on handheld systems and its classic RPG mechanics typical of the era.</CustomColDescription>
+
+<CustomColDescription lang="pl">Aretha to seria gier RPG opracowana przez Japan Art Media i wydana przez Yanoman, która zadebiutowała w 1990 roku na Game Boyu.
+
+Seria obejmuje Aretha (1990), Aretha II: Arianrhod no Nazo (1991) oraz Aretha III (1992), wszystkie wydane na Game Boya, a także powiązany tytuł Aretha Gaiden. Gry oferują klasyczną turową walkę i fabułę fantasy, śledząc przygody młodej bohaterki.
+
+Seria była wydawana głównie w Japonii i jest znana z wczesnej obecności na konsolach przenośnych oraz klasycznych mechanik RPG.</CustomColDescription>
+
+<CustomColDescription lang="ru">Aretha — это серия ролевых игр, разработанная Japan Art Media и изданная Yanoman, дебютировавшая в 1990 году на Game Boy.
+
+В серию входят Aretha (1990), Aretha II: Arianrhod no Nazo (1991) и Aretha III (1992), все выпущенные на Game Boy, а также связанный проект Aretha Gaiden. Игры предлагают классическую пошаговую боевую систему и фэнтезийный сюжет о молодой героине.
+
+Серия в основном выходила в Японии и известна ранним присутствием на портативных системах и классическими RPG-механиками.</CustomColDescription>
+
+<CustomColDescription lang="es">Aretha es una serie de juegos de rol desarrollada por Japan Art Media y publicada por Yanoman, que debutó en 1990 en Game Boy.
+
+La serie incluye Aretha (1990), Aretha II: Arianrhod no Nazo (1991) y Aretha III (1992), todos lanzados en Game Boy, junto con el título relacionado Aretha Gaiden. Los juegos presentan combate por turnos tradicional y una historia de fantasía protagonizada por una joven heroína.
+
+Publicada principalmente en Japón, la serie es conocida por su temprana presencia en consolas portátiles y sus mecánicas clásicas de RPG.</CustomColDescription>
+
+<CustomColDescription lang="de">Aretha ist eine Rollenspielreihe, die von Japan Art Media entwickelt und von Yanoman veröffentlicht wurde und 1990 auf dem Game Boy debütierte.
+
+Zur Serie gehören Aretha (1990), Aretha II: Arianrhod no Nazo (1991) und Aretha III (1992), alle für den Game Boy, sowie der verwandte Titel Aretha Gaiden. Die Spiele bieten klassische rundenbasierte Kämpfe und eine Fantasy-Geschichte über eine junge Heldin.
+
+Die Reihe erschien hauptsächlich in Japan und ist bekannt für ihre frühe Präsenz auf Handheld-Systemen und klassische RPG-Mechaniken.</CustomColDescription>
+
+<CustomColDescription lang="fr">Aretha est une série de jeux de rôle développée par Japan Art Media et éditée par Yanoman, lancée en 1990 sur Game Boy.
+
+La série comprend Aretha (1990), Aretha II: Arianrhod no Nazo (1991) et Aretha III (1992), tous sortis sur Game Boy, ainsi qu’un titre dérivé, Aretha Gaiden. Les jeux proposent des combats au tour par tour et une histoire fantasy centrée sur une jeune héroïne.
+
+Principalement sortie au Japon, la série est connue pour sa présence précoce sur les consoles portables et ses mécaniques classiques de RPG.</CustomColDescription>
+
+<CustomColDescription lang="it">Aretha è una serie di giochi di ruolo sviluppata da Japan Art Media e pubblicata da Yanoman, che ha debuttato nel 1990 su Game Boy.
+
+La serie include Aretha (1990), Aretha II: Arianrhod no Nazo (1991) e Aretha III (1992), tutti usciti su Game Boy, oltre al titolo correlato Aretha Gaiden. I giochi presentano combattimenti a turni e una storia fantasy incentrata su una giovane eroina.
+
+Pubblicata principalmente in Giappone, la serie è nota per la sua presenza precoce su sistemi portatili e per le sue meccaniche RPG classiche.</CustomColDescription>
+
+<CustomColDescription lang="pt">Aretha é uma série de jogos de RPG desenvolvida pela Japan Art Media e publicada pela Yanoman, que estreou em 1990 na Game Boy.
+
+A série inclui Aretha (1990), Aretha II: Arianrhod no Nazo (1991) e Aretha III (1992), todos lançados na Game Boy, além do título relacionado Aretha Gaiden. Os jogos apresentam combate por turnos e uma história de fantasia centrada numa jovem heroína.
+
+Lançada principalmente no Japão, a série é conhecida pela sua presença precoce em consolas portáteis e pelas mecânicas clássicas de RPG.</CustomColDescription>
+
+<CustomColDescription lang="nl">Aretha is een rollenspelreeks ontwikkeld door Japan Art Media en uitgegeven door Yanoman, die in 1990 debuteerde op de Game Boy.
+
+De serie omvat Aretha (1990), Aretha II: Arianrhod no Nazo (1991) en Aretha III (1992), allemaal uitgebracht op de Game Boy, evenals de verwante titel Aretha Gaiden. De spellen bieden klassieke turn-based gevechten en een fantasyverhaal rond een jonge heldin.
+
+De reeks verscheen voornamelijk in Japan en staat bekend om zijn vroege aanwezigheid op draagbare systemen en klassieke RPG-mechanieken.</CustomColDescription>
+
+<CustomColDescription lang="ja">ARETHA（アレサ）は、ジャパンアートメディアによって開発され、やのまんから発売されたRPGシリーズで、1990年にゲームボーイで登場しました。
+
+シリーズにはARETHA（1990年）、ARETHA II（1991年）、ARETHA III（1992年）などがあり、関連作品としてARETHA外伝も存在します。ターン制バトルとファンタジー世界を舞台にしたストーリーが特徴で、若きヒロインの冒険が描かれます。
+
+主に日本で展開されたシリーズであり、携帯機向けRPGの初期作品の一つとして知られています。</CustomColDescription>
+
+</variables>
+</theme>

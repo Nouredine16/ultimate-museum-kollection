@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dark Reign</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Activision</CustomColManufacturer>
+
+<CustomColRegion>au</CustomColRegion>
+
+<CustomColDescription>Dark Reign is a science-fiction real-time strategy series launched by Activision and Auran in 1997. It is mainly remembered for base-building warfare, strong battlefield AI, terrain and line-of-sight tactics, and its place among the notable PC RTS games of the late 1990s.
+
+The series began with Dark Reign: The Future of War on Windows, followed by the expansion Rise of the Shadowhand and then Dark Reign 2 on Windows in 2000. The original remains the key entry, while Dark Reign 2 is the other main title most closely associated with the name.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dark Reign to seria strategii czasu rzeczywistego science-fiction zapoczątkowana przez Activision i Auran w 1997 roku. Jest głównie pamiętana za wojnę opartą na budowie baz, silne AI pola walki, taktykę terenu i linii widzenia oraz swoje miejsce wśród ważnych pecetowych RTS-ów końca lat 90.
+
+Seria zaczęła się od Dark Reign: The Future of War na Windows, po czym pojawił się dodatek Rise of the Shadowhand, a następnie Dark Reign 2 na Windows w 2000 roku. Oryginał pozostaje najważniejszą odsłoną, podczas gdy Dark Reign 2 jest drugim głównym tytułem najmocniej kojarzonym z tą nazwą.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dark Reign - это научно-фантастическая серия стратегий в реальном времени, начатая Activision и Auran в 1997 году. Она в основном запомнилась войной с базостроением, сильным полевым ИИ, тактикой рельефа и линии обзора, а также своим местом среди заметных PC RTS конца 1990-х годов.
+
+Серия началась с Dark Reign: The Future of War на Windows, затем последовало дополнение Rise of the Shadowhand, а после него в 2000 году вышла Dark Reign 2 на Windows. Оригинальная игра остаётся ключевой частью серии, тогда как Dark Reign 2 является другим главным тайтлом, наиболее тесно связанным с этим названием.</CustomColDescription>
+
+<CustomColDescription lang="es">Dark Reign es una serie de estrategia en tiempo real de ciencia ficción lanzada por Activision y Auran en 1997. Se recuerda sobre todo por su guerra basada en construcción de bases, su sólida IA de combate, sus tácticas de terreno y línea de visión, y su lugar entre los RTS para PC más destacados de finales de los años 90.
+
+La serie comenzó con Dark Reign: The Future of War en Windows, seguida por la expansión Rise of the Shadowhand y después por Dark Reign 2 en Windows en 2000. El original sigue siendo la entrega clave, mientras que Dark Reign 2 es el otro gran título más estrechamente asociado con el nombre.</CustomColDescription>
+
+<CustomColDescription lang="de">Dark Reign ist eine Science-Fiction-Echtzeitstrategie-Reihe, die 1997 von Activision und Auran gestartet wurde. Sie wird vor allem für Kriegsführung mit Basisbau, starke Schlachtfeld-KI, Gelände- und Sichtlinien-Taktik sowie ihren Platz unter den bemerkenswerten PC-RTS-Spielen der späten 1990er-Jahre in Erinnerung behalten.
+
+Die Reihe begann mit Dark Reign: The Future of War für Windows, gefolgt von der Erweiterung Rise of the Shadowhand und dann Dark Reign 2 für Windows im Jahr 2000. Das Original bleibt der wichtigste Teil, während Dark Reign 2 der andere Haupttitel ist, der am stärksten mit dem Namen verbunden wird.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dark Reign est une série de stratégie en temps réel de science-fiction lancée par Activision et Auran en 1997. Elle est surtout retenue pour sa guerre fondée sur la construction de bases, sa forte IA de champ de bataille, ses tactiques de terrain et de ligne de vue, ainsi que pour sa place parmi les RTS PC marquants de la fin des années 1990.
+
+La série débute avec Dark Reign: The Future of War sur Windows, suivie de l’extension Rise of the Shadowhand, puis de Dark Reign 2 sur Windows en 2000. L’original reste l’épisode clé, tandis que Dark Reign 2 est l’autre titre principal le plus étroitement associé à ce nom.</CustomColDescription>
+
+<CustomColDescription lang="it">Dark Reign è una serie di strategia in tempo reale fantascientifica lanciata da Activision e Auran nel 1997. È ricordata soprattutto per la guerra basata sulla costruzione di basi, per la forte IA sul campo di battaglia, per le tattiche legate al terreno e alla linea di vista e per il suo posto tra gli RTS per PC più notevoli della fine degli anni 90.
+
+La serie iniziò con Dark Reign: The Future of War su Windows, seguita dall’espansione Rise of the Shadowhand e poi da Dark Reign 2 su Windows nel 2000. L’originale resta il capitolo chiave, mentre Dark Reign 2 è l’altro titolo principale più strettamente associato al nome.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dark Reign é uma série de estratégia em tempo real de ficção científica lançada pela Activision e pela Auran em 1997. É sobretudo lembrada pela guerra assente na construção de bases, pela forte IA de campo de batalha, pelas táticas de terreno e linha de visão e pelo seu lugar entre os RTS para PC marcantes do final dos anos 90.
+
+A série começou com Dark Reign: The Future of War em Windows, seguida pela expansão Rise of the Shadowhand e depois por Dark Reign 2 em Windows no ano 2000. O original continua a ser a entrada-chave, enquanto Dark Reign 2 é o outro título principal mais fortemente associado ao nome.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dark Reign is een sciencefiction-real-time-strategiereeks die in 1997 door Activision en Auran werd gelanceerd. De reeks wordt vooral herinnerd om oorlogvoering met basisbouw, sterke slagveld-AI, tactiek rond terrein en zichtlijnen, en haar plaats tussen de opvallende pc-RTS-games van het einde van de jaren 90.
+
+De reeks begon met Dark Reign: The Future of War op Windows, gevolgd door de uitbreiding Rise of the Shadowhand en daarna Dark Reign 2 op Windows in 2000. Het origineel blijft de belangrijkste titel, terwijl Dark Reign 2 de andere hoofdgame is die het sterkst met de naam wordt geassocieerd.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dark Reignは、1997年にActivisionとAuranが始めたSFリアルタイムストラテジーシリーズです。基地建設型の戦争、優れた戦場AI、地形と視線を活かした戦術、そして1990年代後半の重要なPC向けRTSのひとつであることによって主に知られています。
+
+シリーズはWindowsのDark Reign: The Future of Warから始まり、その後拡張版Rise of the Shadowhand、さらに2000年にはWindowsでDark Reign 2へと続きました。初代作品はいまもシリーズの中心作であり、Dark Reign 2もまたこの名前と強く結び付くもうひとつの主要作品です。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gigas</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Gigas is a very small SEGA arcade line built around ball-and-paddle gameplay in the wake of Breakout, but with its own speed, enemy patterns and mechanical style. It began with Gigas (1986), then continued the same year with Gigas Mark II, making it a short-lived but recognizable part of SEGA's mid-1980s arcade catalog.
+
+More a minor arcade branch than a full long-running franchise, the series is mainly remembered as one of SEGA's later takes on the paddle-action format. Its identity stays closely tied to the 1986 arcade hardware and to that brief two-game run.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gigas est une toute petite lignée arcade de SEGA construite autour d'un gameplay à base de balle et de raquette dans la lignée de Breakout, mais avec sa propre vitesse, ses motifs d'ennemis et son style mécanique. Elle débute avec Gigas (1986), puis continue la même année avec Gigas Mark II, ce qui en fait une petite série brève mais identifiable du catalogue arcade de SEGA au milieu des années 1980.
+
+Plus une branche arcade mineure qu'une véritable longue franchise, la série reste surtout connue comme l'une des dernières approches de SEGA du format paddle-action. Son identité reste étroitement liée au hardware arcade de 1986 et à cette courte série de deux jeux.</CustomColDescription>
+
+<CustomColDescription lang="es">Gigas es una línea arcade muy pequeña de SEGA construida alrededor de una jugabilidad de bola y paleta en la estela de Breakout, pero con su propia velocidad, patrones de enemigos y estilo mecánico. Comenzó con Gigas (1986), y continuó ese mismo año con Gigas Mark II, lo que la convierte en una parte breve pero reconocible del catálogo arcade de SEGA de mediados de los años 1980.
+
+Más una rama arcade menor que una franquicia larga y completa, la serie se recuerda sobre todo como una de las últimas aproximaciones de SEGA al formato de acción con paleta. Su identidad permanece estrechamente ligada al hardware arcade de 1986 y a esa breve trayectoria de dos juegos.</CustomColDescription>
+
+<CustomColDescription lang="it">Gigas è una piccolissima linea arcade di SEGA costruita attorno a un gameplay con pallina e racchetta sulla scia di Breakout, ma con una propria velocità, schemi dei nemici e stile meccanico. Iniziò con Gigas (1986), poi continuò nello stesso anno con Gigas Mark II, diventando una parte breve ma riconoscibile del catalogo arcade di SEGA della metà degli anni 1980.
+
+Più una piccola diramazione arcade che una vera lunga franchise, la serie è ricordata soprattutto come una delle ultime interpretazioni di SEGA del formato paddle-action. La sua identità resta strettamente legata all'hardware arcade del 1986 e a quella breve corsa di due giochi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gigas é uma linha arcade muito pequena da SEGA construída em torno de uma jogabilidade de bola e raquete na sequência de Breakout, mas com a sua própria velocidade, padrões de inimigos e estilo mecânico. Começou com Gigas (1986), e continuou no mesmo ano com Gigas Mark II, tornando-se uma parte curta mas reconhecível do catálogo arcade da SEGA de meados dos anos 1980.
+
+Mais uma pequena ramificação arcade do que uma franquia longa e completa, a série é lembrada sobretudo como uma das últimas abordagens da SEGA ao formato paddle-action. A sua identidade permanece fortemente ligada ao hardware arcade de 1986 e a essa breve sequência de dois jogos.</CustomColDescription>
+
+<CustomColDescription lang="de">Gigas ist eine sehr kleine Arcade-Reihe von SEGA, die auf Ball-und-Schläger-Gameplay in der Nachfolge von Breakout aufbaut, aber ihre eigene Geschwindigkeit, Feindmuster und mechanische Handschrift besitzt. Sie begann mit Gigas (1986) und wurde noch im selben Jahr mit Gigas Mark II fortgesetzt, wodurch sie zu einem kurzen, aber erkennbaren Teil von SEGAs Arcade-Katalog der mittleren 1980er wurde.
+
+Mehr ein kleiner Arcade-Ableger als eine vollwertige langlaufende Franchise, wird die Reihe vor allem als eine von SEGAs späteren Varianten des Paddle-Action-Formats erinnert. Ihre Identität bleibt eng mit der Arcade-Hardware von 1986 und diesem kurzen Zwei-Spiele-Lauf verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gigas - это очень небольшая аркадная линия SEGA, построенная вокруг геймплея с шариком и ракеткой в духе Breakout, но со своей собственной скоростью, схемами врагов и механическим стилем. Она началась с Gigas (1986), а затем в том же году продолжилась Gigas Mark II, став короткой, но узнаваемой частью аркадного каталога SEGA середины 1980-х.
+
+Это скорее небольшая аркадная ветвь, чем полноценная долгая франшиза, и серию в основном помнят как одну из более поздних попыток SEGA в формате paddle-action. Её идентичность тесно связана с аркадным hardware 1986 года и этим коротким циклом из двух игр.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gigas to bardzo mała arcade'owa linia od SEGA, zbudowana wokół rozgrywki z piłką i paletką w ślad za Breakout, ale z własnym tempem, układami przeciwników i mechanicznym stylem. Zaczęła się od Gigas (1986), a jeszcze w tym samym roku była kontynuowana przez Gigas Mark II, stając się krótką, ale rozpoznawalną częścią arcade'owego katalogu SEGA z połowy lat 1980.
+
+To bardziej mała arcade'owa odnoga niż pełnoprawna długa franczyza, a serię pamięta się głównie jako jedną z późniejszych prób SEGA w formacie paddle-action. Jej tożsamość pozostaje mocno związana z arcade'owym hardware z 1986 roku i tą krótką serią dwóch gier.</CustomColDescription>
+
+<CustomColDescription lang="nl">Gigas is een erg kleine arcade-reeks van SEGA, opgebouwd rond bal-en-paddlegameplay in het spoor van Breakout, maar met een eigen snelheid, vijandpatronen en mechanische stijl. De reeks begon met Gigas (1986) en ging datzelfde jaar verder met Gigas Mark II, waardoor ze een kort maar herkenbaar onderdeel werd van SEGA's arcadecatalogus uit het midden van de jaren 1980.
+
+Eerder een kleine arcadetak dan een volwaardige langlopende franchise, wordt de serie vooral herinnerd als een van SEGA's latere benaderingen van het paddle-actionformaat. Haar identiteit blijft nauw verbonden met de arcadehardware van 1986 en met die korte reeks van twee games.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gigasは、Breakout以降の流れをくむボールとパドルのゲーム性を軸にしながら、独自のスピード感、敵パターン、そしてメカニカルな作りを持ったSEGAのごく小規模なアーケード系統です。1986年のGigasから始まり、同年にGigas Mark IIへと続き、1980年代半ばのSEGAアーケード作品群の中でも短命ながら पहचानしやすい存在となりました。
+
+長く続く大きなフランチャイズというよりは小さなアーケード分枝であり、シリーズは主にSEGAによる後期のpaddle-action作品のひとつとして記憶されています。その個性は1986年のアーケードhardwareと、この2作品だけの短い展開に強く結びついています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Yie Ar Kung-Fu</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Yie Ar Kung-Fu is a Konami fighting game series built around one-on-one martial arts battles, distinct opponents and early arcade fighting game structure. It began with Yie Ar Kung-Fu (1985, arcade), later adapted to MSX, NES, Commodore 64, Amstrad CPC and ZX Spectrum.
+
+The series continued with Yie Ar Kung-Fu II: The Emperor Yie-Gah (1985, MSX, Commodore 64, Amstrad CPC, ZX Spectrum), which expanded the format with more enemies and side-scrolling movement. Its influence comes from defining many basics of character-based fighting before the genre became standardized.</CustomColDescription>
+
+<CustomColDescription lang="fr">Yie Ar Kung-Fu est une série de jeux de combat de Konami construite autour de duels d'arts martiaux, d'adversaires distincts et d'une structure arcade précoce du genre. Elle débute avec Yie Ar Kung-Fu (1985, arcade), ensuite adapté sur MSX, NES, Commodore 64, Amstrad CPC et ZX Spectrum.
+
+La série continue avec Yie Ar Kung-Fu II: The Emperor Yie-Gah (1985, MSX, Commodore 64, Amstrad CPC, ZX Spectrum), qui élargit le format avec plus d'ennemis et un déplacement en scrolling horizontal. Son influence vient de la définition de nombreuses bases du combat à personnages avant la standardisation du genre.</CustomColDescription>
+
+<CustomColDescription lang="es">Yie Ar Kung-Fu es una serie de juegos de lucha de Konami construida alrededor de combates de artes marciales uno contra uno, oponentes distintos y una estructura temprana de lucha arcade. Comenzó con Yie Ar Kung-Fu (1985, arcade), después adaptado a MSX, NES, Commodore 64, Amstrad CPC y ZX Spectrum.
+
+La serie continuó con Yie Ar Kung-Fu II: The Emperor Yie-Gah (1985, MSX, Commodore 64, Amstrad CPC, ZX Spectrum), que amplió el formato con más enemigos y movimiento de scroll lateral. Su influencia viene de definir muchas bases de la lucha con personajes antes de que el género se estandarizara.</CustomColDescription>
+
+<CustomColDescription lang="it">Yie Ar Kung-Fu è una serie di giochi di combattimento di Konami costruita su duelli di arti marziali uno contro uno, avversari distinti e una struttura arcade precoce del genere. Inizia con Yie Ar Kung-Fu (1985, arcade), poi adattato per MSX, NES, Commodore 64, Amstrad CPC e ZX Spectrum.
+
+La serie continua con Yie Ar Kung-Fu II: The Emperor Yie-Gah (1985, MSX, Commodore 64, Amstrad CPC, ZX Spectrum), che amplia il formato con più nemici e movimento a scorrimento laterale. La sua influenza deriva dall'aver definito molte basi del combattimento basato sui personaggi prima della standardizzazione del genere.</CustomColDescription>
+
+<CustomColDescription lang="pt">Yie Ar Kung-Fu é uma série de jogos de luta da Konami construída em torno de combates de artes marciais um contra um, adversários distintos e uma estrutura arcade inicial do género. Começou com Yie Ar Kung-Fu (1985, arcade), depois adaptado para MSX, NES, Commodore 64, Amstrad CPC e ZX Spectrum.
+
+A série continuou com Yie Ar Kung-Fu II: The Emperor Yie-Gah (1985, MSX, Commodore 64, Amstrad CPC, ZX Spectrum), que expandiu o formato com mais inimigos e movimento de scrolling lateral. A sua influência vem de definir muitas bases da luta baseada em personagens antes da normalização do género.</CustomColDescription>
+
+<CustomColDescription lang="de">Yie Ar Kung-Fu ist eine Kampfspielserie von Konami, aufgebaut auf Eins-gegen-eins-Kampfsportduellen, klar unterscheidbaren Gegnern und einer frühen Arcade-Kampfspielstruktur. Sie begann mit Yie Ar Kung-Fu (1985, Arcade) und wurde später auf MSX, NES, Commodore 64, Amstrad CPC und ZX Spectrum umgesetzt.
+
+Die Serie wurde mit Yie Ar Kung-Fu II: The Emperor Yie-Gah (1985, MSX, Commodore 64, Amstrad CPC, ZX Spectrum) fortgesetzt, das das Format mit mehr Gegnern und seitlich scrollender Bewegung erweiterte. Ihr Einfluss liegt darin, viele Grundlagen des charakterbasierten Kampfes zu definieren, bevor das Genre standardisiert wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Yie Ar Kung-Fu - это серия файтингов Konami, построенная вокруг боев один на один в стиле martial arts, разных противников и ранней структуры arcade fighting game. Она началась с Yie Ar Kung-Fu (1985, arcade), позже адаптированной для MSX, NES, Commodore 64, Amstrad CPC и ZX Spectrum.
+
+Серия продолжилась Yie Ar Kung-Fu II: The Emperor Yie-Gah (1985, MSX, Commodore 64, Amstrad CPC, ZX Spectrum), расширившей формат большим числом врагов и side-scrolling movement. Ее влияние связано с тем, что она определила многие основы character-based fighting до стандартизации жанра.</CustomColDescription>
+
+<CustomColDescription lang="pl">Yie Ar Kung-Fu to seria bijatyk od Konami, zbudowana wokół pojedynków sztuk walki jeden na jednego, odmiennych przeciwników i wczesnej struktury arcade fighting game. Rozpoczęła się od Yie Ar Kung-Fu (1985, arcade), później przeniesionego na MSX, NES, Commodore 64, Amstrad CPC i ZX Spectrum.
+
+Seria była kontynuowana przez Yie Ar Kung-Fu II: The Emperor Yie-Gah (1985, MSX, Commodore 64, Amstrad CPC, ZX Spectrum), które rozszerzyło format o więcej wrogów i side-scrolling movement. Jej wpływ wynika z określenia wielu podstaw character-based fighting, zanim gatunek został ustandaryzowany.</CustomColDescription>
+
+<CustomColDescription lang="ja">Yie Ar Kung-Fuは、Konamiによる格闘ゲームシリーズで、一対一のmartial arts battles、個性的な対戦相手、初期のarcade fighting game構造を軸にしている。Yie Ar Kung-Fu (1985, arcade)から始まり、その後MSX、NES、Commodore 64、Amstrad CPC、ZX Spectrumへ移植された。
+
+シリーズはYie Ar Kung-Fu II: The Emperor Yie-Gah (1985, MSX, Commodore 64, Amstrad CPC, ZX Spectrum)へ続き、より多くの敵とside-scrolling movementで形式を広げた。その影響は、ジャンルが標準化される前にcharacter-based fightingの多くの基礎を定義した点にある。</CustomColDescription>
+
+</variables>
+</theme>

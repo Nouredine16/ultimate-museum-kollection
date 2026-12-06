@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>G.I. Joe</CustomColName>
+
+<CustomColReleaseDate>1964</CustomColReleaseDate>
+
+<CustomColManufacturer>Hasbro</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>G.I. Joe is a game collection based on Hasbro's American military action figure franchise, spanning several styles but best known for its 8-bit and arcade years. Notable entries include G.I. Joe: A Real American Hero (1985) on Apple II and Commodore 64, G.I. Joe (1991) and G.I. Joe: The Atlantis Factor (1992) on NES, Konami's G.I. Joe (1992) arcade rail shooter, and much later G.I. Joe: The Rise of Cobra (2009) on PS2, PS3, PSP, Wii, Xbox 360 and DS, followed by G.I. Joe: Operation Blackout (2020) on Switch, PS4, Xbox One and PC.</CustomColDescription>
+
+<CustomColDescription lang="fr">G.I. Joe est une collection de jeux basée sur la franchise militaire américaine de figurines d'action de Hasbro, couvrant plusieurs styles mais surtout connue pour ses années 8-bit et arcade. Parmi les titres marquants figurent G.I. Joe: A Real American Hero (1985) sur Apple II et Commodore 64, G.I. Joe (1991) et G.I. Joe: The Atlantis Factor (1992) sur NES, le rail shooter d'arcade G.I. Joe (1992) de Konami, puis bien plus tard G.I. Joe: The Rise of Cobra (2009) sur PS2, PS3, PSP, Wii, Xbox 360 et DS, suivi par G.I. Joe: Operation Blackout (2020) sur Switch, PS4, Xbox One et PC.</CustomColDescription>
+
+<CustomColDescription lang="es">G.I. Joe es una colección de juegos basada en la franquicia militar estadounidense de figuras de acción de Hasbro, que abarca varios estilos pero es más conocida por sus años de 8 bits y arcade. Entre las entregas más destacadas están G.I. Joe: A Real American Hero (1985) en Apple II y Commodore 64, G.I. Joe (1991) y G.I. Joe: The Atlantis Factor (1992) en NES, el rail shooter arcade G.I. Joe (1992) de Konami, y mucho más tarde G.I. Joe: The Rise of Cobra (2009) en PS2, PS3, PSP, Wii, Xbox 360 y DS, seguido por G.I. Joe: Operation Blackout (2020) en Switch, PS4, Xbox One y PC.</CustomColDescription>
+
+<CustomColDescription lang="it">G.I. Joe è una raccolta di giochi basata sulla franchise militare americana di action figure di Hasbro, che attraversa vari stili ma è ricordata soprattutto per gli anni 8-bit e arcade. Tra i titoli più noti ci sono G.I. Joe: A Real American Hero (1985) su Apple II e Commodore 64, G.I. Joe (1991) e G.I. Joe: The Atlantis Factor (1992) su NES, il rail shooter arcade G.I. Joe (1992) di Konami, e molto più tardi G.I. Joe: The Rise of Cobra (2009) su PS2, PS3, PSP, Wii, Xbox 360 e DS, seguito da G.I. Joe: Operation Blackout (2020) su Switch, PS4, Xbox One e PC.</CustomColDescription>
+
+<CustomColDescription lang="pt">G.I. Joe é uma coleção de jogos baseada na franquia militar americana de figuras de ação da Hasbro, abrangendo vários estilos mas sendo mais conhecida pelos seus anos 8-bit e arcade. Entre os títulos mais marcantes estão G.I. Joe: A Real American Hero (1985) no Apple II e Commodore 64, G.I. Joe (1991) e G.I. Joe: The Atlantis Factor (1992) na NES, o rail shooter de arcade G.I. Joe (1992) da Konami, e muito mais tarde G.I. Joe: The Rise of Cobra (2009) na PS2, PS3, PSP, Wii, Xbox 360 e DS, seguido por G.I. Joe: Operation Blackout (2020) na Switch, PS4, Xbox One e PC.</CustomColDescription>
+
+<CustomColDescription lang="de">G.I. Joe ist eine Spielesammlung auf Basis von Hasbros amerikanischer Militär-Actionfiguren-Marke, die mehrere Stile umfasst, aber vor allem für ihre 8-Bit- und Arcade-Jahre bekannt ist. Zu den markanten Titeln zählen G.I. Joe: A Real American Hero (1985) für Apple II und Commodore 64, G.I. Joe (1991) und G.I. Joe: The Atlantis Factor (1992) auf NES, Konamis Arcade-Rail-Shooter G.I. Joe (1992) sowie deutlich später G.I. Joe: The Rise of Cobra (2009) auf PS2, PS3, PSP, Wii, Xbox 360 und DS, gefolgt von G.I. Joe: Operation Blackout (2020) auf Switch, PS4, Xbox One und PC.</CustomColDescription>
+
+<CustomColDescription lang="ru">G.I. Joe - это игровая коллекция, основанная на американской военной франшизе фигурок Hasbro, охватывающая несколько жанров, но лучше всего известная по своим 8-битным и аркадным годам. Среди заметных игр - G.I. Joe: A Real American Hero (1985) для Apple II и Commodore 64, G.I. Joe (1991) и G.I. Joe: The Atlantis Factor (1992) для NES, аркадный rail shooter G.I. Joe (1992) от Konami, а much later G.I. Joe: The Rise of Cobra (2009) для PS2, PS3, PSP, Wii, Xbox 360 и DS, за которым последовала G.I. Joe: Operation Blackout (2020) для Switch, PS4, Xbox One и PC.</CustomColDescription>
+
+<CustomColDescription lang="pl">G.I. Joe to kolekcja gier oparta na amerykańskiej militarnej marce figurek akcji Hasbro, obejmująca kilka stylów, ale najbardziej kojarzona z erą 8-bit i automatów. Do ważniejszych tytułów należą G.I. Joe: A Real American Hero (1985) na Apple II i Commodore 64, G.I. Joe (1991) i G.I. Joe: The Atlantis Factor (1992) na NES, arcade'owy rail shooter G.I. Joe (1992) od Konami, a znacznie później G.I. Joe: The Rise of Cobra (2009) na PS2, PS3, PSP, Wii, Xbox 360 i DS, po którym ukazało się G.I. Joe: Operation Blackout (2020) na Switch, PS4, Xbox One i PC.</CustomColDescription>
+
+<CustomColDescription lang="nl">G.I. Joe is een gamecollectie gebaseerd op Hasbro's Amerikaanse militaire actionfigurefranchise, met meerdere stijlen maar vooral bekend om zijn 8-bit- en arcadejaren. Opvallende titels zijn onder meer G.I. Joe: A Real American Hero (1985) op Apple II en Commodore 64, G.I. Joe (1991) en G.I. Joe: The Atlantis Factor (1992) op NES, Konami's arcade rail shooter G.I. Joe (1992), en veel later G.I. Joe: The Rise of Cobra (2009) op PS2, PS3, PSP, Wii, Xbox 360 en DS, gevolgd door G.I. Joe: Operation Blackout (2020) op Switch, PS4, Xbox One en PC.</CustomColDescription>
+
+<CustomColDescription lang="ja">G.I. Joeは、Hasbroのアメリカ軍事アクションフィギュア作品をもとにしたゲームコレクションで、複数のジャンルにまたがりながらも、とくに8-bit期とアーケード期でよく知られています。代表作にはApple IIとCommodore 64のG.I. Joe: A Real American Hero (1985)、NESのG.I. Joe (1991) とG.I. Joe: The Atlantis Factor (1992)、KonamiによるアーケードのレールシューターG.I. Joe (1992)、そしてかなり後年のPS2、PS3、PSP、Wii、Xbox 360、DS向けG.I. Joe: The Rise of Cobra (2009) や、Switch、PS4、Xbox One、PC向けG.I. Joe: Operation Blackout (2020) があります。</CustomColDescription>
+
+</variables>
+</theme>

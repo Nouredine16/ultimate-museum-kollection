@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Boogerman</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Interplay Productions</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Boogerman is a platform game line created by Interplay Productions, first released in 1994 on Sega Genesis and later adapted to Super Nintendo in 1995. It is mainly remembered as a gross-out mascot platformer from the 16-bit era rather than a large long-running franchise.
+
+The collection is centered on Boogerman: A Pick and Flick Adventure, with later re-releases such as the Wii Virtual Console version extending its availability beyond the original 16-bit hardware. The game is especially known for its crude humor, side-scrolling platform action, and unusual hero, making the Genesis and Super Nintendo versions the key releases associated with the name.</CustomColDescription>
+
+<CustomColDescription lang="pl">Boogerman to linia gier platformowych stworzona przez Interplay Productions, zapoczątkowana w 1994 roku na Sega Genesis, a następnie przeniesiona na Super Nintendo w 1995 roku. Jest ona pamiętana głównie jako obrzydliwie humorystyczna platformówka-maskotka z ery 16-bitowej, a nie jako duża, długotrwała seria.
+
+Kolekcja skupia się wokół Boogerman: A Pick and Flick Adventure, a późniejsze wznowienia, takie jak wersja na Wii Virtual Console, przedłużyły jej dostępność poza oryginalnym sprzętem 16-bitowym. Gra jest szczególnie znana z prymitywnego humoru, bocznie przewijanej akcji platformowej i nietypowego bohatera.</CustomColDescription>
+
+<CustomColDescription lang="ru">Boogerman - это линия платформенных игр, созданная Interplay Productions и впервые выпущенная в 1994 году на Sega Genesis, а затем перенесённая на Super Nintendo в 1995 году. Она в основном запомнилась как грубоватый и намеренно отвратительный mascot-платформер 16-битной эпохи, а не как большая долгоиграющая франшиза.
+
+Коллекция сосредоточена вокруг Boogerman: A Pick and Flick Adventure, а более поздние переиздания, такие как версия для Wii Virtual Console, продлили её доступность за пределами оригинального 16-битного железа. Игра особенно известна своим грубым юмором, сайд-скроллинговым платформенным экшеном и необычным героем.</CustomColDescription>
+
+<CustomColDescription lang="es">Boogerman es una línea de juegos de plataformas creada por Interplay Productions, lanzada por primera vez en 1994 para Sega Genesis y adaptada después a Super Nintendo en 1995. Se recuerda sobre todo como un plataformas de mascota escatológico de la era de los 16 bits, más que como una gran franquicia de larga duración.
+
+La colección se centra en Boogerman: A Pick and Flick Adventure, y relanzamientos posteriores como la versión de Wii Virtual Console ampliaron su disponibilidad más allá del hardware original de 16 bits. El juego es especialmente conocido por su humor grosero, su acción de plataformas con desplazamiento lateral y su protagonista poco común.</CustomColDescription>
+
+<CustomColDescription lang="de">Boogerman ist eine Plattformspielreihe von Interplay Productions, die 1994 zuerst für Sega Genesis erschien und 1995 auf Super Nintendo umgesetzt wurde. Sie wird vor allem als ekelhafter Maskottchen-Plattformer der 16-Bit-Ära erinnert und nicht als große langlebige Franchise.
+
+Die Sammlung dreht sich um Boogerman: A Pick and Flick Adventure, wobei spätere Neuveröffentlichungen wie die Wii-Virtual-Console-Version die Verfügbarkeit über die ursprüngliche 16-Bit-Hardware hinaus erweiterten. Das Spiel ist besonders für seinen derben Humor, seine seitlich scrollende Plattform-Action und seinen ungewöhnlichen Helden bekannt.</CustomColDescription>
+
+<CustomColDescription lang="fr">Boogerman est une ligne de jeux de plateforme créée par Interplay Productions, sortie pour la première fois en 1994 sur Sega Genesis puis adaptée sur Super Nintendo en 1995. Elle reste surtout connue comme une plateforme grotesque et humoristique de l'ère 16 bits plutôt que comme une grande franchise de longue durée.
+
+La collection est centrée sur Boogerman: A Pick and Flick Adventure, avec des rééditions ultérieures comme la version Wii Virtual Console qui ont prolongé sa disponibilité au-delà du matériel 16 bits d'origine. Le jeu est surtout connu pour son humour vulgaire, son action de plateforme en défilement horizontal et son héros inhabituel.</CustomColDescription>
+
+<CustomColDescription lang="it">Boogerman è una linea di giochi platform creata da Interplay Productions, uscita per la prima volta nel 1994 su Sega Genesis e poi adattata per Super Nintendo nel 1995. È ricordata soprattutto come un platform mascotte volutamente disgustoso dell'era a 16 bit, più che come una grande serie di lunga durata.
+
+La raccolta è centrata su Boogerman: A Pick and Flick Adventure, con successive riedizioni come la versione per Wii Virtual Console che ne hanno esteso la disponibilità oltre l'hardware originale a 16 bit. Il gioco è particolarmente noto per il suo umorismo rozzo, l'azione platform a scorrimento laterale e il protagonista insolito.</CustomColDescription>
+
+<CustomColDescription lang="pt">Boogerman é uma linha de jogos de plataformas criada pela Interplay Productions, lançada pela primeira vez em 1994 para Sega Genesis e depois adaptada para Super Nintendo em 1995. É lembrada principalmente como um plataformas de mascote escatológico da era 16-bit, mais do que como uma grande franquia de longa duração.
+
+A coleção é centrada em Boogerman: A Pick and Flick Adventure, com relançamentos posteriores como a versão do Wii Virtual Console ampliando sua disponibilidade para além do hardware original de 16 bits. O jogo é especialmente conhecido pelo humor grosseiro, pela ação de plataformas com deslocamento lateral e pelo herói incomum.</CustomColDescription>
+
+<CustomColDescription lang="nl">Boogerman is een platformspellijn gemaakt door Interplay Productions, voor het eerst uitgebracht in 1994 op Sega Genesis en later aangepast voor Super Nintendo in 1995. Het wordt vooral herinnerd als een viezige mascotte-platformgame uit het 16-bit-tijdperk, en niet als een grote langlopende franchise.
+
+De collectie draait om Boogerman: A Pick and Flick Adventure, waarbij latere heruitgaven zoals de Wii Virtual Console-versie de beschikbaarheid verlengden voorbij de oorspronkelijke 16-bit-hardware. De game staat vooral bekend om zijn grove humor, zijwaarts scrollende platformactie en ongebruikelijke held.</CustomColDescription>
+
+<CustomColDescription lang="ja">Boogermanは、Interplay Productionsによって作られたプラットフォームゲーム作品群で、1994年にSega Genesisで最初に発売され、その後1995年にSuper Nintendoへ移植されました。大きく長く続いたシリーズというより、16ビット時代の下品でコミカルなマスコット系プラットフォーム作品として主に記憶されています。
+
+このコレクションの中心はBoogerman: A Pick and Flick Adventureであり、Wii Virtual Console版のような後年の再配信によって、オリジナルの16ビット機以外でも遊べるようになりました。作品は、下品なユーモア、横スクロールのプラットフォームアクション、そして風変わりな主人公で特に知られています。</CustomColDescription>
+
+</variables>
+</theme>

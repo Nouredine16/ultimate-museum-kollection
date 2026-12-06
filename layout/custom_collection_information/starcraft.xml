@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>StarCraft</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Blizzard Entertainment</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>StarCraft is Blizzard Entertainment’s real-time strategy series, built around the war between Terrans, Zerg and Protoss in the Koprulu sector. It began with StarCraft (1998, Windows), then became a major PC strategy landmark with StarCraft: Brood War (1998, Windows) and StarCraft II: Wings of Liberty (2010, Windows).
+
+The series expanded through StarCraft II: Heart of the Swarm (2013, Windows) and StarCraft II: Legacy of the Void (2015, Windows), keeping the same asymmetric faction design while pushing the story and competitive play further. These games helped define StarCraft as both a campaign-driven science-fiction RTS and one of the central names in esports.
+
+More recently, StarCraft: Remastered (2017, Windows) brought back the original game and Brood War with updated visuals and modern online features rather than creating a new sequel. More than a long list of separate sub-series, StarCraft is mainly defined by the original 1998 game, Brood War and the StarCraft II trilogy.</CustomColDescription>
+
+<CustomColDescription lang="fr">StarCraft est la série de stratégie en temps réel de Blizzard Entertainment, construite autour de la guerre entre les Terrans, les Zergs et les Protoss dans le secteur de Koprulu. Elle a commencé avec StarCraft (1998, Windows), puis est devenue un repère majeur de la stratégie sur PC avec StarCraft: Brood War (1998, Windows) et StarCraft II: Wings of Liberty (2010, Windows).
+
+La série s’est développée avec StarCraft II: Heart of the Swarm (2013, Windows) et StarCraft II: Legacy of the Void (2015, Windows), en conservant le même design asymétrique des factions tout en poussant plus loin l’histoire et la compétition. Ces jeux ont contribué à définir StarCraft à la fois comme un RTS de science-fiction centré sur la campagne et comme l’un des noms majeurs de l’esport.
+
+Plus récemment, StarCraft: Remastered (2017, Windows) a ramené le jeu original et Brood War avec des visuels mis à jour et des fonctions en ligne modernes plutôt que de créer une nouvelle suite. Plus qu’une longue liste de sous-séries distinctes, StarCraft reste surtout défini par le jeu original de 1998, Brood War et la trilogie StarCraft II.</CustomColDescription>
+
+<CustomColDescription lang="es">StarCraft es la serie de estrategia en tiempo real de Blizzard Entertainment, construida alrededor de la guerra entre Terran, Zerg y Protoss en el sector Koprulu. Comenzó con StarCraft (1998, Windows), y luego se convirtió en una referencia mayor de la estrategia en PC con StarCraft: Brood War (1998, Windows) y StarCraft II: Wings of Liberty (2010, Windows).
+
+La serie se expandió con StarCraft II: Heart of the Swarm (2013, Windows) y StarCraft II: Legacy of the Void (2015, Windows), manteniendo el mismo diseño asimétrico de facciones mientras llevaba más lejos la historia y el juego competitivo. Estos títulos ayudaron a definir StarCraft tanto como un RTS de ciencia ficción centrado en la campaña como uno de los nombres centrales de los esports.
+
+Más recientemente, StarCraft: Remastered (2017, Windows) recuperó el juego original y Brood War con gráficos actualizados y funciones en línea modernas en lugar de crear una nueva secuela. Más que una larga lista de subseries separadas, StarCraft queda definido sobre todo por el juego original de 1998, Brood War y la trilogía de StarCraft II.</CustomColDescription>
+
+<CustomColDescription lang="it">StarCraft è la serie di strategia in tempo reale di Blizzard Entertainment, costruita attorno alla guerra tra Terran, Zerg e Protoss nel settore Koprulu. Iniziň con StarCraft (1998, Windows), poi divenne un grande punto di riferimento della strategia su PC con StarCraft: Brood War (1998, Windows) e StarCraft II: Wings of Liberty (2010, Windows).
+
+La serie si ampliò con StarCraft II: Heart of the Swarm (2013, Windows) e StarCraft II: Legacy of the Void (2015, Windows), mantenendo lo stesso design asimmetrico delle fazioni mentre spingeva più avanti la storia e il gioco competitivo. Questi titoli hanno contribuito a definire StarCraft sia come RTS fantascientifico guidato dalla campagna sia come uno dei nomi centrali degli esports.
+
+Più recentemente, StarCraft: Remastered (2017, Windows) ha riportato il gioco originale e Brood War con grafica aggiornata e funzioni online moderne invece di creare un nuovo seguito. Più che una lunga lista di sotto-serie separate, StarCraft resta definito soprattutto dal gioco originale del 1998, da Brood War e dalla trilogia di StarCraft II.</CustomColDescription>
+
+<CustomColDescription lang="pt">StarCraft é a série de estratégia em tempo real da Blizzard Entertainment, construída em torno da guerra entre Terrans, Zerg e Protoss no setor Koprulu. Começou com StarCraft (1998, Windows), e depois tornou-se uma grande referência da estratégia no PC com StarCraft: Brood War (1998, Windows) e StarCraft II: Wings of Liberty (2010, Windows).
+
+A série expandiu-se com StarCraft II: Heart of the Swarm (2013, Windows) e StarCraft II: Legacy of the Void (2015, Windows), mantendo o mesmo design assimétrico das facções enquanto levava mais longe a história e o jogo competitivo. Estes jogos ajudaram a definir StarCraft tanto como um RTS de ficção científica centrado na campanha como um dos nomes centrais dos esports.
+
+Mais recentemente, StarCraft: Remastered (2017, Windows) trouxe de volta o jogo original e Brood War com visuais atualizados e funcionalidades online modernas em vez de criar uma nova sequela. Mais do que uma longa lista de sub-séries separadas, StarCraft é sobretudo definido pelo jogo original de 1998, por Brood War e pela trilogia StarCraft II.</CustomColDescription>
+
+<CustomColDescription lang="de">StarCraft ist die Echtzeitstrategie-Reihe von Blizzard Entertainment, die um den Krieg zwischen Terranern, Zerg und Protoss im Koprulu-Sektor aufgebaut ist. Sie begann mit StarCraft (1998, Windows) und wurde dann mit StarCraft: Brood War (1998, Windows) und StarCraft II: Wings of Liberty (2010, Windows) zu einem der großen Maßstäbe für PC-Strategie.
+
+Die Reihe wurde mit StarCraft II: Heart of the Swarm (2013, Windows) und StarCraft II: Legacy of the Void (2015, Windows) erweitert und behielt dabei das gleiche asymmetrische Fraktionsdesign, während Geschichte und Wettbewerbsspiel weiter ausgebaut wurden. Diese Spiele halfen dabei, StarCraft sowohl als kampagnengetriebenes Science-Fiction-RTS als auch als einen der zentralen Namen im Esport zu definieren.
+
+Später brachte StarCraft: Remastered (2017, Windows) das Originalspiel und Brood War mit aktualisierter Optik und modernen Online-Funktionen zurück, statt eine neue Fortsetzung zu schaffen. Mehr als eine lange Liste getrennter Unterreihen wird StarCraft vor allem durch das Originalspiel von 1998, Brood War und die StarCraft-II-Trilogie definiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">StarCraft - это серия стратегий в реальном времени от Blizzard Entertainment, построенная вокруг войны между Terrans, Zerg и Protoss в секторе Koprulu. Она началась с StarCraft (1998, Windows), а затем стала одним из главных ориентиров PC-стратегий благодаря StarCraft: Brood War (1998, Windows) и StarCraft II: Wings of Liberty (2010, Windows).
+
+Серия расширилась в StarCraft II: Heart of the Swarm (2013, Windows) и StarCraft II: Legacy of the Void (2015, Windows), сохранив тот же асимметричный дизайн фракций и одновременно развив историю и соревновательную сторону. Эти игры помогли определить StarCraft одновременно как научно-фантастическую RTS с сильной кампанией и как одно из центральных имён в esports.
+
+Позже StarCraft: Remastered (2017, Windows) вернула оригинальную игру и Brood War с обновлённой графикой и современными онлайн-возможностями вместо создания нового продолжения. Больше чем длинный список отдельных подсерий, StarCraft определяется прежде всего оригинальной игрой 1998 года, Brood War и трилогией StarCraft II.</CustomColDescription>
+
+<CustomColDescription lang="pl">StarCraft to seria strategii czasu rzeczywistego od Blizzard Entertainment, zbudowana wokół wojny między Terranami, Zergami i Protossami w sektorze Koprulu. Zaczęła się od StarCraft (1998, Windows), a następnie stała się jednym z najważniejszych punktów odniesienia dla strategii na PC dzięki StarCraft: Brood War (1998, Windows) i StarCraft II: Wings of Liberty (2010, Windows).
+
+Seria rozwinęła się wraz z StarCraft II: Heart of the Swarm (2013, Windows) i StarCraft II: Legacy of the Void (2015, Windows), zachowując ten sam asymetryczny projekt frakcji, a jednocześnie rozwijając fabułę i rozgrywkę rywalizacyjną. Gry te pomogły zdefiniować StarCraft zarówno jako fabularne science fiction RTS, jak i jedną z centralnych nazw w esports.
+
+Później StarCraft: Remastered (2017, Windows) przywróciło oryginalną grę i Brood War z odświeżoną oprawą oraz nowoczesnymi funkcjami online zamiast tworzyć nową kontynuację. Bardziej niż długa lista oddzielnych podserii, StarCraft definiują przede wszystkim oryginalna gra z 1998 roku, Brood War i trylogia StarCraft II.</CustomColDescription>
+
+<CustomColDescription lang="ja">StarCraftは、Koprulu宙域を舞台にTerrans、Zerg、Protossの戦争を描くBlizzard Entertainmentのリアルタイムストラテジーシリーズです。StarCraft (1998, Windows) から始まり、その後は StarCraft: Brood War (1998, Windows) と StarCraft II: Wings of Liberty (2010, Windows) によって、PCストラテジーを代表する存在になりました。
+
+シリーズはさらに StarCraft II: Heart of the Swarm (2013, Windows) と StarCraft II: Legacy of the Void (2015, Windows) へと広がり、同じ非対称型の勢力設計を保ちながら、物語と競技性をさらに押し進めました。これらの作品によって、StarCraftはキャンペーン重視のSF RTSであると同時に、esportsの中心的存在のひとつとしても定義されるようになりました。
+
+その後、StarCraft: Remastered (2017, Windows) は、新作続編ではなく、オリジナル作品と Brood War をビジュアル刷新と現代的なオンライン機能付きで復活させました。StarCraftは、多数の別系統作品群というより、1998年の初代、Brood War、そして StarCraft II 三部作によって主に特徴づけられています。</CustomColDescription>
+
+</variables>
+</theme>

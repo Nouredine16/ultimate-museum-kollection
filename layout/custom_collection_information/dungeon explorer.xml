@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dungeon Explorer</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<!-- English, by default -->
+<CustomColDescription>Dungeon Explorer is an action role-playing series created by Atlus, blending hack-and-slash combat with dungeon exploration and cooperative multiplayer. It debuted with Dungeon Explorer (1989, PC Engine), where up to five players could adventure together using the Multitap accessory.
+
+The series continued with Dungeon Explorer II (1993, PC Engine CD), featuring a darker fantasy setting and expanded character classes. Later entries included Dungeon Explorer (1995, Super Famicom) by SETA and Dungeon Explorer: Warriors of Ancient Arts (2007, PSP) by Hudson Soft, each offering a different interpretation of the original formula.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Dungeon Explorer est une série d'action-RPG créée par Atlus, mêlant combats hack-and-slash, exploration de donjons et coopération en multijoueur. Elle débute avec Dungeon Explorer (1989, PC Engine), où jusqu'à cinq joueurs peuvent partir à l'aventure grâce à l'accessoire Multitap.
+
+La série se poursuit avec Dungeon Explorer II (1993, PC Engine CD), qui propose un univers plus sombre et davantage de classes de personnages. Les épisodes suivants incluent Dungeon Explorer (1995, Super Famicom) par SETA et Dungeon Explorer: Warriors of Ancient Arts (2007, PSP) par Hudson Soft, chacun réinterprétant la formule originale.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Dungeon Explorer es una serie de juegos de rol de acción creada por Atlus, que combina combates hack-and-slash, exploración de mazmorras y modo cooperativo. Debutó con Dungeon Explorer (1989, PC Engine), donde hasta cinco jugadores podían aventurarse juntos mediante el accesorio Multitap.
+
+La serie continuó con Dungeon Explorer II (1993, PC Engine CD), que ofrecía una ambientación más oscura y más clases de personajes. Las entregas posteriores incluyen Dungeon Explorer (1995, Super Famicom) de SETA y Dungeon Explorer: Warriors of Ancient Arts (2007, PSP) de Hudson Soft, cada una con una interpretación diferente de la fórmula original.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Dungeon Explorer è una serie di giochi di ruolo d'azione creata da Atlus, che unisce combattimenti hack-and-slash, esplorazione di dungeon e modalità cooperativa. Ha debuttato con Dungeon Explorer (1989, PC Engine), dove fino a cinque giocatori potevano affrontare l'avventura insieme grazie all'accessorio Multitap.
+
+La serie è proseguita con Dungeon Explorer II (1993, PC Engine CD), caratterizzato da un'ambientazione più oscura e da un numero maggiore di classi. I capitoli successivi comprendono Dungeon Explorer (1995, Super Famicom) di SETA e Dungeon Explorer: Warriors of Ancient Arts (2007, PSP) di Hudson Soft, ciascuno con una propria interpretazione della formula originale.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Dungeon Explorer é uma série de RPG de ação criada pela Atlus, combinando combates hack-and-slash, exploração de masmorras e modo cooperativo. Estreou com Dungeon Explorer (1989, PC Engine), permitindo que até cinco jogadores jogassem juntos usando o acessório Multitap.
+
+A série continuou com Dungeon Explorer II (1993, PC Engine CD), trazendo um cenário mais sombrio e mais classes de personagens. As entradas posteriores incluem Dungeon Explorer (1995, Super Famicom) da SETA e Dungeon Explorer: Warriors of Ancient Arts (2007, PSP) da Hudson Soft, cada uma oferecendo uma interpretação diferente da fórmula original.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Dungeon Explorer ist eine von Atlus entwickelte Action-Rollenspielreihe, die Hack-and-Slash-Kämpfe, Dungeon-Erkundung und kooperativen Mehrspielermodus verbindet. Sie begann mit Dungeon Explorer (1989, PC Engine), bei dem dank des Multitap-Zubehörs bis zu fünf Spieler gemeinsam spielen konnten.
+
+Die Reihe wurde mit Dungeon Explorer II (1993, PC Engine CD) fortgesetzt, das eine düsterere Fantasy-Welt und mehr Charakterklassen bot. Spätere Titel waren Dungeon Explorer (1995, Super Famicom) von SETA und Dungeon Explorer: Warriors of Ancient Arts (2007, PSP) von Hudson Soft, die die ursprüngliche Formel jeweils unterschiedlich interpretierten.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Dungeon Explorer — серия ролевых экшенов, созданная Atlus, сочетающая бои в стиле hack-and-slash, исследование подземелий и кооперативный режим. Она дебютировала с Dungeon Explorer (1989, PC Engine), где благодаря аксессуару Multitap могли играть до пяти человек одновременно.
+
+Серия получила продолжение в Dungeon Explorer II (1993, PC Engine CD), предложившем более мрачный мир и расширенный выбор классов. Позднее вышли Dungeon Explorer (1995, Super Famicom) от SETA и Dungeon Explorer: Warriors of Ancient Arts (2007, PSP) от Hudson Soft, каждая из которых по-своему развивала оригинальную концепцию.</CustomColDescription>
+
+</variables>
+</theme>
+

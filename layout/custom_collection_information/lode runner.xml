@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Lode Runner</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Broderbund</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Lode Runner is a landmark puzzle-platform series created by Doug Smith and first published by Broderbund in 1983. Built around ladder climbing, digging traps and enemy avoidance, it became one of the early genre classics, with the original Lode Runner (1983) appearing on Apple II, Atari 8-bit, Commodore 64, VIC-20 and PC, then expanding through key versions such as the arcade Lode Runner (1984), Championship Lode Runner (1984) and the Famicom/NES adaptations by Hudson Soft.
+
+The series stayed active through remakes and sequels rather than one continuous platform line, notably Lode Runner: The Legend Returns (1994) on DOS, Mac, PlayStation and Saturn. A notable detail is that the original game was one of the earliest to include a level editor, which became a major part of its identity from the start.</CustomColDescription>
+
+<CustomColDescription lang="fr">Lode Runner est une série majeure de puzzle-platform créée par Doug Smith et d’abord publiée par Broderbund en 1983. Construite autour des échelles, du creusement de pièges et de l’évitement des ennemis, elle est devenue l’un des premiers classiques du genre, avec Lode Runner (1983) sur Apple II, Atari 8-bit, Commodore 64, VIC-20 et PC, avant de s’étendre avec des versions importantes comme l’arcade Lode Runner (1984), Championship Lode Runner (1984) et les adaptations Famicom/NES de Hudson Soft.
+
+La série est restée active à travers des remakes et des suites plutôt qu’une seule lignée continue, notamment Lode Runner: The Legend Returns (1994) sur DOS, Mac, PlayStation et Saturn. Un point notable est que le jeu original fut l’un des plus anciens à proposer un éditeur de niveaux, devenu dès le départ un élément central de son identité.</CustomColDescription>
+
+<CustomColDescription lang="es">Lode Runner es una serie histórica de puzzle-platform creada por Doug Smith y publicada por primera vez por Broderbund en 1983. Basada en escaleras, trampas cavadas y evasión de enemigos, se convirtió en uno de los primeros clásicos del género, con el Lode Runner original (1983) en Apple II, Atari 8-bit, Commodore 64, VIC-20 y PC, antes de ampliarse con versiones clave como el arcade Lode Runner (1984), Championship Lode Runner (1984) y las adaptaciones de Famicom/NES de Hudson Soft.
+
+La serie siguió activa mediante remakes y secuelas más que a través de una sola línea continua, en especial Lode Runner: The Legend Returns (1994) en DOS, Mac, PlayStation y Saturn. Un detalle notable es que el juego original fue uno de los primeros en incluir un editor de niveles, algo que se volvió una parte central de su identidad desde el principio.</CustomColDescription>
+
+<CustomColDescription lang="it">Lode Runner è una serie storica di puzzle-platform creata da Doug Smith e pubblicata per la prima volta da Broderbund nel 1983. Basata su scale, trappole scavate e aggiramento dei nemici, divenne uno dei primi classici del genere, con il Lode Runner originale (1983) su Apple II, Atari 8-bit, Commodore 64, VIC-20 e PC, prima di ampliarsi con versioni importanti come l’arcade Lode Runner (1984), Championship Lode Runner (1984) e gli adattamenti Famicom/NES di Hudson Soft.
+
+La serie è rimasta attiva grazie a remake e seguiti più che attraverso una sola linea continua, in particolare Lode Runner: The Legend Returns (1994) su DOS, Mac, PlayStation e Saturn. Un dettaglio notevole è che il gioco originale fu uno dei primi a includere un editor di livelli, diventato subito una parte fondamentale della sua identità.</CustomColDescription>
+
+<CustomColDescription lang="pt">Lode Runner é uma série marcante de puzzle-platform criada por Doug Smith e publicada pela primeira vez pela Broderbund em 1983. Construída em torno de escadas, armadilhas escavadas e evasão de inimigos, tornou-se um dos primeiros clássicos do género, com o Lode Runner original (1983) em Apple II, Atari 8-bit, Commodore 64, VIC-20 e PC, antes de se expandir com versões importantes como o arcade Lode Runner (1984), Championship Lode Runner (1984) e as adaptações de Famicom/NES da Hudson Soft.
+
+A série manteve-se ativa através de remakes e sequelas, em vez de uma única linha contínua, com destaque para Lode Runner: The Legend Returns (1994) em DOS, Mac, PlayStation e Saturn. Um detalhe notável é que o jogo original foi um dos mais antigos a incluir um editor de níveis, algo que se tornou desde o início uma parte central da sua identidade.</CustomColDescription>
+
+<CustomColDescription lang="de">Lode Runner ist eine prägende Puzzle-Platform-Reihe von Doug Smith, die 1983 zuerst von Broderbund veröffentlicht wurde. Mit Leitern, gegrabenen Fallen und dem Ausweichen vor Gegnern wurde sie zu einem frühen Klassiker des Genres. Das originale Lode Runner (1983) erschien für Apple II, Atari 8-bit, Commodore 64, VIC-20 und PC und wurde später durch wichtige Fassungen wie das Arcade-Lode Runner (1984), Championship Lode Runner (1984) und die Famicom/NES-Umsetzungen von Hudson Soft erweitert.
+
+Die Reihe blieb durch Remakes und Fortsetzungen aktiv, statt einer einzigen durchgehenden Plattformlinie zu folgen, besonders mit Lode Runner: The Legend Returns (1994) für DOS, Mac, PlayStation und Saturn. Bemerkenswert ist, dass das Originalspiel zu den frühen Titeln mit integriertem Level-Editor gehörte, der von Anfang an ein zentraler Teil seiner Identität wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Lode Runner - знаковая серия puzzle-platform, созданная Дугом Смитом и впервые изданная Broderbund в 1983 году. Построенная на лестницах, выкапывании ловушек и уклонении от врагов, она стала одной из ранних классик жанра: оригинальная Lode Runner (1983) вышла на Apple II, Atari 8-bit, Commodore 64, VIC-20 и PC, а затем получила важные версии вроде аркадной Lode Runner (1984), Championship Lode Runner (1984) и адаптаций Hudson Soft для Famicom/NES.
+
+Серия оставалась активной за счет ремейков и продолжений, а не одной непрерывной линейки платформ, особенно с Lode Runner: The Legend Returns (1994) на DOS, Mac, PlayStation и Saturn. Примечательно, что оригинальная игра была одной из самых ранних с редактором уровней, и это сразу стало важной частью ее идентичности.</CustomColDescription>
+
+<CustomColDescription lang="pl">Lode Runner to przełomowa seria puzzle-platform stworzona przez Douga Smitha i po raz pierwszy wydana przez Broderbund w 1983 roku. Oparta na wspinaniu się po drabinach, kopaniu pułapek i unikaniu przeciwników, stała się jednym z wczesnych klasyków gatunku. Oryginalne Lode Runner (1983) ukazało się na Apple II, Atari 8-bit, Commodore 64, VIC-20 i PC, a potem doczekało się ważnych wersji, takich jak arcade’owe Lode Runner (1984), Championship Lode Runner (1984) i adaptacje Famicom/NES od Hudson Soft.
+
+Seria pozostawała aktywna dzięki remake’om i kontynuacjom, a nie jednej ciągłej linii platform, szczególnie za sprawą Lode Runner: The Legend Returns (1994) na DOS, Mac, PlayStation i Saturn. Warto dodać, że oryginalna gra była jedną z najwcześniejszych z edytorem poziomów, który od początku stał się ważną częścią jej tożsamości.</CustomColDescription>
+
+<CustomColDescription lang="ja">Lode Runnerは、Doug Smithが手がけ、1983年にBroderbundから最初に発売された代表的なパズルプラットフォームシリーズです。はしご移動、穴を掘って罠を作る仕組み、敵をかわすゲーム性によって初期ジャンルの古典となり、オリジナルのLode Runner (1983) はApple II、Atari 8-bit、Commodore 64、VIC-20、PCで展開され、その後はアーケード版Lode Runner (1984)、Championship Lode Runner (1984)、Hudson SoftによるFamicom/NES版へと広がりました。
+
+シリーズはひとつの連続したプラットフォーム路線ではなく、リメイクや続編によって存続し、とくにLode Runner: The Legend Returns (1994) がDOS、Mac、PlayStation、Saturnで展開されました。特筆すべき点として、オリジナル作はごく初期からレベルエディタを備えた作品のひとつであり、それがシリーズの個性を形作る大きな要素になりました。</CustomColDescription>
+
+</variables>
+</theme>

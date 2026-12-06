@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Ori</CustomColName>
+
+<CustomColReleaseDate>2015</CustomColReleaseDate>
+
+<CustomColManufacturer>Moon Studios</CustomColManufacturer>
+
+<CustomColRegion>at</CustomColRegion>
+
+<CustomColDescription>Ori is a fantasy platform-adventure line built around hand-painted visuals, metroidvania exploration, and an emotional, wordless tone rather than mascot-style action. Created by Moon Studios, it became one of Microsoft’s most acclaimed modern platform series through its focus on fluid movement, atmospheric world design, and a stronger narrative feel than most games in the genre.
+
+Its main titles are Ori and the Blind Forest (2015, Windows / Xbox One, later Switch) and Ori and the Will of the Wisps (2020, Windows / Xbox One, later Switch / Xbox Series X|S). The first game established the series, while Will of the Wisps is the larger and more polished follow-up that defines its later peak.</CustomColDescription>
+
+<CustomColDescription lang="fr">Ori est une série de plateforme-aventure fantasy construite autour de visuels peints à la main, d’une exploration de type metroidvania, et d’un ton émotionnel presque sans paroles plutôt que d’une action de type mascotte. Créée par Moon Studios, elle est devenue l’une des séries de plateformes modernes les plus acclamées liées à Microsoft grâce à son accent sur la fluidité du déplacement, l’atmosphère du monde, et une dimension narrative plus marquée que dans la plupart des jeux du genre.
+
+Ses principaux titres sont Ori and the Blind Forest (2015, Windows / Xbox One, puis Switch) et Ori and the Will of the Wisps (2020, Windows / Xbox One, puis Switch / Xbox Series X|S). Le premier jeu a posé les bases de la série, tandis que Will of the Wisps en représente la suite plus vaste et plus aboutie, et son sommet ultérieur.</CustomColDescription>
+
+<CustomColDescription lang="es">Ori es una serie de plataformas y aventura fantástica construida en torno a gráficos pintados a mano, exploración de tipo metroidvania y un tono emocional casi sin palabras, más que a una acción de estilo mascota. Creada por Moon Studios, se convirtió en una de las series modernas de plataformas más aclamadas asociadas a Microsoft gracias a su énfasis en el movimiento fluido, el diseño atmosférico del mundo y una dimensión narrativa más marcada que en la mayoría de los juegos del género.
+
+Sus títulos principales son Ori and the Blind Forest (2015, Windows / Xbox One, más tarde Switch) y Ori and the Will of the Wisps (2020, Windows / Xbox One, más tarde Switch / Xbox Series X|S). El primer juego estableció la serie, mientras que Will of the Wisps es la secuela más amplia y más pulida que define su punto más alto posterior.</CustomColDescription>
+
+<CustomColDescription lang="it">Ori è una serie fantasy di platform-avventura costruita attorno a visuali dipinte a mano, esplorazione in stile metroidvania e un tono emotivo quasi senza parole, più che a un’azione in stile mascotte. Creata da Moon Studios, è diventata una delle serie platform moderne più acclamate legate a Microsoft grazie alla sua enfasi sul movimento fluido, sul world design atmosferico e su una dimensione narrativa più forte rispetto alla maggior parte dei giochi del genere.
+
+I suoi titoli principali sono Ori and the Blind Forest (2015, Windows / Xbox One, poi Switch) e Ori and the Will of the Wisps (2020, Windows / Xbox One, poi Switch / Xbox Series X|S). Il primo gioco ha fondato la serie, mentre Will of the Wisps è il seguito più ampio e rifinito che ne definisce il successivo apice.</CustomColDescription>
+
+<CustomColDescription lang="pt">Ori é uma série de plataforma-aventura fantástica construída em torno de visuais pintados à mão, exploração metroidvania e um tom emocional quase sem palavras, mais do que de uma ação em estilo mascote. Criada pela Moon Studios, tornou-se uma das séries modernas de plataformas mais aclamadas ligadas à Microsoft graças ao seu foco no movimento fluido, no design atmosférico do mundo e numa dimensão narrativa mais forte do que na maioria dos jogos do género.
+
+Os seus títulos principais são Ori and the Blind Forest (2015, Windows / Xbox One, mais tarde Switch) e Ori and the Will of the Wisps (2020, Windows / Xbox One, mais tarde Switch / Xbox Series X|S). O primeiro jogo estabeleceu a série, enquanto Will of the Wisps é a sequela maior e mais polida que define o seu pico posterior.</CustomColDescription>
+
+<CustomColDescription lang="de">Ori ist eine Fantasy-Platform-Adventure-Reihe, die auf handgemalte Grafik, Metroidvania-Erkundung und einen emotionalen, fast wortlosen Ton statt auf maskottchenhafte Action setzt. Entwickelt von Moon Studios, wurde sie durch ihren Fokus auf flüssige Bewegung, atmosphärisches Weltdesign und ein stärkeres erzählerisches Gefühl als die meisten Spiele des Genres zu einer der meistgelobten modernen Platform-Serien im Umfeld von Microsoft.
+
+Zu den Haupttiteln gehören Ori and the Blind Forest (2015, Windows / Xbox One, später Switch) und Ori and the Will of the Wisps (2020, Windows / Xbox One, später Switch / Xbox Series X|S). Das erste Spiel begründete die Reihe, während Will of the Wisps als größere und ausgefeiltere Fortsetzung ihren späteren Höhepunkt markiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Ori - это фэнтезийная серия платформенных приключений, построенная вокруг рисованной вручную графики, metroidvania-исследования и эмоционального почти безмолвного тона, а не вокруг действия в духе маскотов. Созданная Moon Studios, она стала одной из самых признанных современных платформенных серий, связанных с Microsoft, благодаря акценту на плавном движении, атмосферном дизайне мира и более сильной повествовательной стороне, чем у большинства игр жанра.
+
+Её главные игры - Ori and the Blind Forest (2015, Windows / Xbox One, позже Switch) и Ori and the Will of the Wisps (2020, Windows / Xbox One, позже Switch / Xbox Series X|S). Первая игра заложила основу серии, тогда как Will of the Wisps стала более крупным и более отполированным продолжением, определившим её последующий пик.</CustomColDescription>
+
+<CustomColDescription lang="pl">Ori to fantastyczna seria platformowo-przygodowa oparta na ręcznie malowanej oprawie, eksploracji w stylu metroidvania i emocjonalnym, niemal bezsłownym tonie zamiast akcji w stylu maskotkowym. Stworzona przez Moon Studios, stała się jedną z najbardziej cenionych nowoczesnych serii platformowych związanych z Microsoftem dzięki naciskowi na płynny ruch, atmosferyczny projekt świata i silniejsze poczucie narracji niż w większości gier tego gatunku.
+
+Jej główne tytuły to Ori and the Blind Forest (2015, Windows / Xbox One, później Switch) oraz Ori and the Will of the Wisps (2020, Windows / Xbox One, później Switch / Xbox Series X|S). Pierwsza gra ustanowiła serię, podczas gdy Will of the Wisps jest większą i bardziej dopracowaną kontynuacją, która wyznacza jej późniejszy szczyt.</CustomColDescription>
+
+<CustomColDescription lang="ja">Oriは、マスコット系のアクションではなく、手描き風のビジュアル、metroidvania型の探索、そしてほとんど言葉に頼らない感情的な雰囲気を軸にしたファンタジー系プラットフォームアドベンチャーシリーズです。Moon Studiosによって生み出され、流れるような移動、空気感の強い世界設計、そして同ジャンルの多くの作品よりも強い物語性によって、Microsoft系の現代プラットフォーム作品の中でも特に高く評価されるシリーズになりました。
+
+主な作品は、Ori and the Blind Forest (2015, Windows / Xbox One, 後に Switch) と Ori and the Will of the Wisps (2020, Windows / Xbox One, 後に Switch / Xbox Series X|S) です。初代作がシリーズの土台を築き、Will of the Wispsはより大規模で完成度の高い続編として、その後の到達点を示しています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Skweek</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Loriciels</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Skweek is a French puzzle-action series created by Loriciels, built around recolouring tiled stages while avoiding monsters and traps. It began with Skweek (1989, Amiga, Atari ST, Amstrad CPC), later adapted to PC Engine and Game Gear.
+
+The collection is mainly defined by Skweek and Super Skweek (1991, Amiga, Atari ST, Amstrad CPC, Lynx, Game Gear, PC Engine, DOS), which expanded the formula with more levels, hazards, and power-ups. It remains a short but distinctive European micro-era series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Skweek est une série française de puzzle-action créée par Loriciels, construite autour de niveaux à recolorer tout en évitant monstres et pièges. Elle débute avec Skweek (1989, Amiga, Atari ST, Amstrad CPC), puis est adaptée sur PC Engine et Game Gear.
+
+La collection repose surtout sur Skweek et Super Skweek (1991, Amiga, Atari ST, Amstrad CPC, Lynx, Game Gear, PC Engine, DOS), qui développent la formule avec davantage de niveaux, de dangers et de bonus. Elle reste une courte mais marquante série de l'ère micro européenne.</CustomColDescription>
+
+<CustomColDescription lang="es">Skweek es una serie francesa de puzzle-action creada por Loriciels, construida en torno a recolorear escenarios de baldosas mientras se evitan monstruos y trampas. Comenzó con Skweek (1989, Amiga, Atari ST, Amstrad CPC), y más tarde fue adaptado a PC Engine y Game Gear.
+
+La colección está definida sobre todo por Skweek y Super Skweek (1991, Amiga, Atari ST, Amstrad CPC, Lynx, Game Gear, PC Engine, DOS), que ampliaron la fórmula con más niveles, peligros y power-ups. Sigue siendo una serie corta pero distintiva de la era micro europea.</CustomColDescription>
+
+<CustomColDescription lang="it">Skweek è una serie francese di puzzle-action creata da Loriciels, costruita attorno al ricolorare livelli a piastrelle evitando mostri e trappole. Iniziò con Skweek (1989, Amiga, Atari ST, Amstrad CPC), poi adattato su PC Engine e Game Gear.
+
+La raccolta è definita soprattutto da Skweek e Super Skweek (1991, Amiga, Atari ST, Amstrad CPC, Lynx, Game Gear, PC Engine, DOS), che ampliarono la formula con più livelli, pericoli e power-up. Rimane una serie breve ma distintiva dell'era micro europea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Skweek é uma série francesa de puzzle-action criada pela Loriciels, construída em torno de recolorir cenários em mosaico enquanto se evitam monstros e armadilhas. Começou com Skweek (1989, Amiga, Atari ST, Amstrad CPC), sendo depois adaptado para PC Engine e Game Gear.
+
+A coleção é definida sobretudo por Skweek e Super Skweek (1991, Amiga, Atari ST, Amstrad CPC, Lynx, Game Gear, PC Engine, DOS), que expandiram a fórmula com mais níveis, perigos e power-ups. Continua a ser uma série curta mas distintiva da era micro europeia.</CustomColDescription>
+
+<CustomColDescription lang="de">Skweek ist eine französische Puzzle-Action-Reihe von Loriciels, die darauf basiert, gekachelte Spielfelder umzufärben und dabei Monstern und Fallen auszuweichen. Sie begann mit Skweek (1989, Amiga, Atari ST, Amstrad CPC) und wurde später für PC Engine und Game Gear umgesetzt.
+
+Die Sammlung wird vor allem durch Skweek und Super Skweek (1991, Amiga, Atari ST, Amstrad CPC, Lynx, Game Gear, PC Engine, DOS) geprägt, die die Formel mit mehr Levels, Gefahren und Power-ups ausbauten. Sie bleibt eine kurze, aber markante Reihe der europäischen Mikro-Ära.</CustomColDescription>
+
+<CustomColDescription lang="ru">Skweek - это французская серия puzzle-action от Loriciels, построенная вокруг перекрашивания клеточных уровней с одновременным уклонением от монстров и ловушек. Она началась с Skweek (1989, Amiga, Atari ST, Amstrad CPC), а позже была адаптирована на PC Engine и Game Gear.
+
+Коллекцию в основном определяют Skweek и Super Skweek (1991, Amiga, Atari ST, Amstrad CPC, Lynx, Game Gear, PC Engine, DOS), которые расширили формулу за счёт большего числа уровней, опасностей и power-ups. Это короткая, но запоминающаяся серия европейской микро-компьютерной эпохи.</CustomColDescription>
+
+<CustomColDescription lang="pl">Skweek to francuska seria puzzle-action stworzona przez Loriciels, oparta na przemalowywaniu kafelkowych plansz przy jednoczesnym unikaniu potworów i pułapek. Zaczęła się od Skweek (1989, Amiga, Atari ST, Amstrad CPC), a później została przeniesiona na PC Engine i Game Gear.
+
+Kolekcję definiują głównie Skweek i Super Skweek (1991, Amiga, Atari ST, Amstrad CPC, Lynx, Game Gear, PC Engine, DOS), które rozwinęły formułę o więcej poziomów, zagrożeń i power-upów. Pozostaje krótką, ale charakterystyczną serią europejskiej ery mikrokomputerów.</CustomColDescription>
+
+<CustomColDescription lang="ja">Skweekは、Loricielsが手がけたフランスのpuzzle-actionシリーズで、タイル状のステージを色変えしながらモンスターや罠を避けて進む構成を特徴としている。始まりはSkweek (1989, Amiga, Atari ST, Amstrad CPC)で、その後PC EngineやGame Gearにも移植された。
+
+このコレクションを主に形作るのはSkweekとSuper Skweek (1991, Amiga, Atari ST, Amstrad CPC, Lynx, Game Gear, PC Engine, DOS)で、より多くのステージ、危険要素、power-upsによって方式を広げた。短いながらも、ヨーロッパのマイクロコンピュータ時代を象徴する個性的なシリーズとして知られている。</CustomColDescription>
+
+</variables>
+</theme>

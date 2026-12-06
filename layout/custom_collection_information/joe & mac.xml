@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Joe &amp; Mac / Caveman Ninja</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Data East</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Joe &amp; Mac began in arcades with Joe &amp; Mac: Caveman Ninja (1991) on Data East Caveman Ninja hardware, then expanded to SNES, Mega Drive/Genesis, NES, Game Boy and home computers. The series mixes platform action and run-and-gun gameplay with a cartoon prehistoric setting.
+
+The arcade original is the key title, followed by Congo’s Caper (1992) on SNES and Joe &amp; Mac 2: Lost in the Tropics (1994) on SNES. An important detail is that Congo’s Caper is part of the same series even though it did not keep the Joe &amp; Mac name outside Japan.</CustomColDescription>
+
+<CustomColDescription lang="fr">Joe &amp; Mac débute en arcade avec Joe &amp; Mac: Caveman Ninja (1991) sur le système Data East Caveman Ninja, puis arrive sur SNES, Mega Drive/Genesis, NES, Game Boy et micro-ordinateurs. La série mêle action-plateforme et run-and-gun dans un univers préhistorique cartoon.
+
+L’épisode arcade original reste le titre central, suivi de Congo’s Caper (1992) sur SNES et Joe &amp; Mac 2: Lost in the Tropics (1994) sur SNES. Un détail important est que Congo’s Caper fait partie de la même série même s’il n’a pas conservé le nom Joe &amp; Mac hors du Japon.</CustomColDescription>
+
+<CustomColDescription lang="es">Joe &amp; Mac comenzó en arcade con Joe &amp; Mac: Caveman Ninja (1991) sobre hardware Data East Caveman Ninja, y luego se expandió a SNES, Mega Drive/Genesis, NES, Game Boy y ordenadores domésticos. La serie mezcla acción de plataformas y run-and-gun con un entorno prehistórico de estilo caricaturesco.
+
+El original arcade es el título clave, seguido por Congo’s Caper (1992) en SNES y Joe &amp; Mac 2: Lost in the Tropics (1994) en SNES. Un detalle importante es que Congo’s Caper forma parte de la misma serie aunque no mantuvo el nombre Joe &amp; Mac fuera de Japón.</CustomColDescription>
+
+<CustomColDescription lang="it">Joe &amp; Mac iniziò nelle sale giochi con Joe &amp; Mac: Caveman Ninja (1991) su hardware Data East Caveman Ninja, per poi arrivare su SNES, Mega Drive/Genesis, NES, Game Boy e home computer. La serie unisce azione platform e run-and-gun in un'ambientazione preistorica dal tono cartoon.
+
+L'originale arcade resta il titolo principale, seguito da Congo’s Caper (1992) su SNES e Joe &amp; Mac 2: Lost in the Tropics (1994) su SNES. Un dettaglio importante è che Congo’s Caper fa parte della stessa serie anche se fuori dal Giappone non mantenne il nome Joe &amp; Mac.</CustomColDescription>
+
+<CustomColDescription lang="pt">Joe &amp; Mac começou nos arcades com Joe &amp; Mac: Caveman Ninja (1991) no hardware Data East Caveman Ninja, e depois foi levado para SNES, Mega Drive/Genesis, NES, Game Boy e computadores domésticos. A série mistura ação de plataforma e run-and-gun com um cenário pré-histórico em estilo cartunesco.
+
+O original de arcade é o título principal, seguido por Congo’s Caper (1992) no SNES e Joe &amp; Mac 2: Lost in the Tropics (1994) no SNES. Um detalhe importante é que Congo’s Caper faz parte da mesma série, embora não tenha mantido o nome Joe &amp; Mac fora do Japão.</CustomColDescription>
+
+<CustomColDescription lang="de">Joe &amp; Mac begann in der Spielhalle mit Joe &amp; Mac: Caveman Ninja (1991) auf Data East Caveman Ninja-Hardware und erschien danach auch für SNES, Mega Drive/Genesis, NES, Game Boy und Heimcomputer. Die Reihe verbindet Plattform-Action und Run-and-Gun-Gameplay mit einem cartoonhaften prähistorischen Setting.
+
+Der Arcade-Erstling ist der wichtigste Teil, gefolgt von Congo’s Caper (1992) für SNES und Joe &amp; Mac 2: Lost in the Tropics (1994) für SNES. Ein wichtiges Detail ist, dass Congo’s Caper zur gleichen Reihe gehört, auch wenn es außerhalb Japans nicht den Namen Joe &amp; Mac trug.</CustomColDescription>
+
+<CustomColDescription lang="ru">Joe &amp; Mac началась в аркадах с Joe &amp; Mac: Caveman Ninja (1991) на системе Data East Caveman Ninja, а затем вышла на SNES, Mega Drive/Genesis, NES, Game Boy и домашних компьютерах. Серия сочетает платформенный экшен и run-and-gun в мультяшном доисторическом сеттинге.
+
+Оригинальная аркадная игра остается ключевой частью серии, за ней последовали Congo’s Caper (1992) на SNES и Joe &amp; Mac 2: Lost in the Tropics (1994) на SNES. Важная деталь в том, что Congo’s Caper относится к той же серии, хотя за пределами Японии не сохранила название Joe &amp; Mac.</CustomColDescription>
+
+<CustomColDescription lang="pl">Joe &amp; Mac zaczęło się w salonach arcade od Joe &amp; Mac: Caveman Ninja (1991) na sprzęcie Data East Caveman Ninja, a potem trafiło na SNES, Mega Drive/Genesis, NES, Game Boya i komputery domowe. Seria łączy platformową akcję i run-and-gun z kreskówkową prehistoryczną oprawą.
+
+Oryginalna gra arcade pozostaje najważniejszą częścią serii, a później ukazały się Congo’s Caper (1992) na SNES i Joe &amp; Mac 2: Lost in the Tropics (1994) na SNES. Ważnym szczegółem jest to, że Congo’s Caper należy do tej samej serii, mimo że poza Japonią nie zachowało nazwy Joe &amp; Mac.</CustomColDescription>
+
+<CustomColDescription lang="ja">Joe &amp; Mac は、Data East Caveman Ninja ハードウェアのアーケード作品 Joe &amp; Mac: Caveman Ninja (1991) から始まり、その後 SNES、Mega Drive/Genesis、NES、Game Boy、そしてホームコンピュータへ展開されました。シリーズは、コミカルな先史時代の世界観の中で、アクションプラットフォームと run-and-gun を組み合わせています。
+
+中心となるのはアーケード版のオリジナル作品で、その後に SNES の Congo’s Caper (1992) と Joe &amp; Mac 2: Lost in the Tropics (1994) が続きました。重要な点として、Congo’s Caper は同じシリーズに属していますが、日本以外では Joe &amp; Mac の名前が使われていません。</CustomColDescription>
+
+</variables>
+</theme>

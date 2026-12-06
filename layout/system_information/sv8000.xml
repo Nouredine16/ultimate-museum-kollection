@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Bandai Super Vision 8000, also known as the TV Jack 8000 or “TV-Jack Micro Computer System”, is a home video game console manufactured by Bandai and released in December 1979 exclusively in Japan. It holds the distinction of being the very first programmable cartridge-based video game console released in Japan, predating even the Japanese release of the Atari 2600.
+
+It was the final entry in Bandai's TV Jack console series. While all prior TV Jack models were dedicated Pong-style consoles using discrete logic circuits, the Super Vision 8000 represented a radical departure by using a proper CPU, a Z80-compatible NEC D780C-1 running at around 1.79 MHz, and interchangeable ROM cartridges.
+
+The system features an AY-3-8910 sound chip providing 3 channels plus a noise generator, and an AMI S68047P video chip, a Motorola MC6847 clone, capable of resolutions up to 256×192 pixels. Two controllers with directional pads and numeric keypads are built into the console's flanking sides, predating the visually similar Intellivision controller design.
+
+The console was priced at a steep 59,800 yen, approximately $560 USD in 1979, roughly double the cost of competing systems, which limited its commercial success. Only seven games were released:
+
+&#160;&#160;&#160;• Missile Vader - Space Invaders clone, bundled with the console
+&#160;&#160;&#160;• Space Fire - space shooter
+&#160;&#160;&#160;• Othello - board game adaptation
+&#160;&#160;&#160;• Gun Professional - shooting game
+&#160;&#160;&#160;• PacPacBird - action game
+&#160;&#160;&#160;• Submarine - naval combat
+&#160;&#160;&#160;• Beam Galaxian - Galaxian clone
+
+An eighth title, “Super Tank”, was cancelled. The Super Vision 8000 was discontinued by 1982 and is now considered a “holy grail” among console collectors due to its extreme rarity.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le Bandai Super Vision 8000, également connu sous le nom de TV Jack 8000 ou “TV-Jack Micro Computer System”, est une console de jeux vidéo de salon fabriquée par Bandai et sortie exclusivement au Japon en décembre 1979. Elle est considérée comme la toute première console programmable à cartouches sortie au Japon, avant même la sortie japonaise de l’Atari 2600.
+
+Il s’agit du dernier modèle de la série TV Jack de Bandai. Alors que tous les précédents modèles TV Jack étaient des consoles dédiées de type Pong utilisant des circuits logiques discrets, le Super Vision 8000 marquait une rupture radicale en utilisant un véritable CPU, un NEC D780C-1 compatible Z80 cadencé autour de 1,79 MHz, ainsi que des cartouches ROM interchangeables.
+
+Le système possède une puce sonore AY-3-8910 offrant 3 canaux plus un générateur de bruit, ainsi qu’une puce vidéo AMI S68047P, clone du Motorola MC6847, capable d’afficher jusqu’à 256×192 pixels. Deux contrôleurs avec croix directionnelles et pavés numériques sont intégrés sur les côtés de la console, avant le design visuellement similaire des manettes Intellivision.
+
+La console était vendue au prix élevé de 59 800 yens, environ 560 dollars USD en 1979, soit à peu près le double du prix des systèmes concurrents, ce qui limita son succès commercial. Seulement sept jeux sont sortis :
+
+&#160;&#160;&#160;• Missile Vader - clone de Space Invaders, fourni avec la console
+&#160;&#160;&#160;• Space Fire - jeu de tir spatial
+&#160;&#160;&#160;• Othello - adaptation du jeu de plateau
+&#160;&#160;&#160;• Gun Professional - jeu de tir
+&#160;&#160;&#160;• PacPacBird - jeu d’action
+&#160;&#160;&#160;• Submarine - combat naval
+&#160;&#160;&#160;• Beam Galaxian - clone de Galaxian
+
+Un huitième titre, “Super Tank”, fut annulé. Le Super Vision 8000 fut abandonné en 1982 et est aujourd’hui considéré comme un “holy grail” par les collectionneurs de consoles en raison de son extrême rareté.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Die Bandai Super Vision 8000, auch bekannt als TV Jack 8000 oder “TV-Jack Micro Computer System”, ist eine von Bandai hergestellte Heimvideospielkonsole, die im Dezember 1979 ausschließlich in Japan veröffentlicht wurde. Sie gilt als die erste programmierbare cartridgebasierte Videospielkonsole, die in Japan erschien, noch vor der japanischen Veröffentlichung des Atari 2600.
+
+Sie war der letzte Eintrag in Bandais TV-Jack-Konsolenreihe. Während alle früheren TV-Jack-Modelle dedizierte Pong-ähnliche Konsolen mit diskreten Logikschaltungen waren, stellte die Super Vision 8000 einen radikalen Bruch dar, da sie eine richtige CPU, einen Z80-kompatiblen NEC D780C-1 mit rund 1,79 MHz, und austauschbare ROM-Cartridges verwendete.
+
+Das System besitzt einen AY-3-8910 Soundchip mit 3 Kanälen plus Rauschgenerator sowie einen AMI S68047P Videochip, einen Motorola-MC6847-Klon, der Auflösungen bis zu 256×192 Pixeln darstellen kann. Zwei Controller mit Steuerkreuzen und numerischen Tastenfeldern sind seitlich in die Konsole integriert, noch vor dem optisch ähnlichen Controller-Design der Intellivision.
+
+Die Konsole kostete hohe 59.800 Yen, etwa 560 US-Dollar im Jahr 1979, ungefähr doppelt so viel wie konkurrierende Systeme, was ihren kommerziellen Erfolg begrenzte. Nur sieben Spiele wurden veröffentlicht:
+
+&#160;&#160;&#160;• Missile Vader - Space-Invaders-Klon, mit der Konsole gebündelt
+&#160;&#160;&#160;• Space Fire - Weltraum-Shooter
+&#160;&#160;&#160;• Othello - Brettspielumsetzung
+&#160;&#160;&#160;• Gun Professional - Schießspiel
+&#160;&#160;&#160;• PacPacBird - Actionspiel
+&#160;&#160;&#160;• Submarine - Seekampf
+&#160;&#160;&#160;• Beam Galaxian - Galaxian-Klon
+
+Ein achter Titel, “Super Tank”, wurde gestrichen. Die Super Vision 8000 wurde 1982 eingestellt und gilt heute aufgrund ihrer extremen Seltenheit unter Konsolensammlern als “holy grail”.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">La Bandai Super Vision 8000, también conocida como TV Jack 8000 o “TV-Jack Micro Computer System”, es una consola de videojuegos doméstica fabricada por Bandai y lanzada exclusivamente en Japón en diciembre de 1979. Tiene la distinción de ser la primera consola de videojuegos programable basada en cartuchos lanzada en Japón, incluso antes del lanzamiento japonés de la Atari 2600.
+
+Fue la última entrada de la serie de consolas TV Jack de Bandai. Mientras que todos los modelos TV Jack anteriores eran consolas dedicadas de tipo Pong que usaban circuitos lógicos discretos, la Super Vision 8000 supuso una ruptura radical al utilizar una CPU real, una NEC D780C-1 compatible con Z80 a unos 1,79 MHz, y cartuchos ROM intercambiables.
+
+El sistema cuenta con un chip de sonido AY-3-8910 que ofrece 3 canales más un generador de ruido, y un chip de vídeo AMI S68047P, clon del Motorola MC6847, capaz de resoluciones de hasta 256×192 píxeles. Dos mandos con crucetas direccionales y teclados numéricos están integrados en los laterales de la consola, antes del diseño visualmente similar del mando de Intellivision.
+
+La consola tenía un precio elevado de 59.800 yenes, aproximadamente 560 dólares USD en 1979, casi el doble que los sistemas competidores, lo que limitó su éxito comercial. Solo se lanzaron siete juegos:
+
+&#160;&#160;&#160;• Missile Vader - clon de Space Invaders, incluido con la consola
+&#160;&#160;&#160;• Space Fire - juego de disparos espaciales
+&#160;&#160;&#160;• Othello - adaptación del juego de mesa
+&#160;&#160;&#160;• Gun Professional - juego de disparos
+&#160;&#160;&#160;• PacPacBird - juego de acción
+&#160;&#160;&#160;• Submarine - combate naval
+&#160;&#160;&#160;• Beam Galaxian - clon de Galaxian
+
+Un octavo título, “Super Tank”, fue cancelado. La Super Vision 8000 fue descontinuada en 1982 y hoy se considera un “holy grail” entre los coleccionistas de consolas por su extrema rareza.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Bandai Super Vision 8000, noto anche come TV Jack 8000 o “TV-Jack Micro Computer System”, è una console domestica per videogiochi prodotta da Bandai e pubblicata esclusivamente in Giappone nel dicembre 1979. È considerata la prima console programmabile a cartucce pubblicata in Giappone, precedendo persino l’uscita giapponese dell’Atari 2600.
+
+Fu l’ultimo modello della serie di console TV Jack di Bandai. Mentre tutti i precedenti modelli TV Jack erano console dedicate in stile Pong basate su circuiti logici discreti, il Super Vision 8000 rappresentò un netto cambiamento usando una vera CPU, un NEC D780C-1 compatibile con Z80 a circa 1,79 MHz, e cartucce ROM intercambiabili.
+
+Il sistema monta un chip audio AY-3-8910 con 3 canali più un generatore di rumore, e un chip video AMI S68047P, clone del Motorola MC6847, capace di risoluzioni fino a 256×192 pixel. Due controller con croci direzionali e tastierini numerici sono integrati nei lati della console, anticipando il design visivamente simile dei controller Intellivision.
+
+La console aveva un prezzo elevato di 59.800 yen, circa 560 dollari USD nel 1979, quasi il doppio dei sistemi concorrenti, fattore che ne limitò il successo commerciale. Furono pubblicati solo sette giochi:
+
+&#160;&#160;&#160;• Missile Vader - clone di Space Invaders, incluso con la console
+&#160;&#160;&#160;• Space Fire - sparatutto spaziale
+&#160;&#160;&#160;• Othello - adattamento del gioco da tavolo
+&#160;&#160;&#160;• Gun Professional - gioco di tiro
+&#160;&#160;&#160;• PacPacBird - gioco d’azione
+&#160;&#160;&#160;• Submarine - combattimento navale
+&#160;&#160;&#160;• Beam Galaxian - clone di Galaxian
+
+Un ottavo titolo, “Super Tank”, fu annullato. Il Super Vision 8000 fu ritirato nel 1982 ed è oggi considerato un “holy grail” tra i collezionisti di console per la sua estrema rarità.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O Bandai Super Vision 8000, também conhecido como TV Jack 8000 ou “TV-Jack Micro Computer System”, é um console doméstico de videogame fabricado pela Bandai e lançado exclusivamente no Japão em dezembro de 1979. Ele tem a distinção de ser o primeiro console de videogame programável baseado em cartuchos lançado no Japão, antes mesmo do lançamento japonês do Atari 2600.
+
+Foi o último modelo da série de consoles TV Jack da Bandai. Enquanto todos os modelos TV Jack anteriores eram consoles dedicados no estilo Pong que usavam circuitos lógicos discretos, o Super Vision 8000 representou uma mudança radical ao usar uma CPU real, um NEC D780C-1 compatível com Z80 rodando a cerca de 1,79 MHz, e cartuchos ROM intercambiáveis.
+
+O sistema possui um chip de som AY-3-8910 com 3 canais mais um gerador de ruído, e um chip de vídeo AMI S68047P, clone do Motorola MC6847, capaz de resoluções de até 256×192 pixels. Dois controles com direcionais e teclados numéricos são integrados nas laterais do console, antes do design visualmente semelhante dos controles do Intellivision.
+
+O console tinha o preço elevado de 59.800 ienes, aproximadamente 560 dólares USD em 1979, quase o dobro do custo dos sistemas concorrentes, o que limitou seu sucesso comercial. Apenas sete jogos foram lançados:
+
+&#160;&#160;&#160;• Missile Vader - clone de Space Invaders, incluído com o console
+&#160;&#160;&#160;• Space Fire - jogo de tiro espacial
+&#160;&#160;&#160;• Othello - adaptação do jogo de tabuleiro
+&#160;&#160;&#160;• Gun Professional - jogo de tiro
+&#160;&#160;&#160;• PacPacBird - jogo de ação
+&#160;&#160;&#160;• Submarine - combate naval
+&#160;&#160;&#160;• Beam Galaxian - clone de Galaxian
+
+Um oitavo título, “Super Tank”, foi cancelado. O Super Vision 8000 foi descontinuado em 1982 e hoje é considerado um “holy grail” entre colecionadores de consoles devido à sua extrema raridade.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Bandai Super Vision 8000, также известная как TV Jack 8000 или “TV-Jack Micro Computer System”, - домашняя игровая консоль, произведенная Bandai и выпущенная эксклюзивно в Японии в декабре 1979 года. Она считается первой программируемой игровой консолью на картриджах, выпущенной в Японии, еще до японского релиза Atari 2600.
+
+Это была последняя модель в серии консолей Bandai TV Jack. В то время как все предыдущие модели TV Jack были специализированными Pong-подобными консолями на дискретной логике, Super Vision 8000 стала радикальным изменением, использовав полноценный процессор, Z80-совместимый NEC D780C-1 с частотой около 1,79 МГц, и сменные ROM-картриджи.
+
+Система оснащена звуковым чипом AY-3-8910 с 3 каналами и генератором шума, а также видеочипом AMI S68047P, клоном Motorola MC6847, способным выводить разрешение до 256×192 пикселей. Два контроллера с крестовинами и цифровыми клавиатурами встроены по бокам консоли, предвосхищая визуально похожий дизайн контроллеров Intellivision.
+
+Консоль стоила дорого - 59 800 иен, примерно 560 долларов США в 1979 году, почти вдвое дороже конкурирующих систем, что ограничило ее коммерческий успех. Было выпущено только семь игр:
+
+&#160;&#160;&#160;• Missile Vader - клон Space Invaders, поставлялся с консолью
+&#160;&#160;&#160;• Space Fire - космический шутер
+&#160;&#160;&#160;• Othello - адаптация настольной игры
+&#160;&#160;&#160;• Gun Professional - стрелковая игра
+&#160;&#160;&#160;• PacPacBird - экшен
+&#160;&#160;&#160;• Submarine - морской бой
+&#160;&#160;&#160;• Beam Galaxian - клон Galaxian
+
+Восьмая игра, “Super Tank”, была отменена. Super Vision 8000 была снята с производства в 1982 году и сегодня считается “holy grail” среди коллекционеров консолей из-за своей крайней редкости.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Bandai Super Vision 8000, znana także jako TV Jack 8000 lub “TV-Jack Micro Computer System”, to domowa konsola do gier wideo wyprodukowana przez Bandai i wydana wyłącznie w Japonii w grudniu 1979 roku. Uznaje się ją za pierwszą programowalną konsolę na kartridże wydaną w Japonii, jeszcze przed japońską premierą Atari 2600.
+
+Był to ostatni model z serii konsol TV Jack firmy Bandai. Podczas gdy wszystkie wcześniejsze modele TV Jack były dedykowanymi konsolami w stylu Ponga, opartymi na dyskretnych układach logicznych, Super Vision 8000 stanowiła radykalną zmianę, używając prawdziwego procesora, zgodnego z Z80 NEC D780C-1 pracującego z częstotliwością około 1,79 MHz, oraz wymiennych kartridży ROM.
+
+System ma układ dźwiękowy AY-3-8910 zapewniający 3 kanały oraz generator szumu, a także układ wideo AMI S68047P, klon Motoroli MC6847, obsługujący rozdzielczości do 256×192 pikseli. Dwa kontrolery z krzyżakami i klawiaturami numerycznymi są wbudowane po bokach konsoli, poprzedzając wizualnie podobny projekt kontrolerów Intellivision.
+
+Konsola kosztowała wysokie 59 800 jenów, około 560 dolarów USD w 1979 roku, czyli mniej więcej dwa razy więcej niż konkurencyjne systemy, co ograniczyło jej sukces komercyjny. Wydano tylko siedem gier:
+
+&#160;&#160;&#160;• Missile Vader - klon Space Invaders, dołączony do konsoli
+&#160;&#160;&#160;• Space Fire - kosmiczna strzelanka
+&#160;&#160;&#160;• Othello - adaptacja gry planszowej
+&#160;&#160;&#160;• Gun Professional - gra strzelecka
+&#160;&#160;&#160;• PacPacBird - gra akcji
+&#160;&#160;&#160;• Submarine - walka morska
+&#160;&#160;&#160;• Beam Galaxian - klon Galaxian
+
+Ósmy tytuł, “Super Tank”, został anulowany. Super Vision 8000 została wycofana w 1982 roku i dziś jest uważana za “holy grail” wśród kolekcjonerów konsol ze względu na swoją ekstremalną rzadkość.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Bandai Super Vision 8000, ook bekend als de TV Jack 8000 of “TV-Jack Micro Computer System”, is een homevideogameconsole die door Bandai werd geproduceerd en in december 1979 exclusief in Japan werd uitgebracht. Het systeem geldt als de allereerste programmeerbare cartridge-gebaseerde videogameconsole die in Japan verscheen, nog vóór de Japanse release van de Atari 2600.
+
+Het was het laatste model in Bandai's TV Jack-consolereeks. Terwijl alle eerdere TV Jack-modellen speciale Pong-achtige consoles waren die discrete logische schakelingen gebruikten, betekende de Super Vision 8000 een radicale verandering door een echte CPU te gebruiken, een Z80-compatibele NEC D780C-1 op ongeveer 1,79 MHz, samen met verwisselbare ROM-cartridges.
+
+Het systeem heeft een AY-3-8910 geluidschip met 3 kanalen plus een ruisgenerator, en een AMI S68047P videochip, een kloon van de Motorola MC6847, die resoluties tot 256×192 pixels aankan. Twee controllers met richtingstoetsen en numerieke keypads zijn ingebouwd aan de zijkanten van de console, vóór het visueel vergelijkbare ontwerp van de Intellivision-controller.
+
+De console had een hoge prijs van 59.800 yen, ongeveer 560 Amerikaanse dollar in 1979, bijna het dubbele van concurrerende systemen, wat het commerciële succes beperkte. Er werden slechts zeven spellen uitgebracht:
+
+&#160;&#160;&#160;• Missile Vader - Space Invaders-kloon, meegeleverd met de console
+&#160;&#160;&#160;• Space Fire - ruimteshooter
+&#160;&#160;&#160;• Othello - bordspeladaptatie
+&#160;&#160;&#160;• Gun Professional - schietspel
+&#160;&#160;&#160;• PacPacBird - actiespel
+&#160;&#160;&#160;• Submarine - zeegevecht
+&#160;&#160;&#160;• Beam Galaxian - Galaxian-kloon
+
+Een achtste titel, “Super Tank”, werd geannuleerd. De Super Vision 8000 werd in 1982 stopgezet en wordt tegenwoordig vanwege zijn extreme zeldzaamheid beschouwd als een “holy grail” onder consoleverzamelaars.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Bandai Super Vision 8000は、TV Jack 8000または“TV-Jack Micro Computer System”としても知られるBandai製の家庭用ビデオゲーム機で、1979年12月に日本限定で発売されました。日本で発売された最初のプログラム可能なカートリッジ式ゲーム機とされ、日本版Atari 2600の発売よりも早く登場しました。
+
+本機はBandaiのTV Jackシリーズ最後のモデルでした。それまでのTV Jackシリーズがディスクリートロジック回路を使ったPong系の専用機だったのに対し、Super Vision 8000は本格的なCPUであるZ80互換のNEC D780C-1、約1.79 MHz駆動、そして交換式ROMカートリッジを採用した大きな転換点でした。
+
+システムは、3チャンネルとノイズジェネレーターを備えたAY-3-8910サウンドチップ、そして最大256×192ピクセルの表示に対応するMotorola MC6847互換のAMI S68047Pビデオチップを搭載しています。方向パッドとテンキーを備えた2つのコントローラーは本体左右に組み込まれており、後のIntellivisionコントローラーに似た外観を先取りしていました。
+
+価格は59,800円と高額で、1979年当時の約560米ドルに相当し、競合機のおよそ2倍だったため、商業的な成功は限られました。発売されたゲームはわずか7本です：
+
+&#160;&#160;&#160;• Missile Vader - Space Invadersクローン、本体に同梱
+&#160;&#160;&#160;• Space Fire - スペースシューティング
+&#160;&#160;&#160;• Othello - ボードゲーム移植
+&#160;&#160;&#160;• Gun Professional - シューティングゲーム
+&#160;&#160;&#160;• PacPacBird - アクションゲーム
+&#160;&#160;&#160;• Submarine - 海戦ゲーム
+&#160;&#160;&#160;• Beam Galaxian - Galaxianクローン
+
+8本目のタイトル“Super Tank”は発売中止となりました。Super Vision 8000は1982年に販売終了となり、現在ではその極端な希少性から、コンソールコレクターの間で“holy grail”と見なされています。</SystemDescription>
+
+</variables>
+</theme>

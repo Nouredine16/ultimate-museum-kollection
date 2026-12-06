@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Marble Madness</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Atari Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Marble Madness is a landmark Atari Games arcade series built around isometric courses, trackball control and racing a marble through traps and hazards before time runs out. The key titles are Marble Madness (1984) in arcade, later adapted from 1986 to systems such as Amiga, Atari ST, Commodore 64, Apple II, NES, Mega Drive and Game Boy, with Marble Man: Marble Madness II planned for 1991 but cancelled after location tests.</CustomColDescription>
+
+<CustomColDescription lang="fr">Marble Madness est une série arcade majeure d’Atari Games construite autour de parcours isométriques, d’un contrôle au trackball et de courses de bille à travers pièges et dangers avant la fin du temps. Le titre principal est Marble Madness (1984) en arcade, ensuite adapté à partir de 1986 sur des systèmes comme Amiga, Atari ST, Commodore 64, Apple II, NES, Mega Drive et Game Boy, tandis que Marble Man: Marble Madness II était prévu pour 1991 avant d’être annulé après des location tests.</CustomColDescription>
+
+<CustomColDescription lang="es">Marble Madness es una serie arcade emblemática de Atari Games construida en torno a recorridos isométricos, control con trackball y carreras de una canica entre trampas y peligros antes de que se acabe el tiempo. El título principal es Marble Madness (1984) en arcade, adaptado después desde 1986 a sistemas como Amiga, Atari ST, Commodore 64, Apple II, NES, Mega Drive y Game Boy, mientras que Marble Man: Marble Madness II estaba previsto para 1991 pero fue cancelado tras location tests.</CustomColDescription>
+
+<CustomColDescription lang="it">Marble Madness è una serie arcade storica di Atari Games costruita attorno a percorsi isometrici, controllo con trackball e corse con una biglia tra trappole e pericoli prima dello scadere del tempo. Il titolo principale è Marble Madness (1984) in arcade, poi adattato dal 1986 su sistemi come Amiga, Atari ST, Commodore 64, Apple II, NES, Mega Drive e Game Boy, mentre Marble Man: Marble Madness II era previsto per il 1991 ma fu cancellato dopo i location test.</CustomColDescription>
+
+<CustomColDescription lang="pt">Marble Madness é uma série arcade marcante da Atari Games construída em torno de percursos isométricos, controlo por trackball e corridas com uma bola de gude entre armadilhas e perigos antes de o tempo acabar. O título principal é Marble Madness (1984) em arcade, depois adaptado a partir de 1986 para sistemas como Amiga, Atari ST, Commodore 64, Apple II, NES, Mega Drive e Game Boy, enquanto Marble Man: Marble Madness II estava previsto para 1991 mas foi cancelado após location tests.</CustomColDescription>
+
+<CustomColDescription lang="de">Marble Madness ist eine prägende Arcade-Reihe von Atari Games, die auf isometrischen Strecken, Trackball-Steuerung und dem Rennen einer Kugel durch Fallen und Gefahren vor Ablauf der Zeit basiert. Der Haupttitel ist Marble Madness (1984) in der Spielhalle, später ab 1986 für Systeme wie Amiga, Atari ST, Commodore 64, Apple II, NES, Mega Drive und Game Boy umgesetzt, während Marble Man: Marble Madness II für 1991 geplant war, aber nach Location-Tests eingestellt wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Marble Madness - это знаковая аркадная серия Atari Games, построенная на изометрических трассах, управлении через trackball и гонке шарика через ловушки и опасности до истечения времени. Главной игрой остается Marble Madness (1984) в arcade, позже с 1986 года портированная на такие системы, как Amiga, Atari ST, Commodore 64, Apple II, NES, Mega Drive и Game Boy, тогда как Marble Man: Marble Madness II планировалась на 1991 год, но была отменена после location tests.</CustomColDescription>
+
+<CustomColDescription lang="pl">Marble Madness to przełomowa seria arcade od Atari Games, oparta na izometrycznych trasach, sterowaniu trackballem i prowadzeniu kulki przez pułapki oraz zagrożenia, zanim skończy się czas. Głównym tytułem jest Marble Madness (1984) w arcade, później od 1986 roku przenoszone na systemy takie jak Amiga, Atari ST, Commodore 64, Apple II, NES, Mega Drive i Game Boy, podczas gdy Marble Man: Marble Madness II planowano na 1991 rok, lecz anulowano po location tests.</CustomColDescription>
+
+<CustomColDescription lang="ja">Marble Madnessは、アイソメトリック視点のコース、トラックボール操作、そして時間切れになる前に罠や障害を避けながらビー玉を進めることを特徴とするAtari Gamesの代表的なアーケードシリーズです。中心作はアーケードのMarble Madness (1984) で、その後1986年以降にAmiga、Atari ST、Commodore 64、Apple II、NES、Mega Drive、Game Boyなどへ移植されました。なお、Marble Man: Marble Madness IIは1991年に計画されていましたが、ロケーションテスト後に中止されました。</CustomColDescription>
+
+</variables>
+</theme>

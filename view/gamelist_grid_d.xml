@@ -1,0 +1,235 @@
+<theme>
+<formatVersion>7</formatVersion>
+
+<customView name="grid_d" inherits="grid" displayName="Grid  (Detailed)">
+
+
+	<!-- ========= -->
+	<!-- GRID AREA -->
+	<!-- ========= -->
+	<imagegrid name="gamegrid">
+		<size>0.688 0.724</size>
+
+		<autoLayout if="${var_GameListViewBoxart}=='portrait'" ifSubset="gl_GridViewSizeBox:big">4 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='portrait'" ifSubset="gl_GridViewSizeBox:big">0.009 0.015</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='portrait'" ifSubset="gl_GridViewSizeBox:medium">5 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='portrait'" ifSubset="gl_GridViewSizeBox:medium">0.006 0.01</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='portrait'" ifSubset="gl_GridViewSizeBox:small">5 3</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='portrait'" ifSubset="gl_GridViewSizeBox:small">0.005 0.008</margin>
+
+
+		<autoLayout if="${var_GameListViewBoxart}=='square'" ifSubset="gl_GridViewSizeBox:big">3 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='square'" ifSubset="gl_GridViewSizeBox:big">0.01 0.015</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='square'" ifSubset="gl_GridViewSizeBox:medium">4 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='square'" ifSubset="gl_GridViewSizeBox:medium">0.008 0.008</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='square'" ifSubset="gl_GridViewSizeBox:small">5 3</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='square'" ifSubset="gl_GridViewSizeBox:small">0.005 0.008</margin>
+
+
+		<autoLayout if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:big">5 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:big">0.006 0.01</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:medium">6 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:medium">0.006 0.01</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:small">7 3</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:small">0.005 0.008</margin>
+
+
+		<autoLayout if="${var_GameListViewBoxart}=='landscape'" ifSubset="gl_GridViewSizeBox:big">3 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='landscape'" ifSubset="gl_GridViewSizeBox:big">0.008 0.015</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='landscape'" ifSubset="gl_GridViewSizeBox:medium">4 3</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='landscape'" ifSubset="gl_GridViewSizeBox:medium">0.005 0.008</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='landscape'" ifSubset="gl_GridViewSizeBox:small">4 4</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='landscape'" ifSubset="gl_GridViewSizeBox:small">0.005 0.008</margin>
+	</imagegrid>
+
+
+
+	<!-- ==================== -->
+	<!-- GAME LOGO BACKGROUND -->
+	<!-- ==================== -->
+	<container name="containerGameLogo">
+		<visible>0</visible>
+	</container>
+
+
+
+	<!-- =========== -->
+	<!-- DESCRIPTION -->
+	<!-- =========== -->
+	<container name="Container_DescriptionArea_V">
+		<origin>0.5 1</origin>
+		<pos>0.855 0.922222</pos>
+		<size>0.270 0.500</size>
+		<zIndex>3</zIndex>
+
+		<image name="backgroundSynopsis">
+			<origin>0.5 0.5</origin>
+			<path>${themePath}/art/ui/element/bar.png</path>
+			<pos>0.5 0.5</pos>
+			<size>0.98 0.97</size>
+			<roundCorners>0.035</roundCorners>
+			<zIndex>1</zIndex>
+		</image>
+
+		<ninepatch name="Frame">
+			<path>${var_FrameV}</path>
+			<origin>0 0</origin>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>2</zIndex>
+		</ninepatch>
+	</container>
+
+
+
+	<!-- ==================== -->
+	<!-- GameList Stats Panel -->
+	<!-- ==================== -->
+
+	<!-- Icon SaveState -->
+	<image name="md_savestate, md_nosavestate, ghost_savestate">
+		<pos>0.8075 0.883</pos>
+		<visible>1</visible>
+	</image>
+
+	<!-- Icon Manual -->
+	<image name="md_manual,md_nomanual, ghost_manual">
+		<pos>0.830 0.883</pos>
+		<visible>1</visible>
+	</image>
+
+	<!-- Icon Kid Game -->
+	<image name="md_kidgame, md_notkidgame, ghost_kidgame">
+		<pos>0.850 0.883</pos>
+		<visible>1</visible>
+	</image>
+
+	<!-- Icon Map -->
+	<image name="md_map, md_nomap, ghost_md_map">				
+		<pos>0.8665 0.883</pos>
+		<visible>1</visible>
+	</image>
+
+	<!-- Icon retro achivement -->
+	<image name="md_cheevos, md_notcheevos, ghost_cheevos">
+		<pos>0.8835 0.883</pos>
+		<visible>1</visible>
+	</image>
+
+	<!-- Icon Hidden Game -->
+	<image name="md_hidden, ghost_hidden">
+		<pos>0.9025 0.883</pos>
+		<visible>1</visible>
+	</image>
+
+
+	<image name="ghost_manual, ghost_savestate, ghost_kidgame, ghost_md_map, ghost_cheevos, ghost_hidden" extra="true">
+	</image>
+
+	<image name="GameListStatsPanelOff" extra="true">
+		<pos>0.855 0.883</pos>
+		<size>0.120 0.028</size>
+	</image>
+
+
+
+	<!-- ========= -->
+	<!-- GAME LOGO -->
+	<!-- ========= -->
+	<image name="Marquee, MarqueeBackFolder, MarqueeGameCol, MarqueeSystemAutoCol, MarqueeSystemCustomCol">
+		<pos>0.855 0.653</pos>
+		<maxSize>0.206 0.240</maxSize>
+		<storyboard event="open">
+			<animation property='opacity' from="0" to="1" mode="easeOut" duration="250"/>
+			<animation property='opacity' to="0" mode="easeIn" duration="250" begin="2300"/>
+		</storyboard>
+		<storyboard event="activateNext">
+			<animation property='opacity' from="0" to="1" mode="easeOut" duration="250"/>
+			<animation property='opacity' to="0" mode="easeIn" duration="250" begin='2300'/>
+		</storyboard>
+		<storyboard event="activatePrev">
+			<animation property="opacity" from="0" to="1" mode="easeOut" duration="250"/>
+			<animation property="opacity" to="0" mode="easeIn" duration="250" begin="2300"/>
+		</storyboard>
+		<storyboard event="deactivatePrev">
+			<animation property="opacity" to="0" mode="linear" duration="1"/>
+		</storyboard>
+		<storyboard event="deactivateNext">
+			<animation property="opacity" to="0" mode="linear" duration="1"/>
+		</storyboard>
+	</image>
+
+
+	<!-- md_description used for game and folder without group -->
+	<text name="md_description" extra="true" if="${system.manufacturer} != 'Collections'">
+		<visible>1</visible>
+		<pos>0.735938 0.446296</pos>
+		<size>0.238021 0.417593</size>
+	</text>
+
+	<!-- Permenant Mast: Activated when system are grouped (like megadrive, msu-md & pico) and display folder is ON and xml exist -->
+	<image name="md_description_Mask_Permanent" extra="true" if="${system.manufacturer} != 'Collections'">
+		<pos>0.855 0.672</pos>
+		<size>0.242 0.456</size>
+	</image>
+
+	<!-- Temporary Mast: Activated when system are grouped (like megadrive, msu-md & pico) and display folder is ON and LOGO dont exist -->
+	<image name="md_description_Mask_WaitingLogo" extra="true">
+		<pos>0.855 0.672</pos>
+		<size>0.242 0.456</size>
+	</image>
+
+	<!-- COLLECTION DESCRIPTION -->
+	<text name="DescColGame" extra="true">
+		<pos>0.735938 0.446296</pos>
+		<size>0.238021 0.417593</size>
+	</text>
+	
+	<text name="DescInstantAutoColFolder, DescDelayedAutoColFolder, DescInstantCustomColFolder, DescDelayedCustomColFolder" extra="true">
+		<pos>0.735938 0.446296</pos>
+		<size>0.238021 0.444444</size>
+	</text>
+
+
+
+	<!-- ================ -->
+	<!--   SYSTEM IMAGE   -->
+	<!-- ================ -->
+	<image name="SysImageGroup, SysImageGroupParentFolder, AutoColImage, CustomColImage" extra="true">
+		<pos>0.855 0.406</pos>
+		<maxSize>0.270 0.390</maxSize>
+    </image>
+
+
+
+	<!-- =============== -->
+	<!--    GAME IMAGE   -->
+	<!-- =============== -->
+	<image name="GameImage" extra="true">
+		<origin>0.5 0.5</origin>
+		<pos>0.855 0.211</pos>
+		<maxSize>0.267 0.390</maxSize>
+		<visible>!{game:folder}</visible>
+	</image>
+
+
+
+	<!-- =============== -->
+	<!--    GAME VIDEO   -->
+	<!-- =============== -->
+	<container name="Container_GameVideo">
+		<pos>0.855 0.211</pos>
+		<size>0.267 0.390</size>
+		<visible>!{game:folder}</visible>
+	</container>
+</customView>
+</theme>

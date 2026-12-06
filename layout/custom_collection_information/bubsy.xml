@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Bubsy</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Accolade</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Bubsy is a platform game series created by Michael Berlyn and first released in 1993 on Super Nintendo and Sega Genesis. The series is built around Bubsy, a wisecracking bobcat who became part of the 1990s mascot platformer wave.
+
+The collection is mainly associated with Bubsy in Claws Encounters of the Furred Kind (1993), Bubsy II (1994), Bubsy 3D (1996), and later revivals such as Bubsy: The Woolies Strike Back (2017). The Super Nintendo, Genesis, and PlayStation games remain the main releases tied to the name.</CustomColDescription>
+
+<CustomColDescription lang="pl">Bubsy to seria gier platformowych stworzona przez Michaela Berlyna, wydana po raz pierwszy w 1993 roku na Super Nintendo i Sega Genesis. Seria koncentruje się wokół Bubsy’ego, gadatliwego rysia, który stał się częścią fali maskotek platformowych lat 90.
+
+Kolekcja jest głównie kojarzona z Bubsy in Claws Encounters of the Furred Kind (1993), Bubsy II (1994), Bubsy 3D (1996) oraz późniejszymi powrotami, takimi jak Bubsy: The Woolies Strike Back (2017). Najważniejszymi odsłonami związanymi z tą nazwą pozostają gry na Super Nintendo, Genesis i PlayStation.</CustomColDescription>
+
+<CustomColDescription lang="ru">Bubsy - это серия платформеров, созданная Майклом Берлином и впервые выпущенная в 1993 году на Super Nintendo и Sega Genesis. Серия построена вокруг Бабси, болтливого рыся, ставшего частью волны маскотов-платформеров 1990-х.
+
+Коллекция в основном связана с Bubsy in Claws Encounters of the Furred Kind (1993), Bubsy II (1994), Bubsy 3D (1996) и более поздними возвращениями, такими как Bubsy: The Woolies Strike Back (2017). Главными играми, связанными с этим именем, остаются версии для Super Nintendo, Genesis и PlayStation.</CustomColDescription>
+
+<CustomColDescription lang="es">Bubsy es una serie de juegos de plataformas creada por Michael Berlyn y lanzada por primera vez en 1993 para Super Nintendo y Sega Genesis. La serie gira en torno a Bubsy, un lince bromista que formó parte de la ola de mascotas plataformeras de los años 90.
+
+La colección se asocia principalmente con Bubsy in Claws Encounters of the Furred Kind (1993), Bubsy II (1994), Bubsy 3D (1996) y regresos posteriores como Bubsy: The Woolies Strike Back (2017). Los juegos de Super Nintendo, Genesis y PlayStation siguen siendo los lanzamientos principales ligados al nombre.</CustomColDescription>
+
+<CustomColDescription lang="de">Bubsy ist eine Plattformspielreihe von Michael Berlyn, die 1993 erstmals für Super Nintendo und Sega Genesis erschien. Im Mittelpunkt steht Bubsy, ein schlagfertiger Rotluchs, der Teil der Maskottchen-Plattformer-Welle der 1990er Jahre wurde.
+
+Die Sammlung wird vor allem mit Bubsy in Claws Encounters of the Furred Kind (1993), Bubsy II (1994), Bubsy 3D (1996) und späteren Rückkehrern wie Bubsy: The Woolies Strike Back (2017) verbunden. Die Spiele für Super Nintendo, Genesis und PlayStation bleiben die wichtigsten Veröffentlichungen unter diesem Namen.</CustomColDescription>
+
+<CustomColDescription lang="fr">Bubsy est une série de jeux de plateforme créée par Michael Berlyn et sortie pour la première fois en 1993 sur Super Nintendo et Sega Genesis. La série est centrée sur Bubsy, un lynx bavard qui s’inscrit dans la vague des mascottes de jeux de plateforme des années 1990.
+
+La collection est surtout associée à Bubsy in Claws Encounters of the Furred Kind (1993), Bubsy II (1994), Bubsy 3D (1996) et à des retours plus récents comme Bubsy: The Woolies Strike Back (2017). Les jeux Super Nintendo, Genesis et PlayStation restent les principales sorties liées à ce nom.</CustomColDescription>
+
+<CustomColDescription lang="it">Bubsy è una serie di giochi platform creata da Michael Berlyn e uscita per la prima volta nel 1993 su Super Nintendo e Sega Genesis. La serie ruota attorno a Bubsy, una lince spiritosa che entrò a far parte dell’ondata di mascotte platform degli anni 90.
+
+La raccolta è principalmente associata a Bubsy in Claws Encounters of the Furred Kind (1993), Bubsy II (1994), Bubsy 3D (1996) e ai ritorni successivi come Bubsy: The Woolies Strike Back (2017). I giochi per Super Nintendo, Genesis e PlayStation restano le uscite principali legate al nome.</CustomColDescription>
+
+<CustomColDescription lang="pt">Bubsy é uma série de jogos de plataformas criada por Michael Berlyn e lançada pela primeira vez em 1993 para Super Nintendo e Sega Genesis. A série gira em torno de Bubsy, um lince brincalhão que fez parte da onda de mascotes dos jogos de plataformas dos anos 90.
+
+A coleção está principalmente associada a Bubsy in Claws Encounters of the Furred Kind (1993), Bubsy II (1994), Bubsy 3D (1996) e regressos posteriores como Bubsy: The Woolies Strike Back (2017). Os jogos de Super Nintendo, Genesis e PlayStation continuam a ser os principais lançamentos ligados ao nome.</CustomColDescription>
+
+<CustomColDescription lang="nl">Bubsy is een platformspelreeks gemaakt door Michael Berlyn en voor het eerst uitgebracht in 1993 op Super Nintendo en Sega Genesis. De reeks draait om Bubsy, een gevatte lynx die deel werd van de golf van mascotte-platformgames uit de jaren 90.
+
+De collectie wordt vooral geassocieerd met Bubsy in Claws Encounters of the Furred Kind (1993), Bubsy II (1994), Bubsy 3D (1996) en latere terugkeergames zoals Bubsy: The Woolies Strike Back (2017). De games op Super Nintendo, Genesis en PlayStation blijven de belangrijkste releases die met de naam verbonden zijn.</CustomColDescription>
+
+<CustomColDescription lang="ja">Bubsyは、Michael Berlynが手がけたプラットフォームゲームシリーズで、1993年にSuper NintendoとSega Genesisで初めて発売されました。主人公は、1990年代のマスコット系プラットフォームゲームの流れを象徴する、おしゃべりなボブキャットのBubsyです。
+
+このコレクションは、Bubsy in Claws Encounters of the Furred Kind（1993年）、Bubsy II（1994年）、Bubsy 3D（1996年）、そして後年の復活作であるBubsy: The Woolies Strike Back（2017年）と特に結びついています。Super Nintendo、Genesis、PlayStationの作品群が、この名前に結びつく主要なリリースです。</CustomColDescription>
+
+</variables>
+</theme>

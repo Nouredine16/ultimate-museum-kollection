@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Worms</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Team17</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Worms is a Team17 turn-based artillery series built around teams of cartoon worms, destructible terrain and absurd weapons. It began with Worms (1995, Amiga, PC, Mega Drive, SNES, Game Boy), followed by Worms Reinforcements (1996, PC) and Worms 2 (1997, PC).
+
+The series expanded with Worms Armageddon (1999, PC, Dreamcast, Nintendo 64, Game Boy Color) and Worms World Party (2001, PC, Dreamcast, Game Boy Advance). Later entries include Worms 3D (2003, PS2, Xbox, GameCube, PC), Worms Reloaded (2010, PC), Worms W.M.D (2016, PS4, Xbox One, Switch, PC) and Worms Rumble (2020, PS4, PS5, Xbox One, Xbox Series, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="fr">Worms est une série d'artillerie au tour par tour de Team17 construite autour d'équipes de vers cartoon, de terrains destructibles et d'armes absurdes. Elle débute avec Worms (1995, Amiga, PC, Mega Drive, SNES, Game Boy), suivi de Worms Reinforcements (1996, PC) et Worms 2 (1997, PC).
+
+La série s'étend avec Worms Armageddon (1999, PC, Dreamcast, Nintendo 64, Game Boy Color) et Worms World Party (2001, PC, Dreamcast, Game Boy Advance). Les épisodes suivants incluent Worms 3D (2003, PS2, Xbox, GameCube, PC), Worms Reloaded (2010, PC), Worms W.M.D (2016, PS4, Xbox One, Switch, PC) et Worms Rumble (2020, PS4, PS5, Xbox One, Xbox Series, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="es">Worms es una serie de artillería por turnos de Team17 construida alrededor de equipos de gusanos cartoon, terreno destructible y armas absurdas. Comenzó con Worms (1995, Amiga, PC, Mega Drive, SNES, Game Boy), seguido de Worms Reinforcements (1996, PC) y Worms 2 (1997, PC).
+
+La serie se expandió con Worms Armageddon (1999, PC, Dreamcast, Nintendo 64, Game Boy Color) y Worms World Party (2001, PC, Dreamcast, Game Boy Advance). Las entregas posteriores incluyen Worms 3D (2003, PS2, Xbox, GameCube, PC), Worms Reloaded (2010, PC), Worms W.M.D (2016, PS4, Xbox One, Switch, PC) y Worms Rumble (2020, PS4, PS5, Xbox One, Xbox Series, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="it">Worms è una serie di artiglieria a turni di Team17 costruita su squadre di vermi cartoon, terreno distruttibile e armi assurde. Inizia con Worms (1995, Amiga, PC, Mega Drive, SNES, Game Boy), seguito da Worms Reinforcements (1996, PC) e Worms 2 (1997, PC).
+
+La serie si espande con Worms Armageddon (1999, PC, Dreamcast, Nintendo 64, Game Boy Color) e Worms World Party (2001, PC, Dreamcast, Game Boy Advance). Gli episodi successivi includono Worms 3D (2003, PS2, Xbox, GameCube, PC), Worms Reloaded (2010, PC), Worms W.M.D (2016, PS4, Xbox One, Switch, PC) e Worms Rumble (2020, PS4, PS5, Xbox One, Xbox Series, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="pt">Worms é uma série de artilharia por turnos da Team17 construída em torno de equipas de minhocas cartoon, terreno destrutível e armas absurdas. Começou com Worms (1995, Amiga, PC, Mega Drive, SNES, Game Boy), seguido por Worms Reinforcements (1996, PC) e Worms 2 (1997, PC).
+
+A série expandiu-se com Worms Armageddon (1999, PC, Dreamcast, Nintendo 64, Game Boy Color) e Worms World Party (2001, PC, Dreamcast, Game Boy Advance). As entradas posteriores incluem Worms 3D (2003, PS2, Xbox, GameCube, PC), Worms Reloaded (2010, PC), Worms W.M.D (2016, PS4, Xbox One, Switch, PC) e Worms Rumble (2020, PS4, PS5, Xbox One, Xbox Series, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="de">Worms ist eine rundenbasierte Artillerieserie von Team17, aufgebaut auf Teams aus Cartoon-Würmern, zerstörbarem Gelände und absurden Waffen. Sie begann mit Worms (1995, Amiga, PC, Mega Drive, SNES, Game Boy), gefolgt von Worms Reinforcements (1996, PC) und Worms 2 (1997, PC).
+
+Die Serie wurde mit Worms Armageddon (1999, PC, Dreamcast, Nintendo 64, Game Boy Color) und Worms World Party (2001, PC, Dreamcast, Game Boy Advance) erweitert. Spätere Einträge umfassen Worms 3D (2003, PS2, Xbox, GameCube, PC), Worms Reloaded (2010, PC), Worms W.M.D (2016, PS4, Xbox One, Switch, PC) und Worms Rumble (2020, PS4, PS5, Xbox One, Xbox Series, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="ru">Worms - это пошаговая artillery серия Team17, построенная вокруг команд мультяшных червей, разрушаемого ландшафта и абсурдного оружия. Она началась с Worms (1995, Amiga, PC, Mega Drive, SNES, Game Boy), за которой последовали Worms Reinforcements (1996, PC) и Worms 2 (1997, PC).
+
+Серия расширилась Worms Armageddon (1999, PC, Dreamcast, Nintendo 64, Game Boy Color) и Worms World Party (2001, PC, Dreamcast, Game Boy Advance). Более поздние части включают Worms 3D (2003, PS2, Xbox, GameCube, PC), Worms Reloaded (2010, PC), Worms W.M.D (2016, PS4, Xbox One, Switch, PC) и Worms Rumble (2020, PS4, PS5, Xbox One, Xbox Series, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="pl">Worms to turowa seria artillery od Team17, zbudowana wokół drużyn kreskówkowych robaków, zniszczalnego terenu i absurdalnych broni. Rozpoczęła się od Worms (1995, Amiga, PC, Mega Drive, SNES, Game Boy), po którym ukazały się Worms Reinforcements (1996, PC) i Worms 2 (1997, PC).
+
+Seria rozwinęła się przez Worms Armageddon (1999, PC, Dreamcast, Nintendo 64, Game Boy Color) i Worms World Party (2001, PC, Dreamcast, Game Boy Advance). Późniejsze części obejmują Worms 3D (2003, PS2, Xbox, GameCube, PC), Worms Reloaded (2010, PC), Worms W.M.D (2016, PS4, Xbox One, Switch, PC) i Worms Rumble (2020, PS4, PS5, Xbox One, Xbox Series, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="ja">Wormsは、Team17によるターン制artilleryシリーズで、カートゥーン調のワーム部隊、破壊可能な地形、奇妙な武器を軸にしている。Worms (1995, Amiga, PC, Mega Drive, SNES, Game Boy)から始まり、Worms Reinforcements (1996, PC)、Worms 2 (1997, PC)へ続いた。
+
+シリーズはWorms Armageddon (1999, PC, Dreamcast, Nintendo 64, Game Boy Color)とWorms World Party (2001, PC, Dreamcast, Game Boy Advance)で広がった。後の作品にはWorms 3D (2003, PS2, Xbox, GameCube, PC)、Worms Reloaded (2010, PC)、Worms W.M.D (2016, PS4, Xbox One, Switch, PC)、Worms Rumble (2020, PS4, PS5, Xbox One, Xbox Series, Switch, PC)が含まれる。</CustomColDescription>
+
+</variables>
+</theme>

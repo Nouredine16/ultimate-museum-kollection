@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Ready 2 Rumble</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Midway</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Ready 2 Rumble is a cartoon-style boxing series created by Midway, built around exaggerated fighters, fast controls and a loud televised-showmanship tone rather than arcade hardware roots. It began with Ready 2 Rumble Boxing (1999, Dreamcast, PlayStation, N64, Game Boy Color), which became one of the better-known boxing games of its era thanks to its colorful roster and accessible style.
+
+The main follow-ups are Ready 2 Rumble Boxing: Round 2 (2000, Dreamcast, PlayStation, PS2, N64, Game Boy Advance) and Ready 2 Rumble: Revolution (2009, Wii). Round 2 is especially remembered for adding celebrity boxers such as Michael Jackson and Shaq, pushing the series even further into over-the-top spectacle.</CustomColDescription>
+
+<CustomColDescription lang="fr">Ready 2 Rumble est une série de boxe au style cartoon créée par Midway, construite autour de combattants exagérés, de commandes rapides et d’un ton de grand spectacle télévisé plutôt que d’origines sur borne d’arcade. Elle débute avec Ready 2 Rumble Boxing (1999, Dreamcast, PlayStation, N64, Game Boy Color), devenu l’un des jeux de boxe les plus connus de son époque grâce à son casting coloré et à son style accessible.
+
+Les principales suites sont Ready 2 Rumble Boxing: Round 2 (2000, Dreamcast, PlayStation, PS2, N64, Game Boy Advance) et Ready 2 Rumble: Revolution (2009, Wii). Round 2 est surtout connu pour avoir ajouté des boxeurs célébrités comme Michael Jackson et Shaq, accentuant encore le côté spectaculaire et excessif de la série.</CustomColDescription>
+
+<CustomColDescription lang="es">Ready 2 Rumble es una serie de boxeo de estilo cartoon creada por Midway, construida alrededor de luchadores exagerados, controles rápidos y un tono de espectáculo televisivo más que de raíces en recreativas. Comenzó con Ready 2 Rumble Boxing (1999, Dreamcast, PlayStation, N64, Game Boy Color), que se convirtió en uno de los juegos de boxeo más conocidos de su época gracias a su plantel colorido y su estilo accesible.
+
+Las principales secuelas son Ready 2 Rumble Boxing: Round 2 (2000, Dreamcast, PlayStation, PS2, N64, Game Boy Advance) y Ready 2 Rumble: Revolution (2009, Wii). Round 2 es especialmente recordado por añadir boxeadores famosos como Michael Jackson y Shaq, empujando aún más a la serie hacia el espectáculo exagerado.</CustomColDescription>
+
+<CustomColDescription lang="it">Ready 2 Rumble è una serie di boxe in stile cartoon creata da Midway, costruita attorno a pugili esagerati, comandi rapidi e un tono da grande spettacolo televisivo più che da origini arcade. Debuttò con Ready 2 Rumble Boxing (1999, Dreamcast, PlayStation, N64, Game Boy Color), che divenne uno dei giochi di boxe più noti della sua epoca grazie al suo cast colorato e al suo stile accessibile.
+
+I principali seguiti sono Ready 2 Rumble Boxing: Round 2 (2000, Dreamcast, PlayStation, PS2, N64, Game Boy Advance) e Ready 2 Rumble: Revolution (2009, Wii). Round 2 è ricordato soprattutto per aver aggiunto pugili celebri come Michael Jackson e Shaq, spingendo la serie ancora di più verso uno spettacolo sopra le righe.</CustomColDescription>
+
+<CustomColDescription lang="pt">Ready 2 Rumble é uma série de boxe em estilo cartoon criada pela Midway, construída em torno de lutadores exagerados, controlos rápidos e um tom de grande espetáculo televisivo, e não de origens em máquinas arcade. Começou com Ready 2 Rumble Boxing (1999, Dreamcast, PlayStation, N64, Game Boy Color), que se tornou um dos jogos de boxe mais conhecidos da sua época graças ao seu elenco colorido e ao seu estilo acessível.
+
+As principais continuações são Ready 2 Rumble Boxing: Round 2 (2000, Dreamcast, PlayStation, PS2, N64, Game Boy Advance) e Ready 2 Rumble: Revolution (2009, Wii). Round 2 é especialmente lembrado por adicionar pugilistas celebridades como Michael Jackson e Shaq, levando a série ainda mais para o espetáculo exagerado.</CustomColDescription>
+
+<CustomColDescription lang="de">Ready 2 Rumble ist eine cartoonhafte Boxspielreihe von Midway, aufgebaut um überzeichnete Kämpfer, schnelle Steuerung und einen lauten Fernsehshow-Ton statt um Wurzeln im Arcade-Bereich. Sie begann mit Ready 2 Rumble Boxing (1999, Dreamcast, PlayStation, N64, Game Boy Color), das dank seines farbenfrohen Kaders und seines zugänglichen Spielstils zu einem der bekanntesten Boxspiele seiner Zeit wurde.
+
+Die wichtigsten Nachfolger sind Ready 2 Rumble Boxing: Round 2 (2000, Dreamcast, PlayStation, PS2, N64, Game Boy Advance) und Ready 2 Rumble: Revolution (2009, Wii). Round 2 ist besonders dafür bekannt, Promi-Boxer wie Michael Jackson und Shaq hinzugefügt zu haben, wodurch die Reihe noch stärker in Richtung überdrehtes Spektakel ging.</CustomColDescription>
+
+<CustomColDescription lang="ru">Ready 2 Rumble - это боксёрская серия в мультяшном стиле, созданная Midway и построенная на преувеличенных бойцах, быстром управлении и тоне шумного телевизионного шоу, а не на аркадных автоматах. Началась она с Ready 2 Rumble Boxing (1999, Dreamcast, PlayStation, N64, Game Boy Color), став одной из самых известных боксёрских игр своего времени благодаря яркому составу персонажей и доступному стилю.
+
+Основные продолжения - Ready 2 Rumble Boxing: Round 2 (2000, Dreamcast, PlayStation, PS2, N64, Game Boy Advance) и Ready 2 Rumble: Revolution (2009, Wii). Round 2 особенно запомнилась добавлением звёздных боксёров вроде Michael Jackson и Shaq, что ещё сильнее подчеркнуло её нарочито зрелищный характер.</CustomColDescription>
+
+<CustomColDescription lang="pl">Ready 2 Rumble to utrzymana w kreskówkowym stylu seria bokserska stworzona przez Midway, oparta na przerysowanych zawodnikach, szybkich kontrolach i tonie telewizyjnego widowiska, a nie na korzeniach arcade. Zaczęła się od Ready 2 Rumble Boxing (1999, Dreamcast, PlayStation, N64, Game Boy Color), które stało się jedną z najbardziej znanych gier bokserskich swojej epoki dzięki barwnej obsadzie i przystępnemu stylowi.
+
+Główne kontynuacje to Ready 2 Rumble Boxing: Round 2 (2000, Dreamcast, PlayStation, PS2, N64, Game Boy Advance) oraz Ready 2 Rumble: Revolution (2009, Wii). Round 2 jest szczególnie pamiętane za dodanie celebryckich bokserów, takich jak Michael Jackson i Shaq, co jeszcze bardziej podkreśliło przesadzony widowiskowy charakter serii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Ready 2 Rumbleは、Midwayが手がけたカートゥーン調のボクシングシリーズで、誇張されたファイター、素早い操作性、そしてテレビ中継のような派手なショーアップ感を特徴としており、アーケード筐体発のシリーズではない。始まりはReady 2 Rumble Boxing (1999, Dreamcast, PlayStation, N64, Game Boy Color) で、個性的なキャラクター陣と遊びやすいスタイルによって、当時よく知られたボクシングゲームのひとつとなった。
+
+主な続編は、Ready 2 Rumble Boxing: Round 2 (2000, Dreamcast, PlayStation, PS2, N64, Game Boy Advance) と、Ready 2 Rumble: Revolution (2009, Wii) である。Round 2は、Michael JacksonやShaqのような著名人ボクサーを追加したことで特に知られ、シリーズの大げさな見世物感をさらに強めた。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Virtua Cop</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Virtua Cop is a SEGA light gun shooter series developed by AM2, known for polygonal 3D action, civilian rescue scoring and cinematic police shootouts. It started in arcades with Virtua Cop (1994, SEGA Model 2), then came to Saturn and PC.
+
+Virtua Cop 2 (1995, SEGA Model 2, Saturn, Dreamcast, PS2) expanded the formula with new routes and larger set pieces. Virtua Cop 3 (2003, Chihiro) added the E.S. Mode slow-motion system and remained an arcade-focused sequel.</CustomColDescription>
+
+<CustomColDescription lang="fr">Virtua Cop est une série de tir au pistolet optique de SEGA développée par AM2, connue pour son action 3D polygonale, son score lié au sauvetage des civils et ses fusillades policières cinématiques. Elle commence en arcade avec Virtua Cop (1994, SEGA Model 2), puis arrive sur Saturn et PC.
+
+Virtua Cop 2 (1995, SEGA Model 2, Saturn, Dreamcast, PS2) élargit la formule avec de nouveaux parcours et des scènes plus ambitieuses. Virtua Cop 3 (2003, Chihiro) ajoute le système de ralenti E.S. Mode et reste une suite surtout centrée sur l'arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">Virtua Cop es una serie de disparos con pistola óptica de SEGA desarrollada por AM2, conocida por su acción 3D poligonal, la puntuación por rescatar civiles y los tiroteos policiales cinematográficos. Comenzó en arcade con Virtua Cop (1994, SEGA Model 2), y después llegó a Saturn y PC.
+
+Virtua Cop 2 (1995, SEGA Model 2, Saturn, Dreamcast, PS2) amplió la fórmula con nuevas rutas y escenas más grandes. Virtua Cop 3 (2003, Chihiro) añadió el sistema de cámara lenta E.S. Mode y siguió siendo una secuela centrada en el arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">Virtua Cop è una serie di sparatutto con pistola ottica di SEGA sviluppata da AM2, nota per l'azione 3D poligonale, il punteggio legato al salvataggio dei civili e le sparatorie poliziesche cinematografiche. Inizia in arcade con Virtua Cop (1994, SEGA Model 2), poi arriva su Saturn e PC.
+
+Virtua Cop 2 (1995, SEGA Model 2, Saturn, Dreamcast, PS2) amplia la formula con nuovi percorsi e scene più grandi. Virtua Cop 3 (2003, Chihiro) aggiunge il sistema al rallentatore E.S. Mode e resta un seguito concentrato soprattutto sull'arcade.</CustomColDescription>
+
+<CustomColDescription lang="pt">Virtua Cop é uma série de tiros com pistola ótica da SEGA desenvolvida pela AM2, conhecida pela ação 3D poligonal, pontuação ligada ao resgate de civis e tiroteios policiais cinematográficos. Começou nos arcades com Virtua Cop (1994, SEGA Model 2), chegando depois à Saturn e ao PC.
+
+Virtua Cop 2 (1995, SEGA Model 2, Saturn, Dreamcast, PS2) expandiu a fórmula com novas rotas e cenas maiores. Virtua Cop 3 (2003, Chihiro) adicionou o sistema de câmara lenta E.S. Mode e permaneceu uma sequela focada no arcade.</CustomColDescription>
+
+<CustomColDescription lang="de">Virtua Cop ist eine Lightgun-Shooter-Serie von SEGA, entwickelt von AM2, bekannt für polygonale 3D-Action, Punkte durch das Retten von Zivilisten und filmische Polizeischießereien. Sie begann in der Spielhalle mit Virtua Cop (1994, SEGA Model 2) und erschien später für Saturn und PC.
+
+Virtua Cop 2 (1995, SEGA Model 2, Saturn, Dreamcast, PS2) erweiterte die Formel mit neuen Routen und größeren Schauplätzen. Virtua Cop 3 (2003, Chihiro) führte das Zeitlupensystem E.S. Mode ein und blieb eine vor allem arcade-orientierte Fortsetzung.</CustomColDescription>
+
+<CustomColDescription lang="ru">Virtua Cop - это серия light gun shooter от SEGA, разработанная AM2, известная полигональным 3D-экшеном, очками за спасение гражданских и кинематографичными полицейскими перестрелками. Она началась в аркадах с Virtua Cop (1994, SEGA Model 2), а затем вышла на Saturn и PC.
+
+Virtua Cop 2 (1995, SEGA Model 2, Saturn, Dreamcast, PS2) расширила формулу новыми маршрутами и более крупными сценами. Virtua Cop 3 (2003, Chihiro) добавила систему замедления E.S. Mode и осталась продолжением, ориентированным на аркады.</CustomColDescription>
+
+<CustomColDescription lang="pl">Virtua Cop to seria strzelanek na pistolet świetlny od SEGA, opracowana przez AM2, znana z poligonalnej akcji 3D, punktowania za ratowanie cywilów i filmowych policyjnych strzelanin. Rozpoczęła się w salonach arcade od Virtua Cop (1994, SEGA Model 2), a potem trafiła na Saturn i PC.
+
+Virtua Cop 2 (1995, SEGA Model 2, Saturn, Dreamcast, PS2) rozwinęło formułę o nowe trasy i większe sceny. Virtua Cop 3 (2003, Chihiro) dodało system spowolnienia E.S. Mode i pozostało kontynuacją skupioną głównie na arcade.</CustomColDescription>
+
+<CustomColDescription lang="ja">Virtua Copは、AM2が開発したSEGAのライトガンシューティングシリーズで、ポリゴン3Dアクション、民間人救出によるスコア、映画的な警察銃撃戦で知られる。アーケードのVirtua Cop (1994, SEGA Model 2)から始まり、その後SaturnとPCに移植された。
+
+Virtua Cop 2 (1995, SEGA Model 2, Saturn, Dreamcast, PS2)は新しいルートとより大きな場面で形式を広げた。Virtua Cop 3 (2003, Chihiro)はスローモーションのE.S. Modeを追加し、アーケード中心の続編として展開された。</CustomColDescription>
+
+</variables>
+</theme>

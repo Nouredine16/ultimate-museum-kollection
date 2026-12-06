@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pirates of the Caribbean</CustomColName>
+
+<CustomColReleaseDate>2003</CustomColReleaseDate>
+
+<CustomColManufacturer>Disney</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Pirates of the Caribbean is a licensed game line tied to Disney’s film series rather than one single stable game genre, spanning action-adventure, hack-and-slash, online and LEGO adaptations. The clearest main run starts with Pirates of the Caribbean: The Legend of Jack Sparrow (2006, PS2, Windows), then Pirates of the Caribbean: Dead Man’s Chest (2006, Game Boy Advance, DS, mobile), Pirates of the Caribbean: At World’s End (2007, PS2, PS3, PSP, Wii, Xbox 360, DS, Windows) and Pirates of the Caribbean Online (2007, Windows, Mac).
+
+The line later also included LEGO Pirates of the Caribbean: The Video Game (2011, Windows, Mac, PS3, PSP, Wii, DS, 3DS, Xbox 360). More than a long-running unified series, Pirates of the Caribbean in games is defined by scattered adaptations of the 2003 film-based Disney license, with the mid-2000s console games, the online title and the 2011 LEGO release as its most visible branch.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pirates of the Caribbean est une ligne de jeux sous licence liée à la série de films de Disney plutôt qu’à un genre vidéoludique unique et stable, couvrant l’action-aventure, le hack-and-slash, le online et les adaptations LEGO. La branche principale la plus claire commence avec Pirates of the Caribbean: The Legend of Jack Sparrow (2006, PS2, Windows), puis Pirates of the Caribbean: Dead Man’s Chest (2006, Game Boy Advance, DS, mobile), Pirates of the Caribbean: At World’s End (2007, PS2, PS3, PSP, Wii, Xbox 360, DS, Windows) et Pirates of the Caribbean Online (2007, Windows, Mac).
+
+La ligne a ensuite aussi inclus LEGO Pirates of the Caribbean: The Video Game (2011, Windows, Mac, PS3, PSP, Wii, DS, 3DS, Xbox 360). Plus qu’une série unifiée sur la durée, Pirates of the Caribbean dans le jeu vidéo se définit par des adaptations dispersées de la licence Disney issue des films à partir de 2003, avec les jeux console du milieu des années 2000, le titre online et la sortie LEGO de 2011 comme branche la plus visible.</CustomColDescription>
+
+<CustomColDescription lang="es">Pirates of the Caribbean es una línea de juegos con licencia vinculada a la serie de películas de Disney más que a un único género de juego estable, abarcando action-adventure, hack-and-slash, online y adaptaciones LEGO. La rama principal más clara comienza con Pirates of the Caribbean: The Legend of Jack Sparrow (2006, PS2, Windows), seguida por Pirates of the Caribbean: Dead Man’s Chest (2006, Game Boy Advance, DS, mobile), Pirates of the Caribbean: At World’s End (2007, PS2, PS3, PSP, Wii, Xbox 360, DS, Windows) y Pirates of the Caribbean Online (2007, Windows, Mac).
+
+La línea también incluyó después LEGO Pirates of the Caribbean: The Video Game (2011, Windows, Mac, PS3, PSP, Wii, DS, 3DS, Xbox 360). Más que una serie unificada de larga duración, Pirates of the Caribbean en videojuegos se define por adaptaciones dispersas de la licencia Disney nacida de las películas desde 2003, con los juegos de consola de mediados de los años 2000, el título online y la entrega LEGO de 2011 como su rama más visible.</CustomColDescription>
+
+<CustomColDescription lang="it">Pirates of the Caribbean è una linea di giochi su licenza legata alla serie cinematografica Disney più che a un singolo genere videoludico stabile, spaziando tra action-adventure, hack-and-slash, online e adattamenti LEGO. Il ramo principale più chiaro inizia con Pirates of the Caribbean: The Legend of Jack Sparrow (2006, PS2, Windows), seguito da Pirates of the Caribbean: Dead Man’s Chest (2006, Game Boy Advance, DS, mobile), Pirates of the Caribbean: At World’s End (2007, PS2, PS3, PSP, Wii, Xbox 360, DS, Windows) e Pirates of the Caribbean Online (2007, Windows, Mac).
+
+La linea ha poi incluso anche LEGO Pirates of the Caribbean: The Video Game (2011, Windows, Mac, PS3, PSP, Wii, DS, 3DS, Xbox 360). Più che una serie unificata di lunga durata, Pirates of the Caribbean nei videogiochi si definisce attraverso adattamenti sparsi della licenza Disney nata dai film a partire dal 2003, con i giochi console di metà anni 2000, il titolo online e l’uscita LEGO del 2011 come ramo più visibile.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pirates of the Caribbean é uma linha de jogos licenciados ligada à série de filmes da Disney mais do que a um único género de jogo estável, cobrindo action-adventure, hack-and-slash, online e adaptações LEGO. O ramo principal mais claro começa com Pirates of the Caribbean: The Legend of Jack Sparrow (2006, PS2, Windows), depois Pirates of the Caribbean: Dead Man’s Chest (2006, Game Boy Advance, DS, mobile), Pirates of the Caribbean: At World’s End (2007, PS2, PS3, PSP, Wii, Xbox 360, DS, Windows) e Pirates of the Caribbean Online (2007, Windows, Mac).
+
+A linha também passou a incluir LEGO Pirates of the Caribbean: The Video Game (2011, Windows, Mac, PS3, PSP, Wii, DS, 3DS, Xbox 360). Mais do que uma série unificada de longa duração, Pirates of the Caribbean nos videojogos define-se por adaptações dispersas da licença Disney nascida dos filmes desde 2003, com os jogos de consola de meados dos anos 2000, o título online e o lançamento LEGO de 2011 como o ramo mais visível.</CustomColDescription>
+
+<CustomColDescription lang="de">Pirates of the Caribbean ist eine lizenzierte spielelinie zur disney-filmreihe und kein einzelnes stabiles spielgenre. sie umfasst action-adventure, hack-and-slash, online-titel und lego-adaptionen. der klarste hauptzweig beginnt mit Pirates of the Caribbean: The Legend of Jack Sparrow (2006, PS2, Windows), gefolgt von Pirates of the Caribbean: Dead Man’s Chest (2006, Game Boy Advance, DS, mobile), Pirates of the Caribbean: At World’s End (2007, PS2, PS3, PSP, Wii, Xbox 360, DS, Windows) und Pirates of the Caribbean Online (2007, Windows, Mac).
+
+Später gehörte auch LEGO Pirates of the Caribbean: The Video Game (2011, Windows, Mac, PS3, PSP, Wii, DS, 3DS, Xbox 360) dazu. mehr als eine einheitliche langlebige reihe wird Pirates of the Caribbean in videospielen durch verstreute adaptionen der seit 2003 filmgebundenen disney-lizenz definiert, wobei die konsolenspiele der mitte der 2000er, der online-titel und die lego-veröffentlichung von 2011 den sichtbarsten zweig bilden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pirates of the Caribbean - это линия лицензированных игр, связанная с киносерией Disney, а не с одним устойчивым игровым жанром, охватывающая action-adventure, hack-and-slash, online и LEGO-адаптации. Наиболее ясная основная ветвь начинается с Pirates of the Caribbean: The Legend of Jack Sparrow (2006, PS2, Windows), затем идут Pirates of the Caribbean: Dead Man’s Chest (2006, Game Boy Advance, DS, mobile), Pirates of the Caribbean: At World’s End (2007, PS2, PS3, PSP, Wii, Xbox 360, DS, Windows) и Pirates of the Caribbean Online (2007, Windows, Mac).
+
+Позднее линия также включила LEGO Pirates of the Caribbean: The Video Game (2011, Windows, Mac, PS3, PSP, Wii, DS, 3DS, Xbox 360). Больше чем единая долгоживущая серия, Pirates of the Caribbean в играх определяется разрозненными адаптациями disney-лицензии, выросшей из фильмов с 2003 года, при этом консольные игры середины 2000-х, online-проект и LEGO-игра 2011 года образуют её наиболее заметную ветвь.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pirates of the Caribbean to linia gier licencyjnych związana z filmową serią Disneya, a nie z jednym stałym gatunkiem gier, obejmująca action-adventure, hack-and-slash, online oraz adaptacje LEGO. Najwyraźniejsza główna gałąź zaczyna się od Pirates of the Caribbean: The Legend of Jack Sparrow (2006, PS2, Windows), następnie Pirates of the Caribbean: Dead Man’s Chest (2006, Game Boy Advance, DS, mobile), Pirates of the Caribbean: At World’s End (2007, PS2, PS3, PSP, Wii, Xbox 360, DS, Windows) i Pirates of the Caribbean Online (2007, Windows, Mac).
+
+Później linia objęła też LEGO Pirates of the Caribbean: The Video Game (2011, Windows, Mac, PS3, PSP, Wii, DS, 3DS, Xbox 360). Bardziej niż jednolitą długowieczną serię, Pirates of the Caribbean w grach definiują rozproszone adaptacje disneyowskiej licencji wywodzącej się z filmów od 2003 roku, przy czym gry konsolowe z połowy lat 2000, tytuł online i wydanie LEGO z 2011 roku tworzą jej najbardziej widoczną gałąź.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pirates of the Caribbeanは、ひとつの安定したゲームジャンルではなく、Disneyの映画シリーズに結びついたライセンスゲーム群で、action-adventure、hack-and-slash、online、lego adaptationにまたがって展開されています。もっとも分かりやすい主流の流れは、Pirates of the Caribbean: The Legend of Jack Sparrow (2006, PS2, Windows) から始まり、Pirates of the Caribbean: Dead Man’s Chest (2006, Game Boy Advance, DS, mobile)、Pirates of the Caribbean: At World’s End (2007, PS2, PS3, PSP, Wii, Xbox 360, DS, Windows)、そしてPirates of the Caribbean Online (2007, Windows, Mac) へと続きます。
+
+その後はLEGO Pirates of the Caribbean: The Video Game (2011, Windows, Mac, PS3, PSP, Wii, DS, 3DS, Xbox 360) も加わりました。長く続く統一シリーズというより、Pirates of the Caribbeanのゲーム展開は、2003年以降の映画版Disney licenseをもとにした散発的なadaptation群として捉えるのが自然で、その中では2000年代半ばのconsole作品群、online title、そして2011年のlego版がもっとも目立つ流れになっています。</CustomColDescription>
+
+</variables>
+</theme>

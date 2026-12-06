@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Thexder</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Game Arts</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Thexder is a Game Arts run-and-gun series built around a combat robot that can transform into a jet, mixing maze-like stages, lasers and constant enemy pressure. Thexder (1985, PC-8801, PC-9801, Sharp X1, MSX, Famicom, Apple II, PC) became one of Game Arts' early signature titles.
+
+The series continued with Fire Hawk: Thexder - The Second Contact (1989, PC-8801, MSX2, PC), adding missiles, special weapons and larger stage structure. Thexder 95 (1995, PC) later remade the original for Windows 95 with updated presentation and new interface elements.</CustomColDescription>
+
+<CustomColDescription lang="fr">Thexder est une série run-and-gun de Game Arts construite autour d'un robot de combat capable de se transformer en jet, mêlant niveaux labyrinthiques, lasers et pression ennemie constante. Thexder (1985, PC-8801, PC-9801, Sharp X1, MSX, Famicom, Apple II, PC) est devenu l'un des premiers titres emblématiques de Game Arts.
+
+La série a continué avec Fire Hawk: Thexder - The Second Contact (1989, PC-8801, MSX2, PC), ajoutant missiles, armes spéciales et structure de niveaux plus vaste. Thexder 95 (1995, PC) a ensuite refait l'original pour Windows 95 avec une présentation mise à jour et de nouveaux éléments d'interface.</CustomColDescription>
+
+<CustomColDescription lang="es">Thexder es una serie run-and-gun de Game Arts construida alrededor de un robot de combate que puede transformarse en jet, mezclando fases laberínticas, láseres y presión enemiga constante. Thexder (1985, PC-8801, PC-9801, Sharp X1, MSX, Famicom, Apple II, PC) se convirtió en uno de los primeros títulos emblemáticos de Game Arts.
+
+La serie continuó con Fire Hawk: Thexder - The Second Contact (1989, PC-8801, MSX2, PC), añadiendo misiles, armas especiales y una estructura de fases más amplia. Thexder 95 (1995, PC) rehizo más tarde el original para Windows 95 con presentación actualizada y nuevos elementos de interfaz.</CustomColDescription>
+
+<CustomColDescription lang="it">Thexder è una serie run-and-gun di Game Arts costruita attorno a un robot da combattimento capace di trasformarsi in jet, mescolando livelli labirintici, laser e pressione nemica costante. Thexder (1985, PC-8801, PC-9801, Sharp X1, MSX, Famicom, Apple II, PC) divenne uno dei primi titoli simbolo di Game Arts.
+
+La serie continuò con Fire Hawk: Thexder - The Second Contact (1989, PC-8801, MSX2, PC), aggiungendo missili, armi speciali e una struttura dei livelli più ampia. Thexder 95 (1995, PC) rifece in seguito l'originale per Windows 95 con presentazione aggiornata e nuovi elementi d'interfaccia.</CustomColDescription>
+
+<CustomColDescription lang="pt">Thexder é uma série run-and-gun da Game Arts construída em torno de um robô de combate capaz de se transformar num jato, misturando fases labirínticas, lasers e pressão inimiga constante. Thexder (1985, PC-8801, PC-9801, Sharp X1, MSX, Famicom, Apple II, PC) tornou-se um dos primeiros títulos emblemáticos da Game Arts.
+
+A série continuou com Fire Hawk: Thexder - The Second Contact (1989, PC-8801, MSX2, PC), adicionando mísseis, armas especiais e uma estrutura de fases mais ampla. Thexder 95 (1995, PC) refez mais tarde o original para Windows 95 com apresentação atualizada e novos elementos de interface.</CustomColDescription>
+
+<CustomColDescription lang="de">Thexder ist eine Run-and-Gun-Serie von Game Arts, aufgebaut rund um einen Kampfroboter, der sich in einen Jet verwandeln kann, mit labyrinthartigen Stufen, Lasern und konstantem Gegnerdruck. Thexder (1985, PC-8801, PC-9801, Sharp X1, MSX, Famicom, Apple II, PC) wurde zu einem frühen Markentitel von Game Arts.
+
+Die Serie wurde mit Fire Hawk: Thexder - The Second Contact (1989, PC-8801, MSX2, PC) fortgesetzt, das Raketen, Spezialwaffen und eine größere Stufenstruktur hinzufügte. Thexder 95 (1995, PC) überarbeitete später das Original für Windows 95 mit aktualisierter Präsentation und neuen Interface-Elementen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Thexder - серия run-and-gun от Game Arts, построенная вокруг боевого робота, способного превращаться в реактивный самолет, с лабиринтными уровнями, лазерами и постоянным давлением врагов. Thexder (1985, PC-8801, PC-9801, Sharp X1, MSX, Famicom, Apple II, PC) стала одним из ранних знаковых проектов Game Arts.
+
+Серия продолжилась Fire Hawk: Thexder - The Second Contact (1989, PC-8801, MSX2, PC), добавив ракеты, специальное оружие и более крупную структуру уровней. Thexder 95 (1995, PC) позже переделала оригинал для Windows 95 с обновленной презентацией и новыми элементами интерфейса.</CustomColDescription>
+
+<CustomColDescription lang="pl">Thexder to seria run-and-gun od Game Arts, zbudowana wokół robota bojowego, który może zmieniać się w odrzutowiec, łącząc labiryntowe etapy, lasery i stałą presję wrogów. Thexder (1985, PC-8801, PC-9801, Sharp X1, MSX, Famicom, Apple II, PC) stało się jednym z wczesnych rozpoznawalnych tytułów Game Arts.
+
+Seria była kontynuowana przez Fire Hawk: Thexder - The Second Contact (1989, PC-8801, MSX2, PC), dodając pociski, bronie specjalne i większą strukturę etapów. Thexder 95 (1995, PC) później przerobiło oryginał dla Windows 95 z odświeżoną prezentacją i nowymi elementami interfejsu.</CustomColDescription>
+
+<CustomColDescription lang="ja">ThexderはGame Artsによるrun-and-gunシリーズで、ジェットに変形できる戦闘ロボットを中心に、迷路状のステージ、レーザー、絶え間ない敵の圧力を組み合わせている。Thexder (1985, PC-8801, PC-9801, Sharp X1, MSX, Famicom, Apple II, PC)はGame Arts初期の代表作の一つとなった。
+
+シリーズはFire Hawk: Thexder - The Second Contact (1989, PC-8801, MSX2, PC)へ続き、ミサイル、特殊武器、より大きなステージ構造を追加した。Thexder 95 (1995, PC)は後にWindows 95向けに初代を作り直し、表示とインターフェース要素を更新した。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Zool</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Gremlin Graphics</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Zool is a Gremlin Graphics platform series built around fast movement, candy-themed worlds and early 1990s mascot platformer design. It began with Zool: Ninja of the "Nth" Dimension (1992, Amiga), later released on Mega Drive, SNES, Master System, Game Gear, Game Boy, Atari ST and PC.
+
+The series continued with Zool 2 (1993, Amiga, Mega Drive, SNES, Jaguar, PC), adding Zooz as a second playable character and more varied stages. Zool Redimensioned (2021, PC, PS4, PS5) later reworked the original with modern controls and redesigned levels.</CustomColDescription>
+
+<CustomColDescription lang="fr">Zool est une série de plateforme de Gremlin Graphics construite autour de mouvements rapides, de mondes sucrés et du design de mascot platformer du début des années 1990. Elle débute avec Zool: Ninja of the "Nth" Dimension (1992, Amiga), ensuite sorti sur Mega Drive, SNES, Master System, Game Gear, Game Boy, Atari ST et PC.
+
+La série continue avec Zool 2 (1993, Amiga, Mega Drive, SNES, Jaguar, PC), ajoutant Zooz comme second personnage jouable et des stages plus variés. Zool Redimensioned (2021, PC, PS4, PS5) retravaille ensuite l'original avec des commandes modernes et des niveaux redessinés.</CustomColDescription>
+
+<CustomColDescription lang="es">Zool es una serie de plataformas de Gremlin Graphics construida alrededor de movimiento rápido, mundos con temática de dulces y diseño de mascot platformer de principios de los años 1990. Comenzó con Zool: Ninja of the "Nth" Dimension (1992, Amiga), lanzado después en Mega Drive, SNES, Master System, Game Gear, Game Boy, Atari ST y PC.
+
+La serie continuó con Zool 2 (1993, Amiga, Mega Drive, SNES, Jaguar, PC), añadiendo a Zooz como segundo personaje jugable y fases más variadas. Zool Redimensioned (2021, PC, PS4, PS5) reelaboró después el original con controles modernos y niveles rediseñados.</CustomColDescription>
+
+<CustomColDescription lang="it">Zool è una serie platform di Gremlin Graphics costruita su movimento rapido, mondi a tema dolciario e design da mascot platformer dei primi anni 1990. Inizia con Zool: Ninja of the "Nth" Dimension (1992, Amiga), poi uscito su Mega Drive, SNES, Master System, Game Gear, Game Boy, Atari ST e PC.
+
+La serie continua con Zool 2 (1993, Amiga, Mega Drive, SNES, Jaguar, PC), aggiungendo Zooz come secondo personaggio giocabile e livelli più vari. Zool Redimensioned (2021, PC, PS4, PS5) rielabora poi l'originale con controlli moderni e livelli ridisegnati.</CustomColDescription>
+
+<CustomColDescription lang="pt">Zool é uma série de plataforma da Gremlin Graphics construída em torno de movimento rápido, mundos temáticos de doces e design de mascot platformer do início dos anos 1990. Começou com Zool: Ninja of the "Nth" Dimension (1992, Amiga), depois lançado na Mega Drive, SNES, Master System, Game Gear, Game Boy, Atari ST e PC.
+
+A série continuou com Zool 2 (1993, Amiga, Mega Drive, SNES, Jaguar, PC), adicionando Zooz como segunda personagem jogável e fases mais variadas. Zool Redimensioned (2021, PC, PS4, PS5) retrabalhou depois o original com controlos modernos e níveis redesenhados.</CustomColDescription>
+
+<CustomColDescription lang="de">Zool ist eine Plattformspielserie von Gremlin Graphics, aufgebaut auf schneller Bewegung, zuckersüßen Welten und Mascot-Platformer-Design der frühen 1990er Jahre. Sie begann mit Zool: Ninja of the "Nth" Dimension (1992, Amiga) und erschien später auf Mega Drive, SNES, Master System, Game Gear, Game Boy, Atari ST und PC.
+
+Die Serie wurde mit Zool 2 (1993, Amiga, Mega Drive, SNES, Jaguar, PC) fortgesetzt, mit Zooz als zweiter spielbarer Figur und abwechslungsreicheren Stages. Zool Redimensioned (2021, PC, PS4, PS5) überarbeitete später das Original mit moderner Steuerung und neu gestalteten Levels.</CustomColDescription>
+
+<CustomColDescription lang="ru">Zool - это платформенная серия Gremlin Graphics, построенная вокруг быстрого движения, candy-themed worlds и дизайна mascot platformer начала 1990-х. Она началась с Zool: Ninja of the "Nth" Dimension (1992, Amiga), позже выпущенной на Mega Drive, SNES, Master System, Game Gear, Game Boy, Atari ST и PC.
+
+Серия продолжилась Zool 2 (1993, Amiga, Mega Drive, SNES, Jaguar, PC), добавив Zooz как второго playable character и более разнообразные stages. Zool Redimensioned (2021, PC, PS4, PS5) позже переработала оригинал с modern controls и redesigned levels.</CustomColDescription>
+
+<CustomColDescription lang="pl">Zool to seria platformowa od Gremlin Graphics, zbudowana wokół szybkiego ruchu, candy-themed worlds i designu mascot platformer z początku lat 1990. Rozpoczęła się od Zool: Ninja of the "Nth" Dimension (1992, Amiga), później wydanego na Mega Drive, SNES, Master System, Game Gear, Game Boy, Atari ST i PC.
+
+Seria była kontynuowana przez Zool 2 (1993, Amiga, Mega Drive, SNES, Jaguar, PC), dodając Zooz jako drugą playable character i bardziej zróżnicowane stages. Zool Redimensioned (2021, PC, PS4, PS5) później przerobiło oryginał z modern controls i redesigned levels.</CustomColDescription>
+
+<CustomColDescription lang="ja">Zoolは、Gremlin Graphicsによるplatformシリーズで、高速な移動、candy-themed worlds、1990年代初期のmascot platformer designを軸にしている。Zool: Ninja of the "Nth" Dimension (1992, Amiga)から始まり、その後Mega Drive、SNES、Master System、Game Gear、Game Boy、Atari ST、PCで発売された。
+
+シリーズはZool 2 (1993, Amiga, Mega Drive, SNES, Jaguar, PC)へ続き、Zoozを2人目のplayable characterとして追加し、より多様なstagesを加えた。Zool Redimensioned (2021, PC, PS4, PS5)は後にmodern controlsとredesigned levelsで原作を作り直した。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Forza</CustomColName>
+
+<CustomColReleaseDate>2005</CustomColReleaseDate>
+
+<CustomColManufacturer>Microsoft Game Studios</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Forza is Microsoft's flagship racing line, split between the circuit-focused Forza Motorsport games and the more open-road, festival-driven Forza Horizon spin-offs. It began with Forza Motorsport (2005) on the original Xbox, then grew through Xbox 360, Xbox One, Xbox Series X|S, and PC, building its identity around large car rosters, tuning, accessible simulation, and a showcase of Microsoft's racing tech.
+
+The Horizon branch, developed by Playground Games, gave the series a broader arcade flavor with open worlds, while Motorsport remained the track-racing core. One notable point is that Forza Motorsport (2005) is treated as the true start of the franchise, and Forza's official 20th anniversary material frames the whole series around that debut.</CustomColDescription>
+
+<CustomColDescription lang="fr">Forza est la grande lignée de jeux de course de Microsoft, partagée entre les épisodes Forza Motorsport centrés sur les circuits et les spin-offs Forza Horizon, plus ouverts et construits autour d'une ambiance de festival automobile. La série débute avec Forza Motorsport (2005) sur Xbox, puis s'étend sur Xbox 360, Xbox One, Xbox Series X|S et PC, en bâtissant son identité sur de gros garages, le tuning, une simulation accessible et une vitrine du savoir-faire technique de Microsoft dans le genre.
+
+La branche Horizon, développée par Playground Games, a donné à la série une saveur plus arcade avec des mondes ouverts, tandis que Motorsport est resté le coeur piste et circuit. Un point notable est que Forza Motorsport (2005) est considéré comme le véritable départ de la franchise, et que les célébrations officielles des 20 ans de Forza présentent toute la série à partir de ce premier épisode.</CustomColDescription>
+
+<CustomColDescription lang="es">Forza es la gran línea de conducción de Microsoft, dividida entre los Forza Motorsport centrados en circuitos y los spin-offs Forza Horizon, más abiertos y guiados por el ambiente de festival automovilístico. Comenzó con Forza Motorsport (2005) en la Xbox original, y luego creció en Xbox 360, Xbox One, Xbox Series X|S y PC, construyendo su identidad alrededor de grandes plantillas de coches, tuning, simulación accesible y una muestra del músculo técnico de Microsoft en el género.
+
+La rama Horizon, desarrollada por Playground Games, dio a la serie un sabor más arcade con mundos abiertos, mientras que Motorsport siguió siendo el núcleo de carreras en pista. Un punto notable es que Forza Motorsport (2005) se considera el verdadero inicio de la franquicia, y el material oficial del 20 aniversario de Forza presenta toda la serie a partir de ese debut.</CustomColDescription>
+
+<CustomColDescription lang="it">Forza è la principale linea di giochi di guida di Microsoft, divisa tra i Forza Motorsport incentrati sui circuiti e gli spin-off Forza Horizon, più aperti e costruiti attorno a un'atmosfera da festival automobilistico. È iniziata con Forza Motorsport (2005) sulla Xbox originale, poi si è estesa su Xbox 360, Xbox One, Xbox Series X|S e PC, costruendo la propria identità attorno a ampi parchi auto, tuning, simulazione accessibile e una vetrina della tecnologia racing di Microsoft.
+
+Il ramo Horizon, sviluppato da Playground Games, ha dato alla serie un gusto più arcade con mondi aperti, mentre Motorsport è rimasto il cuore delle gare in pista. Un punto notevole è che Forza Motorsport (2005) viene considerato il vero inizio della serie, e il materiale ufficiale per il 20° anniversario di Forza inquadra l'intera franchise a partire da quel debutto.</CustomColDescription>
+
+<CustomColDescription lang="pt">Forza é a principal linha de jogos de corrida da Microsoft, dividida entre os Forza Motorsport focados em circuito e os spin-offs Forza Horizon, mais abertos e guiados por um espírito de festival automóvel. Começou com Forza Motorsport (2005) na Xbox original, e depois cresceu na Xbox 360, Xbox One, Xbox Series X|S e PC, construindo a sua identidade em torno de grandes listas de carros, tuning, simulação acessível e uma montra da tecnologia de corrida da Microsoft.
+
+O ramo Horizon, desenvolvido pela Playground Games, deu à série um sabor mais arcade com mundos abertos, enquanto Motorsport permaneceu como o núcleo das corridas em pista. Um ponto notável é que Forza Motorsport (2005) é tratado como o verdadeiro início da franquia, e o material oficial do 20.º aniversário de Forza enquadra toda a série a partir dessa estreia.</CustomColDescription>
+
+<CustomColDescription lang="de">Forza ist Microsofts wichtigste Rennspielreihe und teilt sich in die streckenorientierten Forza Motorsport-Spiele und die offeneren, festivalgetriebenen Forza Horizon-Ableger auf. Sie begann mit Forza Motorsport (2005) auf der originalen Xbox und wuchs danach über Xbox 360, Xbox One, Xbox Series X|S und PC weiter, wobei ihre Identität auf großen Fahrzeuglisten, Tuning, zugänglicher Simulation und einer technischen Leistungsschau von Microsofts Rennspieltechnik aufbaute.
+
+Der von Playground Games entwickelte Horizon-Zweig verlieh der Reihe mit offenen Welten einen stärkeren Arcade-Charakter, während Motorsport der Kern für Rundstreckenrennen blieb. Ein bemerkenswerter Punkt ist, dass Forza Motorsport (2005) als der eigentliche Start der Franchise gilt und das offizielle Material zum 20-jährigen Jubiläum von Forza die gesamte Reihe von diesem Debüt aus betrachtet.</CustomColDescription>
+
+<CustomColDescription lang="ru">Forza - это главная гоночная серия Microsoft, разделённая между ориентированными на трассы играми Forza Motorsport и более открытыми, фестивальными ответвлениями Forza Horizon. Она началась с Forza Motorsport (2005) на оригинальной Xbox, а затем выросла через Xbox 360, Xbox One, Xbox Series X|S и PC, сформировав свою идентичность вокруг большого автопарка, тюнинга, доступной симуляции и демонстрации гоночных технологий Microsoft.
+
+Ветка Horizon, разработанная Playground Games, придала серии более аркадный характер с открытыми мирами, тогда как Motorsport осталась ядром трассовых гонок. Примечательно, что Forza Motorsport (2005) считается настоящим началом франшизы, и официальные материалы к 20-летию Forza выстраивают историю всей серии именно от этого дебюта.</CustomColDescription>
+
+<CustomColDescription lang="pl">Forza to główna seria wyścigowa Microsoftu, podzielona między torowe gry Forza Motorsport i bardziej otwarte, festiwalowe spin-offy Forza Horizon. Zaczęła się od Forza Motorsport (2005) na pierwszym Xboxie, a potem rozrosła się na Xbox 360, Xbox One, Xbox Series X|S i PC, budując swoją tożsamość wokół dużych list samochodów, tuningu, przystępnej symulacji i pokazu technicznych możliwości Microsoftu w gatunku wyścigów.
+
+Gałąź Horizon, tworzona przez Playground Games, nadała serii bardziej zręcznościowy charakter dzięki otwartym światom, podczas gdy Motorsport pozostało rdzeniem ścigania na torach. Warto dodać, że Forza Motorsport (2005) jest traktowane jako prawdziwy początek marki, a oficjalne materiały z okazji 20-lecia Forza ujmują całą serię właśnie od tego debiutu.</CustomColDescription>
+
+<CustomColDescription lang="nl">Forza is Microsofts belangrijkste race-reeks, opgesplitst tussen de circuitgerichte Forza Motorsport-games en de meer open, festivalgedreven Forza Horizon-spin-offs. De serie begon met Forza Motorsport (2005) op de originele Xbox en groeide daarna verder op Xbox 360, Xbox One, Xbox Series X|S en pc, waarbij ze haar identiteit opbouwde rond grote autolijsten, tuning, toegankelijke simulatie en een etalage van Microsofts racetechnologie.
+
+De Horizon-tak, ontwikkeld door Playground Games, gaf de reeks een meer arcadeachtige smaak met open werelden, terwijl Motorsport de kern van het circuitracen bleef. Een opvallend punt is dat Forza Motorsport (2005) wordt gezien als het echte begin van de franchise, en dat officieel Forza-materiaal rond het 20-jarig jubileum de hele reeks vanuit dat debuut kadert.</CustomColDescription>
+
+<CustomColDescription lang="ja">Forzaは、サーキット重視のForza Motorsportと、よりオープンロードでフェスティバル色の強いForza Horizonに分かれる、Microsoftの代表的なレースゲームシリーズです。始まりは初代Xboxの Forza Motorsport (2005) で、その後はXbox 360、Xbox One、Xbox Series X|S、PCへと展開し、大規模な収録車種、チューニング、遊びやすいシミュレーション性、そしてMicrosoftのレースゲーム技術を示す存在として成長しました。
+
+Playground Gamesが手がけたHorizon系は、オープンワールドによってシリーズによりアーケード寄りの味を加え、一方でMotorsport系はサーキットレースの中核として残りました。注目すべき点として、Forza Motorsport (2005) はシリーズの正式な出発点として扱われており、Forza公式の20周年資料でもフランチャイズ全体はこの作品から始まる形で語られています。</CustomColDescription>
+
+</variables>
+</theme>

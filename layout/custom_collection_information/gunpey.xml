@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gunpey</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Bandai</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Gunpey is a puzzle game series named in tribute to Gunpei Yokoi, built around reconnecting broken line segments across the screen. It began with Gunpey (1999) on WonderSwan, later reached PlayStation and WonderSwan Color, and returned with Gunpey DS / Gunpey-R (2006) on Nintendo DS and PSP.
+
+Rather than a large franchise, it is mainly remembered as a distinctive handheld puzzle series tied to WonderSwan and later revived by Q Entertainment with a more stylized audio-visual presentation on DS and PSP.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gunpey est une série de jeux de puzzle nommée en hommage à Gunpei Yokoi, construite autour de la reconnexion de segments de lignes brisés à l'écran. Elle débute avec Gunpey (1999) sur WonderSwan, arrive ensuite sur PlayStation et WonderSwan Color, puis revient avec Gunpey DS / Gunpey-R (2006) sur Nintendo DS et PSP.
+
+Plutôt qu'une grande franchise, elle reste surtout connue comme une série de puzzle portable singulière liée à la WonderSwan, puis relancée plus tard par Q Entertainment avec une présentation audio-visuelle plus stylisée sur DS et PSP.</CustomColDescription>
+
+<CustomColDescription lang="es">Gunpey es una serie de juegos de puzle nombrada en homenaje a Gunpei Yokoi, construida alrededor de reconectar segmentos de línea rotos por la pantalla. Comenzó con Gunpey (1999) en WonderSwan, luego llegó a PlayStation y WonderSwan Color, y regresó con Gunpey DS / Gunpey-R (2006) en Nintendo DS y PSP.
+
+Más que una gran franquicia, se recuerda sobre todo como una serie portátil de puzles muy particular ligada a WonderSwan, y más tarde revivida por Q Entertainment con una presentación audiovisual más estilizada en DS y PSP.</CustomColDescription>
+
+<CustomColDescription lang="it">Gunpey è una serie di giochi di puzzle intitolata in omaggio a Gunpei Yokoi, costruita attorno al ricollegare segmenti di linea spezzati sullo schermo. Iniziò con Gunpey (1999) su WonderSwan, arrivò poi su PlayStation e WonderSwan Color, e tornò con Gunpey DS / Gunpey-R (2006) su Nintendo DS e PSP.
+
+Più che una grande franchise, è ricordata soprattutto come una particolare serie puzzle portatile legata a WonderSwan e poi rilanciata da Q Entertainment con una presentazione audiovisiva più stilizzata su DS e PSP.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gunpey é uma série de jogos de puzzle nomeada em homenagem a Gunpei Yokoi, construída em torno de reconectar segmentos de linha quebrados pela tela. Começou com Gunpey (1999) no WonderSwan, depois chegou ao PlayStation e WonderSwan Color, e voltou com Gunpey DS / Gunpey-R (2006) no Nintendo DS e PSP.
+
+Mais do que uma grande franquia, ela é lembrada principalmente como uma série portátil de puzzle distinta ligada ao WonderSwan, depois revivida pela Q Entertainment com uma apresentação audiovisual mais estilizada no DS e PSP.</CustomColDescription>
+
+<CustomColDescription lang="de">Gunpey ist eine Puzzle-Spielreihe, die als Hommage an Gunpei Yokoi benannt wurde und darauf basiert, unterbrochene Liniensegmente über den Bildschirm wieder zu verbinden. Sie begann mit Gunpey (1999) auf WonderSwan, erschien später auch für PlayStation und WonderSwan Color und kehrte mit Gunpey DS / Gunpey-R (2006) auf Nintendo DS und PSP zurück.
+
+Statt einer großen Franchise wird die Reihe vor allem als markante Handheld-Puzzle-Reihe erinnert, die eng mit WonderSwan verbunden ist und später von Q Entertainment mit einer stilisierteren audiovisuellen Präsentation auf DS und PSP neu belebt wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gunpey - это серия puzzle-игр, названная в честь Гунпэя Ёкои и построенная вокруг соединения разорванных линий на экране. Серия началась с Gunpey (1999) на WonderSwan, позже вышла на PlayStation и WonderSwan Color, а затем вернулась с Gunpey DS / Gunpey-R (2006) на Nintendo DS и PSP.
+
+Это не большая франшиза, а скорее запомнившаяся самобытная портативная puzzle-серия, связанная с WonderSwan и позднее возрожденная Q Entertainment с более стилизованной аудиовизуальной подачей на DS и PSP.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gunpey to seria gier logicznych nazwana na cześć Gunpeia Yokoi, oparta na łączeniu przerwanych segmentów linii na ekranie. Zaczęła się od Gunpey (1999) na WonderSwan, później trafiła na PlayStation i WonderSwan Color, a następnie wróciła jako Gunpey DS / Gunpey-R (2006) na Nintendo DS i PSP.
+
+Zamiast dużej franczyzy, seria jest pamiętana głównie jako charakterystyczna przenośna seria puzzle związana z WonderSwan, a później wskrzeszona przez Q Entertainment z bardziej stylizowaną oprawą audiowizualną na DS i PSP.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gunpey は、Gunpei Yokoi へのオマージュとして名付けられたパズルゲームシリーズで、画面内の切れた線をつなぎ直していく仕組みを中心としている。始まりは WonderSwan の Gunpey (1999) で、その後 PlayStation と WonderSwan Color に展開され、のちに Nintendo DS と PSP の Gunpey DS / Gunpey-R (2006) で再登場した。
+
+大きなフランチャイズというより、WonderSwan を代表する個性的な携帯機パズルシリーズとして主に記憶されており、その後は Q Entertainment によって DS と PSP でよりスタイライズされた audiovisual presentation とともに復活した。</CustomColDescription>
+
+</variables>
+</theme>

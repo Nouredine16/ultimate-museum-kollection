@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>505 Games</CustomColName>
+
+<CustomColReleaseDate>2006</CustomColReleaseDate>
+
+<CustomColManufacturer>505 Games</CustomColManufacturer>
+
+<CustomColRegion>it</CustomColRegion>
+
+<CustomColDescription>505 Games was founded in Italy in 2006 as a publishing label of Digital Bros, expanding from European distribution into global PC and console publishing. Early releases included Cooking Mama (2006, DS), Zumba Fitness (2010, Wii), Terraria (2011, Xbox 360, PS3, mobile) and Payday 2 (2013, Windows, PS3, Xbox 360).
+
+The publisher built a broad catalogue through indie partnerships, acquisitions and owned IPs, with Brothers: A Tale of Two Sons (2013, Windows, PS3, Xbox 360), Assetto Corsa (2014, Windows, PS4, Xbox One), Abzû (2016, Windows, PS4), Bloodstained: Ritual of the Night (2019, Windows, PS4, Xbox One, Switch) and Control (2019, Windows, PS4, Xbox One).
+
+505 Games later expanded with Ghostrunner (2020, Windows, PS4, Xbox One, Switch), Death Stranding Director's Cut (2022, Windows), Eiyuden Chronicle: Hundred Heroes (2024, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch), Assetto Corsa EVO (2025, Windows) and WUCHANG: Fallen Feathers (2025, Windows, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="fr">505 Games a été fondé en Italie en 2006 comme label d'édition de Digital Bros, passant de la distribution européenne à l'édition mondiale sur PC et consoles. Les premières sorties incluent Cooking Mama (2006, DS), Zumba Fitness (2010, Wii), Terraria (2011, Xbox 360, PS3, mobile) et Payday 2 (2013, Windows, PS3, Xbox 360).
+
+L'éditeur a construit un large catalogue grâce aux partenariats indépendants, aux acquisitions et à ses propres IP, avec Brothers: A Tale of Two Sons (2013, Windows, PS3, Xbox 360), Assetto Corsa (2014, Windows, PS4, Xbox One), Abzû (2016, Windows, PS4), Bloodstained: Ritual of the Night (2019, Windows, PS4, Xbox One, Switch) et Control (2019, Windows, PS4, Xbox One).
+
+505 Games s'est ensuite développé avec Ghostrunner (2020, Windows, PS4, Xbox One, Switch), Death Stranding Director's Cut (2022, Windows), Eiyuden Chronicle: Hundred Heroes (2024, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch), Assetto Corsa EVO (2025, Windows) et WUCHANG: Fallen Feathers (2025, Windows, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="es">505 Games fue fundada en Italia en 2006 como sello editorial de Digital Bros, expandiéndose desde la distribución europea hacia la publicación global en PC y consolas. Los primeros lanzamientos incluyeron Cooking Mama (2006, DS), Zumba Fitness (2010, Wii), Terraria (2011, Xbox 360, PS3, mobile) y Payday 2 (2013, Windows, PS3, Xbox 360).
+
+El editor construyó un catálogo amplio mediante asociaciones indie, adquisiciones e IP propias, con Brothers: A Tale of Two Sons (2013, Windows, PS3, Xbox 360), Assetto Corsa (2014, Windows, PS4, Xbox One), Abzû (2016, Windows, PS4), Bloodstained: Ritual of the Night (2019, Windows, PS4, Xbox One, Switch) y Control (2019, Windows, PS4, Xbox One).
+
+505 Games se expandió después con Ghostrunner (2020, Windows, PS4, Xbox One, Switch), Death Stranding Director's Cut (2022, Windows), Eiyuden Chronicle: Hundred Heroes (2024, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch), Assetto Corsa EVO (2025, Windows) y WUCHANG: Fallen Feathers (2025, Windows, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="it">505 Games fu fondata in Italia nel 2006 come label editoriale di Digital Bros, espandendosi dalla distribuzione europea alla pubblicazione globale su PC e console. Le prime uscite inclusero Cooking Mama (2006, DS), Zumba Fitness (2010, Wii), Terraria (2011, Xbox 360, PS3, mobile) e Payday 2 (2013, Windows, PS3, Xbox 360).
+
+Il publisher costruì un ampio catalogo tramite partnership indie, acquisizioni e IP proprie, con Brothers: A Tale of Two Sons (2013, Windows, PS3, Xbox 360), Assetto Corsa (2014, Windows, PS4, Xbox One), Abzû (2016, Windows, PS4), Bloodstained: Ritual of the Night (2019, Windows, PS4, Xbox One, Switch) e Control (2019, Windows, PS4, Xbox One).
+
+505 Games si espanse poi con Ghostrunner (2020, Windows, PS4, Xbox One, Switch), Death Stranding Director's Cut (2022, Windows), Eiyuden Chronicle: Hundred Heroes (2024, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch), Assetto Corsa EVO (2025, Windows) e WUCHANG: Fallen Feathers (2025, Windows, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="pt">A 505 Games foi fundada em Itália em 2006 como label editorial da Digital Bros, expandindo-se da distribuição europeia para a publicação global em PC e consolas. Os primeiros lançamentos incluíram Cooking Mama (2006, DS), Zumba Fitness (2010, Wii), Terraria (2011, Xbox 360, PS3, mobile) e Payday 2 (2013, Windows, PS3, Xbox 360).
+
+A editora construiu um catálogo amplo através de parcerias indie, aquisições e IPs próprias, com Brothers: A Tale of Two Sons (2013, Windows, PS3, Xbox 360), Assetto Corsa (2014, Windows, PS4, Xbox One), Abzû (2016, Windows, PS4), Bloodstained: Ritual of the Night (2019, Windows, PS4, Xbox One, Switch) e Control (2019, Windows, PS4, Xbox One).
+
+A 505 Games expandiu-se depois com Ghostrunner (2020, Windows, PS4, Xbox One, Switch), Death Stranding Director's Cut (2022, Windows), Eiyuden Chronicle: Hundred Heroes (2024, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch), Assetto Corsa EVO (2025, Windows) e WUCHANG: Fallen Feathers (2025, Windows, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="de">505 Games wurde 2006 in Italien als Publishing-Label von Digital Bros gegründet und expandierte von europäischer Distribution zu weltweitem PC- und Konsolen-Publishing. Frühe Veröffentlichungen waren Cooking Mama (2006, DS), Zumba Fitness (2010, Wii), Terraria (2011, Xbox 360, PS3, mobile) und Payday 2 (2013, Windows, PS3, Xbox 360).
+
+Der Publisher baute durch Indie-Partnerschaften, Übernahmen und eigene IPs einen breiten Katalog auf, mit Brothers: A Tale of Two Sons (2013, Windows, PS3, Xbox 360), Assetto Corsa (2014, Windows, PS4, Xbox One), Abzû (2016, Windows, PS4), Bloodstained: Ritual of the Night (2019, Windows, PS4, Xbox One, Switch) und Control (2019, Windows, PS4, Xbox One).
+
+505 Games expandierte später mit Ghostrunner (2020, Windows, PS4, Xbox One, Switch), Death Stranding Director's Cut (2022, Windows), Eiyuden Chronicle: Hundred Heroes (2024, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch), Assetto Corsa EVO (2025, Windows) und WUCHANG: Fallen Feathers (2025, Windows, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="ru">505 Games была основана в Италии в 2006 году как publishing label Digital Bros, расширившись от европейской дистрибуции к глобальному изданию на PC и консолях. Ранние релизы включали Cooking Mama (2006, DS), Zumba Fitness (2010, Wii), Terraria (2011, Xbox 360, PS3, mobile) и Payday 2 (2013, Windows, PS3, Xbox 360).
+
+Издатель создал широкий каталог через indie-партнерства, приобретения и собственные IP, с Brothers: A Tale of Two Sons (2013, Windows, PS3, Xbox 360), Assetto Corsa (2014, Windows, PS4, Xbox One), Abzû (2016, Windows, PS4), Bloodstained: Ritual of the Night (2019, Windows, PS4, Xbox One, Switch) и Control (2019, Windows, PS4, Xbox One).
+
+505 Games позже расширилась с Ghostrunner (2020, Windows, PS4, Xbox One, Switch), Death Stranding Director's Cut (2022, Windows), Eiyuden Chronicle: Hundred Heroes (2024, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch), Assetto Corsa EVO (2025, Windows) и WUCHANG: Fallen Feathers (2025, Windows, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="pl">505 Games zostało założone we Włoszech w 2006 roku jako label wydawniczy Digital Bros, rozszerzając się z europejskiej dystrybucji na globalne wydawanie PC i konsolowe. Wczesne wydania obejmowały Cooking Mama (2006, DS), Zumba Fitness (2010, Wii), Terraria (2011, Xbox 360, PS3, mobile) i Payday 2 (2013, Windows, PS3, Xbox 360).
+
+Wydawca zbudował szeroki katalog przez partnerstwa indie, przejęcia i własne IP, z Brothers: A Tale of Two Sons (2013, Windows, PS3, Xbox 360), Assetto Corsa (2014, Windows, PS4, Xbox One), Abzû (2016, Windows, PS4), Bloodstained: Ritual of the Night (2019, Windows, PS4, Xbox One, Switch) i Control (2019, Windows, PS4, Xbox One).
+
+505 Games później rozszerzyło się przez Ghostrunner (2020, Windows, PS4, Xbox One, Switch), Death Stranding Director's Cut (2022, Windows), Eiyuden Chronicle: Hundred Heroes (2024, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch), Assetto Corsa EVO (2025, Windows) i WUCHANG: Fallen Feathers (2025, Windows, PS5, Xbox Series X|S).</CustomColDescription>
+
+<CustomColDescription lang="ja">505 Gamesは2006年にDigital Brosの出版labelとしてイタリアで設立され、ヨーロッパでの流通から世界的なPCおよびコンソール出版へ拡大した。初期作には Cooking Mama (2006, DS)、Zumba Fitness (2010, Wii)、Terraria (2011, Xbox 360, PS3, mobile)、Payday 2 (2013, Windows, PS3, Xbox 360) がある。
+
+同パブリッシャーはindie提携、買収、自社IPを通じて幅広いカタログを築き、Brothers: A Tale of Two Sons (2013, Windows, PS3, Xbox 360)、Assetto Corsa (2014, Windows, PS4, Xbox One)、Abzû (2016, Windows, PS4)、Bloodstained: Ritual of the Night (2019, Windows, PS4, Xbox One, Switch)、Control (2019, Windows, PS4, Xbox One) を展開した。
+
+505 Gamesはその後、Ghostrunner (2020, Windows, PS4, Xbox One, Switch)、Death Stranding Director's Cut (2022, Windows)、Eiyuden Chronicle: Hundred Heroes (2024, Windows, PS4, PS5, Xbox One, Xbox Series X|S, Switch)、Assetto Corsa EVO (2025, Windows)、WUCHANG: Fallen Feathers (2025, Windows, PS5, Xbox Series X|S) で拡大した。</CustomColDescription>
+
+</variables>
+</theme>

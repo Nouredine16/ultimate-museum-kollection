@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>World Class Bowling</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Incredible Technologies</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>World Class Bowling is an arcade bowling series originally developed by Incredible Technologies, built around simple lane control, competitive scoring and trackball-style precision. It began with World Class Bowling (1995, arcade), followed by World Class Bowling Deluxe (1996, arcade) and World Class Bowling Tournament (1997, arcade).
+
+The series later continued through Golden Tee-based arcade hardware revisions, keeping its focus on quick matches, multiplayer competition and accessible bowling play.</CustomColDescription>
+
+<CustomColDescription lang="fr">World Class Bowling est une série de bowling arcade développée à l'origine par Incredible Technologies, construite autour d'un contrôle simple de la piste, d'un score compétitif et d'une précision de type trackball. Elle débute avec World Class Bowling (1995, arcade), suivi de World Class Bowling Deluxe (1996, arcade) et World Class Bowling Tournament (1997, arcade).
+
+La série continue ensuite à travers des révisions de hardware arcade basées sur Golden Tee, en gardant son focus sur les parties rapides, la compétition multijoueur et un bowling accessible.</CustomColDescription>
+
+<CustomColDescription lang="es">World Class Bowling es una serie de bolos arcade desarrollada originalmente por Incredible Technologies, construida alrededor de control simple de la pista, puntuación competitiva y precisión de estilo trackball. Comenzó con World Class Bowling (1995, arcade), seguido de World Class Bowling Deluxe (1996, arcade) y World Class Bowling Tournament (1997, arcade).
+
+La serie continuó después mediante revisiones de hardware arcade basadas en Golden Tee, manteniendo su focus en partidas rápidas, competición multijugador y juego de bolos accesible.</CustomColDescription>
+
+<CustomColDescription lang="it">World Class Bowling è una serie di bowling arcade sviluppata originariamente da Incredible Technologies, costruita su controllo semplice della pista, punteggio competitivo e precisione in stile trackball. Inizia con World Class Bowling (1995, arcade), seguito da World Class Bowling Deluxe (1996, arcade) e World Class Bowling Tournament (1997, arcade).
+
+La serie continua poi attraverso revisioni hardware arcade basate su Golden Tee, mantenendo il suo focus su partite rapide, competizione multiplayer e bowling accessibile.</CustomColDescription>
+
+<CustomColDescription lang="pt">World Class Bowling é uma série de bowling arcade originalmente desenvolvida pela Incredible Technologies, construída em torno de controlo simples da pista, pontuação competitiva e precisão ao estilo trackball. Começou com World Class Bowling (1995, arcade), seguido por World Class Bowling Deluxe (1996, arcade) e World Class Bowling Tournament (1997, arcade).
+
+A série continuou depois através de revisões de hardware arcade baseadas em Golden Tee, mantendo o seu focus em partidas rápidas, competição multijogador e bowling acessível.</CustomColDescription>
+
+<CustomColDescription lang="de">World Class Bowling ist eine Arcade-Bowlingserie, ursprünglich entwickelt von Incredible Technologies, aufgebaut auf einfacher Bahnsteuerung, kompetitiver Punktewertung und Trackball-Präzision. Sie begann mit World Class Bowling (1995, Arcade), gefolgt von World Class Bowling Deluxe (1996, Arcade) und World Class Bowling Tournament (1997, Arcade).
+
+Die Serie wurde später über Golden-Tee-basierte Arcade-Hardware-Revisionen fortgeführt und behielt ihren focus auf schnelle Partien, Mehrspieler-Wettbewerb und zugängliches Bowlingspiel.</CustomColDescription>
+
+<CustomColDescription lang="ru">World Class Bowling - это аркадная серия bowling, изначально разработанная Incredible Technologies и построенная вокруг простого управления дорожкой, соревновательного счета и точности в стиле trackball. Она началась с World Class Bowling (1995, arcade), за которой последовали World Class Bowling Deluxe (1996, arcade) и World Class Bowling Tournament (1997, arcade).
+
+Позже серия продолжилась через ревизии arcade hardware на базе Golden Tee, сохранив focus на быстрых матчах, multiplayer competition и доступной игре в bowling.</CustomColDescription>
+
+<CustomColDescription lang="pl">World Class Bowling to arcade'owa seria bowlingowa pierwotnie opracowana przez Incredible Technologies, zbudowana wokół prostego sterowania torem, rywalizacyjnej punktacji i precyzji w stylu trackball. Rozpoczęła się od World Class Bowling (1995, arcade), po którym ukazały się World Class Bowling Deluxe (1996, arcade) i World Class Bowling Tournament (1997, arcade).
+
+Seria później była kontynuowana przez rewizje arcade hardware oparte na Golden Tee, zachowując focus na szybkich meczach, multiplayer competition i przystępnej grze w bowling.</CustomColDescription>
+
+<CustomColDescription lang="ja">World Class Bowlingは、Incredible Technologiesが開発したアーケードbowlingシリーズで、シンプルなレーン操作、競技性のあるスコア、trackball風の精度を軸にしている。World Class Bowling (1995, arcade)から始まり、World Class Bowling Deluxe (1996, arcade)、World Class Bowling Tournament (1997, arcade)へ続いた。
+
+シリーズは後にGolden Tee系のarcade hardware改訂版を通じて続き、短い試合、multiplayer competition、遊びやすいbowling playへのfocusを保った。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Amidar</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Amidar is an arcade-style action game developed by Konami, released in 1981 and later ported to numerous home systems.
+
+The game was released on platforms such as Atari 2600, Intellivision, and various home computers, featuring maze-based gameplay where players must avoid enemies while filling in sections of the screen. It remains a standalone title rather than a long-running series, representative of early arcade design.</CustomColDescription>
+
+<CustomColDescription lang="pl">Amidar to gra zręcznościowa w stylu arcade opracowana przez Konami, wydana w 1981 roku i później przeniesiona na wiele systemów domowych.
+
+Gra ukazała się na platformach takich jak Atari 2600, Intellivision oraz różnych komputerach domowych, oferując rozgrywkę opartą na labiryncie, w której gracz musi unikać przeciwników i wypełniać obszary ekranu. Jest to tytuł samodzielny, reprezentujący wczesny styl gier arcade.</CustomColDescription>
+
+<CustomColDescription lang="ru">Amidar — это аркадная игра, разработанная компанией Konami и выпущенная в 1981 году, позже портированная на множество домашних систем.
+
+Игра вышла на таких платформах, как Atari 2600, Intellivision и различных домашних компьютерах, предлагая лабиринтный игровой процесс, где игрок должен избегать врагов и заполнять участки экрана. Это самостоятельный проект, представляющий ранний стиль аркадных игр.</CustomColDescription>
+
+<CustomColDescription lang="es">Amidar es un juego de acción estilo arcade desarrollado por Konami, lanzado en 1981 y posteriormente adaptado a numerosos sistemas domésticos.
+
+El juego apareció en plataformas como Atari 2600, Intellivision y varios ordenadores, con una jugabilidad basada en laberintos donde el jugador debe evitar enemigos mientras rellena secciones de la pantalla. Es un título independiente representativo del diseño arcade temprano.</CustomColDescription>
+
+<CustomColDescription lang="de">Amidar ist ein Arcade-Actionspiel, das von Konami entwickelt wurde und 1981 erschien und später auf zahlreiche Heimplattformen portiert wurde.
+
+Das Spiel wurde für Systeme wie Atari 2600, Intellivision und verschiedene Heimcomputer veröffentlicht und bietet ein labyrinthbasiertes Gameplay, bei dem der Spieler Gegnern ausweichen und Bildschirmbereiche ausfüllen muss. Es ist ein eigenständiger Titel und ein Beispiel für frühes Arcade-Design.</CustomColDescription>
+
+<CustomColDescription lang="fr">Amidar est un jeu d’action de type arcade développé par Konami, sorti en 1981 puis adapté sur de nombreux systèmes domestiques.
+
+Le jeu est disponible sur des plateformes comme Atari 2600, Intellivision et divers ordinateurs personnels, avec un gameplay basé sur des labyrinthes où le joueur doit éviter les ennemis tout en remplissant des zones de l’écran. Il s’agit d’un titre autonome représentatif des premiers jeux d’arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">Amidar è un gioco d’azione in stile arcade sviluppato da Konami, pubblicato nel 1981 e successivamente convertito su numerosi sistemi domestici.
+
+Il gioco è stato rilasciato su piattaforme come Atari 2600, Intellivision e vari computer domestici, con un gameplay basato su labirinti in cui il giocatore deve evitare i nemici mentre riempie porzioni dello schermo. È un titolo standalone rappresentativo del design arcade iniziale.</CustomColDescription>
+
+<CustomColDescription lang="pt">Amidar é um jogo de ação estilo arcade desenvolvido pela Konami, lançado em 1981 e posteriormente adaptado para diversos sistemas domésticos.
+
+O jogo foi lançado em plataformas como Atari 2600, Intellivision e vários computadores, apresentando uma jogabilidade baseada em labirintos onde o jogador deve evitar inimigos enquanto preenche áreas do ecrã. Trata-se de um título independente representativo do design arcade inicial.</CustomColDescription>
+
+<CustomColDescription lang="nl">Amidar is een arcade-achtig actiespel ontwikkeld door Konami, uitgebracht in 1981 en later geport naar talrijke thuissystemen.
+
+Het spel verscheen op platforms zoals Atari 2600, Intellivision en verschillende homecomputers en biedt doolhofachtige gameplay waarbij de speler vijanden moet ontwijken terwijl hij delen van het scherm vult. Het is een standalone titel die het vroege arcade-ontwerp vertegenwoordigt.</CustomColDescription>
+
+<CustomColDescription lang="ja">Amidarは、Konamiによって開発されたアーケードスタイルのアクションゲームで、1981年に登場し、その後多くの家庭用機に移植されました。
+
+本作はAtari 2600やIntellivision、各種パソコン向けに発売され、迷路状のステージで敵を避けながら画面を塗りつぶしていくゲームプレイが特徴です。シリーズ作品ではなく、初期アーケードゲームを代表するタイトルの一つです。</CustomColDescription>
+
+</variables>
+</theme>

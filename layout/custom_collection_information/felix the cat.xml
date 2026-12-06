@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Felix the Cat</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Hudson Soft</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Felix the Cat is a very small licensed game line built mainly around Felix the Cat (1992) on NES and its Game Boy version in 1993, both published by Hudson Soft. Rather than a broad series, it is better treated as a short platform line based on the classic cartoon character, centered on side-scrolling action and Felix's magic bag transformations.</CustomColDescription>
+
+<CustomColDescription lang="fr">Felix the Cat est une toute petite lignée de jeux sous licence construite principalement autour de Felix the Cat (1992) sur NES et de sa version Game Boy en 1993, toutes deux publiées par Hudson Soft. Plutôt qu'une vaste série, il s'agit surtout d'une courte lignée de jeux de plateforme basée sur le personnage classique du dessin animé, centrée sur l'action en défilement horizontal et les transformations du sac magique de Felix.</CustomColDescription>
+
+<CustomColDescription lang="es">Felix the Cat es una línea de juegos con licencia muy pequeña construida principalmente alrededor de Felix the Cat (1992) en NES y su versión de Game Boy en 1993, ambas publicadas por Hudson Soft. Más que una serie amplia, se entiende mejor como una corta línea de plataformas basada en el personaje clásico de dibujos animados, centrada en la acción de desplazamiento lateral y las transformaciones de la bolsa mágica de Felix.</CustomColDescription>
+
+<CustomColDescription lang="it">Felix the Cat è una piccolissima linea di giochi su licenza costruita principalmente attorno a Felix the Cat (1992) su NES e alla sua versione Game Boy del 1993, entrambe pubblicate da Hudson Soft. Più che una vera serie ampia, è meglio considerarla come una breve linea platform basata sul classico personaggio dei cartoni animati, centrata sull'azione a scorrimento laterale e sulle trasformazioni della borsa magica di Felix.</CustomColDescription>
+
+<CustomColDescription lang="pt">Felix the Cat é uma linha de jogos licenciados muito pequena construída principalmente em torno de Felix the Cat (1992) na NES e da sua versão para Game Boy em 1993, ambas publicadas pela Hudson Soft. Mais do que uma série ampla, deve ser vista como uma curta linha de plataformas baseada na clássica personagem de desenhos animados, centrada na ação de deslocamento lateral e nas transformações da mala mágica de Felix.</CustomColDescription>
+
+<CustomColDescription lang="de">Felix the Cat ist eine sehr kleine lizenzierte Spielreihe, die hauptsächlich auf Felix the Cat (1992) für NES und dessen Game-Boy-Version von 1993 basiert, beide veröffentlicht von Hudson Soft. Statt einer größeren Serie ist sie eher als kurze Plattform-Reihe auf Basis der klassischen Zeichentrickfigur zu sehen, mit seitlich scrollender Action und den Verwandlungen von Felix' magischer Tasche im Mittelpunkt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Felix the Cat - это очень небольшая линия лицензированных игр, построенная в основном вокруг Felix the Cat (1992) на NES и его версии для Game Boy в 1993 году, обе изданные Hudson Soft. Это скорее не широкая серия, а короткая платформенная линия по мотивам классического мультяшного персонажа, сосредоточенная на side-scrolling-экшене и превращениях волшебной сумки Felix.</CustomColDescription>
+
+<CustomColDescription lang="pl">Felix the Cat to bardzo mała linia gier licencyjnych zbudowana głównie wokół Felix the Cat (1992) na NES oraz jego wersji na Game Boya z 1993 roku, obu wydanych przez Hudson Soft. Zamiast rozbudowanej serii lepiej traktować ją jako krótką linię platformówek opartą na klasycznej postaci z kreskówki, skupioną na side-scrollowej akcji i przemianach magicznej torby Felixa.</CustomColDescription>
+
+<CustomColDescription lang="nl">Felix the Cat is een zeer kleine gelicentieerde gamelijn die vooral draait om Felix the Cat (1992) op NES en de Game Boy-versie uit 1993, beide uitgegeven door Hudson Soft. In plaats van een brede reeks is het beter te zien als een korte platformlijn gebaseerd op het klassieke tekenfilmfiguur, met zijwaarts scrollende actie en de transformaties van Felix' magische tas als kern.</CustomColDescription>
+
+<CustomColDescription lang="ja">Felix the Catは、Hudson Softが発売したNES版Felix the Cat (1992) と、その後のGame Boy版 (1993) を中心とする、ごく小規模なライセンスゲーム系統です。大きなシリーズというよりは、クラシックなアニメキャラクターを題材にした短いプラットフォーム系統として見るのが適切で、横スクロールアクションとFelixの魔法の袋による変身が中心になっていました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mario Bros.</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Mario Bros. is Nintendo’s original arcade branch built around Mario and Luigi clearing enemies from single-screen stages set in sewers and industrial layouts. The key title is Mario Bros. (1983) in arcade, followed by Nintendo versions on Famicom/NES, Game Boy Advance through the Classic NES Series release in 2004, and the GBA remakes included in the Super Mario Advance line.
+
+It is also the game that introduced Luigi, coins, pipes and the POW Block, which makes it an important branch of Mario history separate from the Super Mario Bros. line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mario Bros. est la branche arcade originale de Nintendo, construite autour de Mario et Luigi affrontant des ennemis dans des stages sur écran fixe situés dans des égouts et des décors industriels. Le titre principal est Mario Bros. (1983) en arcade, suivi par les versions Nintendo sur Famicom/NES, sur Game Boy Advance via la gamme Classic NES Series en 2004, ainsi que par les remakes GBA inclus dans la série Super Mario Advance.
+
+C’est aussi le jeu qui a introduit Luigi, les pièces, les tuyaux et le bloc POW, ce qui en fait une branche importante de l’histoire de Mario, distincte de la lignée Super Mario Bros.</CustomColDescription>
+
+<CustomColDescription lang="es">Mario Bros. es la rama arcade original de Nintendo, construida en torno a Mario y Luigi derrotando enemigos en pantallas fijas situadas en alcantarillas y escenarios industriales. El título principal es Mario Bros. (1983) en arcade, seguido por las versiones de Nintendo en Famicom/NES, en Game Boy Advance mediante la línea Classic NES Series en 2004, y por los remakes de GBA incluidos en la serie Super Mario Advance.
+
+También fue el juego que introdujo a Luigi, las monedas, las tuberías y el bloque POW, lo que lo convierte en una rama importante de la historia de Mario separada de la línea Super Mario Bros.</CustomColDescription>
+
+<CustomColDescription lang="it">Mario Bros. è il ramo arcade originale di Nintendo, costruito attorno a Mario e Luigi che eliminano nemici in livelli a schermata fissa ambientati in fogne e scenari industriali. Il titolo principale è Mario Bros. (1983) in arcade, seguito dalle versioni Nintendo su Famicom/NES, su Game Boy Advance tramite la linea Classic NES Series nel 2004, e dai remake GBA inclusi nella serie Super Mario Advance.
+
+È anche il gioco che ha introdotto Luigi, le monete, i tubi e il blocco POW, rendendolo un ramo importante della storia di Mario separato dalla linea Super Mario Bros.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mario Bros. é o ramo arcade original da Nintendo, construído em torno de Mario e Luigi a derrotarem inimigos em ecrãs fixos passados em esgotos e cenários industriais. O título principal é Mario Bros. (1983) em arcade, seguido pelas versões Nintendo na Famicom/NES, na Game Boy Advance através da linha Classic NES Series em 2004, e pelos remakes de GBA incluídos na série Super Mario Advance.
+
+Foi também o jogo que introduziu Luigi, as moedas, os canos e o bloco POW, o que faz dele um ramo importante da história de Mario separado da linha Super Mario Bros.</CustomColDescription>
+
+<CustomColDescription lang="de">Mario Bros. ist Nintendos ursprünglicher Arcade-Zweig, in dem Mario und Luigi Gegner in Einzelbildschirm-Levels in Kanalisationen und industriellen Umgebungen besiegen. Der wichtigste Titel ist Mario Bros. (1983) in der Spielhalle, gefolgt von Nintendo-Versionen für Famicom/NES, für Game Boy Advance über die Classic NES Series im Jahr 2004 und den GBA-Remakes innerhalb der Super Mario Advance-Reihe.
+
+Es war außerdem das Spiel, das Luigi, Münzen, Röhren und den POW-Block einführte, was es zu einem wichtigen Teil der Mario-Geschichte macht, getrennt von der Super Mario Bros.-Linie.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mario Bros. - это оригинальная аркадная ветвь Nintendo, построенная вокруг Mario и Luigi, которые побеждают врагов на одноэкранных уровнях в канализациях и индустриальных декорациях. Основной игрой остается Mario Bros. (1983) в arcade, затем последовали версии Nintendo на Famicom/NES, на Game Boy Advance в рамках Classic NES Series в 2004 году, а также GBA-ремейки, включенные в серию Super Mario Advance.
+
+Именно эта игра представила Luigi, монеты, трубы и блок POW, поэтому она остается важной частью истории Mario отдельно от линии Super Mario Bros.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mario Bros. to oryginalna arcade’owa gałąź Nintendo, zbudowana wokół Mario i Luigiego pokonujących przeciwników na jednoekranowych planszach osadzonych w kanałach i przemysłowych lokacjach. Najważniejszym tytułem jest Mario Bros. (1983) w arcade, po którym pojawiły się wersje Nintendo na Famicom/NES, na Game Boy Advance w ramach Classic NES Series w 2004 roku oraz remake’i GBA dołączone do serii Super Mario Advance.
+
+To także gra, która wprowadziła Luigiego, monety, rury i blok POW, przez co stanowi ważną gałąź historii Mario oddzieloną od linii Super Mario Bros.</CustomColDescription>
+
+<CustomColDescription lang="ja">Mario Bros.は、下水道や工業的なステージを舞台に、MarioとLuigiが固定画面で敵を倒していくNintendoのオリジナルアーケード系統です。中心となる作品はアーケードのMario Bros. (1983) で、その後はFamicom/NES版、2004年のClassic NES SeriesによるGame Boy Advance版、そしてSuper Mario Advanceシリーズに収録されたGBAリメイク版へと展開されました。
+
+この作品は、Luigi、コイン、土管、POWブロックを初めて導入した作品でもあり、Super Mario Bros.系統とは別の、Mario史における重要な枝として位置づけられます。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Cossacks</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>GSC Game World</CustomColManufacturer>
+
+<CustomColRegion>ua</CustomColRegion>
+
+<CustomColDescription>Cossacks is a real-time strategy game family launched by GSC Game World in 2000. It is best known for large-scale battles, historical warfare from the 17th and 18th centuries, and the unusually high number of units it can place on the battlefield.
+
+The series began with Cossacks: European Wars on Windows, then continued with Cossacks: The Art of War, Cossacks: Back to War, and later Cossacks II: Napoleonic Wars. The original remains the key entry, while the early expansions and Cossacks II shaped the classic identity of the series on PC.</CustomColDescription>
+
+<CustomColDescription lang="pl">Cossacks to rodzina strategii czasu rzeczywistego zapoczątkowana przez GSC Game World w 2000 roku. Najbardziej znana jest z wielkich bitew, historycznych konfliktów XVII i XVIII wieku oraz niezwykle dużej liczby jednostek, które może umieścić na polu walki.
+
+Seria zaczęła się od Cossacks: European Wars na Windows, a następnie była kontynuowana przez Cossacks: The Art of War, Cossacks: Back to War, a później Cossacks II: Napoleonic Wars. Oryginał pozostaje najważniejszą odsłoną, podczas gdy wczesne rozszerzenia i Cossacks II ukształtowały klasyczną tożsamość serii na PC.</CustomColDescription>
+
+<CustomColDescription lang="ru">Cossacks - это семейство стратегий в реальном времени, начатое GSC Game World в 2000 году. Оно больше всего известно крупномасштабными сражениями, историческими войнами XVII и XVIII веков и необычно большим количеством юнитов, которые могут находиться на поле боя.
+
+Серия началась с Cossacks: European Wars на Windows, затем продолжилась Cossacks: The Art of War, Cossacks: Back to War, а позже Cossacks II: Napoleonic Wars. Оригинальная игра остаётся ключевой частью серии, тогда как ранние дополнения и Cossacks II сформировали классическую идентичность серии на PC.</CustomColDescription>
+
+<CustomColDescription lang="es">Cossacks es una familia de juegos de estrategia en tiempo real lanzada por GSC Game World en 2000. Es conocida sobre todo por sus batallas a gran escala, su guerra histórica de los siglos XVII y XVIII y la cantidad inusualmente alta de unidades que puede poner en el campo de batalla.
+
+La serie comenzó con Cossacks: European Wars en Windows, y luego continuó con Cossacks: The Art of War, Cossacks: Back to War y más tarde Cossacks II: Napoleonic Wars. El original sigue siendo la entrega clave, mientras que las primeras expansiones y Cossacks II dieron forma a la identidad clásica de la serie en PC.</CustomColDescription>
+
+<CustomColDescription lang="de">Cossacks ist eine Echtzeitstrategie-Reihe, die 2000 von GSC Game World gestartet wurde. Sie ist vor allem für groß angelegte Schlachten, historische Kriegsführung des 17. und 18. Jahrhunderts und die ungewöhnlich hohe Zahl an Einheiten bekannt, die sie auf das Schlachtfeld bringen kann.
+
+Die Reihe begann mit Cossacks: European Wars für Windows und wurde danach mit Cossacks: The Art of War, Cossacks: Back to War und später Cossacks II: Napoleonic Wars fortgesetzt. Das Original bleibt der wichtigste Teil, während die frühen Erweiterungen und Cossacks II die klassische Identität der Reihe auf dem PC prägten.</CustomColDescription>
+
+<CustomColDescription lang="fr">Cossacks est une famille de jeux de stratégie en temps réel lancée par GSC Game World en 2000. Elle est surtout connue pour ses batailles à grande échelle, ses guerres historiques des XVIIe et XVIIIe siècles et le nombre inhabituellement élevé d’unités qu’elle peut placer sur le champ de bataille.
+
+La série débute avec Cossacks: European Wars sur Windows, puis continue avec Cossacks: The Art of War, Cossacks: Back to War, et plus tard Cossacks II: Napoleonic Wars. L’original reste l’épisode clé, tandis que les premières extensions et Cossacks II ont façonné l’identité classique de la série sur PC.</CustomColDescription>
+
+<CustomColDescription lang="it">Cossacks è una famiglia di giochi di strategia in tempo reale lanciata da GSC Game World nel 2000. È nota soprattutto per le battaglie su larga scala, per la guerra storica del XVII e XVIII secolo e per il numero insolitamente alto di unità che può schierare sul campo di battaglia.
+
+La serie iniziò con Cossacks: European Wars su Windows, poi proseguì con Cossacks: The Art of War, Cossacks: Back to War e più tardi Cossacks II: Napoleonic Wars. L’originale resta il capitolo chiave, mentre le prime espansioni e Cossacks II hanno definito l’identità classica della serie su PC.</CustomColDescription>
+
+<CustomColDescription lang="pt">Cossacks é uma família de jogos de estratégia em tempo real lançada pela GSC Game World em 2000. É mais conhecida pelas batalhas em grande escala, pela guerra histórica dos séculos XVII e XVIII e pelo número invulgarmente alto de unidades que consegue colocar no campo de batalha.
+
+A série começou com Cossacks: European Wars em Windows, depois continuou com Cossacks: The Art of War, Cossacks: Back to War e mais tarde Cossacks II: Napoleonic Wars. O original continua a ser a entrada-chave, enquanto as primeiras expansões e Cossacks II moldaram a identidade clássica da série no PC.</CustomColDescription>
+
+<CustomColDescription lang="nl">Cossacks is een real-time-strategiereeks die in 2000 door GSC Game World werd gelanceerd. De reeks staat vooral bekend om grootschalige veldslagen, historische oorlogsvoering uit de 17e en 18e eeuw en het ongewoon hoge aantal eenheden dat op het slagveld kan worden geplaatst.
+
+De reeks begon met Cossacks: European Wars op Windows en ging daarna verder met Cossacks: The Art of War, Cossacks: Back to War en later Cossacks II: Napoleonic Wars. Het origineel blijft de belangrijkste titel, terwijl de vroege uitbreidingen en Cossacks II de klassieke identiteit van de reeks op pc vormgaven.</CustomColDescription>
+
+<CustomColDescription lang="ja">Cossacksは、2000年にGSC Game Worldが始めたリアルタイムストラテジーゲームシリーズです。大規模な戦闘、17世紀から18世紀の歴史戦争、そして戦場に非常に多くのユニットを配置できることで特に知られています。
+
+シリーズはWindowsのCossacks: European Warsから始まり、その後Cossacks: The Art of War、Cossacks: Back to War、さらに後にはCossacks II: Napoleonic Warsへと続きました。初代作品はいまもシリーズの中心作であり、初期拡張版とCossacks IIがPCにおけるシリーズのクラシックな個性を形作りました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Devil May Cry / DMC</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Devil May Cry is a stylish action series built around fast melee combat, guns, aerial combos, and demon hunting. It is mainly known for Devil May Cry, Devil May Cry 2, and Devil May Cry 3 on PS2, Devil May Cry 4 on PS3 and Xbox 360, DmC: Devil May Cry on PS3, Xbox 360, and Windows, and Devil May Cry 5 on PS4, Xbox One, and Windows.
+
+The series is centered on Dante for most of its history, with later entries also focusing on Nero, while keeping the same emphasis on style rankings, weapon switching, and character action gameplay.</CustomColDescription>
+
+<CustomColDescription lang="pl">Devil May Cry to seria stylish action oparta na szybkiej walce wręcz, broni palnej, powietrznych kombosach i polowaniu na demony. Najbardziej znana jest z Devil May Cry, Devil May Cry 2 i Devil May Cry 3 na PS2, Devil May Cry 4 na PS3 i Xbox 360, DmC: Devil May Cry na PS3, Xbox 360 i Windows oraz Devil May Cry 5 na PS4, Xbox One i Windows.
+
+Seria przez większość swojej historii koncentruje się na Dante, a późniejsze odsłony zwracają też uwagę na Nero, zachowując ten sam nacisk na rankingi stylu, zmianę broni i gameplay typu character action.</CustomColDescription>
+
+<CustomColDescription lang="ru">Devil May Cry - это серия stylish action, построенная вокруг быстрых ближних боёв, огнестрельного оружия, воздушных комбо и охоты на демонов. Она прежде всего известна по Devil May Cry, Devil May Cry 2 и Devil May Cry 3 на PS2, Devil May Cry 4 на PS3 и Xbox 360, DmC: Devil May Cry на PS3, Xbox 360 и Windows, а также Devil May Cry 5 на PS4, Xbox One и Windows.
+
+Серия большую часть своей истории сосредоточена на Данте, а более поздние части также уделяют внимание Неро, сохраняя тот же акцент на стилевых рейтингах, переключении оружия и gameplay в духе character action.</CustomColDescription>
+
+<CustomColDescription lang="es">Devil May Cry es una serie de stylish action construida alrededor del combate cuerpo a cuerpo rápido, las armas de fuego, los combos aéreos y la caza de demonios. Es conocida sobre todo por Devil May Cry, Devil May Cry 2 y Devil May Cry 3 en PS2, Devil May Cry 4 en PS3 y Xbox 360, DmC: Devil May Cry en PS3, Xbox 360 y Windows, y Devil May Cry 5 en PS4, Xbox One y Windows.
+
+La serie se centra en Dante durante la mayor parte de su historia, aunque las entregas posteriores también ponen el foco en Nero, manteniendo el mismo énfasis en los rankings de estilo, el cambio de armas y el gameplay de character action.</CustomColDescription>
+
+<CustomColDescription lang="de">Devil May Cry ist eine Stylish-Action-Reihe, die auf schnellen Nahkämpfen, Schusswaffen, Luftkombos und Dämonenjagd basiert. Bekannt ist sie vor allem durch Devil May Cry, Devil May Cry 2 und Devil May Cry 3 für PS2, Devil May Cry 4 für PS3 und Xbox 360, DmC: Devil May Cry für PS3, Xbox 360 und Windows sowie Devil May Cry 5 für PS4, Xbox One und Windows.
+
+Die Reihe ist den größten Teil ihrer Geschichte auf Dante ausgerichtet, während spätere Teile auch Nero in den Mittelpunkt rücken und dabei den gleichen Fokus auf Style-Rankings, Waffenwechsel und Character-Action-Gameplay beibehalten.</CustomColDescription>
+
+<CustomColDescription lang="fr">Devil May Cry est une série de stylish action fondée sur des combats rapides au corps-à-corps, des armes à feu, des combos aériens et la chasse aux démons. Elle est surtout connue pour Devil May Cry, Devil May Cry 2 et Devil May Cry 3 sur PS2, Devil May Cry 4 sur PS3 et Xbox 360, DmC: Devil May Cry sur PS3, Xbox 360 et Windows, et Devil May Cry 5 sur PS4, Xbox One et Windows.
+
+La série est centrée sur Dante pendant la majeure partie de son histoire, les épisodes plus récents mettant aussi Nero en avant tout en conservant le même accent sur les classements de style, le changement d’armes et le gameplay de character action.</CustomColDescription>
+
+<CustomColDescription lang="it">Devil May Cry è una serie stylish action costruita attorno a combattimenti corpo a corpo rapidi, armi da fuoco, combo aeree e caccia ai demoni. È conosciuta soprattutto per Devil May Cry, Devil May Cry 2 e Devil May Cry 3 su PS2, Devil May Cry 4 su PS3 e Xbox 360, DmC: Devil May Cry su PS3, Xbox 360 e Windows, e Devil May Cry 5 su PS4, Xbox One e Windows.
+
+La serie è incentrata su Dante per gran parte della sua storia, mentre i capitoli successivi mettono in evidenza anche Nero, mantenendo lo stesso accento su classifiche di stile, cambio delle armi e gameplay da character action.</CustomColDescription>
+
+<CustomColDescription lang="pt">Devil May Cry é uma série de stylish action construída em torno de combate corpo a corpo rápido, armas de fogo, combos aéreos e caça a demónios. É principalmente conhecida por Devil May Cry, Devil May Cry 2 e Devil May Cry 3 na PS2, Devil May Cry 4 na PS3 e Xbox 360, DmC: Devil May Cry na PS3, Xbox 360 e Windows, e Devil May Cry 5 na PS4, Xbox One e Windows.
+
+A série centra-se em Dante durante a maior parte da sua história, com entradas posteriores também focadas em Nero, mantendo a mesma ênfase em rankings de estilo, troca de armas e gameplay de character action.</CustomColDescription>
+
+<CustomColDescription lang="nl">Devil May Cry is een stylish action-reeks die draait om snelle mêleegevechten, vuurwapens, luchtcombo’s en demonenjacht. De reeks is vooral bekend van Devil May Cry, Devil May Cry 2 en Devil May Cry 3 op PS2, Devil May Cry 4 op PS3 en Xbox 360, DmC: Devil May Cry op PS3, Xbox 360 en Windows, en Devil May Cry 5 op PS4, Xbox One en Windows.
+
+De serie draait het grootste deel van haar geschiedenis om Dante, terwijl latere delen ook Nero centraal zetten en tegelijk dezelfde nadruk behouden op stijlranglijsten, wapens wisselen en character action-gameplay.</CustomColDescription>
+
+<CustomColDescription lang="ja">Devil May Cryは、高速な近接戦闘、銃撃、空中コンボ、そして悪魔狩りを軸にしたstylish actionシリーズです。代表作はPS2のDevil May Cry、Devil May Cry 2、Devil May Cry 3、PS3とXbox 360のDevil May Cry 4、PS3、Xbox 360、WindowsのDmC: Devil May Cry、そしてPS4、Xbox One、WindowsのDevil May Cry 5です。
+
+シリーズの大半はDanteを中心に展開され、後の作品ではNeroにも焦点が当てられていますが、スタイル評価、武器切り替え、そしてcharacter actionらしいゲームプレイという核は共通しています。</CustomColDescription>
+
+</variables>
+</theme>

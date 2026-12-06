@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Commander Keen</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>id Software</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Commander Keen is a platform game family launched by id Software in 1990. It became one of the landmark PC platform series of its era through smooth side-scrolling action, shareware distribution, and the mix of cartoon science fiction with a young hero.
+
+The series began with Commander Keen in Invasion of the Vorticons on MS-DOS, then continued with Keen Dreams, Goodbye, Galaxy!, and Aliens Ate My Babysitter!, all during 1990 and 1991, with a later Game Boy Color revival in 2001. The original DOS episodes remain the core identity of the series, especially the first trilogy and the Goodbye, Galaxy! games.</CustomColDescription>
+
+<CustomColDescription lang="pl">Commander Keen to rodzina gier platformowych zapoczątkowana przez id Software w 1990 roku. Stała się jedną z przełomowych serii platformowych na PC swojej epoki dzięki płynnej akcji z przewijaniem bocznym, dystrybucji shareware i połączeniu kreskówkowego science fiction z młodym bohaterem.
+
+Seria zaczęła się od Commander Keen in Invasion of the Vorticons na MS-DOS, a następnie była kontynuowana przez Keen Dreams, Goodbye, Galaxy! i Aliens Ate My Babysitter! w latach 1990 i 1991, z późniejszym powrotem na Game Boy Color w 2001 roku. Oryginalne odcinki na DOS pozostają główną tożsamością serii, zwłaszcza pierwsza trylogia i gry z cyklu Goodbye, Galaxy!.</CustomColDescription>
+
+<CustomColDescription lang="ru">Commander Keen - это семейство платформенных игр, начатое id Software в 1990 году. Серия стала одной из знаковых платформенных серий для PC своего времени благодаря плавному сайд-скроллингу, распространению по модели shareware и сочетанию мультяшной научной фантастики с юным героем.
+
+Серия началась с Commander Keen in Invasion of the Vorticons на MS-DOS, затем продолжилась играми Keen Dreams, Goodbye, Galaxy! и Aliens Ate My Babysitter! в 1990 и 1991 годах, а позже получила возвращение на Game Boy Color в 2001 году. Оригинальные DOS-эпизоды остаются основной идентичностью серии, особенно первая трилогия и игры линии Goodbye, Galaxy!.</CustomColDescription>
+
+<CustomColDescription lang="es">Commander Keen es una familia de juegos de plataformas lanzada por id Software en 1990. Se convirtió en una de las series de plataformas para PC más emblemáticas de su época gracias a su fluida acción con desplazamiento lateral, su distribución shareware y su mezcla de ciencia ficción caricaturesca con un héroe joven.
+
+La serie comenzó con Commander Keen in Invasion of the Vorticons en MS-DOS, y después continuó con Keen Dreams, Goodbye, Galaxy! y Aliens Ate My Babysitter! durante 1990 y 1991, con un regreso posterior en Game Boy Color en 2001. Los episodios originales de DOS siguen siendo la identidad central de la serie, especialmente la primera trilogía y los juegos de Goodbye, Galaxy!.</CustomColDescription>
+
+<CustomColDescription lang="de">Commander Keen ist eine Plattformspiel-Reihe, die 1990 von id Software gestartet wurde. Sie wurde durch flüssige Side-Scrolling-Action, Shareware-Vertrieb und die Mischung aus cartoonhafter Science-Fiction mit einem jungen Helden zu einer der prägenden PC-Plattformserien ihrer Zeit.
+
+Die Reihe begann mit Commander Keen in Invasion of the Vorticons für MS-DOS und wurde dann 1990 und 1991 mit Keen Dreams, Goodbye, Galaxy! und Aliens Ate My Babysitter! fortgesetzt, später gefolgt von einer Rückkehr auf dem Game Boy Color im Jahr 2001. Die ursprünglichen DOS-Episoden bleiben die zentrale Identität der Reihe, besonders die erste Trilogie und die Goodbye, Galaxy!-Spiele.</CustomColDescription>
+
+<CustomColDescription lang="fr">Commander Keen est une famille de jeux de plateforme lancée par id Software en 1990. Elle est devenue l’une des séries de plateforme sur PC les plus marquantes de son époque grâce à son action fluide à défilement horizontal, sa distribution en shareware et son mélange de science-fiction cartoonesque avec un jeune héros.
+
+La série débute avec Commander Keen in Invasion of the Vorticons sur MS-DOS, puis continue avec Keen Dreams, Goodbye, Galaxy! et Aliens Ate My Babysitter! en 1990 et 1991, avant un retour plus tardif sur Game Boy Color en 2001. Les épisodes originaux sur DOS restent l’identité centrale de la série, en particulier la première trilogie et les jeux Goodbye, Galaxy!.</CustomColDescription>
+
+<CustomColDescription lang="it">Commander Keen è una famiglia di giochi platform lanciata da id Software nel 1990. È diventata una delle serie platform per PC più importanti della sua epoca grazie all’azione fluida a scorrimento laterale, alla distribuzione shareware e alla combinazione di fantascienza cartoonesca con un giovane eroe.
+
+La serie iniziò con Commander Keen in Invasion of the Vorticons su MS-DOS, poi proseguì con Keen Dreams, Goodbye, Galaxy! e Aliens Ate My Babysitter! nel 1990 e 1991, con un successivo ritorno su Game Boy Color nel 2001. Gli episodi originali per DOS restano l’identità centrale della serie, soprattutto la prima trilogia e i giochi di Goodbye, Galaxy!.</CustomColDescription>
+
+<CustomColDescription lang="pt">Commander Keen é uma família de jogos de plataformas lançada pela id Software em 1990. Tornou-se uma das séries de plataformas para PC mais marcantes da sua época graças à sua ação fluida com deslocação lateral, à distribuição em shareware e à mistura de ficção científica cartunesca com um jovem herói.
+
+A série começou com Commander Keen in Invasion of the Vorticons em MS-DOS, depois continuou com Keen Dreams, Goodbye, Galaxy! e Aliens Ate My Babysitter! durante 1990 e 1991, com um regresso posterior na Game Boy Color em 2001. Os episódios originais de DOS continuam a ser a identidade central da série, especialmente a primeira trilogia e os jogos Goodbye, Galaxy!.</CustomColDescription>
+
+<CustomColDescription lang="nl">Commander Keen is een platformgamereeks die in 1990 door id Software werd gelanceerd. De reeks groeide uit tot een van de meest markante pc-platformseries van haar tijd dankzij vloeiende side-scrolling actie, shareware-verspreiding en de mix van cartooneske sciencefiction met een jonge held.
+
+De reeks begon met Commander Keen in Invasion of the Vorticons op MS-DOS en ging daarna verder met Keen Dreams, Goodbye, Galaxy! en Aliens Ate My Babysitter! in 1990 en 1991, met later een terugkeer op Game Boy Color in 2001. De oorspronkelijke DOS-episodes blijven de kernidentiteit van de reeks, vooral de eerste trilogie en de Goodbye, Galaxy!-games.</CustomColDescription>
+
+<CustomColDescription lang="ja">Commander Keenは、1990年にid Softwareが始めたプラットフォームゲームシリーズです。滑らかな横スクロールアクション、sharewareでの流通、そして若い主人公とカートゥーン調のsfを組み合わせた作風によって、当時のpc向けプラットフォーム作品を代表するシリーズのひとつになりました。
+
+シリーズはMS-DOSのCommander Keen in Invasion of the Vorticonsから始まり、その後1990年から1991年にかけてKeen Dreams、Goodbye, Galaxy!、Aliens Ate My Babysitter!へと続き、さらに2001年にはGame Boy Colorでの復活もありました。シリーズの中心的な個性はいまもオリジナルのDOS作品群にあり、とくに最初の三部作とGoodbye, Galaxy!の作品群が代表的です。</CustomColDescription>
+
+</variables>
+</theme>

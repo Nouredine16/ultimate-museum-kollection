@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>The Simpsons</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Gracie Films</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>The Simpsons is a licensed game collection based on Matt Groening’s animated series, spanning platformers, arcade brawlers, driving games, and action titles. Early releases include The Simpsons Arcade Game (1991, Arcade), The Simpsons: Bart vs. the Space Mutants (1991, NES, Master System, Mega Drive, SNES, Game Boy, Amiga, DOS), and Bart’s Nightmare (1992, SNES, Mega Drive).
+
+Its best-known games are The Simpsons Arcade Game, The Simpsons: Road Rage (2001, PS2, GameCube, Xbox, GBA), and The Simpsons: Hit &amp; Run (2003, PS2, GameCube, Xbox, PC), which pushed the licence toward co-op action, driving chaos, and open-area comedy.
+
+Publishers varied across the collection, notably Konami, Acclaim, Electronic Arts, and Vivendi Universal Games. Rather than a single gameplay formula, The Simpsons games are mainly remembered for adapting Springfield and its characters across several arcade and console styles over more than a decade.</CustomColDescription>
+
+<CustomColDescription lang="fr">The Simpsons est une collection de jeux sous licence basée sur la série animée de Matt Groening, couvrant jeux de plateforme, beat 'em up arcade, jeux de conduite et titres d'action. Les premières sorties incluent The Simpsons Arcade Game (1991, Arcade), The Simpsons: Bart vs. the Space Mutants (1991, NES, Master System, Mega Drive, SNES, Game Boy, Amiga, DOS), et Bart’s Nightmare (1992, SNES, Mega Drive).
+
+Ses jeux les plus connus sont The Simpsons Arcade Game, The Simpsons: Road Rage (2001, PS2, GameCube, Xbox, GBA), et The Simpsons: Hit &amp; Run (2003, PS2, GameCube, Xbox, PC), qui ont orienté la licence vers l'action en coopération, le chaos routier et la comédie en zones ouvertes.
+
+Les éditeurs ont varié selon la collection, notamment Konami, Acclaim, Electronic Arts, et Vivendi Universal Games. Plutôt qu'une formule de gameplay unique, les jeux The Simpsons restent surtout connus pour avoir adapté Springfield et ses personnages à plusieurs styles arcade et console sur plus d'une décennie.</CustomColDescription>
+
+<CustomColDescription lang="es">The Simpsons es una colección de juegos con licencia basada en la serie animada de Matt Groening, con plataformas, beat 'em up arcade, juegos de conducción y títulos de acción. Entre los primeros lanzamientos están The Simpsons Arcade Game (1991, Arcade), The Simpsons: Bart vs. the Space Mutants (1991, NES, Master System, Mega Drive, SNES, Game Boy, Amiga, DOS) y Bart’s Nightmare (1992, SNES, Mega Drive).
+
+Sus juegos más conocidos son The Simpsons Arcade Game, The Simpsons: Road Rage (2001, PS2, GameCube, Xbox, GBA) y The Simpsons: Hit &amp; Run (2003, PS2, GameCube, Xbox, PC), que llevaron la licencia hacia la acción cooperativa, el caos al volante y la comedia en áreas abiertas.
+
+Los editores variaron a lo largo de la colección, en especial Konami, Acclaim, Electronic Arts y Vivendi Universal Games. Más que una sola fórmula de jugabilidad, los juegos de The Simpsons se recuerdan sobre todo por adaptar Springfield y sus personajes a varios estilos arcade y de consola durante más de una década.</CustomColDescription>
+
+<CustomColDescription lang="it">The Simpsons è una raccolta di giochi su licenza basata sulla serie animata di Matt Groening, tra platform, beat 'em up arcade, giochi di guida e titoli d'azione. Le prime uscite includono The Simpsons Arcade Game (1991, Arcade), The Simpsons: Bart vs. the Space Mutants (1991, NES, Master System, Mega Drive, SNES, Game Boy, Amiga, DOS) e Bart’s Nightmare (1992, SNES, Mega Drive).
+
+I giochi più noti sono The Simpsons Arcade Game, The Simpsons: Road Rage (2001, PS2, GameCube, Xbox, GBA) e The Simpsons: Hit &amp; Run (2003, PS2, GameCube, Xbox, PC), che hanno spinto la licenza verso l'azione cooperativa, il caos su strada e la comicità in aree aperte.
+
+Gli editori variarono lungo la raccolta, in particolare Konami, Acclaim, Electronic Arts e Vivendi Universal Games. Più che per una formula di gameplay unica, i giochi di The Simpsons sono ricordati soprattutto per aver adattato Springfield e i suoi personaggi a diversi stili arcade e console per oltre un decennio.</CustomColDescription>
+
+<CustomColDescription lang="pt">The Simpsons é uma coleção de jogos licenciados baseada na série animada de Matt Groening, abrangendo platformers, beat 'em ups arcade, jogos de condução e títulos de ação. Os primeiros lançamentos incluem The Simpsons Arcade Game (1991, Arcade), The Simpsons: Bart vs. the Space Mutants (1991, NES, Master System, Mega Drive, SNES, Game Boy, Amiga, DOS), e Bart’s Nightmare (1992, SNES, Mega Drive).
+
+Os jogos mais conhecidos são The Simpsons Arcade Game, The Simpsons: Road Rage (2001, PS2, GameCube, Xbox, GBA), e The Simpsons: Hit &amp; Run (2003, PS2, GameCube, Xbox, PC), que levaram a licença para a ação cooperativa, o caos ao volante e a comédia em áreas abertas.
+
+As editoras variaram ao longo da coleção, com destaque para Konami, Acclaim, Electronic Arts e Vivendi Universal Games. Mais do que uma única fórmula de jogabilidade, os jogos de The Simpsons são sobretudo lembrados por adaptar Springfield e as suas personagens a vários estilos arcade e de consola ao longo de mais de uma década.</CustomColDescription>
+
+<CustomColDescription lang="de">The Simpsons ist eine lizenzierte Spielesammlung auf Basis der Zeichentrickserie von Matt Groening und umfasst Platformer, Arcade-Beat-'em-ups, Fahrspiele und Actiontitel. Zu den frühen Veröffentlichungen gehören The Simpsons Arcade Game (1991, Arcade), The Simpsons: Bart vs. the Space Mutants (1991, NES, Master System, Mega Drive, SNES, Game Boy, Amiga, DOS) und Bart’s Nightmare (1992, SNES, Mega Drive).
+
+Zu den bekanntesten Spielen zählen The Simpsons Arcade Game, The Simpsons: Road Rage (2001, PS2, GameCube, Xbox, GBA) und The Simpsons: Hit &amp; Run (2003, PS2, GameCube, Xbox, PC), die die Lizenz in Richtung Koop-Action, Fahrchaos und offene Comedy-Areale lenkten.
+
+Die Publisher wechselten innerhalb der Sammlung, besonders Konami, Acclaim, Electronic Arts und Vivendi Universal Games. Statt für eine einzelne Gameplay-Formel sind The-Simpsons-Spiele vor allem dafür bekannt, Springfield und seine Figuren über mehr als ein Jahrzehnt hinweg in mehrere Arcade- und Konsolenstile übertragen zu haben.</CustomColDescription>
+
+<CustomColDescription lang="ru">The Simpsons - это коллекция лицензионных игр по мотивам анимационного сериала Matt Groening, включающая platformers, arcade beat 'em ups, игры про вождение и action titles. К ранним релизам относятся The Simpsons Arcade Game (1991, Arcade), The Simpsons: Bart vs. the Space Mutants (1991, NES, Master System, Mega Drive, SNES, Game Boy, Amiga, DOS) и Bart’s Nightmare (1992, SNES, Mega Drive).
+
+Самые известные игры серии - The Simpsons Arcade Game, The Simpsons: Road Rage (2001, PS2, GameCube, Xbox, GBA) и The Simpsons: Hit &amp; Run (2003, PS2, GameCube, Xbox, PC), которые направили лицензию в сторону кооперативного экшена, дорожного хаоса и комедии в открытых зонах.
+
+Издатели внутри коллекции различались, в частности Konami, Acclaim, Electronic Arts и Vivendi Universal Games. Игры The Simpsons запомнились не единой игровой формулой, а тем, как они переносили Springfield и его персонажей в разные arcade- и console-стили на протяжении более чем десятилетия.</CustomColDescription>
+
+<CustomColDescription lang="pl">The Simpsons to licencjonowana kolekcja gier oparta na animowanym serialu Matta Groeninga, obejmująca platformówki, arcade'owe beat 'em upy, gry samochodowe i tytuły akcji. Wczesne wydania to The Simpsons Arcade Game (1991, Arcade), The Simpsons: Bart vs. the Space Mutants (1991, NES, Master System, Mega Drive, SNES, Game Boy, Amiga, DOS) oraz Bart’s Nightmare (1992, SNES, Mega Drive).
+
+Najbardziej znane gry to The Simpsons Arcade Game, The Simpsons: Road Rage (2001, PS2, GameCube, Xbox, GBA) oraz The Simpsons: Hit &amp; Run (2003, PS2, GameCube, Xbox, PC), które skierowały licencję w stronę kooperacyjnej akcji, drogowego chaosu i komedii w otwartych obszarach.
+
+Wydawcy różnili się w obrębie kolekcji, zwłaszcza Konami, Acclaim, Electronic Arts i Vivendi Universal Games. Zamiast jednej formuły rozgrywki, gry The Simpsons są przede wszystkim pamiętane za przenoszenie Springfield i jego bohaterów do różnych stylów arcade i konsolowych przez ponad dekadę.</CustomColDescription>
+
+<CustomColDescription lang="ja">The Simpsonsは、Matt Groeningのアニメシリーズを原作としたライセンスゲーム集で、platformer、arcade brawler、driving game、action titleまで幅広く展開している。初期作品には、The Simpsons Arcade Game (1991, Arcade)、The Simpsons: Bart vs. the Space Mutants (1991, NES, Master System, Mega Drive, SNES, Game Boy, Amiga, DOS)、Bart’s Nightmare (1992, SNES, Mega Drive)がある。
+
+代表的な作品は、The Simpsons Arcade Game、The Simpsons: Road Rage (2001, PS2, GameCube, Xbox, GBA)、The Simpsons: Hit &amp; Run (2003, PS2, GameCube, Xbox, PC)で、ライセンス作品としての方向性を協力アクション、ドライビングの混乱、オープンエリア型コメディへ広げた。
+
+発売元はコレクション全体で分かれており、主なものとしてKonami、Acclaim、Electronic Arts、Vivendi Universal Gamesが挙げられる。単一のゲーム性よりも、The Simpsonsのゲーム群はSpringfieldとそのキャラクターたちを10年以上にわたり複数のarcadeおよびconsoleスタイルへ落とし込んだことで主に記憶されている。</CustomColDescription>
+
+</variables>
+</theme>

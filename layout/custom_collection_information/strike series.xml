@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Strike</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Electronic Arts</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Strike is EA’s military action series, built around isometric combat, rescue missions, fuel management and armed vehicles rather than strict simulation. It began with Desert Strike (1992, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS), then expanded with Jungle Strike (1993, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS).
+
+The series continued with Urban Strike (1994, Mega Drive, SNES, Game Boy, Game Gear), then shifted into 3D with Soviet Strike (1996, PlayStation, Saturn) and Nuclear Strike (1997, PlayStation, Windows, N64). Across these games, Strike is mainly defined by top-down mission design, arcade pacing and a strong 1990s military-action style.</CustomColDescription>
+
+<CustomColDescription lang="fr">Strike est la série d’action militaire de EA, construite autour de combats en vue isométrique, de missions de sauvetage, de gestion du carburant et de véhicules armés plutôt que d’une simulation stricte. Elle a commencé avec Desert Strike (1992, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS), puis s’est développée avec Jungle Strike (1993, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS).
+
+La série s’est poursuivie avec Urban Strike (1994, Mega Drive, SNES, Game Boy, Game Gear), puis est passée à la 3D avec Soviet Strike (1996, PlayStation, Saturn) et Nuclear Strike (1997, PlayStation, Windows, N64). À travers ces jeux, Strike reste surtout défini par son design de missions vu de dessus, son rythme arcade et son style d’action militaire très marqué des années 1990.</CustomColDescription>
+
+<CustomColDescription lang="es">Strike es la serie de acción militar de EA, construida alrededor de combate isométrico, misiones de rescate, gestión de combustible y vehículos armados en lugar de una simulación estricta. Comenzó con Desert Strike (1992, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS), y luego se amplió con Jungle Strike (1993, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS).
+
+La serie continuó con Urban Strike (1994, Mega Drive, SNES, Game Boy, Game Gear), y después pasó al 3D con Soviet Strike (1996, PlayStation, Saturn) y Nuclear Strike (1997, PlayStation, Windows, N64). A través de estos juegos, Strike queda definido sobre todo por su diseño de misiones en vista superior, su ritmo arcade y un marcado estilo de acción militar propio de los años 1990.</CustomColDescription>
+
+<CustomColDescription lang="it">Strike è la serie di azione militare di EA, costruita attorno a combattimento isometrico, missioni di salvataggio, gestione del carburante e veicoli armati invece che a una simulazione rigorosa. Iniziň con Desert Strike (1992, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS), poi si espanse con Jungle Strike (1993, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS).
+
+La serie proseguì con Urban Strike (1994, Mega Drive, SNES, Game Boy, Game Gear), poi passò al 3D con Soviet Strike (1996, PlayStation, Saturn) e Nuclear Strike (1997, PlayStation, Windows, N64). Attraverso questi giochi, Strike resta definito soprattutto dal design delle missioni dall’alto, dal ritmo arcade e da un forte stile d’azione militare tipico degli anni 1990.</CustomColDescription>
+
+<CustomColDescription lang="pt">Strike é a série de ação militar da EA, construída em torno de combate isométrico, missões de resgate, gestão de combustível e veículos armados em vez de uma simulação rigorosa. Começou com Desert Strike (1992, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS), e depois expandiu-se com Jungle Strike (1993, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS).
+
+A série continuou com Urban Strike (1994, Mega Drive, SNES, Game Boy, Game Gear), e depois passou ao 3D com Soviet Strike (1996, PlayStation, Saturn) e Nuclear Strike (1997, PlayStation, Windows, N64). Ao longo destes jogos, Strike é sobretudo definido pelo design de missões em vista de cima, pelo ritmo arcade e por um forte estilo de ação militar típico dos anos 1990.</CustomColDescription>
+
+<CustomColDescription lang="de">Strike ist EAs militärische Action-Reihe, die auf isometrischen Kämpfen, Rettungsmissionen, Treibstoffverwaltung und bewaffneten Fahrzeugen statt auf strenger Simulation basiert. Sie begann mit Desert Strike (1992, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS) und wurde dann mit Jungle Strike (1993, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS) erweitert.
+
+Die Reihe wurde mit Urban Strike (1994, Mega Drive, SNES, Game Boy, Game Gear) fortgesetzt und wechselte dann mit Soviet Strike (1996, PlayStation, Saturn) und Nuclear Strike (1997, PlayStation, Windows, N64) in 3D. Über diese Spiele hinweg wird Strike vor allem durch Missionsdesign aus der Vogelperspektive, Arcade-Tempo und einen starken Militär-Action-Stil der 1990er Jahre definiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Strike - это серия военного экшена от EA, построенная вокруг изометрических боёв, спасательных миссий, управления топливом и вооружённых машин, а не строгой симуляции. Она началась с Desert Strike (1992, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS), а затем расширилась в Jungle Strike (1993, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS).
+
+Серия продолжилась в Urban Strike (1994, Mega Drive, SNES, Game Boy, Game Gear), а затем перешла в 3D с Soviet Strike (1996, PlayStation, Saturn) и Nuclear Strike (1997, PlayStation, Windows, N64). Во всех этих играх Strike определяется прежде всего видом сверху, аркадным темпом миссий и ярко выраженным военным экшен-стилем 1990-х годов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Strike to seria militarnej akcji od EA, zbudowana wokół izometrycznej walki, misji ratunkowych, zarządzania paliwem i uzbrojonych pojazdów zamiast ścisłej symulacji. Zaczęła się od Desert Strike (1992, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS), a następnie rozwinęła się dzięki Jungle Strike (1993, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS).
+
+Seria była kontynuowana przez Urban Strike (1994, Mega Drive, SNES, Game Boy, Game Gear), a następnie przeszła do 3D wraz z Soviet Strike (1996, PlayStation, Saturn) i Nuclear Strike (1997, PlayStation, Windows, N64). We wszystkich tych grach Strike definiują przede wszystkim projekt misji z widoku z góry, arcade’owe tempo i silnie zaznaczony militarny styl akcji lat 1990.</CustomColDescription>
+
+<CustomColDescription lang="ja">Strikeは、厳密なシミュレーションではなく、アイソメトリック視点の戦闘、救出任務、燃料管理、そして武装車両を軸にしたEAのミリタリーアクションシリーズです。Desert Strike (1992, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS) から始まり、その後に Jungle Strike (1993, Mega Drive, SNES, Game Boy, Game Gear, Amiga, DOS) へと広がりました。
+
+シリーズは Urban Strike (1994, Mega Drive, SNES, Game Boy, Game Gear) へ続き、その後は Soviet Strike (1996, PlayStation, Saturn) と Nuclear Strike (1997, PlayStation, Windows, N64) によって3Dへ移行しました。これらの作品を通して、Strikeは主に見下ろし型のミッション設計、アーケード寄りのテンポ、そして1990年代らしい強いミリタリーアクション色によって特徴づけられます。</CustomColDescription>
+
+</variables>
+</theme>

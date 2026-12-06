@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Zanac</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Compile</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Zanac is a Compile vertical shooter series known for fast scrolling, adaptive enemy behavior and dense weapon variety. It began with Zanac (1986, MSX, NES), then became one of Compile's defining early shooters through its aggressive pacing and changing attack patterns.
+
+The series continued with Zanac EX (1986, MSX2) and Zanac X Zanac (2001, PS1), which included both a remake-style version and Zanac Neo, a newer game with updated scoring, weapons and stage design.</CustomColDescription>
+
+<CustomColDescription lang="fr">Zanac est une série de shoot 'em up verticaux de Compile connue pour son scrolling rapide, le comportement adaptatif des ennemis et sa grande variété d'armes. Elle débute avec Zanac (1986, MSX, NES), puis devient l'un des premiers shooters marquants de Compile grâce à son rythme agressif et ses schémas d'attaque changeants.
+
+La série continue avec Zanac EX (1986, MSX2) et Zanac X Zanac (2001, PS1), qui inclut à la fois une version de type remake et Zanac Neo, un jeu plus récent avec scoring, armes et design de niveaux mis à jour.</CustomColDescription>
+
+<CustomColDescription lang="es">Zanac es una serie de shooters verticales de Compile conocida por scroll rápido, comportamiento enemigo adaptativo y gran variedad de armas. Comenzó con Zanac (1986, MSX, NES), y luego se convirtió en uno de los primeros shooters definitorios de Compile gracias a su ritmo agresivo y patrones de ataque cambiantes.
+
+La serie continuó con Zanac EX (1986, MSX2) y Zanac X Zanac (2001, PS1), que incluyó tanto una versión de estilo remake como Zanac Neo, un juego más nuevo con puntuación, armas y diseño de fases actualizados.</CustomColDescription>
+
+<CustomColDescription lang="it">Zanac è una serie di shooter verticali di Compile nota per scrolling veloce, comportamento adattivo dei nemici e grande varietà di armi. Inizia con Zanac (1986, MSX, NES), poi diventa uno dei primi shooter più rappresentativi di Compile grazie al ritmo aggressivo e agli schemi d'attacco mutevoli.
+
+La serie continua con Zanac EX (1986, MSX2) e Zanac X Zanac (2001, PS1), che include sia una versione in stile remake sia Zanac Neo, un gioco più recente con punteggio, armi e design dei livelli aggiornati.</CustomColDescription>
+
+<CustomColDescription lang="pt">Zanac é uma série de shooters verticais da Compile conhecida pelo scrolling rápido, comportamento adaptativo dos inimigos e grande variedade de armas. Começou com Zanac (1986, MSX, NES), tornando-se depois um dos primeiros shooters definidores da Compile graças ao ritmo agressivo e padrões de ataque variáveis.
+
+A série continuou com Zanac EX (1986, MSX2) e Zanac X Zanac (2001, PS1), que incluiu tanto uma versão ao estilo remake como Zanac Neo, um jogo mais recente com pontuação, armas e design de fases atualizados.</CustomColDescription>
+
+<CustomColDescription lang="de">Zanac ist eine vertikale Shooter-Serie von Compile, bekannt für schnelles Scrolling, adaptives Gegnerverhalten und große Waffenvielfalt. Sie begann mit Zanac (1986, MSX, NES) und wurde durch ihr aggressives Tempo und wechselnde Angriffsmuster zu einem der prägenden frühen Shooter von Compile.
+
+Die Serie wurde mit Zanac EX (1986, MSX2) und Zanac X Zanac (2001, PS1) fortgesetzt, das sowohl eine remakeartige Version als auch Zanac Neo enthielt, ein neueres Spiel mit aktualisiertem Scoring, Waffen und Leveldesign.</CustomColDescription>
+
+<CustomColDescription lang="ru">Zanac - это серия вертикальных shooters от Compile, известная быстрым scrolling, адаптивным поведением врагов и большим разнообразием оружия. Она началась с Zanac (1986, MSX, NES), затем стала одним из определяющих ранних shooters Compile благодаря агрессивному темпу и меняющимся схемам атак.
+
+Серия продолжилась Zanac EX (1986, MSX2) и Zanac X Zanac (2001, PS1), которая включала как remake-style версию, так и Zanac Neo, более новую игру с обновленными scoring, оружием и дизайном этапов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Zanac to seria pionowych shooterów od Compile, znana z szybkiego scrolling, adaptacyjnego zachowania przeciwników i dużej różnorodności broni. Rozpoczęła się od Zanac (1986, MSX, NES), a potem stała się jednym z definiujących wczesnych shooterów Compile dzięki agresywnemu tempu i zmiennym wzorcom ataków.
+
+Seria była kontynuowana przez Zanac EX (1986, MSX2) i Zanac X Zanac (2001, PS1), które zawierało zarówno wersję w stylu remake, jak i Zanac Neo, nowszą grę ze zaktualizowanym scoring, bronią i projektem etapów.</CustomColDescription>
+
+<CustomColDescription lang="ja">Zanacは、Compileによる縦スクロールshooterシリーズで、高速scrolling、適応的な敵の挙動、豊富な武器で知られる。Zanac (1986, MSX, NES)から始まり、攻撃的なテンポと変化する攻撃パターンによってCompile初期を代表するshootersの一つとなった。
+
+シリーズはZanac EX (1986, MSX2)とZanac X Zanac (2001, PS1)へ続き、後者にはremake-style版と、scoring、武器、ステージ設計を更新した新作Zanac Neoの両方が含まれていた。</CustomColDescription>
+
+</variables>
+</theme>

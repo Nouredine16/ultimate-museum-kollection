@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Archon</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Free Fall Associates</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Archon is a strategy-action game series developed by Free Fall Associates and published by Electronic Arts, debuting in 1983 with Archon: The Light and the Dark on home computers such as the Commodore 64 and Atari 8-bit.
+
+The series includes Archon II: Adept (1984) and later reimaginings such as Archon Classic (2010). It combines turn-based strategy on a chess-like board with real-time action battles when pieces encounter each other.
+
+Known for its unique hybrid gameplay, Archon is considered an early and influential example of blending strategy and action genres in video games.</CustomColDescription>
+
+<CustomColDescription lang="pl">Archon to seria gier łączących strategię i akcję, opracowana przez Free Fall Associates i wydana przez Electronic Arts, która zadebiutowała w 1983 roku wraz z Archon: The Light and the Dark na komputerach takich jak Commodore 64 i Atari 8-bit.
+
+Seria obejmuje Archon II: Adept (1984) oraz późniejsze reinterpretacje, takie jak Archon Classic (2010). Łączy rozgrywkę turową na planszy przypominającej szachy z walkami w czasie rzeczywistym.
+
+Archon jest uznawany za jeden z pierwszych i najbardziej wpływowych przykładów połączenia strategii i akcji w grach wideo.</CustomColDescription>
+
+<CustomColDescription lang="ru">Archon — это серия игр, сочетающих стратегию и экшен, разработанная Free Fall Associates и изданная Electronic Arts, дебютировавшая в 1983 году с Archon: The Light and the Dark на компьютерах Commodore 64 и Atari 8-bit.
+
+В серию входят Archon II: Adept (1984) и более поздние переиздания, такие как Archon Classic (2010). Игры сочетают пошаговую стратегию на шахматоподобной доске с боями в реальном времени.
+
+Archon считается одним из первых и наиболее влиятельных примеров объединения жанров стратегии и экшена.</CustomColDescription>
+
+<CustomColDescription lang="es">Archon es una serie de juegos que combinan estrategia y acción, desarrollada por Free Fall Associates y publicada por Electronic Arts, que debutó en 1983 con Archon: The Light and the Dark en ordenadores como Commodore 64 y Atari 8-bit.
+
+La serie incluye Archon II: Adept (1984) y reinterpretaciones posteriores como Archon Classic (2010). Combina estrategia por turnos en un tablero similar al ajedrez con combates en tiempo real.
+
+Archon es considerado un ejemplo temprano e influyente de la fusión entre estrategia y acción en los videojuegos.</CustomColDescription>
+
+<CustomColDescription lang="de">Archon ist eine Strategie-Action-Spielreihe, die von Free Fall Associates entwickelt und von Electronic Arts veröffentlicht wurde und 1983 mit Archon: The Light and the Dark auf Heimcomputern wie dem Commodore 64 und Atari 8-bit debütierte.
+
+Zur Serie gehören Archon II: Adept (1984) sowie spätere Neuauflagen wie Archon Classic (2010). Sie kombiniert rundenbasierte Strategie auf einem schachähnlichen Spielfeld mit Echtzeitkämpfen.
+
+Archon gilt als eines der frühesten und einflussreichsten Beispiele für die Verbindung von Strategie- und Action-Gameplay.</CustomColDescription>
+
+<CustomColDescription lang="fr">Archon est une série de jeux mêlant stratégie et action, développée par Free Fall Associates et éditée par Electronic Arts, lancée en 1983 avec Archon: The Light and the Dark sur des ordinateurs comme le Commodore 64 et l’Atari 8-bit.
+
+La série comprend Archon II: Adept (1984) ainsi que des rééditions comme Archon Classic (2010). Elle combine une stratégie au tour par tour sur un plateau de type échecs avec des combats en temps réel.
+
+Archon est considéré comme un exemple précoce et influent de fusion entre stratégie et action dans le jeu vidéo.</CustomColDescription>
+
+<CustomColDescription lang="it">Archon è una serie di giochi che combinano strategia e azione sviluppata da Free Fall Associates e pubblicata da Electronic Arts, che ha debuttato nel 1983 con Archon: The Light and the Dark su computer come Commodore 64 e Atari 8-bit.
+
+La serie include Archon II: Adept (1984) e reinterpretazioni successive come Archon Classic (2010). Combina strategia a turni su una scacchiera con combattimenti in tempo reale.
+
+Archon è considerato uno dei primi esempi influenti di fusione tra strategia e azione nei videogiochi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Archon é uma série de jogos que combinam estratégia e ação, desenvolvida pela Free Fall Associates e publicada pela Electronic Arts, que estreou em 1983 com Archon: The Light and the Dark em computadores como o Commodore 64 e Atari 8-bit.
+
+A série inclui Archon II: Adept (1984) e versões posteriores como Archon Classic (2010). Combina estratégia por turnos num tabuleiro semelhante ao xadrez com combates em tempo real.
+
+Archon é considerado um exemplo precoce e influente da fusão entre estratégia e ação nos videojogos.</CustomColDescription>
+
+<CustomColDescription lang="nl">Archon is een strategie- en actiespelreeks ontwikkeld door Free Fall Associates en uitgegeven door Electronic Arts, die in 1983 debuteerde met Archon: The Light and the Dark op computers zoals de Commodore 64 en Atari 8-bit.
+
+De serie omvat Archon II: Adept (1984) en latere heruitgaven zoals Archon Classic (2010). Het combineert turn-based strategie op een schaakachtig bord met real-time gevechten.
+
+Archon wordt beschouwd als een vroeg en invloedrijk voorbeeld van het combineren van strategie en actie in videogames.</CustomColDescription>
+
+<CustomColDescription lang="ja">Archonは、Free Fall Associatesによって開発され、Electronic Artsから発売された戦略とアクションを融合したゲームシリーズで、1983年にArchon: The Light and the DarkとしてCommodore 64やAtari 8-bit向けに登場しました。
+
+シリーズにはArchon II: Adept（1984年）や、後のリメイク作品であるArchon Classic（2010年）などがあります。チェスのような盤上でのターン制戦略と、駒同士が遭遇した際のリアルタイムバトルを組み合わせています。
+
+Archonは、戦略とアクションを融合させた初期の代表的作品として知られています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Montezuma</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Parker Brothers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Montezuma is a platform-action line built around trap-filled ruins, key collecting, ladder climbing, precise jumping, and maze-like exploration. It is mainly identified with Montezuma's Revenge, one of the best-known early action-platform games on home computers, remembered for its large interconnected pyramid, punishing hazards, and treasure-hunting structure.
+
+Key titles include Montezuma's Revenge (1984, Atari 8-bit / Atari 2600 / Atari 5200 / Apple II / ColecoVision / Commodore 64 / IBM PC / ZX Spectrum as Panama Joe / later Master System), Montezuma's Return! (1997, Windows / Game Boy / Game Boy Color), and Montezuma's Revenge 40th Anniversary Edition (2025, PC / Switch / PS5 / Xbox Series X|S). The series is especially associated with the shift from early 2D platform exploration to the later 3D reinterpretation of Montezuma's Return!.</CustomColDescription>
+
+<CustomColDescription lang="fr">Montezuma est une lignée de jeux de plateforme-action fondée sur des ruines pleines de pièges, la collecte de clés, l'escalade d'échelles, les sauts précis, et une exploration en forme de labyrinthe. Elle est surtout identifiée à Montezuma's Revenge, l'un des jeux d'action-plateforme les plus connus des débuts du micro, retenu pour sa grande pyramide interconnectée, ses pièges redoutables, et sa structure de chasse au trésor.
+
+Parmi les titres marquants figurent Montezuma's Revenge (1984, Atari 8-bit / Atari 2600 / Atari 5200 / Apple II / ColecoVision / Commodore 64 / IBM PC / ZX Spectrum sous le nom Panama Joe / plus tard Master System), Montezuma's Return! (1997, Windows / Game Boy / Game Boy Color), et Montezuma's Revenge 40th Anniversary Edition (2025, PC / Switch / PS5 / Xbox Series X|S). La série reste particulièrement associée au passage d'une exploration de plateforme 2D des débuts vers la réinterprétation 3D plus tardive de Montezuma's Return!.</CustomColDescription>
+
+<CustomColDescription lang="es">Montezuma es una línea de plataformas y acción construida alrededor de ruinas llenas de trampas, recogida de llaves, escaleras, saltos precisos y exploración laberíntica. Se identifica sobre todo con Montezuma's Revenge, uno de los juegos de acción-plataformas más conocidos de los primeros ordenadores domésticos, recordado por su gran pirámide interconectada, sus peligros exigentes y su estructura de búsqueda de tesoros.
+
+Entre los títulos clave están Montezuma's Revenge (1984, Atari 8-bit / Atari 2600 / Atari 5200 / Apple II / ColecoVision / Commodore 64 / IBM PC / ZX Spectrum como Panama Joe / más tarde Master System), Montezuma's Return! (1997, Windows / Game Boy / Game Boy Color), y Montezuma's Revenge 40th Anniversary Edition (2025, PC / Switch / PS5 / Xbox Series X|S). La serie está especialmente asociada al paso de la exploración de plataformas en 2D de sus inicios a la reinterpretación 3D posterior de Montezuma's Return!.</CustomColDescription>
+
+<CustomColDescription lang="it">Montezuma è una linea di giochi platform-action costruita attorno a rovine piene di trappole, raccolta di chiavi, scale, salti precisi ed esplorazione labirintica. È soprattutto identificata con Montezuma's Revenge, uno dei più noti action-platform degli inizi dell'home computer, ricordato per la sua grande piramide interconnessa, per i pericoli severi e per la sua struttura da caccia al tesoro.
+
+Tra i titoli principali ci sono Montezuma's Revenge (1984, Atari 8-bit / Atari 2600 / Atari 5200 / Apple II / ColecoVision / Commodore 64 / IBM PC / ZX Spectrum come Panama Joe / poi Master System), Montezuma's Return! (1997, Windows / Game Boy / Game Boy Color), e Montezuma's Revenge 40th Anniversary Edition (2025, PC / Switch / PS5 / Xbox Series X|S). La serie è particolarmente associata al passaggio dall'esplorazione platform 2D delle origini alla successiva reinterpretazione 3D di Montezuma's Return!.</CustomColDescription>
+
+<CustomColDescription lang="pt">Montezuma é uma linha de jogos de plataformas e ação construída em torno de ruínas cheias de armadilhas, recolha de chaves, escadas, saltos precisos e exploração labiríntica. Está sobretudo associada a Montezuma's Revenge, um dos jogos de ação-plataformas mais conhecidos dos primeiros computadores domésticos, lembrado pela sua grande pirâmide interligada, pelos perigos exigentes e pela sua estrutura de caça ao tesouro.
+
+Os títulos principais incluem Montezuma's Revenge (1984, Atari 8-bit / Atari 2600 / Atari 5200 / Apple II / ColecoVision / Commodore 64 / IBM PC / ZX Spectrum como Panama Joe / mais tarde Master System), Montezuma's Return! (1997, Windows / Game Boy / Game Boy Color), e Montezuma's Revenge 40th Anniversary Edition (2025, PC / Switch / PS5 / Xbox Series X|S). A série está especialmente associada à passagem da exploração de plataformas em 2D dos seus inícios para a posterior reinterpretação 3D de Montezuma's Return!.</CustomColDescription>
+
+<CustomColDescription lang="de">Montezuma ist eine Platform-Action-Reihe, die auf fallenreiche Ruinen, das Sammeln von Schlüsseln, Leitern, präzise Sprünge und labyrinthische Erkundung setzt. Sie wird vor allem mit Montezuma's Revenge verbunden, einem der bekanntesten frühen Action-Platform-Spiele auf Heimcomputern, das für seine große zusammenhängende Pyramide, seine fordernden Gefahren und seine Schatzsuche-Struktur in Erinnerung blieb.
+
+Zu den wichtigsten Titeln zählen Montezuma's Revenge (1984, Atari 8-bit / Atari 2600 / Atari 5200 / Apple II / ColecoVision / Commodore 64 / IBM PC / ZX Spectrum als Panama Joe / später Master System), Montezuma's Return! (1997, Windows / Game Boy / Game Boy Color) und Montezuma's Revenge 40th Anniversary Edition (2025, PC / Switch / PS5 / Xbox Series X|S). Die Reihe wird besonders mit dem Wandel von früher 2D-Platform-Erkundung zur späteren 3D-Neuinterpretation in Montezuma's Return! verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Montezuma - это линейка platform-action игр, построенная вокруг руин, наполненных ловушками, сбора ключей, лестниц, точных прыжков и лабиринтного исследования. Прежде всего она связана с Montezuma's Revenge, одной из самых известных ранних action-platform игр для домашних компьютеров, запомнившейся своей большой связанной пирамидой, суровыми опасностями и структурой охоты за сокровищами.
+
+К ключевым играм относятся Montezuma's Revenge (1984, Atari 8-bit / Atari 2600 / Atari 5200 / Apple II / ColecoVision / Commodore 64 / IBM PC / ZX Spectrum под названием Panama Joe / позже Master System), Montezuma's Return! (1997, Windows / Game Boy / Game Boy Color), и Montezuma's Revenge 40th Anniversary Edition (2025, PC / Switch / PS5 / Xbox Series X|S). Серия особенно ассоциируется с переходом от раннего 2D platform-исследования к более поздней 3D-переосмысленной версии в Montezuma's Return!.</CustomColDescription>
+
+<CustomColDescription lang="pl">Montezuma to linia gier platformowo-zręcznościowych oparta na ruinach pełnych pułapek, zbieraniu kluczy, drabinach, precyzyjnych skokach i labiryntowej eksploracji. Jest przede wszystkim kojarzona z Montezuma's Revenge, jedną z najbardziej znanych wczesnych gier action-platform na komputery domowe, zapamiętaną dzięki dużej połączonej piramidzie, wymagającym zagrożeniom i strukturze poszukiwania skarbów.
+
+Do kluczowych tytułów należą Montezuma's Revenge (1984, Atari 8-bit / Atari 2600 / Atari 5200 / Apple II / ColecoVision / Commodore 64 / IBM PC / ZX Spectrum jako Panama Joe / później Master System), Montezuma's Return! (1997, Windows / Game Boy / Game Boy Color), oraz Montezuma's Revenge 40th Anniversary Edition (2025, PC / Switch / PS5 / Xbox Series X|S). Seria jest szczególnie kojarzona z przejściem od wczesnej eksploracji platformowej 2D do późniejszej reinterpretacji 3D w Montezuma's Return!.</CustomColDescription>
+
+<CustomColDescription lang="ja">Montezumaは、罠だらけの遺跡、鍵集め、はしご移動、正確なジャンプ、そして迷路的な探索を軸にしたplatform-action系統です。特にMontezuma's Revengeで知られており、初期のホームコンピュータ時代を代表するaction-platform作品のひとつとして、大きくつながったピラミッド構造、厳しいトラップ、そして宝探し型の進行で記憶されています。
+
+主な作品には、Montezuma's Revenge (1984, Atari 8-bit / Atari 2600 / Atari 5200 / Apple II / ColecoVision / Commodore 64 / IBM PC / ZX Spectrum as Panama Joe / later Master System)、Montezuma's Return! (1997, Windows / Game Boy / Game Boy Color)、そしてMontezuma's Revenge 40th Anniversary Edition (2025, PC / Switch / PS5 / Xbox Series X|S) があります。シリーズは特に、初期の2D platform探索から、後年のMontezuma's Return!による3D再解釈への流れで知られています。</CustomColDescription>
+
+</variables>
+</theme>

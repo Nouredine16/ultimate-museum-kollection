@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Hidden Catch</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Eolith</CustomColManufacturer>
+
+<CustomColRegion>kr</CustomColRegion>
+
+<CustomColDescription>Hidden Catch is a small arcade puzzle series by Eolith, built around spot-the-difference gameplay, touchscreen or pointer-style input, and a colorful photo-based presentation. It began with Hidden Catch (1998) in arcades, followed by New Hidden Catch (1999), Hidden Catch 2 (1999), Hidden Catch 2000 (1999), and Hidden Catch 3 (2000).
+
+The series is mainly known as one of Eolith's best-known puzzle lines, focused on quick visual play rather than traditional action. The arcade games are the core of the collection, with Hidden Catch 2 and Hidden Catch 3 as the main later entries.</CustomColDescription>
+
+<CustomColDescription lang="fr">Hidden Catch est une petite série de puzzle arcade par Eolith, construite autour d'un gameplay de jeu des différences, d'une saisie de type écran tactile ou pointeur, et d'une présentation colorée à base de photos. Elle débute avec Hidden Catch (1998) en arcade, suivie par New Hidden Catch (1999), Hidden Catch 2 (1999), Hidden Catch 2000 (1999), et Hidden Catch 3 (2000).
+
+La série est surtout connue comme l'une des lignes de puzzle les plus connues d'Eolith, centrée sur une lecture visuelle rapide plutôt que sur l'action traditionnelle. Les jeux arcade forment le cœur de la collection, avec Hidden Catch 2 et Hidden Catch 3 comme principaux épisodes plus tardifs.</CustomColDescription>
+
+<CustomColDescription lang="es">Hidden Catch es una pequeña serie arcade de puzles de Eolith, construida alrededor de jugabilidad de encontrar diferencias, entrada con pantalla táctil o estilo puntero, y una presentación colorida basada en fotos. Comenzó con Hidden Catch (1998) en arcades, seguido por New Hidden Catch (1999), Hidden Catch 2 (1999), Hidden Catch 2000 (1999), y Hidden Catch 3 (2000).
+
+La serie es conocida sobre todo como una de las líneas de puzles más reconocidas de Eolith, centrada en juego visual rápido más que en acción tradicional. Los juegos arcade son el núcleo de la colección, con Hidden Catch 2 y Hidden Catch 3 como las principales entregas posteriores.</CustomColDescription>
+
+<CustomColDescription lang="it">Hidden Catch è una piccola serie arcade di puzzle di Eolith, costruita attorno a un gameplay trova-le-differenze, a input tramite touchscreen o puntatore, e a una presentazione colorata basata su fotografie. Iniziò con Hidden Catch (1998) nelle sale giochi, seguito da New Hidden Catch (1999), Hidden Catch 2 (1999), Hidden Catch 2000 (1999), e Hidden Catch 3 (2000).
+
+La serie è ricordata soprattutto come una delle linee puzzle più note di Eolith, focalizzata su gioco visivo rapido più che su azione tradizionale. I giochi arcade formano il nucleo della raccolta, con Hidden Catch 2 e Hidden Catch 3 come principali episodi successivi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Hidden Catch é uma pequena série arcade de puzzle da Eolith, construída em torno de jogabilidade de encontrar diferenças, controle por touchscreen ou estilo ponteiro, e uma apresentação colorida baseada em fotos. Começou com Hidden Catch (1998) nos arcades, seguido por New Hidden Catch (1999), Hidden Catch 2 (1999), Hidden Catch 2000 (1999), e Hidden Catch 3 (2000).
+
+A série é mais conhecida como uma das linhas de puzzle mais reconhecidas da Eolith, focada em jogo visual rápido em vez de ação tradicional. Os jogos arcade formam o núcleo da coleção, com Hidden Catch 2 e Hidden Catch 3 como as principais entradas posteriores.</CustomColDescription>
+
+<CustomColDescription lang="de">Hidden Catch ist eine kleine Arcade-Puzzle-Reihe von Eolith, die auf Suchbild-Gameplay, Touchscreen- oder Pointer-Eingabe und eine farbenfrohe, fotobasierte Präsentation setzt. Sie begann mit Hidden Catch (1998) in den Arcades, gefolgt von New Hidden Catch (1999), Hidden Catch 2 (1999), Hidden Catch 2000 (1999) und Hidden Catch 3 (2000).
+
+Die Reihe ist vor allem als eine der bekanntesten Puzzle-Linien von Eolith bekannt und konzentriert sich auf schnelles visuelles Spiel statt auf traditionelle Action. Die Arcade-Spiele bilden den Kern der Sammlung, mit Hidden Catch 2 und Hidden Catch 3 als den wichtigsten späteren Titeln.</CustomColDescription>
+
+<CustomColDescription lang="ru">Hidden Catch - это небольшая аркадная серия головоломок от Eolith, построенная вокруг игрового процесса на поиск отличий, управления через touchscreen или указатель и яркой фотобазированной подачи. Серия началась с Hidden Catch (1998) в аркадах, за которой последовали New Hidden Catch (1999), Hidden Catch 2 (1999), Hidden Catch 2000 (1999) и Hidden Catch 3 (2000).
+
+Серия в основном известна как одна из самых узнаваемых puzzle-линеек Eolith, сосредоточенная на быстром визуальном геймплее, а не на традиционном экшене. Аркадные игры составляют ядро коллекции, а Hidden Catch 2 и Hidden Catch 3 являются главными более поздними выпусками.</CustomColDescription>
+
+<CustomColDescription lang="pl">Hidden Catch to mała arcade'owa seria gier logicznych od Eolith, oparta na rozgrywce typu znajdź różnice, sterowaniu dotykowym lub wskaźnikiem oraz kolorowej prezentacji opartej na fotografiach. Zaczęła się od Hidden Catch (1998) w arcade, a potem pojawiły się New Hidden Catch (1999), Hidden Catch 2 (1999), Hidden Catch 2000 (1999) i Hidden Catch 3 (2000).
+
+Seria jest znana głównie jako jedna z najlepiej rozpoznawalnych linii puzzle Eolith, skupiona na szybkiej zabawie wizualnej zamiast na tradycyjnej akcji. Gry arcade stanowią rdzeń kolekcji, a Hidden Catch 2 i Hidden Catch 3 to główne późniejsze odsłony.</CustomColDescription>
+
+<CustomColDescription lang="ja">Hidden Catch は、まちがい探しの Gameplay、Touchscreen や Pointer-Style Input、そしてカラフルな Photo-Based Presentation を軸にした Eolith の小規模な Arcade Puzzle Series である。始まりは Arcade の Hidden Catch (1998) で、その後に New Hidden Catch (1999)、Hidden Catch 2 (1999)、Hidden Catch 2000 (1999)、そして Hidden Catch 3 (2000) が続いた。
+
+このシリーズは、伝統的な Action よりも素早い Visual Play を重視する、Eolith の代表的な Puzzle Line のひとつとして主に知られている。Arcade 作品群がコレクションの中心であり、Hidden Catch 2 と Hidden Catch 3 が後期の主な作品となっている。</CustomColDescription>
+
+</variables>
+</theme>

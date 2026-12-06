@@ -1,0 +1,884 @@
+<theme>
+<formatVersion>7</formatVersion>
+
+
+<customView name="detailed_fa" inherits="detailed" displayName="Detailed  (Family)">
+
+
+	<!-- =============== -->
+	<!--   SYSTEM LOGO   -->
+	<!-- =============== -->
+	<container name="Container_SystemLogo">
+		<pos>0.118229 0.089815</pos>
+		<size>0.218229 0.155556</size>
+	</container>
+
+
+
+	<!-- ============= -->
+	<!-- GAMELIST AREA -->
+	<!-- ============= -->
+	<container name="Container_GameListFrame">		
+		<pos  ifSubset="background:whitemarble">0.118229 0.922222</pos>
+		<size ifSubset="background:whitemarble">0.221875 0.744444</size>
+
+		<pos  ifSubset="background:bluecardboard">0.118229 0.922222</pos>
+		<size ifSubset="background:bluecardboard">0.220833 0.744444</size>
+			
+		<pos  ifSubset="background:greengrass">0.118229 0.922222</pos>
+		<size ifSubset="background:greengrass">0.221875 0.744444</size>
+			
+		<pos  ifSubset="background:graywood">0.118229 0.922222</pos>
+		<size ifSubset="background:graywood">0.218750 0.744444</size>
+
+		<pos  ifSubset="background:carbonfiber">0.118229 0.922222</pos>
+		<size ifSubset="background:carbonfiber">0.218750 0.744444</size>
+
+		<pos  ifSubset="background:bluehexagons">0.118229 0.922222</pos>
+		<size ifSubset="background:bluehexagons">0.220833 0.744444</size>
+
+		<pos  ifSubset="background:windowsxp">0.118229 0.922222</pos>
+		<size ifSubset="background:windowsxp">0.220833 0.744444</size>
+	</container>
+
+	<textlist name="gamelist">
+		<pos>0.025000 0.210185</pos>
+		<size>0.183854 0.586111</size>
+		<fontSize>0.021</fontSize>
+		<selectorOffsetY>0.000</selectorOffsetY>
+		<lines>17</lines>
+	</textlist>
+
+
+
+	<!-- ==================== -->
+	<!-- GAMELIST STATS PANEL -->
+	<!-- ==================== -->
+	<image name="GameListStatsPanel">
+		<pos>0.118 0.846</pos>
+		<size>0.175 0.082</size>
+	</image>
+
+
+	<!-- Icon Player Number -->
+	<text name="md_players">
+		<pos>0.037 0.82</pos>
+	</text>
+
+	<!-- Game Rating -->
+	<rating name="md_rating">
+		<pos>0.140 0.825</pos>
+		<size>0 0.027</size>
+	</rating>
+
+	<image name="GameListStatsPanelOff">
+		<pos>0.118 0.846</pos>
+		<size>0.175 0.082</size>
+	</image>
+
+
+
+	<!-- ================= -->
+	<!-- STATISTICAL PANEL -->
+	<!-- ================= -->
+	<container name="Container_SystemStatsPanel">
+		<visible>0</visible>
+	</container>
+
+	<stackpanel name="GameRegion">
+		<visible>0</visible>
+	</stackpanel>
+
+
+
+	<!-- ============= -->
+	<!--    GAME BOX   -->
+	<!-- ============= -->
+	<image name="GameBox" extra="true">
+		<visible>0</visible>
+    </image>
+
+
+
+	<!-- =============== -->
+	<!--    GAME IMAGE   -->
+	<!-- =============== -->
+	<image name="GameImage">
+		<visible>0</visible>
+	</image>
+
+
+
+	<!-- =============== -->
+	<!--    GAME VIDEO   -->
+	<!-- =============== -->
+	<container name="Container_GameVideo">
+		<visible>0</visible>
+	</container>
+
+
+
+	<!-- =================== -->
+	<!--   SYSTEM FIGURINE   -->
+	<!-- =================== -->
+	<image name="FigSystemOrientationR, FigSystemOrientationLFlipX, FigSystemWaifuOrientationR, FigSystemWaifuOrientationLFlipX,
+				 FigAutoColOrientationR, FigAutoColOrientationLFlipX,
+				 FigCustomColOrientationR, FigCustomColOrientationLFlipX">
+		<pos>0.418229 0.501</pos>
+		<maxSize>0.350 0.492</maxSize>
+	</image>
+
+
+	
+	<!-- ==================== -->
+	<!--    FAMILY FIGURINE   -->
+	<!-- ==================== -->
+	<image name="FigFamilyOrientationR, FigFamilyOrientationLFlipX" extra="true">
+		<pos>0.418229 0.501</pos>
+		<maxSize>0.350 0.492</maxSize>
+		<origin>0.5 1</origin>
+	</image>
+
+
+
+	<!-- ======================= -->
+	<!--   FAMILY ILLUSTRATION   -->
+	<!-- ======================= -->
+	<image name="FamilyIllustration" extra="true">
+		<origin>0.5 1</origin>
+		<pos>0.800 0.501</pos>
+		<maxSize>0.377 0.482</maxSize>
+		<linearSmooth>true</linearSmooth>
+		<path>"${themePath}/art/custom-collection/illustration/" + ({game:family}).lower() + ".png"</path>
+		<zIndex>3</zIndex>
+	</image>
+
+
+
+	<!-- ================= -->
+	<!-- BACKGROUND FAMILY -->
+	<!-- ================= -->
+	<container name="Container_BackgroundFamily">
+		<origin>0.5 0.5</origin>
+		<pos>0.418229 0.724537</pos>
+		<size>0.352083 0.395370</size>
+		<zIndex>3</zIndex>
+
+		<image name="Statistical_Panel">
+			<path>${themePath}/art/ui/element/black.png</path>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<opacity>0.5</opacity>
+			<zIndex>1</zIndex>
+		</image>
+
+		<!-- Statistical Panel Blurs -->
+		<screenshader name="Statistical_Panel_Blur">
+			<path>${themePath}/art/ui/shader/blurcrt.glsl</path>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<blur>15</blur>
+			<zIndex>2</zIndex>
+		</screenshader>
+
+		<!-- Statistical Panel Borders -->
+		<rectangle name="Statistical_Panel_Border">
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<color>00000000</color>
+			<borderColor>${var_InterfaceLineColor}</borderColor>
+			<borderSize>5</borderSize>
+			<zIndex>3</zIndex>
+		</rectangle>
+
+		<!-- border-info-middle_name -->
+		<image name="border-info-middle_name">
+			<origin>0.5 0.5</origin>
+			<path>${themePath}/art/ui/element/space.png</path>
+			<color>5B9CEA</color>
+			<pos>0.539941 0.119438</pos>
+			<size>0.859467 0.002342</size>
+			<zIndex>3</zIndex>
+		</image>
+
+		<!-- border-info-middle_icon -->
+		<image name="border-info-middle_icon">
+			<origin>0.5 0.5</origin>
+			<path>${themePath}/art/ui/element/space.png</path>
+			<color>5B9CEA</color>
+			<pos>0.057692 0.119438</pos>
+			<size>0.062130 0.002342</size>
+			<zIndex>3</zIndex>
+		</image>
+	</container>
+
+
+
+	<!-- ================ -->
+	<!--    FAMILY NAME   -->
+	<!-- ================ -->
+	<text name="FamilyName" extra="true">
+		<origin>0.5 0.5</origin>
+		<text>{game:family}</text>
+		<pos>0.432 0.552</pos>
+		<size>0.304 0.032</size>
+		<fontPath>${themePath}/font/Gilroy-Bold.ttf</fontPath>
+		<fontSize>0.030</fontSize>
+		<color>F9E24D</color>
+		<alignment>center</alignment>
+		<autoScroll>horizontal</autoScroll>
+		<autoScrollSpeed>50</autoScrollSpeed>
+		<autoScrollDelay>1000</autoScrollDelay>
+		<singleLineScroll>true</singleLineScroll>
+		<zIndex>4</zIndex>
+		<visible>!{game:folder}</visible>
+	</text>
+
+
+
+	<!-- ================ -->
+	<!--    FAMILY ICON   -->
+	<!-- ================ -->
+	<image name="IconFamily" extra="true">
+		<path>"${themePath}/art/custom-collection/icon/" + ({game:family}).lower() + ".png"</path>
+		<origin>0.5 0.5</origin>
+		<pos>0.262500 0.552778</pos>
+		<maxSize>0.023958 0.034259</maxSize>
+		<zIndex>4</zIndex>
+	</image>
+
+
+
+	<!-- ============================================================ -->
+	<!--                 FAMILY LOOP : COMMON STYLE                   -->
+	<!-- ============================================================ -->
+	<image name="FamilyLogo_1,
+				 FamilyIllustrationMini_1,
+				 FamilyController_1,
+				 FamilyMedia_1,
+				 FamilyLogo_2_1,
+				 FamilyIllustrationMini_2_1,
+				 FamilyIllustrationMini_2_2,
+				 FamilyController_2_1,
+				 FamilyController_2_2,
+				 FamilyMedia_2_2,
+				 FamilyLogo_3_1,
+				 FamilyIllustrationMini_3_1,
+				 FamilyIllustrationMini_3_2,
+				 FamilyController_3_2,
+				 FamilyController_3_3,
+				 FamilyMedia_3_3,
+				 FamilyLogo_4_1,
+				 FamilyIllustrationMini_4_2,
+				 FamilyController_4_3,
+				 FamilyMedia_4_4" extra="true">
+		<origin>0.5 0.5</origin>
+		<pos>0.418750 0.747222</pos>
+		<maxSize>0.319792 0.310185</maxSize>
+		<linearSmooth>true</linearSmooth>
+		<zIndex>4</zIndex>
+	</image>
+
+
+
+	<!-- ============================================================ -->
+	<!--                     FAMILY LOOP : PATHS                      -->
+	<!-- ============================================================ -->
+
+	<!--   LOGO PATH   -->
+	<image name="FamilyLogo_1,
+				 FamilyLogo_2_1,
+				 FamilyLogo_3_1,
+				 FamilyLogo_4_1" extra="true">
+		<path>firstfile(
+							"${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg",
+							"${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png",
+							"${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg",
+							"${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png"
+						)
+		</path>
+	</image>
+
+	<!--   ILLUSTRATION MINI PATH   -->
+	<image name="FamilyIllustrationMini_1,
+				 FamilyIllustrationMini_2_1,
+				 FamilyIllustrationMini_2_2,
+				 FamilyIllustrationMini_3_1,
+				 FamilyIllustrationMini_3_2,
+				 FamilyIllustrationMini_4_2" extra="true">
+		<path>"${themePath}/art/custom-collection/illustration_mini/" + ({game:family}).lower() + ".png"</path>
+	</image>
+
+	<!--   CONTROLLER PATH   -->
+	<image name="FamilyController_1,
+				 FamilyController_2_1,
+				 FamilyController_2_2,
+				 FamilyController_3_2,
+				 FamilyController_3_3,
+				 FamilyController_4_3" extra="true">
+		<path>"${themePath}/art/custom-collection/controller/" + ({game:family}).lower() + ".png"</path>
+	</image>
+
+	<!--   MEDIA PATH   -->
+	<image name="FamilyMedia_1,
+				 FamilyMedia_2_2,
+				 FamilyMedia_3_3,
+				 FamilyMedia_4_4" extra="true">
+		<path>"${themePath}/art/custom-collection/media/" + ({game:family}).lower() + ".png"</path>
+	</image>
+
+
+	<!-- ============================================================ -->
+	<!--                   FAMILY LOOP : TIMINGS                      -->
+	<!-- ============================================================ -->
+
+
+	<!-- ======================== 2 IMAGES ======================== -->
+
+	<!--   2 IMAGES | POSITION 1/2   -->
+	<image name="FamilyLogo_2_1,
+				 FamilyIllustrationMini_2_1,
+				 FamilyController_2_1" extra="true">
+
+		<storyboard event="activate" repeat="forever">
+			<animation property="scale"   to="0.01" begin="8000" duration="1000" mode="EaseInOut"/>
+			<animation property="opacity" to="0"    begin="8000" duration="1000" mode="Linear"/>
+
+			<animation property="scale"   to="1" begin="16000" duration="1000" mode="EaseInOut"/>
+			<animation property="opacity" to="1" begin="16000" duration="1000" mode="Linear"/>
+		</storyboard>
+	</image>
+
+	<!--   2 IMAGES | POSITION 2/2   -->
+	<image name="FamilyIllustrationMini_2_2,
+				 FamilyController_2_2,
+				 FamilyMedia_2_2" extra="true">
+
+		<storyboard event="activate" repeat="forever">
+			<animation property="scale"   to="0.01" begin="0" duration="0" mode="Linear"/>
+			<animation property="opacity" to="0"    begin="0" duration="0" mode="Linear"/>
+
+			<animation property="opacity" to="1" begin="8000" duration="1000" mode="Linear"/>
+			<animation property="scale"   to="1" begin="8000" duration="1000" mode="EaseInOut"/>
+
+			<animation property="scale"   to="0.01" begin="16000" duration="1000" mode="EaseInOut"/>
+			<animation property="opacity" to="0"    begin="16000" duration="1000" mode="Linear"/>
+		</storyboard>
+	</image>
+
+
+	<!-- ======================== 3 IMAGES ======================== -->
+
+	<!--   3 IMAGES | POSITION 1/3   -->
+	<image name="FamilyLogo_3_1,
+				 FamilyIllustrationMini_3_1" extra="true">
+
+		<storyboard event="activate" repeat="forever">
+			<animation property="scale"   to="0.01" begin="8000" duration="1000" mode="EaseInOut"/>
+			<animation property="opacity" to="0"    begin="8000" duration="1000" mode="Linear"/>
+
+			<animation property="scale"   to="1" begin="24000" duration="1000" mode="EaseInOut"/>
+			<animation property="opacity" to="1" begin="24000" duration="1000" mode="Linear"/>
+		</storyboard>
+	</image>
+
+	<!--   3 IMAGES | POSITION 2/3   -->
+	<image name="FamilyIllustrationMini_3_2,
+				 FamilyController_3_2" extra="true">
+
+		<storyboard event="activate" repeat="forever">
+			<animation property="scale"   to="0.01" begin="0" duration="0" mode="Linear"/>
+			<animation property="opacity" to="0"    begin="0" duration="0" mode="Linear"/>
+
+			<animation property="opacity" to="1" begin="8000" duration="1000" mode="Linear"/>
+			<animation property="scale"   to="1" begin="8000" duration="1000" mode="EaseInOut"/>
+
+			<animation property="scale"   to="0.01" begin="16000" duration="1000" mode="EaseInOut"/>
+			<animation property="opacity" to="0"    begin="16000" duration="1000" mode="Linear"/>
+
+			<animation property="opacity" to="0" begin="17000" duration="8000" mode="Linear"/>
+		</storyboard>
+	</image>
+
+	<!--   3 IMAGES | POSITION 3/3   -->
+	<image name="FamilyController_3_3,
+				 FamilyMedia_3_3" extra="true">
+
+		<storyboard event="activate" repeat="forever">
+			<animation property="scale"   to="0.01" begin="0" duration="0" mode="Linear"/>
+			<animation property="opacity" to="0"    begin="0" duration="0" mode="Linear"/>
+
+			<animation property="opacity" to="1" begin="16000" duration="1000" mode="Linear"/>
+			<animation property="scale"   to="1" begin="16000" duration="1000" mode="EaseInOut"/>
+
+			<animation property="scale"   to="0.01" begin="24000" duration="1000" mode="EaseInOut"/>
+			<animation property="opacity" to="0"    begin="24000" duration="1000" mode="Linear"/>
+		</storyboard>
+	</image>
+
+
+	<!-- ======================== 4 IMAGES ======================== -->
+
+	<!--   4 IMAGES | POSITION 1/4   -->
+	<image name="FamilyLogo_4_1" extra="true">
+
+		<storyboard event="activate" repeat="forever">
+			<animation property="scale"   to="0.01" begin="8000" duration="1000" mode="EaseInOut"/>
+			<animation property="opacity" to="0"    begin="8000" duration="1000" mode="Linear"/>
+
+			<animation property="scale"   to="1" begin="32000" duration="1000" mode="EaseInOut"/>
+			<animation property="opacity" to="1" begin="32000" duration="1000" mode="Linear"/>
+		</storyboard>
+	</image>
+
+	<!--   4 IMAGES | POSITION 2/4   -->
+	<image name="FamilyIllustrationMini_4_2" extra="true">
+
+		<storyboard event="activate" repeat="forever">
+			<animation property="scale"   to="0.01" begin="0" duration="0" mode="Linear"/>
+			<animation property="opacity" to="0"    begin="0" duration="0" mode="Linear"/>
+
+			<animation property="opacity" to="1" begin="8000" duration="1000" mode="Linear"/>
+			<animation property="scale"   to="1" begin="8000" duration="1000" mode="EaseInOut"/>
+
+			<animation property="scale"   to="0.01" begin="16000" duration="1000" mode="EaseInOut"/>
+			<animation property="opacity" to="0"    begin="16000" duration="1000" mode="Linear"/>
+
+			<animation property="opacity" to="0" begin="17000" duration="16000" mode="Linear"/>
+		</storyboard>
+	</image>
+
+	<!--   4 IMAGES | POSITION 3/4   -->
+	<image name="FamilyController_4_3" extra="true">
+
+		<storyboard event="activate" repeat="forever">
+			<animation property="scale"   to="0.01" begin="0" duration="0" mode="Linear"/>
+			<animation property="opacity" to="0"    begin="0" duration="0" mode="Linear"/>
+
+			<animation property="opacity" to="1" begin="16000" duration="1000" mode="Linear"/>
+			<animation property="scale"   to="1" begin="16000" duration="1000" mode="EaseInOut"/>
+
+			<animation property="scale"   to="0.01" begin="24000" duration="1000" mode="EaseInOut"/>
+			<animation property="opacity" to="0"    begin="24000" duration="1000" mode="Linear"/>
+
+			<animation property="opacity" to="0" begin="25000" duration="8000" mode="Linear"/>
+		</storyboard>
+	</image>
+
+	<!--   4 IMAGES | POSITION 4/4   -->
+	<image name="FamilyMedia_4_4" extra="true">
+
+		<storyboard event="activate" repeat="forever">
+			<animation property="scale"   to="0.01" begin="0" duration="0" mode="Linear"/>
+			<animation property="opacity" to="0"    begin="0" duration="0" mode="Linear"/>
+
+			<animation property="opacity" to="1" begin="24000" duration="1000" mode="Linear"/>
+			<animation property="scale"   to="1" begin="24000" duration="1000" mode="EaseInOut"/>
+
+			<animation property="scale"   to="0.01" begin="32000" duration="1000" mode="EaseInOut"/>
+			<animation property="opacity" to="0"    begin="32000" duration="1000" mode="Linear"/>
+		</storyboard>
+	</image>
+
+
+	<!-- ============================================================ -->
+	<!--                  FAMILY LOOP : DEACTIVATE                    -->
+	<!-- ============================================================ -->
+
+	<!--   ALL ANIMATED FAMILY ELEMENTS | INSTANT DEACTIVATE   -->
+	<image name="FamilyLogo_2_1,
+				 FamilyIllustrationMini_2_1,
+				 FamilyIllustrationMini_2_2,
+				 FamilyController_2_1,
+				 FamilyController_2_2,
+				 FamilyMedia_2_2,
+				 FamilyLogo_3_1,
+				 FamilyIllustrationMini_3_1,
+				 FamilyIllustrationMini_3_2,
+				 FamilyController_3_2,
+				 FamilyController_3_3,
+				 FamilyMedia_3_3,
+				 FamilyLogo_4_1,
+				 FamilyIllustrationMini_4_2,
+				 FamilyController_4_3,
+				 FamilyMedia_4_4" extra="true">
+
+		<storyboard event="deactivate">
+			<animation property="opacity" to="0"    begin="0" duration="0" mode="Linear"/>
+			<animation property="scale"   to="0.01" begin="0" duration="0" mode="Linear"/>
+		</storyboard>
+	</image>
+
+
+
+	<!-- ============================================================ -->
+	<!--                  FAMILY LOOP : VISIBILITY                    -->
+	<!-- ============================================================ -->
+
+	<!-- ======================== 1 IMAGE ======================== -->
+
+	<!--   ONLY LOGO   -->
+	<image name="FamilyLogo_1" extra="true">
+		<visible>
+					(
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg")   ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png")
+					)                                                                                                &amp;&amp;
+					!exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+		</visible>
+	</image>
+
+	<!--   ONLY ILLUSTRATION MINI   -->
+	<image name="FamilyIllustrationMini_1" extra="true">
+		<visible>
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.svg") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".svg")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".png")   &amp;&amp;                                                                 
+					 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+		</visible>
+	</image>
+
+	<!--   ONLY CONTROLLER   -->
+	<image name="FamilyController_1" extra="true">
+		<visible>
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.svg") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".svg")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".png")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")   &amp;&amp;
+					 exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+		</visible>
+	</image>
+
+	<!--   ONLY MEDIA   -->
+	<image name="FamilyMedia_1" extra="true">
+		<visible>
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.svg") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".svg")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".png")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png")   &amp;&amp;
+					 exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+		</visible>
+	</image>
+
+
+
+	<!-- ======================== 2 IMAGES ======================== -->
+
+	<!--   LOGO + ILLUSTRATION MINI / LOGO + CONTROLLER / LOGO + MEDIA | 1/2 : LOGO   -->
+	<image name="FamilyLogo_2_1" extra="true">
+		<visible>
+					(
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg")   ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png")
+					)                                                                                                &amp;&amp;
+					(
+						(
+							 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+						) ||
+						(
+							!exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+							 exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+						) ||
+						(
+							!exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png") &amp;&amp;
+							 exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+						)
+					)
+		</visible>
+	</image>
+
+	<!--   ILLUSTRATION MINI + CONTROLLER / ILLUSTRATION MINI + MEDIA | 1/2 : ILLUSTRATION MINI   -->
+	<image name="FamilyIllustrationMini_2_1" extra="true">
+		<visible>
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.svg") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".svg")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".png")   &amp;&amp;
+					 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")   &amp;&amp;
+					(
+						(
+							 exists("${themePath}/art/custom-collection/controller/" + lower({game:family}) + ".png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/media/"      + lower({game:family}) + ".png")
+						) ||
+						(
+							!exists("${themePath}/art/custom-collection/controller/" + lower({game:family}) + ".png") &amp;&amp;
+							 exists("${themePath}/art/custom-collection/media/"      + lower({game:family}) + ".png")
+						)
+					)
+		</visible>
+	</image>
+
+	<!--   CONTROLLER + MEDIA | 1/2 : CONTROLLER   -->
+	<image name="FamilyController_2_1" extra="true">
+		<visible>
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.svg") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".svg")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".png")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")   &amp;&amp;
+					 exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png")   &amp;&amp;
+					 exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+		</visible>
+	</image>
+
+	<!--   LOGO + ILLUSTRATION MINI | 2/2 : ILLUSTRATION MINI   -->
+	<image name="FamilyIllustrationMini_2_2" extra="true">
+		<visible>
+					(
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg")   ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png")
+					)                                                                                                &amp;&amp;
+					 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+		</visible>
+	</image>
+
+	<!--   LOGO + CONTROLLER / ILLUSTRATION MINI + CONTROLLER | 2/2 : CONTROLLER   -->
+	<image name="FamilyController_2_2" extra="true">
+		<visible>
+					 exists("${themePath}/art/custom-collection/controller/" + lower({game:family}) + ".png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/media/"      + lower({game:family}) + ".png") &amp;&amp;
+					(
+						(
+							(
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg") ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png") ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg")   ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png")
+							)                                                                                                &amp;&amp;
+							!exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")
+						) ||
+						(
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.svg") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".svg")   &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".png")   &amp;&amp;
+							 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")
+						)
+					)
+		</visible>
+	</image>
+
+	<!--   LOGO + MEDIA / ILLUSTRATION MINI + MEDIA / CONTROLLER + MEDIA | 2/2 : MEDIA   -->
+	<image name="FamilyMedia_2_2" extra="true">
+		<visible>
+					 exists("${themePath}/art/custom-collection/media/" + lower({game:family}) + ".png") &amp;&amp;
+					(
+						(
+							(
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg") ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png") ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg")   ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png")
+							)                                                                                                &amp;&amp;
+							!exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png")
+						) ||
+						(
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.svg") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".svg")   &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".png")   &amp;&amp;
+							 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")   &amp;&amp;
+							!exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png")
+						) ||
+						(
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.svg") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".svg")   &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".png")   &amp;&amp;
+							!exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")   &amp;&amp;
+							 exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png")
+						)
+					)
+		</visible>
+	</image>
+
+
+	<!-- ======================== 3 IMAGES ======================== -->
+
+	<!--   LOGO + ILLUSTRATION MINI + CONTROLLER / LOGO + ILLUSTRATION MINI + MEDIA / LOGO + CONTROLLER + MEDIA | 1/3 : LOGO   -->
+	<image name="FamilyLogo_3_1" extra="true">
+		<visible>
+					(
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg")   ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png")
+					)                                                                                                &amp;&amp;
+					(
+						(
+							 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+							 exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+						) ||
+						(
+							 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png") &amp;&amp;
+							 exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+						) ||
+						(
+							!exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+							 exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png") &amp;&amp;
+							 exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+						)
+					)
+		</visible>
+	</image>
+
+	<!--   ILLUSTRATION MINI + CONTROLLER + MEDIA | 1/3 : ILLUSTRATION MINI   -->
+	<image name="FamilyIllustrationMini_3_1" extra="true">
+		<visible>
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.svg") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".svg")   &amp;&amp;
+					!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".png")   &amp;&amp;
+					 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")   &amp;&amp;
+					 exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png")   &amp;&amp;
+					 exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+		</visible>
+	</image>
+
+	<!--   LOGO + ILLUSTRATION MINI + CONTROLLER / LOGO + ILLUSTRATION MINI + MEDIA | 2/3 : ILLUSTRATION MINI   -->
+	<image name="FamilyIllustrationMini_3_2" extra="true">
+		<visible>
+					(
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg")   ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png")
+					)                                                                                                &amp;&amp;
+					 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+					(
+						(
+							 exists("${themePath}/art/custom-collection/controller/" + lower({game:family}) + ".png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/media/"      + lower({game:family}) + ".png")
+						) ||
+						(
+							!exists("${themePath}/art/custom-collection/controller/" + lower({game:family}) + ".png") &amp;&amp;
+							 exists("${themePath}/art/custom-collection/media/"      + lower({game:family}) + ".png")
+						)
+					)
+		</visible>
+	</image>
+
+	<!--   LOGO + CONTROLLER + MEDIA / ILLUSTRATION MINI + CONTROLLER + MEDIA | 2/3 : CONTROLLER   -->
+	<image name="FamilyController_3_2" extra="true">
+		<visible>
+					 exists("${themePath}/art/custom-collection/controller/" + lower({game:family}) + ".png") &amp;&amp;
+					 exists("${themePath}/art/custom-collection/media/"      + lower({game:family}) + ".png") &amp;&amp;
+					(
+						(
+							(
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg") ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png") ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg")   ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png")
+							)                                                                                                &amp;&amp;
+							!exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")
+						) ||
+						(
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.svg") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".svg")   &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".png")   &amp;&amp;
+							 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")
+						)
+					)
+		</visible>
+	</image>
+
+	<!--   LOGO + ILLUSTRATION MINI + CONTROLLER | 3/3 : CONTROLLER   -->
+	<image name="FamilyController_3_3" extra="true">
+		<visible>
+					(
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg")   ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png")
+					)                                                                                                &amp;&amp;
+					 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+					 exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+		</visible>
+	</image>
+
+	<!--   LOGO + ILLUSTRATION MINI + MEDIA / LOGO + CONTROLLER + MEDIA / ILLUSTRATION MINI + CONTROLLER + MEDIA | 3/3 : MEDIA   -->
+	<image name="FamilyMedia_3_3" extra="true">
+		<visible>
+					 exists("${themePath}/art/custom-collection/media/" + lower({game:family}) + ".png") &amp;&amp;
+					(
+						(
+							(
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg") ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png") ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg")   ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png")
+							)                                                                                                &amp;&amp;
+							 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png")
+						) ||
+						(
+							(
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg") ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png") ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg")   ||
+								exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png")
+							)                                                                                                &amp;&amp;
+							!exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+							 exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png")
+						) ||
+						(
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.svg") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + "-w.png") &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".svg")   &amp;&amp;
+							!exists("${themePath}/art/custom-collection/logo/"              + lower({game:family}) + ".png")   &amp;&amp;
+							 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png")   &amp;&amp;
+							 exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png")
+						)
+					)
+		</visible>
+	</image>
+
+
+	<!-- ======================== 4 IMAGES ======================== -->
+
+	<!--   LOGO + ILLUSTRATION MINI + CONTROLLER + MEDIA | 1/4 : LOGO / 2/4 : ILLUSTRATION MINI / 3/4 : CONTROLLER / 4/4 : MEDIA   -->
+	<image name="FamilyLogo_4_1,
+				 FamilyIllustrationMini_4_2,
+				 FamilyController_4_3,
+				 FamilyMedia_4_4" extra="true">
+		<visible>
+					(
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.svg") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + "-w.png") ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".svg")   ||
+						exists("${themePath}/art/custom-collection/logo/" + lower({game:family}) + ".png")
+					)                                                                                                &amp;&amp;
+					 exists("${themePath}/art/custom-collection/illustration_mini/" + lower({game:family}) + ".png") &amp;&amp;
+					 exists("${themePath}/art/custom-collection/controller/"        + lower({game:family}) + ".png") &amp;&amp;
+					 exists("${themePath}/art/custom-collection/media/"             + lower({game:family}) + ".png")
+		</visible>
+	</image>
+</customView>
+</theme>

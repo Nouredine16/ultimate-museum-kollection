@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>BattleZone</CustomColName>
+
+<CustomColReleaseDate>1980</CustomColReleaseDate>
+
+<CustomColManufacturer>Atari</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Battlezone is Atari’s landmark 3D tank-combat series, built from the original Battlezone (1980, arcade, Atari vector hardware). Its wireframe battlefield, periscope-style cabinet and first-person perspective made it one of the defining early examples of 3D arcade design.
+
+The series later shifted toward strategy-action with Activision’s Battlezone (1998, PC), followed by Battlezone: Rise of the Black Dogs (2000, Nintendo 64), a console entry based on the 1998 game, and Battlezone II: Combat Commander (1999, PC). Rebellion revived the name with Battlezone (2016, PS4, PC) and Battlezone: Gold Edition (2018, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="fr">Battlezone est la série majeure de combat de tanks en 3D d’Atari, construite autour du Battlezone original (1980, arcade, matériel vectoriel Atari). Son champ de bataille en fil de fer, sa borne à viseur de type périscope et sa perspective à la première personne en ont fait l’un des premiers exemples marquants du design arcade en 3D.
+
+La série s’est ensuite orientée vers l’action stratégique avec Battlezone d’Activision (1998, PC), suivi de Battlezone: Rise of the Black Dogs (2000, Nintendo 64), un épisode console basé sur le jeu de 1998, et Battlezone II: Combat Commander (1999, PC). Rebellion a relancé le nom avec Battlezone (2016, PS4, PC) et Battlezone: Gold Edition (2018, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="es">Battlezone es la emblemática serie de combate de tanques en 3D de Atari, construida a partir del Battlezone original (1980, arcade, hardware vectorial de Atari). Su campo de batalla de líneas vectoriales, su cabina con visor de tipo periscopio y su perspectiva en primera persona lo convirtieron en uno de los primeros ejemplos clave del diseño arcade en 3D.
+
+La serie pasó después hacia la acción estratégica con Battlezone de Activision (1998, PC), seguido de Battlezone: Rise of the Black Dogs (2000, Nintendo 64), una entrega de consola basada en el juego de 1998, y Battlezone II: Combat Commander (1999, PC). Rebellion recuperó el nombre con Battlezone (2016, PS4, PC) y Battlezone: Gold Edition (2018, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="it">Battlezone è la storica serie Atari di combattimenti tra carri armati in 3D, nata dal Battlezone originale (1980, arcade, hardware vettoriale Atari). Il suo campo di battaglia wireframe, il cabinato con mirino in stile periscopio e la prospettiva in prima persona lo resero uno dei primi esempi fondamentali di design arcade in 3D.
+
+La serie si spostò poi verso l’azione strategica con Battlezone di Activision (1998, PC), seguito da Battlezone: Rise of the Black Dogs (2000, Nintendo 64), un episodio console basato sul gioco del 1998, e Battlezone II: Combat Commander (1999, PC). Rebellion ha rilanciato il nome con Battlezone (2016, PS4, PC) e Battlezone: Gold Edition (2018, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="pt">Battlezone é a série marcante da Atari de combate de tanques em 3D, construída a partir do Battlezone original (1980, arcade, hardware vetorial da Atari). Seu campo de batalha em wireframe, o gabinete com visor em estilo periscópio e a perspectiva em primeira pessoa fizeram dele um dos primeiros exemplos importantes de design arcade em 3D.
+
+A série depois passou para a ação estratégica com Battlezone da Activision (1998, PC), seguido por Battlezone: Rise of the Black Dogs (2000, Nintendo 64), uma entrada de console baseada no jogo de 1998, e Battlezone II: Combat Commander (1999, PC). A Rebellion reviveu o nome com Battlezone (2016, PS4, PC) e Battlezone: Gold Edition (2018, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="de">Battlezone ist Ataris wegweisende 3D-Panzerkampfserie, aufgebaut auf dem ursprünglichen Battlezone (1980, Arcade, Atari-Vektorhardware). Das Drahtgitter-Schlachtfeld, der periskopartige Spielautomat und die Ego-Perspektive machten es zu einem der prägenden frühen Beispiele für 3D-Arcade-Design.
+
+Später verlagerte sich die Serie mit Activisions Battlezone (1998, PC) in Richtung Strategie-Action, gefolgt von Battlezone: Rise of the Black Dogs (2000, Nintendo 64), einem Konsolenspiel auf Basis des Spiels von 1998, und Battlezone II: Combat Commander (1999, PC). Rebellion belebte den Namen mit Battlezone (2016, PS4, PC) und Battlezone: Gold Edition (2018, PS4, Xbox One, Switch, PC) wieder.</CustomColDescription>
+
+<CustomColDescription lang="ru">Battlezone - знаковая серия Atari о танковых боях в 3D, начавшаяся с оригинальной Battlezone (1980, arcade, векторное оборудование Atari). Поле боя из векторных линий, кабинет с прицелом в стиле перископа и вид от первого лица сделали ее одним из ранних ключевых примеров 3D-дизайна в аркадах.
+
+Позже серия сместилась к стратегическому экшену с Battlezone от Activision (1998, PC), за которой последовала Battlezone: Rise of the Black Dogs (2000, Nintendo 64), консольная часть на основе игры 1998 года, и Battlezone II: Combat Commander (1999, PC). Rebellion вернула название с Battlezone (2016, PS4, PC) и Battlezone: Gold Edition (2018, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="pl">Battlezone to przełomowa seria Atari o walkach czołgów w 3D, wywodząca się z oryginalnego Battlezone (1980, arcade, wektorowy sprzęt Atari). Druciany wygląd pola bitwy, automat z celownikiem w stylu peryskopu i perspektywa pierwszoosobowa uczyniły ją jednym z wczesnych przykładów projektowania arcade w 3D.
+
+Seria później przesunęła się w stronę strategicznej akcji dzięki Battlezone od Activision (1998, PC), po którym ukazało się Battlezone: Rise of the Black Dogs (2000, Nintendo 64), konsolowa odsłona oparta na grze z 1998 roku, oraz Battlezone II: Combat Commander (1999, PC). Rebellion przywróciło nazwę w Battlezone (2016, PS4, PC) i Battlezone: Gold Edition (2018, PS4, Xbox One, Switch, PC).</CustomColDescription>
+
+<CustomColDescription lang="ja">Battlezoneは、Atariの代表的な3D戦車戦シリーズで、初代Battlezone (1980, arcade, Atari vector hardware)を起点としている。ワイヤーフレームの戦場、潜望鏡風の筐体、一人称視点は、初期3Dアーケードデザインを象徴する要素となった。
+
+その後、シリーズはActivisionのBattlezone (1998, PC)でストラテジーアクション寄りに変化し、1998年版を基にしたコンソール作品Battlezone: Rise of the Black Dogs (2000, Nintendo 64)、Battlezone II: Combat Commander (1999, PC)へ続いた。RebellionはBattlezone (2016, PS4, PC)とBattlezone: Gold Edition (2018, PS4, Xbox One, Switch, PC)でこの名を復活させた。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Wario</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Wario is a Nintendo character-based collection built around platform games, treasure hunting and later microgame compilations. It began with Wario Land: Super Mario Land 3 (1994, Game Boy), followed by Virtual Boy Wario Land (1995, Virtual Boy), Wario Land II (1998, Game Boy Color) and Wario Land 3 (2000, Game Boy Color).
+
+The platform side continued with Wario Land 4 (2001, Game Boy Advance) and Wario Land: The Shake Dimension / Wario Land: Shake It! (2008, Wii). The WarioWare branch started with WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), then expanded across GameCube, DS, Wii, 3DS and Switch.</CustomColDescription>
+
+<CustomColDescription lang="fr">Wario est une collection Nintendo centrée sur le personnage, construite autour de jeux de plateforme, de chasse au trésor puis de compilations de microgames. Elle débute avec Wario Land: Super Mario Land 3 (1994, Game Boy), suivi de Virtual Boy Wario Land (1995, Virtual Boy), Wario Land II (1998, Game Boy Color) et Wario Land 3 (2000, Game Boy Color).
+
+La branche plateforme continue avec Wario Land 4 (2001, Game Boy Advance) et Wario Land: The Shake Dimension / Wario Land: Shake It! (2008, Wii). La branche WarioWare commence avec WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), puis s'étend sur GameCube, DS, Wii, 3DS et Switch.</CustomColDescription>
+
+<CustomColDescription lang="es">Wario es una colección de Nintendo centrada en el personaje, construida alrededor de juegos de plataformas, búsqueda de tesoros y más tarde compilaciones de microgames. Comenzó con Wario Land: Super Mario Land 3 (1994, Game Boy), seguido de Virtual Boy Wario Land (1995, Virtual Boy), Wario Land II (1998, Game Boy Color) y Wario Land 3 (2000, Game Boy Color).
+
+La rama de plataformas continuó con Wario Land 4 (2001, Game Boy Advance) y Wario Land: The Shake Dimension / Wario Land: Shake It! (2008, Wii). La rama WarioWare empezó con WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), y luego se expandió por GameCube, DS, Wii, 3DS y Switch.</CustomColDescription>
+
+<CustomColDescription lang="it">Wario è una raccolta Nintendo incentrata sul personaggio, costruita su giochi platform, caccia al tesoro e poi raccolte di microgames. Inizia con Wario Land: Super Mario Land 3 (1994, Game Boy), seguito da Virtual Boy Wario Land (1995, Virtual Boy), Wario Land II (1998, Game Boy Color) e Wario Land 3 (2000, Game Boy Color).
+
+Il lato platform continua con Wario Land 4 (2001, Game Boy Advance) e Wario Land: The Shake Dimension / Wario Land: Shake It! (2008, Wii). Il ramo WarioWare parte con WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), poi si espande su GameCube, DS, Wii, 3DS e Switch.</CustomColDescription>
+
+<CustomColDescription lang="pt">Wario é uma coleção da Nintendo centrada no personagem, construída em torno de jogos de plataforma, caça ao tesouro e depois compilações de microgames. Começou com Wario Land: Super Mario Land 3 (1994, Game Boy), seguido por Virtual Boy Wario Land (1995, Virtual Boy), Wario Land II (1998, Game Boy Color) e Wario Land 3 (2000, Game Boy Color).
+
+O lado de plataforma continuou com Wario Land 4 (2001, Game Boy Advance) e Wario Land: The Shake Dimension / Wario Land: Shake It! (2008, Wii). O ramo WarioWare começou com WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), depois expandiu-se para GameCube, DS, Wii, 3DS e Switch.</CustomColDescription>
+
+<CustomColDescription lang="de">Wario ist eine Nintendo-Sammlung rund um die Figur, aufgebaut auf Plattformspielen, Schatzsuche und später Microgame-Zusammenstellungen. Sie begann mit Wario Land: Super Mario Land 3 (1994, Game Boy), gefolgt von Virtual Boy Wario Land (1995, Virtual Boy), Wario Land II (1998, Game Boy Color) und Wario Land 3 (2000, Game Boy Color).
+
+Die Plattformspiel-Seite wurde mit Wario Land 4 (2001, Game Boy Advance) und Wario Land: The Shake Dimension / Wario Land: Shake It! (2008, Wii) fortgesetzt. Der WarioWare-Zweig begann mit WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance) und wurde danach auf GameCube, DS, Wii, 3DS und Switch erweitert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Wario - это коллекция Nintendo, построенная вокруг персонажа, платформенных игр, охоты за сокровищами, а позже сборников microgames. Она началась с Wario Land: Super Mario Land 3 (1994, Game Boy), за которой последовали Virtual Boy Wario Land (1995, Virtual Boy), Wario Land II (1998, Game Boy Color) и Wario Land 3 (2000, Game Boy Color).
+
+Платформенная ветвь продолжилась Wario Land 4 (2001, Game Boy Advance) и Wario Land: The Shake Dimension / Wario Land: Shake It! (2008, Wii). Ветвь WarioWare началась с WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), затем расширилась на GameCube, DS, Wii, 3DS и Switch.</CustomColDescription>
+
+<CustomColDescription lang="pl">Wario to kolekcja Nintendo skupiona na postaci, zbudowana wokół platformówek, poszukiwania skarbów, a później kompilacji microgames. Rozpoczęła się od Wario Land: Super Mario Land 3 (1994, Game Boy), po którym ukazały się Virtual Boy Wario Land (1995, Virtual Boy), Wario Land II (1998, Game Boy Color) i Wario Land 3 (2000, Game Boy Color).
+
+Platformowa gałąź była kontynuowana przez Wario Land 4 (2001, Game Boy Advance) i Wario Land: The Shake Dimension / Wario Land: Shake It! (2008, Wii). Gałąź WarioWare zaczęła się od WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), a potem rozwinęła się na GameCube, DS, Wii, 3DS i Switch.</CustomColDescription>
+
+<CustomColDescription lang="ja">Warioは、Nintendoのキャラクターを中心にしたコレクションで、プラットフォームゲーム、宝探し、後のmicrogames集を軸にしている。Wario Land: Super Mario Land 3 (1994, Game Boy)から始まり、Virtual Boy Wario Land (1995, Virtual Boy)、Wario Land II (1998, Game Boy Color)、Wario Land 3 (2000, Game Boy Color)へ続いた。
+
+プラットフォーム系はWario Land 4 (2001, Game Boy Advance)とWario Land: The Shake Dimension / Wario Land: Shake It! (2008, Wii)で続いた。WarioWare系はWarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance)から始まり、その後GameCube、DS、Wii、3DS、Switchへ広がった。</CustomColDescription>
+
+</variables>
+</theme>

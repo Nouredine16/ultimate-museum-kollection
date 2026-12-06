@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Tornado Baseball</CustomColName>
+
+<CustomColReleaseDate>1976</CustomColReleaseDate>
+
+<CustomColManufacturer>Midway</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Tornado Baseball is an early arcade baseball game by Midway, built around simple batting, pitching and fielding on a black-and-white display. Tornado Baseball (1976, arcade, Midway hardware) used two-player competitive play and represented baseball through basic electronic sports simulation.
+
+Its importance comes mainly from the early arcade sports context rather than a long-running series. The game belongs to the first wave of dedicated baseball machines, before later arcade titles added color graphics, licensed teams and more detailed player control.</CustomColDescription>
+
+<CustomColDescription lang="fr">Tornado Baseball est un ancien jeu de baseball arcade de Midway, construit autour d'une frappe, d'un lancer et d'un jeu de terrain simples sur un affichage noir et blanc. Tornado Baseball (1976, arcade, Midway hardware) utilisait un jeu compétitif à deux joueurs et représentait le baseball par une simulation sportive électronique basique.
+
+Son importance vient surtout du contexte des premiers jeux de sport arcade plutôt que d'une longue série. Le jeu appartient à la première vague de machines dédiées au baseball, avant que les titres arcade suivants ajoutent graphismes en couleur, équipes sous licence et contrôle plus détaillé des joueurs.</CustomColDescription>
+
+<CustomColDescription lang="es">Tornado Baseball es un temprano juego arcade de béisbol de Midway, construido alrededor de bateo, lanzamiento y defensa simples en una pantalla en blanco y negro. Tornado Baseball (1976, arcade, Midway hardware) usaba juego competitivo para dos jugadores y representaba el béisbol mediante una simulación deportiva electrónica básica.
+
+Su importancia viene sobre todo del contexto de los primeros juegos deportivos arcade más que de una serie larga. El juego pertenece a la primera ola de máquinas dedicadas al béisbol, antes de que los títulos arcade posteriores añadieran gráficos en color, equipos con licencia y control de jugadores más detallado.</CustomColDescription>
+
+<CustomColDescription lang="it">Tornado Baseball è un primo gioco arcade di baseball di Midway, costruito attorno a battuta, lancio e difesa semplici su uno schermo in bianco e nero. Tornado Baseball (1976, arcade, Midway hardware) usava gioco competitivo per due giocatori e rappresentava il baseball attraverso una simulazione sportiva elettronica di base.
+
+La sua importanza deriva soprattutto dal contesto dei primi giochi sportivi arcade più che da una lunga serie. Il gioco appartiene alla prima ondata di macchine dedicate al baseball, prima che i titoli arcade successivi aggiungessero grafica a colori, squadre con licenza e controllo dei giocatori più dettagliato.</CustomColDescription>
+
+<CustomColDescription lang="pt">Tornado Baseball é um antigo jogo arcade de basebol da Midway, construído em torno de batida, lançamento e defesa simples num ecrã a preto e branco. Tornado Baseball (1976, arcade, Midway hardware) usava jogo competitivo para dois jogadores e representava o basebol através de uma simulação desportiva eletrónica básica.
+
+A sua importância vem sobretudo do contexto dos primeiros jogos desportivos arcade, mais do que de uma série longa. O jogo pertence à primeira vaga de máquinas dedicadas ao basebol, antes de os títulos arcade posteriores adicionarem gráficos a cores, equipas licenciadas e controlo de jogadores mais detalhado.</CustomColDescription>
+
+<CustomColDescription lang="de">Tornado Baseball ist ein frühes Arcade-Baseballspiel von Midway, aufgebaut rund um einfaches Schlagen, Werfen und Feldspiel auf einem Schwarzweißbildschirm. Tornado Baseball (1976, arcade, Midway hardware) nutzte kompetitives Zwei-Spieler-Spiel und stellte Baseball durch einfache elektronische Sportsimulation dar.
+
+Seine Bedeutung stammt vor allem aus dem frühen Arcade-Sport-Kontext und weniger aus einer langlebigen Serie. Das Spiel gehört zur ersten Welle dedizierter Baseball-Automaten, bevor spätere Arcade-Titel Farbgrafik, lizenzierte Teams und detailliertere Spielerkontrolle hinzufügten.</CustomColDescription>
+
+<CustomColDescription lang="ru">Tornado Baseball - ранняя arcade baseball game от Midway, построенная вокруг простого отбивания, подачи и игры в поле на черно-белом дисплее. Tornado Baseball (1976, arcade, Midway hardware) использовала соревновательную игру для двух игроков и представляла бейсбол через базовую электронную спортивную симуляцию.
+
+Ее значение связано главным образом с ранним контекстом arcade sports, а не с долгой серией. Игра относится к первой волне специализированных бейсбольных автоматов, до того как более поздние arcade-игры добавили цветную графику, лицензированные команды и более детальное управление игроками.</CustomColDescription>
+
+<CustomColDescription lang="pl">Tornado Baseball to wczesna arcade baseball game od Midway, zbudowana wokół prostego odbijania, rzucania i gry w polu na czarno-białym wyświetlaczu. Tornado Baseball (1976, arcade, Midway hardware) używało rywalizacji dla dwóch graczy i przedstawiało baseball przez podstawową elektroniczną symulację sportową.
+
+Jego znaczenie wynika głównie z wczesnego kontekstu arcade sports, a nie z długiej serii. Gra należy do pierwszej fali dedykowanych automatów baseballowych, zanim późniejsze tytuły arcade dodały kolorową grafikę, licencjonowane drużyny i bardziej szczegółową kontrolę zawodników.</CustomColDescription>
+
+<CustomColDescription lang="ja">Tornado BaseballはMidwayによる初期のarcade baseball gameで、白黒表示の上でシンプルな打撃、投球、守備を中心にしている。Tornado Baseball (1976, arcade, Midway hardware)は、2人対戦プレイを使い、基本的な電子スポーツシミュレーションとして野球を表現していた。
+
+その重要性は長く続くシリーズというより、初期arcade sportsの文脈にある。後のarcade作品がカラーグラフィック、ライセンスチーム、より細かな選手操作を追加する前の、専用野球マシンの第一波に属するゲームである。</CustomColDescription>
+
+</variables>
+</theme>

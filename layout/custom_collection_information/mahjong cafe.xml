@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mahjong Cafe</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Mahjong Cafe is a Japanese arcade mahjong series beginning with Mahjong Cafe Time (1992, Arcade), published by Dynax. Mahjong Cafe Doll (1993, Arcade) followed with a similar one-on-one mahjong format and character-focused presentation, while Mahjong Cafe Doll Great (1994, Arcade) expanded the concept.
+
+Mahjong Cafe Break (1999, Arcade), published by Nakanihon, revived the series several years later. Mahjong Cafe Paradise (1999, Arcade), published by Techno-Top, continued the cafe-themed mahjong formula with another cast of opponents and traditional Japanese mahjong gameplay.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Mahjong Cafe est une série japonaise de jeux de mahjong d'arcade débutant avec Mahjong Cafe Time (1992, Arcade), édité par Dynax. Mahjong Cafe Doll (1993, Arcade) a suivi avec un format similaire de mahjong en un contre un et une présentation centrée sur les personnages, tandis que Mahjong Cafe Doll Great (1994, Arcade) a développé le concept.
+
+Mahjong Cafe Break (1999, Arcade), édité par Nakanihon, a relancé la série plusieurs années plus tard. Mahjong Cafe Paradise (1999, Arcade), édité par Techno-Top, a poursuivi la formule du mahjong sur le thème du café avec une nouvelle sélection d'adversaires et un gameplay de mahjong japonais traditionnel.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Mahjong Cafe es una serie japonesa de juegos de mahjong para arcade que comenzó con Mahjong Cafe Time (1992, Arcade), publicado por Dynax. Mahjong Cafe Doll (1993, Arcade) continuó con un formato similar de mahjong uno contra uno y una presentación centrada en los personajes, mientras que Mahjong Cafe Doll Great (1994, Arcade) amplió el concepto.
+
+Mahjong Cafe Break (1999, Arcade), publicado por Nakanihon, recuperó la serie varios años después. Mahjong Cafe Paradise (1999, Arcade), publicado por Techno-Top, continuó la fórmula de mahjong con temática de café, con un nuevo grupo de oponentes y jugabilidad tradicional de mahjong japonés.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Mahjong Cafe è una serie giapponese di giochi di mahjong arcade iniziata con Mahjong Cafe Time (1992, Arcade), pubblicato da Dynax. Mahjong Cafe Doll (1993, Arcade) continuò con un simile formato di mahjong uno contro uno e una presentazione incentrata sui personaggi, mentre Mahjong Cafe Doll Great (1994, Arcade) ampliò il concetto.
+
+Mahjong Cafe Break (1999, Arcade), pubblicato da Nakanihon, riportò in vita la serie diversi anni dopo. Mahjong Cafe Paradise (1999, Arcade), pubblicato da Techno-Top, continuò la formula del mahjong a tema caffè con un nuovo gruppo di avversari e il tradizionale gameplay del mahjong giapponese.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Mahjong Cafe é uma série japonesa de jogos de mahjong para arcade iniciada com Mahjong Cafe Time (1992, Arcade), publicado pela Dynax. Mahjong Cafe Doll (1993, Arcade) seguiu com um formato semelhante de mahjong um contra um e uma apresentação centrada nas personagens, enquanto Mahjong Cafe Doll Great (1994, Arcade) expandiu o conceito.
+
+Mahjong Cafe Break (1999, Arcade), publicado pela Nakanihon, recuperou a série vários anos mais tarde. Mahjong Cafe Paradise (1999, Arcade), publicado pela Techno-Top, continuou a fórmula de mahjong com temática de café, com um novo conjunto de adversários e jogabilidade tradicional de mahjong japonês.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Mahjong Cafe ist eine japanische Arcade-Mahjong-Reihe, die mit Mahjong Cafe Time (1992, Arcade), veröffentlicht von Dynax, begann. Mahjong Cafe Doll (1993, Arcade) folgte mit einem ähnlichen Eins-gegen-eins-Mahjong-Format und einer auf Charaktere ausgerichteten Präsentation, während Mahjong Cafe Doll Great (1994, Arcade) das Konzept erweiterte.
+
+Mahjong Cafe Break (1999, Arcade), veröffentlicht von Nakanihon, belebte die Reihe mehrere Jahre später wieder. Mahjong Cafe Paradise (1999, Arcade), veröffentlicht von Techno-Top, führte die Café-Thematik mit einer neuen Auswahl an Gegnern und traditionellem japanischem Mahjong-Gameplay fort.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Mahjong Cafe — японская серия аркадных игр в маджонг, начавшаяся с Mahjong Cafe Time (1992, Arcade), изданной Dynax. Mahjong Cafe Doll (1993, Arcade) продолжила серию в схожем формате маджонга один на один с акцентом на персонажей, а Mahjong Cafe Doll Great (1994, Arcade) расширила эту концепцию.
+
+Mahjong Cafe Break (1999, Arcade), изданная Nakanihon, возродила серию несколько лет спустя. Mahjong Cafe Paradise (1999, Arcade), изданная Techno-Top, продолжила формулу маджонга в тематике кафе с новым набором соперников и традиционным японским игровым процессом маджонга.</CustomColDescription>
+
+
+</variables>
+</theme>

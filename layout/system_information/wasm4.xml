@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>WASM-4 is a low-level fantasy game console for building small games with WebAssembly.
+Game cartridges (ROMs) are small, self-contained .wasm files that can be built with any programming language that compiles to WebAssembly.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">WASM-4 to niskopoziomowa konsola do budowania małych gier za pomocą WebAssembly.
+Kartridże z grami (ROM) są małymi, samodzielnymi plikami .wasm, które można budować za pomocą dowolnego języka programowania, który kompiluje się do WebAssembly.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">WASM-4 - это низкоуровневая фантастическая игровая консоль для создания небольших игр с помощью WebAssembly.
+Игровые картриджи (ROM) представляют собой небольшие, самодостаточные файлы .wasm, которые могут быть созданы с помощью любого языка программирования, компилируемого в WebAssembly.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">WASM-4 es una consola de juegos de fantasía de bajo nivel para construir pequeños juegos con WebAssembly.
+Los cartuchos de juego (ROM) son pequeños archivos .wasm autocontenidos que pueden construirse con cualquier lenguaje de programación que compile con WebAssembly.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">WASM-4 ist eine Low-Level-Fantasy-Spielkonsole zur Erstellung kleiner Spiele mit WebAssembly.
+Spielkassetten (ROMs) sind kleine, in sich geschlossene .wasm-Dateien, die mit jeder Programmiersprache erstellt werden können, die sich mit WebAssembly kompilieren lässt.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">WASM-4 est une console de jeu fantastique de bas niveau permettant de créer de petits jeux avec WebAssembly.
+Les cartouches de jeu (ROM) sont de petits fichiers .wasm autonomes qui peuvent être construits avec n'importe quel langage de programmation compilant WebAssembly.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">WASM-4 è una console di gioco di fantasia a basso livello per la costruzione di piccoli giochi con WebAssembly.
+Le cartucce di gioco (ROM) sono piccoli file .wasm autocontenuti che possono essere costruiti con qualsiasi linguaggio di programmazione che compili WebAssembly.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">WASM-4 é um console de baixo nível para construir pequenos jogos usando WebAssembly.
+Cartuchos de jogos (ROM) são pequenos arquivos .wasm autônomos que podem ser construídos usando qualquer linguagem de programação que compile para WebAssembly.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">Met de WASM-4 kunnen spelcassettes (ROM's) worden ontwikkeld die kunnen worden gebouwd met elke programmeertaal die compileert naar WebAssembly. De grootte van de cartridge en het geheugen is beperkt tot 64 KB, terwijl het scherm een vierkant van 160x160 pixels is met 4 aanpasbare kleuren.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">WASM-4は、WebAssemblyにコンパイルできる任意のプログラミング言語で構築できるゲームカートリッジ（ROM）の開発が可能です。カートリッジとメモリのサイズ制限は64KBで、画面は160x160ピクセルの正方形で、4色のカスタマイズが可能です。</SystemDescription>
+
+</variables>
+</theme>

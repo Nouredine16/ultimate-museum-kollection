@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Tekken</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Tekken is Namco’s 3D fighting series, built around martial arts styles, long-running family conflict and a grounded combat system centered on movement, juggles and character-specific strings. Its foundation is Tekken (1994, arcade, Namco System 11, PlayStation), Tekken 2 (1995, arcade, Namco System 11, PlayStation) and Tekken 3 (1997, arcade, Namco System 12, PlayStation).
+
+The series became a genre pillar with Tekken Tag Tournament (1999, arcade, Namco System 12, PS2), Tekken 4 (2001, arcade, Namco System 246, PS2) and Tekken 5 (2004, arcade, Namco System 256, PS2, PSP), which refined its balance between technical play, large rosters and strong arcade presentation.
+
+Its HD era expanded the formula through Tekken 6 (2007, arcade, Namco System 357, PS3, Xbox 360, PSP), Tekken Tag Tournament 2 (2011, arcade, Namco System 369, PS3, Wii U, Xbox 360) and Tekken 7 (2015, arcade, Namco System ES3, PS4, Xbox One, Windows), pushing online competition and esports visibility.
+
+The modern line is represented by Tekken 8 (2024, PS5, Xbox Series X|S, Windows), while the broader collection also includes console side entries such as Tekken Advance (2001, GBA) and Death by Degrees (2005, PS2). Across its main games, Tekken remains one of Bandai Namco’s core fighting brands.</CustomColDescription>
+
+<CustomColDescription lang="fr">Tekken est la série de combat 3D de Namco, construite autour de styles d’arts martiaux, d’un conflit familial de longue durée et d’un système de combat ancré centré sur le mouvement, les juggles et les enchaînements propres à chaque personnage. Sa base repose sur Tekken (1994, arcade, Namco System 11, PlayStation), Tekken 2 (1995, arcade, Namco System 11, PlayStation) et Tekken 3 (1997, arcade, Namco System 12, PlayStation).
+
+La série est devenue un pilier du genre avec Tekken Tag Tournament (1999, arcade, Namco System 12, PS2), Tekken 4 (2001, arcade, Namco System 246, PS2) et Tekken 5 (2004, arcade, Namco System 256, PS2, PSP), qui ont affiné son équilibre entre technicité, grands rosters et forte présentation arcade.
+
+Son ère HD a étendu la formule avec Tekken 6 (2007, arcade, Namco System 357, PS3, Xbox 360, PSP), Tekken Tag Tournament 2 (2011, arcade, Namco System 369, PS3, Wii U, Xbox 360) et Tekken 7 (2015, arcade, Namco System ES3, PS4, Xbox One, Windows), en renforçant la compétition en ligne et la visibilité esports.
+
+La période moderne est représentée par Tekken 8 (2024, PS5, Xbox Series X|S, Windows), tandis que la collection au sens large comprend aussi des épisodes console parallèles comme Tekken Advance (2001, GBA) et Death by Degrees (2005, PS2). À travers ses jeux principaux, Tekken reste l’une des marques de combat majeures de Bandai Namco.</CustomColDescription>
+
+<CustomColDescription lang="es">Tekken es la serie de lucha 3D de Namco, construida alrededor de estilos de artes marciales, un conflicto familiar de larga duración y un sistema de combate sólido centrado en el movimiento, los juggles y las cadenas específicas de cada personaje. Su base la forman Tekken (1994, arcade, Namco System 11, PlayStation), Tekken 2 (1995, arcade, Namco System 11, PlayStation) y Tekken 3 (1997, arcade, Namco System 12, PlayStation).
+
+La serie se convirtió en un pilar del género con Tekken Tag Tournament (1999, arcade, Namco System 12, PS2), Tekken 4 (2001, arcade, Namco System 246, PS2) y Tekken 5 (2004, arcade, Namco System 256, PS2, PSP), que refinaron su equilibrio entre juego técnico, grandes plantillas y una fuerte presentación arcade.
+
+Su era HD amplió la fórmula con Tekken 6 (2007, arcade, Namco System 357, PS3, Xbox 360, PSP), Tekken Tag Tournament 2 (2011, arcade, Namco System 369, PS3, Wii U, Xbox 360) y Tekken 7 (2015, arcade, Namco System ES3, PS4, Xbox One, Windows), impulsando la competición en línea y la visibilidad en los esports.
+
+La línea moderna está representada por Tekken 8 (2024, PS5, Xbox Series X|S, Windows), mientras que la colección en sentido amplio también incluye entregas paralelas de consola como Tekken Advance (2001, GBA) y Death by Degrees (2005, PS2). A lo largo de sus juegos principales, Tekken sigue siendo una de las marcas de lucha centrales de Bandai Namco.</CustomColDescription>
+
+<CustomColDescription lang="it">Tekken è la serie di combattimento 3D di Namco, costruita attorno a stili di arti marziali, a un conflitto familiare di lunga durata e a un sistema di combattimento solido centrato su movimento, juggle e stringhe specifiche dei personaggi. Le sue basi sono Tekken (1994, arcade, Namco System 11, PlayStation), Tekken 2 (1995, arcade, Namco System 11, PlayStation) e Tekken 3 (1997, arcade, Namco System 12, PlayStation).
+
+La serie è diventata un pilastro del genere con Tekken Tag Tournament (1999, arcade, Namco System 12, PS2), Tekken 4 (2001, arcade, Namco System 246, PS2) e Tekken 5 (2004, arcade, Namco System 256, PS2, PSP), che hanno raffinato il suo equilibrio tra gioco tecnico, grandi roster e una forte presentazione arcade.
+
+La sua era HD ha ampliato la formula con Tekken 6 (2007, arcade, Namco System 357, PS3, Xbox 360, PSP), Tekken Tag Tournament 2 (2011, arcade, Namco System 369, PS3, Wii U, Xbox 360) e Tekken 7 (2015, arcade, Namco System ES3, PS4, Xbox One, Windows), spingendo la competizione online e la visibilità esports.
+
+La linea moderna è rappresentata da Tekken 8 (2024, PS5, Xbox Series X|S, Windows), mentre la collezione più ampia include anche episodi paralleli per console come Tekken Advance (2001, GBA) e Death by Degrees (2005, PS2). Attraverso i suoi giochi principali, Tekken resta uno dei marchi di combattimento centrali di Bandai Namco.</CustomColDescription>
+
+<CustomColDescription lang="pt">Tekken é a série de luta 3D da Namco, construída em torno de estilos de artes marciais, de um conflito familiar duradouro e de um sistema de combate sólido centrado em movimento, juggle e sequências específicas de cada personagem. A sua base é formada por Tekken (1994, arcade, Namco System 11, PlayStation), Tekken 2 (1995, arcade, Namco System 11, PlayStation) e Tekken 3 (1997, arcade, Namco System 12, PlayStation).
+
+A série tornou-se um pilar do género com Tekken Tag Tournament (1999, arcade, Namco System 12, PS2), Tekken 4 (2001, arcade, Namco System 246, PS2) e Tekken 5 (2004, arcade, Namco System 256, PS2, PSP), que refinaram o seu equilíbrio entre jogo técnico, grandes rosters e uma forte apresentação arcade.
+
+A sua era HD expandiu a fórmula com Tekken 6 (2007, arcade, Namco System 357, PS3, Xbox 360, PSP), Tekken Tag Tournament 2 (2011, arcade, Namco System 369, PS3, Wii U, Xbox 360) e Tekken 7 (2015, arcade, Namco System ES3, PS4, Xbox One, Windows), impulsionando a competição online e a visibilidade nos esports.
+
+A linha moderna é representada por Tekken 8 (2024, PS5, Xbox Series X|S, Windows), enquanto a coleção mais ampla também inclui entradas paralelas de consola como Tekken Advance (2001, GBA) e Death by Degrees (2005, PS2). Ao longo dos seus jogos principais, Tekken continua a ser uma das marcas centrais de luta da Bandai Namco.</CustomColDescription>
+
+<CustomColDescription lang="de">Tekken ist Namcos 3D-Prügelserie, aufgebaut auf Kampfkünsten, langjährigem Familienkonflikt und einem bodenständigen Kampfsystem, das auf Bewegung, Juggles und figurenspezifischen Strings basiert. Ihr Fundament bilden Tekken (1994, arcade, Namco System 11, PlayStation), Tekken 2 (1995, arcade, Namco System 11, PlayStation) und Tekken 3 (1997, arcade, Namco System 12, PlayStation).
+
+Die Reihe wurde mit Tekken Tag Tournament (1999, arcade, Namco System 12, PS2), Tekken 4 (2001, arcade, Namco System 246, PS2) und Tekken 5 (2004, arcade, Namco System 256, PS2, PSP) zu einer tragenden Säule des Genres und verfeinerte dabei ihr Gleichgewicht aus technischem Spiel, großen Kadern und starker Arcade-Präsentation.
+
+Ihre HD-Ära erweiterte die Formel mit Tekken 6 (2007, arcade, Namco System 357, PS3, Xbox 360, PSP), Tekken Tag Tournament 2 (2011, arcade, Namco System 369, PS3, Wii U, Xbox 360) und Tekken 7 (2015, arcade, Namco System ES3, PS4, Xbox One, Windows) und stärkte Online-Wettkampf und Esports-Sichtbarkeit.
+
+Die moderne Linie wird durch Tekken 8 (2024, PS5, Xbox Series X|S, Windows) repräsentiert, während die breitere Sammlung auch Konsolen-Nebenspiele wie Tekken Advance (2001, GBA) und Death by Degrees (2005, PS2) umfasst. Über ihre Hauptspiele hinweg bleibt Tekken eine der zentralen Fighting-Marken von Bandai Namco.</CustomColDescription>
+
+<CustomColDescription lang="ru">Tekken - это серия 3D-файтингов Namco, построенная вокруг стилей боевых искусств, многолетнего семейного конфликта и приземлённой боевой системы, основанной на перемещении, juggle-комбинациях и уникальных для каждого персонажа связках. Её основу составляют Tekken (1994, arcade, Namco System 11, PlayStation), Tekken 2 (1995, arcade, Namco System 11, PlayStation) и Tekken 3 (1997, arcade, Namco System 12, PlayStation).
+
+Серия стала одним из столпов жанра благодаря Tekken Tag Tournament (1999, arcade, Namco System 12, PS2), Tekken 4 (2001, arcade, Namco System 246, PS2) и Tekken 5 (2004, arcade, Namco System 256, PS2, PSP), которые отточили её баланс между технической игрой, крупными ростерами и сильной аркадной подачей.
+
+Её HD-эпоха расширила формулу через Tekken 6 (2007, arcade, Namco System 357, PS3, Xbox 360, PSP), Tekken Tag Tournament 2 (2011, arcade, Namco System 369, PS3, Wii U, Xbox 360) и Tekken 7 (2015, arcade, Namco System ES3, PS4, Xbox One, Windows), усилив онлайн-соревнование и заметность в esports.
+
+Современная линия представлена Tekken 8 (2024, PS5, Xbox Series X|S, Windows), а более широкая коллекция также включает консольные ответвления вроде Tekken Advance (2001, GBA) и Death by Degrees (2005, PS2). Во всех своих основных играх Tekken остаётся одним из ключевых файтинговых брендов Bandai Namco.</CustomColDescription>
+
+<CustomColDescription lang="pl">Tekken to seria bijatyk 3D od Namco, oparta na stylach sztuk walki, długotrwałym konflikcie rodzinnym i ugruntowanym systemie walki skupionym na ruchu, jugglach i sekwencjach właściwych dla poszczególnych postaci. Jej fundament stanowią Tekken (1994, arcade, Namco System 11, PlayStation), Tekken 2 (1995, arcade, Namco System 11, PlayStation) oraz Tekken 3 (1997, arcade, Namco System 12, PlayStation).
+
+Seria stała się jednym z filarów gatunku dzięki Tekken Tag Tournament (1999, arcade, Namco System 12, PS2), Tekken 4 (2001, arcade, Namco System 246, PS2) i Tekken 5 (2004, arcade, Namco System 256, PS2, PSP), które dopracowały jej równowagę między techniczną rozgrywką, dużymi rosterami i mocną prezentacją arcade.
+
+Jej era HD rozwinęła formułę przez Tekken 6 (2007, arcade, Namco System 357, PS3, Xbox 360, PSP), Tekken Tag Tournament 2 (2011, arcade, Namco System 369, PS3, Wii U, Xbox 360) i Tekken 7 (2015, arcade, Namco System ES3, PS4, Xbox One, Windows), wzmacniając rywalizację online i widoczność w esports.
+
+Współczesną linię reprezentuje Tekken 8 (2024, PS5, Xbox Series X|S, Windows), a szersza kolekcja obejmuje także konsolowe odsłony poboczne, takie jak Tekken Advance (2001, GBA) i Death by Degrees (2005, PS2). Na przestrzeni głównych odsłon Tekken pozostaje jedną z kluczowych marek bijatyk Bandai Namco.</CustomColDescription>
+
+<CustomColDescription lang="ja">Tekkenは、martial arts style、長く続くfamily conflict、そしてmovement、juggle、character-specific stringを軸にした堅実なcombat systemによって形作られたNamcoの3D fightingシリーズです。その基盤となるのはTekken (1994, arcade, Namco System 11, PlayStation)、Tekken 2 (1995, arcade, Namco System 11, PlayStation)、Tekken 3 (1997, arcade, Namco System 12, PlayStation) です。
+
+シリーズはTekken Tag Tournament (1999, arcade, Namco System 12, PS2)、Tekken 4 (2001, arcade, Namco System 246, PS2)、Tekken 5 (2004, arcade, Namco System 256, PS2, PSP) によってジャンルの柱となり、technical play、大規模roster、強いarcade presentationのバランスをさらに磨きました。
+
+そのHD eraでは、Tekken 6 (2007, arcade, Namco System 357, PS3, Xbox 360, PSP)、Tekken Tag Tournament 2 (2011, arcade, Namco System 369, PS3, Wii U, Xbox 360)、Tekken 7 (2015, arcade, Namco System ES3, PS4, Xbox One, Windows) によってformulaが拡張され、online competitionとesports visibilityが大きく高まりました。
+
+現代のラインはTekken 8 (2024, PS5, Xbox Series X|S, Windows) によって代表され、より広いcollectionにはTekken Advance (2001, GBA) や Death by Degrees (2005, PS2) といったconsole side entryも含まれます。主な作品を通して、TekkenはBandai Namcoを代表するfighting brandのひとつであり続けています。</CustomColDescription>
+
+</variables>
+</theme>

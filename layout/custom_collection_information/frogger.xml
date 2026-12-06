@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Frogger</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Frogger began as a 1981 arcade classic built around a simple idea done perfectly: crossing busy roads and dangerous rivers in a few quick, readable moves. Its traffic-and-log formula made it one of the defining action games of the arcade era, with major home conversions on Atari 2600, ColecoVision, Commodore 64 and many other systems.
+
+The series returned in several waves, especially with Hasbro Interactive's Frogger on PlayStation and PC in 1997, Frogger 2: Swampy's Revenge (2000), Frogger: The Great Quest (2001) on PS2 and PC, and later Konami revivals such as Frogger 3D (2011). A notable bit of pop culture trivia is that Frogger's score chasing became famous far beyond games through a Seinfeld episode centered on an arcade high score.</CustomColDescription>
+
+<CustomColDescription lang="fr">Frogger débute comme un classique de l'arcade de 1981 construit autour d'une idée simple parfaitement exécutée : traverser des routes chargées et des rivières dangereuses en quelques mouvements rapides et lisibles. Sa formule entre circulation et troncs en a fait l'un des jeux d'action les plus marquants de l'ère arcade, avec d'importantes adaptations sur Atari 2600, ColecoVision, Commodore 64 et bien d'autres supports.
+
+La série est revenue par vagues successives, notamment avec Frogger de Hasbro Interactive sur PlayStation et PC en 1997, Frogger 2: Swampy's Revenge (2000), Frogger: The Great Quest (2001) sur PS2 et PC, puis plus tard des retours signés Konami comme Frogger 3D (2011). Anecdote connue, la chasse au score de Frogger est devenue célèbre bien au-delà du jeu vidéo grâce à un épisode de Seinfeld centré sur un record sur borne d'arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">Frogger comenzó como un clásico arcade de 1981 construido en torno a una idea simple ejecutada a la perfección: cruzar carreteras llenas de tráfico y ríos peligrosos con unos pocos movimientos rápidos y legibles. Su fórmula de tráfico y troncos lo convirtió en uno de los juegos de acción más representativos de la era arcade, con conversiones destacadas en Atari 2600, ColecoVision, Commodore 64 y muchos otros sistemas.
+
+La serie regresó en varias etapas, especialmente con Frogger de Hasbro Interactive en PlayStation y PC en 1997, Frogger 2: Swampy's Revenge (2000), Frogger: The Great Quest (2001) en PS2 y PC, y más tarde nuevos regresos de Konami como Frogger 3D (2011). Como curiosidad de cultura popular, la persecución de puntuaciones de Frogger se hizo famosa mucho más allá de los videojuegos gracias a un episodio de Seinfeld centrado en un récord de arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">Frogger nacque come un classico arcade del 1981 costruito attorno a un'idea semplice eseguita alla perfezione: attraversare strade trafficate e fiumi pericolosi con pochi movimenti rapidi e leggibili. La sua formula tra traffico e tronchi lo rese uno dei giochi d'azione simbolo dell'era arcade, con conversioni importanti su Atari 2600, ColecoVision, Commodore 64 e molti altri sistemi.
+
+La serie è tornata in più fasi, soprattutto con Frogger di Hasbro Interactive su PlayStation e PC nel 1997, Frogger 2: Swampy's Revenge (2000), Frogger: The Great Quest (2001) su PS2 e PC, e più tardi con revival Konami come Frogger 3D (2011). Una curiosità popolare è che la caccia al punteggio di Frogger è diventata famosa ben oltre i videogiochi grazie a un episodio di Seinfeld incentrato su un record in sala giochi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Frogger começou como um clássico dos arcades de 1981 construído em torno de uma ideia simples executada com perfeição: atravessar estradas movimentadas e rios perigosos em poucos movimentos rápidos e fáceis de ler. A sua fórmula de trânsito e troncos fez dele um dos jogos de ação mais marcantes da era arcade, com conversões importantes para Atari 2600, ColecoVision, Commodore 64 e muitos outros sistemas.
+
+A série regressou em várias fases, especialmente com Frogger da Hasbro Interactive para PlayStation e PC em 1997, Frogger 2: Swampy's Revenge (2000), Frogger: The Great Quest (2001) para PS2 e PC, e mais tarde com regressos da Konami como Frogger 3D (2011). Uma curiosidade popular é que a corrida pelas pontuações de Frogger se tornou famosa muito para além dos videojogos graças a um episódio de Seinfeld centrado num recorde de arcade.</CustomColDescription>
+
+<CustomColDescription lang="de">Frogger begann als Arcade-Klassiker von 1981, der auf einer einfachen Idee beruhte und sie perfekt umsetzte: belebte Straßen und gefährliche Flüsse in wenigen schnellen, gut lesbaren Bewegungen zu überqueren. Seine Verkehrs-und-Baumstamm-Formel machte es zu einem der prägenden Actionspiele der Arcade-Ära, mit wichtigen Umsetzungen für Atari 2600, ColecoVision, Commodore 64 und viele andere Systeme.
+
+Die Serie kehrte in mehreren Wellen zurück, besonders mit Hasbro Interactives Frogger für PlayStation und PC im Jahr 1997, Frogger 2: Swampy's Revenge (2000), Frogger: The Great Quest (2001) für PS2 und PC sowie späteren Konami-Neuauflagen wie Frogger 3D (2011). Eine bekannte Popkultur-Anekdote ist, dass Frogger durch eine Seinfeld-Folge über einen Arcade-Highscore weit über Videospiele hinaus berühmt wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Frogger началась как аркадная классика 1981 года, построенная вокруг простой идеи, реализованной почти идеально: пересекать оживлённые дороги и опасные реки несколькими быстрыми и понятными движениями. Формула с машинами и брёвнами сделала её одной из определяющих экшен-игр аркадной эпохи, а затем игра получила крупные домашние версии на Atari 2600, ColecoVision, Commodore 64 и многих других системах.
+
+Серия возвращалась несколькими волнами, особенно с Frogger от Hasbro Interactive на PlayStation и PC в 1997 году, Frogger 2: Swampy's Revenge (2000), Frogger: The Great Quest (2001) на PS2 и PC, а позже и с новыми возвращениями Konami, такими как Frogger 3D (2011). Известная деталь поп-культуры в том, что погоня за рекордами в Frogger стала знаменитой далеко за пределами игр благодаря эпизоду Seinfeld, посвящённому аркадному рекорду.</CustomColDescription>
+
+<CustomColDescription lang="pl">Frogger zaczął się jako klasyk arcade z 1981 roku oparty na prostym pomyśle wykonanym perfekcyjnie: przechodzeniu przez ruchliwe drogi i niebezpieczne rzeki za pomocą kilku szybkich, czytelnych ruchów. Jego formuła z ruchem ulicznym i pływającymi kłodami uczyniła go jedną z najważniejszych gier akcji epoki arcade, z dużymi konwersjami na Atari 2600, ColecoVision, Commodore 64 i wiele innych systemów.
+
+Seria wracała falami, szczególnie wraz z Frogger od Hasbro Interactive na PlayStation i PC w 1997 roku, Frogger 2: Swampy's Revenge (2000), Frogger: The Great Quest (2001) na PS2 i PC oraz późniejszymi powrotami Konami, takimi jak Frogger 3D (2011). Ciekawostką popkulturową jest to, że pogoń za rekordem w Frogger stała się słynna daleko poza grami dzięki odcinkowi Seinfelda skupionemu na wyniku na automacie arcade.</CustomColDescription>
+
+<CustomColDescription lang="nl">Frogger begon als een arcadeklassieker uit 1981 rond een eenvoudig idee dat perfect werd uitgevoerd: drukke wegen en gevaarlijke rivieren oversteken met een paar snelle, duidelijke bewegingen. De formule met verkeer en boomstammen maakte het tot een van de bepalende actiegames van het arcade-tijdperk, met grote thuisconversies op Atari 2600, ColecoVision, Commodore 64 en vele andere systemen.
+
+De serie keerde in verschillende golven terug, vooral met Hasbro Interactive's Frogger op PlayStation en PC in 1997, Frogger 2: Swampy's Revenge (2000), Frogger: The Great Quest (2001) op PS2 en PC, en later Konami-revivals zoals Frogger 3D (2011). Een bekende popcultuuranekdote is dat Frogger's jacht op hoge scores ver buiten games beroemd werd dankzij een Seinfeld-aflevering rond een arcaderecord.</CustomColDescription>
+
+<CustomColDescription lang="ja">Froggerは、1981年のアーケードクラシックとして始まり、混雑した道路と危険な川を素早く分かりやすい操作で渡るという、シンプルな発想を見事に形にした作品でした。車と丸太を使ったそのゲーム性は、アーケード時代を代表するアクションゲームのひとつとなり、Atari 2600、ColecoVision、Commodore 64など多くの機種に移植されました。
+
+シリーズは何度か復活しており、特に1997年のHasbro Interactive版FroggerのPlayStation/PC展開、Frogger 2: Swampy's Revenge (2000)、Frogger: The Great Quest (2001) のPS2/PC版、さらに後年のKonamiによるFrogger 3D (2011) などが代表的です。ポップカルチャー面では、Froggerのハイスコア挑戦がSeinfeldのアーケード記録を題材にしたエピソードによって、ゲームの枠を超えて広く知られるようになったことも有名です。</CustomColDescription>
+
+</variables>
+</theme>

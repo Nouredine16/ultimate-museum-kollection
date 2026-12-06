@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Sega AI Computer (セガ AIコンピューター) is an educational home computer released by Sega in 1986, exclusively in Japan. It was Sega's second home computer and one of the company's rarest systems, with only around 5,000 units sold, mainly through mail-order and direct sales. A planned North American release under the name “Sega DI 8300” was cancelled.
+
+The “AI” name refers to the system's built-in implementation of Prolog, a logic programming language closely linked to artificial intelligence research in the 1980s and Japan's Fifth Generation Computer Project. The system ran “Sega Prolog”, a scaled-down version of the language, and was marketed as “the first computer with AI capabilities” for consumers.
+
+The system features a NEC V20 CPU, a 16-bit x86-compatible processor running at 5 MHz, 128 KB of RAM, and a Yamaha V9938 video chip, the same as the MSX2. Sound is provided by a SN76489 PSG, the same chip used in the SG-1000 and Master System.
+
+Its defining feature is a large rectangular touchpad with interchangeable paper overlays. Each software title came with custom overlays that provided context-specific buttons and interactive areas, changing the input device for each application. The system also includes a microphone input, plus optional keyboard and Sound Box peripherals.
+
+Software was distributed on Sega My Cards, using the same card format as the SG-1000 and Master System, and on audio cassette tapes. 22 known titles were released between 1986 and 1989, all educational, covering subjects such as music, English, geography and creative writing. The system was preserved in 2014 by the SMS Power team and first emulated in MAME in January 2024.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le Sega AI Computer (セガ AIコンピューター) est un ordinateur domestique éducatif sorti chez Sega en 1986, exclusivement au Japon. C’était le deuxième ordinateur domestique de Sega et l’un des systèmes les plus rares de la société, avec environ 5 000 exemplaires vendus, principalement par correspondance et vente directe. Une sortie nord-américaine prévue sous le nom “Sega DI 8300” fut annulée.
+
+Le nom “AI” fait référence à l’implémentation intégrée de Prolog, un langage de programmation logique étroitement lié à la recherche en intelligence artificielle dans les années 1980 et au Fifth Generation Computer Project japonais. Le système utilisait “Sega Prolog”, une version réduite du langage, et fut présenté comme “le premier ordinateur doté de capacités d’IA” destiné au grand public.
+
+Le système possède un processeur NEC V20, un CPU 16 bits compatible x86 cadencé à 5 MHz, 128 Ko de RAM et une puce vidéo Yamaha V9938, la même que celle du MSX2. Le son est assuré par un PSG SN76489, la même puce que sur la SG-1000 et la Master System.
+
+Sa particularité principale est un grand pavé tactile rectangulaire avec des feuilles papier interchangeables. Chaque logiciel était fourni avec ses propres overlays, ajoutant des boutons et zones interactives adaptés au contexte, transformant le périphérique d’entrée selon l’application. Le système comprend aussi une entrée microphone, ainsi que des périphériques optionnels comme le clavier et la Sound Box.
+
+Les logiciels étaient distribués sur Sega My Cards, le même format de carte que la SG-1000 et la Master System, ainsi que sur cassettes audio. 22 titres connus sont sortis entre 1986 et 1989, tous éducatifs, couvrant des sujets comme la musique, l’anglais, la géographie et l’écriture créative. Le système fut préservé en 2014 par l’équipe SMS Power et émulé pour la première fois dans MAME en janvier 2024.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der Sega AI Computer (セガ AIコンピューター) ist ein Lern-Heimcomputer, der 1986 von Sega ausschließlich in Japan veröffentlicht wurde. Er war Segas zweiter Heimcomputer und eines der seltensten Systeme des Unternehmens, mit nur etwa 5.000 verkauften Einheiten, hauptsächlich über Versandhandel und Direktverkauf. Eine geplante Veröffentlichung in Nordamerika unter dem Namen “Sega DI 8300” wurde gestrichen.
+
+Der Name “AI” bezieht sich auf die integrierte Implementierung von Prolog, einer logischen Programmiersprache, die eng mit der Forschung zur künstlichen Intelligenz der 1980er Jahre und Japans Fifth Generation Computer Project verbunden war. Das System nutzte “Sega Prolog”, eine verkleinerte Version der Sprache, und wurde als “der erste Computer mit KI-Fähigkeiten” für Verbraucher vermarktet.
+
+Das System besitzt eine NEC V20 CPU, einen 16-Bit-x86-kompatiblen Prozessor mit 5 MHz, 128 KB RAM und einen Yamaha V9938 Videochip, denselben wie im MSX2. Der Ton wird von einem SN76489 PSG erzeugt, demselben Chip wie in der SG-1000 und im Master System.
+
+Sein prägendes Merkmal ist ein großes rechteckiges Touchpad mit austauschbaren Papierauflagen. Jede Software wurde mit eigenen Overlays geliefert, die kontextbezogene Tasten und interaktive Bereiche boten und das Eingabegerät je nach Anwendung veränderten. Das System verfügt außerdem über einen Mikrofoneingang sowie optionale Peripheriegeräte wie Tastatur und Sound Box.
+
+Software wurde auf Sega My Cards, demselben Kartenformat wie bei SG-1000 und Master System, sowie auf Audiokassetten vertrieben. Zwischen 1986 und 1989 erschienen 22 bekannte Titel, alle mit Lernschwerpunkt, zu Themen wie Musik, Englisch, Geografie und kreativem Schreiben. Das System wurde 2014 vom SMS-Power-Team erhalten und im Januar 2024 erstmals in MAME emuliert.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El Sega AI Computer (セガ AIコンピューター) es un ordenador doméstico educativo lanzado por Sega en 1986, exclusivamente en Japón. Fue el segundo ordenador doméstico de Sega y uno de los sistemas más raros de la compañía, con solo unas 5.000 unidades vendidas, principalmente por correo y venta directa. Se canceló un lanzamiento previsto en Norteamérica bajo el nombre “Sega DI 8300”.
+
+El nombre “AI” hace referencia a la implementación integrada de Prolog, un lenguaje de programación lógica muy vinculado a la investigación sobre inteligencia artificial en los años 80 y al Fifth Generation Computer Project de Japón. El sistema ejecutaba “Sega Prolog”, una versión reducida del lenguaje, y se comercializó como “el primer ordenador con capacidades de IA” para consumidores.
+
+El sistema cuenta con una CPU NEC V20, un procesador de 16 bits compatible con x86 a 5 MHz, 128 KB de RAM y un chip de vídeo Yamaha V9938, el mismo que el del MSX2. El sonido lo proporciona un PSG SN76489, el mismo chip usado en la SG-1000 y la Master System.
+
+Su rasgo más característico es un gran panel táctil rectangular con láminas de papel intercambiables. Cada título de software incluía sus propias plantillas, con botones y zonas interactivas adaptadas al contexto, transformando el dispositivo de entrada para cada aplicación. El sistema también incluye una entrada de micrófono y periféricos opcionales como el teclado y la Sound Box.
+
+El software se distribuía en Sega My Cards, usando el mismo formato de tarjeta que la SG-1000 y la Master System, y en cintas de casete de audio. Se conocen 22 títulos lanzados entre 1986 y 1989, todos educativos, con temas como música, inglés, geografía y escritura creativa. El sistema fue preservado en 2014 por el equipo SMS Power y emulado por primera vez en MAME en enero de 2024.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Sega AI Computer (セガ AIコンピューター) è un home computer educativo pubblicato da Sega nel 1986, esclusivamente in Giappone. Fu il secondo home computer di Sega e uno dei sistemi più rari dell’azienda, con circa 5.000 unità vendute, principalmente tramite vendita per corrispondenza e vendita diretta. Una prevista uscita nordamericana con il nome “Sega DI 8300” fu annullata.
+
+Il nome “AI” si riferisce all’implementazione integrata di Prolog, un linguaggio di programmazione logica strettamente legato alla ricerca sull’intelligenza artificiale negli anni 80 e al Fifth Generation Computer Project giapponese. Il sistema eseguiva “Sega Prolog”, una versione ridotta del linguaggio, e fu pubblicizzato come “il primo computer con capacità di IA” per il pubblico consumer.
+
+Il sistema monta una CPU NEC V20, un processore a 16 bit compatibile x86 a 5 MHz, 128 KB di RAM e un chip video Yamaha V9938, lo stesso dell’MSX2. L’audio è gestito da un PSG SN76489, lo stesso chip usato su SG-1000 e Master System.
+
+La sua caratteristica principale è un grande touchpad rettangolare con fogli di carta intercambiabili. Ogni software includeva overlay personalizzati con pulsanti e aree interattive specifiche per il contesto, trasformando il dispositivo di input per ogni applicazione. Il sistema include anche un ingresso microfono e periferiche opzionali come tastiera e Sound Box.
+
+Il software veniva distribuito su Sega My Cards, usando lo stesso formato delle schede SG-1000 e Master System, e su cassette audio. Sono noti 22 titoli pubblicati tra il 1986 e il 1989, tutti educativi, dedicati a temi come musica, inglese, geografia e scrittura creativa. Il sistema fu preservato nel 2014 dal team SMS Power ed emulato per la prima volta in MAME nel gennaio 2024.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O Sega AI Computer (セガ AIコンピューター) é um computador doméstico educacional lançado pela Sega em 1986, exclusivamente no Japão. Foi o segundo computador doméstico da Sega e um dos sistemas mais raros da empresa, com cerca de 5.000 unidades vendidas, principalmente por encomenda postal e venda direta. Um lançamento planejado na América do Norte com o nome “Sega DI 8300” foi cancelado.
+
+O nome “AI” se refere à implementação integrada de Prolog, uma linguagem de programação lógica muito associada à pesquisa em inteligência artificial nos anos 80 e ao Fifth Generation Computer Project do Japão. O sistema rodava “Sega Prolog”, uma versão reduzida da linguagem, e foi anunciado como “o primeiro computador com capacidades de IA” para consumidores.
+
+O sistema possui uma CPU NEC V20, um processador de 16 bits compatível com x86 a 5 MHz, 128 KB de RAM e um chip de vídeo Yamaha V9938, o mesmo do MSX2. O som é fornecido por um PSG SN76489, o mesmo chip usado no SG-1000 e no Master System.
+
+Sua característica principal é um grande touchpad retangular com folhas de papel intercambiáveis. Cada software vinha com overlays personalizados, que ofereciam botões e áreas interativas específicas para o contexto, transformando o dispositivo de entrada para cada aplicação. O sistema também inclui entrada para microfone e periféricos opcionais como teclado e Sound Box.
+
+O software era distribuído em Sega My Cards, usando o mesmo formato de cartão do SG-1000 e do Master System, e em fitas cassete de áudio. São conhecidos 22 títulos lançados entre 1986 e 1989, todos educacionais, abordando temas como música, inglês, geografia e escrita criativa. O sistema foi preservado em 2014 pela equipe SMS Power e emulado pela primeira vez no MAME em janeiro de 2024.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Sega AI Computer (セガ AIコンピューター) - образовательный домашний компьютер, выпущенный Sega в 1986 году эксклюзивно в Японии. Это был второй домашний компьютер Sega и одна из самых редких систем компании: было продано около 5 000 экземпляров, в основном через почтовые заказы и прямые продажи. Запланированный выпуск в Северной Америке под названием “Sega DI 8300” был отменен.
+
+Название “AI” связано со встроенной реализацией Prolog, языка логического программирования, тесно связанного с исследованиями искусственного интеллекта в 1980-х годах и японским Fifth Generation Computer Project. Система использовала “Sega Prolog”, упрощенную версию языка, и рекламировалась как “первый компьютер с возможностями ИИ” для потребителей.
+
+Система оснащена процессором NEC V20, 16-битным x86-совместимым CPU с частотой 5 МГц, 128 КБ ОЗУ и видеочипом Yamaha V9938, тем же, что использовался в MSX2. За звук отвечает PSG SN76489, тот же чип, что применялся в SG-1000 и Master System.
+
+Главная особенность системы - большой прямоугольный тачпад со сменными бумажными накладками. Каждая программа поставлялась с собственными оверлеями, которые давали контекстные кнопки и интерактивные зоны, меняя устройство ввода под каждое приложение. Система также имеет микрофонный вход и дополнительные периферийные устройства, такие как клавиатура и Sound Box.
+
+Программы распространялись на Sega My Cards, в том же формате карт, что у SG-1000 и Master System, а также на аудиокассетах. Известны 22 игры и программы, выпущенные с 1986 по 1989 год, все образовательного характера: музыка, английский язык, география и творческое письмо. Система была сохранена командой SMS Power в 2014 году и впервые эмулирована в MAME в январе 2024 года.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Sega AI Computer (セガ AIコンピューター) to edukacyjny komputer domowy wydany przez Segę w 1986 roku, wyłącznie w Japonii. Był to drugi komputer domowy Segi i jeden z najrzadszych systemów firmy, sprzedany w liczbie około 5 000 egzemplarzy, głównie przez sprzedaż wysyłkową i bezpośrednią. Planowane wydanie w Ameryce Północnej pod nazwą “Sega DI 8300” zostało anulowane.
+
+Nazwa “AI” odnosi się do wbudowanej implementacji Prologa, języka programowania logicznego ściśle związanego z badaniami nad sztuczną inteligencją w latach 80. oraz japońskim Fifth Generation Computer Project. System uruchamiał “Sega Prolog”, uproszczoną wersję języka, i był reklamowany jako “pierwszy komputer z możliwościami AI” dla konsumentów.
+
+System ma procesor NEC V20, 16-bitową jednostkę zgodną z x86 pracującą z częstotliwością 5 MHz, 128 KB RAM oraz układ wideo Yamaha V9938, taki sam jak w MSX2. Za dźwięk odpowiada PSG SN76489, ten sam układ używany w SG-1000 i Master System.
+
+Jego najważniejszą cechą jest duży prostokątny panel dotykowy z wymiennymi papierowymi nakładkami. Każdy program był dostarczany z własnymi overlayami, które zapewniały kontekstowe przyciski i interaktywne obszary, zmieniając urządzenie wejściowe dla każdej aplikacji. System zawiera także wejście mikrofonowe oraz opcjonalne peryferia, takie jak klawiatura i Sound Box.
+
+Oprogramowanie było dystrybuowane na Sega My Cards, w tym samym formacie kart co SG-1000 i Master System, oraz na kasetach audio. Znane są 22 tytuły wydane w latach 1986-1989, wszystkie edukacyjne, obejmujące takie tematy jak muzyka, angielski, geografia i kreatywne pisanie. System został zachowany w 2014 roku przez zespół SMS Power i po raz pierwszy emulowany w MAME w styczniu 2024 roku.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Sega AI Computer (セガ AIコンピューター) is een educatieve homecomputer die in 1986 door Sega exclusief in Japan werd uitgebracht. Het was Sega's tweede homecomputer en een van de zeldzaamste systemen van het bedrijf, met slechts ongeveer 5.000 verkochte exemplaren, vooral via postorder en directe verkoop. Een geplande Noord-Amerikaanse release onder de naam “Sega DI 8300” werd geannuleerd.
+
+De naam “AI” verwijst naar de ingebouwde implementatie van Prolog, een logische programmeertaal die nauw verbonden was met onderzoek naar kunstmatige intelligentie in de jaren 80 en Japan's Fifth Generation Computer Project. Het systeem draaide “Sega Prolog”, een verkleinde versie van de taal, en werd verkocht als “de eerste computer met AI-mogelijkheden” voor consumenten.
+
+Het systeem heeft een NEC V20 CPU, een 16-bit x86-compatibele processor op 5 MHz, 128 KB RAM en een Yamaha V9938 videochip, dezelfde als in de MSX2. Het geluid wordt geleverd door een SN76489 PSG, dezelfde chip die werd gebruikt in de SG-1000 en Master System.
+
+Het bepalende kenmerk is een groot rechthoekig touchpad met verwisselbare papieren overlays. Elke softwaretitel werd geleverd met eigen overlays die contextspecifieke knoppen en interactieve zones boden, waardoor het invoerapparaat per toepassing veranderde. Het systeem heeft ook een microfooningang en optionele randapparaten zoals een toetsenbord en Sound Box.
+
+Software werd verspreid op Sega My Cards, in hetzelfde kaartformaat als de SG-1000 en Master System, en op audiocassettes. Er zijn 22 bekende titels uitgebracht tussen 1986 en 1989, allemaal educatief, met onderwerpen zoals muziek, Engels, aardrijkskunde en creatief schrijven. Het systeem werd in 2014 bewaard door het SMS Power-team en in januari 2024 voor het eerst geëmuleerd in MAME.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Sega AI Computer（セガ AIコンピューター）は、Segaが1986年に日本限定で発売した教育向け家庭用コンピューターです。Segaにとって2番目の家庭用コンピューターであり、販売台数は約5,000台にとどまり、主に通信販売と直接販売で流通した同社でも特に希少なシステムです。“Sega DI 8300”という名称で予定されていた北米発売は中止されました。
+
+名称の“AI”は、1980年代の人工知能研究や日本の第五世代コンピュータプロジェクトと深く関係していた論理型プログラミング言語Prologの内蔵実装に由来します。本機は簡略化された“Sega Prolog”を搭載し、一般消費者向けに“AI機能を持つ最初のコンピューター”として宣伝されました。
+
+システムは、5 MHzで動作する16ビットx86互換のNEC V20 CPU、128 KBのRAM、MSX2と同じYamaha V9938ビデオチップを搭載しています。サウンドはSG-1000やMaster Systemと同じSN76489 PSGによって出力されます。
+
+最大の特徴は、交換式の紙製オーバーレイを使う大型の長方形タッチパッドです。各ソフトには専用オーバーレイが同梱され、用途に応じたボタンやインタラクティブ領域を提供し、アプリケーションごとに入力装置の役割を変化させました。システムにはマイク入力もあり、キーボードやSound Boxなどの周辺機器も用意されていました。
+
+ソフトウェアは、SG-1000やMaster Systemと同じカード形式のSega My Cards、および音声カセットテープで供給されました。1986年から1989年にかけて確認されている22本のタイトルはすべて教育向けで、音楽、英語、地理、創作作文などを扱っています。本機は2014年にSMS Powerチームによって保存され、2024年1月にMAMEで初めてエミュレートされました。</SystemDescription>
+
+</variables>
+</theme>

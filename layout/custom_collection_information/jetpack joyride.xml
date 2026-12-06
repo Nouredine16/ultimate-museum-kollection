@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Jetpack Joyride</CustomColName>
+
+<CustomColReleaseDate>2011</CustomColReleaseDate>
+
+<CustomColManufacturer>Halfbrick Studios</CustomColManufacturer>
+
+<CustomColRegion>au</CustomColRegion>
+
+<CustomColDescription>Jetpack Joyride began as Halfbrick’s mobile action series with Jetpack Joyride (2011), first released on iOS before expanding to Android, Flash, PlayStation platforms and other devices. Starring Barry Steakfries, it built its identity around one-touch endless-running gameplay, gadget upgrades, vehicles and a comic sci-fi lab setting.
+
+The original game is the key entry, later followed by Jetpack Joyride 2 and spin-offs such as Jetpack Joyride Racing. An often-cited detail is that the project was originally announced as Machine Gun Jetpack before being renamed ahead of release.</CustomColDescription>
+
+<CustomColDescription lang="fr">Jetpack Joyride débute comme la série d’action mobile de Halfbrick avec Jetpack Joyride (2011), d’abord sorti sur iOS avant d’être porté sur Android, Flash, les plateformes PlayStation et d’autres supports. Avec Barry Steakfries, la série s’est construite autour d’un gameplay d’"endless runner" à une touche, des gadgets, des véhicules et d’un laboratoire de science-fiction au ton comique.
+
+Le jeu original reste l’épisode central, suivi plus tard par Jetpack Joyride 2 et des spin-offs comme Jetpack Joyride Racing. Un détail souvent cité est que le projet avait d’abord été annoncé sous le nom Machine Gun Jetpack avant d’être renommé avant sa sortie.</CustomColDescription>
+
+<CustomColDescription lang="es">Jetpack Joyride comenzó como la serie de acción móvil de Halfbrick con Jetpack Joyride (2011), lanzado primero en iOS antes de expandirse a Android, Flash, plataformas PlayStation y otros dispositivos. Protagonizada por Barry Steakfries, construyó su identidad en torno a una jugabilidad de "endless runner" con un solo toque, mejoras de gadgets, vehículos y un laboratorio de ciencia ficción con tono cómico.
+
+El juego original sigue siendo la entrega principal, más tarde seguido por Jetpack Joyride 2 y spin-offs como Jetpack Joyride Racing. Un detalle citado con frecuencia es que el proyecto fue anunciado originalmente como Machine Gun Jetpack antes de ser renombrado antes de su lanzamiento.</CustomColDescription>
+
+<CustomColDescription lang="it">Jetpack Joyride nasce come serie action mobile di Halfbrick con Jetpack Joyride (2011), pubblicato prima su iOS e poi esteso ad Android, Flash, piattaforme PlayStation e altri dispositivi. Con Barry Steakfries come protagonista, ha definito la propria identità attraverso un gameplay "endless runner" a un solo tocco, gadget, veicoli e un laboratorio fantascientifico dal tono comico.
+
+Il gioco originale resta l’episodio principale, seguito in seguito da Jetpack Joyride 2 e da spin-off come Jetpack Joyride Racing. Un dettaglio spesso citato è che il progetto era stato inizialmente annunciato come Machine Gun Jetpack prima di essere rinominato prima dell’uscita.</CustomColDescription>
+
+<CustomColDescription lang="pt">Jetpack Joyride começou como a série de ação mobile da Halfbrick com Jetpack Joyride (2011), lançado primeiro no iOS antes de chegar ao Android, Flash, plataformas PlayStation e outros dispositivos. Estrelado por Barry Steakfries, construiu sua identidade em torno de uma jogabilidade de "endless runner" com um toque, upgrades de gadgets, veículos e um laboratório de ficção científica com tom cômico.
+
+O jogo original continua sendo a entrada principal, depois seguido por Jetpack Joyride 2 e spin-offs como Jetpack Joyride Racing. Um detalhe frequentemente citado é que o projeto foi anunciado originalmente como Machine Gun Jetpack antes de ser renomeado antes do lançamento.</CustomColDescription>
+
+<CustomColDescription lang="de">Jetpack Joyride begann als mobile Action-Reihe von Halfbrick mit Jetpack Joyride (2011), das zunächst für iOS erschien und später auf Android, Flash, PlayStation-Plattformen und weitere Systeme kam. Mit Barry Steakfries als Hauptfigur prägten ein Ein-Knopf-"Endless Runner"-Gameplay, Gadgets, Fahrzeuge und ein comichaftes Sci-Fi-Labor den Charakter der Reihe.
+
+Das Originalspiel bleibt der wichtigste Teil, später gefolgt von Jetpack Joyride 2 und Spin-offs wie Jetpack Joyride Racing. Ein oft genannter Fakt ist, dass das Projekt ursprünglich unter dem Namen Machine Gun Jetpack angekündigt wurde, bevor es vor der Veröffentlichung umbenannt wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Jetpack Joyride началась как мобильная action-серия Halfbrick с Jetpack Joyride (2011), сначала выпущенной на iOS, а затем появившейся на Android, Flash, платформах PlayStation и других устройствах. С Barry Steakfries в главной роли серия выстроила свою идентичность вокруг "endless runner" с управлением в одно касание, гаджетов, транспорта и комедийной научно-фантастической лаборатории.
+
+Оригинальная игра остается ключевой частью серии, позже за ней последовали Jetpack Joyride 2 и спин-оффы вроде Jetpack Joyride Racing. Часто упоминается, что проект изначально был анонсирован под названием Machine Gun Jetpack, прежде чем его переименовали перед релизом.</CustomColDescription>
+
+<CustomColDescription lang="pl">Jetpack Joyride rozpoczęło się jako mobilna seria akcji Halfbrick wraz z Jetpack Joyride (2011), najpierw wydanym na iOS, a później przeniesionym na Androida, Flash, platformy PlayStation i inne urządzenia. Z Barrym Steakfriesem w roli głównej seria zbudowała swoją tożsamość wokół jedno-przyciskowej rozgrywki typu "endless runner", gadżetów, pojazdów i komediowego laboratorium science-fiction.
+
+Oryginalna gra pozostaje najważniejszą odsłoną, później uzupełnioną przez Jetpack Joyride 2 i spin-offy takie jak Jetpack Joyride Racing. Często przywoływaną ciekawostką jest to, że projekt początkowo zapowiedziano pod nazwą Machine Gun Jetpack, zanim przemianowano go przed premierą.</CustomColDescription>
+
+<CustomColDescription lang="ja">Jetpack Joyride は、Halfbrick のモバイルアクションシリーズとして Jetpack Joyride (2011) から始まり、まず iOS で発売された後、Android、Flash、PlayStation 系ハードやそのほかの機種へ展開されました。主人公 Barry Steakfries を中心に、ワンタッチの "endless runner" 型ゲームプレイ、ガジェットの強化、乗り物、そしてコミカルな SF 研究所の世界観で個性を築きました。
+
+オリジナル作品が中心的な一本であり、その後に Jetpack Joyride 2 や Jetpack Joyride Racing などのスピンオフが続きました。よく知られた逸話として、発売前には Machine Gun Jetpack という名前で発表されていたことがあります。</CustomColDescription>
+
+</variables>
+</theme>

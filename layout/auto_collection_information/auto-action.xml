@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Action</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Action</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Acción</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Azione</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Ação</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Action</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Экшен</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Akcja</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">アクション</AutoColName>
+
+
+<AutoColDescription>Here is a collection of all the games of this genre, from all the systems you have on this machine.</AutoColDescription>
+
+<AutoColDescription lang="it">Ecco una raccolta di tutti i giochi di questo genere, da tutti i sistemi presenti su questa macchina.</AutoColDescription>
+
+<AutoColDescription lang="fr">Voici une collection de tous les jeux de ce genre, de tous les systèmes sur cette machine.</AutoColDescription>
+
+<AutoColDescription lang="de">Hier ist eine Sammlung aller Spiele dieses Genres von allen Systemen auf diesem Rechner.</AutoColDescription>
+
+<AutoColDescription lang="es">Aquí tienes una recopilación de todos los juegos de este género, de todos los sistemas de esta máquina.</AutoColDescription>
+
+<AutoColDescription lang="ru">Здесь собраны все игры этого жанра, со всех систем на этой машине.</AutoColDescription>
+
+<AutoColDescription lang="pl">Oto zbiór wszystkich gier z tego gatunku, ze wszystkich systemów na tej maszynie.</AutoColDescription>
+
+<AutoColDescription lang="pt">Esta é a coleção de todos os jogos deste gênero, de todos os sistemas nesta máquina.</AutoColDescription>
+
+<AutoColDescription lang="ca">Gènere que es caracteritza perquè el jugador ha de fer ús de la seva velocitat, destresa en el control i temps de reacció per avançar. Es tracta d'un gènere molt ampli que abasta els jocs de trets, els jocs de lluita i que dóna lloc a hibridacions amb quasi qualsevol altre tipus de gènere.</AutoColDescription>
+
+<AutoColDescription lang="eu">Jokalaria bere abiadura, kontrolan duen treinua eta erreakzio denboran oinarrituta dagoen generoa. Genero oso zabal bat da, tiro jokoak, borroka jokoak barne, eta beste edozein genero motarekin hibridazioak egiten ditu.</AutoColDescription>
+
+<AutoColDescription lang="zh">动作游戏是一种视频游戏类型，强调身体挑战，包括手眼协调和反应时间。该类型包括各种子类型，如格斗游戏，打斗游戏，射击游戏和平台游戏。</AutoColDescription>
+
+<AutoColDescription lang="ja">アクションゲームは、手と目の協調や反応時間など、身体的なチャレンジに重点を置いたビデオゲームのジャンルです。このジャンルには、格闘ゲーム、ベルトスクロールアクションゲーム、シューティングゲーム、プラットフォームゲームなど、多様なサブジャンルが含まれます。</AutoColDescription>
+
+<AutoColDescription lang="nl">Auto gamelist. Een actiespel is een videogamegenre dat de nadruk legt op fysieke uitdagingen, zoals hand-oogcoördinatie en reactietijd. Het genre omvat een groot aantal subgenres, zoals vechtspellen, beat 'em ups, schietspellen en platformspellen.</AutoColDescription>
+
+</variables>
+</theme>

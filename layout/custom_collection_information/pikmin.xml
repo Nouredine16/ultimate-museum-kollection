@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pikmin</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Pikmin is Nintendo’s real-time strategy series built around commanding small plant-like creatures to carry objects, solve environmental puzzles and fight wildlife, all within a world that feels tiny, natural and slightly strange. It began with Pikmin (2001, GameCube), followed by Pikmin 2 (2004, GameCube), then later expanded through Pikmin 3 (2013, Wii U; 2020, Switch) and Pikmin 4 (2023, Switch).
+
+The series also branched out with Hey! Pikmin (2017, Nintendo 3DS) and the mobile spin-off Pikmin Bloom (2021, iOS, Android), but its identity is still defined mainly by the main games and their mix of exploration, time management and creature-based strategy. More than most Nintendo series, Pikmin stands out for turning scale itself into part of the design, making ordinary plants, insects and garden spaces feel like an alien world.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pikmin est la série de stratégie en temps réel de Nintendo, construite autour du commandement de petites créatures végétales capables de transporter des objets, de résoudre des énigmes environnementales et d’affronter la faune, le tout dans un monde minuscule, naturel et légèrement étrange. Elle débute avec Pikmin (2001, GameCube), suivi de Pikmin 2 (2004, GameCube), puis s’étend plus tard avec Pikmin 3 (2013, Wii U; 2020, Switch) et Pikmin 4 (2023, Switch).
+
+La série s’est aussi ouverte à d’autres branches avec Hey! Pikmin (2017, Nintendo 3DS) et le spin-off mobile Pikmin Bloom (2021, iOS, Android), mais son identité reste surtout définie par les épisodes principaux et leur mélange d’exploration, de gestion du temps et de stratégie fondée sur des créatures. Plus que beaucoup d’autres séries Nintendo, Pikmin se distingue par sa manière de faire de l’échelle elle-même un élément central du game design, transformant des plantes, insectes et jardins ordinaires en monde presque alien.</CustomColDescription>
+
+<CustomColDescription lang="es">Pikmin es la serie de estrategia en tiempo real de Nintendo, construida alrededor de dirigir pequeñas criaturas vegetales para transportar objetos, resolver puzles ambientales y enfrentarse a la fauna, todo ello dentro de un mundo que se siente diminuto, natural y ligeramente extraño. Comenzó con Pikmin (2001, GameCube), seguido por Pikmin 2 (2004, GameCube), y más tarde se amplió con Pikmin 3 (2013, Wii U; 2020, Switch) y Pikmin 4 (2023, Switch).
+
+La serie también se abrió a otras ramas con Hey! Pikmin (2017, Nintendo 3DS) y el spin-off móvil Pikmin Bloom (2021, iOS, Android), pero su identidad sigue definida sobre todo por los juegos principales y su mezcla de exploración, gestión del tiempo y estrategia basada en criaturas. Más que la mayoría de las series de Nintendo, Pikmin destaca por convertir la propia escala en parte del diseño, haciendo que plantas, insectos y jardines corrientes parezcan un mundo alienígena.</CustomColDescription>
+
+<CustomColDescription lang="it">Pikmin è la serie di strategia in tempo reale di Nintendo, costruita attorno al comando di piccole creature vegetali che trasportano oggetti, risolvono enigmi ambientali e combattono la fauna, il tutto in un mondo che appare minuscolo, naturale e leggermente strano. Debuttò con Pikmin (2001, GameCube), seguito da Pikmin 2 (2004, GameCube), per poi espandersi più tardi con Pikmin 3 (2013, Wii U; 2020, Switch) e Pikmin 4 (2023, Switch).
+
+La serie si è anche ramificata con Hey! Pikmin (2017, Nintendo 3DS) e con lo spin-off mobile Pikmin Bloom (2021, iOS, Android), ma la sua identità resta definita soprattutto dai giochi principali e dal loro mix di esplorazione, gestione del tempo e strategia basata sulle creature. Più di molte altre serie Nintendo, Pikmin si distingue per il modo in cui trasforma la scala stessa in parte del design, facendo sembrare piante, insetti e giardini ordinari un mondo alieno.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pikmin é a série de estratégia em tempo real da Nintendo, construída em torno de comandar pequenas criaturas semelhantes a plantas para transportar objetos, resolver puzzles ambientais e enfrentar a vida selvagem, tudo num mundo que parece minúsculo, natural e ligeiramente estranho. Começou com Pikmin (2001, GameCube), seguido por Pikmin 2 (2004, GameCube), e mais tarde expandiu-se com Pikmin 3 (2013, Wii U; 2020, Switch) e Pikmin 4 (2023, Switch).
+
+A série também se ramificou com Hey! Pikmin (2017, Nintendo 3DS) e com o spin-off mobile Pikmin Bloom (2021, iOS, Android), mas a sua identidade continua a ser definida sobretudo pelos jogos principais e pela sua mistura de exploração, gestão do tempo e estratégia baseada em criaturas. Mais do que a maioria das séries da Nintendo, Pikmin destaca-se por transformar a própria escala em parte do design, fazendo com que plantas, insetos e jardins comuns pareçam um mundo alienígena.</CustomColDescription>
+
+<CustomColDescription lang="de">Pikmin ist Nintendos Echtzeit-Strategiereihe, die darauf aufbaut, kleine pflanzenähnliche Kreaturen zu befehligen, damit sie Objekte tragen, Umwelt-Rätsel lösen und gegen Wildtiere kämpfen, alles in einer Welt, die winzig, natürlich und leicht fremdartig wirkt. Sie begann mit Pikmin (2001, GameCube), gefolgt von Pikmin 2 (2004, GameCube), und wurde später mit Pikmin 3 (2013, Wii U; 2020, Switch) sowie Pikmin 4 (2023, Switch) erweitert.
+
+Die Reihe verzweigte sich außerdem mit Hey! Pikmin (2017, Nintendo 3DS) und dem mobilen Spin-off Pikmin Bloom (2021, iOS, Android), doch ihre Identität wird weiterhin vor allem durch die Hauptspiele und deren Mischung aus Erkundung, Zeitmanagement und kreaturbasierter Strategie bestimmt. Mehr als die meisten Nintendo-Reihen fällt Pikmin dadurch auf, dass die Größe selbst Teil des Designs wird und gewöhnliche Pflanzen, Insekten und Gartenräume wie eine fremde Welt erscheinen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pikmin - это серия стратегий в реальном времени от Nintendo, построенная вокруг управления маленькими существами, похожими на растения, которые переносят предметы, решают природные головоломки и сражаются с дикой фауной в мире, кажущемся крошечным, естественным и немного странным. Она началась с Pikmin (2001, GameCube), за которой последовала Pikmin 2 (2004, GameCube), а позже серия расширилась за счёт Pikmin 3 (2013, Wii U; 2020, Switch) и Pikmin 4 (2023, Switch).
+
+Серия также разветвилась через Hey! Pikmin (2017, Nintendo 3DS) и мобильный spin-off Pikmin Bloom (2021, iOS, Android), но её идентичность по-прежнему определяется прежде всего основными играми и их сочетанием исследования, управления временем и стратегии, основанной на существах. Больше, чем многие другие серии Nintendo, Pikmin выделяется тем, что делает сам масштаб частью дизайна, превращая обычные растения, насекомых и садовые пространства в почти инопланетный мир.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pikmin to seria strategii czasu rzeczywistego od Nintendo, zbudowana wokół dowodzenia małymi roślinnymi stworzeniami, które przenoszą przedmioty, rozwiązują środowiskowe zagadki i walczą z dziką fauną w świecie wydającym się maleńki, naturalny i lekko dziwny. Zaczęła się od Pikmin (2001, GameCube), po którym ukazało się Pikmin 2 (2004, GameCube), a później seria rozwinęła się o Pikmin 3 (2013, Wii U; 2020, Switch) i Pikmin 4 (2023, Switch).
+
+Seria rozgałęziła się też dzięki Hey! Pikmin (2017, Nintendo 3DS) oraz mobilnemu spin-offowi Pikmin Bloom (2021, iOS, Android), ale jej tożsamość nadal wyznaczają głównie główne odsłony i ich połączenie eksploracji, zarządzania czasem oraz strategii opartej na stworzeniach. Bardziej niż wiele innych serii Nintendo, Pikmin wyróżnia się tym, że samą skalę czyni częścią projektu, sprawiając, że zwykłe rośliny, owady i ogrodowe przestrzenie wyglądają jak obcy świat.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pikminは、小さな植物のような生き物たちに指示を出し、物を運ばせたり、環境パズルを解かせたり、野生生物と戦わせたりするNintendoのリアルタイムストラテジーシリーズです。舞台となる世界は、とても小さく、自然に満ち、少し不思議な雰囲気を持っています。シリーズはPikmin (2001, GameCube) から始まり、Pikmin 2 (2004, GameCube)、その後Pikmin 3 (2013, Wii U; 2020, Switch) とPikmin 4 (2023, Switch) へと広がっていきました。
+
+シリーズはHey! Pikmin (2017, Nintendo 3DS) やモバイル向けスピンオフのPikmin Bloom (2021, iOS, Android) にも派生しましたが、その本質は今もなおメイン作品群にある探索、時間管理、そして生き物を使った戦略性によって定義されています。Nintendo作品の中でもPikminは、スケールそのものをデザインの一部にしている点がとくに印象的で、普通の植物や昆虫、庭の風景さえも異世界のように感じさせます。</CustomColDescription>
+
+</variables>
+</theme>

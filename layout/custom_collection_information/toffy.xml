@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Toffy</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Midas</CustomColManufacturer>
+
+<CustomColRegion>kr</CustomColRegion>
+
+<CustomColDescription>Toffy is a maze-action arcade game by Midas, built around collecting diamonds or strawberries, avoiding hazards and opening the exit to clear each stage. Toffy (1993, arcade, Midas hardware) follows the Boulder Dash style, with digging, falling objects and compact single-screen challenges.
+
+The game was followed by Super Toffy (1994, arcade, Midas hardware), an updated version with revised graphics and similar maze-based action. Both titles are obscure arcade releases, closely tied to the same collect-and-escape formula.</CustomColDescription>
+
+<CustomColDescription lang="fr">Toffy est un jeu d'arcade d'action-labyrinthe de Midas, construit autour de la collecte de diamants ou de fraises, de l'évitement des dangers et de l'ouverture de la sortie pour terminer chaque stage. Toffy (1993, arcade, Midas hardware) suit le style Boulder Dash, avec creusement, objets qui tombent et défis compacts à écran fixe.
+
+Le jeu a été suivi par Super Toffy (1994, arcade, Midas hardware), une version mise à jour avec des graphismes revus et une action de labyrinthe similaire. Les deux titres sont des sorties arcade obscures, étroitement liées à la même formule collecter et s'échapper.</CustomColDescription>
+
+<CustomColDescription lang="es">Toffy es un juego arcade de acción y laberinto de Midas, construido alrededor de recoger diamantes o fresas, evitar peligros y abrir la salida para superar cada fase. Toffy (1993, arcade, Midas hardware) sigue el estilo Boulder Dash, con excavación, objetos que caen y desafíos compactos de pantalla fija.
+
+El juego fue seguido por Super Toffy (1994, arcade, Midas hardware), una versión actualizada con gráficos revisados y una acción de laberinto similar. Ambos títulos son lanzamientos arcade oscuros, muy ligados a la misma fórmula de recoger y escapar.</CustomColDescription>
+
+<CustomColDescription lang="it">Toffy è un gioco arcade d'azione-labirinto di Midas, costruito attorno alla raccolta di diamanti o fragole, all'evitare pericoli e all'apertura dell'uscita per completare ogni stage. Toffy (1993, arcade, Midas hardware) segue lo stile Boulder Dash, con scavi, oggetti che cadono e sfide compatte a schermata fissa.
+
+Il gioco fu seguito da Super Toffy (1994, arcade, Midas hardware), una versione aggiornata con grafica rivista e simile azione labirintica. Entrambi i titoli sono uscite arcade oscure, strettamente legate alla stessa formula raccogli e fuggi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Toffy é um jogo arcade de ação e labirinto da Midas, construído em torno de recolher diamantes ou morangos, evitar perigos e abrir a saída para concluir cada fase. Toffy (1993, arcade, Midas hardware) segue o estilo Boulder Dash, com escavação, objetos que caem e desafios compactos de ecrã fixo.
+
+O jogo foi seguido por Super Toffy (1994, arcade, Midas hardware), uma versão atualizada com gráficos revistos e ação de labirinto semelhante. Ambos os títulos são lançamentos arcade obscuros, muito ligados à mesma fórmula de recolher e escapar.</CustomColDescription>
+
+<CustomColDescription lang="de">Toffy ist ein Maze-Action-Arcadespiel von Midas, aufgebaut rund um das Sammeln von Diamanten oder Erdbeeren, das Ausweichen vor Gefahren und das Öffnen des Ausgangs, um jede Stufe zu beenden. Toffy (1993, arcade, Midas hardware) folgt dem Boulder-Dash-Stil, mit Graben, fallenden Objekten und kompakten Einzelbildschirm-Herausforderungen.
+
+Dem Spiel folgte Super Toffy (1994, arcade, Midas hardware), eine aktualisierte Version mit überarbeiteter Grafik und ähnlicher labyrinthbasierter Action. Beide Titel sind obskure Arcade-Veröffentlichungen, eng verbunden mit derselben Sammeln-und-Entkommen-Formel.</CustomColDescription>
+
+<CustomColDescription lang="ru">Toffy - maze-action arcade game от Midas, построенная вокруг сбора алмазов или клубники, избегания опасностей и открытия выхода для прохождения каждого stage. Toffy (1993, arcade, Midas hardware) следует стилю Boulder Dash, с копанием, падающими объектами и компактными одноэкранными испытаниями.
+
+За игрой последовала Super Toffy (1994, arcade, Midas hardware), обновленная версия с переработанной графикой и похожим maze-based action. Оба проекта являются малоизвестными arcade-релизами, тесно связанными с той же формулой collect-and-escape.</CustomColDescription>
+
+<CustomColDescription lang="pl">Toffy to maze-action arcade game od Midas, zbudowana wokół zbierania diamentów lub truskawek, unikania zagrożeń i otwierania wyjścia, aby ukończyć każdy stage. Toffy (1993, arcade, Midas hardware) podąża za stylem Boulder Dash, z kopaniem, spadającymi obiektami i zwartymi wyzwaniami na jednym ekranie.
+
+Po grze pojawiło się Super Toffy (1994, arcade, Midas hardware), zaktualizowana wersja z poprawioną grafiką i podobną maze-based action. Oba tytuły są niejasnymi wydaniami arcade, blisko związanymi z tą samą formułą collect-and-escape.</CustomColDescription>
+
+<CustomColDescription lang="ja">ToffyはMidasによるmaze-action arcade gameで、ダイヤやイチゴを集め、危険を避け、出口を開いて各stageをクリアする構成になっている。Toffy (1993, arcade, Midas hardware)はBoulder Dash風のスタイルで、掘削、落下物、コンパクトな固定画面チャレンジを組み合わせている。
+
+続いてSuper Toffy (1994, arcade, Midas hardware)が登場し、グラフィックを更新しつつ同様のmaze-based actionを保った。どちらも同じcollect-and-escape形式に強く結び付いた、知名度の低いarcade作品である。</CustomColDescription>
+
+</variables>
+</theme>

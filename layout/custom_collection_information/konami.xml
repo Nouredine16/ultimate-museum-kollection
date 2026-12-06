@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Konami</CustomColName>
+
+<CustomColReleaseDate>1969</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Konami began in Osaka in 1969, entered arcade games in the late 1970s, and became one of Japan's major publishers through titles like Scramble (1981, arcade), Frogger (1981, arcade), Track & Field (1983, arcade) and Yie Ar Kung-Fu (1985, arcade).
+
+Its console rise was built around Castlevania (1986, NES), Contra (1987, arcade), Metal Gear (1987, MSX2), Gradius (1985, arcade) and Teenage Mutant Ninja Turtles (1989, arcade, NES), with many ports across NES, SNES, Mega Drive, PC Engine and Game Boy.
+
+Konami later expanded through sports, rhythm and horror games, including International Superstar Soccer (1994, SNES), Beatmania (1997, arcade), Dance Dance Revolution (1998, arcade), Silent Hill (1999, PlayStation) and Pro Evolution Soccer (2001, PS2). Its focus later shifted toward mobile, pachislot, fitness and selected game revivals.</CustomColDescription>
+
+<CustomColDescription lang="fr">Konami a commencé à Osaka en 1969, est entré dans le jeu d'arcade à la fin des années 1970, et est devenu l'un des grands éditeurs japonais avec des titres comme Scramble (1981, arcade), Frogger (1981, arcade), Track & Field (1983, arcade) et Yie Ar Kung-Fu (1985, arcade).
+
+Son essor sur console s'est construit autour de Castlevania (1986, NES), Contra (1987, arcade), Metal Gear (1987, MSX2), Gradius (1985, arcade) et Teenage Mutant Ninja Turtles (1989, arcade, NES), avec de nombreux portages sur NES, SNES, Mega Drive, PC Engine et Game Boy.
+
+Konami s'est ensuite développé avec les jeux de sport, de rythme et d'horreur, notamment International Superstar Soccer (1994, SNES), Beatmania (1997, arcade), Dance Dance Revolution (1998, arcade), Silent Hill (1999, PlayStation) et Pro Evolution Soccer (2001, PS2). Son activité s'est ensuite déplacée vers le mobile, le pachislot, le fitness et certaines reprises de jeux.</CustomColDescription>
+
+<CustomColDescription lang="es">Konami comenzó en Osaka en 1969, entró en los juegos arcade a finales de los años 1970, y se convirtió en uno de los grandes editores japoneses con títulos como Scramble (1981, arcade), Frogger (1981, arcade), Track & Field (1983, arcade) y Yie Ar Kung-Fu (1985, arcade).
+
+Su auge en consola se construyó alrededor de Castlevania (1986, NES), Contra (1987, arcade), Metal Gear (1987, MSX2), Gradius (1985, arcade) y Teenage Mutant Ninja Turtles (1989, arcade, NES), con muchos ports en NES, SNES, Mega Drive, PC Engine y Game Boy.
+
+Konami se expandió después con juegos de deporte, ritmo y terror, incluyendo International Superstar Soccer (1994, SNES), Beatmania (1997, arcade), Dance Dance Revolution (1998, arcade), Silent Hill (1999, PlayStation) y Pro Evolution Soccer (2001, PS2). Su enfoque se desplazó más tarde hacia móviles, pachislot, fitness y algunas recuperaciones de juegos.</CustomColDescription>
+
+<CustomColDescription lang="it">Konami iniziò a Osaka nel 1969, entrò nei giochi arcade alla fine degli anni 1970, e divenne uno dei principali editori giapponesi con titoli come Scramble (1981, arcade), Frogger (1981, arcade), Track & Field (1983, arcade) e Yie Ar Kung-Fu (1985, arcade).
+
+La sua crescita su console si costruì intorno a Castlevania (1986, NES), Contra (1987, arcade), Metal Gear (1987, MSX2), Gradius (1985, arcade) e Teenage Mutant Ninja Turtles (1989, arcade, NES), con molti port su NES, SNES, Mega Drive, PC Engine e Game Boy.
+
+Konami si espanse poi con giochi sportivi, ritmici e horror, tra cui International Superstar Soccer (1994, SNES), Beatmania (1997, arcade), Dance Dance Revolution (1998, arcade), Silent Hill (1999, PlayStation) e Pro Evolution Soccer (2001, PS2). La sua attenzione si spostò in seguito verso mobile, pachislot, fitness e alcune riprese di giochi.</CustomColDescription>
+
+<CustomColDescription lang="pt">A Konami começou em Osaka em 1969, entrou nos jogos arcade no fim dos anos 1970, e tornou-se uma das grandes editoras japonesas com títulos como Scramble (1981, arcade), Frogger (1981, arcade), Track & Field (1983, arcade) e Yie Ar Kung-Fu (1985, arcade).
+
+A sua ascensão nas consolas foi construída em torno de Castlevania (1986, NES), Contra (1987, arcade), Metal Gear (1987, MSX2), Gradius (1985, arcade) e Teenage Mutant Ninja Turtles (1989, arcade, NES), com muitos ports para NES, SNES, Mega Drive, PC Engine e Game Boy.
+
+A Konami expandiu-se depois com jogos de desporto, ritmo e terror, incluindo International Superstar Soccer (1994, SNES), Beatmania (1997, arcade), Dance Dance Revolution (1998, arcade), Silent Hill (1999, PlayStation) e Pro Evolution Soccer (2001, PS2). O seu foco mudou mais tarde para mobile, pachislot, fitness e alguns regressos de jogos.</CustomColDescription>
+
+<CustomColDescription lang="de">Konami begann 1969 in Osaka, stieg Ende der 1970er in Arcade-Spiele ein, und wurde mit Titeln wie Scramble (1981, arcade), Frogger (1981, arcade), Track & Field (1983, arcade) und Yie Ar Kung-Fu (1985, arcade) zu einem der großen japanischen Publisher.
+
+Der Aufstieg auf Konsolen entstand rund um Castlevania (1986, NES), Contra (1987, arcade), Metal Gear (1987, MSX2), Gradius (1985, arcade) und Teenage Mutant Ninja Turtles (1989, arcade, NES), mit vielen Ports für NES, SNES, Mega Drive, PC Engine und Game Boy.
+
+Konami expandierte später mit Sport-, Rhythmus- und Horrorspielen, darunter International Superstar Soccer (1994, SNES), Beatmania (1997, arcade), Dance Dance Revolution (1998, arcade), Silent Hill (1999, PlayStation) und Pro Evolution Soccer (2001, PS2). Der Fokus verlagerte sich später auf Mobile, Pachislot, Fitness und ausgewählte Wiederbelebungen von Spielen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Konami начала свою деятельность в Осаке в 1969 году, вошла в аркадные игры в конце 1970-х, и стала одним из крупных японских издателей благодаря таким играм, как Scramble (1981, arcade), Frogger (1981, arcade), Track & Field (1983, arcade) и Yie Ar Kung-Fu (1985, arcade).
+
+Рост компании на консолях строился вокруг Castlevania (1986, NES), Contra (1987, arcade), Metal Gear (1987, MSX2), Gradius (1985, arcade) и Teenage Mutant Ninja Turtles (1989, arcade, NES), с множеством портов на NES, SNES, Mega Drive, PC Engine и Game Boy.
+
+Позже Konami расширилась за счет спортивных, ритм- и хоррор-игр, включая International Superstar Soccer (1994, SNES), Beatmania (1997, arcade), Dance Dance Revolution (1998, arcade), Silent Hill (1999, PlayStation) и Pro Evolution Soccer (2001, PS2). Позже ее фокус сместился к mobile, pachislot, fitness и отдельным возвращениям игр.</CustomColDescription>
+
+<CustomColDescription lang="pl">Konami rozpoczęło działalność w Osace w 1969 roku, weszło na rynek gier arcade pod koniec lat 1970, i stało się jednym z dużych japońskich wydawców dzięki tytułom takim jak Scramble (1981, arcade), Frogger (1981, arcade), Track & Field (1983, arcade) i Yie Ar Kung-Fu (1985, arcade).
+
+Rozwój firmy na konsolach opierał się na Castlevania (1986, NES), Contra (1987, arcade), Metal Gear (1987, MSX2), Gradius (1985, arcade) i Teenage Mutant Ninja Turtles (1989, arcade, NES), z wieloma portami na NES, SNES, Mega Drive, PC Engine i Game Boy.
+
+Konami później rozwinęło się w grach sportowych, rytmicznych i horrorach, w tym International Superstar Soccer (1994, SNES), Beatmania (1997, arcade), Dance Dance Revolution (1998, arcade), Silent Hill (1999, PlayStation) i Pro Evolution Soccer (2001, PS2). Później jego uwaga przesunęła się na mobile, pachislot, fitness i wybrane powroty gier.</CustomColDescription>
+
+<CustomColDescription lang="ja">Konamiは1969年に大阪で始まり、1970年代後半にアーケードゲームへ参入し、Scramble (1981, arcade)、Frogger (1981, arcade)、Track & Field (1983, arcade)、Yie Ar Kung-Fu (1985, arcade) などで日本を代表する大手パブリッシャーの一つになった。
+
+家庭用機での成長は Castlevania (1986, NES)、Contra (1987, arcade)、Metal Gear (1987, MSX2)、Gradius (1985, arcade)、Teenage Mutant Ninja Turtles (1989, arcade, NES) を中心に築かれ、NES、SNES、Mega Drive、PC Engine、Game Boy へ多く移植された。
+
+Konamiはその後、スポーツ、リズム、ホラーゲームへ広がり、International Superstar Soccer (1994, SNES)、Beatmania (1997, arcade)、Dance Dance Revolution (1998, arcade)、Silent Hill (1999, PlayStation)、Pro Evolution Soccer (2001, PS2) などを展開した。後年はmobile、pachislot、fitness、一部ゲームの復活へ重点を移した。</CustomColDescription>
+
+</variables>
+</theme>

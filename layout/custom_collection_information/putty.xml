@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Putty</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>System 3</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Putty is System 3’s elastic platform series, built around a stretchy blue blob, cartoon animation and movement based on squashing, bouncing and reshaping. First released in 1992 on Amiga, it stood out for its fluid character animation and for turning Putty’s changing form into the core of both movement and puzzle-platform play.
+
+The collection is mainly represented by Putty / Silly Putty / Super Putty (1992-1994, Amiga, SNES, Amiga CD32) and Putty Squad (1994/2013, SNES, Amiga). Putty remains the original reference point, while Putty Squad is especially remembered for its unusual release history, having been completed in the 1990s but not properly released on Amiga until much later.</CustomColDescription>
+
+<CustomColDescription lang="fr">Putty est la série de plates-formes élastique de System 3, construite autour d’une créature bleue extensible, d’une animation cartoon et d’un gameplay fondé sur l’écrasement, les rebonds et les changements de forme. Sortie pour la première fois en 1992 sur Amiga, elle s’est distinguée par la fluidité de son animation et par le fait de faire de la forme changeante de Putty le cœur du mouvement comme du puzzle-platform.
+
+La collection est principalement représentée par Putty / Silly Putty / Super Putty (1992-1994, Amiga, SNES, Amiga CD32) et Putty Squad (1994/2013, SNES, Amiga). Putty reste le point de référence original, tandis que Putty Squad est surtout retenu pour son histoire de sortie inhabituelle, le jeu ayant été terminé dans les années 1990 sans être réellement publié sur Amiga avant bien plus tard.</CustomColDescription>
+
+<CustomColDescription lang="es">Putty es la serie de plataformas elástica de System 3, construida en torno a una criatura azul estirable, animación caricaturesca y un movimiento basado en aplastarse, rebotar y cambiar de forma. Lanzada por primera vez en 1992 para Amiga, destacó por la fluidez de su animación y por convertir la forma cambiante de Putty en el núcleo tanto del movimiento como del juego de puzzle-platform.
+
+La colección está representada principalmente por Putty / Silly Putty / Super Putty (1992-1994, Amiga, SNES, Amiga CD32) y Putty Squad (1994/2013, SNES, Amiga). Putty sigue siendo el punto de referencia original, mientras que Putty Squad es especialmente recordado por su inusual historia de lanzamiento, ya que fue terminado en los años 1990 pero no se publicó correctamente en Amiga hasta mucho después.</CustomColDescription>
+
+<CustomColDescription lang="it">Putty è la serie platform elastica di System 3, costruita attorno a una creatura blu allungabile, a un’animazione cartoon e a movimenti basati su schiacciamento, rimbalzi e cambi di forma. Pubblicata per la prima volta nel 1992 su Amiga, si distinse per la fluidità dell’animazione e per aver trasformato la forma mutevole di Putty nel cuore sia del movimento sia del puzzle-platform.
+
+La collection è rappresentata soprattutto da Putty / Silly Putty / Super Putty (1992-1994, Amiga, SNES, Amiga CD32) e Putty Squad (1994/2013, SNES, Amiga). Putty resta il punto di riferimento originale, mentre Putty Squad è ricordato soprattutto per la sua insolita storia di pubblicazione, essendo stato completato negli anni 1990 ma non realmente distribuito su Amiga fino a molto più tardi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Putty é a série de plataformas elástica da System 3, construída em torno de uma criatura azul extensível, animação cartoon e movimento baseado em esmagar, saltar e mudar de forma. Lançada pela primeira vez em 1992 para Amiga, destacou-se pela fluidez da animação e por transformar a forma mutável de Putty no centro tanto do movimento como do puzzle-platform.
+
+A coleção é representada principalmente por Putty / Silly Putty / Super Putty (1992-1994, Amiga, SNES, Amiga CD32) e Putty Squad (1994/2013, SNES, Amiga). Putty continua a ser o ponto de referência original, enquanto Putty Squad é especialmente lembrado pela sua história de lançamento invulgar, tendo sido concluído nos anos 1990 mas só lançado corretamente em Amiga muito mais tarde.</CustomColDescription>
+
+<CustomColDescription lang="de">Putty ist System 3s elastische Plattform-Reihe rund um einen dehnbaren blauen Blob, cartoonhafte Animation und Bewegungen auf Basis von Quetschen, Springen und Umformen. Die Reihe erschien erstmals 1992 auf Amiga und fiel durch ihre flüssige Figurenanimation sowie dadurch auf, dass Puttys wechselnde Form zum Kern von Bewegung und Puzzle-Platform-Gameplay wurde.
+
+Die Sammlung wird hauptsächlich durch Putty / Silly Putty / Super Putty (1992-1994, Amiga, SNES, Amiga CD32) und Putty Squad (1994/2013, SNES, Amiga) repräsentiert. Putty bleibt der ursprüngliche Bezugspunkt, während Putty Squad besonders wegen seiner ungewöhnlichen Veröffentlichungsgeschichte in Erinnerung geblieben ist, da es bereits in den 1990er Jahren fertiggestellt wurde, aber auf Amiga erst viel später richtig erschien.</CustomColDescription>
+
+<CustomColDescription lang="ru">Putty - это эластичная платформенная серия System 3, построенная вокруг тянущегося синего существа, мультяшной анимации и движения, основанного на сплющивании, прыжках и смене формы. Впервые выпущенная в 1992 году на Amiga, она выделялась плавной анимацией персонажа и тем, что изменяющаяся форма Putty стала основой как перемещения, так и puzzle-platform игрового процесса.
+
+Коллекцию в основном представляют Putty / Silly Putty / Super Putty (1992-1994, Amiga, SNES, Amiga CD32) и Putty Squad (1994/2013, SNES, Amiga). Putty остаётся исходной точкой отсчёта, а Putty Squad особенно запомнилась своей необычной историей релиза, поскольку игра была завершена ещё в 1990-х, но полноценно вышла на Amiga только значительно позже.</CustomColDescription>
+
+<CustomColDescription lang="pl">Putty to elastyczna seria platformowa od System 3, zbudowana wokół rozciągliwego niebieskiego stworka, kreskówkowej animacji i ruchu opartego na zgniataniu, odbijaniu się oraz zmienianiu kształtu. Wydana po raz pierwszy w 1992 roku na Amiga, wyróżniała się płynną animacją postaci i tym, że zmienna forma Putty stała się podstawą zarówno ruchu, jak i rozgrywki puzzle-platform.
+
+Kolekcję reprezentują głównie Putty / Silly Putty / Super Putty (1992-1994, Amiga, SNES, Amiga CD32) oraz Putty Squad (1994/2013, SNES, Amiga). Putty pozostaje pierwotnym punktem odniesienia, a Putty Squad jest szczególnie pamiętane za swoją nietypową historię wydania, ponieważ ukończono je już w latach 1990, ale na Amidze ukazało się właściwie dopiero dużo później.</CustomColDescription>
+
+<CustomColDescription lang="ja">Puttyは、伸びる青いキャラクター、カートゥーン風アニメーション、そしてつぶれる、跳ねる、形を変える動きを軸にしたSystem 3の弾力的なplatformシリーズです。1992年にAmigaで最初に発売され、滑らかなキャラクターアニメーションと、Puttyの変形能力を移動とpuzzle-platformプレイの両方の中心に据えた点で際立っていました。
+
+このコレクションを主に代表するのは、Putty / Silly Putty / Super Putty (1992-1994, Amiga, SNES, Amiga CD32) とPutty Squad (1994/2013, SNES, Amiga) です。Puttyがオリジナルの基準作であり続ける一方で、Putty Squadは、1990年代に完成していながらAmigaではずっと後になるまで正式に発売されなかったという特異な発売経緯でも特に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

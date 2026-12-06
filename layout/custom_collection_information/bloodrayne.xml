@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>BloodRayne</CustomColName>
+
+<CustomColReleaseDate>2002</CustomColReleaseDate>
+
+<CustomColManufacturer>Majesco Entertainment</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>BloodRayne is an action-horror series originally developed by Terminal Reality and first published by Majesco Entertainment, first released in 2002 on PlayStation 2, Xbox, GameCube, and Windows.
+
+The series includes BloodRayne (2002), BloodRayne 2 (2004), and the side-scrolling spin-off BloodRayne: Betrayal (2011). Later remastered versions such as BloodRayne: Terminal Cut, BloodRayne 2: Terminal Cut, and the console releases BloodRayne: Revamped and BloodRayne 2: Revamped brought the series back to modern platforms including PlayStation 4, PlayStation 5, Xbox One, Xbox Series, and Nintendo Switch.</CustomColDescription>
+
+<CustomColDescription lang="pl">BloodRayne to seria gier akcji z elementami horroru, pierwotnie stworzona przez Terminal Reality i po raz pierwszy wydana przez Majesco Entertainment, zapoczątkowana w 2002 roku na PlayStation 2, Xbox, GameCube i Windows.
+
+Seria obejmuje BloodRayne (2002), BloodRayne 2 (2004) oraz poboczną grę side-scrolling BloodRayne: Betrayal (2011). Późniejsze remastery, takie jak BloodRayne: Terminal Cut, BloodRayne 2: Terminal Cut oraz konsolowe wydania BloodRayne: Revamped i BloodRayne 2: Revamped, przywróciły serię na współczesne platformy.</CustomColDescription>
+
+<CustomColDescription lang="ru">BloodRayne - это серия action-horror игр, изначально созданная Terminal Reality и впервые изданная Majesco Entertainment, начавшаяся в 2002 году на PlayStation 2, Xbox, GameCube и Windows.
+
+В серию входят BloodRayne (2002), BloodRayne 2 (2004) и сайд-скроллинговый спин-офф BloodRayne: Betrayal (2011). Более поздние переиздания, такие как BloodRayne: Terminal Cut, BloodRayne 2: Terminal Cut, а также консольные версии BloodRayne: Revamped и BloodRayne 2: Revamped, вернули серию на современные платформы.</CustomColDescription>
+
+<CustomColDescription lang="es">BloodRayne es una serie de acción y horror desarrollada originalmente por Terminal Reality y publicada por primera vez por Majesco Entertainment, lanzada en 2002 para PlayStation 2, Xbox, GameCube y Windows.
+
+La serie incluye BloodRayne (2002), BloodRayne 2 (2004) y el spin-off lateral BloodRayne: Betrayal (2011). Remasterizaciones posteriores como BloodRayne: Terminal Cut, BloodRayne 2: Terminal Cut y las versiones de consola BloodRayne: Revamped y BloodRayne 2: Revamped devolvieron la serie a plataformas modernas.</CustomColDescription>
+
+<CustomColDescription lang="de">BloodRayne ist eine action-horror-spielreihe, die ursprünglich von Terminal Reality entwickelt und zuerst von Majesco Entertainment veröffentlicht wurde. Der erste Teil erschien 2002 für PlayStation 2, Xbox, GameCube und Windows.
+
+Zur Serie gehören BloodRayne (2002), BloodRayne 2 (2004) und das seitlich scrollende Spin-off BloodRayne: Betrayal (2011). Spätere Neuauflagen wie BloodRayne: Terminal Cut, BloodRayne 2: Terminal Cut sowie die Konsolenversionen BloodRayne: Revamped und BloodRayne 2: Revamped brachten die Reihe auf moderne Plattformen zurück.</CustomColDescription>
+
+<CustomColDescription lang="fr">BloodRayne est une série de jeux d’action-horreur développée à l’origine par Terminal Reality et d’abord publiée par Majesco Entertainment, sortie en 2002 sur PlayStation 2, Xbox, GameCube et Windows.
+
+La série comprend BloodRayne (2002), BloodRayne 2 (2004) et le spin-off en défilement horizontal BloodRayne: Betrayal (2011). Des versions remasterisées comme BloodRayne: Terminal Cut, BloodRayne 2: Terminal Cut, ainsi que les sorties consoles BloodRayne: Revamped et BloodRayne 2: Revamped, ont ramené la série sur les plateformes modernes.</CustomColDescription>
+
+<CustomColDescription lang="it">BloodRayne è una serie action-horror originariamente sviluppata da Terminal Reality e pubblicata per la prima volta da Majesco Entertainment, uscita nel 2002 su PlayStation 2, Xbox, GameCube e Windows.
+
+La serie include BloodRayne (2002), BloodRayne 2 (2004) e lo spin-off a scorrimento laterale BloodRayne: Betrayal (2011). Rimasterizzazioni successive come BloodRayne: Terminal Cut, BloodRayne 2: Terminal Cut e le versioni console BloodRayne: Revamped e BloodRayne 2: Revamped hanno riportato la serie sulle piattaforme moderne.</CustomColDescription>
+
+<CustomColDescription lang="pt">BloodRayne é uma série de ação e horror originalmente desenvolvida pela Terminal Reality e publicada pela primeira vez pela Majesco Entertainment, lançada em 2002 para PlayStation 2, Xbox, GameCube e Windows.
+
+A série inclui BloodRayne (2002), BloodRayne 2 (2004) e o spin-off lateral BloodRayne: Betrayal (2011). Remasterizações posteriores como BloodRayne: Terminal Cut, BloodRayne 2: Terminal Cut e os lançamentos para consoles BloodRayne: Revamped e BloodRayne 2: Revamped trouxeram a série de volta às plataformas modernas.</CustomColDescription>
+
+<CustomColDescription lang="nl">BloodRayne is een actie-horrorreeks die oorspronkelijk werd ontwikkeld door Terminal Reality en voor het eerst werd uitgegeven door Majesco Entertainment, met een eerste release in 2002 op PlayStation 2, Xbox, GameCube en Windows.
+
+De serie omvat BloodRayne (2002), BloodRayne 2 (2004) en de side-scrolling spin-off BloodRayne: Betrayal (2011). Latere remasters zoals BloodRayne: Terminal Cut, BloodRayne 2: Terminal Cut en de consoleversies BloodRayne: Revamped en BloodRayne 2: Revamped brachten de reeks terug naar moderne platforms.</CustomColDescription>
+
+<CustomColDescription lang="ja">BloodRayneは、Terminal Realityが開発し、Majesco Entertainmentが最初に発売したアクションホラーゲームシリーズで、2002年にPlayStation 2、Xbox、GameCube、Windowsで初めて登場しました。
+
+シリーズにはBloodRayne（2002年）、BloodRayne 2（2004年）、そして横スクロール型スピンオフのBloodRayne: Betrayal（2011年）が含まれます。後年にはBloodRayne: Terminal Cut、BloodRayne 2: Terminal Cut、さらにBloodRayne: RevampedとBloodRayne 2: Revampedといった移植・リマスター版によって、現代のプラットフォームへ再展開されました。</CustomColDescription>
+
+</variables>
+</theme>

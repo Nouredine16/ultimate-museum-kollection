@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>Taito (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1973</AutoColReleaseDate>
+
+<AutoColManufacturer>Taito Corporation</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>Taito (Arcade) is a Japanese developer and manufacturer that became one of the defining arcade companies from the 1970s onward. Its early catalogue included Soccer (1973), Western Gun / Gun Fight (1975), Speed Race (1974), Space Invaders (1978), Lunar Rescue (1979) and Space Chaser (1979).
+
+The company shaped the golden age with titles such as Phoenix (1980, licensed), Qix (1981), Jungle King / Jungle Hunt (1982), Elevator Action (1983), Chack’n Pop (1983), The Fairyland Story (1985), Bubble Bobble (1986), Arkanoid (1986) and Rastan / Rastan Saga (1987).
+
+Taito continued strongly into the late 1980s and 1990s with Operation Wolf (1987), New Zealand Story (1988), Chase H.Q. (1988), Darius II / Sagaia (1989), Liquid Kids / Mizubaku Daibouken (1990), Growl / Runark (1990), Metal Black (1991), Puzzle Bobble / Bust-A-Move (1994) and RayForce / Gunlock (1994).
+
+Its arcade hardware included boards such as Taito SJ System, Taito B System, F2 System, F3 System, Z System and later PC-based Type X platforms. Taito became a subsidiary of Square Enix in 2005, while its arcade legacy remains tied to Space Invaders, Bubble Bobble, Darius, light-gun games, puzzle titles and dedicated amusement machines.</AutoColDescription>
+
+<AutoColDescription lang="fr">Taito (Arcade) est un développeur et fabricant japonais devenu l’une des sociétés arcade majeures à partir des années 1970. Son premier catalogue inclut Soccer (1973), Western Gun / Gun Fight (1975), Speed Race (1974), Space Invaders (1978), Lunar Rescue (1979) et Space Chaser (1979).
+
+La société marqua l’âge d’or avec des titres comme Phoenix (1980, sous licence), Qix (1981), Jungle King / Jungle Hunt (1982), Elevator Action (1983), Chack’n Pop (1983), The Fairyland Story (1985), Bubble Bobble (1986), Arkanoid (1986) et Rastan / Rastan Saga (1987).
+
+Taito resta très actif à la fin des années 1980 et dans les années 1990 avec Operation Wolf (1987), New Zealand Story (1988), Chase H.Q. (1988), Darius II / Sagaia (1989), Liquid Kids / Mizubaku Daibouken (1990), Growl / Runark (1990), Metal Black (1991), Puzzle Bobble / Bust-A-Move (1994) et RayForce / Gunlock (1994).
+
+Son hardware arcade inclut des cartes comme Taito SJ System, Taito B System, F2 System, F3 System, Z System et plus tard les plateformes Type X basées sur PC. Taito devint une filiale de Square Enix en 2005, tandis que son héritage arcade reste lié à Space Invaders, Bubble Bobble, Darius, aux jeux au pistolet optique, aux puzzles et aux machines d’amusement dédiées.</AutoColDescription>
+
+<AutoColDescription lang="es">Taito (Arcade) es un desarrollador y fabricante japonés que se convirtió en una de las compañías arcade definitorias desde los años 1970. Su catálogo inicial incluyó Soccer (1973), Western Gun / Gun Fight (1975), Speed Race (1974), Space Invaders (1978), Lunar Rescue (1979) y Space Chaser (1979).
+
+La compañía marcó la edad dorada con títulos como Phoenix (1980, con licencia), Qix (1981), Jungle King / Jungle Hunt (1982), Elevator Action (1983), Chack’n Pop (1983), The Fairyland Story (1985), Bubble Bobble (1986), Arkanoid (1986) y Rastan / Rastan Saga (1987).
+
+Taito continuó con fuerza a finales de los años 1980 y en los años 1990 con Operation Wolf (1987), New Zealand Story (1988), Chase H.Q. (1988), Darius II / Sagaia (1989), Liquid Kids / Mizubaku Daibouken (1990), Growl / Runark (1990), Metal Black (1991), Puzzle Bobble / Bust-A-Move (1994) y RayForce / Gunlock (1994).
+
+Su hardware arcade incluyó placas como Taito SJ System, Taito B System, F2 System, F3 System, Z System y posteriores plataformas Type X basadas en PC. Taito se convirtió en subsidiaria de Square Enix en 2005, mientras su legado arcade sigue ligado a Space Invaders, Bubble Bobble, Darius, juegos de pistola óptica, títulos de puzzle y máquinas amusement dedicadas.</AutoColDescription>
+
+<AutoColDescription lang="it">Taito (Arcade) è uno sviluppatore e produttore giapponese che divenne una delle compagnie arcade più rappresentative dagli anni 1970 in poi. Il suo primo catalogo includeva Soccer (1973), Western Gun / Gun Fight (1975), Speed Race (1974), Space Invaders (1978), Lunar Rescue (1979) e Space Chaser (1979).
+
+La compagnia plasmò l’età d’oro con titoli come Phoenix (1980, su licenza), Qix (1981), Jungle King / Jungle Hunt (1982), Elevator Action (1983), Chack’n Pop (1983), The Fairyland Story (1985), Bubble Bobble (1986), Arkanoid (1986) e Rastan / Rastan Saga (1987).
+
+Taito continuò con forza tra la fine degli anni 1980 e gli anni 1990 con Operation Wolf (1987), New Zealand Story (1988), Chase H.Q. (1988), Darius II / Sagaia (1989), Liquid Kids / Mizubaku Daibouken (1990), Growl / Runark (1990), Metal Black (1991), Puzzle Bobble / Bust-A-Move (1994) e RayForce / Gunlock (1994).
+
+Il suo hardware arcade includeva schede come Taito SJ System, Taito B System, F2 System, F3 System, Z System e successive piattaforme Type X basate su PC. Taito divenne una sussidiaria di Square Enix nel 2005, mentre la sua eredità arcade resta legata a Space Invaders, Bubble Bobble, Darius, giochi light-gun, puzzle e macchine amusement dedicate.</AutoColDescription>
+
+<AutoColDescription lang="pt">Taito (Arcade) é uma desenvolvedora e fabricante japonesa que se tornou uma das empresas arcade definidoras a partir dos anos 1970. Seu catálogo inicial incluiu Soccer (1973), Western Gun / Gun Fight (1975), Speed Race (1974), Space Invaders (1978), Lunar Rescue (1979) e Space Chaser (1979).
+
+A empresa moldou a era dourada com títulos como Phoenix (1980, licenciado), Qix (1981), Jungle King / Jungle Hunt (1982), Elevator Action (1983), Chack’n Pop (1983), The Fairyland Story (1985), Bubble Bobble (1986), Arkanoid (1986) e Rastan / Rastan Saga (1987).
+
+A Taito continuou forte no fim dos anos 1980 e nos anos 1990 com Operation Wolf (1987), New Zealand Story (1988), Chase H.Q. (1988), Darius II / Sagaia (1989), Liquid Kids / Mizubaku Daibouken (1990), Growl / Runark (1990), Metal Black (1991), Puzzle Bobble / Bust-A-Move (1994) e RayForce / Gunlock (1994).
+
+Seu hardware arcade incluiu placas como Taito SJ System, Taito B System, F2 System, F3 System, Z System e posteriores plataformas Type X baseadas em PC. A Taito tornou-se subsidiária da Square Enix em 2005, enquanto seu legado arcade permanece ligado a Space Invaders, Bubble Bobble, Darius, jogos de pistola óptica, títulos de puzzle e máquinas amusement dedicadas.</AutoColDescription>
+
+<AutoColDescription lang="de">Taito (Arcade) ist ein japanischer Entwickler und Hersteller, der ab den 1970er Jahren zu einem der prägenden Arcade-Unternehmen wurde. Der frühe Katalog umfasste Soccer (1973), Western Gun / Gun Fight (1975), Speed Race (1974), Space Invaders (1978), Lunar Rescue (1979) und Space Chaser (1979).
+
+Das Unternehmen prägte die goldene Ära mit Titeln wie Phoenix (1980, lizenziert), Qix (1981), Jungle King / Jungle Hunt (1982), Elevator Action (1983), Chack’n Pop (1983), The Fairyland Story (1985), Bubble Bobble (1986), Arkanoid (1986) und Rastan / Rastan Saga (1987).
+
+Taito blieb Ende der 1980er und in den 1990er Jahren stark mit Operation Wolf (1987), New Zealand Story (1988), Chase H.Q. (1988), Darius II / Sagaia (1989), Liquid Kids / Mizubaku Daibouken (1990), Growl / Runark (1990), Metal Black (1991), Puzzle Bobble / Bust-A-Move (1994) und RayForce / Gunlock (1994).
+
+Die Arcade-Hardware umfasste Boards wie Taito SJ System, Taito B System, F2 System, F3 System, Z System und später PC-basierte Type X-Plattformen. Taito wurde 2005 eine Tochtergesellschaft von Square Enix, während sein Arcade-Erbe mit Space Invaders, Bubble Bobble, Darius, Light-gun-Spielen, Puzzle-Titeln und dedizierten Amusement-Maschinen verbunden bleibt.</AutoColDescription>
+
+<AutoColDescription lang="ru">Taito (Arcade) - японский разработчик и производитель, ставший одной из определяющих arcade-компаний с 1970-х годов. Ранний каталог включал Soccer (1973), Western Gun / Gun Fight (1975), Speed Race (1974), Space Invaders (1978), Lunar Rescue (1979) и Space Chaser (1979).
+
+Компания сформировала золотую эпоху такими играми, как Phoenix (1980, licensed), Qix (1981), Jungle King / Jungle Hunt (1982), Elevator Action (1983), Chack’n Pop (1983), The Fairyland Story (1985), Bubble Bobble (1986), Arkanoid (1986) и Rastan / Rastan Saga (1987).
+
+Taito продолжала активно работать в конце 1980-х и 1990-х с Operation Wolf (1987), New Zealand Story (1988), Chase H.Q. (1988), Darius II / Sagaia (1989), Liquid Kids / Mizubaku Daibouken (1990), Growl / Runark (1990), Metal Black (1991), Puzzle Bobble / Bust-A-Move (1994) и RayForce / Gunlock (1994).
+
+Ее arcade hardware включала платы Taito SJ System, Taito B System, F2 System, F3 System, Z System и более поздние PC-based Type X platforms. Taito стала дочерней компанией Square Enix в 2005 году, а ее arcade-наследие связано с Space Invaders, Bubble Bobble, Darius, light-gun games, puzzle titles и dedicated amusement machines.</AutoColDescription>
+
+<AutoColDescription lang="pl">Taito (Arcade) to japoński deweloper i producent, który od lat 1970 stał się jedną z definiujących firm arcade. Wczesny katalog obejmował Soccer (1973), Western Gun / Gun Fight (1975), Speed Race (1974), Space Invaders (1978), Lunar Rescue (1979) i Space Chaser (1979).
+
+Firma ukształtowała złotą erę dzięki tytułom takim jak Phoenix (1980, licencjonowane), Qix (1981), Jungle King / Jungle Hunt (1982), Elevator Action (1983), Chack’n Pop (1983), The Fairyland Story (1985), Bubble Bobble (1986), Arkanoid (1986) i Rastan / Rastan Saga (1987).
+
+Taito kontynuowało mocno pod koniec lat 1980 i w latach 1990 dzięki Operation Wolf (1987), New Zealand Story (1988), Chase H.Q. (1988), Darius II / Sagaia (1989), Liquid Kids / Mizubaku Daibouken (1990), Growl / Runark (1990), Metal Black (1991), Puzzle Bobble / Bust-A-Move (1994) i RayForce / Gunlock (1994).
+
+Jego hardware arcade obejmował płyty takie jak Taito SJ System, Taito B System, F2 System, F3 System, Z System oraz późniejsze platformy Type X oparte na PC. Taito stało się spółką zależną Square Enix w 2005 roku, a jego dziedzictwo arcade pozostaje związane z Space Invaders, Bubble Bobble, Darius, light-gun games, puzzle titles i dedicated amusement machines.</AutoColDescription>
+
+<AutoColDescription lang="ja">Taito (Arcade)は、1970年代以降、アーケードを代表する企業の一つとなった日本の開発会社兼メーカーです。初期カタログにはSoccer (1973)、Western Gun / Gun Fight (1975)、Speed Race (1974)、Space Invaders (1978)、Lunar Rescue (1979)、Space Chaser (1979)があります。
+
+同社はPhoenix (1980, licensed)、Qix (1981)、Jungle King / Jungle Hunt (1982)、Elevator Action (1983)、Chack’n Pop (1983)、The Fairyland Story (1985)、Bubble Bobble (1986)、Arkanoid (1986)、Rastan / Rastan Saga (1987)などで黄金期を形作りました。
+
+Taitoは1980年代後半から1990年代にもOperation Wolf (1987)、New Zealand Story (1988)、Chase H.Q. (1988)、Darius II / Sagaia (1989)、Liquid Kids / Mizubaku Daibouken (1990)、Growl / Runark (1990)、Metal Black (1991)、Puzzle Bobble / Bust-A-Move (1994)、RayForce / Gunlock (1994)で強い存在感を維持しました。
+
+アーケードhardwareにはTaito SJ System、Taito B System、F2 System、F3 System、Z System、後期のPC-based Type X platformsなどが含まれます。Taitoは2005年にSquare Enixの子会社となり、そのアーケード遺産はSpace Invaders、Bubble Bobble、Darius、light-gun games、puzzle titles、dedicated amusement machinesに結びついています。</AutoColDescription>
+
+</variables>
+</theme>

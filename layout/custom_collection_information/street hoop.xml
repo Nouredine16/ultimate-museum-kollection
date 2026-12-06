@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Street Hoop / Dunk Dream / Street Slam</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Data East</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Street Hoop is Data East’s street basketball line for Neo-Geo, known as Dunk Dream in Japan and Street Slam in North America. It began with Street Hoop / Dunk Dream / Street Slam (1994, arcade on Neo-Geo, Neo Geo AES, Neo Geo CD), built around fast 3-on-3 matches, exaggerated dunks and an arcade style closer to NBA Jam than to simulation.
+
+More than a large franchise, the series is mainly defined by that single game and its regional variants, with different city or country presentations depending on the version. It remains notable as the only dedicated basketball title in the Neo-Geo library and as one of Data East’s best-known sports arcade releases.</CustomColDescription>
+
+<CustomColDescription lang="fr">Street Hoop est la lignée de basket de rue de Data East sur Neo-Geo, connue au Japon sous le nom de Dunk Dream et en Amérique du Nord sous celui de Street Slam. Elle a commencé avec Street Hoop / Dunk Dream / Street Slam (1994, arcade sur Neo-Geo, Neo Geo AES, Neo Geo CD), construit autour de matchs rapides en 3 contre 3, de dunks exagérés et d’un style arcade plus proche de NBA Jam que de la simulation.
+
+Plus qu’une grande franchise, la série reste surtout définie par ce jeu unique et par ses variantes régionales, avec des présentations de villes ou de pays différentes selon la version. Elle reste notable comme le seul véritable jeu de basket de la ludothèque Neo-Geo et comme l’une des sorties sportives arcade les plus connues de Data East.</CustomColDescription>
+
+<CustomColDescription lang="es">Street Hoop es la línea de baloncesto callejero de Data East para Neo-Geo, conocida como Dunk Dream en Japón y Street Slam en Norteamérica. Comenzó con Street Hoop / Dunk Dream / Street Slam (1994, arcade en Neo-Geo, Neo Geo AES, Neo Geo CD), construido alrededor de partidos rápidos de 3 contra 3, mates exagerados y un estilo arcade más cercano a NBA Jam que a la simulación.
+
+Más que una gran franquicia, la serie queda definida sobre todo por ese único juego y sus variantes regionales, con presentaciones de ciudades o países diferentes según la versión. Sigue siendo notable como el único título de baloncesto propiamente dicho dentro del catálogo de Neo-Geo y como uno de los lanzamientos deportivos arcade más conocidos de Data East.</CustomColDescription>
+
+<CustomColDescription lang="it">Street Hoop è la linea di basket da strada di Data East per Neo-Geo, conosciuta in Giappone come Dunk Dream e in Nord America come Street Slam. Iniziň con Street Hoop / Dunk Dream / Street Slam (1994, arcade su Neo-Geo, Neo Geo AES, Neo Geo CD), costruito attorno a partite rapide 3 contro 3, schiacciate esagerate e a uno stile arcade più vicino a NBA Jam che alla simulazione.
+
+Più che una grande franchise, la serie resta definita soprattutto da quel singolo gioco e dalle sue varianti regionali, con presentazioni di città o paesi differenti a seconda della versione. Rimane notevole come unico vero titolo di basket nella libreria Neo-Geo e come una delle uscite sportive arcade più conosciute di Data East.</CustomColDescription>
+
+<CustomColDescription lang="pt">Street Hoop é a linha de basquetebol de rua da Data East para Neo-Geo, conhecida como Dunk Dream no Japão e Street Slam na América do Norte. Começou com Street Hoop / Dunk Dream / Street Slam (1994, arcade em Neo-Geo, Neo Geo AES, Neo Geo CD), construído em torno de partidas rápidas de 3 contra 3, afundanços exagerados e um estilo arcade mais próximo de NBA Jam do que da simulação.
+
+Mais do que uma grande franquia, a série é sobretudo definida por esse jogo único e pelas suas variantes regionais, com apresentações de cidades ou países diferentes conforme a versão. Continua notável por ser o único verdadeiro título de basquetebol da biblioteca Neo-Geo e por ser um dos lançamentos desportivos arcade mais conhecidos da Data East.</CustomColDescription>
+
+<CustomColDescription lang="de">Street Hoop ist Data Easts Street-Basketball-Reihe für Neo-Geo, die in Japan als Dunk Dream und in Nordamerika als Street Slam bekannt ist. Sie begann mit Street Hoop / Dunk Dream / Street Slam (1994, Arcade auf Neo-Geo, Neo Geo AES, Neo Geo CD) und setzt auf schnelle 3-gegen-3-Spiele, übertriebene Dunks und einen Arcade-Stil, der näher an NBA Jam als an Simulation liegt.
+
+Mehr als eine große Franchise wird die Reihe vor allem durch dieses einzelne Spiel und seine regionalen Varianten definiert, mit je nach Version unterschiedlichen Stadt- oder Länderpräsentationen. Es bleibt bemerkenswert als der einzige dedizierte Basketball-Titel in der Neo-Geo-Bibliothek und als eine der bekanntesten Sport-Arcade-Veröffentlichungen von Data East.</CustomColDescription>
+
+<CustomColDescription lang="ru">Street Hoop - это линейка уличного баскетбола Data East для Neo-Geo, известная в Японии как Dunk Dream, а в Северной Америке как Street Slam. Она началась с Street Hoop / Dunk Dream / Street Slam (1994, arcade на Neo-Geo, Neo Geo AES, Neo Geo CD), построенной вокруг быстрых матчей 3 на 3, преувеличенных данков и аркадного стиля, который ближе к NBA Jam, чем к симуляции.
+
+Больше чем крупная франшиза, серия определяется прежде всего этой одной игрой и её региональными вариантами, с разной подачей городов или стран в зависимости от версии. Она остаётся примечательной как единственный полноценный баскетбольный тайтл в библиотеке Neo-Geo и как один из самых известных спортивных аркадных релизов Data East.</CustomColDescription>
+
+<CustomColDescription lang="pl">Street Hoop to seria ulicznej koszykówki od Data East na Neo-Geo, znana w Japonii jako Dunk Dream, a w Ameryce Północnej jako Street Slam. Zaczęła się od Street Hoop / Dunk Dream / Street Slam (1994, arcade na Neo-Geo, Neo Geo AES, Neo Geo CD), zbudowanego wokół szybkich meczów 3 na 3, przesadzonych wsadów i arcade’owego stylu bliższego NBA Jam niż symulacji.
+
+Bardziej niż duża franczyza, serię definiuje przede wszystkim ta jedna gra i jej regionalne warianty, z różną prezentacją miast lub krajów zależnie od wersji. Pozostaje ona godna uwagi jako jedyny pełnoprawny tytuł koszykarski w bibliotece Neo-Geo i jako jedna z najbardziej znanych sportowych gier arcade od Data East.</CustomColDescription>
+
+<CustomColDescription lang="ja">Street Hoopは、Neo-Geo向けのData East製ストリートバスケットボール作品で、日本ではDunk Dream、北米ではStreet Slamの名で知られています。Street Hoop / Dunk Dream / Street Slam (1994, arcade on Neo-Geo, Neo Geo AES, Neo Geo CD) から始まり、3対3の高速試合、大げさなダンク、そしてシミュレーションよりNBA Jamに近いアーケードスタイルを軸にしています。
+
+大きなフランチャイズというより、このシリーズは主にこの単独作品とその地域別バージョンによって特徴づけられます。バージョンによって都市や国の演出が異なり、Neo-Geoライブラリの中で唯一の本格的なバスケットボール作品であること、そしてData Eastの代表的なスポーツアーケード作品のひとつであることでも知られています。</CustomColDescription>
+
+</variables>
+</theme>

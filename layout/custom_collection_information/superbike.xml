@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Superbike / SBK</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>eu</CustomColRegion>
+
+<CustomColDescription>Superbike is the official Superbike World Championship racing line, built around licensed riders, real tracks and a balance between simulation handling and accessible speed. Its foundation is Superbike World Championship (1999, Windows), Superbike 2000 (2000, Windows) and Superbike 2001 (2001, Windows).
+
+The series returned in a broader multi-platform form with SBK-07: Superbike World Championship (2007, PS2, PSP), SBK-08: Superbike World Championship (2008, PS2, PS3, PSP, Xbox 360, Windows) and SBK-09: Superbike World Championship (2009, PS2, PS3, PSP, Xbox 360, Windows).
+
+It reached its best-known modern stretch with SBK X: Superbike World Championship (2010, PS3, Xbox 360, Windows), SBK 2011, SBK Generations and the later revival SBK 22 (2022, PS5, PS4, Xbox Series X|S, Xbox One, Windows). Across these games, Superbike stayed focused on the WorldSBK license rather than arcade-style bike racing.</CustomColDescription>
+
+<CustomColDescription lang="fr">Superbike est la série officielle de course du Superbike World Championship, construite autour de pilotes sous licence, de circuits réels et d’un équilibre entre pilotage orienté simulation et vitesse accessible. Sa base repose sur Superbike World Championship (1999, Windows), Superbike 2000 (2000, Windows) et Superbike 2001 (2001, Windows).
+
+La série est revenue sous une forme multi-plateforme plus large avec SBK-07: Superbike World Championship (2007, PS2, PSP), SBK-08: Superbike World Championship (2008, PS2, PS3, PSP, Xbox 360, Windows) et SBK-09: Superbike World Championship (2009, PS2, PS3, PSP, Xbox 360, Windows).
+
+Elle a connu sa période moderne la plus marquante avec SBK X: Superbike World Championship (2010, PS3, Xbox 360, Windows), SBK 2011, SBK Generations et le retour plus récent SBK 22 (2022, PS5, PS4, Xbox Series X|S, Xbox One, Windows). À travers ces jeux, Superbike est resté centré sur la licence WorldSBK plutôt que sur une course moto de style arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">Superbike es la línea oficial de carreras del Superbike World Championship, construida alrededor de pilotos con licencia, circuitos reales y un equilibrio entre conducción de simulación y velocidad accesible. Su base la forman Superbike World Championship (1999, Windows), Superbike 2000 (2000, Windows) y Superbike 2001 (2001, Windows).
+
+La serie regresó en una forma multiplataforma más amplia con SBK-07: Superbike World Championship (2007, PS2, PSP), SBK-08: Superbike World Championship (2008, PS2, PS3, PSP, Xbox 360, Windows) y SBK-09: Superbike World Championship (2009, PS2, PS3, PSP, Xbox 360, Windows).
+
+Alcanzó su etapa moderna más conocida con SBK X: Superbike World Championship (2010, PS3, Xbox 360, Windows), SBK 2011, SBK Generations y el regreso posterior SBK 22 (2022, PS5, PS4, Xbox Series X|S, Xbox One, Windows). A lo largo de estos juegos, Superbike siguió centrado en la licencia WorldSBK más que en la carrera de motos de estilo arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">Superbike è la linea ufficiale di corse del Superbike World Championship, costruita attorno a piloti con licenza, circuiti reali e un equilibrio tra guida simulativa e velocità accessibile. Le sue basi sono Superbike World Championship (1999, Windows), Superbike 2000 (2000, Windows) e Superbike 2001 (2001, Windows).
+
+La serie tornò in una forma multipiattaforma più ampia con SBK-07: Superbike World Championship (2007, PS2, PSP), SBK-08: Superbike World Championship (2008, PS2, PS3, PSP, Xbox 360, Windows) e SBK-09: Superbike World Championship (2009, PS2, PS3, PSP, Xbox 360, Windows).
+
+Ha raggiunto la sua fase moderna più nota con SBK X: Superbike World Championship (2010, PS3, Xbox 360, Windows), SBK 2011, SBK Generations e il ritorno più recente SBK 22 (2022, PS5, PS4, Xbox Series X|S, Xbox One, Windows). Attraverso questi giochi, Superbike è rimasto centrato sulla licenza WorldSBK più che sulle corse motociclistiche in stile arcade.</CustomColDescription>
+
+<CustomColDescription lang="pt">Superbike é a linha oficial de corridas do Superbike World Championship, construída em torno de pilotos licenciados, pistas reais e um equilíbrio entre condução de simulação e velocidade acessível. A sua base é formada por Superbike World Championship (1999, Windows), Superbike 2000 (2000, Windows) e Superbike 2001 (2001, Windows).
+
+A série regressou numa forma multi-plataforma mais ampla com SBK-07: Superbike World Championship (2007, PS2, PSP), SBK-08: Superbike World Championship (2008, PS2, PS3, PSP, Xbox 360, Windows) e SBK-09: Superbike World Championship (2009, PS2, PS3, PSP, Xbox 360, Windows).
+
+Atingiu a sua fase moderna mais conhecida com SBK X: Superbike World Championship (2010, PS3, Xbox 360, Windows), SBK 2011, SBK Generations e o regresso posterior SBK 22 (2022, PS5, PS4, Xbox Series X|S, Xbox One, Windows). Ao longo destes jogos, Superbike manteve-se centrado na licença WorldSBK, mais do que nas corridas de motos em estilo arcade.</CustomColDescription>
+
+<CustomColDescription lang="de">Superbike ist die offizielle Rennspielreihe zur Superbike World Championship, aufgebaut auf lizenzierten Fahrern, realen Strecken und einem Gleichgewicht zwischen simulationsnaher Steuerung und zugänglicher Geschwindigkeit. Ihr Fundament bilden Superbike World Championship (1999, Windows), Superbike 2000 (2000, Windows) und Superbike 2001 (2001, Windows).
+
+Die Reihe kehrte in breiterer plattformübergreifender Form mit SBK-07: Superbike World Championship (2007, PS2, PSP), SBK-08: Superbike World Championship (2008, PS2, PS3, PSP, Xbox 360, Windows) und SBK-09: Superbike World Championship (2009, PS2, PS3, PSP, Xbox 360, Windows) zurück.
+
+Ihre bekannteste moderne Phase erreichte sie mit SBK X: Superbike World Championship (2010, PS3, Xbox 360, Windows), SBK 2011, SBK Generations und der späteren Rückkehr SBK 22 (2022, PS5, PS4, Xbox Series X|S, Xbox One, Windows). Über diese Spiele hinweg blieb Superbike auf die WorldSBK-Lizenz statt auf Arcade-Motorradrennen fokussiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Superbike - это официальная гоночная серия по Superbike World Championship, построенная вокруг лицензированных гонщиков, реальных трасс и баланса между симуляционным управлением и доступной скоростью. Её основу составляют Superbike World Championship (1999, Windows), Superbike 2000 (2000, Windows) и Superbike 2001 (2001, Windows).
+
+Позже серия вернулась в более широкой мультиплатформенной форме с SBK-07: Superbike World Championship (2007, PS2, PSP), SBK-08: Superbike World Championship (2008, PS2, PS3, PSP, Xbox 360, Windows) и SBK-09: Superbike World Championship (2009, PS2, PS3, PSP, Xbox 360, Windows).
+
+Наиболее заметного современного этапа она достигла с SBK X: Superbike World Championship (2010, PS3, Xbox 360, Windows), SBK 2011, SBK Generations и более поздним возвращением SBK 22 (2022, PS5, PS4, Xbox Series X|S, Xbox One, Windows). Во всех этих играх Superbike оставалась сосредоточенной на лицензии WorldSBK, а не на аркадных мотогонках.</CustomColDescription>
+
+<CustomColDescription lang="pl">Superbike to oficjalna seria wyścigowa Superbike World Championship, oparta na licencjonowanych zawodnikach, prawdziwych torach i równowadze między prowadzeniem zbliżonym do symulacji a przystępną prędkością. Jej fundament stanowią Superbike World Championship (1999, Windows), Superbike 2000 (2000, Windows) i Superbike 2001 (2001, Windows).
+
+Seria powróciła później w szerszej formie wieloplatformowej wraz z SBK-07: Superbike World Championship (2007, PS2, PSP), SBK-08: Superbike World Championship (2008, PS2, PS3, PSP, Xbox 360, Windows) i SBK-09: Superbike World Championship (2009, PS2, PS3, PSP, Xbox 360, Windows).
+
+Najbardziej znany nowoczesny etap osiągnęła dzięki SBK X: Superbike World Championship (2010, PS3, Xbox 360, Windows), SBK 2011, SBK Generations oraz późniejszemu powrotowi SBK 22 (2022, PS5, PS4, Xbox Series X|S, Xbox One, Windows). Na przestrzeni tych gier Superbike pozostało skupione na licencji WorldSBK, a nie na zręcznościowych wyścigach motocykli.</CustomColDescription>
+
+<CustomColDescription lang="ja">Superbikeは、ライセンスされたライダー、実在するコース、そしてsimulation寄りの操作と遊びやすいスピード感のバランスを軸にした、Superbike World Championship公式のレースシリーズです。その基盤となるのはSuperbike World Championship (1999, Windows)、Superbike 2000 (2000, Windows)、Superbike 2001 (2001, Windows) です。
+
+シリーズはその後、SBK-07: Superbike World Championship (2007, PS2, PSP)、SBK-08: Superbike World Championship (2008, PS2, PS3, PSP, Xbox 360, Windows)、SBK-09: Superbike World Championship (2009, PS2, PS3, PSP, Xbox 360, Windows) によって、より広いmulti-platform展開で戻ってきました。
+
+その現代的な代表期は、SBK X: Superbike World Championship (2010, PS3, Xbox 360, Windows)、SBK 2011、SBK Generations、そして後年の復活作SBK 22 (2022, PS5, PS4, Xbox Series X|S, Xbox One, Windows) へと続きました。これらの作品を通して、Superbikeはarcade styleのバイクレースではなく、WorldSBKライセンスに焦点を当て続けました。</CustomColDescription>
+
+</variables>
+</theme>

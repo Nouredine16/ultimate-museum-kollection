@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Vertical Arcade (TATE Mode)</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Arcade Verticale (Mode TATE)</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Arcade Vertical (Modo TATE)</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Arcade Verticale (Modalità TATE)</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Arcade Vertical (Modo TATE)</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Vertikale Arcade (TATE-Modus)</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Вертикальная Аркада (Режим TATE)</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Pionowa Arcade (Tryb TATE)</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">縦画面アーケード（TATEモード）</AutoColName>
+
+<AutoColDescription>Vertical-view arcade games are games where the action takes place from top to bottom, offering an ideal perspective for shoot'em ups, racing games and some run and gun games. This format gives a better view of the terrain and promotes fast, fluid gameplay. Very popular in the 80s and 90s, these games are known for their progressive difficulty and high replayability.</AutoColDescription>
+
+<AutoColDescription lang="fr">Les jeux d’arcade à vue verticale sont des jeux où l’action se déroule de haut en bas, offrant une perspective idéale pour les shoot’em up, les jeux de course et certains run and gun. Ce format permet une meilleure vue du terrain et favorise un gameplay rapide et fluide. Très populaires dans les années 80 et 90, ces jeux sont connus pour leur difficulté progressive et leur forte rejouabilité.</AutoColDescription>
+
+<AutoColDescription lang="es">Los juegos arcade de vista vertical son juegos donde la acción se desarrolla de arriba hacia abajo, ofreciendo una perspectiva ideal para shoot’em ups, juegos de carreras y algunos run and gun. Este formato ofrece una mejor visión del terreno y favorece una jugabilidad rápida y fluida. Muy populares en los años 80 y 90, estos juegos son conocidos por su dificultad progresiva y alta rejugabilidad.</AutoColDescription>
+
+<AutoColDescription lang="de">Vertikal ausgerichtete Arcade-Spiele sind Spiele, bei denen die Action von oben nach unten verläuft und eine ideale Perspektive für Shoot’em-ups, Rennspiele und einige Run-and-Gun-Spiele bietet. Dieses Format ermöglicht eine bessere Übersicht über das Spielfeld und fördert ein schnelles, flüssiges Gameplay. In den 80er- und 90er-Jahren sehr beliebt, sind diese Spiele für ihren steigenden Schwierigkeitsgrad und ihre hohe Wiederspielbarkeit bekannt.</AutoColDescription>
+
+<AutoColDescription lang="it">I giochi arcade a visuale verticale sono giochi in cui l’azione si svolge dall’alto verso il basso, offrendo una prospettiva ideale per gli shoot’em up, i giochi di corse e alcuni run and gun. Questo formato offre una migliore visione del terreno e favorisce un gameplay rapido e fluido. Molto popolari negli anni '80 e '90, questi giochi sono noti per la loro difficoltà progressiva e l’elevata rigiocabilità.</AutoColDescription>
+
+<AutoColDescription lang="pt">Os jogos arcade de visão vertical são jogos em que a ação ocorre de cima para baixo, oferecendo uma perspectiva ideal para shoot’em ups, jogos de corrida e alguns run and gun. Este formato proporciona uma melhor visão do terreno e promove uma jogabilidade rápida e fluida. Muito populares nas décadas de 80 e 90, esses jogos são conhecidos por sua dificuldade progressiva e alta rejogabilidade.</AutoColDescription>
+
+<AutoColDescription lang="ru">Аркадные игры с вертикальным видом — это игры, в которых действие происходит сверху вниз, предлагая идеальную перспективу для shoot’em up, гоночных игр и некоторых run and gun. Такой формат обеспечивает лучший обзор игрового поля и способствует быстрому и плавному игровому процессу. Очень популярные в 80-х и 90-х годах, эти игры известны своей возрастающей сложностью и высокой реиграбельностью.</AutoColDescription>
+
+<AutoColDescription lang="pl">Gry arcade z widokiem pionowym to gry, w których akcja toczy się z góry na dół, oferując idealną perspektywę dla shoot’em upów, gier wyścigowych i niektórych run and gun. Taki format zapewnia lepszy widok terenu i sprzyja szybkiej, płynnej rozgrywce. Bardzo popularne w latach 80. i 90., gry te znane są z rosnącego poziomu trudności i wysokiej regrywalności.</AutoColDescription>
+
+<AutoColDescription lang="nl">Verticale arcadegames zijn spellen waarbij de actie van boven naar beneden verloopt, wat een ideale weergave biedt voor shoot’em ups, racegames en sommige run and gun-spellen. Dit formaat geeft een beter overzicht van het speelveld en bevordert snelle en vloeiende gameplay. Ze waren zeer populair in de jaren 80 en 90 en staan bekend om hun oplopende moeilijkheidsgraad en hoge herspeelbaarheid.</AutoColDescription>
+
+<AutoColDescription lang="ja">縦スクロールのアーケードゲームは、画面上から下へとアクションが進行するゲームで、シューティングゲーム、レースゲーム、そして一部のランアンドガンに最適な視点を提供します。この形式はフィールド全体を把握しやすく、素早く滑らかなゲームプレイを促進します。1980年代から1990年代にかけて非常に人気があり、難易度が徐々に上がることと高いリプレイ性で知られています。</AutoColDescription>
+
+</variables>
+</theme>

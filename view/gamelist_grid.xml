@@ -1,0 +1,1807 @@
+<theme>
+<formatVersion>7</formatVersion>
+<view name="grid">
+
+
+	<!-- ========= -->
+	<!-- GRID AREA -->
+	<!-- ========= -->
+	<imagegrid name="gamegrid">
+		<origin>0 0</origin>
+		<pos>0.022 0.200</pos>
+		<size>0.956 0.724</size>
+		<zIndex>3</zIndex>
+		<centerSelection>false</centerSelection>
+		<padding>0 0 0 0</padding>
+		<scrollbarColor>949292</scrollbarColor>
+		<scrollbarSize>0.004</scrollbarSize>
+		<scrollbarCorner>0.49</scrollbarCorner>
+		<scrollbarAlignment>outer left</scrollbarAlignment>
+		<imageSource>thumbnail</imageSource>
+
+		<autoLayout if="${var_GameListViewBoxart}=='portrait'" ifSubset="gl_GridViewSizeBox:big">5 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='portrait'" ifSubset="gl_GridViewSizeBox:big">0.01 0.015</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='portrait'" ifSubset="gl_GridViewSizeBox:medium">6 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='portrait'" ifSubset="gl_GridViewSizeBox:medium">0.006 0.01</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='portrait'" ifSubset="gl_GridViewSizeBox:small">6 3</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='portrait'" ifSubset="gl_GridViewSizeBox:small">0.006 0.008</margin>
+
+
+		<autoLayout if="${var_GameListViewBoxart}=='square'" ifSubset="gl_GridViewSizeBox:big">4 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='square'" ifSubset="gl_GridViewSizeBox:big">0.015 0.015</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='square'" ifSubset="gl_GridViewSizeBox:medium">5 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='square'" ifSubset="gl_GridViewSizeBox:medium">0.008 0.012</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='square'" ifSubset="gl_GridViewSizeBox:small">7 3</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='square'" ifSubset="gl_GridViewSizeBox:small">0.006 0.008</margin>
+
+
+		<autoLayout if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:big">6 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:big">0.006 0.008</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:medium">7 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:medium">0.006 0.008</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:small">10 3</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:small">0.006 0.008</margin>
+
+
+		<autoLayout if="${var_GameListViewBoxart}=='landscape'" ifSubset="gl_GridViewSizeBox:big">4 2</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='landscape'" ifSubset="gl_GridViewSizeBox:big">0.01 0.015</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='landscape'" ifSubset="gl_GridViewSizeBox:medium">5 3</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='landscape'" ifSubset="gl_GridViewSizeBox:medium">0.005 0.008</margin>
+
+		<autoLayout if="${var_GameListViewBoxart}=='landscape'" ifSubset="gl_GridViewSizeBox:small">5 4</autoLayout>
+		<margin     if="${var_GameListViewBoxart}=='landscape'" ifSubset="gl_GridViewSizeBox:small">0.005 0.008</margin>
+
+
+		<itemTemplate>
+			<image name="box">
+				<path>{game:thumbnail}</path>
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.5</pos>
+				<maxSize>1 1</maxSize>
+				<scale>0.85</scale>
+				<zIndex>1</zIndex>
+				<visible>!{game:folder}</visible>
+
+				<shader>
+					<path>${themePath}/art/ui/shader/all_in_one.glsl</path>
+					<cornerRadius>0</cornerRadius>
+					<borderSize>0.005</borderSize>
+					<borderColor>000000</borderColor>
+					<innerShadowSize>0.02</innerShadowSize>
+					<innerShadowColor>00000090</innerShadowColor>
+					<outerShadowSize>0.015</outerShadowSize>
+					<outerShadowColor>00000090</outerShadowColor>
+					<dotEnabled>false</dotEnabled>
+					<crtEnabled>false</crtEnabled>
+					<gamma>1</gamma>
+					<shaderSaturation>1</shaderSaturation>
+				</shader>
+
+				<storyboard event="activate">
+					<animation property="scale" from="0.85" to="0.97" begin="" duration="350" mode="bump"/>
+				</storyboard>
+				<storyboard event="deactivate">
+					<animation property="scale" from="0.97" to="0.85"/>
+				</storyboard>	
+			</image>
+
+	<!-- User Parent Folder in Group : ..  > >  {system:subSystems} &gt; 1 &amp;&amp; contains( '..',{game:path}) &amp;&amp;  !contains({game:collection:group}, {system:theme})  -->
+	<!-- User Folder in Group              > > (({system:subSystems} &gt; 1) &amp;&amp; contains({game:path}, {system:theme}) &amp;&amp; !contains({game:system:theme}, '-')) -->
+			<!-- FOLDER -->
+			<image name="SystemFolder" if="${system.manufacturer} != 'Collections'">
+				<path>${themePath}/art/ui/element/folder.png</path>
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.5</pos>
+				<maxSize>1 1</maxSize>
+				<scale>0.80</scale>
+				<zIndex>1</zIndex>
+				<visible>{game:folder} &amp;&amp;
+						(
+							( empty({game:system:group}) &amp;&amp; {game:system:subSystems}=='1' &amp;&amp; '{game:collection:subSystems}' != '{game:system:subSystems}' ) ||
+							( contains({system:subSystems}, '1') &amp;&amp; !empty({system:group}) ) ||
+							(({system:subSystems} &gt; 1) &amp;&amp; contains({game:path}, {system:theme}) &amp;&amp; !contains({game:system:theme}, '-')) ||
+							({system:subSystems} &gt; 1 &amp;&amp; contains( '..',{game:path}) &amp;&amp;  !contains({game:collection:group}, {system:theme}))
+						)
+				</visible>
+				<storyboard event="activate">
+					<animation property="scale" from="0.80" to="1" begin="" duration="350" mode="bump"/>
+				</storyboard>
+				<storyboard event="deactivate">
+					<animation property="scale" from="1" to="0.80"/>
+				</storyboard>	
+			</image>
+
+			<image name="SystemGroupFolder" if="${system.manufacturer} != 'Collections'">
+				<path>${themePath}/art/ui/element/folder.png</path>
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.5</pos>
+				<maxSize>1 1</maxSize>
+				<scale>0.80</scale>
+				<saturation>0</saturation>
+				<color>5B9CEA</color>
+				<zIndex>1</zIndex>
+				<visible>{game:folder} &amp;&amp; !empty({game:collection:theme})</visible>
+				<storyboard event="activate">
+					<animation property="scale" from="0.80" to="1" begin="" duration="350" mode="bump"/>
+				</storyboard>
+				<storyboard event="deactivate">
+					<animation property="scale" from="1" to="0.80"/>
+				</storyboard>	
+			</image>
+
+			<image name="AutoColFolder" if="${system.manufacturer} == 'Collections'">
+				<path>${themePath}/art/ui/element/folder.png</path>
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.5</pos>
+				<maxSize>1 1</maxSize>
+				<scale>0.80</scale>
+				<color>50C878</color>
+				<zIndex>1</zIndex>
+				<visible>{game:folder} &amp;&amp; {game:system:hardwareType}=='auto collection'</visible>
+				<storyboard event="activate">
+					<animation property="scale" from="0.80" to="1" begin="" duration="350" mode="bump"/>
+				</storyboard>
+				<storyboard event="deactivate">
+					<animation property="scale" from="1" to="0.80"/>
+				</storyboard>	
+			</image>
+
+			<image name="CustomColFolder" if="${system.manufacturer} == 'Collections'">
+				<path>${themePath}/art/ui/element/folder.png</path>
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.5</pos>
+				<maxSize>1 1</maxSize>
+				<scale>0.80</scale>
+				<saturation>0</saturation>
+				<color>A9A9A9</color>
+				<zIndex>1</zIndex>
+				<visible>{game:folder} &amp;&amp; {game:system:hardwareType}=='custom collection'</visible>
+				<storyboard event="activate">
+					<animation property="scale" from="0.80" to="1" begin="" duration="350" mode="bump"/>
+				</storyboard>
+				<storyboard event="deactivate">
+					<animation property="scale" from="1" to="0.80"/>
+				</storyboard>	
+			</image>
+
+			<image name="MarqueeSystem" if="${system.manufacturer} != 'Collections'">
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.54</pos>
+				<maxSize>0.64 0.29</maxSize>
+				<zIndex>2</zIndex>
+				<path>firstfile(
+									"${themePath}/art/system/logo/" + {game:system:theme} + "-w.svg",
+									"${themePath}/art/system/logo/" + {game:system:theme} + "-w.png",
+									"${themePath}/art/system/logo/" + {game:system:theme} + ".svg",
+									"${themePath}/art/system/logo/" + {game:system:theme} + ".png"
+							)
+				</path>
+				<visible>{game:folder} &amp;&amp; !empty({game:system:group})</visible>
+				<storyboard event="activate">
+					<animation property="scale" from="1" to="1.2" begin="" duration="350" mode="bump"/>
+				</storyboard>
+				<storyboard event="deactivate">
+					<animation property="scale" from="1.2" to="1"/>
+				</storyboard>	
+			</image>
+
+			<image name="MarqueeSystemAutoCol" if="${system.manufacturer} == 'Collections'">
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.54</pos>
+				<maxSize>0.64 0.29</maxSize>
+				<zIndex>2</zIndex>
+				<path>firstfile(
+									"${themePath}/art/auto-collection/logo/"   + {game:system:theme} + "-w.svg",
+									"${themePath}/art/auto-collection/logo/"   + {game:system:theme} + "-w.png",
+									"${themePath}/art/auto-collection/logo/"   + {game:system:theme} + ".svg",
+									"${themePath}/art/auto-collection/logo/"   + {game:system:theme} + ".png",
+									"${themePath}/art/system/logo/"            + {game:system:theme} + "-w.svg",
+									"${themePath}/art/system/logo/"            + {game:system:theme} + "-w.png",
+									"${themePath}/art/system/logo/"            + {game:system:theme} + ".svg",
+									"${themePath}/art/system/logo/"            + {game:system:theme} + ".png",
+									"${themePath}/art/custom-collection/logo/" + {game:system:theme} + "-w.svg",
+									"${themePath}/art/custom-collection/logo/" + {game:system:theme} + "-w.png",
+									"${themePath}/art/custom-collection/logo/" + {game:system:theme} + ".svg",
+									"${themePath}/art/custom-collection/logo/" + {game:system:theme} + ".png"
+								)
+				</path>
+				<visible>{game:folder} &amp;&amp; {game:system:hardwareType}=='auto collection' &amp;&amp; {game:path}!='..'</visible>
+				<storyboard event="activate">
+					<animation property="scale" from="1" to="1.2" begin="" duration="350" mode="bump"/>
+				</storyboard>
+				<storyboard event="deactivate">
+					<animation property="scale" from="1.2" to="1"/>
+				</storyboard>	
+			</image>
+
+			<image name="MarqueeSystemCustomCol" if="${system.manufacturer} == 'Collections'">
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.54</pos>
+				<maxSize>0.64 0.29</maxSize>
+				<zIndex>2</zIndex>
+				<path>firstfile(
+									"${themePath}/art/custom-collection/logo/" + ({game:system:theme}).lower() + "-w.svg",
+									"${themePath}/art/custom-collection/logo/" + ({game:system:theme}).lower() + "-w.png",
+									"${themePath}/art/custom-collection/logo/" + ({game:system:theme}).lower() + ".svg",
+									"${themePath}/art/custom-collection/logo/" + ({game:system:theme}).lower() + ".png",
+									"${themePath}/art/system/logo/"            + ({game:system:theme}).lower() + "-w.svg",
+									"${themePath}/art/system/logo/"            + ({game:system:theme}).lower() + "-w.png",
+									"${themePath}/art/system/logo/"            + ({game:system:theme}).lower() + ".svg",
+									"${themePath}/art/system/logo/"            + ({game:system:theme}).lower() + ".png",
+									"${themePath}/art/auto-collection/logo/"   + ({game:system:theme}).lower() + "-w.svg",
+									"${themePath}/art/auto-collection/logo/"   + ({game:system:theme}).lower() + "-w.png",
+									"${themePath}/art/auto-collection/logo/"   + ({game:system:theme}).lower() + ".svg",
+									"${themePath}/art/auto-collection/logo/"   + ({game:system:theme}).lower() + ".png"
+								)
+				</path>
+				<visible>{game:folder} &amp;&amp; {game:system:hardwareType}=='custom collection' &amp;&amp; {game:path}!='..'</visible>
+				<storyboard event="activate">
+					<animation property="scale" from="1" to="1.2" begin="" duration="350" mode="bump"/>
+				</storyboard>
+				<storyboard event="deactivate">
+					<animation property="scale" from="1.2" to="1"/>
+				</storyboard>	
+			</image>
+
+
+			<text name="SystemFolderName">
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.87</pos>
+				<size>0.8 0.20</size>
+				<text>{game:path}!='..' ? (empty('{collection:theme}') ? {game:name} : {game:system:fullName}) : '..'</text>
+				<fontPath>${themePath}/font/Gilroy-Bold.ttf</fontPath>
+				<alignment>center</alignment>
+				<verticalAlignment>center</verticalAlignment>			
+				<fontSize>0.021</fontSize>
+				<lineSpacing>1.1</lineSpacing>
+				<color>FFFFFF</color>
+				<glowColor>000000aa</glowColor>
+				<glowSize>2</glowSize>
+				<glowOffset>1.3 1.3</glowOffset>
+				<zIndex>1</zIndex>
+				<visible>{game:folder}</visible>
+				<storyboard event="activate">
+					<animation property="color" from="FFFFFF" to="F9E24D"/>
+				</storyboard>
+				<storyboard event="deactivate">
+					<animation property="color" from="F9E24D" to="FFFFFF"/>
+				</storyboard>	
+			</text>
+
+
+			<image name="IconReturn">
+				<path>${themePath}/art/ui/element/return.png</path>
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.55</pos>
+				<maxSize>1 1</maxSize>
+				<scale>0.30</scale>
+				<zIndex>2</zIndex>
+				<visible>{game:folder} &amp;&amp; {game:path} == '..'</visible>
+				<storyboard event="activate">
+					<animation property="scale" from="0.30" to="0.40" begin="" duration="350" mode="bump"/>
+				</storyboard>
+				<storyboard event="deactivate">
+					<animation property="scale" from="0.40" to="0.30"/>
+				</storyboard>
+			</image>
+
+			<!-- DEFAULT MEDIA -->
+			<image name="DefaultMedia">
+				<path>firstfile(
+									"${themePath}/art/system/media/" + {game:system:theme} + "-solo.png",
+									"${themePath}/art/system/media/" + {game:system:theme} + ".png",
+									"${themePath}/art/system/media/default.png"
+							   )
+				</path>
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.40</pos>
+				<maxSize>1 1</maxSize>
+				<scale>0.67</scale>
+				<zIndex>1</zIndex>
+				<visible>!{game:folder} &amp;&amp; !exists({game:thumbnail})</visible>
+				<storyboard event="activate">
+					<animation property="scale" from="0.67" to="0.77" begin="" duration="350" mode="bump"/>
+				</storyboard>
+				<storyboard event="deactivate">
+					<animation property="scale" from="0.77" to="0.67"/>
+				</storyboard>	
+			</image>
+
+			<text name="DisplayIfThumbnailNotExist">
+				<fontPath>${themePath}/font/Gilroy-Bold.ttf</fontPath>
+				<text>{game:nameShort}.Upper()</text>
+				<origin>0.5 0.5</origin>
+				<pos>0.5 0.885</pos>
+				<size>0.9 0.19</size>
+
+				<fontSize if="${var_GameListViewBoxart}=='portrait'"      ifSubset="gl_GridViewSizeBox:big">0.017</fontSize>
+				<fontSize if="${var_GameListViewBoxart}=='portrait'"      ifSubset="gl_GridViewSizeBox:medium">0.015</fontSize>
+				<fontSize if="${var_GameListViewBoxart}=='portrait'"      ifSubset="gl_GridViewSizeBox:small">0.013</fontSize>
+
+				<fontSize if="${var_GameListViewBoxart}=='square'"        ifSubset="gl_GridViewSizeBox:big|medium">0.017</fontSize>
+				<fontSize if="${var_GameListViewBoxart}=='square'"        ifSubset="gl_GridViewSizeBox:small">0.013</fontSize>
+
+				<fontSize if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:big|medium">0.015</fontSize>
+				<fontSize if="${var_GameListViewBoxart}=='portrait_slim'" ifSubset="gl_GridViewSizeBox:small">0.012</fontSize>
+
+				<fontSize if="${var_GameListViewBoxart}=='landscape'"     ifSubset="gl_GridViewSizeBox:big">0.017</fontSize>
+				<fontSize if="${var_GameListViewBoxart}=='landscape'"     ifSubset="gl_GridViewSizeBox:medium|small">0.013</fontSize>
+
+				<alignment>center</alignment>
+				<verticalAlignment>center</verticalAlignment>
+				<lineSpacing>1.1</lineSpacing>
+				<color>FFFFFF</color>
+				<glowColor>000000aa</glowColor>
+				<glowSize>1.8</glowSize>
+				<glowOffset>1.3 1.3</glowOffset>
+				<zIndex>2</zIndex>
+				<visible>!{game:folder} &amp;&amp; !exists({game:thumbnail})</visible>
+				<storyboard event="activate">
+					<animation property="color" from="FFFFFF" to="F9E24D"/>
+				</storyboard>
+				<storyboard event="deactivate">
+					<animation property="color" from="F9E24D" to="FFFFFF"/>
+				</storyboard>	
+			</text>
+
+			<image name="GridSelector">
+					<path>${themePath}/art/ui/element/${var_GridViewCursorStyle}.png</path>
+					<origin>1 1</origin>
+					<pos>0.95 0.95</pos>
+					<maxSize>0.35 0.34</maxSize>
+					<linearSmooth>true</linearSmooth>
+					<opacity>0</opacity>
+					<zIndex>3</zIndex>
+					<storyboard event="activate">
+						<animation property="opacity" from="0" to="1"/>
+						<animation property="color" to="${var_GridViewCursorColor}"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="opacity" from="1" to="0"/>
+					</storyboard>
+			</image>
+
+			<image name="IconFavorites">
+					<path>${themePath}/resources/fontoverrides/F006.png</path>
+					<origin>0 0</origin>
+					<pos>0.015 0.01</pos>
+					<maxSize>1 1</maxSize>
+					<scale>0.15</scale>
+					<linearSmooth>true</linearSmooth>
+					<zIndex>3</zIndex>
+					<visible>!{game:folder} &amp;&amp; {game:favorite}</visible>
+			</image>
+		</itemTemplate>
+	</imagegrid>
+
+
+
+	<!-- =========== -->
+	<!-- SYSTEM LOGO -->
+	<!-- =========== -->
+	<container name="Container_SystemLogo">
+		<pos>0.145 0.100</pos>
+		<size>0.250 0.170370</size>
+	</container>
+
+
+
+	<!-- ==================== -->
+	<!-- GAME LOGO BACKGROUND -->
+	<!-- ==================== -->
+	<container name="containerGameLogo">
+		<origin>0.5 0.5</origin>
+		<pos>0.855 0.100</pos>
+		<size>0.250 0.170370</size>
+		<zIndex>3</zIndex>
+
+		<image name="Background">
+			<path>${themePath}/art/ui/element/black.png</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<size>1 1</size>
+			<padding>0.015444 0.023810 0.015444 0.023810</padding>
+			<roundCorners>0.030</roundCorners>
+			<opacity>0.5</opacity>
+			<opacity>${var_LogoBackgroundOpaActivate}</opacity>
+			<zIndex>1</zIndex>
+		</image>
+
+		<ninepatch name="Frame">
+			<origin>0 0</origin>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<path>${themePath}/art/ui/element/frame.png</path>
+			<zIndex>3</zIndex>
+		</ninepatch>
+	</container>
+
+
+
+	<!-- ========= -->
+	<!-- GAME LOGO -->
+	<!-- ========= -->
+	<image name="Marquee, MarqueeBackFolder, MarqueeGameCol, MarqueeSystemAutoCol, MarqueeSystemCustomCol" extra="true">
+		<pos>0.855 0.100</pos>
+		<maxSize>0.220 0.130</maxSize>
+	</image>
+
+
+
+	<!-- ==================== -->
+	<!-- GAMELIST STATS PANEL -->
+	<!-- ==================== -->
+	<container name="Container_SystemStatsPanel_Landscape">
+		<origin>0.5 0.5</origin>
+		<pos>0.5 0.100</pos>
+		<size>0.420 0.170370</size>
+		<zIndex>3</zIndex>
+
+		<image name="Statistical_Panel_BackGround">
+			<path>${themePath}/art/ui/element/bar.png</path>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<zIndex>1</zIndex>
+		</image>
+
+		<rectangle name="Statistical_Panel_Border">
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<color>00000000</color>
+			<borderColor>${var_InterfaceLineColor}</borderColor>
+			<borderSize>5</borderSize>
+			<zIndex>2</zIndex>
+		</rectangle>
+
+		<!-- border-info-middle_name -->
+		<image name="border-info-middle_name">
+			<origin>0.5 0.5</origin>
+			<pos>0.357 0.260870</pos>
+			<size>0.658 0.005435</size>
+			<path>${themePath}/art/ui/element/space.png</path>
+			<color>5B9CEA</color>
+			<zIndex>2</zIndex>
+		</image>
+
+		<!-- border-info-middle_icon -->
+		<image name="border-info-middle_game_info">
+			<origin>0.5 0.5</origin>
+			<path>${themePath}/art/ui/element/space.png</path>
+			<color>5B9CEA</color>
+			<pos>0.845 0.260870</pos>
+			<size>0.26 0.005435</size>
+			<zIndex>2</zIndex>
+		</image>
+
+
+		<!-- =========== -->
+		<!-- SYSTEM ICON -->
+		<!-- =========== -->
+		<image name="systemIcon" if="${system.manufacturer} != 'Collections'">
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.380</pos>
+			<maxSize>0.04 0.17</maxSize>
+			<zIndex>3</zIndex>
+			<path>firstfile(
+							"${themePath}/art/system/icon/" + {game:system:theme} + "-${NeoGeoMVS}.png",
+							"${themePath}/art/system/icon/" + {game:system:theme} + "-${region}.png",
+							"${themePath}/art/system/icon/" + {game:system:theme} + ".png",
+							"${themePath}/art/system/icon/default.png"
+						   )
+			</path>
+			<visible>
+						({game:system:subSystems}=='1' &amp;&amp; '{game:collection:subSystems}' != '{game:system:subSystems}')                              ||
+						(({system:subSystems} &gt; 1) &amp;&amp; contains({game:path}, {system:theme}) &amp;&amp; !contains({game:system:theme}, '-'))       ||
+						(({system:subSystems} &gt; 1) &amp;&amp; contains( '..',{game:path}) &amp;&amp;  !contains({game:collection:group}, {system:theme}))	
+			</visible>
+		</image>
+
+		<image name="systemIconGrp">
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.380</pos>
+			<maxSize>0.04 0.17</maxSize>
+			<zIndex>3</zIndex>
+			<path>firstfile(
+							"${themePath}/art/system/icon/" + {game:system:theme} + "-${region}.png",
+							"${themePath}/art/system/icon/" + {game:system:theme} + ".png",
+							"${themePath}/art/system/icon/default.png"
+						   )
+			</path>
+			<visible>!empty({game:collection:theme}) &amp;&amp; !contains( '..',{game:path}) &amp;&amp; !{system:collection}</visible>
+		</image>
+
+		<image name="systemIconTwoPoints">
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.380</pos>
+			<maxSize>0.04 0.17</maxSize>
+			<zIndex>3</zIndex>
+			<path>firstfile(
+							"${themePath}/art/system/icon/" + {game:collection:theme} + "-${region}.png",
+							"${themePath}/art/system/icon/" + {game:collection:theme} + ".png",
+							"${themePath}/art/system/icon/" + {game:system:theme}     + ".png",
+							"${themePath}/art/system/icon/default.png"
+						   )
+			</path>
+			<visible>{game:folder} &amp;&amp; !empty({game:collection:theme}) &amp;&amp; contains( '..',{game:path}) &amp;&amp; !{system:collection}</visible>
+		</image>
+
+
+		<image name="IconColFolder">
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.380</pos>
+			<maxSize>0.04 0.17</maxSize>
+			<zIndex>3</zIndex>
+			<path>firstfile(
+							"${themePath}/art/auto-collection/icon/"   + ({game:system:theme}).lower() + ".png",
+							"${themePath}/art/custom-collection/icon/" + ({game:system:theme}).lower() + ".png"
+						   )
+			</path>
+			<visible>{game:folder} &amp;&amp; {system:collection} </visible>
+		</image>
+
+		<image name="IconColGame">
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.380</pos>
+			<maxSize>0.04 0.17</maxSize>
+			<zIndex>3</zIndex>
+			<path>firstfile(
+						"${themePath}/art/auto-collection/icon/"   + ({collection:theme}).lower() + ".png",
+						"${themePath}/art/custom-collection/icon/" + ({collection:theme}).lower() + ".png"
+				   )
+			</path>
+			<visible>!{game:folder} &amp;&amp; {system:collection} </visible>
+		</image>
+
+
+		<image name="AutoCollectionIconDefault">
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.380</pos>
+			<maxSize>0.04 0.17</maxSize>
+			<zIndex>3</zIndex>
+			<color>50C878</color>
+			<path>${themePath}/art/system/icon/default.png</path>
+			<visible>
+					{game:folder}                                                                                &amp;&amp;
+					contains({game:system:hardwareType}, "auto collection")                                      &amp;&amp; 
+					!exists("${themePath}/art/auto-collection/icon/"   +  {game:system:theme}          + ".png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/icon/" + ({game:system:theme}).lower() + ".png")
+			</visible>
+		</image>
+
+		<image name="AutoCollectionIconDefaultGame">
+			<path>${themePath}/art/system/icon/default.png</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.380</pos>
+			<maxSize>0.04 0.17</maxSize>
+			<zIndex>3</zIndex>
+			<color>50C878</color>
+			<visible>
+					!{game:folder}                                                                    &amp;&amp;
+					contains({collection:hardwareType}, "auto collection")                            &amp;&amp; 
+					!exists("${themePath}/art/auto-collection/icon/"   + {collection:theme} + ".png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/icon/" + {collection:theme} + ".png")
+			</visible>
+		</image>
+
+
+		<image name="CustomCollectionIconDefault">
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.380</pos>
+			<maxSize>0.04 0.17</maxSize>
+			<zIndex>3</zIndex>
+			<color>A9A9A9</color>
+			<saturation>0</saturation>
+			<path>${themePath}/art/system/icon/default.png</path>
+			<visible>
+					{game:folder}                                                                                &amp;&amp;
+					contains({game:system:hardwareType}, "custom collection")                                    &amp;&amp; 
+					!exists("${themePath}/art/auto-collection/icon/"   + ({game:system:theme}).lower() + ".png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/icon/" + ({game:system:theme}).lower() + ".png")
+			</visible>
+		</image>
+
+		<image name="CustomCollectionIconDefaultGame">
+			<path>${themePath}/art/system/icon/default.png</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.380</pos>
+			<maxSize>0.04 0.17</maxSize>
+			<zIndex>3</zIndex>
+			<color>A9A9A9</color>
+			<saturation>0</saturation>
+			<visible>
+					!{game:folder}                                                                              &amp;&amp;
+					contains({collection:hardwareType}, "custom collection")                                    &amp;&amp; 
+					!exists("${themePath}/art/auto-collection/icon/"   + ({collection:theme}).lower() + ".png") &amp;&amp;
+					!exists("${themePath}/art/custom-collection/icon/" + ({collection:theme}).lower() + ".png")
+			</visible>
+		</image>
+
+		<text name="SystemName" if="${system.manufacturer} != 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:fullName}</text>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.380</pos>
+			<size>0.190 0.160</size>
+			<lineSpacing>1</lineSpacing>
+			<fontSize>0.021</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>
+						( empty({game:system:group}) &amp;&amp; {game:system:subSystems}=='1' &amp;&amp; '{game:collection:subSystems}' != '{game:system:subSystems}' ) ||
+						( contains({system:subSystems}, '1') &amp;&amp; !empty({system:group}) )
+			</visible>
+		</text>
+
+		<text name="systemNameGrp" if="${system.manufacturer} != 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.380</pos>
+			<size>0.190 0.160</size>
+			<color>FFFFFF</color>
+			<lineSpacing>1</lineSpacing>
+			<fontSize>0.021</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<text>contains( '..',{game:path}) ? {game:collection:fullName} : {game:system:fullName}</text>
+			<visible> !empty({game:collection:theme}) </visible>
+		</text>
+
+		<text name="systemNameTwoPoints" if="${system.manufacturer} != 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.380</pos>
+			<size>0.190 0.160</size>
+			<color>FFFFFF</color>
+			<lineSpacing>1</lineSpacing>
+			<fontSize>0.021</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<text>{game:system:fullName}</text>
+			<visible>{system:subSystems} &gt; 1 &amp;&amp; contains({game:path}, {system:theme}) &amp;&amp; !contains({game:collection:subSystems}, {game:system:subSystems}) </visible>
+		</text>
+
+		<text name="SystemNameParentFolder" if="${system.manufacturer} != 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.380</pos>
+			<size>0.190 0.160</size>
+			<color>FFFFFF</color>
+			<lineSpacing>1</lineSpacing>
+			<fontSize>0.021</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<text>{game:system:fullName}</text>
+			<visible>{system:subSystems} &gt; 1 &amp;&amp; contains( '..',{game:path}) &amp;&amp;  !contains({game:collection:group}, {system:theme}) </visible>
+		</text>
+
+		<text name="systemNameAutoColFoler" if="${system.manufacturer} == 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.380</pos>
+			<size>0.190 0.160</size>
+			<color>FFFFFF</color>
+			<lineSpacing>1</lineSpacing>
+			<fontSize>0.021</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<text>{game:system:fullName}</text>
+			<visible>{game:folder} &amp;&amp; contains({game:system:hardwareType}, "auto collection")</visible>
+		</text>
+
+		<text name="systemNameAutoColGame" if="${system.manufacturer} == 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:collection:fullName}</text>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.380</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.021</fontSize>
+			<color>FFFFFF</color>
+			<lineSpacing>1</lineSpacing>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder} &amp;&amp; contains({game:collection:hardwareType}, "auto collection")</visible>
+		</text>
+
+		<text name="systemNameCustomColFolder" if="${system.manufacturer} == 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>({game:system:fullName}).proper()</text>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.380</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.021</fontSize>
+			<color>FFFFFF</color>
+			<lineSpacing>1</lineSpacing>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>{game:folder} &amp;&amp; contains({game:system:hardwareType}, "custom collection")</visible>
+		</text>
+
+		<text name="systemNameCustomColGame" if="${system.manufacturer} == 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>({collection:fullName}).proper()</text>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.380</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.021</fontSize>
+			<color>FFFFFF</color>
+			<lineSpacing>1</lineSpacing>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder} &amp;&amp; contains({collection:hardwareType}, "custom collection")</visible>
+		</text>
+
+
+		<!-- System : HardwareType  |  Game : ReleaseDate  |  Collection : IconColSystemGame -->
+		<image name="SystemHardwareTypeIcon">
+			<path>${themePath}/art/ui/element/system_info_hardwaretype.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.314 0.380</pos>
+			<maxSize>1 0.17</maxSize>
+			<color>${var_SystemStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>{game:folder}</visible>
+		</image>
+
+		<text name="SystemHardwareType">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:hardwareType}.proper()</text>
+			<origin>0 0.5</origin>
+			<pos>0.345 0.380</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.021</fontSize>
+			<alignment>left</alignment>
+			<color>FFFFFF</color>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>{game:folder} &amp;&amp; !empty({game:system:group})</visible>
+		</text>
+
+		<text name="SystemHardwareTypeInside">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:collection:hardwareType}.proper()</text>
+			<origin>0 0.5</origin>
+			<pos>0.345 0.380</pos>
+			<size>0.190 0.160</size>
+			<color>FFFFFF</color>
+			<fontSize>0.021</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible> contains( '..',{game:path}) &amp;&amp;  contains({game:collection:group}, {system:theme}) </visible>
+		</text>
+
+		<text name="SystemNameAutoColHardwareType" if="${system.manufacturer} == 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<origin>0 0.5</origin>
+			<pos>0.345 0.380</pos>
+			<size>0.190 0.160</size>
+			<color>FFFFFF</color>
+			<fontSize>0.021</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<text>Auto Collection</text>
+			<visible>{game:folder} &amp;&amp; contains({game:system:hardwareType},"auto collection")</visible>
+		</text>
+	
+		<text name="SystemNameCusColHardwareType" if="${system.manufacturer} == 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<origin>0 0.5</origin>
+			<pos>0.345 0.380</pos>
+			<size>0.190 0.160</size>
+			<color>FFFFFF</color>
+			<fontSize>0.021</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<text>Custom Collection</text>
+			<visible>{game:folder} &amp;&amp; contains({game:system:hardwareType},"custom collection")</visible>
+		</text>
+
+
+		<image name="GameReleaseDateIcon" if="${system.manufacturer} != 'Collections'">
+			<path>${themePath}/art/ui/element/game_info_releasedate.png</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.314 0.380</pos>
+			<maxSize>1 0.14</maxSize>
+			<color>${var_GameStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder}</visible>
+		</image>
+
+		<text name="GameReleaseDate" if="${system.manufacturer} != 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:releaseyear} + "-" + month({game:releasedate}) + "-" + day({game:releasedate})</text>
+			<origin>0 0.5</origin>
+			<pos>0.345 0.380</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.021</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>!empty({game:releaseyear}) &amp;&amp; exists("/userdata/roms/" + {game:system})</visible>
+		</text>
+
+
+		<image name="IconColSystemGame">
+			<origin>0.5 0.5</origin>
+			<pos>0.314 0.380</pos>
+			<maxSize>0.04 0.17</maxSize>
+			<zIndex>3</zIndex>
+			<path>firstfile(
+							"${themePath}/art/system/icon/" + ({game:system:theme}).lower() + "-${NeoGeoMVS}.png",
+							"${themePath}/art/system/icon/" + ({game:system:theme}).lower() + ".png",
+							"${themePath}/art/system/icon/default.png"
+						   )
+			</path>
+			<visible>!{game:folder} &amp;&amp; {system:collection}</visible>
+		</image>
+
+
+		<text name="systemNameCol" if="${system.manufacturer} == 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:fullName}</text>
+			<origin>0 0.5</origin>
+			<pos>0.345 0.380</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.021</fontSize>
+			<color>FFFFFF</color>
+			<lineSpacing>1</lineSpacing>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder}</visible>
+		</text>
+
+
+
+		<!-- System : Manufacturer  |  Game : FileName -->
+		<image name="SystemManufacturerIcon">
+			<path>${themePath}/art/ui/element/system_info_manufacturer.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.580 0.380</pos>
+			<maxSize>1 0.17</maxSize>
+			<color>${var_SystemStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>{game:folder}</visible>
+		</image>
+
+		<text name="SystemManufacturer">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:manufacturer}</text>
+			<origin>0 0.5</origin>
+			<pos>0.612 0.380</pos>
+			<size>0.220 0.160</size>
+			<color>FFFFFF</color>
+			<fontSize>0.021</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>{game:folder} &amp;&amp; !empty({game:system:group})</visible>
+		</text>
+
+		<text name="SystemManufacturerInside">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<origin>0 0.5</origin>
+			<pos>0.612 0.380</pos>
+			<size>0.220 0.160</size>
+			<color>FFFFFF</color>
+			<fontSize>0.021</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<text>{game:collection:manufacturer}</text>
+			<visible> contains( '..',{game:path}) &amp;&amp;  contains({game:collection:group}, {system:theme}) </visible>
+		</text>
+
+
+		<image name="GameFileNameIcon">
+			<path>${themePath}/art/ui/element/game_info_filename.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.575 0.380</pos>
+			<maxSize>1 0.17</maxSize>
+			<color>${var_GameStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder}</visible>
+		</image>
+
+		<text name="GameFileName"> 
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:rom}</text>
+			<origin>0 0.5</origin>
+			<pos>0.612 0.380</pos>
+			<size>0.373 0.160</size>
+			<color>FFFFFF</color>
+			<fontSize>0.019</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder} &amp;&amp; !empty({game:rom}) &amp;&amp; !{game:hasKeyboardMapping}</visible>
+		</text>
+
+		<text name="GameFileNameSmallSize"> 
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:rom}</text>
+			<origin>0 0.5</origin>
+			<pos>0.612 0.380</pos>
+			<size>0.220 0.160</size>
+			<color>FFFFFF</color>
+			<fontSize>0.019</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder} &amp;&amp; !empty({game:rom}) &amp;&amp; {game:hasKeyboardMapping}</visible>
+		</text>
+
+
+
+		<!-- System : SystemRegion  |  Game : PadToKey -->
+		<!-- For System            : flag in ${themePath}/layout/system_information/_gamelist_group_system.xml -->
+		<!-- For Auto   Collection : flag in ${themePath}/layout/auto_collection_information/_gamelist_group_auto_collection.xml -->
+		<!-- For Custom Collection : flag in ${themePath}/layout/custom_collection_information/_gamelist_group_custom_collection_x.xml ; x = popular or extented -->
+		<image name="SystemRegionIcon">
+			<path>${themePath}/art/ui/element/system_info_region.svg</path>
+			<pos>0.870 0.380</pos>
+			<maxSize>1 0.16</maxSize>
+			<origin>0.5 0.5</origin>
+			<color>${var_SystemStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>{game:folder}</visible>
+		</image>
+
+
+		<image name="GamePadToKeyKeyboard">
+			<path>${themePath}/art/ui/element/game_info_keyboard.png</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.870 0.380</pos>
+			<maxSize>1 0.1</maxSize>
+			<color>${var_GameStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder} &amp;&amp; {game:hasKeyboardMapping}</visible>
+		</image>
+
+		<image name="GamePadToKeyArrow">
+			<path>${themePath}/art/ui/element/game_info_arrow.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.916 0.380</pos>
+			<maxSize>1 0.14</maxSize>
+			<color>${var_GameStatColor}</color>
+			<zIndex>5</zIndex>
+			<visible>!{game:folder} &amp;&amp; {game:hasKeyboardMapping}</visible>
+		</image>
+
+		<image name="GamePadToKeyController">
+			<path>${themePath}/art/ui/element/game_info_controller.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.962 0.380</pos>
+			<maxSize>1 0.20</maxSize>
+			<color>${var_GameStatColor}</color>
+			<zIndex>5</zIndex>
+			<visible>!{game:folder} &amp;&amp; {game:hasKeyboardMapping}</visible>
+		</image>
+
+
+
+		<!-- System : ReleaseDate |  Game : Developer -->
+		<image name="SystemReleaseDateIcon">
+			<path>${themePath}/art/ui/element/game_info_releasedate.png</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.620</pos>
+			<maxSize>1 0.14</maxSize>
+			<color>${var_SystemStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>{game:folder}</visible>
+		</image>
+
+		<text name="SystemReleaseDate">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:releaseYear}</text>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.620</pos>
+			<size>0.190 0.160</size>
+			<color>FFFFFF</color>
+			<fontSize>0.021</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>{game:folder} &amp;&amp; !empty({game:system:group})</visible>
+		</text>
+
+		<text name="SystemReleaseDateInside">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:collection:releaseYear}</text>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.620</pos>
+			<size>0.190 0.160</size>
+			<color>FFFFFF</color>
+			<fontSize>0.021</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>contains('..',{game:path}) &amp;&amp; contains({game:collection:group}, {system:theme})</visible>
+		</text>
+
+
+		<image name="GameDeveloperIcon">
+			<path>${themePath}/art/ui/element/game_info_developer.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.620</pos>
+			<maxSize>1 0.16</maxSize>
+			<color>${var_GameStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder}</visible>
+		</image>
+
+		<text name="GameDeveloper">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:developer}</text>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.620</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.021</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder} &amp;&amp; !empty({game:developer})</visible>
+		</text>
+
+
+
+		<!-- System : SystemTotal  |  Game : GamePublisherIcon -->
+		<image name="SystemTotalIcon">
+			<path>${themePath}/art/ui/element/system_info_total.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.314 0.620</pos>
+			<maxSize>1 0.16</maxSize>
+			<color>${var_SystemStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>{game:folder}</visible>
+		</image>
+
+		<text name="SystemTotal">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:total}</text>
+			<origin>0 0.5</origin>
+			<pos>0.345 0.620</pos>
+			<size>0.190 0.160</size>
+			<color>FFFFFF</color>
+			<fontSize>0.020</fontSize>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>{game:folder} &amp;&amp; ( !empty({game:system:group}) || {system:collection} ) </visible>
+		</text>
+
+		<text name="SystemTotalInside">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:collection:total}</text>
+			<origin>0 0.5</origin>
+			<pos>0.345 0.620</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.020</fontSize>
+			<alignment>left</alignment>
+			<color>FFFFFF</color>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible> contains( '..',{game:path}) &amp;&amp;  contains({game:collection:group}, {system:theme}) </visible>
+		</text>
+
+
+		<image name="GamePublisherIcon">
+			<path>${themePath}/art/ui/element/game_info_publisher.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.314 0.620</pos>
+			<maxSize>1 0.14</maxSize>
+			<color>${var_GameStatColor}</color>
+			<zIndex>3</zIndex>				
+			<visible>!{game:folder}</visible>
+		</image>
+
+		<text name="GamePublisher">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:publisher}</text>
+			<origin>0 0.5</origin>
+			<pos>0.345 0.620</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.021</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder} &amp;&amp; !empty({game:publisher})</visible>
+		</text>
+
+
+
+		<!-- System : SystemGamesPlayedIcon  |  Game : GameGenre -->
+		<image name="SystemGamesPlayedIcon">
+			<path>${themePath}/art/ui/element/game_info_playcount.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.580 0.620</pos>
+			<maxSize>1 0.15</maxSize>
+			<color>${var_SystemStatColor}</color>
+			<zIndex>5</zIndex>
+			<visible>{game:folder}</visible>
+		</image>
+
+		<text name="SystemGamesPlayed">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:gamesPlayed}.tointeger()</text>
+			<origin>0 0.5</origin>
+			<pos>0.612 0.620</pos>
+			<size>0.220 0.160</size>
+			<fontSize>0.020</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>{game:folder} &amp;&amp; ( !empty({game:system:group}) || {system:collection} ) </visible>
+		</text>
+
+		<text name="SystemGamesPlayedInside">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:collection:gamesPlayed}.tointeger()</text>
+			<origin>0 0.5</origin>
+			<pos>0.612 0.620</pos>
+			<size>0.220 0.160</size>
+			<fontSize>0.020</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible> contains( '..',{game:path}) &amp;&amp;  contains({game:collection:group}, {system:theme}) </visible>
+		</text>
+
+
+		<image name="GameGenreIcon">
+			<path>${themePath}/art/ui/element/game_info_genre.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.580 0.620</pos>
+			<maxSize>1 0.17</maxSize>
+			<color>${var_GameStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder}</visible>
+		</image>
+
+		<text name="GameGenre">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<origin>0 0.5</origin>
+			<pos>0.612 0.620</pos>
+			<size if="${system.manufacturer} != 'Collections'">0.373 0.160</size>
+			<size if="${system.manufacturer} == 'Collections'">0.220 0.160</size>
+			<fontSize>0.021</fontSize>
+			<text>{game:genre}</text>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder} &amp;&amp; !empty({game:genre}) &amp;&amp; !{game:hasKeyboardMapping}</visible>
+		</text>
+
+
+
+		<!-- system : favorites  |  Collection : GameReleaseDateIcon -->
+		<image name="SystemFavoritesIcon">
+			<path>${themePath}/art/ui/element/system_info_favorites.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.870 0.620</pos>
+			<maxSize>1 0.16</maxSize>
+			<color>F54927</color>
+			<zIndex>3</zIndex>
+			<visible>{game:folder}</visible>
+		</image>
+
+		<text name="SystemFavorites">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:favorites}.tointeger()</text>
+			<origin>0 0.5</origin>
+			<pos>0.900 0.620</pos>
+			<size>0.085 0.160</size>
+			<fontSize>0.021</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>{game:folder} &amp;&amp; ( !empty({game:system:group}) || {system:collection} ) </visible>
+		</text>
+
+		<text name="SystemFavoritesInside">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:collection:favorites}.tointeger()</text>
+			<origin>0 0.5</origin>
+			<pos>0.900 0.620</pos>
+			<size>0.085 0.160</size>
+			<fontSize>0.021</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible> contains( '..',{game:path}) &amp;&amp;  contains({game:collection:group}, {system:theme}) </visible>
+		</text>
+
+
+
+		<image name="GameReleaseDateIcon" if="${system.manufacturer} == 'Collections'">
+			<path>${themePath}/art/ui/element/game_info_releasedate.png</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.870 0.620</pos>
+			<maxSize>1 0.14</maxSize>
+			<color>${var_GameStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder}</visible>
+		</image>
+
+		<text name="GameReleaseDate" if="${system.manufacturer} == 'Collections'">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:releaseyear}</text>
+			<origin>0 0.5</origin>
+			<pos>0.900 0.620</pos>
+			<size>0.085 0.160</size>
+			<fontSize>0.021</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>!empty({game:releaseyear}) &amp;&amp; exists("/userdata/roms/" + {game:system})</visible>
+		</text>
+
+
+
+		<!-- System : LastPlayedDate  |  Game : Family  -->
+		<image name="SystemLastPlayedDateIcon">
+			<path>${themePath}/art/ui/element/game_info_lastplayed.png</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.868</pos>
+			<maxSize>1 0.14</maxSize>
+			<color>${var_SystemStatColor}</color>
+			<zIndex>5</zIndex>
+			<visible>{game:folder}</visible>
+		</image>
+
+		<text name="SystemLastPlayedDate">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:lastPlayedDate}</text>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.868</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.019</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>{game:folder} &amp;&amp; !empty({game:system:group}) &amp;&amp; ({game:system:gamesPlayed}.tointeger() &gt; 0 ? 1 : 0)</visible>
+		</text>
+
+		<text name="SystemLastPlayedDateInside">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:collection:lastPlayedDate}</text>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.868</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.019</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>contains( '..',{game:path}) &amp;&amp; contains({game:collection:group}, {system:theme}) &amp;&amp; ({game:collection:gamesPlayed}.tointeger() &gt; 0 ? 1 : 0)</visible>
+		</text>
+
+		<text name="SystemLastPlayedDateCol">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:lastPlayedDate}</text>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.868</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.019</fontSize>
+			<color>FFFFFF</color>
+			<lineSpacing>1</lineSpacing>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>{game:folder} &amp;&amp; {system:collection} &amp;&amp; ({game:system:gamesPlayed}.tointeger() &gt; 0 ? 1 : 0)</visible>
+		</text>
+
+
+		<image name="GameFamilyIconDefault">
+			<path>${themePath}/art/ui/element/game_info_family.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.868</pos>
+			<maxSize>1 0.16</maxSize>
+			<color>${var_GameStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder} &amp;&amp; !exists("${themePath}/art/custom-collection/icon/" + ({game:family}).lower() + ".png")</visible>
+		</image>
+
+		<image name="GameFamilyIcon"> 
+			<path>firstfile("${themePath}/art/custom-collection/icon/" + ({game:family}).lower() + ".png")</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.044 0.868</pos>
+			<maxSize>0.04 0.17</maxSize>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder} &amp;&amp; exists("${themePath}/art/custom-collection/icon/" + ({game:family}).lower() + ".png")</visible>
+		</image>
+
+		<text name="GameFamily">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:family}</text>
+			<origin>0 0.5</origin>
+			<pos>0.084 0.868</pos>
+			<size>0.190 0.160</size>
+			<fontSize>0.021</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder} &amp;&amp; !empty({game:family}) </visible>
+		</text>
+
+
+
+		<!-- System : SystemGroup  |  Game : PlayCount -->
+		<image name="SystemGroupIcon">
+			<path>${themePath}/art/ui/element/system_info_group.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.870 0.868</pos>
+			<maxSize>1 0.16</maxSize>
+			<color>${var_SystemStatColor}</color>
+			<zIndex>5</zIndex>
+			<visible>{game:folder} &amp;&amp; !{system:collection}</visible>
+		</image>
+
+		<text name="SystemGroup">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:group}.upper()</text>
+			<origin>0 0.5</origin>
+			<pos>0.900 0.868</pos>
+			<size>0.085 0.160</size>
+			<fontSize>0.019</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>{game:folder} &amp;&amp; !empty({game:system:group}) &amp;&amp; !{system:collection}</visible>
+		</text>
+
+		<text name="SystemGroupInside">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:collection:group}.upper()</text>
+			<origin>0 0.5</origin>
+			<pos>0.900 0.868</pos>
+			<size>0.085 0.160</size>
+			<fontSize>0.019</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible> contains( '..',{game:path}) &amp;&amp;  contains({game:collection:group}, {system:theme}) &amp;&amp; !{system:collection}</visible>
+		</text>
+
+
+		<image name="GamePlayCountIcone">
+			<path>${themePath}/art/ui/element/game_info_playcount.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.870 0.868</pos>
+			<maxSize>1 0.15</maxSize>
+			<color>${var_GameStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder}</visible>
+		</image>
+
+		<text name="GamePlayCount">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:playcount}.tointeger()</text>
+			<origin>0 0.5</origin>
+			<pos>0.900 0.868</pos>
+			<size>0.085 0.160</size>
+			<fontSize>0.019</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder}</visible>
+		</text>
+
+
+
+		<!-- System : MostPlayed  | Game : Region  -->
+		<image name="SystemMostPlayedIcon">
+			<path>${themePath}/art/ui/element/system_info_mostplayed.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.314 0.868</pos>
+			<maxSize>1 0.18</maxSize>
+			<color>E5D463</color>
+			<zIndex>3</zIndex>
+			<visible>{game:folder}</visible>
+		</image>
+
+		<text name="SystemMostPlayed">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:mostPlayed}</text>
+			<origin>0 0.5</origin>
+			<pos>0.345 0.868</pos>
+			<size>0.488 0.160</size>
+			<fontSize>0.020</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>{game:folder} &amp;&amp; !empty({game:system:group}) &amp;&amp; ({game:system:gamesPlayed}.tointeger() &gt; 0 ? 1 : 0)</visible>
+		</text>
+
+		<text name="SystemMostPlayedInside">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:collection:mostPlayed}</text>
+			<origin>0 0.5</origin>
+			<pos>0.345 0.868</pos>
+			<size>0.488 0.160</size>
+			<fontSize>0.020</fontSize>
+			<color>FFFFFF</color>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>contains( '..',{game:path}) &amp;&amp;  contains({game:collection:group}, {system:theme}) &amp;&amp; ({game:collection:gamesPlayed}.tointeger() &gt; 0 ? 1 : 0)</visible>
+		</text>
+
+		<text name="SystemMostPlayedCol">
+			<fontPath>${themePath}/font/TitilliumWeb-SemiBold.ttf</fontPath>
+			<text>{game:system:mostPlayed}</text>
+			<origin>0 0.5</origin>
+			<pos>0.345 0.868</pos>
+			<size>0.488 0.160</size>
+			<fontSize>0.020</fontSize>
+			<color>FFFFFF</color>
+			<lineSpacing>1</lineSpacing>
+			<alignment>left</alignment>
+			<autoScroll>horizontal</autoScroll>
+			<autoScrollSpeed>50</autoScrollSpeed>
+			<autoScrollDelay>1000</autoScrollDelay>
+			<singleLineScroll>true</singleLineScroll>
+			<glowColor>000000aa</glowColor>
+			<glowSize>1.4</glowSize>
+			<glowOffset>1.5 1.5</glowOffset>
+			<zIndex>3</zIndex>
+			<visible>{game:folder} &amp;&amp; {system:collection} &amp;&amp; ({game:system:gamesPlayed}.tointeger() &gt; 0 ? 1 : 0)</visible>
+		</text>
+
+
+		<image name="GameRegionIcon">
+			<path>${themePath}/art/ui/element/game_info_region.svg</path>
+			<origin>0.5 0.5</origin>
+			<pos>0.314 0.868</pos>
+			<maxSize>1 0.17</maxSize>
+			<color>${var_GameStatColor}</color>
+			<zIndex>3</zIndex>
+			<visible>!{game:folder}</visible>
+		</image>
+	</container>
+
+
+	<!-- Content in ${themePath}/layout/game_region.xml -->
+	<stackpanel name="GameRegion">
+		<origin>0.5 0.5</origin>
+		<pos>0.436 0.151</pos>
+		<size>0.205 0.021</size>
+		<separator>0.008</separator>
+		<orientation>horizontal</orientation>
+		<clipChildren>1</clipChildren>
+		<visible>!{game:folder}</visible>
+	</stackpanel>
+
+
+
+	<!-- ========= -->
+	<!-- GAME NAME -->
+	<!-- ========= -->
+	<text name="md_name">
+		<origin>0.5 0.5</origin>
+		<pos>0.440 0.038</pos>
+		<size>0.274 0.030</size>
+	</text>
+
+	<!--  mask the default md_name to display Custum name depending on the case  -->
+	<image name="md_NameMask, md_NameMaskAutoCol" extra="true">
+		<pos>0.5 0.037</pos>
+		<size>0.406 0.034</size>
+	</image>
+
+	<text name="NameDefaultSystem, NameDefaultAutoCol, NameDefaultCustomCol" extra="true">
+		<origin>0.5 0.5</origin>
+		<pos>0.440 0.038</pos>
+		<size>0.278 0.030</size>
+	</text>
+
+
+
+	<!-- Icon Player Number -->
+	<text name="md_players">
+		<origin>0 0.5</origin>
+		<pos>0.586 0.039</pos>
+		<fontSize>0.032</fontSize>
+		<alignment>center</alignment>
+		<size>0.036 0.034</size>
+	</text>
+
+	<!-- Game Rating -->
+	<rating name="md_rating">
+		<origin>0 0.5</origin>
+		<pos>0.628 0.0385</pos>
+		<size>0 0.027</size>
+	</rating>
+
+	<image name="PlayersRatingOff" extra="true">
+		<path>${themePath}/art/ui/element/bar.png</path>
+		<origin>0.5 0.5</origin>
+		<pos>0.645 0.0385</pos>
+		<size>0.118 0.036</size>	
+		<roundCorners>0.016</roundCorners>
+		<zIndex>6</zIndex>
+		<visible>{game:folder}</visible>
+	</image>
+
+
+
+	<image name="md_manual,md_nomanual, ghost_manual, md_savestate,md_nosavestate,ghost_savestate, md_kidgame, md_notkidgame, ghost_kidgame,
+				 md_map, md_nomap, ghost_md_map, md_cheevos,md_notcheevos, ghost_cheevos, md_hidden, ghost_hidden">
+		<visible>0</visible>
+	</image>
+
+	<container name="Container_GameVideo">
+		<visible>0</visible>
+	</container>
+
+	<container name="Container_BackgroundSynopsis">
+		<visible>0</visible>
+	</container>
+
+	<container name="Container_SystemStatsPanel">
+		<visible>0</visible>
+	</container>
+
+	<text name="md_description" if="${system.manufacturer} != 'Collections'">
+		<visible>0</visible>
+	</text>
+</view>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Super Puzzle Fighter</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Super Puzzle Fighter is Capcom’s versus puzzle line, built around falling gems, chain reactions and super-deformed Street Fighter and Darkstalkers characters. Its core is Super Puzzle Fighter II Turbo / Super Puzzle Fighter II X (1996, arcade, CPS-2), later ported to PlayStation, Saturn, Windows, Dreamcast and GBA.
+
+The named series is short, with Super Puzzle Fighter II Turbo HD Remix (2007, PS3, Xbox 360) as the main reworked return, adding redrawn HD visuals and expanded modes. The original game later reappeared in Capcom Fighting Collection and Capcom Arcade 2nd Stadium (2022, Switch, PS4, Xbox One, Windows).</CustomColDescription>
+
+<CustomColDescription lang="fr">Super Puzzle Fighter est la série de puzzle versus de Capcom, construite autour de gemmes qui tombent, de réactions en chaîne et de personnages super-deformed issus de Street Fighter et Darkstalkers. Son noyau est Super Puzzle Fighter II Turbo / Super Puzzle Fighter II X (1996, arcade, CPS-2), ensuite porté sur PlayStation, Saturn, Windows, Dreamcast et GBA.
+
+La série nommée reste courte, avec Super Puzzle Fighter II Turbo HD Remix (2007, PS3, Xbox 360) comme principal retour retravaillé, ajoutant des graphismes HD redessinés et des modes étendus. Le jeu original est ensuite réapparu dans Capcom Fighting Collection et Capcom Arcade 2nd Stadium (2022, Switch, PS4, Xbox One, Windows).</CustomColDescription>
+
+<CustomColDescription lang="es">Super Puzzle Fighter es la serie de puzles versus de Capcom, construida alrededor de gemas que caen, reacciones en cadena y personajes super-deformed de Street Fighter y Darkstalkers. Su núcleo es Super Puzzle Fighter II Turbo / Super Puzzle Fighter II X (1996, arcade, CPS-2), más tarde adaptado a PlayStation, Saturn, Windows, Dreamcast y GBA.
+
+La serie con ese nombre es corta, con Super Puzzle Fighter II Turbo HD Remix (2007, PS3, Xbox 360) como principal regreso rehecho, añadiendo gráficos HD redibujados y modos ampliados. El juego original reapareció después en Capcom Fighting Collection y Capcom Arcade 2nd Stadium (2022, Switch, PS4, Xbox One, Windows).</CustomColDescription>
+
+<CustomColDescription lang="it">Super Puzzle Fighter è la serie di puzzle versus di Capcom, costruita attorno a gemme che cadono, reazioni a catena e personaggi super-deformed provenienti da Street Fighter e Darkstalkers. Il suo nucleo è Super Puzzle Fighter II Turbo / Super Puzzle Fighter II X (1996, arcade, CPS-2), poi convertito su PlayStation, Saturn, Windows, Dreamcast e GBA.
+
+La serie con questo nome resta breve, con Super Puzzle Fighter II Turbo HD Remix (2007, PS3, Xbox 360) come principale ritorno rielaborato, con grafica HD ridisegnata e modalità ampliate. Il gioco originale è poi riapparso in Capcom Fighting Collection e Capcom Arcade 2nd Stadium (2022, Switch, PS4, Xbox One, Windows).</CustomColDescription>
+
+<CustomColDescription lang="pt">Super Puzzle Fighter é a série de puzzle versus da Capcom, construída em torno de gemas que caem, reações em cadeia e personagens super-deformed de Street Fighter e Darkstalkers. O seu núcleo é Super Puzzle Fighter II Turbo / Super Puzzle Fighter II X (1996, arcade, CPS-2), mais tarde convertido para PlayStation, Saturn, Windows, Dreamcast e GBA.
+
+A série com este nome é curta, com Super Puzzle Fighter II Turbo HD Remix (2007, PS3, Xbox 360) como o principal regresso retrabalhado, acrescentando visuais HD redesenhados e modos expandidos. O jogo original reapareceu depois em Capcom Fighting Collection e Capcom Arcade 2nd Stadium (2022, Switch, PS4, Xbox One, Windows).</CustomColDescription>
+
+<CustomColDescription lang="de">Super Puzzle Fighter ist Capcoms Versus-Puzzle-Reihe, aufgebaut auf fallenden Edelsteinen, Kettenreaktionen und super-deformed Figuren aus Street Fighter und Darkstalkers. Ihr Kern ist Super Puzzle Fighter II Turbo / Super Puzzle Fighter II X (1996, Arcade, CPS-2), später portiert auf PlayStation, Saturn, Windows, Dreamcast und GBA.
+
+Die benannte Reihe bleibt kurz, mit Super Puzzle Fighter II Turbo HD Remix (2007, PS3, Xbox 360) als wichtigster überarbeiteter Rückkehr, die neu gezeichnete HD-Grafik und erweiterte Modi hinzufügte. Das Originalspiel erschien später erneut in Capcom Fighting Collection und Capcom Arcade 2nd Stadium (2022, Switch, PS4, Xbox One, Windows).</CustomColDescription>
+
+<CustomColDescription lang="ru">Super Puzzle Fighter - это versus-puzzle серия Capcom, построенная вокруг падающих самоцветов, цепных реакций и super-deformed персонажей из Street Fighter и Darkstalkers. Её ядром является Super Puzzle Fighter II Turbo / Super Puzzle Fighter II X (1996, arcade, CPS-2), позднее портированная на PlayStation, Saturn, Windows, Dreamcast и GBA.
+
+Именная серия остаётся короткой, а главным переработанным возвращением стала Super Puzzle Fighter II Turbo HD Remix (2007, PS3, Xbox 360), добавившая заново нарисованную HD-графику и расширенные режимы. Позже оригинальная игра вновь появилась в Capcom Fighting Collection и Capcom Arcade 2nd Stadium (2022, Switch, PS4, Xbox One, Windows).</CustomColDescription>
+
+<CustomColDescription lang="pl">Super Puzzle Fighter to seria versus-puzzle od Capcom, oparta na spadających klejnotach, reakcjach łańcuchowych i super-deformed postaciach ze Street Fighter i Darkstalkers. Jej trzon stanowi Super Puzzle Fighter II Turbo / Super Puzzle Fighter II X (1996, arcade, CPS-2), później przeniesione na PlayStation, Saturn, Windows, Dreamcast i GBA.
+
+Nazwana seria pozostaje krótka, a głównym odświeżonym powrotem było Super Puzzle Fighter II Turbo HD Remix (2007, PS3, Xbox 360), dodające przerysowaną grafikę HD i rozszerzone tryby. Oryginalna gra pojawiła się później ponownie w Capcom Fighting Collection i Capcom Arcade 2nd Stadium (2022, Switch, PS4, Xbox One, Windows).</CustomColDescription>
+
+<CustomColDescription lang="ja">Super Puzzle Fighterは、落ちてくるgem、連鎖反応、そしてStreet FighterやDarkstalkersのsuper-deformedキャラクターを軸にしたCapcomのversus puzzleシリーズです。その核となるのはSuper Puzzle Fighter II Turbo / Super Puzzle Fighter II X (1996, arcade, CPS-2) で、その後PlayStation、Saturn、Windows、Dreamcast、GBAへ移植されました。
+
+この名前でのシリーズは短く、主な再構成版の復活作はSuper Puzzle Fighter II Turbo HD Remix (2007, PS3, Xbox 360) で、描き直されたHDビジュアルと拡張モードが追加されました。オリジナル版はその後、Capcom Fighting CollectionとCapcom Arcade 2nd Stadium (2022, Switch, PS4, Xbox One, Windows) にも再収録されました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Sega Model 2 is an arcade system board originally debuted by Sega in 1993 as a successor to the Sega Model 1 board. It is an extension of the Model 1 hardware, most notably introducing the concept of texture-mapped polygons, allowing for more realistic 3D graphics for its time.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Sega Model 2 to płyta systemu arcade pierwotnie zadebiutowała w 1993 roku przez firmę Sega jako następca płyty Sega Model 1. Stanowi ona rozwinięcie sprzętu z Modelu 1, wprowadzając przede wszystkim koncepcję mapowanych teksturowo wielokątów, co pozwoliło na uzyskanie bardziej realistycznej grafiki 3D w tamtych czasach.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Аркадная система, выпущенная в 1993 году и являющаяся преемником Sega Model 1. Sega Model 2 стала первой системой, на которой вышли игры-сериалы такие как Daytona USA, Dead Or Alive, Sega Rally, House of the Dead и Virtua Cop. Имела процессор Intel i960-KB на 25 MHz и 9776KB оперативной памяти.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">La Sega Model 2 es una placa de sistema arcade originalmente debutada por Sega en 1993 como sucesora de la Sega Model 1. Se trata de una ampliación del hardware del Model 1, en la que destaca la introducción del concepto de polígonos mapeados con texturas, que permite gráficos 3D más realistas para su época.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Das Sega Model 2 ist eine Spielhallen-Systemplatine, die 1993 von Sega als Nachfolger des Sega Model 1 vorgestellt wurde. Es ist eine Erweiterung der Modell 1-Hardware, vor allem die Einführung des Konzepts der Textur-gemappten Polygone, die eine realistischere 3D-Grafik für seine Zeit ermöglicht.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le Sega Model 2 est une carte de système d'arcade lancée par Sega en 1993 pour succéder à la carte Sega Model 1. Il s'agit d'une extension du matériel de la Model 1, qui introduit notamment le concept de polygones texturés, ce qui permet des graphismes 3D plus réalistes pour l'époque.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Sega Model 2 è una scheda di sistema arcade originariamente presentata da Sega nel 1993 come successore della scheda Sega Model 1. Si tratta di un'estensione dell'hardware del Model 1, che introduce in particolare il concetto di poligoni mappati con texture, consentendo una grafica 3D più realistica per l'epoca.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Sega Model 2 é uma placa de sistema arcade lançada originalmente em 1993 pela Sega como sucessor da placa Sega Model 1. É uma evolução do hardware do Model 1, introduzindo principalmente o conceito de polígonos mapeados por textura, o que permitiu gráficos 3D mais realistas para a época.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">Het Model 2 is een arcade videospel systeem uitgebracht door Sega in 1993. Het Model 2 is een evolutie van de architectuur van het Model 1-systeem en werd, net als zijn voorganger, ontwikkeld in samenwerking met Martin Marietta.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Model 2は、1993年にセガから発売されたアーケードビデオゲームシステムである。Model 2は、Model 1のシステムアーキテクチャを進化させたもので、前作同様、Martin Mariettaとの共同開発によるものである。</SystemDescription>
+
+</variables>
+</theme>

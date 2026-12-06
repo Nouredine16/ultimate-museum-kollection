@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Momotarou Dentetsu</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Hudson Soft</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Momotarou Dentetsu is a board game series built around railway travel, property buying, random events, and rivalry across maps based on Japan, mixing light strategy with comedy and local trivia. Created by Akira Sakuma and long associated with Hudson Soft before later entries moved to Konami, it became one of Japan's most recognizable party game brands through its turn-based structure, mascot style, and strong focus on regional themes.
+
+Key titles include Momotarou Dentetsu (1988, Famicom), Super Momotarou Dentetsu II (1991, Super Famicom), Momotarou Dentetsu 7 (1997, PlayStation), Momotarou Dentetsu X: Kyūshū-hen mo Arubai (2001, PS2), Momotarou Dentetsu 16: Hokkaidō Daiidō no Maki! (2006, PS2), and Momotarou Dentetsu: Shōwa, Heisei, Reiwa mo Teiban! (2020, Switch). The series is especially known in Japan for turning geography, specialties, and place names into the basis of a long-running competitive party game format.</CustomColDescription>
+
+<CustomColDescription lang="fr">Momotarou Dentetsu est une série de board games fondée sur les voyages en train, l'achat de propriétés, les événements aléatoires, et la rivalité sur des cartes inspirées du Japon, en mêlant stratégie légère, comédie et curiosités locales. Créée par Akira Sakuma et longtemps associée à Hudson Soft avant le passage des épisodes plus récents chez Konami, elle est devenue l'une des grandes marques de party games au Japon grâce à sa structure au tour par tour, son style de mascottes et son fort accent sur les thèmes régionaux.
+
+Parmi les titres marquants figurent Momotarou Dentetsu (1988, Famicom), Super Momotarou Dentetsu II (1991, Super Famicom), Momotarou Dentetsu 7 (1997, PlayStation), Momotarou Dentetsu X: Kyūshū-hen mo Arubai (2001, PS2), Momotarou Dentetsu 16: Hokkaidō Daiidō no Maki! (2006, PS2), et Momotarou Dentetsu: Shōwa, Heisei, Reiwa mo Teiban! (2020, Switch). La série est particulièrement connue au Japon pour avoir transformé la géographie, les spécialités locales et les noms de lieux en base d'un format de party game compétitif de longue durée.</CustomColDescription>
+
+<CustomColDescription lang="es">Momotarou Dentetsu es una serie de juegos de mesa construida alrededor de viajes en tren, compra de propiedades, eventos aleatorios y rivalidad sobre mapas basados en Japón, mezclando estrategia ligera con comedia y curiosidades locales. Creada por Akira Sakuma y durante mucho tiempo asociada a Hudson Soft antes de que las entregas posteriores pasaran a Konami, se convirtió en una de las marcas de party games más reconocibles de Japón gracias a su estructura por turnos, su estilo de mascotas y su fuerte atención a los temas regionales.
+
+Entre los títulos clave están Momotarou Dentetsu (1988, Famicom), Super Momotarou Dentetsu II (1991, Super Famicom), Momotarou Dentetsu 7 (1997, PlayStation), Momotarou Dentetsu X: Kyūshū-hen mo Arubai (2001, PS2), Momotarou Dentetsu 16: Hokkaidō Daiidō no Maki! (2006, PS2), y Momotarou Dentetsu: Shōwa, Heisei, Reiwa mo Teiban! (2020, Switch). La serie es especialmente conocida en Japón por convertir la geografía, las especialidades locales y los nombres de lugares en la base de un formato competitivo de party game de larga duración.</CustomColDescription>
+
+<CustomColDescription lang="it">Momotarou Dentetsu è una serie di board game costruita attorno ai viaggi ferroviari, all'acquisto di proprietà, agli eventi casuali e alla rivalità su mappe basate sul Giappone, mescolando strategia leggera, commedia e curiosità locali. Creata da Akira Sakuma e a lungo associata a Hudson Soft prima che gli episodi successivi passassero a Konami, è diventata uno dei marchi di party game più riconoscibili del Giappone grazie alla sua struttura a turni, al suo stile da mascotte e al forte focus sui temi regionali.
+
+Tra i titoli principali ci sono Momotarou Dentetsu (1988, Famicom), Super Momotarou Dentetsu II (1991, Super Famicom), Momotarou Dentetsu 7 (1997, PlayStation), Momotarou Dentetsu X: Kyūshū-hen mo Arubai (2001, PS2), Momotarou Dentetsu 16: Hokkaidō Daiidō no Maki! (2006, PS2), e Momotarou Dentetsu: Shōwa, Heisei, Reiwa mo Teiban! (2020, Switch). La serie è particolarmente nota in Giappone per aver trasformato geografia, specialità locali e nomi di luoghi nella base di un formato competitivo di party game di lunga durata.</CustomColDescription>
+
+<CustomColDescription lang="pt">Momotarou Dentetsu é uma série de jogos de tabuleiro construída em torno de viagens de comboio, compra de propriedades, eventos aleatórios e rivalidade em mapas baseados no Japão, misturando estratégia leve com comédia e curiosidades locais. Criada por Akira Sakuma e durante muito tempo associada à Hudson Soft antes de as entradas posteriores passarem para a Konami, tornou-se uma das marcas de party games mais reconhecíveis do Japão graças à sua estrutura por turnos, ao estilo de mascotes e ao forte foco em temas regionais.
+
+Os títulos principais incluem Momotarou Dentetsu (1988, Famicom), Super Momotarou Dentetsu II (1991, Super Famicom), Momotarou Dentetsu 7 (1997, PlayStation), Momotarou Dentetsu X: Kyūshū-hen mo Arubai (2001, PS2), Momotarou Dentetsu 16: Hokkaidō Daiidō no Maki! (2006, PS2), e Momotarou Dentetsu: Shōwa, Heisei, Reiwa mo Teiban! (2020, Switch). A série é especialmente conhecida no Japão por transformar geografia, especialidades locais e nomes de lugares na base de um formato competitivo de party game de longa duração.</CustomColDescription>
+
+<CustomColDescription lang="de">Momotarou Dentetsu ist eine Brettspiel-Reihe, die auf Zugreisen, Grundstückskauf, Zufallsereignisse und Rivalität auf Japan-basierten Karten setzt und dabei leichte Strategie mit Komik und regionalen Besonderheiten verbindet. Erschaffen von Akira Sakuma und lange mit Hudson Soft verbunden, bevor spätere Teile zu Konami wechselten, wurde sie durch ihre rundenbasierte Struktur, ihren Maskottchenstil und den starken Fokus auf regionale Themen zu einer der bekanntesten Partyspiel-Marken Japans.
+
+Zu den wichtigsten Titeln zählen Momotarou Dentetsu (1988, Famicom), Super Momotarou Dentetsu II (1991, Super Famicom), Momotarou Dentetsu 7 (1997, PlayStation), Momotarou Dentetsu X: Kyūshū-hen mo Arubai (2001, PS2), Momotarou Dentetsu 16: Hokkaidō Daiidō no Maki! (2006, PS2) und Momotarou Dentetsu: Shōwa, Heisei, Reiwa mo Teiban! (2020, Switch). Die Reihe ist in Japan besonders dafür bekannt, Geografie, regionale Spezialitäten und Ortsnamen zur Grundlage eines langlebigen kompetitiven Partyspiel-Formats gemacht zu haben.</CustomColDescription>
+
+<CustomColDescription lang="ru">Momotarou Dentetsu - это серия настольных игр, построенная вокруг путешествий по железной дороге, покупки собственности, случайных событий и соперничества на картах, основанных на Японии, сочетая лёгкую стратегию с комедией и местными особенностями. Созданная Akira Sakuma и долгое время связанная с Hudson Soft, а позже перешедшая к Konami, она стала одной из самых узнаваемых марок party games в Японии благодаря пошаговой структуре, стилю маскотов и сильному акценту на региональные темы.
+
+К ключевым играм относятся Momotarou Dentetsu (1988, Famicom), Super Momotarou Dentetsu II (1991, Super Famicom), Momotarou Dentetsu 7 (1997, PlayStation), Momotarou Dentetsu X: Kyūshū-hen mo Arubai (2001, PS2), Momotarou Dentetsu 16: Hokkaidō Daiidō no Maki! (2006, PS2), и Momotarou Dentetsu: Shōwa, Heisei, Reiwa mo Teiban! (2020, Switch). Серия особенно известна в Японии тем, что превратила географию, местные специалитеты и названия мест в основу долгоживущего соревновательного формата party game.</CustomColDescription>
+
+<CustomColDescription lang="pl">Momotarou Dentetsu to seria gier planszowych oparta na podróżach koleją, kupowaniu nieruchomości, losowych wydarzeniach i rywalizacji na mapach opartych na Japonii, łącząca lekką strategię z komedią i lokalnymi ciekawostkami. Stworzona przez Akirę Sakumę i przez długi czas związana z Hudson Soft, zanim późniejsze odsłony przeszły do Konami, stała się jedną z najbardziej rozpoznawalnych marek party game w Japonii dzięki turowej strukturze, stylistyce maskotek i silnemu naciskowi na motywy regionalne.
+
+Do kluczowych tytułów należą Momotarou Dentetsu (1988, Famicom), Super Momotarou Dentetsu II (1991, Super Famicom), Momotarou Dentetsu 7 (1997, PlayStation), Momotarou Dentetsu X: Kyūshū-hen mo Arubai (2001, PS2), Momotarou Dentetsu 16: Hokkaidō Daiidō no Maki! (2006, PS2), oraz Momotarou Dentetsu: Shōwa, Heisei, Reiwa mo Teiban! (2020, Switch). Seria jest szczególnie znana w Japonii z tego, że uczyniła geografię, lokalne specjalności i nazwy miejsc podstawą długowiecznego rywalizacyjnego formatu party game.</CustomColDescription>
+
+<CustomColDescription lang="ja">Momotarou Dentetsuは、日本を題材にしたマップ上で、鉄道移動、不動産購入、ランダムイベント、そしてライバルとの競争を軸にしたボードゲームシリーズで、軽い戦略性とコメディ、地域ネタを組み合わせています。Akira Sakumaが手がけ、長くHudson Softを代表する作品群として展開された後、近年の作品はKonamiへ移りました。ターン制の進行、マスコット調の作風、そして地域色の強さによって、日本を代表するparty gameブランドのひとつになっています。
+
+主な作品には、Momotarou Dentetsu (1988, Famicom)、Super Momotarou Dentetsu II (1991, Super Famicom)、Momotarou Dentetsu 7 (1997, PlayStation)、Momotarou Dentetsu X: Kyūshū-hen mo Arubai (2001, PS2)、Momotarou Dentetsu 16: Hokkaidō Daiidō no Maki! (2006, PS2)、そしてMomotarou Dentetsu: Shōwa, Heisei, Reiwa mo Teiban! (2020, Switch) があります。シリーズは特に、日本の地理、名産品、地名を長く続く対戦型party gameの基盤にした点で知られています。</CustomColDescription>
+
+</variables>
+</theme>

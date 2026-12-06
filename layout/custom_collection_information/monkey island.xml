@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Monkey Island</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Lucasfilm Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Monkey Island is a point-and-click adventure series built around pirate comedy, puzzle solving, dialogue-driven progression, and the rivalry between Guybrush Threepwood and LeChuck. Created by Ron Gilbert at Lucasfilm Games, it became one of the defining names of the genre through its humor, memorable characters, and the SCUMM-era style of graphic adventure design.
+
+Key titles include The Secret of Monkey Island (1990, Amiga / MS-DOS / Atari ST / Macintosh), Monkey Island 2: LeChuck's Revenge (1991, Amiga / MS-DOS / Macintosh), The Curse of Monkey Island (1997, Windows), Escape from Monkey Island (2000, Windows / PS2), Tales of Monkey Island (2009, Windows / WiiWare), and Return to Monkey Island (2022, Windows / Switch / macOS, later PS5 / Xbox Series X|S / Linux / iOS / Android). The series is especially associated with its mix of puzzle logic, absurd pirate humor, and its long gap between the classic LucasArts games and the later returns led by Telltale and Terrible Toybox.</CustomColDescription>
+
+<CustomColDescription lang="fr">Monkey Island est une série de point-and-click adventure fondée sur la comédie pirate, la résolution d'énigmes, la progression par dialogues, et la rivalité entre Guybrush Threepwood et LeChuck. Créée par Ron Gilbert chez Lucasfilm Games, elle est devenue l'un des grands noms du genre grâce à son humour, ses personnages marquants, et au style de graphic adventure de l'ère SCUMM.
+
+Parmi les titres marquants figurent The Secret of Monkey Island (1990, Amiga / MS-DOS / Atari ST / Macintosh), Monkey Island 2: LeChuck's Revenge (1991, Amiga / MS-DOS / Macintosh), The Curse of Monkey Island (1997, Windows), Escape from Monkey Island (2000, Windows / PS2), Tales of Monkey Island (2009, Windows / WiiWare), et Return to Monkey Island (2022, Windows / Switch / macOS, puis PS5 / Xbox Series X|S / Linux / iOS / Android). La série reste particulièrement associée à son mélange de logique d'énigmes, d'humour pirate absurde, et au long écart entre les jeux classiques de LucasArts et les retours plus récents menés par Telltale et Terrible Toybox.</CustomColDescription>
+
+<CustomColDescription lang="es">Monkey Island es una serie de aventuras point-and-click construida alrededor de comedia pirata, resolución de puzles, progresión guiada por diálogos y la rivalidad entre Guybrush Threepwood y LeChuck. Creada por Ron Gilbert en Lucasfilm Games, se convirtió en uno de los grandes nombres del género gracias a su humor, sus personajes memorables y el estilo de graphic adventure de la era SCUMM.
+
+Entre los títulos clave están The Secret of Monkey Island (1990, Amiga / MS-DOS / Atari ST / Macintosh), Monkey Island 2: LeChuck's Revenge (1991, Amiga / MS-DOS / Macintosh), The Curse of Monkey Island (1997, Windows), Escape from Monkey Island (2000, Windows / PS2), Tales of Monkey Island (2009, Windows / WiiWare), y Return to Monkey Island (2022, Windows / Switch / macOS, más tarde PS5 / Xbox Series X|S / Linux / iOS / Android). La serie está especialmente asociada a su mezcla de lógica de puzles, humor pirata absurdo y al largo intervalo entre los juegos clásicos de LucasArts y los regresos posteriores dirigidos por Telltale y Terrible Toybox.</CustomColDescription>
+
+<CustomColDescription lang="it">Monkey Island è una serie di point-and-click adventure costruita attorno alla comicità piratesca, alla risoluzione di enigmi, alla progressione guidata dai dialoghi e alla rivalità tra Guybrush Threepwood e LeChuck. Creata da Ron Gilbert presso Lucasfilm Games, è diventata uno dei grandi nomi del genere grazie al suo umorismo, ai suoi personaggi memorabili e allo stile di graphic adventure dell'era SCUMM.
+
+Tra i titoli principali ci sono The Secret of Monkey Island (1990, Amiga / MS-DOS / Atari ST / Macintosh), Monkey Island 2: LeChuck's Revenge (1991, Amiga / MS-DOS / Macintosh), The Curse of Monkey Island (1997, Windows), Escape from Monkey Island (2000, Windows / PS2), Tales of Monkey Island (2009, Windows / WiiWare), e Return to Monkey Island (2022, Windows / Switch / macOS, poi PS5 / Xbox Series X|S / Linux / iOS / Android). La serie è particolarmente associata al suo mix di logica da enigmi, umorismo piratesco assurdo e al lungo intervallo tra i classici giochi LucasArts e i ritorni più recenti guidati da Telltale e Terrible Toybox.</CustomColDescription>
+
+<CustomColDescription lang="pt">Monkey Island é uma série de point-and-click adventure construída em torno de comédia pirata, resolução de puzzles, progressão guiada por diálogos e a rivalidade entre Guybrush Threepwood e LeChuck. Criada por Ron Gilbert na Lucasfilm Games, tornou-se um dos grandes nomes do género graças ao seu humor, às personagens memoráveis e ao estilo de graphic adventure da era SCUMM.
+
+Os títulos principais incluem The Secret of Monkey Island (1990, Amiga / MS-DOS / Atari ST / Macintosh), Monkey Island 2: LeChuck's Revenge (1991, Amiga / MS-DOS / Macintosh), The Curse of Monkey Island (1997, Windows), Escape from Monkey Island (2000, Windows / PS2), Tales of Monkey Island (2009, Windows / WiiWare), e Return to Monkey Island (2022, Windows / Switch / macOS, mais tarde PS5 / Xbox Series X|S / Linux / iOS / Android). A série está especialmente associada à sua mistura de lógica de puzzles, humor pirata absurdo e ao longo intervalo entre os jogos clássicos da LucasArts e os regressos posteriores liderados pela Telltale e pela Terrible Toybox.</CustomColDescription>
+
+<CustomColDescription lang="de">Monkey Island ist eine Point-and-Click-Adventure-Reihe, die auf Piratenkomödie, Rätsellösen, dialoggetriebenen Fortschritt und die Rivalität zwischen Guybrush Threepwood und LeChuck setzt. Erschaffen von Ron Gilbert bei Lucasfilm Games, wurde sie durch ihren Humor, ihre einprägsamen Figuren und den Graphic-Adventure-Stil der SCUMM-Ära zu einem der prägenden Namen des Genres.
+
+Zu den wichtigsten Titeln zählen The Secret of Monkey Island (1990, Amiga / MS-DOS / Atari ST / Macintosh), Monkey Island 2: LeChuck's Revenge (1991, Amiga / MS-DOS / Macintosh), The Curse of Monkey Island (1997, Windows), Escape from Monkey Island (2000, Windows / PS2), Tales of Monkey Island (2009, Windows / WiiWare) und Return to Monkey Island (2022, Windows / Switch / macOS, später PS5 / Xbox Series X|S / Linux / iOS / Android). Die Reihe wird besonders mit ihrer Mischung aus Rätsellogik, absurdem Piratenhumor und der langen Lücke zwischen den klassischen LucasArts-Spielen und den späteren Rückkehrern unter Telltale und Terrible Toybox verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Monkey Island - это серия point-and-click adventure, построенная вокруг пиратской комедии, решения головоломок, прогресса через диалоги и соперничества между Guybrush Threepwood и LeChuck. Созданная Ron Gilbert в Lucasfilm Games, она стала одним из определяющих имён жанра благодаря своему юмору, запоминающимся персонажам и стилю graphic adventure эпохи SCUMM.
+
+К ключевым играм относятся The Secret of Monkey Island (1990, Amiga / MS-DOS / Atari ST / Macintosh), Monkey Island 2: LeChuck's Revenge (1991, Amiga / MS-DOS / Macintosh), The Curse of Monkey Island (1997, Windows), Escape from Monkey Island (2000, Windows / PS2), Tales of Monkey Island (2009, Windows / WiiWare), и Return to Monkey Island (2022, Windows / Switch / macOS, позже PS5 / Xbox Series X|S / Linux / iOS / Android). Серия особенно известна сочетанием логики головоломок, абсурдного пиратского юмора и длинного перерыва между классическими играми LucasArts и более поздними возвращениями под руководством Telltale и Terrible Toybox.</CustomColDescription>
+
+<CustomColDescription lang="pl">Monkey Island to seria point-and-click adventure oparta na pirackiej komedii, rozwiązywaniu zagadek, postępach prowadzonych dialogami oraz rywalizacji między Guybrush Threepwood a LeChuckiem. Stworzona przez Rona Gilberta w Lucasfilm Games, stała się jedną z najważniejszych nazw gatunku dzięki humorowi, zapadającym w pamięć postaciom i stylowi graphic adventure epoki SCUMM.
+
+Do kluczowych tytułów należą The Secret of Monkey Island (1990, Amiga / MS-DOS / Atari ST / Macintosh), Monkey Island 2: LeChuck's Revenge (1991, Amiga / MS-DOS / Macintosh), The Curse of Monkey Island (1997, Windows), Escape from Monkey Island (2000, Windows / PS2), Tales of Monkey Island (2009, Windows / WiiWare), oraz Return to Monkey Island (2022, Windows / Switch / macOS, później PS5 / Xbox Series X|S / Linux / iOS / Android). Seria jest szczególnie kojarzona z połączeniem logiki zagadek, absurdalnego pirackiego humoru oraz długiej przerwy między klasycznymi grami LucasArts a późniejszymi powrotami prowadzonymi przez Telltale i Terrible Toybox.</CustomColDescription>
+
+<CustomColDescription lang="ja">Monkey Islandは、海賊コメディ、パズル解決、会話主導の進行、そしてGuybrush ThreepwoodとLeChuckの対立を軸にしたpoint-and-click adventureシリーズです。Lucasfilm GamesでRon Gilbertが生み出し、そのユーモア、印象的なキャラクター、そしてSCUMM時代のgraphic adventureスタイルによって、このジャンルを代表する名前のひとつになりました。
+
+主な作品には、The Secret of Monkey Island (1990, Amiga / MS-DOS / Atari ST / Macintosh)、Monkey Island 2: LeChuck's Revenge (1991, Amiga / MS-DOS / Macintosh)、The Curse of Monkey Island (1997, Windows)、Escape from Monkey Island (2000, Windows / PS2)、Tales of Monkey Island (2009, Windows / WiiWare)、そしてReturn to Monkey Island (2022, Windows / Switch / macOS, later PS5 / Xbox Series X|S / Linux / iOS / Android) があります。シリーズは特に、パズル的な論理、ばかばかしい海賊ユーモア、そしてLucasArts時代のクラシック作品と、TelltaleおよびTerrible Toybox主導の後年の復活作との長い間隔で知られています。</CustomColDescription>
+
+</variables>
+</theme>

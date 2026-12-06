@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Super Monaco GP</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Super Monaco GP is SEGA’s Formula One racing line, built around fast pseudo-3D road racing, qualifying, cockpit presentation and arcade-style speed rather than full simulation. The core started with Super Monaco GP (1989, arcade), then expanded through SEGA versions on Mega Drive, Master System and Game Gear, plus computer ports.
+
+The series is short as a named collection, with Ayrton Senna’s Super Monaco GP II (1992, Mega Drive) as the main follow-up. Compared with the first game, it shifted the line more clearly toward home play rather than the arcade branch, which makes Super Monaco GP essentially a two-game core series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Super Monaco GP est la série de course de Formule 1 de SEGA, construite autour d’une conduite pseudo-3D rapide, des qualifications, d’une vue cockpit et d’une vitesse typée arcade plutôt que d’une simulation complète. Le noyau commence avec Super Monaco GP (1989, arcade), puis s’étend avec des versions SEGA sur Mega Drive, Master System et Game Gear, ainsi que des conversions micro.
+
+La série reste courte comme collection nommée, avec Ayrton Senna’s Super Monaco GP II (1992, Mega Drive) comme principal prolongement. Par rapport au premier jeu, cet épisode oriente plus clairement la série vers le jeu domestique que vers la branche arcade, ce qui fait de Super Monaco GP une collection essentiellement centrée sur deux jeux.</CustomColDescription>
+
+<CustomColDescription lang="es">Super Monaco GP es la serie de carreras de Fórmula 1 de SEGA, construida alrededor de una conducción pseudo-3D rápida, clasificación, vista de cabina y velocidad de estilo arcade más que de simulación completa. Su base empezó con Super Monaco GP (1989, arcade), y luego se amplió con versiones de SEGA en Mega Drive, Master System y Game Gear, además de conversiones para ordenadores.
+
+La serie es corta como colección con nombre propio, con Ayrton Senna’s Super Monaco GP II (1992, Mega Drive) como continuación principal. Frente al primer juego, orientó la línea más claramente hacia el juego doméstico que hacia la rama arcade, lo que hace que Super Monaco GP sea en esencia una serie central de dos juegos.</CustomColDescription>
+
+<CustomColDescription lang="it">Super Monaco GP è la serie di corse di Formula 1 di SEGA, costruita attorno a una guida pseudo-3D veloce, qualifiche, visuale dall’abitacolo e velocità in stile arcade più che su una simulazione completa. Il nucleo comincia con Super Monaco GP (1989, arcade), poi si espande con versioni SEGA su Mega Drive, Master System e Game Gear, oltre a conversioni per computer.
+
+La serie è breve come raccolta con nome proprio, con Ayrton Senna’s Super Monaco GP II (1992, Mega Drive) come seguito principale. Rispetto al primo gioco, sposta la linea più chiaramente verso il gioco domestico che verso il ramo arcade, facendo di Super Monaco GP una serie essenzialmente centrata su due giochi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Super Monaco GP é a série de corridas de Fórmula 1 da SEGA, construída em torno de condução pseudo-3D rápida, qualificação, vista de cockpit e velocidade de estilo arcade em vez de simulação total. O núcleo começou com Super Monaco GP (1989, arcade), depois expandiu-se com versões da SEGA para Mega Drive, Master System e Game Gear, além de conversões para computadores.
+
+A série é curta como coleção com nome próprio, com Ayrton Senna’s Super Monaco GP II (1992, Mega Drive) como principal continuação. Em comparação com o primeiro jogo, levou a linha de forma mais clara para o jogo doméstico do que para o ramo arcade, o que faz de Super Monaco GP essencialmente uma série central de dois jogos.</CustomColDescription>
+
+<CustomColDescription lang="de">Super Monaco GP ist SEGAs Formel-1-Rennreihe, aufgebaut auf schnellem Pseudo-3D-Straßenrennen, Qualifying, Cockpitdarstellung und Arcade-Tempo statt vollständiger Simulation. Der Kern begann mit Super Monaco GP (1989, Arcade) und wurde dann durch SEGA-Versionen für Mega Drive, Master System und Game Gear sowie Computer-Umsetzungen erweitert.
+
+Als benannte Sammlung bleibt die Reihe kurz, mit Ayrton Senna’s Super Monaco GP II (1992, Mega Drive) als wichtigster Fortsetzung. Im Vergleich zum ersten Spiel verlagerte sich die Linie damit klarer in Richtung Heimspiel statt Arcade-Zweig, wodurch Super Monaco GP im Kern eine Serie aus zwei Hauptspielen ist.</CustomColDescription>
+
+<CustomColDescription lang="ru">Super Monaco GP - это серия гоночных игр Formula One от SEGA, построенная вокруг быстрого pseudo-3D заезда по шоссе, квалификации, вида из кокпита и аркадной скорости, а не полной симуляции. Основа началась с Super Monaco GP (1989, arcade), а затем расширилась версиями SEGA для Mega Drive, Master System и Game Gear, а также компьютерными портами.
+
+Как именная коллекция серия остаётся короткой, а главным продолжением стала Ayrton Senna’s Super Monaco GP II (1992, Mega Drive). По сравнению с первой игрой она заметно сильнее сместила линию в сторону домашнего гейминга, а не аркадной ветви, поэтому Super Monaco GP по сути является серией с двумя основными играми.</CustomColDescription>
+
+<CustomColDescription lang="pl">Super Monaco GP to seria wyścigów Formula One od SEGA, oparta na szybkim pseudo-3D, kwalifikacjach, widoku z kokpitu i tempie arcade zamiast pełnej symulacji. Jej trzon zaczął się od Super Monaco GP (1989, arcade), a potem został rozszerzony o wersje SEGA na Mega Drive, Master System i Game Gear oraz porty komputerowe.
+
+Jako nazwana kolekcja seria jest krótka, a główną kontynuacją pozostaje Ayrton Senna’s Super Monaco GP II (1992, Mega Drive). W porównaniu z pierwszą grą wyraźniej przesunęła ona linię w stronę grania domowego niż gałęzi arcade, co sprawia, że Super Monaco GP jest w praktyce serią opartą na dwóch głównych grach.</CustomColDescription>
+
+<CustomColDescription lang="ja">Super Monaco GPは、完全なsimulationではなく、高速なpseudo-3Dのロードレース、予選、コックピット視点、そしてarcadeらしいスピード感を軸にしたSEGAのFormula Oneレースシリーズです。中心はSuper Monaco GP (1989, arcade) から始まり、その後Mega Drive、Master System、Game Gear向けのSEGA版やコンピュータ移植へと広がりました。
+
+この名前で見たシリーズは短く、主な続編はAyrton Senna’s Super Monaco GP II (1992, Mega Drive) です。初代と比べると、こちらはarcade路線よりも家庭用でのプレイへとより明確に重心を移しており、Super Monaco GPは実質的に2本を核とするシリーズと言えます。</CustomColDescription>
+
+</variables>
+</theme>

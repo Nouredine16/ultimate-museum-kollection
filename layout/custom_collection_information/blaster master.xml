@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Blaster Master</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Sunsoft</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Blaster Master is an action-platform series originally developed and published by Sunsoft, first released in 1988 on the NES.
+
+The series includes Blaster Master (1988) on NES, later entries such as Blaster Master 2 (1993) on Sega Genesis, Blaster Master: Enemy Below (2000) on Game Boy Color, and the modern Blaster Master Zero trilogy released between 2017 and 2021 on Nintendo Switch and Nintendo 3DS. The games are known for combining side-scrolling tank action, on-foot exploration, and top-down combat, with the original NES title remaining the defining entry.</CustomColDescription>
+
+<CustomColDescription lang="pl">Blaster Master to seria gier akcji i platformowych, pierwotnie stworzona i wydana przez Sunsoft, która zadebiutowała w 1988 roku na NES.
+
+Seria obejmuje Blaster Master (1988) na NES, późniejsze odsłony takie jak Blaster Master 2 (1993) na Sega Genesis, Blaster Master: Enemy Below (2000) na Game Boy Color oraz nowoczesną trylogię Blaster Master Zero wydaną w latach 2017-2021 na Nintendo Switch i Nintendo 3DS. Gry łączą bocznie przewijaną akcję z pojazdem, eksplorację pieszą i walkę z widokiem z góry.</CustomColDescription>
+
+<CustomColDescription lang="ru">Blaster Master - это серия action-platform игр, изначально созданная и изданная Sunsoft, впервые выпущенная в 1988 году на NES.
+
+В серию входят Blaster Master (1988) для NES, более поздние игры вроде Blaster Master 2 (1993) для Sega Genesis, Blaster Master: Enemy Below (2000) для Game Boy Color и современная трилогия Blaster Master Zero, выходившая с 2017 по 2021 год на Nintendo Switch и Nintendo 3DS. Игры сочетают сайд-скроллинговый экшен на танке, исследование пешком и бои с видом сверху.</CustomColDescription>
+
+<CustomColDescription lang="es">Blaster Master es una serie de acción y plataformas desarrollada y publicada originalmente por Sunsoft, lanzada por primera vez en 1988 para NES.
+
+La serie incluye Blaster Master (1988) en NES, entregas posteriores como Blaster Master 2 (1993) en Sega Genesis, Blaster Master: Enemy Below (2000) en Game Boy Color y la moderna trilogía Blaster Master Zero publicada entre 2017 y 2021 en Nintendo Switch y Nintendo 3DS. Los juegos combinan acción lateral con tanque, exploración a pie y combates con vista cenital.</CustomColDescription>
+
+<CustomColDescription lang="de">Blaster Master ist eine Action-Plattformspielreihe, die ursprünglich von Sunsoft entwickelt und veröffentlicht wurde und 1988 erstmals für das NES erschien.
+
+Zur Serie gehören Blaster Master (1988) für NES, spätere Teile wie Blaster Master 2 (1993) für Sega Genesis, Blaster Master: Enemy Below (2000) für Game Boy Color und die moderne Blaster Master Zero-Trilogie, die zwischen 2017 und 2021 für Nintendo Switch und Nintendo 3DS erschien. Die Spiele verbinden seitlich scrollende Panzer-Action, Erkundung zu Fuß und Kämpfe aus der Vogelperspektive.</CustomColDescription>
+
+<CustomColDescription lang="fr">Blaster Master est une série de jeux d’action-plateforme développée et publiée à l’origine par Sunsoft, sortie pour la première fois en 1988 sur NES.
+
+La série comprend Blaster Master (1988) sur NES, des épisodes ultérieurs comme Blaster Master 2 (1993) sur Sega Genesis, Blaster Master: Enemy Below (2000) sur Game Boy Color, ainsi que la trilogie moderne Blaster Master Zero sortie entre 2017 et 2021 sur Nintendo Switch et Nintendo 3DS. Les jeux combinent action latérale en véhicule, exploration à pied et combats en vue de dessus.</CustomColDescription>
+
+<CustomColDescription lang="it">Blaster Master è una serie di giochi action-platform originariamente sviluppata e pubblicata da Sunsoft, uscita per la prima volta nel 1988 su NES.
+
+La serie include Blaster Master (1988) per NES, capitoli successivi come Blaster Master 2 (1993) per Sega Genesis, Blaster Master: Enemy Below (2000) per Game Boy Color e la moderna trilogia Blaster Master Zero pubblicata tra il 2017 e il 2021 su Nintendo Switch e Nintendo 3DS. I giochi combinano azione a scorrimento laterale con veicolo, esplorazione a piedi e combattimenti con visuale dall'alto.</CustomColDescription>
+
+<CustomColDescription lang="pt">Blaster Master é uma série de jogos de ação e plataformas originalmente desenvolvida e publicada pela Sunsoft, lançada pela primeira vez em 1988 para o NES.
+
+A série inclui Blaster Master (1988) no NES, entradas posteriores como Blaster Master 2 (1993) no Sega Genesis, Blaster Master: Enemy Below (2000) no Game Boy Color e a trilogia moderna Blaster Master Zero, lançada entre 2017 e 2021 no Nintendo Switch e Nintendo 3DS. Os jogos combinam ação lateral com tanque, exploração a pé e combate em visão superior.</CustomColDescription>
+
+<CustomColDescription lang="nl">Blaster Master is een actie-platformreeks die oorspronkelijk werd ontwikkeld en uitgegeven door Sunsoft en voor het eerst verscheen in 1988 op de NES.
+
+De serie omvat Blaster Master (1988) op de NES, latere delen zoals Blaster Master 2 (1993) op Sega Genesis, Blaster Master: Enemy Below (2000) op Game Boy Color en de moderne Blaster Master Zero-trilogie die tussen 2017 en 2021 verscheen op Nintendo Switch en Nintendo 3DS. De games combineren zijwaarts scrollende tankactie, verkenning te voet en gevechten vanuit bovenaanzicht.</CustomColDescription>
+
+<CustomColDescription lang="ja">Blaster Masterは、sunsoftが開発・発売したアクションプラットフォームゲームシリーズで、1988年にnesで初めて登場しました。
+
+シリーズにはBlaster Master（1988年、nes）、Blaster Master 2（1993年、sega genesis）、Blaster Master: Enemy Below（2000年、game boy color）、そして2017年から2021年にかけてnintendo switchとnintendo 3dsで発売されたBlaster Master Zero三部作が含まれます。作品は、横スクロールの戦車アクション、徒歩での探索、見下ろし型の戦闘を組み合わせていることで知られています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Quake</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>id Software</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Quake is id Software’s landmark first-person shooter series, first launched in 1996 and central to the rise of true 3D FPS design, online deathmatch and PC mod culture. Across its different eras, the collection is defined by fast movement, heavy weapons, arena-style combat and a major technical legacy tied to the Quake engine and its successors.
+
+Its history mainly revolves around Quake (1996, PC, Saturn, Nintendo 64), Quake II (1997, PC, PlayStation, Nintendo 64), Quake III Arena (1999, PC, Dreamcast, PS2), Quake 4 (2005, PC, Xbox 360), Enemy Territory: Quake Wars (2007, PC, PS3, Xbox 360), Quake Live (2010, PC) and Quake Champions (2017, PC). The original game remains the foundational classic, while Quake III Arena is often the key reference for the series’ competitive multiplayer identity.
+
+The series is also notable for shifting between darker gothic horror, Strogg sci-fi war and pure arena competition rather than following a single continuous storyline. Bethesda still lists Quake titles in its current catalog, and QuakeCon remains closely tied to the franchise’s long community legacy.</CustomColDescription>
+
+<CustomColDescription lang="fr">Quake est la série majeure de first-person shooter d’id Software, lancée en 1996 et centrale dans l’essor du FPS 3D pur, du deathmatch en ligne et de la culture mod sur PC. À travers ses différentes périodes, la collection se définit par des déplacements rapides, des armes lourdes, un combat de style arène et un héritage technique majeur lié au moteur Quake et à ses successeurs.
+
+Son histoire tourne principalement autour de Quake (1996, PC, Saturn, Nintendo 64), Quake II (1997, PC, PlayStation, Nintendo 64), Quake III Arena (1999, PC, Dreamcast, PS2), Quake 4 (2005, PC, Xbox 360), Enemy Territory: Quake Wars (2007, PC, PS3, Xbox 360), Quake Live (2010, PC) et Quake Champions (2017, PC). Le jeu original reste le classique fondateur, tandis que Quake III Arena est souvent la référence principale pour l’identité multijoueur compétitive de la série.
+
+La série se distingue aussi par ses variations entre horreur gothique plus sombre, guerre de science-fiction contre les Strogg et compétition pure en arène, plutôt que par une seule continuité scénaristique. Bethesda continue d’inclure des jeux Quake dans son catalogue actuel, et la QuakeCon reste étroitement liée au long héritage communautaire de la franchise.</CustomColDescription>
+
+<CustomColDescription lang="es">Quake es la serie emblemática de first-person shooter de id Software, lanzada por primera vez en 1996 y fundamental en el auge del diseño FPS 3D real, el deathmatch en línea y la cultura de mods en PC. A lo largo de sus diferentes etapas, la colección se define por su movimiento rápido, sus armas pesadas, su combate de estilo arena y un importante legado técnico ligado al motor Quake y a sus sucesores.
+
+Su historia gira principalmente en torno a Quake (1996, PC, Saturn, Nintendo 64), Quake II (1997, PC, PlayStation, Nintendo 64), Quake III Arena (1999, PC, Dreamcast, PS2), Quake 4 (2005, PC, Xbox 360), Enemy Territory: Quake Wars (2007, PC, PS3, Xbox 360), Quake Live (2010, PC) y Quake Champions (2017, PC). El juego original sigue siendo el clásico fundacional, mientras que Quake III Arena suele considerarse la referencia clave de la identidad multijugador competitiva de la serie.
+
+La serie también destaca por alternar entre horror gótico más oscuro, guerra de ciencia ficción contra los Strogg y competición pura en arena, en lugar de seguir una única historia continua. Bethesda sigue incluyendo títulos de Quake en su catálogo actual, y QuakeCon continúa estrechamente ligada al prolongado legado comunitario de la franquicia.</CustomColDescription>
+
+<CustomColDescription lang="it">Quake è la storica serie di first-person shooter di id Software, lanciata per la prima volta nel 1996 e centrale nell’ascesa del design FPS 3D puro, del deathmatch online e della cultura delle mod su PC. Attraverso le sue diverse epoche, la collection è definita da movimento veloce, armi pesanti, combattimento in stile arena e da una grande eredità tecnica legata al motore Quake e ai suoi successori.
+
+La sua storia ruota principalmente attorno a Quake (1996, PC, Saturn, Nintendo 64), Quake II (1997, PC, PlayStation, Nintendo 64), Quake III Arena (1999, PC, Dreamcast, PS2), Quake 4 (2005, PC, Xbox 360), Enemy Territory: Quake Wars (2007, PC, PS3, Xbox 360), Quake Live (2010, PC) e Quake Champions (2017, PC). Il gioco originale resta il classico fondatore, mentre Quake III Arena è spesso il principale punto di riferimento per l’identità multigiocatore competitiva della serie.
+
+La serie si distingue anche per il passaggio tra horror gotico più cupo, guerra fantascientifica contro gli Strogg e pura competizione da arena, invece di seguire una singola trama continua. Bethesda continua a includere titoli Quake nel proprio catalogo attuale, e il QuakeCon resta strettamente legato al lungo lascito comunitario della franchise.</CustomColDescription>
+
+<CustomColDescription lang="pt">Quake é a série histórica de first-person shooter da id Software, lançada pela primeira vez em 1996 e central na ascensão do design FPS 3D verdadeiro, do deathmatch online e da cultura de mods em PC. Ao longo das suas diferentes eras, a coleção define-se pelo movimento rápido, armas pesadas, combate em estilo arena e por um importante legado técnico ligado ao motor Quake e aos seus sucessores.
+
+A sua história gira principalmente em torno de Quake (1996, PC, Saturn, Nintendo 64), Quake II (1997, PC, PlayStation, Nintendo 64), Quake III Arena (1999, PC, Dreamcast, PS2), Quake 4 (2005, PC, Xbox 360), Enemy Territory: Quake Wars (2007, PC, PS3, Xbox 360), Quake Live (2010, PC) e Quake Champions (2017, PC). O jogo original continua a ser o clássico fundador, enquanto Quake III Arena é frequentemente a principal referência da identidade multijogador competitiva da série.
+
+A série também se destaca por alternar entre horror gótico mais sombrio, guerra de ficção científica contra os Strogg e competição pura em arena, em vez de seguir uma única história contínua. A Bethesda continua a listar títulos de Quake no seu catálogo atual, e a QuakeCon mantém-se intimamente ligada ao longo legado comunitário da franquia.</CustomColDescription>
+
+<CustomColDescription lang="de">Quake ist id Softwares wegweisende first-person shooter-Reihe, die 1996 erstmals erschien und eine zentrale Rolle beim Aufstieg echten 3D-FPS-Designs, von Online-Deathmatch und der PC-Mod-Kultur spielte. Über ihre verschiedenen Epochen hinweg wird die Sammlung durch schnelles Movement, schwere Waffen, Arena-Kämpfe und ein bedeutendes technisches Erbe geprägt, das mit der Quake-Engine und ihren Nachfolgern verbunden ist.
+
+Ihre Geschichte dreht sich hauptsächlich um Quake (1996, PC, Saturn, Nintendo 64), Quake II (1997, PC, PlayStation, Nintendo 64), Quake III Arena (1999, PC, Dreamcast, PS2), Quake 4 (2005, PC, Xbox 360), Enemy Territory: Quake Wars (2007, PC, PS3, Xbox 360), Quake Live (2010, PC) und Quake Champions (2017, PC). Das Originalspiel bleibt der grundlegende Klassiker, während Quake III Arena oft als wichtigste Referenz für die kompetitive Mehrspieler-Identität der Reihe gilt.
+
+Die Reihe ist auch dafür bemerkenswert, zwischen dunklerem Gothic-Horror, Strogg-Sci-Fi-Krieg und reinem Arena-Wettkampf zu wechseln, statt einer einzigen durchgehenden Handlung zu folgen. Bethesda führt Quake-Titel weiterhin in seinem aktuellen Katalog, und die QuakeCon bleibt eng mit dem langen Community-Erbe der Franchise verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Quake - это знаковая серия first-person shooter от id Software, впервые выпущенная в 1996 году и сыгравшая центральную роль в развитии настоящего 3D FPS-дизайна, онлайн deathmatch и культуры модов на PC. На протяжении разных этапов своего существования коллекция определяется быстрым передвижением, тяжёлым оружием, боевой системой в стиле арены и крупным техническим наследием, связанным с движком Quake и его последователями.
+
+Её история в основном вращается вокруг Quake (1996, PC, Saturn, Nintendo 64), Quake II (1997, PC, PlayStation, Nintendo 64), Quake III Arena (1999, PC, Dreamcast, PS2), Quake 4 (2005, PC, Xbox 360), Enemy Territory: Quake Wars (2007, PC, PS3, Xbox 360), Quake Live (2010, PC) и Quake Champions (2017, PC). Оригинальная игра остаётся основополагающей классикой, а Quake III Arena часто считается главным ориентиром для соревновательной многопользовательской идентичности серии.
+
+Серия также примечательна тем, что переключается между более мрачным готическим хоррором, научно-фантастической войной со Strogg и чистым аренным соревнованием, а не следует одной непрерывной сюжетной линии. Bethesda по-прежнему включает Quake в свой актуальный каталог, а QuakeCon остаётся тесно связанной с долгим наследием сообщества вокруг этой франшизы.</CustomColDescription>
+
+<CustomColDescription lang="pl">Quake to przełomowa seria first-person shooter od id Software, po raz pierwszy uruchomiona w 1996 roku i centralna dla rozwoju prawdziwego projektowania 3D FPS, internetowego deathmatchu oraz kultury modów na PC. W różnych epokach jej istnienia kolekcję definiują szybki ruch, ciężka broń, walka w stylu arenowym oraz ważne dziedzictwo techniczne związane z silnikiem Quake i jego następcami.
+
+Jej historia koncentruje się głównie wokół Quake (1996, PC, Saturn, Nintendo 64), Quake II (1997, PC, PlayStation, Nintendo 64), Quake III Arena (1999, PC, Dreamcast, PS2), Quake 4 (2005, PC, Xbox 360), Enemy Territory: Quake Wars (2007, PC, PS3, Xbox 360), Quake Live (2010, PC) oraz Quake Champions (2017, PC). Oryginalna gra pozostaje fundamentalną klasyką, a Quake III Arena jest często kluczowym punktem odniesienia dla rywalizacyjnej tożsamości wieloosobowej tej serii.
+
+Seria wyróżnia się także przechodzeniem między mroczniejszym gotyckim horrorem, science-fiction wojną ze Stroggami i czystą rywalizacją arenową zamiast jednej ciągłej fabuły. Bethesda nadal uwzględnia tytuły Quake w swoim obecnym katalogu, a QuakeCon pozostaje ściśle związany z długim dziedzictwem społeczności tej franczyzy.</CustomColDescription>
+
+<CustomColDescription lang="ja">Quakeは、1996年に始まったid Softwareの記念碑的なfirst-person shooterシリーズで、本格的な3D FPSデザイン、オンラインdeathmatch、そしてPC mod文化の発展において中心的な存在でした。さまざまな時代を通して、このコレクションは高速移動、重火器、アリーナ型の戦闘、そしてQuake engineとその後継に結び付いた大きな技術的遺産によって特徴づけられています。
+
+このシリーズの歴史は主に、Quake (1996, PC, Saturn, Nintendo 64)、Quake II (1997, PC, PlayStation, Nintendo 64)、Quake III Arena (1999, PC, Dreamcast, PS2)、Quake 4 (2005, PC, Xbox 360)、Enemy Territory: Quake Wars (2007, PC, PS3, Xbox 360)、Quake Live (2010, PC)、Quake Champions (2017, PC) を中心に展開しています。初代は今なお基礎となる古典であり、Quake III Arenaはシリーズの競技的マルチプレイ性を象徴する代表作として語られることが多いです。
+
+このシリーズはまた、ひとつの連続した物語を追うのではなく、よりダークなゴシックホラー、Stroggとのsf戦争、純粋なアリーナ競技のあいだを行き来してきた点でも特徴的です。BethesdaはいまもQuake作品を現行カタログに含めており、QuakeConもこのフランチャイズの長いコミュニティ遺産と密接に結び付いています。</CustomColDescription>
+
+</variables>
+</theme>

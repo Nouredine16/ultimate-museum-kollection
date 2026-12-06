@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>G-Police</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Psygnosis</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>G-Police is Psygnosis's futuristic combat flight series set in the domed colonies of Callisto, mixing armed air patrol missions, cyberpunk atmosphere and a more simulation-leaning feel than most console shooters of its time. It began with G-Police (1997) on PlayStation and PC, then continued with G-Police: Weapons of Justice (1999) on PlayStation, keeping the same anti-gravity gunship combat and dense sci-fi cityscapes.
+
+The series is especially remembered for its strong late-1990s visual style, heavy use of mission-based policing and military objectives, and its place in Psygnosis's PlayStation-era sci-fi catalog. Even with only two main entries, the original game's world and flight model remain the core of its identity.</CustomColDescription>
+
+<CustomColDescription lang="fr">G-Police est la série de combat aérien futuriste de Psygnosis, située dans les colonies sous dôme de Callisto, mêlant missions de patrouille armée, atmosphère cyberpunk et approche plus proche de la simulation que la plupart des shooters console de son époque. Elle débute avec G-Police (1997) sur PlayStation et PC, puis continue avec G-Police: Weapons of Justice (1999) sur PlayStation, en conservant le même combat en canonnière antigravité et les mêmes villes de science-fiction denses.
+
+La série reste surtout connue pour son style visuel marqué de la fin des années 1990, son usage intensif de missions de police et d'objectifs militaires, ainsi que pour sa place dans le catalogue science-fiction de l'ère PlayStation chez Psygnosis. Même avec seulement deux épisodes principaux, l'univers et le modèle de vol du premier jeu restent au cœur de son identité.</CustomColDescription>
+
+<CustomColDescription lang="es">G-Police es la serie futurista de combate aéreo de Psygnosis, ambientada en las colonias bajo cúpula de Calisto, que mezcla misiones de patrulla armada, atmósfera cyberpunk y un estilo más cercano a la simulación que la mayoría de los shooters de consola de su época. Comenzó con G-Police (1997) en PlayStation y PC, y continuó con G-Police: Weapons of Justice (1999) en PlayStation, manteniendo el mismo combate con naves antigravedad y los mismos densos paisajes urbanos de ciencia ficción.
+
+La serie se recuerda especialmente por su fuerte estilo visual de finales de los años 1990, por su uso intensivo de misiones policiales y objetivos militares, y por su lugar dentro del catálogo de ciencia ficción de Psygnosis en la era PlayStation. Incluso con solo dos entregas principales, el mundo y el modelo de vuelo del juego original siguen siendo el núcleo de su identidad.</CustomColDescription>
+
+<CustomColDescription lang="it">G-Police è la serie futuristica di combattimento aereo di Psygnosis, ambientata nelle colonie a cupola di Callisto, che mescola missioni di pattuglia armata, atmosfera cyberpunk e un taglio più vicino alla simulazione rispetto alla maggior parte degli shooter console del suo periodo. Iniziò con G-Police (1997) su PlayStation e PC, poi continuò con G-Police: Weapons of Justice (1999) su PlayStation, mantenendo lo stesso combattimento con cannoniere antigravitazionali e le stesse dense città fantascientifiche.
+
+La serie è ricordata soprattutto per il suo forte stile visivo di fine anni 1990, per l'uso intenso di missioni di polizia e obiettivi militari, e per il suo posto nel catalogo fantascientifico di Psygnosis in epoca PlayStation. Anche con soli due episodi principali, il mondo e il modello di volo del primo gioco restano il cuore della sua identità.</CustomColDescription>
+
+<CustomColDescription lang="pt">G-Police é a série futurista de combate aéreo da Psygnosis, ambientada nas colónias sob cúpula de Calisto, misturando missões de patrulha armada, atmosfera cyberpunk e uma abordagem mais próxima da simulação do que a maioria dos shooters de consola do seu tempo. Começou com G-Police (1997) na PlayStation e no PC, e continuou com G-Police: Weapons of Justice (1999) na PlayStation, mantendo o mesmo combate com naves antigravidade e os mesmos cenários urbanos densos de ficção científica.
+
+A série é especialmente lembrada pelo seu forte estilo visual do final dos anos 1990, pelo uso intenso de missões de polícia e objetivos militares, e pelo seu lugar no catálogo de ficção científica da Psygnosis na era PlayStation. Mesmo com apenas duas entradas principais, o mundo e o modelo de voo do jogo original continuam a ser o núcleo da sua identidade.</CustomColDescription>
+
+<CustomColDescription lang="de">G-Police ist Psygnosis' futuristische Luftkampf-Reihe, angesiedelt in den kuppelbedeckten Kolonien auf Callisto, und verbindet bewaffnete Luftpatrouillen, Cyberpunk-Atmosphäre und ein stärker simulationsnahes Gefühl als die meisten Konsolen-Shooter ihrer Zeit. Sie begann mit G-Police (1997) auf PlayStation und PC und wurde dann mit G-Police: Weapons of Justice (1999) auf PlayStation fortgesetzt, wobei dieselben Anti-Gravitations-Gunship-Kämpfe und dichten Sci-Fi-Stadtlandschaften beibehalten wurden.
+
+Die Reihe ist besonders für ihren markanten visuellen Stil der späten 1990er, ihren starken Fokus auf polizeiliche Missionen und militärische Ziele sowie ihren Platz im Sci-Fi-Katalog von Psygnosis während der PlayStation-Ära bekannt. Trotz nur zweier Hauptteile bleiben die Welt und das Flugmodell des ersten Spiels der Kern ihrer Identität.</CustomColDescription>
+
+<CustomColDescription lang="ru">G-Police - это футуристическая серия воздушного боевого экшена от Psygnosis, действие которой разворачивается в купольных колониях Каллисто и сочетает вооружённые патрульные миссии, cyberpunk-атмосферу и более выраженный уклон в симуляцию, чем у большинства консольных shooter'ов своего времени. Серия началась с G-Police (1997) на PlayStation и PC, а затем продолжилась в G-Police: Weapons of Justice (1999) на PlayStation, сохранив те же бои на антигравитационных gunship и плотные научно-фантастические городские пейзажи.
+
+Серию особенно помнят за её яркий визуальный стиль конца 1990-х, активное использование полицейских миссий и военных задач, а также за её место в научно-фантастическом каталоге Psygnosis эпохи PlayStation. Даже при наличии всего двух основных игр мир и модель полёта первого проекта остаются ядром её идентичности.</CustomColDescription>
+
+<CustomColDescription lang="pl">G-Police to futurystyczna seria lotniczego action combat od Psygnosis, osadzona w kopułowych koloniach na Kallisto, łącząca uzbrojone patrole powietrzne, atmosferę cyberpunk i bardziej symulacyjne podejście niż większość konsolowych shooterów swojej epoki. Zaczęła się od G-Police (1997) na PlayStation i PC, a następnie była kontynuowana przez G-Police: Weapons of Justice (1999) na PlayStation, zachowując tę samą walkę antygrawitacyjnymi gunshipami i gęste miejskie krajobrazy science fiction.
+
+Seria jest szczególnie pamiętana za mocny styl wizualny końca lat 1990, duże wykorzystanie policyjnych misji i wojskowych celów oraz swoje miejsce w katalogu science fiction Psygnosis z ery PlayStation. Nawet przy zaledwie dwóch głównych odsłonach świat i model lotu pierwszej gry pozostają rdzeniem jej tożsamości.</CustomColDescription>
+
+<CustomColDescription lang="nl">G-Police is Psygnosis' futuristische luchtgevechtsreeks, gesitueerd in de koepelkolonies van Callisto, en combineert bewapende luchtpatrouilles, een cyberpunk-sfeer en een meer simulatiegerichte aanpak dan de meeste consoleshooters van zijn tijd. De reeks begon met G-Police (1997) op PlayStation en PC en ging daarna verder met G-Police: Weapons of Justice (1999) op PlayStation, met dezelfde anti-zwaartekracht-gunshipgevechten en dichte sciencefictionsteden.
+
+De serie wordt vooral herinnerd om haar sterke visuele stijl uit de late jaren 1990, haar intensieve gebruik van politiemissies en militaire doelen, en haar plaats binnen de sciencefictioncatalogus van Psygnosis in het PlayStation-tijdperk. Zelfs met slechts twee hoofdgames blijven de wereld en het vluchtmodel van het eerste spel de kern van haar identiteit.</CustomColDescription>
+
+<CustomColDescription lang="ja">G-Policeは、Callistoのドーム都市を舞台に、武装空中パトロール任務、cyberpunk的な空気感、そして当時の多くの家庭用shooterよりもややsimulation寄りの手触りを組み合わせたPsygnosisの近未来空戦シリーズです。1997年にPlayStationとPCで発売されたG-Policeから始まり、その後はPlayStationのG-Police: Weapons of Justice (1999) へと続き、同じ反重力ガンシップ戦と密集したsf都市空間を受け継ぎました。
+
+このシリーズは、1990年代後半らしい強いビジュアル表現、警察任務や軍事目標を中心にしたミッション構成、そしてPlayStation時代のPsygnosis製sf作品群の中での存在感で特に知られています。メイン作品は2本だけですが、初代の世界観と飛行モデルが今もシリーズの核になっています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Codemasters</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Codemasters</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Codemasters is a British game publisher and developer founded in 1986, first known for budget microcomputer hits before growing into one of the major names in UK racing games. Its catalog spans early series like Dizzy and Micro Machines, then later driving franchises such as TOCA, Colin McRae Rally, DiRT, GRID, and the official Formula One games.
+
+The company’s early identity was shaped by 8-bit and 16-bit home systems, while its best-known later period was built around PC and console racing titles. Codemasters is especially remembered for the shift from its budget British computer roots to internationally successful motorsport series, making it one of the landmark names in UK video game history.</CustomColDescription>
+
+<CustomColDescription lang="pl">Codemasters to brytyjski wydawca i producent gier założony w 1986 roku, początkowo znany z budżetowych hitów na mikrokomputery, zanim stał się jedną z najważniejszych nazw w brytyjskich grach wyścigowych. Jego katalog obejmuje wczesne serie, takie jak Dizzy i Micro Machines, a później marki wyścigowe, takie jak TOCA, Colin McRae Rally, DiRT, GRID i oficjalne gry Formula One.
+
+Wczesna tożsamość firmy została ukształtowana przez domowe systemy 8-bitowe i 16-bitowe, podczas gdy jej najbardziej znany późniejszy okres opierał się na pecetowych i konsolowych grach wyścigowych. Codemasters jest szczególnie pamiętane za przejście od brytyjskich komputerowych gier budżetowych do międzynarodowych serii sportów motorowych, co czyni je jedną z ważnych nazw w historii brytyjskich gier wideo.</CustomColDescription>
+
+<CustomColDescription lang="ru">Codemasters - британский издатель и разработчик игр, основанный в 1986 году, сначала известный своими бюджетными хитами для микрокомпьютеров, а затем ставший одним из главных имён в британских гоночных играх. Его каталог охватывает ранние серии вроде Dizzy и Micro Machines, а позднее гоночные франшизы, такие как TOCA, Colin McRae Rally, DiRT, GRID и официальные игры Formula One.
+
+Ранняя идентичность компании сформировалась на домашних 8-битных и 16-битных системах, тогда как её наиболее известный поздний период был связан с гоночными играми для PC и консолей. Codemasters особенно помнят за переход от британских бюджетных компьютерных игр к международно успешным сериям о мотоспорте, что делает компанию одним из знаковых имён в истории британских видеоигр.</CustomColDescription>
+
+<CustomColDescription lang="es">Codemasters es una editora y desarrolladora británica fundada en 1986, conocida primero por éxitos económicos para microordenadores antes de convertirse en uno de los grandes nombres británicos de los juegos de conducción. Su catálogo abarca series tempranas como Dizzy y Micro Machines, y más tarde franquicias de conducción como TOCA, Colin McRae Rally, DiRT, GRID y los juegos oficiales de Formula One.
+
+La identidad inicial de la compañía se formó en los sistemas domésticos de 8 y 16 bits, mientras que su etapa posterior más conocida se construyó alrededor de títulos de carreras para PC y consolas. Codemasters es especialmente recordada por el paso de sus raíces británicas de juegos económicos para ordenador a series internacionales de automovilismo, lo que la convierte en uno de los nombres clave de la historia del videojuego británico.</CustomColDescription>
+
+<CustomColDescription lang="de">Codemasters ist ein britischer Spieleentwickler und -publisher, der 1986 gegründet wurde und zunächst durch preisgünstige Mikrocomputer-Hits bekannt wurde, bevor er zu einem der großen Namen britischer Rennspiele aufstieg. Der Katalog umfasst frühe Reihen wie Dizzy und Micro Machines sowie spätere Rennspielmarken wie TOCA, Colin McRae Rally, DiRT, GRID und die offiziellen Formula-One-Spiele.
+
+Die frühe Identität des Unternehmens wurde von 8-Bit- und 16-Bit-Heimsystemen geprägt, während seine bekannteste spätere Phase auf Rennspielen für PC und Konsolen beruhte. Codemasters wird besonders für den Wandel von seinen britischen Budget-Computerwurzeln hin zu international erfolgreichen Motorsport-Serien in Erinnerung behalten und ist damit einer der prägenden Namen der britischen Videospielgeschichte.</CustomColDescription>
+
+<CustomColDescription lang="fr">Codemasters est un éditeur et développeur britannique fondé en 1986, d’abord connu pour ses succès à petit prix sur micro-ordinateurs avant de devenir l’un des grands noms britanniques du jeu de course. Son catalogue couvre des séries précoces comme Dizzy et Micro Machines, puis des franchises de conduite comme TOCA, Colin McRae Rally, DiRT, GRID et les jeux officiels de Formula One.
+
+L’identité initiale de la société s’est formée sur les systèmes domestiques 8 bits et 16 bits, tandis que sa période la plus connue par la suite s’est construite autour des jeux de course sur PC et consoles. Codemasters reste particulièrement associé au passage de ses racines britanniques de jeux informatiques à bas prix à des séries de sport automobile au succès international, ce qui en fait l’un des noms marquants de l’histoire du jeu vidéo britannique.</CustomColDescription>
+
+<CustomColDescription lang="it">Codemasters è un editore e sviluppatore britannico fondato nel 1986, inizialmente noto per i suoi successi economici su microcomputer prima di diventare uno dei grandi nomi britannici dei giochi di guida. Il suo catalogo comprende serie iniziali come Dizzy e Micro Machines, poi franchise di guida come TOCA, Colin McRae Rally, DiRT, GRID e i giochi ufficiali di Formula One.
+
+L’identità iniziale dell’azienda si è formata sui sistemi domestici a 8 e 16 bit, mentre il suo periodo successivo più noto si è costruito attorno ai titoli di corse per PC e console. Codemasters è ricordata soprattutto per il passaggio dalle sue radici britanniche di giochi economici per computer a serie motoristiche di successo internazionale, rendendola uno dei nomi simbolo della storia videoludica britannica.</CustomColDescription>
+
+<CustomColDescription lang="pt">Codemasters é uma editora e produtora britânica fundada em 1986, inicialmente conhecida por êxitos económicos para microcomputadores antes de se tornar um dos grandes nomes britânicos dos jogos de corridas. O seu catálogo inclui séries iniciais como Dizzy e Micro Machines, e mais tarde franchises de condução como TOCA, Colin McRae Rally, DiRT, GRID e os jogos oficiais de Formula One.
+
+A identidade inicial da empresa foi moldada pelos sistemas domésticos de 8 e 16 bits, enquanto o seu período posterior mais conhecido se construiu em torno de títulos de corridas para PC e consolas. A Codemasters é especialmente lembrada pela passagem das suas raízes britânicas de jogos económicos para computador para séries internacionais de automobilismo de grande sucesso, tornando-se um dos nomes marcantes da história dos videojogos britânicos.</CustomColDescription>
+
+<CustomColDescription lang="nl">Codemasters is een Britse game-uitgever en -ontwikkelaar die in 1986 werd opgericht en eerst bekend werd om goedkope microcomputerhits voordat het uitgroeide tot een van de grote namen in Britse racegames. De catalogus omvat vroege reeksen zoals Dizzy en Micro Machines en later racefranchises zoals TOCA, Colin McRae Rally, DiRT, GRID en de officiële Formula One-games.
+
+De vroege identiteit van het bedrijf werd gevormd op 8-bit- en 16-bit-thuissystemen, terwijl de bekendste latere periode draaide om racespellen voor pc en consoles. Codemasters wordt vooral herinnerd om de overgang van zijn Britse budgetcomputerwortels naar internationaal succesvolle motorsportseries, waardoor het een van de markante namen in de Britse videogamegeschiedenis is.</CustomColDescription>
+
+<CustomColDescription lang="ja">Codemastersは、1986年に設立されたイギリスのゲーム開発・販売会社で、当初は低価格のマイクロコンピュータ向けヒット作で知られ、その後イギリスを代表するレースゲームブランドのひとつへと成長しました。作品群には、初期のDizzyやMicro Machinesから、のちのTOCA、Colin McRae Rally、DiRT、GRID、そして公式Formula Oneゲームまでが含まれます。
+
+同社の初期の個性は8ビットおよび16ビットの家庭用システムで形作られ、もっともよく知られる後期の時代はPCとコンソール向けレースゲームによって築かれました。Codemastersは、イギリスの低価格コンピュータゲームの出自から国際的に成功したモータースポーツシリーズへ発展したことで特に記憶されており、イギリスのビデオゲーム史を代表する名前のひとつとなっています。</CustomColDescription>
+
+</variables>
+</theme>

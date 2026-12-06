@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Catacomb</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Softdisk</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Catacomb is a fantasy action game family published by Softdisk, beginning in 1990. The series started as simple top-down shooters before helping pave the way for early first-person action on PC.
+
+Key entries include Catacomb on Apple II and MS-DOS, The Catacomb on MS-DOS, and Catacomb 3-D on MS-DOS, followed by Catacomb Abyss, Catacomb Armageddon, and Catacomb Apocalypse. Catacomb 3-D is the landmark title, remembered as an early step toward the style later seen in Wolfenstein 3D.</CustomColDescription>
+
+<CustomColDescription lang="pl">Catacomb to rodzina fantasy gier akcji wydawanych przez Softdisk, zapoczątkowana w 1990 roku. Seria zaczęła się od prostych strzelanek z widokiem z góry, zanim pomogła utorować drogę wczesnym grom akcji z perspektywy pierwszej osoby na PC.
+
+Do najważniejszych odsłon należą Catacomb na Apple II i MS-DOS, The Catacomb na MS-DOS oraz Catacomb 3-D na MS-DOS, a następnie Catacomb Abyss, Catacomb Armageddon i Catacomb Apocalypse. Catacomb 3-D pozostaje kluczowym tytułem, pamiętanym jako wczesny krok w stronę stylu później widocznego w Wolfenstein 3D.</CustomColDescription>
+
+<CustomColDescription lang="ru">Catacomb - это семейство фэнтезийных экшен-игр, издававшихся Softdisk и начавшееся в 1990 году. Серия стартовала как простые шутеры с видом сверху, а затем помогла проложить путь ранним экшенам от первого лица на PC.
+
+К ключевым играм относятся Catacomb на Apple II и MS-DOS, The Catacomb на MS-DOS и Catacomb 3-D на MS-DOS, за которыми последовали Catacomb Abyss, Catacomb Armageddon и Catacomb Apocalypse. Catacomb 3-D остаётся главным ориентиром серии и запомнилась как ранний шаг к стилю, который позже прославился в Wolfenstein 3D.</CustomColDescription>
+
+<CustomColDescription lang="es">Catacomb es una familia de juegos de acción y fantasía publicada por Softdisk, iniciada en 1990. La serie comenzó como sencillos shooters con vista cenital antes de ayudar a abrir camino a la acción temprana en primera persona en PC.
+
+Entre sus títulos clave están Catacomb en Apple II y MS-DOS, The Catacomb en MS-DOS y Catacomb 3-D en MS-DOS, seguidos por Catacomb Abyss, Catacomb Armageddon y Catacomb Apocalypse. Catacomb 3-D es la entrega emblemática, recordada como un paso temprano hacia el estilo que más tarde se vería en Wolfenstein 3D.</CustomColDescription>
+
+<CustomColDescription lang="de">Catacomb ist eine Fantasy-Actionspielreihe, die von Softdisk veröffentlicht wurde und 1990 begann. Die Serie startete als einfache Top-Down-Shooter, bevor sie den Weg für frühe First-Person-Actionspiele auf dem PC mitbereitete.
+
+Zu den wichtigsten Titeln gehören Catacomb für Apple II und MS-DOS, The Catacomb für MS-DOS und Catacomb 3-D für MS-DOS, gefolgt von Catacomb Abyss, Catacomb Armageddon und Catacomb Apocalypse. Catacomb 3-D ist der Schlüsseltitel der Reihe und gilt als früher Schritt hin zu dem Stil, der später in Wolfenstein 3D bekannt wurde.</CustomColDescription>
+
+<CustomColDescription lang="fr">Catacomb est une famille de jeux d’action fantasy publiée par Softdisk, commencée en 1990. La série débute comme de simples shooters en vue de dessus avant d’aider à ouvrir la voie aux premiers jeux d’action à la première personne sur PC.
+
+Parmi les épisodes majeurs figurent Catacomb sur Apple II et MS-DOS, The Catacomb sur MS-DOS, et Catacomb 3-D sur MS-DOS, suivis de Catacomb Abyss, Catacomb Armageddon et Catacomb Apocalypse. Catacomb 3-D reste l’épisode repère, retenu comme une étape précoce vers le style que l’on retrouvera plus tard dans Wolfenstein 3D.</CustomColDescription>
+
+<CustomColDescription lang="it">Catacomb è una famiglia di giochi fantasy d’azione pubblicata da Softdisk e iniziata nel 1990. La serie cominciò come una semplice serie di sparatutto con visuale dall’alto, prima di contribuire ad aprire la strada ai primi giochi d’azione in prima persona su PC.
+
+Tra i capitoli principali figurano Catacomb su Apple II e MS-DOS, The Catacomb su MS-DOS e Catacomb 3-D su MS-DOS, seguiti da Catacomb Abyss, Catacomb Armageddon e Catacomb Apocalypse. Catacomb 3-D resta il titolo di riferimento, ricordato come un primo passo verso lo stile che si sarebbe poi visto in Wolfenstein 3D.</CustomColDescription>
+
+<CustomColDescription lang="pt">Catacomb é uma família de jogos de ação fantasy publicada pela Softdisk, iniciada em 1990. A série começou como simples shooters com vista de cima antes de ajudar a abrir caminho para a ação inicial na primeira pessoa em PC.
+
+Entre os títulos principais estão Catacomb em Apple II e MS-DOS, The Catacomb em MS-DOS e Catacomb 3-D em MS-DOS, seguidos por Catacomb Abyss, Catacomb Armageddon e Catacomb Apocalypse. Catacomb 3-D é o título de referência, lembrado como um passo inicial em direção ao estilo que mais tarde seria visto em Wolfenstein 3D.</CustomColDescription>
+
+<CustomColDescription lang="nl">Catacomb is een fantasy-actiegamereeks die door Softdisk werd uitgegeven en in 1990 begon. De reeks startte als eenvoudige top-down-shooters voordat ze mee de weg vrijmaakte voor vroege first-person actie op pc.
+
+Belangrijke titels zijn Catacomb op Apple II en MS-DOS, The Catacomb op MS-DOS en Catacomb 3-D op MS-DOS, gevolgd door Catacomb Abyss, Catacomb Armageddon en Catacomb Apocalypse. Catacomb 3-D blijft de ijktitel van de reeks en wordt herinnerd als een vroege stap richting de stijl die later in Wolfenstein 3D te zien was.</CustomColDescription>
+
+<CustomColDescription lang="ja">Catacombは、1990年に始まったSoftdisk刊行のファンタジーアクションゲームシリーズです。シリーズはシンプルな見下ろし型シューティングとして始まり、その後pc向け初期一人称アクションへの道を開く一助となりました。
+
+代表作にはApple IIとMS-DOSのCatacomb、MS-DOSのThe Catacomb、MS-DOSのCatacomb 3-Dがあり、その後Catacomb Abyss、Catacomb Armageddon、Catacomb Apocalypseが続きました。Catacomb 3-Dはシリーズの代表作であり、のちにWolfenstein 3Dで見られるようなスタイルへの初期段階として記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

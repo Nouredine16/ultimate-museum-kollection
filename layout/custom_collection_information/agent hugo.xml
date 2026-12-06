@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Agent Hugo</CustomColName>
+
+<CustomColReleaseDate>2005</CustomColReleaseDate>
+
+<CustomColManufacturer>ITE Media</CustomColManufacturer>
+
+<CustomColRegion>eu</CustomColRegion>
+
+<CustomColDescription>Agent Hugo is an action-adventure game series based on the Scandinavian Hugo franchise, published mainly by ITE Media and debuting in 2005 on Windows and PlayStation 2. It became one of the best-known console branches of the broader Hugo video game line. 
+
+The series includes Agent Hugo (2005) on Windows and PlayStation 2, Agent Hugo: Roborumble (2006) on Windows, PlayStation 2, and later Game Boy Advance, Agent Hugo: Lemoon Twist (2007) on Windows and PlayStation 2 with a later Wii version, and Agent Hugo: Hula Holiday (2008) on Windows, PlayStation 2, and Wii. A planned GameCube version of the first game was canceled.</CustomColDescription>
+
+<CustomColDescription lang="pl">Agent Hugo to seria gier action-adventure oparta na skandynawskiej marce Hugo, wydawana głównie przez ITE Media i zapoczątkowana w 2005 roku na Windows oraz PlayStation 2. Stała się jedną z najbardziej rozpoznawalnych konsolowych gałęzi szerszej linii gier Hugo. 
+
+Seria obejmuje Agent Hugo (2005) na Windows i PlayStation 2, Agent Hugo: Roborumble (2006) na Windows, PlayStation 2 oraz później Game Boy Advance, Agent Hugo: Lemoon Twist (2007) na Windows i PlayStation 2 z późniejszą wersją na Wii, a także Agent Hugo: Hula Holiday (2008) na Windows, PlayStation 2 i Wii. Planowana wersja pierwszej gry na GameCube została anulowana.</CustomColDescription>
+
+<CustomColDescription lang="ru">Agent Hugo - это серия приключенческих экшенов, основанная на скандинавской франшизе Hugo, в основном издававшаяся ITE Media и стартовавшая в 2005 году на Windows и PlayStation 2. Она стала одной из самых известных консольных ветвей более широкой игровой линии Hugo. 
+
+В серию входят Agent Hugo (2005) для Windows и PlayStation 2, Agent Hugo: Roborumble (2006) для Windows, PlayStation 2 и позднее Game Boy Advance, Agent Hugo: Lemoon Twist (2007) для Windows и PlayStation 2 с более поздней версией для Wii, а также Agent Hugo: Hula Holiday (2008) для Windows, PlayStation 2 и Wii. Запланированная версия первой игры для GameCube была отменена.</CustomColDescription>
+
+<CustomColDescription lang="es">Agent Hugo es una serie de juegos de acción y aventura basada en la franquicia escandinava Hugo, publicada principalmente por ITE Media y debutó en 2005 en Windows y PlayStation 2. Se convirtió en una de las ramas de consola más conocidas dentro de la línea general de juegos Hugo. 
+
+La serie incluye Agent Hugo (2005) en Windows y PlayStation 2, Agent Hugo: Roborumble (2006) en Windows, PlayStation 2 y más tarde Game Boy Advance, Agent Hugo: Lemoon Twist (2007) en Windows y PlayStation 2 con una versión posterior para Wii, y Agent Hugo: Hula Holiday (2008) en Windows, PlayStation 2 y Wii. Una versión planeada del primer juego para GameCube fue cancelada.</CustomColDescription>
+
+<CustomColDescription lang="de">Agent Hugo ist eine Action-Adventure-Spielreihe, die auf der skandinavischen Hugo-Marke basiert, hauptsächlich von ITE Media veröffentlicht wurde und 2005 für Windows und PlayStation 2 debütierte. Sie wurde zu einem der bekanntesten Konsolenableger der größeren Hugo-Spielreihe. 
+
+Zur Reihe gehören Agent Hugo (2005) für Windows und PlayStation 2, Agent Hugo: Roborumble (2006) für Windows, PlayStation 2 und später Game Boy Advance, Agent Hugo: Lemoon Twist (2007) für Windows und PlayStation 2 mit einer späteren Wii-Version sowie Agent Hugo: Hula Holiday (2008) für Windows, PlayStation 2 und Wii. Eine geplante GameCube-Version des ersten Spiels wurde eingestellt.</CustomColDescription>
+
+<CustomColDescription lang="fr">Agent Hugo est une série de jeux d’action-aventure basée sur la franchise scandinave Hugo, principalement éditée par ITE Media et lancée en 2005 sur Windows et PlayStation 2. Elle est devenue l’une des branches consoles les plus connues de la gamme plus large des jeux Hugo. 
+
+La série comprend Agent Hugo (2005) sur Windows et PlayStation 2, Agent Hugo: Roborumble (2006) sur Windows, PlayStation 2 et plus tard Game Boy Advance, Agent Hugo: Lemoon Twist (2007) sur Windows et PlayStation 2 avec une version Wii ultérieure, ainsi que Agent Hugo: Hula Holiday (2008) sur Windows, PlayStation 2 et Wii. Une version GameCube du premier jeu avait été prévue puis annulée.</CustomColDescription>
+
+<CustomColDescription lang="it">Agent Hugo è una serie di giochi action-adventure basata sulla franchise scandinava Hugo, pubblicata principalmente da ITE Media e lanciata nel 2005 su Windows e PlayStation 2. È diventata uno dei rami console più noti della più ampia linea videoludica di Hugo. 
+
+La serie include Agent Hugo (2005) su Windows e PlayStation 2, Agent Hugo: Roborumble (2006) su Windows, PlayStation 2 e successivamente Game Boy Advance, Agent Hugo: Lemoon Twist (2007) su Windows e PlayStation 2 con una successiva versione Wii, e Agent Hugo: Hula Holiday (2008) su Windows, PlayStation 2 e Wii. Una versione pianificata del primo gioco per GameCube fu cancellata.</CustomColDescription>
+
+<CustomColDescription lang="pt">Agent Hugo é uma série de jogos de ação e aventura baseada na franquia escandinava Hugo, publicada principalmente pela ITE Media e lançada em 2005 para Windows e PlayStation 2. Tornou-se um dos ramos de consola mais conhecidos da linha mais ampla de jogos Hugo. 
+
+A série inclui Agent Hugo (2005) para Windows e PlayStation 2, Agent Hugo: Roborumble (2006) para Windows, PlayStation 2 e mais tarde Game Boy Advance, Agent Hugo: Lemoon Twist (2007) para Windows e PlayStation 2 com uma versão posterior para Wii, e Agent Hugo: Hula Holiday (2008) para Windows, PlayStation 2 e Wii. Uma versão planeada do primeiro jogo para GameCube foi cancelada.</CustomColDescription>
+
+<CustomColDescription lang="nl">Agent Hugo is een actie-avonturenspelreeks gebaseerd op de Scandinavische Hugo-franchise, voornamelijk uitgegeven door ITE Media en in 2005 uitgebracht voor Windows en PlayStation 2. Het werd een van de bekendste consolevertakkingen van de bredere Hugo-spellenlijn. 
+
+De reeks omvat Agent Hugo (2005) voor Windows en PlayStation 2, Agent Hugo: Roborumble (2006) voor Windows, PlayStation 2 en later Game Boy Advance, Agent Hugo: Lemoon Twist (2007) voor Windows en PlayStation 2 met later een Wii-versie, en Agent Hugo: Hula Holiday (2008) voor Windows, PlayStation 2 en Wii. Een geplande GameCube-versie van het eerste spel werd geannuleerd.</CustomColDescription>
+
+<CustomColDescription lang="ja">Agent Hugoは、スカンジナビアのHugoシリーズを原作としたアクションアドベンチャーゲームシリーズで、主にITE Mediaから発売され、2005年にWindowsとPlayStation 2で登場しました。Hugo関連ゲームの中でも、特に知られたコンソール向けシリーズの一つとなりました。 
+
+シリーズには、WindowsとPlayStation 2向けのAgent Hugo（2005年）、Windows、PlayStation 2、のちにGame Boy Advance向けのAgent Hugo: Roborumble（2006年）、WindowsとPlayStation 2向けで後にWii版も出たAgent Hugo: Lemoon Twist（2007年）、そしてWindows、PlayStation 2、Wii向けのAgent Hugo: Hula Holiday（2008年）が含まれます。初代のGameCube版は計画されていましたが中止されました。</CustomColDescription>
+
+</variables>
+</theme>

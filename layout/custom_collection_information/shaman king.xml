@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Shaman King</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Kodansha</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Shaman King is a licensed game line based on Hiroyuki Takei's manga, with most of its best-known releases published by Konami during the early 2000s anime era. The main titles include Shaman King: Spirit of Shamans (1998, PlayStation), Shaman King: Soul Fight (2003, GameCube) and Shaman King: Power of Spirit (2004, PS2).
+
+Other notable entries include Shaman King: Master of Spirits (2004, Game Boy Advance), Shaman King: Legacy of the Spirits (2005, Game Boy Advance) and Shaman King: Master of Spirits 2 (2005, Game Boy Advance). The line moved between fighting, action, strategy and metroidvania-style formats depending on the game, with the GBA and PS2 releases remaining the most recognizable part of its video game history.</CustomColDescription>
+
+<CustomColDescription lang="fr">Shaman King est une ligne de jeux sous licence basée sur le manga de Hiroyuki Takei, avec la plupart de ses sorties les plus connues publiées par Konami durant l'ère anime du début des années 2000. Les principaux titres incluent Shaman King: Spirit of Shamans (1998, PlayStation), Shaman King: Soul Fight (2003, GameCube) et Shaman King: Power of Spirit (2004, PS2).
+
+Parmi les autres épisodes notables figurent Shaman King: Master of Spirits (2004, Game Boy Advance), Shaman King: Legacy of the Spirits (2005, Game Boy Advance) et Shaman King: Master of Spirits 2 (2005, Game Boy Advance). La ligne a exploré selon les jeux des formats de combat, d'action, de stratégie et de type metroidvania, les sorties GBA et PS2 restant la partie la plus reconnaissable de son histoire vidéoludique.</CustomColDescription>
+
+<CustomColDescription lang="es">Shaman King es una línea de juegos con licencia basada en el manga de Hiroyuki Takei, con la mayoría de sus lanzamientos más conocidos publicados por Konami durante la era anime de comienzos de los años 2000. Los títulos principales incluyen Shaman King: Spirit of Shamans (1998, PlayStation), Shaman King: Soul Fight (2003, GameCube) y Shaman King: Power of Spirit (2004, PS2).
+
+Otras entregas destacadas incluyen Shaman King: Master of Spirits (2004, Game Boy Advance), Shaman King: Legacy of the Spirits (2005, Game Boy Advance) y Shaman King: Master of Spirits 2 (2005, Game Boy Advance). La línea pasó por formatos de lucha, acción, estrategia y estilo metroidvania según el juego, y los lanzamientos de GBA y PS2 siguen siendo la parte más reconocible de su historia en los videojuegos.</CustomColDescription>
+
+<CustomColDescription lang="it">Shaman King è una linea di giochi su licenza basata sul manga di Hiroyuki Takei, con la maggior parte delle uscite più note pubblicate da Konami durante l'era anime dei primi anni 2000. I titoli principali includono Shaman King: Spirit of Shamans (1998, PlayStation), Shaman King: Soul Fight (2003, GameCube) e Shaman King: Power of Spirit (2004, PS2).
+
+Tra gli altri capitoli notevoli figurano Shaman King: Master of Spirits (2004, Game Boy Advance), Shaman King: Legacy of the Spirits (2005, Game Boy Advance) e Shaman King: Master of Spirits 2 (2005, Game Boy Advance). La linea ha attraversato formati di combattimento, azione, strategia e stile metroidvania a seconda del gioco, con le uscite GBA e PS2 che restano la parte più riconoscibile della sua storia videoludica.</CustomColDescription>
+
+<CustomColDescription lang="pt">Shaman King é uma linha de jogos licenciados baseada no manga de Hiroyuki Takei, com a maior parte dos seus lançamentos mais conhecidos publicada pela Konami durante a era anime do início dos anos 2000. Os principais títulos incluem Shaman King: Spirit of Shamans (1998, PlayStation), Shaman King: Soul Fight (2003, GameCube) e Shaman King: Power of Spirit (2004, PS2).
+
+Outras entradas notáveis incluem Shaman King: Master of Spirits (2004, Game Boy Advance), Shaman King: Legacy of the Spirits (2005, Game Boy Advance) e Shaman King: Master of Spirits 2 (2005, Game Boy Advance). A linha passou por formatos de luta, ação, estratégia e estilo metroidvania conforme o jogo, com os lançamentos de GBA e PS2 a permanecerem a parte mais reconhecível da sua história nos videojogos.</CustomColDescription>
+
+<CustomColDescription lang="de">Shaman King ist eine lizenzierte Spielereihe auf Basis des Manga von Hiroyuki Takei, wobei die meisten ihrer bekanntesten Veröffentlichungen während der frühen Anime-Ära der 2000er Jahre von Konami herausgebracht wurden. Zu den Haupttiteln gehören Shaman King: Spirit of Shamans (1998, PlayStation), Shaman King: Soul Fight (2003, GameCube) und Shaman King: Power of Spirit (2004, PS2).
+
+Weitere bemerkenswerte Teile sind Shaman King: Master of Spirits (2004, Game Boy Advance), Shaman King: Legacy of the Spirits (2005, Game Boy Advance) und Shaman King: Master of Spirits 2 (2005, Game Boy Advance). Je nach Spiel bewegte sich die Reihe zwischen Fighting Game, Action, Strategie und metroidvania-artigen Formaten, wobei die GBA- und PS2-Veröffentlichungen bis heute den bekanntesten Teil ihrer Videospielgeschichte bilden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Shaman King - это линейка лицензионных игр по манге Хироюки Такэи, причём большинство самых известных релизов было издано Konami в период ранней anime-эпохи начала 2000-х годов. К основным играм относятся Shaman King: Spirit of Shamans (1998, PlayStation), Shaman King: Soul Fight (2003, GameCube) и Shaman King: Power of Spirit (2004, PS2).
+
+Среди других заметных частей - Shaman King: Master of Spirits (2004, Game Boy Advance), Shaman King: Legacy of the Spirits (2005, Game Boy Advance) и Shaman King: Master of Spirits 2 (2005, Game Boy Advance). В зависимости от игры линейка переходила между формулами файтинга, экшена, стратегии и metroidvania-подобного дизайна, а релизы на GBA и PS2 остаются самой узнаваемой частью её видеоигровой истории.</CustomColDescription>
+
+<CustomColDescription lang="pl">Shaman King to licencjonowana linia gier oparta na mandze Hiroyukiego Takeia, a większość jej najbardziej znanych wydań została opublikowana przez Konami w czasie anime-ery początku lat 2000. Główne tytuły to Shaman King: Spirit of Shamans (1998, PlayStation), Shaman King: Soul Fight (2003, GameCube) oraz Shaman King: Power of Spirit (2004, PS2).
+
+Do innych znaczących odsłon należą Shaman King: Master of Spirits (2004, Game Boy Advance), Shaman King: Legacy of the Spirits (2005, Game Boy Advance) i Shaman King: Master of Spirits 2 (2005, Game Boy Advance). W zależności od gry linia przechodziła między formułami bijatyki, akcji, strategii i stylu metroidvania, a wydania na GBA i PS2 pozostają najbardziej rozpoznawalną częścią jej historii growej.</CustomColDescription>
+
+<CustomColDescription lang="ja">Shaman King は、Hiroyuki Takei の manga を原作としたライセンスゲームラインで、代表的な作品の多くは 2000年代初頭の anime 展開期に Konami から発売されました。主な作品には Shaman King: Spirit of Shamans (1998, PlayStation)、Shaman King: Soul Fight (2003, GameCube)、Shaman King: Power of Spirit (2004, PS2) があります。
+
+そのほかの主要作としては、Shaman King: Master of Spirits (2004, Game Boy Advance)、Shaman King: Legacy of the Spirits (2005, Game Boy Advance)、Shaman King: Master of Spirits 2 (2005, Game Boy Advance) があります。作品ごとに fighting、action、strategy、metroidvania-style と形式は異なりますが、GBA と PS2 の作品群が今も videogame history の中で最もよく知られた部分です。</CustomColDescription>
+
+</variables>
+</theme>

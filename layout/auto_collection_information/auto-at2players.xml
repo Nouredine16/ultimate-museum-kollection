@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>2 Players</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">2 Joueurs</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">2 Jugadores</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">2 Giocatori</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">2 Jogadores</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">2 Spieler</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">2 Игрока</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">2 Graczy</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">2人プレイ</AutoColName>
+
+<AutoColDescription>A two-player game is a multiplayer game played by exactly two players. Here is a collection of your games that support two-player play.</AutoColDescription>
+
+<AutoColDescription lang="pl">Gra dwuosobowa to gra wieloosobowa, w którą gra dokładnie dwóch graczy. Oto zbiór twoich gier obsługujący grę dla dwóch graczy.</AutoColDescription>
+
+<AutoColDescription lang="ru">Игры для двух игроков - это многопользовательская игры, в которую играют ровно два игрока. Здесь собраны игры, поддерживающие двух игроков.</AutoColDescription>
+
+<AutoColDescription lang="es">Un juego para dos jugadores es un juego multijugador en el que participan exactamente dos jugadores. Aquí tienes una colección de tus juegos compatibles con dos jugadores.</AutoColDescription>
+
+<AutoColDescription lang="de">Ein Zwei-Spieler-Spiel ist ein Mehrspieler-Spiel, das von genau zwei Spielern gespielt wird. Hier ist eine Sammlung von Spielen, die zwei Spieler unterstützen.</AutoColDescription>
+
+<AutoColDescription lang="fr">Un jeu à deux joueurs est un jeu multijoueur auquel jouent exactement deux joueurs. Voici une collection de vos jeux qui permettent de jouer à deux.</AutoColDescription>
+
+<AutoColDescription lang="it">Un gioco a due giocatori è un gioco multigiocatore giocato esattamente da due giocatori. Ecco una raccolta di giochi che supportano il gioco a due giocatori.</AutoColDescription>
+
+<AutoColDescription lang="pt">Um jogo para dois jogadores é um jogo multijogador no qual exatamente dois jogadores participam. Aqui está uma coleção dos seus jogos que suportam jogos para dois jogadores.</AutoColDescription>
+
+<AutoColDescription lang="nl">Automatische spelletjeslijst. Hier vind je alle spellen die geschikt zijn voor twee spelers op alle systemen. Wat dacht je van een beetje Street Fighter 2?</AutoColDescription>
+
+<AutoColDescription lang="ja">自動ゲームリストです。ここでは、すべてのシステムで2人プレイに対応しているすべてのゲームを見つけることができます。ストリートファイター2なんてどうでしょう？</AutoColDescription>
+
+</variables>
+</theme>

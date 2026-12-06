@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rampage</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Bally Midway</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Rampage began as a city-smashing arcade hit from Bally Midway, with players controlling George, Lizzie and Ralph, three giant monsters clearly inspired by classic kaiju and creature features. The original Rampage (1986, arcade) was widely ported to NES, Master System, C64, ZX Spectrum and Game Boy, helping turn its simple destruction-based concept into one of Midway’s most recognizable properties.
+
+Later entries expanded the formula with Rampage World Tour (1997, arcade, PlayStation, Sega Saturn, Windows, N64, Game Boy Color), Rampage 2: Universal Tour (1999, N64, PlayStation, Game Boy Color), Rampage Through Time (2000, PlayStation), and Rampage: Total Destruction (2006, PS2, GameCube, Wii, DS). The series is remembered for its cooperative arcade chaos, its parade of parody monsters, and for being revived often enough to inspire a 2018 film adaptation.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rampage a commencé comme un hit d’arcade centré sur la destruction urbaine chez Bally Midway, avec George, Lizzie et Ralph, trois monstres géants clairement inspirés des kaiju classiques et des films de créatures. Le premier Rampage (1986, arcade) a été largement porté sur NES, Master System, C64, ZX Spectrum et Game Boy, transformant son concept simple basé sur la destruction en l’une des licences les plus reconnaissables de Midway.
+
+Les épisodes suivants ont développé la formule avec Rampage World Tour (1997, arcade, PlayStation, Sega Saturn, Windows, N64, Game Boy Color), Rampage 2: Universal Tour (1999, N64, PlayStation, Game Boy Color), Rampage Through Time (2000, PlayStation) et Rampage: Total Destruction (2006, PS2, GameCube, Wii, DS). La série reste associée à son chaos arcade en coopération, à sa galerie de monstres parodiques, et au fait d’avoir été relancée assez souvent pour inspirer une adaptation cinématographique en 2018.</CustomColDescription>
+
+<CustomColDescription lang="es">Rampage comenzó como un éxito arcade de destrucción urbana de Bally Midway, con George, Lizzie y Ralph, tres monstruos gigantes claramente inspirados en los kaiju clásicos y las películas de criaturas. El Rampage original (1986, arcade) fue adaptado ampliamente a NES, Master System, C64, ZX Spectrum y Game Boy, convirtiendo su concepto simple basado en la destrucción en una de las propiedades más reconocibles de Midway.
+
+Las entregas posteriores ampliaron la fórmula con Rampage World Tour (1997, arcade, PlayStation, Sega Saturn, Windows, N64, Game Boy Color), Rampage 2: Universal Tour (1999, N64, PlayStation, Game Boy Color), Rampage Through Time (2000, PlayStation) y Rampage: Total Destruction (2006, PS2, GameCube, Wii, DS). La serie es recordada por su caos arcade cooperativo, su desfile de monstruos paródicos y por haber sido retomada las suficientes veces como para inspirar una adaptación cinematográfica en 2018.</CustomColDescription>
+
+<CustomColDescription lang="it">Rampage nacque come un arcade di distruzione urbana di grande successo firmato Bally Midway, con George, Lizzie e Ralph, tre mostri giganti chiaramente ispirati ai classici kaiju e ai film di mostri. L’originale Rampage (1986, arcade) fu convertito su larga scala per NES, Master System, C64, ZX Spectrum e Game Boy, trasformando il suo semplice concetto basato sulla distruzione in una delle proprietà più riconoscibili di Midway.
+
+Gli episodi successivi ampliarono la formula con Rampage World Tour (1997, arcade, PlayStation, Sega Saturn, Windows, N64, Game Boy Color), Rampage 2: Universal Tour (1999, N64, PlayStation, Game Boy Color), Rampage Through Time (2000, PlayStation) e Rampage: Total Destruction (2006, PS2, GameCube, Wii, DS). La serie è ricordata per il suo caos arcade cooperativo, per la sua galleria di mostri parodistici e per essere stata ripresa abbastanza spesso da ispirare un adattamento cinematografico nel 2018.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rampage começou como um sucesso de arcade focado em destruição urbana da Bally Midway, com George, Lizzie e Ralph, três monstros gigantes claramente inspirados por kaiju clássicos e filmes de criaturas. O Rampage original (1986, arcade) recebeu muitas conversões para NES, Master System, C64, ZX Spectrum e Game Boy, ajudando a transformar o seu conceito simples baseado em destruição numa das propriedades mais reconhecíveis da Midway.
+
+Os jogos seguintes expandiram a fórmula com Rampage World Tour (1997, arcade, PlayStation, Sega Saturn, Windows, N64, Game Boy Color), Rampage 2: Universal Tour (1999, N64, PlayStation, Game Boy Color), Rampage Through Time (2000, PlayStation) e Rampage: Total Destruction (2006, PS2, GameCube, Wii, DS). A série é lembrada pelo seu caos arcade cooperativo, pela sua coleção de monstros paródicos e por ter sido retomada vezes suficientes para inspirar uma adaptação cinematográfica em 2018.</CustomColDescription>
+
+<CustomColDescription lang="de">Rampage startete als Arcade-Hit von Bally Midway rund um das Zerstören ganzer Städte, mit George, Lizzie und Ralph, drei riesigen Monstern, die klar von klassischen Kaiju- und Kreaturenfilmen inspiriert waren. Das ursprüngliche Rampage (1986, Arcade) wurde vielfach auf NES, Master System, C64, ZX Spectrum und Game Boy umgesetzt und machte sein einfaches, auf Verwüstung basierendes Spielprinzip zu einer der bekanntesten Marken von Midway.
+
+Spätere Teile bauten die Formel mit Rampage World Tour (1997, Arcade, PlayStation, Sega Saturn, Windows, N64, Game Boy Color), Rampage 2: Universal Tour (1999, N64, PlayStation, Game Boy Color), Rampage Through Time (2000, PlayStation) und Rampage: Total Destruction (2006, PS2, GameCube, Wii, DS) aus. Die Reihe ist für ihr kooperatives Arcade-Chaos, ihre Parade an Parodie-Monstern und dafür bekannt, oft genug wiederbelebt worden zu sein, um 2018 eine Filmadaption zu inspirieren.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rampage началась как аркадный хит Bally Midway о разрушении городов, где игроки управляли Джорджем, Лиззи и Ральфом, тремя гигантскими монстрами, явно вдохновлёнными классическими кайдзю и фильмами о чудовищах. Оригинальная Rampage (1986, arcade) получила множество портов на NES, Master System, C64, ZX Spectrum и Game Boy, превратив свою простую концепцию тотального разрушения в одну из самых узнаваемых серий Midway.
+
+Поздние части развили формулу в Rampage World Tour (1997, arcade, PlayStation, Sega Saturn, Windows, N64, Game Boy Color), Rampage 2: Universal Tour (1999, N64, PlayStation, Game Boy Color), Rampage Through Time (2000, PlayStation) и Rampage: Total Destruction (2006, PS2, GameCube, Wii, DS). Серию помнят за её кооперативный аркадный хаос, парад пародийных монстров и за то, что её возрождали достаточно часто, чтобы в 2018 году она получила киноадаптацию.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rampage zaczęło się jako zręcznościowy hit Bally Midway o demolowaniu miast, w którym gracze kierowali George’em, Lizzie i Ralphem, trzema gigantycznymi potworami wyraźnie inspirowanymi klasycznymi kaiju i filmami o potworach. Oryginalne Rampage (1986, arcade) doczekało się wielu portów na NES, Master System, C64, ZX Spectrum i Game Boy, dzięki czemu jego prosty, oparty na zniszczeniu koncept stał się jedną z najbardziej rozpoznawalnych marek Midway.
+
+Kolejne odsłony rozwinęły tę formułę w Rampage World Tour (1997, arcade, PlayStation, Sega Saturn, Windows, N64, Game Boy Color), Rampage 2: Universal Tour (1999, N64, PlayStation, Game Boy Color), Rampage Through Time (2000, PlayStation) oraz Rampage: Total Destruction (2006, PS2, GameCube, Wii, DS). Seria jest pamiętana za kooperacyjny arcade’owy chaos, galerię parodystycznych potworów i za to, że była wznawiana na tyle często, by doczekać się filmowej adaptacji w 2018 roku.</CustomColDescription>
+
+<CustomColDescription lang="ja">Rampageは、Bally Midwayによる都市破壊型アーケード作品として始まり、プレイヤーはGeorge、Lizzie、Ralphという3体の巨大モンスターを操作する。これらのキャラクターは、古典的な怪獣映画やクリーチャー映画の影響を色濃く受けている。初代Rampage (1986, arcade) はNES、Master System、C64、ZX Spectrum、Game Boyへ広く移植され、このシンプルな破壊主体のコンセプトをMidwayの代表的なブランドのひとつへと押し上げた。
+
+その後はRampage World Tour (1997, arcade, PlayStation, Sega Saturn, Windows, N64, Game Boy Color)、Rampage 2: Universal Tour (1999, N64, PlayStation, Game Boy Color)、Rampage Through Time (2000, PlayStation)、Rampage: Total Destruction (2006, PS2, GameCube, Wii, DS) でシリーズの方向性が広がった。協力プレイによるアーケードらしい混沌、パロディ色の強いモンスター群、そして2018年の映画化につながるほど断続的に復活してきた点でも知られている。</CustomColDescription>
+
+</variables>
+</theme>

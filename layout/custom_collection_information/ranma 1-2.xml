@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Ranma ½ / Ranma 1/2</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Shogakukan</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Ranma 1/2 is based on Rumiko Takahashi’s manga and anime, not on a game series created by one publisher. Most titles were released only in Japan and focused on the license’s martial arts comedy, transformations and rival characters.
+
+Key games include Ranma ½ (1990, Game Boy), Ranma ½ (1990, PC Engine), Ranma ½: Chōnai Gekitōhen / Street Combat (1992, SNES), Ranma ½: Hard Battle (1992, SNES), Ranma ½: Toraware no Hanayome (1991, PC Engine) and Ranma ½: Battle Renaissance (1996, PlayStation). Street Combat is especially notable for being a western reskin of a Ranma game, while Hard Battle kept the original license overseas.</CustomColDescription>
+
+<CustomColDescription lang="fr">Ranma 1/2 est tiré du manga et de l’anime de Rumiko Takahashi, et non d’une série de jeux créée par un seul éditeur. La plupart des titres sont sortis uniquement au Japon et reprennent l’humour d’arts martiaux, les transformations et les personnages rivaux de la licence.
+
+Parmi les jeux marquants figurent Ranma ½ (1990, Game Boy), Ranma ½ (1990, PC Engine), Ranma ½: Chōnai Gekitōhen / Street Combat (1992, SNES), Ranma ½: Hard Battle (1992, SNES), Ranma ½: Toraware no Hanayome (1991, PC Engine) et Ranma ½: Battle Renaissance (1996, PlayStation). Street Combat est surtout connu pour être une version occidentalisée d’un jeu Ranma, tandis que Hard Battle a conservé la licence originale hors du Japon.</CustomColDescription>
+
+<CustomColDescription lang="es">Ranma 1/2 está basado en el manga y anime de Rumiko Takahashi, no en una serie de videojuegos creada por una sola compañía. La mayoría de los títulos salieron solo en Japón y se centraron en la comedia de artes marciales, las transformaciones y los personajes rivales de la licencia.
+
+Entre los juegos más destacados están Ranma ½ (1990, Game Boy), Ranma ½ (1990, PC Engine), Ranma ½: Chōnai Gekitōhen / Street Combat (1992, SNES), Ranma ½: Hard Battle (1992, SNES), Ranma ½: Toraware no Hanayome (1991, PC Engine) y Ranma ½: Battle Renaissance (1996, PlayStation). Street Combat destaca especialmente por ser una versión occidental modificada de un juego de Ranma, mientras que Hard Battle mantuvo la licencia original fuera de Japón.</CustomColDescription>
+
+<CustomColDescription lang="it">Ranma 1/2 è tratto dal manga e dall’anime di Rumiko Takahashi, e non da una serie videoludica creata da un unico editore. La maggior parte dei titoli uscì solo in Giappone e riprese la comicità marziale, le trasformazioni e i personaggi rivali della licenza.
+
+Tra i giochi principali ci sono Ranma ½ (1990, Game Boy), Ranma ½ (1990, PC Engine), Ranma ½: Chōnai Gekitōhen / Street Combat (1992, SNES), Ranma ½: Hard Battle (1992, SNES), Ranma ½: Toraware no Hanayome (1991, PC Engine) e Ranma ½: Battle Renaissance (1996, PlayStation). Street Combat è particolarmente noto per essere una versione occidentalizzata di un gioco di Ranma, mentre Hard Battle mantenne la licenza originale fuori dal Giappone.</CustomColDescription>
+
+<CustomColDescription lang="pt">Ranma 1/2 é baseado no mangá e anime de Rumiko Takahashi, e não numa série de jogos criada por uma única editora. A maioria dos títulos saiu apenas no Japão e explorou a comédia de artes marciais, as transformações e os personagens rivais da licença.
+
+Entre os jogos mais marcantes estão Ranma ½ (1990, Game Boy), Ranma ½ (1990, PC Engine), Ranma ½: Chōnai Gekitōhen / Street Combat (1992, SNES), Ranma ½: Hard Battle (1992, SNES), Ranma ½: Toraware no Hanayome (1991, PC Engine) e Ranma ½: Battle Renaissance (1996, PlayStation). Street Combat é especialmente conhecido por ser uma versão ocidental modificada de um jogo de Ranma, enquanto Hard Battle manteve a licença original fora do Japão.</CustomColDescription>
+
+<CustomColDescription lang="de">Ranma 1/2 basiert auf dem Manga und Anime von Rumiko Takahashi und nicht auf einer Videospielreihe, die von einem einzelnen Publisher geschaffen wurde. Die meisten Titel erschienen nur in Japan und griffen den Martial-Arts-Humor, die Verwandlungen und die Rivalen der Vorlage auf.
+
+Zu den wichtigsten Spielen zählen Ranma ½ (1990, Game Boy), Ranma ½ (1990, PC Engine), Ranma ½: Chōnai Gekitōhen / Street Combat (1992, SNES), Ranma ½: Hard Battle (1992, SNES), Ranma ½: Toraware no Hanayome (1991, PC Engine) und Ranma ½: Battle Renaissance (1996, PlayStation). Street Combat ist besonders bemerkenswert, weil es eine westlich umgestaltete Version eines Ranma-Spiels ist, während Hard Battle die originale Lizenz außerhalb Japans beibehielt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Ranma 1/2 основана на манге и аниме Румико Такахаси, а не на игровой серии, созданной одним издателем. Большинство игр выходило только в Японии и опиралось на фирменное сочетание боевых искусств, превращений и соперничающих персонажей этой лицензии.
+
+Среди ключевых игр - Ranma ½ (1990, Game Boy), Ranma ½ (1990, PC Engine), Ranma ½: Chōnai Gekitōhen / Street Combat (1992, SNES), Ranma ½: Hard Battle (1992, SNES), Ranma ½: Toraware no Hanayome (1991, PC Engine) и Ranma ½: Battle Renaissance (1996, PlayStation). Street Combat особенно примечательна как западная переработка одной из игр Ranma, тогда как Hard Battle сохранила оригинальную лицензию за пределами Японии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Ranma 1/2 opiera się na mandze i anime Rumiko Takahashi, a nie na serii gier stworzonej przez jednego wydawcę. Większość tytułów ukazała się wyłącznie w Japonii i wykorzystywała humor sztuk walki, przemiany oraz rywalizujących bohaterów tej licencji.
+
+Do najważniejszych gier należą Ranma ½ (1990, Game Boy), Ranma ½ (1990, PC Engine), Ranma ½: Chōnai Gekitōhen / Street Combat (1992, SNES), Ranma ½: Hard Battle (1992, SNES), Ranma ½: Toraware no Hanayome (1991, PC Engine) oraz Ranma ½: Battle Renaissance (1996, PlayStation). Street Combat jest szczególnie znane jako zachodnia przeróbka gry Ranma, podczas gdy Hard Battle zachowało oryginalną licencję poza Japonią.</CustomColDescription>
+
+<CustomColDescription lang="ja">Ranma 1/2は、ひとつのゲーム会社が作ったシリーズではなく、高橋留美子の漫画とアニメを原作とする作品群である。ゲームの多くは日本のみで発売され、格闘コメディ、変身体質、ライバル同士の関係といった原作の要素を強く取り入れていた。
+
+代表的な作品には、Ranma ½ (1990, Game Boy)、Ranma ½ (1990, PC Engine)、Ranma ½: Chōnai Gekitōhen / Street Combat (1992, SNES)、Ranma ½: Hard Battle (1992, SNES)、Ranma ½: Toraware no Hanayome (1991, PC Engine)、Ranma ½: Battle Renaissance (1996, PlayStation) がある。Street CombatはRanma作品の欧米向け改変版として特に有名で、Hard Battleは海外でも原作ライセンスを維持したことで知られている。</CustomColDescription>
+
+</variables>
+</theme>

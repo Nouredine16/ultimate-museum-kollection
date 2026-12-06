@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Paca Paca Passion</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Paca Paca Passion is a Japanese rhythm game series developed by Produce!, beginning with Paca Paca Passion (1998, Arcade – Namco System 12). Players perform different instrumental parts by pressing large colored buttons in rhythm, with each selectable character associated with instruments such as guitar, keyboard, piano or drums.
+
+Paca Paca Passion 2 (1999, Arcade – Namco System 12) expanded the formula with new characters, songs and cooperative play, followed by Paca Paca Passion Special (1999, Arcade – Namco System 12). The trilogy was also released on PS1 in Japan between 1999 and 2000.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Paca Paca Passion est une série japonaise de jeux de rythme développée par Produce!, débutant avec Paca Paca Passion (1998, Arcade – Namco System 12). Les joueurs interprètent différentes parties instrumentales en appuyant en rythme sur de grands boutons colorés, chaque personnage sélectionnable étant associé à des instruments tels que la guitare, le clavier, le piano ou la batterie.
+
+Paca Paca Passion 2 (1999, Arcade – Namco System 12) a enrichi la formule avec de nouveaux personnages, morceaux et un mode coopératif, suivi de Paca Paca Passion Special (1999, Arcade – Namco System 12). La trilogie est également sortie sur PS1 au Japon entre 1999 et 2000.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Paca Paca Passion es una serie japonesa de juegos de ritmo desarrollada por Produce!, que comenzó con Paca Paca Passion (1998, Arcade – Namco System 12). Los jugadores interpretan diferentes partes instrumentales pulsando grandes botones de colores al ritmo de la música, con cada personaje seleccionable asociado a instrumentos como guitarra, teclado, piano o batería.
+
+Paca Paca Passion 2 (1999, Arcade – Namco System 12) amplió la fórmula con nuevos personajes, canciones y juego cooperativo, seguido de Paca Paca Passion Special (1999, Arcade – Namco System 12). La trilogía también fue publicada para PS1 en Japón entre 1999 y 2000.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Paca Paca Passion è una serie giapponese di giochi ritmici sviluppata da Produce!, iniziata con Paca Paca Passion (1998, Arcade – Namco System 12). I giocatori eseguono diverse parti strumentali premendo a ritmo grandi pulsanti colorati, con ogni personaggio selezionabile associato a strumenti come chitarra, tastiera, pianoforte o batteria.
+
+Paca Paca Passion 2 (1999, Arcade – Namco System 12) ampliò la formula con nuovi personaggi, brani e gioco cooperativo, seguito da Paca Paca Passion Special (1999, Arcade – Namco System 12). La trilogia fu pubblicata anche su PS1 in Giappone tra il 1999 e il 2000.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Paca Paca Passion é uma série japonesa de jogos de ritmo desenvolvida pela Produce!, iniciada com Paca Paca Passion (1998, Arcade – Namco System 12). Os jogadores executam diferentes partes instrumentais pressionando grandes botões coloridos ao ritmo da música, com cada personagem selecionável associado a instrumentos como guitarra, teclado, piano ou bateria.
+
+Paca Paca Passion 2 (1999, Arcade – Namco System 12) expandiu a fórmula com novas personagens, músicas e jogo cooperativo, seguido por Paca Paca Passion Special (1999, Arcade – Namco System 12). A trilogia também foi lançada para PS1 no Japão entre 1999 e 2000.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Paca Paca Passion ist eine japanische Rhythmusspielserie von Produce!, die mit Paca Paca Passion (1998, Arcade – Namco System 12) begann. Die Spieler übernehmen verschiedene Instrumentalparts, indem sie große farbige Tasten im Rhythmus drücken, wobei jeder wählbare Charakter Instrumenten wie Gitarre, Keyboard, Klavier oder Schlagzeug zugeordnet ist.
+
+Paca Paca Passion 2 (1999, Arcade – Namco System 12) erweiterte das Konzept um neue Charaktere, Songs und kooperatives Spielen, gefolgt von Paca Paca Passion Special (1999, Arcade – Namco System 12). Die Trilogie erschien zwischen 1999 und 2000 auch für PS1 in Japan.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Paca Paca Passion — японская серия ритм-игр, разработанная Produce!, начало которой положила Paca Paca Passion (1998, Arcade – Namco System 12). Игроки исполняют различные инструментальные партии, нажимая большие цветные кнопки в ритм музыке, при этом каждый доступный персонаж связан с такими инструментами, как гитара, клавишные, фортепиано или ударные.
+
+Paca Paca Passion 2 (1999, Arcade – Namco System 12) расширила формулу новыми персонажами, композициями и совместной игрой, после чего вышла Paca Paca Passion Special (1999, Arcade – Namco System 12). Вся трилогия также была выпущена на PS1 в Японии в период с 1999 по 2000 год.</CustomColDescription>
+
+
+</variables>
+</theme>

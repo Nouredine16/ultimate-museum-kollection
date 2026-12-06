@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Virtual Pro Wrestling</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>ASK</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Virtual Pro Wrestling is a Japanese wrestling series linked to AKI Corporation’s influential grappling engine, focused on timing, counters, and a deep roster inspired by real puroresu. Key entries include Virtual Pro-Wrestling (1996, PS1), Virtual Pro Wrestling 64 (1997, Nintendo 64), and Virtual Pro Wrestling 2: Ōdō Keishō (2000, Nintendo 64).
+
+The Nintendo 64 games became especially respected for their smooth animation, four-player matches, edit options, and realistic match flow. Virtual Pro Wrestling 2 is often seen as one of AKI’s strongest wrestling games, sharing design roots with its WCW and WWF titles while keeping a distinctly Japanese roster and style.</CustomColDescription>
+
+<CustomColDescription lang="fr">Virtual Pro Wrestling est une série japonaise de catch liée au moteur de grappling influent d’AKI Corporation, centrée sur le timing, les contres et un large roster inspiré du vrai puroresu. Ses épisodes clés incluent Virtual Pro-Wrestling (1996, PS1), Virtual Pro Wrestling 64 (1997, Nintendo 64) et Virtual Pro Wrestling 2: Ōdō Keishō (2000, Nintendo 64).
+
+Les jeux Nintendo 64 sont devenus particulièrement respectés pour leur animation fluide, leurs matchs à quatre joueurs, leurs options d’édition et leur déroulement réaliste. Virtual Pro Wrestling 2 est souvent considéré comme l’un des meilleurs jeux de catch d’AKI, partageant des bases de conception avec ses titres WCW et WWF tout en gardant un roster et un style nettement japonais.</CustomColDescription>
+
+<CustomColDescription lang="es">Virtual Pro Wrestling es una serie japonesa de lucha libre vinculada al influyente motor de grappling de AKI Corporation, centrada en el timing, los contraataques y una amplia plantilla inspirada en el puroresu real. Sus entregas clave incluyen Virtual Pro-Wrestling (1996, PS1), Virtual Pro Wrestling 64 (1997, Nintendo 64) y Virtual Pro Wrestling 2: Ōdō Keishō (2000, Nintendo 64).
+
+Los juegos de Nintendo 64 se volvieron especialmente respetados por su animación fluida, los combates para cuatro jugadores, las opciones de edición y el ritmo realista de los combates. Virtual Pro Wrestling 2 suele considerarse uno de los mejores juegos de lucha libre de AKI, compartiendo bases de diseño con sus títulos de WCW y WWF, pero manteniendo una plantilla y un estilo claramente japoneses.</CustomColDescription>
+
+<CustomColDescription lang="it">Virtual Pro Wrestling è una serie giapponese di wrestling legata all’influente motore di grappling di AKI Corporation, incentrata su tempismo, contrattacchi e un ampio roster ispirato al vero puroresu. Gli episodi chiave includono Virtual Pro-Wrestling (1996, PS1), Virtual Pro Wrestling 64 (1997, Nintendo 64) e Virtual Pro Wrestling 2: Ōdō Keishō (2000, Nintendo 64).
+
+I giochi per Nintendo 64 divennero particolarmente apprezzati per l’animazione fluida, gli incontri a quattro giocatori, le opzioni di modifica e l’andamento realistico dei match. Virtual Pro Wrestling 2 è spesso considerato uno dei migliori giochi di wrestling di AKI, con basi di design condivise con i suoi titoli WCW e WWF ma con un roster e uno stile chiaramente giapponesi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Virtual Pro Wrestling é uma série japonesa de luta livre ligada ao influente motor de grappling da AKI Corporation, focada em timing, contra-ataques e um elenco amplo inspirado no puroresu real. Suas entradas principais incluem Virtual Pro-Wrestling (1996, PS1), Virtual Pro Wrestling 64 (1997, Nintendo 64) e Virtual Pro Wrestling 2: Ōdō Keishō (2000, Nintendo 64).
+
+Os jogos de Nintendo 64 tornaram-se especialmente respeitados pela animação fluida, pelas lutas para quatro jogadores, pelas opções de edição e pelo fluxo realista dos combates. Virtual Pro Wrestling 2 é frequentemente visto como um dos melhores jogos de wrestling da AKI, compartilhando bases de design com seus títulos WCW e WWF, mas mantendo um elenco e um estilo claramente japoneses.</CustomColDescription>
+
+<CustomColDescription lang="de">Virtual Pro Wrestling ist eine japanische Wrestling-Reihe, die mit der einflussreichen Grappling-Engine von AKI Corporation verbunden ist und auf Timing, Konter und einen großen, vom echten Puroresu inspirierten Kader setzt. Zu den wichtigsten Einträgen gehören Virtual Pro-Wrestling (1996, PS1), Virtual Pro Wrestling 64 (1997, Nintendo 64) und Virtual Pro Wrestling 2: Ōdō Keishō (2000, Nintendo 64).
+
+Die Nintendo 64-Spiele wurden besonders für ihre flüssige Animation, Vier-Spieler-Matches, Editieroptionen und den realistischen Matchablauf geschätzt. Virtual Pro Wrestling 2 gilt oft als eines der stärksten Wrestling-Spiele von AKI, mit Designwurzeln in den WCW- und WWF-Titeln, aber mit einem klar japanischen Kader und Stil.</CustomColDescription>
+
+<CustomColDescription lang="ru">Virtual Pro Wrestling - японская серия рестлинга, связанная с влиятельным движком grappling от AKI Corporation, с акцентом на тайминг, контратаки и большой состав, вдохновленный настоящим puroresu. Ключевые игры включают Virtual Pro-Wrestling (1996, PS1), Virtual Pro Wrestling 64 (1997, Nintendo 64) и Virtual Pro Wrestling 2: Ōdō Keishō (2000, Nintendo 64).
+
+Игры для Nintendo 64 стали особенно уважаемыми благодаря плавной анимации, матчам на четырех игроков, возможностям редактирования и реалистичному ходу поединков. Virtual Pro Wrestling 2 часто считают одной из сильнейших игр о рестлинге от AKI, с общими дизайнерскими корнями с ее играми WCW и WWF, но с отчетливо японским составом и стилем.</CustomColDescription>
+
+<CustomColDescription lang="pl">Virtual Pro Wrestling to japońska seria wrestlingowa związana z wpływowym silnikiem grapplingowym AKI Corporation, skupiona na wyczuciu czasu, kontrach i dużym składzie inspirowanym prawdziwym puroresu. Kluczowe odsłony to Virtual Pro-Wrestling (1996, PS1), Virtual Pro Wrestling 64 (1997, Nintendo 64) oraz Virtual Pro Wrestling 2: Ōdō Keishō (2000, Nintendo 64).
+
+Gry na Nintendo 64 zyskały szczególne uznanie za płynną animację, pojedynki dla czterech graczy, opcje edycji i realistyczny przebieg walk. Virtual Pro Wrestling 2 często uchodzi za jedną z najmocniejszych gier wrestlingowych AKI, dzieląc podstawy projektowe z tytułami WCW i WWF, ale zachowując wyraźnie japoński skład i styl.</CustomColDescription>
+
+<CustomColDescription lang="ja">Virtual Pro Wrestlingは、AKI Corporationの影響力あるグラップリングエンジンと結びついた日本のプロレスゲームシリーズで、タイミング、カウンター、本物のプロレスに着想を得た厚いロスターを重視している。主な作品にはVirtual Pro-Wrestling (1996, PS1)、Virtual Pro Wrestling 64 (1997, Nintendo 64)、Virtual Pro Wrestling 2: Ōdō Keishō (2000, Nintendo 64)がある。
+
+Nintendo 64作品は、滑らかなアニメーション、4人対戦、エディット機能、リアルな試合展開で特に高く評価された。Virtual Pro Wrestling 2はAKIの代表的なプロレスゲームの一つと見なされることが多く、WCWやWWF作品と設計の流れを共有しながら、日本らしいロスターとスタイルを保っている。</CustomColDescription>
+
+</variables>
+</theme>

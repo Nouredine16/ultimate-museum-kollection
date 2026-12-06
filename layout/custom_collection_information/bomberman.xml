@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Bomberman</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Hudson Soft</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Bomberman is a maze-action series originally developed and published by Hudson Soft, first released in 1983 on Japanese home computers before reaching a much wider audience through the Famicom/NES version in 1985. The series later became one of Hudson's most recognizable properties and is now associated with Konami.
+
+The series includes the original Bomberman (1983/1985), the influential PC Engine/TurboGrafx-16 Bomberman (1990), the Super Bomberman games on Super Nintendo, Bomberman 64 on Nintendo 64, and later titles such as Super Bomberman R on Nintendo Switch, PlayStation 4, Xbox One, and Windows. The games are especially known for their bomb-based maze gameplay and multiplayer battles, with the NES, PC Engine, and Super Nintendo entries remaining the most defining parts of the collection.</CustomColDescription>
+
+<CustomColDescription lang="pl">Bomberman to seria gier maze-action, pierwotnie stworzona i wydana przez Hudson Soft, zapoczątkowana w 1983 roku na japońskich komputerach domowych, zanim znacznie szerszą popularność zdobyła dzięki wersji na Famicom/NES w 1985 roku. Seria stała się jedną z najbardziej rozpoznawalnych marek Hudson Soft i jest dziś kojarzona z Konami.
+
+Seria obejmuje oryginalne Bomberman (1983/1985), wpływowe Bomberman na PC Engine/TurboGrafx-16 (1990), gry Super Bomberman na Super Nintendo, Bomberman 64 na Nintendo 64 oraz późniejsze tytuły, takie jak Super Bomberman R na Nintendo Switch, PlayStation 4, Xbox One i Windows. Gry są szczególnie znane z labiryntowej rozgrywki opartej na bombach i trybów wieloosobowych.</CustomColDescription>
+
+<CustomColDescription lang="ru">Bomberman - это серия maze-action игр, изначально созданная и изданная Hudson Soft, впервые выпущенная в 1983 году на японских домашних компьютерах, а затем ставшая гораздо более известной благодаря версии для Famicom/NES в 1985 году. Позже серия стала одной из самых узнаваемых марок Hudson Soft и теперь ассоциируется с Konami.
+
+В серию входят оригинальная Bomberman (1983/1985), влиятельная версия Bomberman для PC Engine/TurboGrafx-16 (1990), игры Super Bomberman для Super Nintendo, Bomberman 64 для Nintendo 64 и более поздние части, такие как Super Bomberman R для Nintendo Switch, PlayStation 4, Xbox One и Windows. Игры особенно известны своим лабиринтным геймплеем с бомбами и многопользовательскими битвами.</CustomColDescription>
+
+<CustomColDescription lang="es">Bomberman es una serie de acción en laberintos desarrollada y publicada originalmente por Hudson Soft, lanzada por primera vez en 1983 en ordenadores domésticos japoneses antes de alcanzar una audiencia mucho mayor con la versión de Famicom/NES en 1985. La serie se convirtió después en una de las propiedades más reconocibles de Hudson y hoy se asocia con Konami.
+
+La serie incluye el Bomberman original (1983/1985), el influyente Bomberman de PC Engine/TurboGrafx-16 (1990), los juegos Super Bomberman en Super Nintendo, Bomberman 64 en Nintendo 64 y títulos posteriores como Super Bomberman R en Nintendo Switch, PlayStation 4, Xbox One y Windows. Los juegos son especialmente conocidos por su jugabilidad de laberintos basada en bombas y sus batallas multijugador.</CustomColDescription>
+
+<CustomColDescription lang="de">Bomberman ist eine Maze-Action-Spielreihe, die ursprünglich von Hudson Soft entwickelt und veröffentlicht wurde und 1983 zuerst auf japanischen Heimcomputern erschien, bevor sie mit der Famicom/NES-Version von 1985 ein viel größeres Publikum erreichte. Die Reihe wurde später zu einer der bekanntesten Marken von Hudson Soft und wird heute mit Konami verbunden.
+
+Zur Serie gehören das ursprüngliche Bomberman (1983/1985), das einflussreiche Bomberman für PC Engine/TurboGrafx-16 (1990), die Super Bomberman-Spiele für Super Nintendo, Bomberman 64 für Nintendo 64 sowie spätere Titel wie Super Bomberman R für Nintendo Switch, PlayStation 4, Xbox One und Windows. Die Spiele sind besonders für ihr bombenbasiertes Labyrinth-Gameplay und ihre Mehrspieler-Gefechte bekannt.</CustomColDescription>
+
+<CustomColDescription lang="fr">Bomberman est une série de jeux d'action-labyrinthe développée et publiée à l'origine par Hudson Soft, sortie pour la première fois en 1983 sur ordinateurs japonais avant de toucher un public beaucoup plus large avec la version Famicom/NES en 1985. La série est ensuite devenue l'une des licences les plus reconnaissables de Hudson Soft et elle est aujourd'hui associée à Konami.
+
+La série comprend le Bomberman original (1983/1985), l'influent Bomberman sur PC Engine/TurboGrafx-16 (1990), les jeux Super Bomberman sur Super Nintendo, Bomberman 64 sur Nintendo 64, ainsi que des titres plus récents comme Super Bomberman R sur Nintendo Switch, PlayStation 4, Xbox One et Windows. Les jeux sont surtout connus pour leur gameplay en labyrinthe basé sur les bombes et leurs affrontements multijoueurs.</CustomColDescription>
+
+<CustomColDescription lang="it">Bomberman è una serie maze-action originariamente sviluppata e pubblicata da Hudson Soft, uscita per la prima volta nel 1983 su computer domestici giapponesi prima di raggiungere un pubblico molto più ampio con la versione Famicom/NES del 1985. La serie è poi diventata una delle proprietà più riconoscibili di Hudson Soft ed è oggi associata a Konami.
+
+La serie include l'originale Bomberman (1983/1985), l'influente Bomberman per PC Engine/TurboGrafx-16 (1990), i giochi Super Bomberman su Super Nintendo, Bomberman 64 su Nintendo 64 e titoli successivi come Super Bomberman R su Nintendo Switch, PlayStation 4, Xbox One e Windows. I giochi sono particolarmente noti per il loro gameplay a labirinto basato sulle bombe e per le battaglie multigiocatore.</CustomColDescription>
+
+<CustomColDescription lang="pt">Bomberman é uma série de ação em labirinto originalmente desenvolvida e publicada pela Hudson Soft, lançada pela primeira vez em 1983 para computadores domésticos japoneses antes de alcançar um público muito maior com a versão de Famicom/NES em 1985. A série tornou-se depois uma das propriedades mais reconhecíveis da Hudson Soft e hoje está associada à Konami.
+
+A série inclui o Bomberman original (1983/1985), o influente Bomberman de PC Engine/TurboGrafx-16 (1990), os jogos Super Bomberman no Super Nintendo, Bomberman 64 no Nintendo 64 e títulos posteriores como Super Bomberman R no Nintendo Switch, PlayStation 4, Xbox One e Windows. Os jogos são especialmente conhecidos pela jogabilidade de labirinto baseada em bombas e pelas batalhas multijogador.</CustomColDescription>
+
+<CustomColDescription lang="nl">Bomberman is een maze-actionreeks die oorspronkelijk werd ontwikkeld en uitgegeven door Hudson Soft en in 1983 voor het eerst verscheen op Japanse homecomputers, voordat de serie een veel groter publiek bereikte met de Famicom/NES-versie uit 1985. De reeks werd later een van de bekendste merken van Hudson Soft en wordt nu geassocieerd met Konami.
+
+De serie omvat de originele Bomberman (1983/1985), de invloedrijke PC Engine/TurboGrafx-16-versie van Bomberman (1990), de Super Bomberman-games op Super Nintendo, Bomberman 64 op Nintendo 64 en latere titels zoals Super Bomberman R op Nintendo Switch, PlayStation 4, Xbox One en Windows. De games staan vooral bekend om hun bomgebaseerde doolhofgameplay en multiplayerslagen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Bombermanは、もともとHudson Softが開発・発売した迷路アクションゲームシリーズで、1983年に日本の家庭用パソコンで初めて登場し、1985年のFamicom/NES版によってより広い人気を得ました。シリーズはその後、Hudson Softを代表する作品のひとつとなり、現在はKonamiとも結びついています。
+
+シリーズには、オリジナルのBomberman（1983/1985年）、PC Engine/TurboGrafx-16のBomberman（1990年）、Super NintendoのSuper Bomberman作品群、Nintendo 64のBomberman 64、そしてNintendo Switch、PlayStation 4、Xbox One、Windowsで展開されたSuper Bomberman Rなどが含まれます。作品は、爆弾を使った迷路型ゲームプレイとマルチプレイヤーバトルで特によく知られています。</CustomColDescription>
+
+</variables>
+</theme>

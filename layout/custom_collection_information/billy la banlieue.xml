@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Billy La Banlieue</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Loriciels</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Billy La Banlieue is a platform game developed and published by Loriciels, released in 1987 on home computers.
+
+The game was released on platforms such as the Amstrad CPC, Commodore 64, and ZX Spectrum, featuring side-scrolling platform gameplay with a humorous tone. Players control Billy, a suburban kid navigating urban-inspired levels filled with obstacles and enemies, typical of European platformers of the era.</CustomColDescription>
+
+<CustomColDescription lang="pl">Billy La Banlieue to gra platformowa opracowana i wydana przez Loriciels, wydana w 1987 roku na komputerach domowych.
+
+Gra ukazała się na Amstrad CPC, Commodore 64 i ZX Spectrum i oferuje klasyczną platformową rozgrywkę.</CustomColDescription>
+
+<CustomColDescription lang="ru">Billy La Banlieue — это платформенная игра, разработанная и изданная Loriciels, выпущенная в 1987 году.
+
+Игра вышла на Amstrad CPC, Commodore 64 и ZX Spectrum и представляет собой классический платформер.</CustomColDescription>
+
+<CustomColDescription lang="es">Billy La Banlieue es un juego de plataformas desarrollado y publicado por Loriciels, lanzado en 1987.
+
+El juego apareció en Amstrad CPC, Commodore 64 y ZX Spectrum y ofrece jugabilidad de plataformas clásica.</CustomColDescription>
+
+<CustomColDescription lang="de">Billy La Banlieue ist ein Plattformspiel, das von Loriciels entwickelt und veröffentlicht wurde und 1987 erschien.
+
+Das Spiel wurde für Amstrad CPC, Commodore 64 und ZX Spectrum veröffentlicht und bietet klassisches Jump’n’Run-Gameplay.</CustomColDescription>
+
+<CustomColDescription lang="fr">Billy La Banlieue est un jeu de plateforme développé et édité par Loriciels, sorti en 1987 sur micro-ordinateurs.
+
+Le jeu est sorti sur Amstrad CPC, Commodore 64 et ZX Spectrum et propose un gameplay de plateforme classique avec une touche humoristique.</CustomColDescription>
+
+<CustomColDescription lang="it">Billy La Banlieue è un gioco platform sviluppato e pubblicato da Loriciels, uscito nel 1987.
+
+Il gioco è stato pubblicato su Amstrad CPC, Commodore 64 e ZX Spectrum e presenta un gameplay platform classico.</CustomColDescription>
+
+<CustomColDescription lang="pt">Billy La Banlieue é um jogo de plataformas desenvolvido e publicado pela Loriciels, lançado em 1987.
+
+O jogo foi lançado para Amstrad CPC, Commodore 64 e ZX Spectrum e apresenta jogabilidade clássica de plataformas.</CustomColDescription>
+
+<CustomColDescription lang="nl">Billy La Banlieue is een platformgame ontwikkeld en uitgegeven door Loriciels, uitgebracht in 1987.
+
+De game verscheen op Amstrad CPC, Commodore 64 en ZX Spectrum en biedt klassieke platformactie.</CustomColDescription>
+
+<CustomColDescription lang="ja">ビリー・ラ・バンリューは、Loricielsが開発・発売したプラットフォームゲームで、1987年に登場しました。
+
+Amstrad CPC、Commodore 64、ZX Spectrumで発売され、クラシックな横スクロールアクションが特徴です。</CustomColDescription>
+
+</variables>
+</theme>

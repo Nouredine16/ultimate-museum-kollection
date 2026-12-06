@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Alien: Isolation</CustomColName>
+
+<CustomColReleaseDate>2014</CustomColReleaseDate>
+
+<CustomColManufacturer>Sega</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Alien: Isolation is a survival horror game developed by Creative Assembly and published by Sega, released in 2014 on PlayStation 3, PlayStation 4, Xbox 360, Xbox One, and PC.
+
+The game is part of the Alien franchise and is known for its focus on stealth and tension rather than action, placing the player against a persistent xenomorph threat. It remains one of the most acclaimed titles based on the license, with later releases on platforms such as Nintendo Switch and mobile devices.</CustomColDescription>
+
+<CustomColDescription lang="pl">Alien: Isolation to gra survival horror opracowana przez Creative Assembly i wydana przez Segę, która ukazała się w 2014 roku na PlayStation 3, PlayStation 4, Xbox 360, Xbox One i PC.
+
+Gra należy do serii Alien i znana jest z nacisku na skradanie się i napięcie zamiast bezpośredniej akcji, stawiając gracza przeciwko nieustannemu zagrożeniu ze strony ksenomorfa. Jest uznawana za jedną z najlepszych adaptacji tej licencji, z późniejszymi wydaniami na Nintendo Switch i urządzenia mobilne.</CustomColDescription>
+
+<CustomColDescription lang="ru">Alien: Isolation — это игра в жанре survival horror, разработанная Creative Assembly и изданная Sega, вышедшая в 2014 году на PlayStation 3, PlayStation 4, Xbox 360, Xbox One и PC.
+
+Игра является частью франшизы Alien и известна своим упором на скрытность и напряжённую атмосферу вместо экшена, сталкивая игрока с постоянной угрозой ксеноморфа. Она считается одной из лучших игр по лицензии и позже была выпущена на Nintendo Switch и мобильных устройствах.</CustomColDescription>
+
+<CustomColDescription lang="es">Alien: Isolation es un juego de terror de supervivencia desarrollado por Creative Assembly y publicado por Sega, lanzado en 2014 en PlayStation 3, PlayStation 4, Xbox 360, Xbox One y PC.
+
+El juego forma parte de la franquicia Alien y destaca por centrarse en el sigilo y la tensión en lugar de la acción directa, enfrentando al jugador a una amenaza constante del xenomorfo. Es uno de los títulos más aclamados basados en la licencia, con versiones posteriores en Nintendo Switch y dispositivos móviles.</CustomColDescription>
+
+<CustomColDescription lang="de">Alien: Isolation ist ein Survival-Horror-Spiel, das von Creative Assembly entwickelt und von Sega veröffentlicht wurde und 2014 für PlayStation 3, PlayStation 4, Xbox 360, Xbox One und PC erschien.
+
+Das Spiel ist Teil der Alien-Reihe und bekannt für seinen Fokus auf Stealth und Spannung statt auf Action, wobei der Spieler einer permanenten Xenomorph-Bedrohung ausgesetzt ist. Es gilt als eines der besten Spiele der Lizenz und wurde später auch für Nintendo Switch und mobile Geräte veröffentlicht.</CustomColDescription>
+
+<CustomColDescription lang="fr">Alien: Isolation est un jeu de survival horror développé par Creative Assembly et édité par Sega, sorti en 2014 sur PlayStation 3, PlayStation 4, Xbox 360, Xbox One et PC.
+
+Le jeu fait partie de la franchise Alien et se distingue par son approche basée sur la furtivité et la tension plutôt que l’action, confrontant le joueur à une menace constante incarnée par un xénomorphe. Il est considéré comme l’une des meilleures adaptations de la licence, avec des versions ultérieures sur Nintendo Switch et appareils mobiles.</CustomColDescription>
+
+<CustomColDescription lang="it">Alien: Isolation è un gioco survival horror sviluppato da Creative Assembly e pubblicato da Sega, uscito nel 2014 su PlayStation 3, PlayStation 4, Xbox 360, Xbox One e PC.
+
+Il gioco fa parte della serie Alien ed è noto per il suo focus sulla furtività e sulla tensione piuttosto che sull’azione, mettendo il giocatore contro una minaccia costante rappresentata dallo xenomorfo. È considerato uno dei migliori titoli basati sulla licenza, con versioni successive per Nintendo Switch e dispositivi mobili.</CustomColDescription>
+
+<CustomColDescription lang="pt">Alien: Isolation é um jogo de terror de sobrevivência desenvolvido pela Creative Assembly e publicado pela Sega, lançado em 2014 para PlayStation 3, PlayStation 4, Xbox 360, Xbox One e PC.
+
+O jogo faz parte da franquia Alien e é conhecido pelo seu foco na furtividade e tensão em vez de ação direta, colocando o jogador contra uma ameaça constante do xenomorfo. É um dos títulos mais aclamados baseados na licença, com versões posteriores para Nintendo Switch e dispositivos móveis.</CustomColDescription>
+
+<CustomColDescription lang="nl">Alien: Isolation is een survival-horrorspel ontwikkeld door Creative Assembly en uitgegeven door Sega, uitgebracht in 2014 voor PlayStation 3, PlayStation 4, Xbox 360, Xbox One en pc.
+
+Het spel maakt deel uit van de Alien-franchise en staat bekend om zijn focus op stealth en spanning in plaats van actie, waarbij de speler wordt geconfronteerd met een constante dreiging van een xenomorf. Het wordt beschouwd als een van de beste games gebaseerd op de licentie, met latere releases op Nintendo Switch en mobiele apparaten.</CustomColDescription>
+
+<CustomColDescription lang="ja">Alien: Isolationは、Creative Assemblyによって開発され、Segaによって発売されたサバイバルホラーゲームで、2014年にPlayStation 3、PlayStation 4、Xbox 360、Xbox One、PCで登場しました。
+
+本作はエイリアンシリーズの一部であり、アクションよりもステルスと緊張感を重視し、プレイヤーは常にゼノモーフの脅威にさらされます。シリーズ作品の中でも特に評価の高いタイトルで、後にNintendo Switchやモバイル向けにも移植されました。</CustomColDescription>
+
+</variables>
+</theme>

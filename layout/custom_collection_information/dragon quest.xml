@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dragon Quest</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Enix</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Dragon Quest is a JRPG name built around turn-based battles, town-to-dungeon progression, and the mainline adventures that defined the series long before the MMO and monster-catching branches. It is mainly known for Dragon Quest (1986) on Famicom / NES, Dragon Quest III (1988) on Famicom / NES, Dragon Quest IV (1990) on Famicom / NES, Dragon Quest V (1992) on Super Famicom, Dragon Quest VIII (2004) on PS2, Dragon Quest IX (2009) on DS, and Dragon Quest XI (2017) on PS4 and Windows.
+
+The name stayed centered on the numbered offline adventures, later expanding through remakes and newer editions on DS, 3DS, Switch, PS4, PS5, and Windows, while keeping the same focus on party building, world exploration, and classic turn-based RPG structure.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dragon Quest to nazwa JRPG oparta na walkach turowych, przechodzeniu od miast do lochów i głównych przygodach, które zdefiniowały serię na długo przed odnogą MMO i łapaniem potworów. Najbardziej znana jest z Dragon Quest (1986) na Famicom / NES, Dragon Quest III (1988) na Famicom / NES, Dragon Quest IV (1990) na Famicom / NES, Dragon Quest V (1992) na Super Famicom, Dragon Quest VIII (2004) na PS2, Dragon Quest IX (2009) na DS oraz Dragon Quest XI (2017) na PS4 i Windows.
+
+Nazwa pozostała skupiona na numerowanych przygodach offline, później rozwijanych przez remake’i i nowsze edycje na DS, 3DS, Switch, PS4, PS5 i Windows, przy zachowaniu tego samego nacisku na budowanie drużyny, eksplorację świata i klasyczną turową strukturę RPG.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dragon Quest - это название JRPG, построенное вокруг пошаговых боёв, перехода от городов к подземельям и основных приключений, которые определили серию задолго до ветвей MMO и ловли монстров. Оно прежде всего известно по Dragon Quest (1986) на Famicom / NES, Dragon Quest III (1988) на Famicom / NES, Dragon Quest IV (1990) на Famicom / NES, Dragon Quest V (1992) на Super Famicom, Dragon Quest VIII (2004) на PS2, Dragon Quest IX (2009) на DS и Dragon Quest XI (2017) на PS4 и Windows.
+
+Это имя осталось сосредоточено на номерных одиночных приключениях, позже расширенных через ремейки и новые издания на DS, 3DS, Switch, PS4, PS5 и Windows, сохраняя тот же акцент на формировании партии, исследовании мира и классической пошаговой RPG-структуре.</CustomColDescription>
+
+<CustomColDescription lang="es">Dragon Quest es un nombre de JRPG construido alrededor de combates por turnos, progresión de ciudad a mazmorra y las aventuras principales que definieron la serie mucho antes de las ramas MMO y de captura de monstruos. Es conocido sobre todo por Dragon Quest (1986) en Famicom / NES, Dragon Quest III (1988) en Famicom / NES, Dragon Quest IV (1990) en Famicom / NES, Dragon Quest V (1992) en Super Famicom, Dragon Quest VIII (2004) en PS2, Dragon Quest IX (2009) en DS, y Dragon Quest XI (2017) en PS4 y Windows.
+
+El nombre se mantuvo centrado en las aventuras numeradas offline, expandiéndose después mediante remakes y nuevas ediciones en DS, 3DS, Switch, PS4, PS5 y Windows, mientras conservaba el mismo enfoque en formar el grupo, explorar el mundo y la clásica estructura RPG por turnos.</CustomColDescription>
+
+<CustomColDescription lang="de">Dragon Quest ist ein JRPG-Name, der auf rundenbasierten Kämpfen, dem Fortschritt von Städten zu Dungeons und den Hauptabenteuern aufbaut, die die Reihe lange vor den MMO- und Monsterfang-Zweigen definierten. Bekannt ist er vor allem durch Dragon Quest (1986) für Famicom / NES, Dragon Quest III (1988) für Famicom / NES, Dragon Quest IV (1990) für Famicom / NES, Dragon Quest V (1992) für Super Famicom, Dragon Quest VIII (2004) für PS2, Dragon Quest IX (2009) für DS sowie Dragon Quest XI (2017) für PS4 und Windows.
+
+Der Name blieb auf die nummerierten Offline-Abenteuer konzentriert und wurde später durch Remakes und neue Editionen auf DS, 3DS, Switch, PS4, PS5 und Windows erweitert, wobei derselbe Fokus auf Gruppenaufbau, Welterkundung und klassischer rundenbasierter RPG-Struktur erhalten blieb.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dragon Quest est un nom de JRPG fondé sur des combats au tour par tour, une progression de ville en donjon et les aventures principales qui ont défini la série bien avant les branches MMO et capture de monstres. Il est surtout connu pour Dragon Quest (1986) sur Famicom / NES, Dragon Quest III (1988) sur Famicom / NES, Dragon Quest IV (1990) sur Famicom / NES, Dragon Quest V (1992) sur Super Famicom, Dragon Quest VIII (2004) sur PS2, Dragon Quest IX (2009) sur DS, et Dragon Quest XI (2017) sur PS4 et Windows.
+
+Le nom est resté centré sur les aventures numérotées offline, puis s’est étendu à travers des remakes et de nouvelles éditions sur DS, 3DS, Switch, PS4, PS5 et Windows, tout en gardant le même accent sur la formation d’équipe, l’exploration du monde et la structure classique du RPG au tour par tour.</CustomColDescription>
+
+<CustomColDescription lang="it">Dragon Quest è un nome JRPG costruito attorno a battaglie a turni, progressione da città a dungeon e alle avventure principali che hanno definito la serie molto prima dei rami MMO e della cattura dei mostri. È conosciuto soprattutto per Dragon Quest (1986) su Famicom / NES, Dragon Quest III (1988) su Famicom / NES, Dragon Quest IV (1990) su Famicom / NES, Dragon Quest V (1992) su Super Famicom, Dragon Quest VIII (2004) su PS2, Dragon Quest IX (2009) su DS e Dragon Quest XI (2017) su PS4 e Windows.
+
+Il nome è rimasto centrato sulle avventure numerate offline, ampliandosi poi attraverso remake e nuove edizioni su DS, 3DS, Switch, PS4, PS5 e Windows, mantenendo lo stesso focus su costruzione del gruppo, esplorazione del mondo e classica struttura RPG a turni.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dragon Quest é um nome de JRPG construído em torno de batalhas por turnos, progressão de cidade para masmorra e das aventuras principais que definiram a série muito antes dos ramos MMO e de captura de monstros. É principalmente conhecido por Dragon Quest (1986) na Famicom / NES, Dragon Quest III (1988) na Famicom / NES, Dragon Quest IV (1990) na Famicom / NES, Dragon Quest V (1992) na Super Famicom, Dragon Quest VIII (2004) na PS2, Dragon Quest IX (2009) na DS, e Dragon Quest XI (2017) na PS4 e Windows.
+
+O nome manteve-se centrado nas aventuras numeradas offline, expandindo-se depois através de remakes e novas edições na DS, 3DS, Switch, PS4, PS5 e Windows, mantendo o mesmo foco em construção de grupo, exploração do mundo e estrutura clássica de RPG por turnos.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dragon Quest is een JRPG-naam die draait om turn-based gevechten, voortgang van stad naar kerker en de hoofdavonturen die de reeks lang vóór de MMO- en monsterverzamelende takken bepaalden. De naam is vooral bekend van Dragon Quest (1986) op Famicom / NES, Dragon Quest III (1988) op Famicom / NES, Dragon Quest IV (1990) op Famicom / NES, Dragon Quest V (1992) op Super Famicom, Dragon Quest VIII (2004) op PS2, Dragon Quest IX (2009) op DS, en Dragon Quest XI (2017) op PS4 en Windows.
+
+De naam bleef gericht op de genummerde offline-avonturen en breidde zich later uit via remakes en nieuwe edities op DS, 3DS, Switch, PS4, PS5 en Windows, terwijl dezelfde focus op party-opbouw, wereldverkenning en klassieke turn-based RPG-structuur behouden bleef.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dragon Questは、ターン制バトル、町からダンジョンへ進む構成、そしてMMO路線やモンスター育成路線よりはるか以前からシリーズを形作ってきた本編冒険を軸にしたJRPG名義です。代表作はFamicom / NESのDragon Quest (1986)、Dragon Quest III (1988)、Dragon Quest IV (1990)、Super FamicomのDragon Quest V (1992)、PS2のDragon Quest VIII (2004)、DSのDragon Quest IX (2009)、そしてPS4とWindowsのDragon Quest XI (2017)です。
+
+この名前はナンバリングのoffline作品を中心に発展してきており、その後もDS、3DS、Switch、PS4、PS5、Windowsでのリメイクや新エディションへ広がりながら、パーティ編成、世界探索、そして古典的なターン制RPG構造という軸を保ち続けています。</CustomColDescription>
+
+</variables>
+</theme>

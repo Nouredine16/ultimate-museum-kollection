@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Record of Lodoss War</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Kadokawa</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Record of Lodoss War is a fantasy license rooted in Ryo Mizuno’s novels and Kadokawa’s publishing line, first established in 1986 through tabletop RPG replays before expanding into novels, manga and anime. The games were handled by several companies and mostly stayed in Japan, so the identity of the property comes far more from its sword-and-sorcery world, Parn, Deedlit and the OVA legacy than from one single game publisher.
+
+The main game adaptations include Record of Lodoss War: Haiiro no Majo (1988, PC-98, PC-88, MSX, X68000, FM Towns), Record of Lodoss War (1992, PC Engine), Record of Lodoss War II (1994, PC Engine), Record of Lodoss War: Eiyuu Sensou (1994, Mega-CD), Record of Lodoss War (1995, SNES), and Record of Lodoss War: Advent of Cardice (2000, Dreamcast). A useful anecdote is that the whole franchise began as published transcripts of tabletop sessions, which explains why its structure feels so close to classic Dungeons &amp; Dragons-style fantasy.</CustomColDescription>
+
+<CustomColDescription lang="fr">Record of Lodoss War est une licence fantasy enracinée dans les romans de Ryo Mizuno et dans la ligne éditoriale de Kadokawa, d’abord établie en 1986 à travers des replays de jeux de rôle sur table avant de s’étendre aux romans, mangas et anime. Les jeux ont été pris en charge par plusieurs sociétés et sont restés majoritairement au Japon, si bien que l’identité de la licence vient bien davantage de son univers sword-and-sorcery, de Parn, de Deedlit et de l’héritage de l’OVA que d’un seul éditeur de jeux.
+
+Les principales adaptations vidéoludiques incluent Record of Lodoss War: Haiiro no Majo (1988, PC-98, PC-88, MSX, X68000, FM Towns), Record of Lodoss War (1992, PC Engine), Record of Lodoss War II (1994, PC Engine), Record of Lodoss War: Eiyuu Sensou (1994, Mega-CD), Record of Lodoss War (1995, SNES) et Record of Lodoss War: Advent of Cardice (2000, Dreamcast). Une anecdote utile est que toute la franchise a commencé comme des transcriptions publiées de parties sur table, ce qui explique pourquoi sa structure rappelle autant la fantasy classique à la Dungeons &amp; Dragons.</CustomColDescription>
+
+<CustomColDescription lang="es">Record of Lodoss War es una licencia de fantasía arraigada en las novelas de Ryo Mizuno y en la línea editorial de Kadokawa, establecida por primera vez en 1986 a través de replays de juegos de rol de mesa antes de expandirse a novelas, manga y anime. Los juegos fueron manejados por varias compañías y en su mayoría se quedaron en Japón, por lo que la identidad de la propiedad procede mucho más de su mundo de sword-and-sorcery, de Parn, Deedlit y el legado de la OVA que de un único editor de videojuegos.
+
+Las principales adaptaciones jugables incluyen Record of Lodoss War: Haiiro no Majo (1988, PC-98, PC-88, MSX, X68000, FM Towns), Record of Lodoss War (1992, PC Engine), Record of Lodoss War II (1994, PC Engine), Record of Lodoss War: Eiyuu Sensou (1994, Mega-CD), Record of Lodoss War (1995, SNES) y Record of Lodoss War: Advent of Cardice (2000, Dreamcast). Una anécdota útil es que toda la franquicia comenzó como transcripciones publicadas de partidas de rol de mesa, lo que explica por qué su estructura se siente tan cercana a la fantasía clásica al estilo de Dungeons &amp; Dragons.</CustomColDescription>
+
+<CustomColDescription lang="it">Record of Lodoss War è una licenza fantasy radicata nei romanzi di Ryo Mizuno e nella linea editoriale di Kadokawa, affermata per la prima volta nel 1986 attraverso replay di giochi di ruolo da tavolo prima di espandersi in romanzi, manga e anime. I giochi furono gestiti da diverse aziende e rimasero per lo più in Giappone, quindi l’identità della proprietà deriva molto più dal suo mondo sword-and-sorcery, da Parn, Deedlit e dall’eredità dell’OVA che da un singolo editore videoludico.
+
+Le principali trasposizioni videoludiche includono Record of Lodoss War: Haiiro no Majo (1988, PC-98, PC-88, MSX, X68000, FM Towns), Record of Lodoss War (1992, PC Engine), Record of Lodoss War II (1994, PC Engine), Record of Lodoss War: Eiyuu Sensou (1994, Mega-CD), Record of Lodoss War (1995, SNES) e Record of Lodoss War: Advent of Cardice (2000, Dreamcast). Un aneddoto utile è che l’intero franchise iniziò come trascrizioni pubblicate di sessioni da tavolo, il che spiega perché la sua struttura ricordi così tanto la fantasy classica in stile Dungeons &amp; Dragons.</CustomColDescription>
+
+<CustomColDescription lang="pt">Record of Lodoss War é uma licença de fantasia enraizada nos romances de Ryo Mizuno e na linha editorial da Kadokawa, estabelecida pela primeira vez em 1986 através de replays de rpg de mesa antes de se expandir para romances, manga e anime. Os jogos foram tratados por várias empresas e ficaram maioritariamente no Japão, pelo que a identidade da propriedade vem muito mais do seu mundo sword-and-sorcery, de Parn, Deedlit e do legado da OVA do que de uma única editora de videojogos.
+
+As principais adaptações em videojogo incluem Record of Lodoss War: Haiiro no Majo (1988, PC-98, PC-88, MSX, X68000, FM Towns), Record of Lodoss War (1992, PC Engine), Record of Lodoss War II (1994, PC Engine), Record of Lodoss War: Eiyuu Sensou (1994, Mega-CD), Record of Lodoss War (1995, SNES) e Record of Lodoss War: Advent of Cardice (2000, Dreamcast). Uma curiosidade útil é que toda a franquia começou como transcrições publicadas de sessões de mesa, o que explica porque a sua estrutura se aproxima tanto da fantasia clássica ao estilo de Dungeons &amp; Dragons.</CustomColDescription>
+
+<CustomColDescription lang="de">Record of Lodoss War ist eine Fantasy-Lizenz, die in Ryo Mizunos Romanen und Kadokawas Verlagslinie verwurzelt ist und 1986 zunächst durch veröffentlichte Tabletop-RPG-Replays entstand, bevor sie auf Romane, Manga und Anime ausgeweitet wurde. Die Spiele wurden von mehreren Firmen umgesetzt und blieben größtenteils in Japan, sodass die Identität der Marke weit stärker aus ihrer Sword-and-Sorcery-Welt, Parn, Deedlit und dem OVA-Erbe stammt als von einem einzelnen Spielepublisher.
+
+Zu den wichtigsten Spieladaptionen gehören Record of Lodoss War: Haiiro no Majo (1988, PC-98, PC-88, MSX, X68000, FM Towns), Record of Lodoss War (1992, PC Engine), Record of Lodoss War II (1994, PC Engine), Record of Lodoss War: Eiyuu Sensou (1994, Mega-CD), Record of Lodoss War (1995, SNES) und Record of Lodoss War: Advent of Cardice (2000, Dreamcast). Eine nützliche Anekdote ist, dass die gesamte Reihe als veröffentlichte Mitschriften von Tabletop-Sitzungen begann, was erklärt, warum ihre Struktur der klassischen Fantasy im Stil von Dungeons &amp; Dragons so nahekommt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Record of Lodoss War - это фэнтезийная лицензия, уходящая корнями в романы Рё Мидзуно и издательскую линию Kadokawa, впервые оформившаяся в 1986 году через публикации replay-сессий настольных rpg, а затем расширившаяся до романов, манги и аниме. Играми занимались разные компании, и большинство из них оставалось в Японии, поэтому идентичность франшизы гораздо сильнее связана с её sword-and-sorcery-миром, Парном, Дидлит и наследием ova, чем с одним конкретным игровым издателем.
+
+К основным игровым адаптациям относятся Record of Lodoss War: Haiiro no Majo (1988, PC-98, PC-88, MSX, X68000, FM Towns), Record of Lodoss War (1992, PC Engine), Record of Lodoss War II (1994, PC Engine), Record of Lodoss War: Eiyuu Sensou (1994, Mega-CD), Record of Lodoss War (1995, SNES) и Record of Lodoss War: Advent of Cardice (2000, Dreamcast). Полезный факт состоит в том, что вся франшиза началась как опубликованные расшифровки настольных сессий, и именно поэтому её структура так близка к классическому фэнтези в духе Dungeons &amp; Dragons.</CustomColDescription>
+
+<CustomColDescription lang="pl">Record of Lodoss War to licencja fantasy zakorzeniona w powieściach Ryo Mizuno i linii wydawniczej Kadokawy, po raz pierwszy ukształtowana w 1986 roku poprzez publikowane replaye sesji tabletop rpg, zanim rozszerzyła się na powieści, mangę i anime. Gry były tworzone przez kilka firm i w większości pozostały w Japonii, dlatego tożsamość marki wynika znacznie bardziej z jej świata sword-and-sorcery, Parn, Deedlit i dziedzictwa OVA niż z jednego wydawcy gier.
+
+Najważniejsze adaptacje growe to Record of Lodoss War: Haiiro no Majo (1988, PC-98, PC-88, MSX, X68000, FM Towns), Record of Lodoss War (1992, PC Engine), Record of Lodoss War II (1994, PC Engine), Record of Lodoss War: Eiyuu Sensou (1994, Mega-CD), Record of Lodoss War (1995, SNES) oraz Record of Lodoss War: Advent of Cardice (2000, Dreamcast). Przydatną ciekawostką jest to, że cała franczyza zaczęła się jako publikowane zapisy sesji stołowych, co wyjaśnia, dlaczego jej struktura jest tak bliska klasycznej fantasy w stylu Dungeons &amp; Dragons.</CustomColDescription>
+
+<CustomColDescription lang="ja">Record of Lodoss Warは、Ryo Mizunoの小説とKadokawaの出版展開を基盤とするファンタジー作品群で、1986年にテーブルトークrpgのリプレイから始まり、その後に小説、漫画、アニメへと広がっていった。ゲーム化は複数の会社によって行われ、その多くは日本中心だったため、この作品のアイデンティティはひとつのゲーム会社よりも、sword-and-sorceryの世界観、Parn、Deedlit、そしてovaの系譜に強く結び付いている。
+
+主なゲーム作品には、Record of Lodoss War: Haiiro no Majo (1988, PC-98, PC-88, MSX, X68000, FM Towns)、Record of Lodoss War (1992, PC Engine)、Record of Lodoss War II (1994, PC Engine)、Record of Lodoss War: Eiyuu Sensou (1994, Mega-CD)、Record of Lodoss War (1995, SNES)、Record of Lodoss War: Advent of Cardice (2000, Dreamcast) がある。シリーズ全体がテーブルトークのセッション記録を出版したものから始まったという点は有用な逸話であり、その構造が古典的なDungeons &amp; Dragons風ファンタジーに非常に近い理由にもなっている。</CustomColDescription>
+
+</variables>
+</theme>

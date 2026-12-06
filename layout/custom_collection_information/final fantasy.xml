@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Final Fantasy</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Square</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Final Fantasy is a Japanese RPG series created by Hironobu Sakaguchi that began with Final Fantasy (1987) on Famicom, then grew through major entries such as Final Fantasy IV (1991), Final Fantasy VI (1994), Final Fantasy VII (1997), Final Fantasy X (2001), Final Fantasy XII (2006), Final Fantasy XIV (2010), Final Fantasy XV (2016) and Final Fantasy XVI (2023). Published first by Square and later by Square Enix, it became one of the defining RPG lines across Nintendo, PlayStation, Xbox, PC and handheld systems.
+
+The series is mainly remembered for its anthology structure, crystals, summons, Chocobos, airships and constant reinvention, with different worlds and casts in each main episode. Final Fantasy VII made the series a global mainstream success, while games like Final Fantasy XIV helped keep it central to Square Enix's identity over the long term.</CustomColDescription>
+
+<CustomColDescription lang="fr">Final Fantasy est une série de RPG japonaise créée par Hironobu Sakaguchi, commencée avec Final Fantasy (1987) sur Famicom, puis développée à travers des épisodes majeurs comme Final Fantasy IV (1991), Final Fantasy VI (1994), Final Fantasy VII (1997), Final Fantasy X (2001), Final Fantasy XII (2006), Final Fantasy XIV (2010), Final Fantasy XV (2016) et Final Fantasy XVI (2023). D'abord publiée par Square puis par Square Enix, elle est devenue l'une des grandes lignées du RPG sur Nintendo, PlayStation, Xbox, PC et consoles portables.
+
+La série est surtout retenue pour sa structure en anthologie, ses cristaux, ses invocations, ses Chocobos, ses vaisseaux volants et sa capacité constante à se réinventer, avec des mondes et des personnages différents dans chaque épisode principal. Final Fantasy VII a fait entrer la série dans le grand public mondial, tandis que des jeux comme Final Fantasy XIV l'ont maintenue au coeur de l'identité de Square Enix sur le long terme.</CustomColDescription>
+
+<CustomColDescription lang="es">Final Fantasy es una serie japonesa de RPG creada por Hironobu Sakaguchi, iniciada con Final Fantasy (1987) en Famicom, y ampliada después con entregas importantes como Final Fantasy IV (1991), Final Fantasy VI (1994), Final Fantasy VII (1997), Final Fantasy X (2001), Final Fantasy XII (2006), Final Fantasy XIV (2010), Final Fantasy XV (2016) y Final Fantasy XVI (2023). Publicada primero por Square y más tarde por Square Enix, se convirtió en una de las grandes líneas de RPG en Nintendo, PlayStation, Xbox, PC y consolas portátiles.
+
+La serie se recuerda sobre todo por su estructura de antología, sus cristales, invocaciones, Chocobos, naves voladoras y constante reinvención, con mundos y repartos distintos en cada episodio principal. Final Fantasy VII convirtió la serie en un éxito global de gran público, mientras que juegos como Final Fantasy XIV ayudaron a mantenerla en el centro de la identidad de Square Enix a largo plazo.</CustomColDescription>
+
+<CustomColDescription lang="it">Final Fantasy è una serie giapponese di RPG creata da Hironobu Sakaguchi, iniziata con Final Fantasy (1987) su Famicom, poi cresciuta attraverso capitoli principali come Final Fantasy IV (1991), Final Fantasy VI (1994), Final Fantasy VII (1997), Final Fantasy X (2001), Final Fantasy XII (2006), Final Fantasy XIV (2010), Final Fantasy XV (2016) e Final Fantasy XVI (2023). Pubblicata prima da Square e poi da Square Enix, è diventata una delle grandi linee di RPG su Nintendo, PlayStation, Xbox, PC e sistemi portatili.
+
+La serie è ricordata soprattutto per la sua struttura antologica, i cristalli, le evocazioni, i Chocobos, le aeronavi e la sua continua reinvenzione, con mondi e cast differenti in ogni episodio principale. Final Fantasy VII ha trasformato la serie in un successo globale di massa, mentre giochi come Final Fantasy XIV l'hanno mantenuta al centro dell'identità di Square Enix nel lungo periodo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Final Fantasy é uma série japonesa de RPG criada por Hironobu Sakaguchi, iniciada com Final Fantasy (1987) na Famicom, e depois expandida com entradas principais como Final Fantasy IV (1991), Final Fantasy VI (1994), Final Fantasy VII (1997), Final Fantasy X (2001), Final Fantasy XII (2006), Final Fantasy XIV (2010), Final Fantasy XV (2016) e Final Fantasy XVI (2023). Publicada primeiro pela Square e mais tarde pela Square Enix, tornou-se uma das grandes linhas de RPG na Nintendo, PlayStation, Xbox, PC e sistemas portáteis.
+
+A série é sobretudo lembrada pela sua estrutura em antologia, pelos cristais, invocações, Chocobos, aeronaves e reinvenção constante, com mundos e elencos diferentes em cada episódio principal. Final Fantasy VII tornou a série um sucesso global de grande público, enquanto jogos como Final Fantasy XIV ajudaram a mantê-la no centro da identidade da Square Enix a longo prazo.</CustomColDescription>
+
+<CustomColDescription lang="de">Final Fantasy ist eine japanische RPG-Reihe von Hironobu Sakaguchi, die mit Final Fantasy (1987) auf dem Famicom begann und später mit wichtigen Teilen wie Final Fantasy IV (1991), Final Fantasy VI (1994), Final Fantasy VII (1997), Final Fantasy X (2001), Final Fantasy XII (2006), Final Fantasy XIV (2010), Final Fantasy XV (2016) und Final Fantasy XVI (2023) ausgebaut wurde. Zuerst von Square und später von Square Enix veröffentlicht, wurde sie zu einer der prägenden RPG-Reihen auf Nintendo-, PlayStation-, Xbox-, PC- und Handheld-Systemen.
+
+Die Reihe ist vor allem für ihre Anthologie-Struktur, Kristalle, Beschwörungen, Chocobos, Luftschiffe und ihre ständige Neuerfindung bekannt, mit unterschiedlichen Welten und Figuren in jedem Hauptteil. Final Fantasy VII machte die Reihe zu einem weltweiten Mainstream-Erfolg, während Spiele wie Final Fantasy XIV sie langfristig im Zentrum der Identität von Square Enix hielten.</CustomColDescription>
+
+<CustomColDescription lang="ru">Final Fantasy - это японская серия RPG, созданная Хиронобу Сакагути и начавшаяся с Final Fantasy (1987) на Famicom, а затем продолженная крупными частями вроде Final Fantasy IV (1991), Final Fantasy VI (1994), Final Fantasy VII (1997), Final Fantasy X (2001), Final Fantasy XII (2006), Final Fantasy XIV (2010), Final Fantasy XV (2016) и Final Fantasy XVI (2023). Сначала издававшаяся Square, а затем Square Enix, она стала одной из определяющих линий RPG на Nintendo, PlayStation, Xbox, PC и портативных системах.
+
+Серия прежде всего запомнилась своей антологической структурой, кристаллами, призывами, Chocobos, воздушными кораблями и постоянным стремлением к переосмыслению, с разными мирами и героями в каждой основной части. Final Fantasy VII сделала серию мировым массовым успехом, а такие игры, как Final Fantasy XIV, помогли сохранить её в центре идентичности Square Enix в долгосрочной перспективе.</CustomColDescription>
+
+<CustomColDescription lang="pl">Final Fantasy to japońska seria RPG stworzona przez Hironobu Sakaguchiego, zapoczątkowana przez Final Fantasy (1987) na Famicom, a następnie rozwinięta przez ważne odsłony takie jak Final Fantasy IV (1991), Final Fantasy VI (1994), Final Fantasy VII (1997), Final Fantasy X (2001), Final Fantasy XII (2006), Final Fantasy XIV (2010), Final Fantasy XV (2016) i Final Fantasy XVI (2023). Najpierw wydawana przez Square, a później przez Square Enix, stała się jedną z najważniejszych linii RPG na Nintendo, PlayStation, Xbox, PC i systemach przenośnych.
+
+Seria jest przede wszystkim pamiętana za swoją antologiczną strukturę, kryształy, przyzwania, Chocobos, sterowce i nieustanną zdolność do odświeżania formuły, z innymi światami i bohaterami w każdej głównej części. Final Fantasy VII uczyniło serię światowym sukcesem głównego nurtu, a gry takie jak Final Fantasy XIV pomogły utrzymać ją w centrum tożsamości Square Enix na dłuższą metę.</CustomColDescription>
+
+<CustomColDescription lang="nl">Final Fantasy is een Japanse RPG-reeks van Hironobu Sakaguchi die begon met Final Fantasy (1987) op Famicom en later groeide met belangrijke delen zoals Final Fantasy IV (1991), Final Fantasy VI (1994), Final Fantasy VII (1997), Final Fantasy X (2001), Final Fantasy XII (2006), Final Fantasy XIV (2010), Final Fantasy XV (2016) en Final Fantasy XVI (2023). Eerst uitgegeven door Square en later door Square Enix groeide de reeks uit tot een van de bepalende RPG-lijnen op Nintendo, PlayStation, Xbox, PC en handheldsystemen.
+
+De reeks wordt vooral herinnerd om haar anthologiestructuur, kristallen, summons, Chocobos, luchtschepen en voortdurende heruitvinding, met verschillende werelden en personages in elk hoofddeel. Final Fantasy VII maakte van de reeks een wereldwijd mainstreamsucces, terwijl games als Final Fantasy XIV hielpen om haar op lange termijn centraal te houden in de identiteit van Square Enix.</CustomColDescription>
+
+<CustomColDescription lang="ja">Final Fantasyは、Hironobu Sakaguchiが生み出し、FamicomのFinal Fantasy (1987) から始まった日本のRPGシリーズです。その後、Final Fantasy IV (1991)、Final Fantasy VI (1994)、Final Fantasy VII (1997)、Final Fantasy X (2001)、Final Fantasy XII (2006)、Final Fantasy XIV (2010)、Final Fantasy XV (2016)、Final Fantasy XVI (2023) などの主要作へと広がっていきました。最初はSquare、後にSquare Enixから発売され、Nintendo、PlayStation、Xbox、PC、携帯機にまたがる代表的なRPG系統のひとつになりました。
+
+このシリーズは、アンソロジー形式、クリスタル、召喚獣、Chocobos、飛空艇、そして作品ごとに大きく作り変えていく姿勢で主に知られています。各ナンバリング作品ごとに世界観や登場人物が異なり、Final Fantasy VIIはシリーズを世界的な大衆的成功へ押し上げました。一方で、Final Fantasy XIVのような作品は、長期的に見てもSquare Enixの中心的な存在としてシリーズを支え続けています。</CustomColDescription>
+
+</variables>
+</theme>

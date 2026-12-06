@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Battleship</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Battleship is a series of video games based on the naval strategy board game created by Milton Bradley (later part of Hasbro), released across multiple platforms since the 1980s.
+
+The series includes various adaptations such as Battleship (1987), Battleship (1996), and later versions on platforms like the NES, Game Boy, PC, and modern consoles. The games are based on turn-based naval combat, where players attempt to locate and sink opponent ships on a grid, sometimes expanded with action or strategy elements depending on the version.</CustomColDescription>
+
+<CustomColDescription lang="pl">Battleship to seria gier wideo oparta na planszowej grze strategicznej stworzonej przez Milton Bradley (później część Hasbro), wydawana na wielu platformach od lat 80.
+
+Seria obejmuje różne adaptacje, takie jak Battleship (1987) i Battleship (1996), dostępne na NES, Game Boy, PC i innych platformach. Gry polegają na turowej walce morskiej na siatce.</CustomColDescription>
+
+<CustomColDescription lang="ru">Battleship — это серия видеоигр, основанная на настольной стратегической игре от Milton Bradley (позже часть Hasbro), выпускаемая на различных платформах с 1980-х годов.
+
+В серию входят различные версии, такие как Battleship (1987) и Battleship (1996), для NES, Game Boy, PC и других платформ. Игры основаны на пошаговых морских сражениях.</CustomColDescription>
+
+<CustomColDescription lang="es">Battleship es una serie de videojuegos basada en el juego de mesa de estrategia naval creado por Milton Bradley (posteriormente parte de Hasbro), lanzada en múltiples plataformas desde los años 80.
+
+La serie incluye varias adaptaciones como Battleship (1987) y Battleship (1996), disponibles en NES, Game Boy, PC y otras plataformas. Los juegos se basan en combates navales por turnos.</CustomColDescription>
+
+<CustomColDescription lang="de">Battleship ist eine Videospielreihe, die auf dem Strategiespiel von Milton Bradley (später Teil von Hasbro) basiert und seit den 1980er Jahren auf verschiedenen Plattformen erschienen ist.
+
+Zur Serie gehören verschiedene Versionen wie Battleship (1987) und Battleship (1996) für NES, Game Boy, PC und andere Systeme. Die Spiele basieren auf rundenbasierten Seeschlachten.</CustomColDescription>
+
+<CustomColDescription lang="fr">Battleship est une série de jeux vidéo basée sur le jeu de stratégie naval créé par Milton Bradley (ensuite intégré à Hasbro), sortie sur de nombreuses plateformes depuis les années 1980.
+
+La série comprend différentes adaptations comme Battleship (1987) et Battleship (1996), disponibles sur NES, Game Boy, PC et autres supports. Les jeux reposent sur des combats navals au tour par tour sur une grille.</CustomColDescription>
+
+<CustomColDescription lang="it">Battleship è una serie di videogiochi basata sul gioco da tavolo strategico creato da Milton Bradley (poi parte di Hasbro), pubblicata su diverse piattaforme dagli anni '80.
+
+La serie include varie versioni come Battleship (1987) e Battleship (1996), disponibili su NES, Game Boy, PC e altri sistemi. I giochi si basano su combattimenti navali a turni.</CustomColDescription>
+
+<CustomColDescription lang="pt">Battleship é uma série de videojogos baseada no jogo de tabuleiro de estratégia naval criado pela Milton Bradley (posteriormente parte da Hasbro), lançada em várias plataformas desde os anos 80.
+
+A série inclui várias versões como Battleship (1987) e Battleship (1996), disponíveis em NES, Game Boy, PC e outros sistemas. Os jogos baseiam-se em combates navais por turnos.</CustomColDescription>
+
+<CustomColDescription lang="nl">Battleship is een videogamereeks gebaseerd op het strategische bordspel van Milton Bradley (later onderdeel van Hasbro), uitgebracht op meerdere platforms sinds de jaren 80.
+
+De serie omvat verschillende versies zoals Battleship (1987) en Battleship (1996), voor NES, Game Boy, pc en andere systemen. De games draaien om beurtgebaseerde zeeslagen.</CustomColDescription>
+
+<CustomColDescription lang="ja">バトルシップは、ミルトン・ブラッドリー（後にハズブロの一部）が開発したボードゲームを原作とするゲームシリーズで、1980年代からさまざまなプラットフォームで展開されています。
+
+シリーズにはBattleship（1987年）やBattleship（1996年）などがあり、NESやゲームボーイ、PCなどで発売されました。ターン制の海戦が特徴です。</CustomColDescription>
+
+</variables>
+</theme>

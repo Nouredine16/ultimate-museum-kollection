@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Scramble</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Scramble is Konami's early arcade shooter line, built around forced horizontal scrolling, fuel management and distinct stage segments that helped define the side-scrolling shoot 'em up format. The key games are Scramble (1981, arcade, Konami Scramble hardware; later Vectrex, Tomy Tutor and handheld/tabletop versions) and Super Cobra (1981, arcade; later Atari 2600, Atari 8-bit, ColecoVision, Intellivision, MSX and other ports), which reworked the same foundation into a harder and more elaborate mission structure.
+
+The original Scramble is the landmark title and one of Konami's first worldwide arcade hits, while Super Cobra became its best-known follow-up and spiritual successor on the same hardware family. The series stayed small, but it remains historically important as one of the foundations of the scrolling shooter genre and an early step in Konami's shooting game history.</CustomColDescription>
+
+<CustomColDescription lang="fr">Scramble est la première série de shoot 'em up arcade de Konami, construite autour du défilement horizontal forcé, de la gestion du carburant et de stages distincts qui ont contribué à définir le format du shoot 'em up à défilement horizontal. Les jeux clés sont Scramble (1981, arcade, hardware Konami Scramble ; puis Vectrex, Tomy Tutor et versions portables/de table) et Super Cobra (1981, arcade ; puis Atari 2600, Atari 8-bit, ColecoVision, Intellivision, MSX et autres portages), qui reprend la même base dans une structure de mission plus difficile et plus élaborée.
+
+Le Scramble original est le titre fondateur et l'un des premiers grands succès arcade mondiaux de Konami, tandis que Super Cobra est devenu son successeur le plus connu et son prolongement spirituel sur la même famille de hardware. La série est restée courte, mais elle garde une grande importance historique comme l'une des bases du shoot 'em up à défilement et comme une étape précoce dans l'histoire des jeux de tir de Konami.</CustomColDescription>
+
+<CustomColDescription lang="es">Scramble es la primera línea de shooters arcade de Konami, construida en torno al desplazamiento horizontal forzado, la gestión de combustible y fases diferenciadas que ayudaron a definir el formato del shoot 'em up de desplazamiento lateral. Los juegos clave son Scramble (1981, arcade, hardware Konami Scramble; más tarde Vectrex, Tomy Tutor y versiones portátiles/de sobremesa) y Super Cobra (1981, arcade; más tarde Atari 2600, Atari 8-bit, ColecoVision, Intellivision, MSX y otros ports), que reutilizó la misma base en una estructura de misión más dura y elaborada.
+
+El Scramble original es el título fundacional y uno de los primeros grandes éxitos arcade mundiales de Konami, mientras que Super Cobra se convirtió en su continuación más conocida y en su sucesor espiritual dentro de la misma familia de hardware. La serie siguió siendo pequeña, pero mantiene una importancia histórica como uno de los cimientos del género de shooters con desplazamiento y como un paso temprano en la historia de los juegos de disparos de Konami.</CustomColDescription>
+
+<CustomColDescription lang="it">Scramble è la prima linea di shooter arcade di Konami, costruita attorno allo scorrimento orizzontale forzato, alla gestione del carburante e a stage distinti che hanno contribuito a definire il formato dello shoot 'em up a scorrimento laterale. I giochi chiave sono Scramble (1981, arcade, hardware Konami Scramble; poi Vectrex, Tomy Tutor e versioni portatili/tabletop) e Super Cobra (1981, arcade; poi Atari 2600, Atari 8-bit, ColecoVision, Intellivision, MSX e altri porting), che rielabora la stessa base in una struttura di missione più dura e più elaborata.
+
+Lo Scramble originale è il titolo fondatore e uno dei primi grandi successi arcade mondiali di Konami, mentre Super Cobra è diventato il suo seguito più noto e il suo successore spirituale nella stessa famiglia di hardware. La serie è rimasta piccola, ma conserva un'importanza storica come una delle basi del genere degli shooter a scorrimento e come una fase iniziale nella storia dei giochi di sparo di Konami.</CustomColDescription>
+
+<CustomColDescription lang="pt">Scramble é a primeira linha de shooters arcade da Konami, construída em torno do scrolling horizontal forçado, da gestão de combustível e de segmentos de fases distintos que ajudaram a definir o formato do shoot 'em up de deslocamento lateral. Os jogos-chave são Scramble (1981, arcade, hardware Konami Scramble; depois Vectrex, Tomy Tutor e versões portáteis/de mesa) e Super Cobra (1981, arcade; depois Atari 2600, Atari 8-bit, ColecoVision, Intellivision, MSX e outros ports), que reutilizou a mesma base numa estrutura de missão mais difícil e mais elaborada.
+
+O Scramble original é o título fundador e um dos primeiros grandes sucessos arcade mundiais da Konami, enquanto Super Cobra se tornou a sua continuação mais conhecida e o seu sucessor espiritual dentro da mesma família de hardware. A série manteve-se pequena, mas conserva uma grande importância histórica como uma das bases do género dos shooters com scrolling e como uma etapa inicial na história dos jogos de tiro da Konami.</CustomColDescription>
+
+<CustomColDescription lang="de">Scramble ist Konamis frühe Arcade-Shooter-Reihe, aufgebaut um erzwungenes horizontales Scrolling, Treibstoffmanagement und klar getrennte Levelabschnitte, die das Format des seitlich scrollenden Shoot-'em-ups mitprägten. Die wichtigsten Spiele sind Scramble (1981, Arcade, Konami-Scramble-Hardware; später Vectrex, Tomy Tutor sowie Handheld-/Tabletop-Versionen) und Super Cobra (1981, Arcade; später Atari 2600, Atari 8-bit, ColecoVision, Intellivision, MSX und weitere Portierungen), das dieselbe Grundlage in eine schwierigere und ausgefeiltere Missionsstruktur überführte.
+
+Das ursprüngliche Scramble ist der prägende Grundsteintitel und einer von Konamis ersten weltweiten Arcade-Hits, während Super Cobra zum bekanntesten Nachfolger und spirituellen Erben innerhalb derselben Hardware-Familie wurde. Die Reihe blieb klein, ist historisch aber bis heute wichtig als eine der Grundlagen des Scrolling-Shooter-Genres und als früher Schritt in Konamis Shooter-Geschichte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Scramble - это ранняя аркадная линейка шутеров Konami, построенная вокруг принудительного горизонтального скроллинга, управления топливом и отдельных сегментов уровней, которые помогли определить формат сайд-скроллингового shoot 'em up. Ключевые игры серии - Scramble (1981, arcade, hardware Konami Scramble; позже Vectrex, Tomy Tutor и портативные/настольные версии) и Super Cobra (1981, arcade; позже Atari 2600, Atari 8-bit, ColecoVision, Intellivision, MSX и другие порты), которая использовала ту же основу в более сложной и более проработанной структуре миссий.
+
+Оригинальная Scramble - это основополагающая игра и один из первых крупных мировых аркадных хитов Konami, тогда как Super Cobra стала её самым известным продолжением и духовным наследником в рамках того же семейства hardware. Серия осталась небольшой, но сохраняет историческую важность как одна из основ жанра scrolling shooter и как ранний этап в истории шутеров Konami.</CustomColDescription>
+
+<CustomColDescription lang="pl">Scramble to wczesna arcade'owa linia shooterów firmy Konami, oparta na wymuszonym przewijaniu poziomym, zarządzaniu paliwem i wyraźnie podzielonych segmentach etapów, które pomogły ukształtować format side-scrollowanego shoot 'em upa. Najważniejsze gry to Scramble (1981, arcade, hardware Konami Scramble; później Vectrex, Tomy Tutor oraz wersje handheldowe/tabletopowe) i Super Cobra (1981, arcade; później Atari 2600, Atari 8-bit, ColecoVision, Intellivision, MSX i inne porty), które rozwinęło tę samą podstawę w trudniejszą i bardziej rozbudowaną strukturę misji.
+
+Oryginalne Scramble to przełomowy tytuł i jeden z pierwszych światowych hitów arcade firmy Konami, podczas gdy Super Cobra stało się jego najlepiej znanym następcą i duchowym spadkobiercą w tej samej rodzinie hardware'u. Seria pozostała niewielka, ale zachowuje duże znaczenie historyczne jako jeden z fundamentów gatunku scrolling shooterów i jako wczesny etap w historii strzelanek Konami.</CustomColDescription>
+
+<CustomColDescription lang="ja">Scramble は、強制横スクロール、燃料管理、そして区切られた stage 構成を特徴とする Konami 初期の arcade shooter シリーズで、side-scrolling shoot 'em up という形式を形作るうえで重要な役割を果たしました。主要作品は Scramble (1981, arcade, Konami Scramble hardware; のちに Vectrex、Tomy Tutor、携帯型や tabletop 版) と Super Cobra (1981, arcade; のちに Atari 2600、Atari 8-bit、ColecoVision、Intellivision、MSX など) で、後者は同じ基盤をより難しく、より発展した mission 構成へ広げた作品です。
+
+初代 Scramble はシリーズの原点であり、Konami にとって最初期の世界的 arcade hit のひとつです。一方で Super Cobra は、その同系統 hardware 上での最も有名な続編であり、spiritual successor として知られています。シリーズ自体は小規模でしたが、scrolling shooter genre の基礎のひとつとして、また Konami の shooting game の初期史における重要な一歩として高く評価されています。</CustomColDescription>
+
+</variables>
+</theme>

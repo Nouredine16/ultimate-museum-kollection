@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sailor Moon / Bishoujo Senshi Sailor Moon</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Kodansha</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Sailor Moon is a licensed game line based on Naoko Takeuchi's manga and anime, with most releases published in Japan by Angel, Bandai or Banpresto across the 1990s. The best-known titles include Bishoujo Senshi Sailor Moon (1992, Game Boy), Bishoujo Senshi Sailor Moon (1993, SNES), Bishoujo Senshi Sailor Moon S (1994, SNES), Bishoujo Senshi Sailor Moon: Another Story (1995, SNES) and Pretty Soldier Sailor Moon (1995, arcade, CAVE 68000).
+
+The series moved between beat 'em up, fighting, action and RPG formats depending on the game. The SNES releases are the core of the line, while the 1995 arcade game remains one of the most famous adaptations thanks to its cooperative beat 'em up format and official release outside Japan.</CustomColDescription>
+
+<CustomColDescription lang="fr">Sailor Moon est une série de jeux sous licence basée sur le manga et l'anime de Naoko Takeuchi, avec la plupart des sorties publiées au Japon par Angel, Bandai ou Banpresto durant les années 1990. Les titres les plus connus incluent Bishoujo Senshi Sailor Moon (1992, Game Boy), Bishoujo Senshi Sailor Moon (1993, SNES), Bishoujo Senshi Sailor Moon S (1994, SNES), Bishoujo Senshi Sailor Moon: Another Story (1995, SNES) et Pretty Soldier Sailor Moon (1995, arcade, CAVE 68000).
+
+La série a exploré selon les jeux des formats beat 'em up, jeu de combat, action et RPG. Les épisodes SNES forment le cœur de la licence, tandis que le jeu d'arcade de 1995 reste l'une des adaptations les plus connues grâce à son beat 'em up coopératif et à sa sortie officielle hors du Japon.</CustomColDescription>
+
+<CustomColDescription lang="es">Sailor Moon es una línea de juegos con licencia basada en el manga y anime de Naoko Takeuchi, con la mayoría de sus lanzamientos publicados en Japón por Angel, Bandai o Banpresto durante los años 1990. Los títulos más conocidos incluyen Bishoujo Senshi Sailor Moon (1992, Game Boy), Bishoujo Senshi Sailor Moon (1993, SNES), Bishoujo Senshi Sailor Moon S (1994, SNES), Bishoujo Senshi Sailor Moon: Another Story (1995, SNES) y Pretty Soldier Sailor Moon (1995, arcade, CAVE 68000).
+
+La serie pasó por formatos de beat 'em up, lucha, acción y RPG según el juego. Los lanzamientos de SNES forman el núcleo de la línea, mientras que el arcade de 1995 sigue siendo una de las adaptaciones más famosas gracias a su formato cooperativo de beat 'em up y a su lanzamiento oficial fuera de Japón.</CustomColDescription>
+
+<CustomColDescription lang="it">Sailor Moon è una linea di giochi su licenza basata sul manga e sull'anime di Naoko Takeuchi, con la maggior parte delle uscite pubblicate in Giappone da Angel, Bandai o Banpresto nel corso degli anni 1990. I titoli più noti includono Bishoujo Senshi Sailor Moon (1992, Game Boy), Bishoujo Senshi Sailor Moon (1993, SNES), Bishoujo Senshi Sailor Moon S (1994, SNES), Bishoujo Senshi Sailor Moon: Another Story (1995, SNES) e Pretty Soldier Sailor Moon (1995, arcade, CAVE 68000).
+
+La serie ha alternato formati beat 'em up, picchiaduro, azione e RPG a seconda del gioco. Le uscite su SNES rappresentano il cuore della linea, mentre il gioco arcade del 1995 resta uno degli adattamenti più noti grazie al suo beat 'em up cooperativo e alla sua pubblicazione ufficiale fuori dal Giappone.</CustomColDescription>
+
+<CustomColDescription lang="pt">Sailor Moon é uma linha de jogos licenciados baseada no manga e anime de Naoko Takeuchi, com a maior parte dos lançamentos publicada no Japão por Angel, Bandai ou Banpresto ao longo dos anos 1990. Os títulos mais conhecidos incluem Bishoujo Senshi Sailor Moon (1992, Game Boy), Bishoujo Senshi Sailor Moon (1993, SNES), Bishoujo Senshi Sailor Moon S (1994, SNES), Bishoujo Senshi Sailor Moon: Another Story (1995, SNES) e Pretty Soldier Sailor Moon (1995, arcade, CAVE 68000).
+
+A série passou por formatos de beat 'em up, luta, ação e RPG conforme o jogo. Os lançamentos de SNES formam o núcleo da linha, enquanto o arcade de 1995 continua a ser uma das adaptações mais famosas graças ao seu formato cooperativo de beat 'em up e ao seu lançamento oficial fora do Japão.</CustomColDescription>
+
+<CustomColDescription lang="de">Sailor Moon ist eine lizenzierte Spielereihe auf Basis von Naoko Takeuchis Manga und Anime, wobei die meisten Veröffentlichungen in den 1990er Jahren in Japan von Angel, Bandai oder Banpresto erschienen. Zu den bekanntesten Titeln gehören Bishoujo Senshi Sailor Moon (1992, Game Boy), Bishoujo Senshi Sailor Moon (1993, SNES), Bishoujo Senshi Sailor Moon S (1994, SNES), Bishoujo Senshi Sailor Moon: Another Story (1995, SNES) und Pretty Soldier Sailor Moon (1995, Arcade, CAVE 68000).
+
+Die Reihe wechselte je nach Spiel zwischen Beat 'em up, Fighting Game, Action und RPG. Die SNES-Veröffentlichungen bilden den Kern der Reihe, während das Arcade-Spiel von 1995 dank seines kooperativen Beat 'em up-Formats und seiner offiziellen Veröffentlichung außerhalb Japans zu den bekanntesten Umsetzungen zählt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Sailor Moon - это линейка игр по лицензии, основанная на манге и аниме Наоко Такэути, причём большинство релизов было выпущено в Японии компаниями Angel, Bandai или Banpresto в 1990-х годах. К самым известным играм относятся Bishoujo Senshi Sailor Moon (1992, Game Boy), Bishoujo Senshi Sailor Moon (1993, SNES), Bishoujo Senshi Sailor Moon S (1994, SNES), Bishoujo Senshi Sailor Moon: Another Story (1995, SNES) и Pretty Soldier Sailor Moon (1995, arcade, CAVE 68000).
+
+Серия переходила между форматами beat 'em up, файтинг, экшен и RPG в зависимости от игры. Выпуски для SNES составляют ядро этой линии, тогда как аркадная игра 1995 года остаётся одной из самых известных адаптаций благодаря кооперативному beat 'em up-формату и официальному релизу за пределами Японии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Sailor Moon to licencjonowana seria gier oparta na mandze i anime Naoko Takeuchi, a większość jej wydań ukazała się w Japonii dzięki firmom Angel, Bandai lub Banpresto w latach 90. Najbardziej znane tytuły to Bishoujo Senshi Sailor Moon (1992, Game Boy), Bishoujo Senshi Sailor Moon (1993, SNES), Bishoujo Senshi Sailor Moon S (1994, SNES), Bishoujo Senshi Sailor Moon: Another Story (1995, SNES) oraz Pretty Soldier Sailor Moon (1995, arcade, CAVE 68000).
+
+Seria przechodziła między formułami beat 'em up, bijatyki, gry akcji i RPG w zależności od tytułu. Wydania na SNES stanowią trzon tej linii, a gra arcade z 1995 roku pozostaje jedną z najbardziej znanych adaptacji dzięki kooperacyjnemu formatowi beat 'em up i oficjalnej premierze poza Japonią.</CustomColDescription>
+
+<CustomColDescription lang="ja">Sailor Moon は、Naoko Takeuchi の manga と anime を原作としたライセンスゲーム作品群で、その多くは 1990年代に日本で Angel、Bandai、Banpresto から発売されました。代表的な作品には Bishoujo Senshi Sailor Moon (1992, Game Boy)、Bishoujo Senshi Sailor Moon (1993, SNES)、Bishoujo Senshi Sailor Moon S (1994, SNES)、Bishoujo Senshi Sailor Moon: Another Story (1995, SNES)、Pretty Soldier Sailor Moon (1995, arcade, CAVE 68000) があります。
+
+作品ごとに beat 'em up、fighting、action、RPG とジャンルは異なります。SNES 作品群がこのラインの中心であり、1995年の arcade 作品は、協力プレイ対応の beat 'em up であり、日本国外でも正式発売されたことから、特に有名なアダプテーションのひとつとして知られています。</CustomColDescription>
+
+</variables>
+</theme>

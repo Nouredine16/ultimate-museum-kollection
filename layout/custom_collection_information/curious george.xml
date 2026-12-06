@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Curious George</CustomColName>
+
+<CustomColReleaseDate>2006</CustomColReleaseDate>
+
+<CustomColManufacturer>Monkey Bar Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Curious George is a small licensed platform game family launched in 2006. It is mainly known as a film tie-in built around light platforming, climbing, and exploration aimed at younger players.
+
+The series centers on Curious George, released on GameCube, PlayStation 2, Xbox, Windows, and Game Boy Advance. The console and PC versions were handled by Monkey Bar Games, while the Game Boy Advance version was a separate 2D adaptation. As a result, the original 2006 game remains the main title most closely associated with the name.</CustomColDescription>
+
+<CustomColDescription lang="pl">Curious George to niewielka rodzina licencjonowanych gier platformowych zapoczątkowana w 2006 roku. Jest głównie znana jako gra powiązana z filmem, oparta na lekkiej platformowej rozgrywce, wspinaniu się i eksploracji skierowanej do młodszych graczy.
+
+Seria koncentruje się wokół Curious George, wydanego na GameCube, PlayStation 2, Xbox, Windows i Game Boy Advance. Wersje konsolowe i PC przygotowało Monkey Bar Games, podczas gdy wersja na Game Boy Advance była osobną adaptacją 2D. W efekcie to właśnie oryginalna gra z 2006 roku pozostaje głównym tytułem najmocniej kojarzonym z tą nazwą.</CustomColDescription>
+
+<CustomColDescription lang="ru">Curious George - это небольшое семейство лицензированных платформенных игр, начатое в 2006 году. Оно в основном известно как игра по фильму, построенная вокруг лёгкого платформинга, лазания и исследования, рассчитанных на более молодую аудиторию.
+
+Серия сосредоточена вокруг Curious George, выпущенной на GameCube, PlayStation 2, Xbox, Windows и Game Boy Advance. Консольные и PC-версии были сделаны Monkey Bar Games, тогда как версия для Game Boy Advance была отдельной 2D-адаптацией. В результате именно оригинальная игра 2006 года остаётся главным тайтлом, наиболее тесно связанным с этим названием.</CustomColDescription>
+
+<CustomColDescription lang="es">Curious George es una pequeña familia de juegos de plataformas con licencia lanzada en 2006. Se conoce sobre todo como una adaptación ligada a la película, construida alrededor de plataformas ligeras, escalada y exploración orientadas a jugadores más jóvenes.
+
+La serie se centra en Curious George, lanzado en GameCube, PlayStation 2, Xbox, Windows y Game Boy Advance. Las versiones de consola y PC fueron desarrolladas por Monkey Bar Games, mientras que la versión de Game Boy Advance fue una adaptación 2D separada. Como resultado, el juego original de 2006 sigue siendo el título principal más estrechamente asociado con el nombre.</CustomColDescription>
+
+<CustomColDescription lang="de">Curious George ist eine kleine lizenzierte Plattformspiel-Reihe, die 2006 begann. Sie ist vor allem als Filmumsetzung bekannt, die auf leichtem Plattforming, Klettern und Erkundung für ein jüngeres Publikum aufbaut.
+
+Die Reihe konzentriert sich auf Curious George, das für GameCube, PlayStation 2, Xbox, Windows und Game Boy Advance erschien. Die Konsolen- und PC-Versionen wurden von Monkey Bar Games umgesetzt, während die Game-Boy-Advance-Version eine separate 2D-Adaption war. Dadurch bleibt das Originalspiel von 2006 der Haupttitel, der am stärksten mit dem Namen verbunden wird.</CustomColDescription>
+
+<CustomColDescription lang="fr">Curious George est une petite famille de jeux de plateforme sous licence lancée en 2006. Elle est surtout connue comme une adaptation liée au film, construite autour d’une plateforme légère, d’escalade et d’exploration destinées à un jeune public.
+
+La série s’articule autour de Curious George, sorti sur GameCube, PlayStation 2, Xbox, Windows et Game Boy Advance. Les versions consoles et PC ont été réalisées par Monkey Bar Games, tandis que la version Game Boy Advance constituait une adaptation 2D séparée. En conséquence, le jeu original de 2006 reste le titre principal le plus étroitement associé à ce nom.</CustomColDescription>
+
+<CustomColDescription lang="it">Curious George è una piccola famiglia di giochi platform su licenza lanciata nel 2006. È conosciuta soprattutto come adattamento legato al film, costruito attorno a platform leggeri, arrampicata ed esplorazione pensati per un pubblico più giovane.
+
+La serie ruota attorno a Curious George, uscito su GameCube, PlayStation 2, Xbox, Windows e Game Boy Advance. Le versioni console e PC furono realizzate da Monkey Bar Games, mentre la versione per Game Boy Advance era un adattamento 2D separato. Di conseguenza, il gioco originale del 2006 resta il titolo principale più strettamente associato al nome.</CustomColDescription>
+
+<CustomColDescription lang="pt">Curious George é uma pequena família de jogos de plataformas licenciados lançada em 2006. É sobretudo conhecida como uma adaptação ligada ao filme, construída em torno de plataformas leves, escalada e exploração voltadas para jogadores mais jovens.
+
+A série centra-se em Curious George, lançado para GameCube, PlayStation 2, Xbox, Windows e Game Boy Advance. As versões de consola e PC foram feitas pela Monkey Bar Games, enquanto a versão de Game Boy Advance foi uma adaptação 2D separada. Como resultado, o jogo original de 2006 continua a ser o título principal mais fortemente associado ao nome.</CustomColDescription>
+
+<CustomColDescription lang="nl">Curious George is een kleine gelicentieerde platformgamereeks die in 2006 begon. De reeks staat vooral bekend als een filmgebonden adaptatie rond lichte platformactie, klimmen en verkenning voor jongere spelers.
+
+De reeks draait om Curious George, uitgebracht op GameCube, PlayStation 2, Xbox, Windows en Game Boy Advance. De console- en pc-versies werden gemaakt door Monkey Bar Games, terwijl de Game Boy Advance-versie een aparte 2D-adaptatie was. Daardoor blijft het oorspronkelijke spel uit 2006 de hoofdgame die het sterkst met de naam wordt geassocieerd.</CustomColDescription>
+
+<CustomColDescription lang="ja">Curious Georgeは、2006年に始まった小規模なライセンスプラットフォームゲームシリーズです。主に映画のタイアップ作品として知られており、若いプレイヤー向けの軽いプラットフォームアクション、登る動作、探索を中心に作られています。
+
+シリーズはGameCube、PlayStation 2、Xbox、Windows、Game Boy Advanceで発売されたCurious Georgeを中心としています。家庭用ゲーム機版とPC版はMonkey Bar Gamesが担当し、Game Boy Advance版は別個の2Dアダプテーションでした。そのため、2006年のオリジナル作品が今もこの名前と最も強く結び付く中心作になっています。</CustomColDescription>
+
+</variables>
+</theme>

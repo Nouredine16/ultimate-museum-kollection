@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mario Kart</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Mario Kart is Nintendo’s kart racing series built around item-based races, drifting and a wide cast drawn from the Mario universe. The key titles are Super Mario Kart (1992) on SNES, Mario Kart 64 (1996) on Nintendo 64, Mario Kart: Super Circuit (2001) on Game Boy Advance, Mario Kart: Double Dash!! (2003) on GameCube, Mario Kart DS (2005), Mario Kart Wii (2008), Mario Kart 7 (2011) on Nintendo 3DS, Mario Kart 8 (2014) on Wii U, Mario Kart 8 Deluxe (2017) on Switch, and Mario Kart World (2025) on Nintendo Switch 2.
+
+The series is especially known for battle mode, multiplayer play and tracks that became recurring standards across the franchise, with Mario Kart 64 (1996), Mario Kart DS (2005), Mario Kart Wii (2008) and Mario Kart 8 Deluxe (2017) as some of its most important entries.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mario Kart est la série de course en kart de Nintendo, construite autour de courses à objets, du drift et d’un large casting issu de l’univers Mario. Les titres principaux sont Super Mario Kart (1992) sur SNES, Mario Kart 64 (1996) sur Nintendo 64, Mario Kart: Super Circuit (2001) sur Game Boy Advance, Mario Kart: Double Dash!! (2003) sur GameCube, Mario Kart DS (2005), Mario Kart Wii (2008), Mario Kart 7 (2011) sur Nintendo 3DS, Mario Kart 8 (2014) sur Wii U, Mario Kart 8 Deluxe (2017) sur Switch, et Mario Kart World (2025) sur Nintendo Switch 2.
+
+La série est surtout connue pour son mode bataille, son multijoueur et ses circuits devenus récurrents dans toute la franchise, avec Mario Kart 64 (1996), Mario Kart DS (2005), Mario Kart Wii (2008) et Mario Kart 8 Deluxe (2017) parmi ses épisodes les plus importants.</CustomColDescription>
+
+<CustomColDescription lang="es">Mario Kart es la serie de carreras en karts de Nintendo, construida en torno a carreras con objetos, derrapes y un amplio reparto extraído del universo Mario. Los títulos principales son Super Mario Kart (1992) en SNES, Mario Kart 64 (1996) en Nintendo 64, Mario Kart: Super Circuit (2001) en Game Boy Advance, Mario Kart: Double Dash!! (2003) en GameCube, Mario Kart DS (2005), Mario Kart Wii (2008), Mario Kart 7 (2011) en Nintendo 3DS, Mario Kart 8 (2014) en Wii U, Mario Kart 8 Deluxe (2017) en Switch, y Mario Kart World (2025) en Nintendo Switch 2.
+
+La serie es especialmente conocida por su modo batalla, su multijugador y sus circuitos convertidos en referencias recurrentes de la franquicia, con Mario Kart 64 (1996), Mario Kart DS (2005), Mario Kart Wii (2008) y Mario Kart 8 Deluxe (2017) entre sus entregas más importantes.</CustomColDescription>
+
+<CustomColDescription lang="it">Mario Kart è la serie di corse con kart di Nintendo, costruita attorno a gare con oggetti, derapate e un ampio cast tratto dall’universo di Mario. I titoli principali sono Super Mario Kart (1992) su SNES, Mario Kart 64 (1996) su Nintendo 64, Mario Kart: Super Circuit (2001) su Game Boy Advance, Mario Kart: Double Dash!! (2003) su GameCube, Mario Kart DS (2005), Mario Kart Wii (2008), Mario Kart 7 (2011) su Nintendo 3DS, Mario Kart 8 (2014) su Wii U, Mario Kart 8 Deluxe (2017) su Switch, e Mario Kart World (2025) su Nintendo Switch 2.
+
+La serie è nota soprattutto per la battle mode, il multigiocatore e i circuiti diventati ricorrenti in tutta la franchise, con Mario Kart 64 (1996), Mario Kart DS (2005), Mario Kart Wii (2008) e Mario Kart 8 Deluxe (2017) tra gli episodi più importanti.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mario Kart é a série de corridas de kart da Nintendo, construída em torno de corridas com itens, derrapagens e um grande elenco vindo do universo Mario. Os títulos principais são Super Mario Kart (1992) na SNES, Mario Kart 64 (1996) na Nintendo 64, Mario Kart: Super Circuit (2001) na Game Boy Advance, Mario Kart: Double Dash!! (2003) na GameCube, Mario Kart DS (2005), Mario Kart Wii (2008), Mario Kart 7 (2011) na Nintendo 3DS, Mario Kart 8 (2014) na Wii U, Mario Kart 8 Deluxe (2017) na Switch, e Mario Kart World (2025) na Nintendo Switch 2.
+
+A série é especialmente conhecida pelo battle mode, pelo multijogador e pelas pistas que se tornaram referências recorrentes em toda a franquia, com Mario Kart 64 (1996), Mario Kart DS (2005), Mario Kart Wii (2008) e Mario Kart 8 Deluxe (2017) entre as entradas mais importantes.</CustomColDescription>
+
+<CustomColDescription lang="de">Mario Kart ist Nintendos Kart-Rennserie, die auf itembasierten Rennen, Drifting und einer großen Besetzung aus dem Mario-Universum aufbaut. Die wichtigsten Titel sind Super Mario Kart (1992) für SNES, Mario Kart 64 (1996) für Nintendo 64, Mario Kart: Super Circuit (2001) für Game Boy Advance, Mario Kart: Double Dash!! (2003) für GameCube, Mario Kart DS (2005), Mario Kart Wii (2008), Mario Kart 7 (2011) für Nintendo 3DS, Mario Kart 8 (2014) für Wii U, Mario Kart 8 Deluxe (2017) für Switch und Mario Kart World (2025) für Nintendo Switch 2.
+
+Die Reihe ist besonders für den Battle-Modus, den Mehrspielerfokus und Strecken bekannt, die zu wiederkehrenden Standards der gesamten Reihe wurden, wobei Mario Kart 64 (1996), Mario Kart DS (2005), Mario Kart Wii (2008) und Mario Kart 8 Deluxe (2017) zu ihren wichtigsten Teilen zählen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mario Kart - это серия картинговых гонок Nintendo, построенная вокруг заездов с предметами, дрифта и большого состава персонажей из вселенной Mario. Основные игры серии - Super Mario Kart (1992) на SNES, Mario Kart 64 (1996) на Nintendo 64, Mario Kart: Super Circuit (2001) на Game Boy Advance, Mario Kart: Double Dash!! (2003) на GameCube, Mario Kart DS (2005), Mario Kart Wii (2008), Mario Kart 7 (2011) на Nintendo 3DS, Mario Kart 8 (2014) на Wii U, Mario Kart 8 Deluxe (2017) на Switch и Mario Kart World (2025) на Nintendo Switch 2.
+
+Серия особенно известна battle mode, многопользовательской игрой и трассами, которые стали постоянными ориентирами для всей франшизы, а Mario Kart 64 (1996), Mario Kart DS (2005), Mario Kart Wii (2008) и Mario Kart 8 Deluxe (2017) относятся к ее важнейшим частям.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mario Kart to seria wyścigów gokartowych od Nintendo, oparta na wyścigach z przedmiotami, driftowaniu i szerokiej obsadzie zaczerpniętej z uniwersum Mario. Najważniejsze tytuły to Super Mario Kart (1992) na SNES, Mario Kart 64 (1996) na Nintendo 64, Mario Kart: Super Circuit (2001) na Game Boy Advance, Mario Kart: Double Dash!! (2003) na GameCube, Mario Kart DS (2005), Mario Kart Wii (2008), Mario Kart 7 (2011) na Nintendo 3DS, Mario Kart 8 (2014) na Wii U, Mario Kart 8 Deluxe (2017) na Switch oraz Mario Kart World (2025) na Nintendo Switch 2.
+
+Seria jest szczególnie znana z battle mode, rozgrywki wieloosobowej i tras, które stały się powracającymi standardami całej franczyzy, a Mario Kart 64 (1996), Mario Kart DS (2005), Mario Kart Wii (2008) i Mario Kart 8 Deluxe (2017) należą do jej najważniejszych odsłon.</CustomColDescription>
+
+<CustomColDescription lang="ja">Mario Kartは、アイテムを使ったレース、ドリフト、そしてMario世界の幅広いキャラクターを軸にしたNintendoのカートレースシリーズです。主要作品は、SNESのSuper Mario Kart (1992)、Nintendo 64のMario Kart 64 (1996)、Game Boy AdvanceのMario Kart: Super Circuit (2001)、GameCubeのMario Kart: Double Dash!! (2003)、Mario Kart DS (2005)、Mario Kart Wii (2008)、Nintendo 3DSのMario Kart 7 (2011)、Wii UのMario Kart 8 (2014)、SwitchのMario Kart 8 Deluxe (2017)、そしてNintendo Switch 2のMario Kart World (2025) です。
+
+このシリーズは、Battle Mode、マルチプレイ、そしてシリーズ全体で繰り返し使われる定番コースで特に知られており、Mario Kart 64 (1996)、Mario Kart DS (2005)、Mario Kart Wii (2008)、Mario Kart 8 Deluxe (2017) はとくに重要な作品です。</CustomColDescription>
+
+</variables>
+</theme>

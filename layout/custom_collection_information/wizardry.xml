@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Wizardry</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Sir-Tech</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Wizardry is a dungeon-crawling RPG series created by Sir-Tech, known for party creation, first-person maze exploration and a major influence on computer and Japanese RPGs. It began with Wizardry: Proving Grounds of the Mad Overlord (1981, Apple II), followed by Knight of Diamonds (1982, Apple II) and Legacy of Llylgamyn (1983, Apple II).
+
+The series evolved through Wizardry V: Heart of the Maelstrom (1988, PC), Wizardry VI: Bane of the Cosmic Forge (1990, PC), Wizardry VII: Crusaders of the Dark Savant (1992, PC) and Wizardry 8 (2001, PC). Japan also produced many spin-offs and console entries, keeping the name active for decades.</CustomColDescription>
+
+<CustomColDescription lang="fr">Wizardry est une série RPG de dungeon-crawling créée par Sir-Tech, connue pour la création de groupes, l'exploration de labyrinthes en vue subjective et son influence majeure sur les RPG informatiques et japonais. Elle débute avec Wizardry: Proving Grounds of the Mad Overlord (1981, Apple II), suivi de Knight of Diamonds (1982, Apple II) et Legacy of Llylgamyn (1983, Apple II).
+
+La série évolue avec Wizardry V: Heart of the Maelstrom (1988, PC), Wizardry VI: Bane of the Cosmic Forge (1990, PC), Wizardry VII: Crusaders of the Dark Savant (1992, PC) et Wizardry 8 (2001, PC). Le Japon produit aussi de nombreux spin-offs et épisodes console, gardant le nom actif pendant des décennies.</CustomColDescription>
+
+<CustomColDescription lang="es">Wizardry es una serie RPG de dungeon-crawling creada por Sir-Tech, conocida por la creación de grupos, la exploración de laberintos en primera persona y su gran influencia en los RPG de ordenador y japoneses. Comenzó con Wizardry: Proving Grounds of the Mad Overlord (1981, Apple II), seguido de Knight of Diamonds (1982, Apple II) y Legacy of Llylgamyn (1983, Apple II).
+
+La serie evolucionó con Wizardry V: Heart of the Maelstrom (1988, PC), Wizardry VI: Bane of the Cosmic Forge (1990, PC), Wizardry VII: Crusaders of the Dark Savant (1992, PC) y Wizardry 8 (2001, PC). Japón también produjo muchos spin-offs y entregas de consola, manteniendo el nombre activo durante décadas.</CustomColDescription>
+
+<CustomColDescription lang="it">Wizardry è una serie RPG dungeon-crawling creata da Sir-Tech, nota per la creazione del party, l'esplorazione di labirinti in prima persona e la grande influenza sui RPG per computer e giapponesi. Inizia con Wizardry: Proving Grounds of the Mad Overlord (1981, Apple II), seguito da Knight of Diamonds (1982, Apple II) e Legacy of Llylgamyn (1983, Apple II).
+
+La serie evolve con Wizardry V: Heart of the Maelstrom (1988, PC), Wizardry VI: Bane of the Cosmic Forge (1990, PC), Wizardry VII: Crusaders of the Dark Savant (1992, PC) e Wizardry 8 (2001, PC). Anche il Giappone produce molti spin-offs ed episodi console, mantenendo il nome attivo per decenni.</CustomColDescription>
+
+<CustomColDescription lang="pt">Wizardry é uma série RPG de dungeon-crawling criada pela Sir-Tech, conhecida pela criação de grupos, exploração de labirintos em primeira pessoa e grande influência nos RPGs de computador e japoneses. Começou com Wizardry: Proving Grounds of the Mad Overlord (1981, Apple II), seguido por Knight of Diamonds (1982, Apple II) e Legacy of Llylgamyn (1983, Apple II).
+
+A série evoluiu com Wizardry V: Heart of the Maelstrom (1988, PC), Wizardry VI: Bane of the Cosmic Forge (1990, PC), Wizardry VII: Crusaders of the Dark Savant (1992, PC) e Wizardry 8 (2001, PC). O Japão também produziu muitos spin-offs e entradas de consola, mantendo o nome ativo durante décadas.</CustomColDescription>
+
+<CustomColDescription lang="de">Wizardry ist eine Dungeon-Crawling-RPG-Serie von Sir-Tech, bekannt für Gruppenerstellung, Labyrintherkundung aus der Egoperspektive und großen Einfluss auf Computer- und japanische RPGs. Sie begann mit Wizardry: Proving Grounds of the Mad Overlord (1981, Apple II), gefolgt von Knight of Diamonds (1982, Apple II) und Legacy of Llylgamyn (1983, Apple II).
+
+Die Serie entwickelte sich mit Wizardry V: Heart of the Maelstrom (1988, PC), Wizardry VI: Bane of the Cosmic Forge (1990, PC), Wizardry VII: Crusaders of the Dark Savant (1992, PC) und Wizardry 8 (2001, PC) weiter. Japan produzierte außerdem viele Spin-offs und Konsoleneinträge, wodurch der Name über Jahrzehnte aktiv blieb.</CustomColDescription>
+
+<CustomColDescription lang="ru">Wizardry - это dungeon-crawling RPG серия, созданная Sir-Tech, известная созданием группы, исследованием лабиринтов от первого лица и большим влиянием на компьютерные и японские RPG. Она началась с Wizardry: Proving Grounds of the Mad Overlord (1981, Apple II), за которой последовали Knight of Diamonds (1982, Apple II) и Legacy of Llylgamyn (1983, Apple II).
+
+Серия развивалась через Wizardry V: Heart of the Maelstrom (1988, PC), Wizardry VI: Bane of the Cosmic Forge (1990, PC), Wizardry VII: Crusaders of the Dark Savant (1992, PC) и Wizardry 8 (2001, PC). Япония также выпустила множество spin-offs и консольных частей, поддерживая имя активным десятилетиями.</CustomColDescription>
+
+<CustomColDescription lang="pl">Wizardry to seria dungeon-crawling RPG stworzona przez Sir-Tech, znana z tworzenia drużyny, eksploracji labiryntów z perspektywy pierwszej osoby i dużego wpływu na komputerowe oraz japońskie RPG. Rozpoczęła się od Wizardry: Proving Grounds of the Mad Overlord (1981, Apple II), po którym ukazały się Knight of Diamonds (1982, Apple II) i Legacy of Llylgamyn (1983, Apple II).
+
+Seria rozwijała się przez Wizardry V: Heart of the Maelstrom (1988, PC), Wizardry VI: Bane of the Cosmic Forge (1990, PC), Wizardry VII: Crusaders of the Dark Savant (1992, PC) i Wizardry 8 (2001, PC). Japonia również stworzyła wiele spin-offs i odsłon konsolowych, utrzymując nazwę aktywną przez dekady.</CustomColDescription>
+
+<CustomColDescription lang="ja">Wizardryは、Sir-Techが制作したdungeon-crawling RPGシリーズで、パーティ作成、一人称視点の迷宮探索、コンピューターRPGと日本のRPGへの大きな影響で知られる。Wizardry: Proving Grounds of the Mad Overlord (1981, Apple II)から始まり、Knight of Diamonds (1982, Apple II)、Legacy of Llylgamyn (1983, Apple II)へ続いた。
+
+シリーズはWizardry V: Heart of the Maelstrom (1988, PC)、Wizardry VI: Bane of the Cosmic Forge (1990, PC)、Wizardry VII: Crusaders of the Dark Savant (1992, PC)、Wizardry 8 (2001, PC)で発展した。日本でも多くのspin-offsとコンソール作品が作られ、名前は数十年にわたって続いた。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Vandal Hearts</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Vandal Hearts is a tactical RPG series by Konami, built around grid-based battles, class promotion and political fantasy conflicts. Vandal Hearts (1996, PlayStation, Saturn, PC) introduced Ash Lambert, the Ishtarian civil war and a direct strategy style with permanent character roles and clear battlefield objectives.
+
+The series continued with Vandal Hearts II (1999, PlayStation), adding simultaneous turns, a larger cast and a more complex war story. Vandal Hearts: Flames of Judgment (2010, PS3, Xbox 360) later served as a prequel, returning to compact tactical battles and the series' focus on rebellion, betrayal and military factions.</CustomColDescription>
+
+<CustomColDescription lang="fr">Vandal Hearts est une série de tactical RPG de Konami, construite autour de combats sur grille, de promotions de classes et de conflits fantasy politiques. Vandal Hearts (1996, PlayStation, Saturn, PC) a introduit Ash Lambert, la guerre civile d'Ishtaria et un style stratégique direct avec rôles de personnages permanents et objectifs de champ de bataille clairs.
+
+La série a continué avec Vandal Hearts II (1999, PlayStation), ajoutant tours simultanés, casting plus large et récit de guerre plus complexe. Vandal Hearts: Flames of Judgment (2010, PS3, Xbox 360) a ensuite servi de préquel, revenant à des combats tactiques compacts et au focus de la série sur rébellion, trahison et factions militaires.</CustomColDescription>
+
+<CustomColDescription lang="es">Vandal Hearts es una serie de tactical RPG de Konami, construida alrededor de combates en cuadrícula, promoción de clases y conflictos políticos fantasy. Vandal Hearts (1996, PlayStation, Saturn, PC) introdujo a Ash Lambert, la guerra civil de Ishtaria y un estilo estratégico directo con roles permanentes de personajes y objetivos de batalla claros.
+
+La serie continuó con Vandal Hearts II (1999, PlayStation), añadiendo turnos simultáneos, un reparto más amplio y una historia de guerra más compleja. Vandal Hearts: Flames of Judgment (2010, PS3, Xbox 360) sirvió después como precuela, volviendo a combates tácticos compactos y al foco de la serie en rebelión, traición y facciones militares.</CustomColDescription>
+
+<CustomColDescription lang="it">Vandal Hearts è una serie tactical RPG di Konami, costruita attorno a battaglie su griglia, promozione delle classi e conflitti fantasy politici. Vandal Hearts (1996, PlayStation, Saturn, PC) introdusse Ash Lambert, la guerra civile di Ishtaria e uno stile strategico diretto con ruoli permanenti dei personaggi e obiettivi di battaglia chiari.
+
+La serie continuò con Vandal Hearts II (1999, PlayStation), aggiungendo turni simultanei, un cast più ampio e una storia di guerra più complessa. Vandal Hearts: Flames of Judgment (2010, PS3, Xbox 360) servì poi da prequel, tornando a battaglie tattiche compatte e al focus della serie su ribellione, tradimento e fazioni militari.</CustomColDescription>
+
+<CustomColDescription lang="pt">Vandal Hearts é uma série tactical RPG da Konami, construída em torno de batalhas em grelha, promoção de classes e conflitos fantasy políticos. Vandal Hearts (1996, PlayStation, Saturn, PC) introduziu Ash Lambert, a guerra civil de Ishtaria e um estilo estratégico direto com papéis permanentes de personagens e objetivos de campo de batalha claros.
+
+A série continuou com Vandal Hearts II (1999, PlayStation), adicionando turnos simultâneos, um elenco maior e uma história de guerra mais complexa. Vandal Hearts: Flames of Judgment (2010, PS3, Xbox 360) serviu depois como prequela, regressando a batalhas táticas compactas e ao foco da série em rebelião, traição e fações militares.</CustomColDescription>
+
+<CustomColDescription lang="de">Vandal Hearts ist eine Tactical-RPG-Serie von Konami, aufgebaut rund um rasterbasierte Kämpfe, Klassenaufstieg und politische Fantasy-Konflikte. Vandal Hearts (1996, PlayStation, Saturn, PC) führte Ash Lambert, den ishtarischen Bürgerkrieg und einen direkten Strategiestil mit festen Charakterrollen und klaren Schlachtfeldzielen ein.
+
+Die Serie wurde mit Vandal Hearts II (1999, PlayStation) fortgesetzt und fügte gleichzeitige Züge, eine größere Besetzung und eine komplexere Kriegsgeschichte hinzu. Vandal Hearts: Flames of Judgment (2010, PS3, Xbox 360) diente später als Prequel und kehrte zu kompakten taktischen Kämpfen sowie dem Serienfokus auf Rebellion, Verrat und Militärfraktionen zurück.</CustomColDescription>
+
+<CustomColDescription lang="ru">Vandal Hearts - серия tactical RPG от Konami, построенная вокруг grid-based battles, class promotion и политических fantasy conflicts. Vandal Hearts (1996, PlayStation, Saturn, PC) представила Ash Lambert, гражданскую войну Ishtaria и прямой стратегический стиль с постоянными ролями персонажей и четкими battlefield objectives.
+
+Серия продолжилась Vandal Hearts II (1999, PlayStation), добавив simultaneous turns, larger cast и более сложную war story. Vandal Hearts: Flames of Judgment (2010, PS3, Xbox 360) позже стала prequel, вернувшись к компактным tactical battles и фокусу серии на rebellion, betrayal и military factions.</CustomColDescription>
+
+<CustomColDescription lang="pl">Vandal Hearts to seria tactical RPG od Konami, zbudowana wokół grid-based battles, class promotion i politycznych fantasy conflicts. Vandal Hearts (1996, PlayStation, Saturn, PC) wprowadziło Ash Lambert, wojnę domową Ishtaria i bezpośredni styl strategii ze stałymi rolami postaci oraz jasnymi battlefield objectives.
+
+Seria była kontynuowana przez Vandal Hearts II (1999, PlayStation), dodając simultaneous turns, larger cast i bardziej złożoną war story. Vandal Hearts: Flames of Judgment (2010, PS3, Xbox 360) później służyło jako prequel, wracając do kompaktowych tactical battles i skupienia serii na rebellion, betrayal i military factions.</CustomColDescription>
+
+<CustomColDescription lang="ja">Vandal HeartsはKonamiによるtactical RPGシリーズで、grid-based battles、class promotion、政治的なfantasy conflictsを中心にしている。Vandal Hearts (1996, PlayStation, Saturn, PC)は、Ash Lambert、Ishtariaの内戦、恒久的なキャラクター役割と明確なbattlefield objectivesを持つ直接的な戦略スタイルを導入した。
+
+シリーズはVandal Hearts II (1999, PlayStation)へ続き、simultaneous turns、larger cast、より複雑なwar storyを追加した。Vandal Hearts: Flames of Judgment (2010, PS3, Xbox 360)は後にprequelとして、コンパクトなtactical battlesと、rebellion、betrayal、military factionsに焦点を当てたシリーズ性へ戻った。</CustomColDescription>
+
+</variables>
+</theme>

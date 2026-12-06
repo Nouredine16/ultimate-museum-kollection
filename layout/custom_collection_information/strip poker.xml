@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Strip Poker</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>Artworx</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Strip Poker is an adult card-game line best known through Artworx, built around standard poker play, static opponent portraits and progressive undressing as the reward structure rather than arcade action or simulation depth. It began with Strip Poker: A Sizzling Game of Chance (1982, Apple II), then spread widely across Atari 8-bit, Commodore 64, DOS, Amiga and Atari ST, becoming one of the better-known adult computer game names of the 1980s.
+
+The main follow-up was Strip Poker II (1988, Amiga, Apple IIgs, Atari ST, Amstrad CPC, ZX Spectrum, MSX, DOS), alongside regional branches such as Strip Poker II+ from Anco in Europe, and later entries like Strip Poker III and Strip Poker Professional on DOS. More than a broad franchise, Strip Poker is mainly defined by these Artworx-era releases and by their place in the early adult software market on home computers.</CustomColDescription>
+
+<CustomColDescription lang="fr">Strip Poker est une lignée de jeux de cartes pour adultes surtout connue à travers Artworx, construite autour du poker classique, de portraits fixes d’adversaires et d’un déshabillage progressif comme structure de récompense plutôt que d’action arcade ou de profondeur de simulation. Elle a commencé avec Strip Poker: A Sizzling Game of Chance (1982, Apple II), puis s’est largement diffusée sur Atari 8-bit, Commodore 64, DOS, Amiga et Atari ST, devenant l’un des noms les plus connus du jeu informatique pour adultes des années 1980.
+
+Sa suite principale est Strip Poker II (1988, Amiga, Apple IIgs, Atari ST, Amstrad CPC, ZX Spectrum, MSX, DOS), avec aussi des branches régionales comme Strip Poker II+ par Anco en Europe, puis des épisodes ultérieurs comme Strip Poker III et Strip Poker Professional sur DOS. Plus qu’une grande franchise, Strip Poker reste surtout défini par ces sorties de l’ère Artworx et par leur place dans le marché précoce du logiciel pour adultes sur micro-ordinateurs.</CustomColDescription>
+
+<CustomColDescription lang="es">Strip Poker es una línea de juegos de cartas para adultos conocida sobre todo por Artworx, construida alrededor del póker estándar, retratos estáticos de oponentes y un desvestido progresivo como estructura de recompensa más que acción arcade o profundidad de simulación. Comenzó con Strip Poker: A Sizzling Game of Chance (1982, Apple II), y luego se extendió ampliamente por Atari 8-bit, Commodore 64, DOS, Amiga y Atari ST, convirtiéndose en uno de los nombres más conocidos del software adulto para ordenadores de los años 1980.
+
+La secuela principal fue Strip Poker II (1988, Amiga, Apple IIgs, Atari ST, Amstrad CPC, ZX Spectrum, MSX, DOS), junto con ramas regionales como Strip Poker II+ de Anco en Europa, y títulos posteriores como Strip Poker III y Strip Poker Professional en DOS. Más que una gran franquicia, Strip Poker queda definido sobre todo por estos lanzamientos de la era Artworx y por su lugar en el temprano mercado de software adulto para ordenadores domésticos.</CustomColDescription>
+
+<CustomColDescription lang="it">Strip Poker è una linea di giochi di carte per adulti conosciuta soprattutto attraverso Artworx, costruita attorno al poker standard, a ritratti statici delle avversarie e a uno spogliarello progressivo come struttura di ricompensa più che ad azione arcade o profondità simulativa. Iniziò con Strip Poker: A Sizzling Game of Chance (1982, Apple II), poi si diffuse ampiamente su Atari 8-bit, Commodore 64, DOS, Amiga e Atari ST, diventando uno dei nomi più noti del software per adulti su computer degli anni 1980.
+
+Il seguito principale fu Strip Poker II (1988, Amiga, Apple IIgs, Atari ST, Amstrad CPC, ZX Spectrum, MSX, DOS), insieme a rami regionali come Strip Poker II+ di Anco in Europa, e a episodi successivi come Strip Poker III e Strip Poker Professional su DOS. Più che una grande franchise, Strip Poker resta definito soprattutto da queste uscite dell’era Artworx e dal loro posto nel primo mercato del software per adulti su computer domestici.</CustomColDescription>
+
+<CustomColDescription lang="pt">Strip Poker é uma linha de jogos de cartas para adultos mais conhecida através da Artworx, construída em torno de poker tradicional, retratos estáticos das adversárias e um despir progressivo como estrutura de recompensa, mais do que ação arcade ou profundidade de simulação. Começou com Strip Poker: A Sizzling Game of Chance (1982, Apple II), e depois espalhou-se amplamente por Atari 8-bit, Commodore 64, DOS, Amiga e Atari ST, tornando-se um dos nomes mais conhecidos do software adulto para computadores dos anos 1980.
+
+A principal continuação foi Strip Poker II (1988, Amiga, Apple IIgs, Atari ST, Amstrad CPC, ZX Spectrum, MSX, DOS), juntamente com ramos regionais como Strip Poker II+ da Anco na Europa, e entradas posteriores como Strip Poker III e Strip Poker Professional em DOS. Mais do que uma grande franquia, Strip Poker é sobretudo definido por estes lançamentos da era Artworx e pelo seu lugar no mercado inicial de software adulto para computadores domésticos.</CustomColDescription>
+
+<CustomColDescription lang="de">Strip Poker ist eine vor allem durch Artworx bekannte Adult-Card-Game-Reihe, die auf klassischem Poker, statischen Gegnerporträts und einem schrittweisen Entkleiden als Belohnungsstruktur statt auf Arcade-Action oder Simulationstiefe aufbaut. Sie begann mit Strip Poker: A Sizzling Game of Chance (1982, Apple II) und verbreitete sich danach weit auf Atari 8-bit, Commodore 64, DOS, Amiga und Atari ST, wodurch sie zu einem der bekannteren Namen der Erwachsenen-Computerspiele der 1980er Jahre wurde.
+
+Der wichtigste Nachfolger war Strip Poker II (1988, Amiga, Apple IIgs, Atari ST, Amstrad CPC, ZX Spectrum, MSX, DOS), daneben regionale Zweige wie Strip Poker II+ von Anco in Europa und spätere Teile wie Strip Poker III und Strip Poker Professional für DOS. Mehr als eine große Franchise wird Strip Poker vor allem durch diese Veröffentlichungen aus der Artworx-Ära und ihren Platz im frühen Markt für Erwachsenen-Software auf Heimcomputern definiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Strip Poker - это серия карточных игр для взрослых, наиболее известная благодаря Artworx, построенная вокруг стандартного покера, статичных портретов соперниц и постепенного раздевания как системы награды, а не аркадного экшена или глубокой симуляции. Она началась с Strip Poker: A Sizzling Game of Chance (1982, Apple II), а затем широко распространилась на Atari 8-bit, Commodore 64, DOS, Amiga и Atari ST, став одним из самых известных названий взрослого компьютерного софта 1980-х годов.
+
+Главным продолжением стала Strip Poker II (1988, Amiga, Apple IIgs, Atari ST, Amstrad CPC, ZX Spectrum, MSX, DOS), вместе с региональными ветвями вроде Strip Poker II+ от Anco в Европе и более поздними играми вроде Strip Poker III и Strip Poker Professional на DOS. Больше чем крупная франшиза, Strip Poker определяется прежде всего этими релизами эпохи Artworx и их местом на раннем рынке взрослого софта для домашних компьютеров.</CustomColDescription>
+
+<CustomColDescription lang="pl">Strip Poker to seria karcianych gier dla dorosłych najbardziej znana dzięki Artworx, zbudowana wokół klasycznego pokera, statycznych portretów przeciwniczek i stopniowego rozbierania jako systemu nagród, a nie arcade’owej akcji czy głębokiej symulacji. Zaczęła się od Strip Poker: A Sizzling Game of Chance (1982, Apple II), a później szeroko rozprzestrzeniła się na Atari 8-bit, Commodore 64, DOS, Amiga i Atari ST, stając się jedną z bardziej znanych nazw dorosłego oprogramowania komputerowego lat 1980.
+
+Główną kontynuacją było Strip Poker II (1988, Amiga, Apple IIgs, Atari ST, Amstrad CPC, ZX Spectrum, MSX, DOS), obok regionalnych odgałęzień takich jak Strip Poker II+ od Anco w Europie oraz późniejszych odsłon jak Strip Poker III i Strip Poker Professional na DOS. Bardziej niż duża franczyza, Strip Poker definiują przede wszystkim te wydania z ery Artworx i ich miejsce we wczesnym rynku oprogramowania dla dorosłych na komputerach domowych.</CustomColDescription>
+
+<CustomColDescription lang="ja">Strip Pokerは、Artworxで特に知られるアダルト系カードゲーム作品群で、アーケード的なアクションや深いシミュレーション性ではなく、標準的なポーカー、固定画像の対戦相手、そして報酬としての段階的な脱衣を軸にしています。Strip Poker: A Sizzling Game of Chance (1982, Apple II) から始まり、その後は Atari 8-bit、Commodore 64、DOS、Amiga、Atari ST へ広く展開され、1980年代のアダルト向けコンピュータゲームの中でもよく知られた名前のひとつになりました。
+
+主な続編は Strip Poker II (1988, Amiga, Apple IIgs, Atari ST, Amstrad CPC, ZX Spectrum, MSX, DOS) で、ほかにもヨーロッパでの Anco による Strip Poker II+ や、DOS向けの Strip Poker III、Strip Poker Professional といった後続作がありました。大きなフランチャイズというより、Strip Pokerは主にこれら Artworx 時代の作品群と、家庭用コンピュータ向け初期アダルトソフト市場における位置づけによって特徴づけられます。</CustomColDescription>
+
+</variables>
+</theme>

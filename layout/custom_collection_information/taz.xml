@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Taz-Mania</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Warner Bros.</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Taz-Mania is the video game branch tied to Warner’s cartoon series, built around Taz’s whirlwind spin, cartoon chaos and platform action with different versions depending on the hardware. Its foundation is Taz-Mania (1992, Mega Drive, Master System, Game Gear), with SEGA handling the main early adaptations.
+
+The line later expanded with a distinct Taz-Mania on SNES (1993, SNES) and Game Boy entries including Taz-Mania (1994, GB) and Taz-Mania 2 (1997, GB). Rather than one unified long-running series, it remained a small licensed collection shaped by alternate ports and regional versions around the same cartoon license.</CustomColDescription>
+
+<CustomColDescription lang="fr">Taz-Mania est la branche vidéoludique liée à la série animée de Warner, construite autour de la tornade de Taz, du chaos cartoon et d’une action de plateforme avec des versions différentes selon le hardware. Sa base repose sur Taz-Mania (1992, Mega Drive, Master System, Game Gear), avec SEGA aux commandes des premières adaptations principales.
+
+La lignée s’est ensuite élargie avec un Taz-Mania distinct sur SNES (1993, SNES) et des épisodes Game Boy comme Taz-Mania (1994, GB) et Taz-Mania 2 (1997, GB). Plutôt qu’une série longue et unifiée, elle est restée une petite collection sous licence façonnée par des versions alternatives et régionales autour du même dessin animé.</CustomColDescription>
+
+<CustomColDescription lang="es">Taz-Mania es la rama de videojuegos ligada a la serie animada de Warner, construida alrededor del giro huracanado de Taz, el caos cartoon y la acción de plataformas con versiones distintas según el hardware. Su base la forma Taz-Mania (1992, Mega Drive, Master System, Game Gear), con SEGA a cargo de las principales adaptaciones iniciales.
+
+La línea se amplió después con un Taz-Mania distinto en SNES (1993, SNES) y entregas en Game Boy como Taz-Mania (1994, GB) y Taz-Mania 2 (1997, GB). Más que una serie larga y unificada, siguió siendo una pequeña colección con licencia marcada por puertos alternativos y versiones regionales alrededor del mismo dibujo animado.</CustomColDescription>
+
+<CustomColDescription lang="it">Taz-Mania è il ramo videoludico legato alla serie animata di Warner, costruito attorno alla trottola vorticosa di Taz, al caos cartoon e all’azione platform con versioni differenti a seconda dell’hardware. Le sue basi sono Taz-Mania (1992, Mega Drive, Master System, Game Gear), con SEGA responsabile delle principali prime adattazioni.
+
+La linea si ampliò poi con un Taz-Mania distinto su SNES (1993, SNES) e con episodi su Game Boy come Taz-Mania (1994, GB) e Taz-Mania 2 (1997, GB). Più che una lunga serie unificata, rimase una piccola raccolta su licenza modellata da port alternativi e versioni regionali attorno allo stesso cartone animato.</CustomColDescription>
+
+<CustomColDescription lang="pt">Taz-Mania é o ramo de videojogos ligado à série animada da Warner, construído em torno do rodopio em turbilhão de Taz, do caos cartoon e da ação de plataformas com versões diferentes consoante o hardware. A sua base é formada por Taz-Mania (1992, Mega Drive, Master System, Game Gear), com a SEGA a tratar das principais adaptações iniciais.
+
+A linha expandiu-se depois com um Taz-Mania distinto na SNES (1993, SNES) e com entradas em Game Boy como Taz-Mania (1994, GB) e Taz-Mania 2 (1997, GB). Em vez de uma série longa e unificada, manteve-se como uma pequena coleção licenciada moldada por ports alternativos e versões regionais em torno do mesmo desenho animado.</CustomColDescription>
+
+<CustomColDescription lang="de">Taz-Mania ist der Videospiel-Zweig zur Zeichentrickserie von Warner, aufgebaut auf Taz’ Wirbelspin, Cartoon-Chaos und Platform-Action mit je nach Hardware unterschiedlichen Versionen. Sein Fundament ist Taz-Mania (1992, Mega Drive, Master System, Game Gear), wobei SEGA die wichtigsten frühen Umsetzungen übernahm.
+
+Später wurde die Reihe mit einem eigenständigen Taz-Mania auf SNES (1993, SNES) und Game-Boy-Titeln wie Taz-Mania (1994, GB) und Taz-Mania 2 (1997, GB) erweitert. Statt einer langen einheitlichen Serie blieb sie eine kleine Lizenzsammlung, geprägt von alternativen Ports und regionalen Versionen rund um dieselbe Zeichentricklizenz.</CustomColDescription>
+
+<CustomColDescription lang="ru">Taz-Mania - это игровая ветвь, связанная с мультсериалом Warner, построенная вокруг вихревого вращения Таза, мультяшного хаоса и платформенного экшена с разными версиями в зависимости от hardware. Её основу составляет Taz-Mania (1992, Mega Drive, Master System, Game Gear), где за главные ранние адаптации отвечала SEGA.
+
+Позже линия расширилась отдельной версией Taz-Mania на SNES (1993, SNES) и выпусками для Game Boy, включая Taz-Mania (1994, GB) и Taz-Mania 2 (1997, GB). Вместо единой длинной серии она осталась небольшой лицензированной коллекцией, сформированной альтернативными портами и региональными версиями вокруг одного и того же мультсериала.</CustomColDescription>
+
+<CustomColDescription lang="pl">Taz-Mania to growa gałąź związana z animowanym serialem Warnera, oparta na wirującym ataku Taza, kreskówkowym chaosie i platformowej akcji z różnymi wersjami zależnie od hardware. Jej fundament stanowi Taz-Mania (1992, Mega Drive, Master System, Game Gear), przy czym za główne wczesne adaptacje odpowiadało SEGA.
+
+Linia rozszerzyła się później o odrębne Taz-Mania na SNES (1993, SNES) oraz odsłony na Game Boya, w tym Taz-Mania (1994, GB) i Taz-Mania 2 (1997, GB). Zamiast jednej długiej i spójnej serii pozostała niewielką licencjonowaną kolekcją ukształtowaną przez alternatywne porty i wersje regionalne wokół tej samej kreskówkowej licencji.</CustomColDescription>
+
+<CustomColDescription lang="ja">Taz-Maniaは、Warnerのcartoon seriesに結びついたgame branchで、Tazのwhirlwind spin、cartoonらしいchaos、そしてhardwareごとに異なるplatform actionを軸にしています。その基盤となるのはTaz-Mania (1992, Mega Drive, Master System, Game Gear) で、初期の主要adaptationはSEGAが担当しました。
+
+その後は、別内容のTaz-Mania on SNES (1993, SNES) や、Taz-Mania (1994, GB)、Taz-Mania 2 (1997, GB) といったGame Boy作品へと広がりました。長く統一されたseriesというより、同じcartoon licenseをもとにしたalternate portとregional versionで構成される小規模なlicensed collectionとして続いた作品群です。</CustomColDescription>
+
+</variables>
+</theme>

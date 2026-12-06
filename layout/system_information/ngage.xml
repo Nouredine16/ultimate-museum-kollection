@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>fi</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>The Nokia N-Gage was a hybrid mobile phone and handheld game system developed by Nokia. Released on October 7, 2003, it entered the sixth generation of handheld gaming as an alternative to Nintendo’s Game Boy Advance; the Nintendo DS and Sony PSP later joined its market.
+
+Designed for landscape gaming, it combined an eight-way “Rocker” controller with a color screen. Changing games on the original model required removing its back cover and battery, while making calls meant holding the phone’s edge to the ear. These quirks helped earn it the mocking nickname “taco phone.”
+
+Nokia introduced the N-Gage QD in 2004 with improved gaming controls, a brighter screen, longer battery life, a hot-swappable MMC slot, and a conventional call position. It kept the same core platform but dropped the original’s MP3 player, FM radio, and tri-band cellular support.
+
+Both models used MMC game cards and supported Bluetooth multiplayer. GPRS connected players to N-Gage Arena for online play, leaderboards, events, and downloadable content. Nokia later relaunched N-Gage in 2008 as a game service for selected Series 60 smartphones, separate from the dedicated handhelds.
+
+Despite Nokia’s marketing and publisher partnerships, N-Gage sales remained far below the Game Boy Advance. Reliable market-share figures for Japan, the United States, and Europe were not published.
+
+Technical specifications:
+&#160;&#160;&#160;&#160; - Processor: ARM920T, 104 MHz
+&#160;&#160;&#160;&#160; - RAM: 16 MB
+&#160;&#160;&#160;&#160; - Internal storage: 16 MB flash, with about 3.4 MB available to the user; expandable with MMC cards
+&#160;&#160;&#160;&#160; - Display: 2.1-inch TFT, 176 × 208 pixels, 4,096 colors
+&#160;&#160;&#160;&#160; - Operating system: Symbian OS 6.1, Series 60
+&#160;&#160;&#160;&#160; - Cellular network: Tri-band GSM 900/1800/1900 on the original model; regional dual-band versions of the QD
+&#160;&#160;&#160;&#160; - Wireless: Bluetooth and GPRS
+&#160;&#160;&#160;&#160; - Game media: MultiMediaCard (MMC)
+&#160;&#160;&#160;&#160; - Audio: MP3/AAC player and stereo FM radio on the original model; omitted from the QD
+
+Models:
+&#160;&#160;&#160;&#160; - Nokia N-Gage (2003, 350 €)
+&#160;&#160;&#160;&#160; - Nokia N-Gage QD (2004, 200 €)
+
+Notable games:
+&#160;&#160;&#160;&#160; - Tomb Raider (2003)
+&#160;&#160;&#160;&#160; - Sonic N (2003)
+&#160;&#160;&#160;&#160; - Tony Hawk’s Pro Skater (2003)
+&#160;&#160;&#160;&#160; - Ashen (2004)
+&#160;&#160;&#160;&#160; - Pathway to Glory (2004)
+&#160;&#160;&#160;&#160; - Asphalt: Urban GT (2004)
+&#160;&#160;&#160;&#160; - Colin McRae Rally 2005 (2004)
+&#160;&#160;&#160;&#160; - Civilization (2006)</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le Nokia N-Gage était un téléphone mobile hybride et une console de jeu portable développés par Nokia. Commercialisé le 7 octobre 2003, il a rejoint la sixième génération de consoles portables comme alternative à la Game Boy Advance de Nintendo. La Nintendo DS et la Sony PSP sont ensuite arrivées sur ce marché.
+
+Conçu pour jouer à l’horizontale, il associait un écran couleur à un contrôleur directionnel à huit positions appelé « Rocker ». Pour changer de jeu sur le modèle original, il fallait retirer la coque arrière et la batterie ; pour téléphoner, il fallait placer la tranche de l’appareil contre l’oreille. Ces particularités lui ont valu le surnom moqueur de « téléphone taco ».
+
+En 2004, Nokia a lancé le N-Gage QD avec des commandes de jeu améliorées, un écran plus lumineux, une meilleure autonomie, un logement MMC échangeable à chaud et une position d’appel plus classique. Il conservait la même plateforme de base, mais supprimait le lecteur MP3, la radio FM et la prise en charge des trois bandes cellulaires du modèle original.
+
+Les deux modèles utilisaient des cartes MMC pour les jeux et proposaient le multijoueur par Bluetooth. Le GPRS reliait les joueurs au N-Gage Arena, qui proposait des parties en ligne, des classements, des événements et du contenu téléchargeable. En 2008, Nokia a relancé N-Gage comme service de jeux pour certains smartphones Series 60, distinct des consoles dédiées.
+
+Malgré le marketing de Nokia et ses partenariats avec des éditeurs, les ventes du N-Gage sont restées très inférieures à celles de la Game Boy Advance. Aucun chiffre fiable de part de marché n’a été publié pour le Japon, les États-Unis et l’Europe.
+
+Caractéristiques techniques :
+&#160;&#160;&#160;&#160; - Processeur : ARM920T, 104 MHz
+&#160;&#160;&#160;&#160; - Mémoire vive : 16 Mo
+&#160;&#160;&#160;&#160; - Stockage interne : 16 Mo de mémoire flash, dont environ 3,4 Mo disponibles pour l’utilisateur ; extensible avec des cartes MMC
+&#160;&#160;&#160;&#160; - Écran : TFT de 2,1 pouces, 176 × 208 pixels, 4096 couleurs
+&#160;&#160;&#160;&#160; - Système d’exploitation : Symbian OS 6.1, Series 60
+&#160;&#160;&#160;&#160; - Réseau cellulaire : GSM 900/1800/1900 sur le modèle original ; versions QD régionales à double bande
+&#160;&#160;&#160;&#160; - Sans fil : Bluetooth et GPRS
+&#160;&#160;&#160;&#160; - Support de jeu : MultiMediaCard (MMC)
+&#160;&#160;&#160;&#160; - Audio : lecteur MP3/AAC et radio FM stéréo sur le modèle original ; absents du QD
+
+Modèles :
+&#160;&#160;&#160;&#160; - Nokia N-Gage (2003, 350 €)
+&#160;&#160;&#160;&#160; - Nokia N-Gage QD (2004, 200 €)
+
+Jeux marquants :
+&#160;&#160;&#160;&#160; - Tomb Raider (2003)
+&#160;&#160;&#160;&#160; - Sonic N (2003)
+&#160;&#160;&#160;&#160; - Tony Hawk’s Pro Skater (2003)
+&#160;&#160;&#160;&#160; - Ashen (2004)
+&#160;&#160;&#160;&#160; - Pathway to Glory (2004)
+&#160;&#160;&#160;&#160; - Asphalt: Urban GT (2004)
+&#160;&#160;&#160;&#160; - Colin McRae Rally 2005 (2004)
+&#160;&#160;&#160;&#160; - Civilization (2006)</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Das Nokia N-Gage war eine Mischung aus Mobiltelefon und Handheld-Spielsystem, entwickelt von Nokia. Es kam am 7. Oktober 2003 auf den Markt und gehörte zur sechsten Generation der Handheld-Konsolen, in der es als Alternative zum Nintendo Game Boy Advance antrat. Später kamen Nintendo DS und Sony PSP in diesem Markt hinzu.
+
+Das für Spiele im Querformat ausgelegte Gerät kombinierte einen Farbbildschirm mit einem Acht-Wege-Steuerkreuz namens „Rocker“. Zum Wechseln eines Spiels mussten beim ursprünglichen Modell die Rückseite und der Akku entfernt werden; zum Telefonieren hielt man die Kante ans Ohr. Diese Eigenheiten brachten ihm den spöttischen Spitznamen „Taco-Handy“ ein.
+
+2004 stellte Nokia das N-Gage QD mit verbesserten Spieltasten, hellerem Bildschirm, längerer Akkulaufzeit, hot-swappable MMC-Steckplatz und einer üblichen Haltung beim Telefonieren vor. Die grundlegende Plattform blieb gleich, doch MP3-Player, UKW-Radio und die Unterstützung der drei Mobilfunkbänder des ursprünglichen Modells entfielen.
+
+Beide Modelle verwendeten MMC-Spielkarten und unterstützten Mehrspielerpartien über Bluetooth. Über GPRS konnten Spieler auf N-Gage Arena zugreifen, mit Online-Spielen, Ranglisten, Veranstaltungen und herunterladbaren Inhalten. 2008 startete Nokia N-Gage als Spieledienst für ausgewählte Series-60-Smartphones neu, getrennt von den dedizierten Handhelds.
+
+Trotz Nokias Werbung und Partnerschaften mit Spieleverlagen blieb der Absatz des N-Gage weit hinter dem Game Boy Advance zurück. Verlässliche Marktanteilszahlen für Japan, die Vereinigten Staaten und Europa wurden nicht veröffentlicht.
+
+Technische Daten:
+&#160;&#160;&#160;&#160; - Prozessor: ARM920T, 104 MHz
+&#160;&#160;&#160;&#160; - Arbeitsspeicher: 16 MB RAM
+&#160;&#160;&#160;&#160; - Interner Speicher: 16 MB Flash-Speicher, davon etwa 3,4 MB für Nutzer verfügbar; erweiterbar mit MMC-Karten
+&#160;&#160;&#160;&#160; - Bildschirm: 2,1-Zoll-TFT, 176 × 208 Pixel, 4096 Farben
+&#160;&#160;&#160;&#160; - Betriebssystem: Symbian OS 6.1, Series 60
+&#160;&#160;&#160;&#160; - Mobilfunk: GSM 900/1800/1900 beim ursprünglichen Modell; regionale Dualband-Versionen des QD
+&#160;&#160;&#160;&#160; - Drahtlos: Bluetooth und GPRS
+&#160;&#160;&#160;&#160; - Spielmedium: MultiMediaCard (MMC)
+&#160;&#160;&#160;&#160; - Audio: MP3/AAC-Player und Stereo-UKW-Radio beim ursprünglichen Modell; beim QD entfallen
+
+Modelle:
+&#160;&#160;&#160;&#160; - Nokia N-Gage (2003, 350 €)
+&#160;&#160;&#160;&#160; - Nokia N-Gage QD (2004, 200 €)
+
+Bekannte Spiele:
+&#160;&#160;&#160;&#160; - Tomb Raider (2003)
+&#160;&#160;&#160;&#160; - Sonic N (2003)
+&#160;&#160;&#160;&#160; - Tony Hawk’s Pro Skater (2003)
+&#160;&#160;&#160;&#160; - Ashen (2004)
+&#160;&#160;&#160;&#160; - Pathway to Glory (2004)
+&#160;&#160;&#160;&#160; - Asphalt: Urban GT (2004)
+&#160;&#160;&#160;&#160; - Colin McRae Rally 2005 (2004)
+&#160;&#160;&#160;&#160; - Civilization (2006)</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El Nokia N-Gage fue un teléfono móvil híbrido y sistema portátil de videojuegos desarrollado por Nokia. Salió a la venta el 7 de octubre de 2003 y formó parte de la sexta generación de consolas portátiles, como alternativa a la Game Boy Advance de Nintendo. Más tarde, Nintendo DS y Sony PSP también compitieron en este mercado.
+
+Diseñado para jugar en horizontal, combinaba una pantalla en color con un control de ocho direcciones llamado “Rocker”. Para cambiar el juego en el modelo original era necesario retirar la tapa trasera y la batería; para hablar, había que colocar el borde del teléfono junto al oído. Estas peculiaridades le valieron el apodo burlón de “teléfono taco”.
+
+En 2004, Nokia presentó el N-Gage QD con controles de juego mejorados, una pantalla más brillante, mayor autonomía, una ranura MMC intercambiable en caliente y una posición más convencional para hablar. Conservó la plataforma básica, pero eliminó el reproductor MP3, la radio FM y la compatibilidad con las tres bandas celulares del modelo original.
+
+Ambos modelos utilizaban tarjetas MMC para los juegos y permitían partidas multijugador por Bluetooth. GPRS conectaba a los jugadores con N-Gage Arena, con juego en línea, clasificaciones, eventos y contenido descargable. En 2008, Nokia recuperó N-Gage como servicio de juegos para determinados teléfonos inteligentes Series 60, separado de las consolas dedicadas.
+
+A pesar del marketing de Nokia y sus acuerdos con editoras, las ventas de N-Gage quedaron muy por debajo de las de Game Boy Advance. No se publicaron cifras fiables de cuota de mercado para Japón, Estados Unidos y Europa.
+
+Especificaciones técnicas:
+&#160;&#160;&#160;&#160; - Procesador: ARM920T, 104 MHz
+&#160;&#160;&#160;&#160; - RAM: 16 MB
+&#160;&#160;&#160;&#160; - Almacenamiento interno: 16 MB de memoria flash, unos 3,4 MB disponibles para el usuario; ampliable mediante tarjetas MMC
+&#160;&#160;&#160;&#160; - Pantalla: TFT de 2,1 pulgadas, 176 × 208 píxeles, 4096 colores
+&#160;&#160;&#160;&#160; - Sistema operativo: Symbian OS 6.1, Series 60
+&#160;&#160;&#160;&#160; - Red móvil: GSM 900/1800/1900 en el modelo original; versiones QD regionales de doble banda
+&#160;&#160;&#160;&#160; - Conectividad inalámbrica: Bluetooth y GPRS
+&#160;&#160;&#160;&#160; - Formato de juego: MultiMediaCard (MMC)
+&#160;&#160;&#160;&#160; - Audio: reproductor MP3/AAC y radio FM estéreo en el modelo original; eliminados en el QD
+
+Modelos:
+&#160;&#160;&#160;&#160; - Nokia N-Gage (2003, 350 €)
+&#160;&#160;&#160;&#160; - Nokia N-Gage QD (2004, 200 €)
+
+Juegos destacados:
+&#160;&#160;&#160;&#160; - Tomb Raider (2003)
+&#160;&#160;&#160;&#160; - Sonic N (2003)
+&#160;&#160;&#160;&#160; - Tony Hawk’s Pro Skater (2003)
+&#160;&#160;&#160;&#160; - Ashen (2004)
+&#160;&#160;&#160;&#160; - Pathway to Glory (2004)
+&#160;&#160;&#160;&#160; - Asphalt: Urban GT (2004)
+&#160;&#160;&#160;&#160; - Colin McRae Rally 2005 (2004)
+&#160;&#160;&#160;&#160; - Civilization (2006)</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Nokia N-Gage era un ibrido tra telefono cellulare e sistema di gioco portatile, sviluppato da Nokia. Uscì il 7 ottobre 2003 ed entrò nella sesta generazione di console portatili come alternativa al Game Boy Advance di Nintendo. In seguito, anche Nintendo DS e Sony PSP entrarono in questo mercato.
+
+Progettato per giocare in orizzontale, combinava uno schermo a colori con un controller a otto direzioni chiamato “Rocker”. Per cambiare gioco sul modello originale bisognava rimuovere il retro e la batteria; per telefonare, invece, si doveva appoggiare all’orecchio il bordo del dispositivo. Queste particolarità gli valsero il soprannome beffardo di “telefono taco”.
+
+Nel 2004 Nokia presentò l’N-Gage QD, dotato di comandi di gioco migliorati, schermo più luminoso, maggiore autonomia, slot MMC sostituibile a caldo e una posizione più convenzionale per le chiamate. Mantenne la stessa piattaforma di base, ma rinunciò al lettore MP3, alla radio FM e al supporto delle tre bande cellulari del modello originale.
+
+Entrambi i modelli utilizzavano schede di gioco MMC e supportavano il multigiocatore via Bluetooth. Il GPRS collegava i giocatori a N-Gage Arena, con partite online, classifiche, eventi e contenuti scaricabili. Nel 2008 Nokia rilanciò N-Gage come servizio di giochi per alcuni smartphone Series 60, distinto dalle console dedicate.
+
+Nonostante il marketing di Nokia e le partnership con gli editori, le vendite di N-Gage rimasero molto inferiori a quelle del Game Boy Advance. Non furono pubblicati dati affidabili sulla quota di mercato in Giappone, Stati Uniti ed Europa.
+
+Specifiche tecniche:
+&#160;&#160;&#160;&#160; - Processore: ARM920T, 104 MHz
+&#160;&#160;&#160;&#160; - RAM: 16 MB
+&#160;&#160;&#160;&#160; - Memoria interna: 16 MB di memoria flash, circa 3,4 MB disponibili per l’utente; espandibile con schede MMC
+&#160;&#160;&#160;&#160; - Schermo: TFT da 2,1 pollici, 176 × 208 pixel, 4096 colori
+&#160;&#160;&#160;&#160; - Sistema operativo: Symbian OS 6.1, Series 60
+&#160;&#160;&#160;&#160; - Rete cellulare: GSM 900/1800/1900 sul modello originale; versioni QD regionali dual-band
+&#160;&#160;&#160;&#160; - Connessione wireless: Bluetooth e GPRS
+&#160;&#160;&#160;&#160; - Supporto dei giochi: MultiMediaCard (MMC)
+&#160;&#160;&#160;&#160; - Audio: lettore MP3/AAC e radio FM stereo sul modello originale; assenti sul QD
+
+Modelli:
+&#160;&#160;&#160;&#160; - Nokia N-Gage (2003, 350 €)
+&#160;&#160;&#160;&#160; - Nokia N-Gage QD (2004, 200 €)
+
+Giochi più rappresentativi:
+&#160;&#160;&#160;&#160; - Tomb Raider (2003)
+&#160;&#160;&#160;&#160; - Sonic N (2003)
+&#160;&#160;&#160;&#160; - Tony Hawk’s Pro Skater (2003)
+&#160;&#160;&#160;&#160; - Ashen (2004)
+&#160;&#160;&#160;&#160; - Pathway to Glory (2004)
+&#160;&#160;&#160;&#160; - Asphalt: Urban GT (2004)
+&#160;&#160;&#160;&#160; - Colin McRae Rally 2005 (2004)
+&#160;&#160;&#160;&#160; - Civilization (2006)</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">O Nokia N-Gage era um híbrido de telemóvel e sistema portátil de jogos desenvolvido pela Nokia. Chegou ao mercado em 7 de outubro de 2003 e integrou a sexta geração de consolas portáteis, como alternativa ao Game Boy Advance da Nintendo. Mais tarde, Nintendo DS e Sony PSP também entraram neste mercado.
+
+Concebido para jogar na horizontal, combinava um ecrã a cores com um comando direcional de oito posições chamado “Rocker”. Para trocar de jogo no modelo original, era preciso retirar a tampa traseira e a bateria; para telefonar, era necessário encostar a lateral do aparelho ao ouvido. Estas particularidades deram-lhe a alcunha trocista de “telefone taco”.
+
+Em 2004, a Nokia lançou o N-Gage QD com controlos de jogo melhorados, ecrã mais brilhante, maior autonomia, uma ranhura MMC com troca a quente e uma posição de chamada mais convencional. Manteve a mesma plataforma básica, mas deixou de incluir leitor de MP3, rádio FM e suporte para as três bandas celulares do modelo original.
+
+Ambos os modelos utilizavam cartões MMC para os jogos e permitiam partidas multijogador por Bluetooth. O GPRS ligava os jogadores ao N-Gage Arena, com jogos online, tabelas de classificação, eventos e conteúdos transferíveis. Em 2008, a Nokia relançou o N-Gage como serviço de jogos para determinados smartphones Series 60, separado das consolas dedicadas.
+
+Apesar do marketing da Nokia e das parcerias com editoras, as vendas do N-Gage ficaram muito abaixo das do Game Boy Advance. Não foram publicados dados fiáveis sobre a quota de mercado no Japão, nos Estados Unidos e na Europa.
+
+Especificações técnicas:
+&#160;&#160;&#160;&#160; - Processador: ARM920T, 104 MHz
+&#160;&#160;&#160;&#160; - RAM: 16 MB
+&#160;&#160;&#160;&#160; - Armazenamento interno: 16 MB de memória flash, com cerca de 3,4 MB disponíveis para o utilizador; expansível com cartões MMC
+&#160;&#160;&#160;&#160; - Ecrã: TFT de 2,1 polegadas, 176 × 208 píxeis, 4096 cores
+&#160;&#160;&#160;&#160; - Sistema operativo: Symbian OS 6.1, Series 60
+&#160;&#160;&#160;&#160; - Rede celular: GSM 900/1800/1900 no modelo original; versões QD regionais de banda dupla
+&#160;&#160;&#160;&#160; - Ligação sem fios: Bluetooth e GPRS
+&#160;&#160;&#160;&#160; - Suporte de jogos: MultiMediaCard (MMC)
+&#160;&#160;&#160;&#160; - Áudio: leitor MP3/AAC e rádio FM estéreo no modelo original; removidos no QD
+
+Modelos:
+&#160;&#160;&#160;&#160; - Nokia N-Gage (2003, 350 €)
+&#160;&#160;&#160;&#160; - Nokia N-Gage QD (2004, 200 €)
+
+Jogos de destaque:
+&#160;&#160;&#160;&#160; - Tomb Raider (2003)
+&#160;&#160;&#160;&#160; - Sonic N (2003)
+&#160;&#160;&#160;&#160; - Tony Hawk’s Pro Skater (2003)
+&#160;&#160;&#160;&#160; - Ashen (2004)
+&#160;&#160;&#160;&#160; - Pathway to Glory (2004)
+&#160;&#160;&#160;&#160; - Asphalt: Urban GT (2004)
+&#160;&#160;&#160;&#160; - Colin McRae Rally 2005 (2004)
+&#160;&#160;&#160;&#160; - Civilization (2006)</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Nokia N-Gage — гибрид мобильного телефона и портативной игровой системы, разработанный компанией Nokia. Устройство поступило в продажу 7 октября 2003 года и стало частью шестого поколения портативных игровых систем, конкурируя с Nintendo Game Boy Advance. Позднее на этом рынке появились Nintendo DS и Sony PSP.
+
+Корпус был рассчитан на игру в альбомной ориентации и сочетал цветной экран с восьмипозиционным контроллером «Rocker». Чтобы заменить игру в первой модели, требовалось снять заднюю крышку и вынуть аккумулятор, а во время звонка телефон приходилось держать у уха боковой гранью. Эти особенности принесли ему насмешливое прозвище «телефон-тако».
+
+В 2004 году Nokia выпустила N-Gage QD с улучшенными игровыми кнопками, более ярким экраном, увеличенным временем работы, слотом MMC с горячей заменой и обычным положением телефона при разговоре. Основная платформа осталась прежней, но в QD убрали MP3-плеер, FM-радио и поддержку трёх диапазонов сотовой связи первой модели.
+
+Обе модели использовали игровые карты MMC и поддерживали многопользовательскую игру через Bluetooth. GPRS подключал игроков к N-Gage Arena с сетевой игрой, таблицами рекордов, событиями и загружаемыми материалами. В 2008 году Nokia возродила N-Gage как игровой сервис для некоторых смартфонов Series 60, отдельно от специализированных игровых устройств.
+
+Несмотря на маркетинг Nokia и партнёрства с издателями, продажи N-Gage значительно уступали Game Boy Advance. Надёжные данные о доле рынка в Японии, США и Европе не публиковались.
+
+Технические характеристики:
+&#160;&#160;&#160;&#160; - Процессор: ARM920T, 104 МГц
+&#160;&#160;&#160;&#160; - ОЗУ: 16 МБ
+&#160;&#160;&#160;&#160; - Встроенная память: 16 МБ флеш-памяти, около 3,4 МБ доступны пользователю; расширение картами MMC
+&#160;&#160;&#160;&#160; - Дисплей: TFT, 2,1 дюйма, 176 × 208 пикселей, 4096 цветов
+&#160;&#160;&#160;&#160; - Операционная система: Symbian OS 6.1, Series 60
+&#160;&#160;&#160;&#160; - Сотовая связь: GSM 900/1800/1900 в первой модели; региональные двухдиапазонные версии QD
+&#160;&#160;&#160;&#160; - Беспроводная связь: Bluetooth и GPRS
+&#160;&#160;&#160;&#160; - Носитель игр: MultiMediaCard (MMC)
+&#160;&#160;&#160;&#160; - Звук: MP3/AAC-плеер и стерео FM-радио в первой модели; в QD отсутствуют
+
+Модели:
+&#160;&#160;&#160;&#160; - Nokia N-Gage (2003, 350 €)
+&#160;&#160;&#160;&#160; - Nokia N-Gage QD (2004, 200 €)
+
+Заметные игры:
+&#160;&#160;&#160;&#160; - Tomb Raider (2003)
+&#160;&#160;&#160;&#160; - Sonic N (2003)
+&#160;&#160;&#160;&#160; - Tony Hawk’s Pro Skater (2003)
+&#160;&#160;&#160;&#160; - Ashen (2004)
+&#160;&#160;&#160;&#160; - Pathway to Glory (2004)
+&#160;&#160;&#160;&#160; - Asphalt: Urban GT (2004)
+&#160;&#160;&#160;&#160; - Colin McRae Rally 2005 (2004)
+&#160;&#160;&#160;&#160; - Civilization (2006)</SystemDescription>
+
+
+</variables>
+</theme>

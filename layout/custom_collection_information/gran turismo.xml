@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gran Turismo</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Polyphony Digital</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Gran Turismo is Polyphony Digital's driving simulation series, built around licensed cars, meticulous handling and a progression structure that helped define console racing games. It began with Gran Turismo (1997) on PlayStation, then continued with Gran Turismo 2 (1999) on PlayStation, Gran Turismo 3: A-Spec (2001) and Gran Turismo 4 (2004) on PS2, Gran Turismo 5 (2010) and Gran Turismo 6 (2013) on PS3, Gran Turismo Sport (2017) on PS4, and Gran Turismo 7 (2022) on PS4 and PS5.
+
+The series is especially known for its large car rosters, license tests and its balance between accessible progression and serious car culture. While later entries expanded online competition and esport-style play, the main identity of Gran Turismo remains closely tied to PlayStation and to Polyphony Digital's sim-driven approach to road and race cars.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gran Turismo est la série de simulation automobile de Polyphony Digital, construite autour de voitures sous licence, d'un pilotage minutieux et d'une structure de progression qui a contribué à définir les jeux de course sur console. Elle débute avec Gran Turismo (1997) sur PlayStation, puis continue avec Gran Turismo 2 (1999) sur PlayStation, Gran Turismo 3: A-Spec (2001) et Gran Turismo 4 (2004) sur PS2, Gran Turismo 5 (2010) et Gran Turismo 6 (2013) sur PS3, Gran Turismo Sport (2017) sur PS4, et Gran Turismo 7 (2022) sur PS4 et PS5.
+
+La série est surtout connue pour ses grands garages, ses permis et son équilibre entre progression accessible et vraie culture automobile. Même si les épisodes récents ont renforcé la compétition en ligne et l'aspect esport, l'identité principale de Gran Turismo reste étroitement liée à PlayStation et à l'approche simulation de Polyphony Digital pour les voitures de route comme de course.</CustomColDescription>
+
+<CustomColDescription lang="es">Gran Turismo es la serie de simulación de conducción de Polyphony Digital, construida alrededor de coches con licencia, una conducción minuciosa y una estructura de progresión que ayudó a definir los juegos de carreras en consola. Comenzó con Gran Turismo (1997) en PlayStation, y luego continuó con Gran Turismo 2 (1999) en PlayStation, Gran Turismo 3: A-Spec (2001) y Gran Turismo 4 (2004) en PS2, Gran Turismo 5 (2010) y Gran Turismo 6 (2013) en PS3, Gran Turismo Sport (2017) en PS4, y Gran Turismo 7 (2022) en PS4 y PS5.
+
+La serie es especialmente conocida por sus grandes plantillas de coches, sus pruebas de licencia y su equilibrio entre progresión accesible y cultura automovilística seria. Aunque las entregas posteriores ampliaron la competición en línea y el juego de estilo esport, la identidad principal de Gran Turismo sigue estando estrechamente ligada a PlayStation y al enfoque de simulación de Polyphony Digital sobre coches de calle y de competición.</CustomColDescription>
+
+<CustomColDescription lang="it">Gran Turismo è la serie di simulazione di guida di Polyphony Digital, costruita attorno a vetture su licenza, una guida meticolosa e una struttura di progressione che ha contribuito a definire i giochi di corse su console. Iniziò con Gran Turismo (1997) su PlayStation, poi continuò con Gran Turismo 2 (1999) su PlayStation, Gran Turismo 3: A-Spec (2001) e Gran Turismo 4 (2004) su PS2, Gran Turismo 5 (2010) e Gran Turismo 6 (2013) su PS3, Gran Turismo Sport (2017) su PS4, e Gran Turismo 7 (2022) su PS4 e PS5.
+
+La serie è nota soprattutto per i suoi ampi parchi auto, per le prove patente e per il suo equilibrio tra progressione accessibile e vera cultura automobilistica. Anche se i capitoli successivi hanno ampliato la competizione online e il gioco in stile esport, l'identità principale di Gran Turismo resta strettamente legata a PlayStation e all'approccio simulativo di Polyphony Digital verso auto stradali e da corsa.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gran Turismo é a série de simulação de condução da Polyphony Digital, construída em torno de carros licenciados, condução meticulosa e uma estrutura de progressão que ajudou a definir os jogos de corrida em consola. Começou com Gran Turismo (1997) na PlayStation, e depois continuou com Gran Turismo 2 (1999) na PlayStation, Gran Turismo 3: A-Spec (2001) e Gran Turismo 4 (2004) na PS2, Gran Turismo 5 (2010) e Gran Turismo 6 (2013) na PS3, Gran Turismo Sport (2017) na PS4, e Gran Turismo 7 (2022) na PS4 e PS5.
+
+A série é especialmente conhecida pelas suas grandes listas de carros, pelos testes de licença e pelo equilíbrio entre progressão acessível e cultura automóvel mais séria. Embora as entradas posteriores tenham expandido a competição online e o jogo em estilo esport, a identidade principal de Gran Turismo continua fortemente ligada à PlayStation e à abordagem de simulação da Polyphony Digital para carros de estrada e de corrida.</CustomColDescription>
+
+<CustomColDescription lang="de">Gran Turismo ist Polyphony Digitals Fahrsimulationsreihe, aufgebaut um lizenzierte Autos, präzises Fahrverhalten und eine Progressionsstruktur, die half, Konsolen-Rennspiele zu definieren. Sie begann mit Gran Turismo (1997) auf PlayStation und wurde dann mit Gran Turismo 2 (1999) auf PlayStation, Gran Turismo 3: A-Spec (2001) und Gran Turismo 4 (2004) auf PS2, Gran Turismo 5 (2010) und Gran Turismo 6 (2013) auf PS3, Gran Turismo Sport (2017) auf PS4 sowie Gran Turismo 7 (2022) auf PS4 und PS5 fortgesetzt.
+
+Die Reihe ist besonders für ihre großen Fahrzeuglisten, ihre Lizenztests und ihre Balance zwischen zugänglicher Progression und ernsthafter Autokultur bekannt. Auch wenn spätere Teile Online-Wettbewerb und esport-artiges Spiel ausgebaut haben, bleibt die Hauptidentität von Gran Turismo eng mit PlayStation und Polyphony Digitals simulationsgetriebenem Ansatz für Straßen- und Rennwagen verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gran Turismo - это серия симуляторов вождения от Polyphony Digital, построенная вокруг лицензированных автомобилей, тщательной управляемости и структуры прогресса, которая помогла определить жанр консольных гоночных игр. Она началась с Gran Turismo (1997) на PlayStation, затем продолжилась в Gran Turismo 2 (1999) на PlayStation, Gran Turismo 3: A-Spec (2001) и Gran Turismo 4 (2004) на PS2, Gran Turismo 5 (2010) и Gran Turismo 6 (2013) на PS3, Gran Turismo Sport (2017) на PS4 и Gran Turismo 7 (2022) на PS4 и PS5.
+
+Серия особенно известна своими большими списками автомобилей, лицензиями и балансом между доступной прогрессией и серьёзной автомобильной культурой. Хотя более поздние части расширили онлайн-соревнование и стиль игры, близкий к esport, основная идентичность Gran Turismo по-прежнему тесно связана с PlayStation и симуляционным подходом Polyphony Digital к дорожным и гоночным автомобилям.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gran Turismo to seria symulacji jazdy od Polyphony Digital, zbudowana wokół licencjonowanych samochodów, precyzyjnego modelu prowadzenia i struktury progresji, która pomogła zdefiniować konsolowe gry wyścigowe. Zaczęła się od Gran Turismo (1997) na PlayStation, a następnie była kontynuowana przez Gran Turismo 2 (1999) na PlayStation, Gran Turismo 3: A-Spec (2001) i Gran Turismo 4 (2004) na PS2, Gran Turismo 5 (2010) i Gran Turismo 6 (2013) na PS3, Gran Turismo Sport (2017) na PS4 oraz Gran Turismo 7 (2022) na PS4 i PS5.
+
+Seria jest szczególnie znana z dużych list samochodów, testów licencyjnych i równowagi między przystępnym rozwojem a poważną kulturą motoryzacyjną. Choć późniejsze odsłony rozwinęły rywalizację online i rozgrywkę w stylu esportowym, główna tożsamość Gran Turismo pozostaje mocno związana z PlayStation i symulacyjnym podejściem Polyphony Digital do aut drogowych i wyścigowych.</CustomColDescription>
+
+<CustomColDescription lang="nl">Gran Turismo is Polyphony Digitals racesimulatiereeks, opgebouwd rond gelicentieerde auto's, nauwkeurige besturing en een voortgangsstructuur die hielp om consolegames in het racegenre te definiëren. De reeks begon met Gran Turismo (1997) op PlayStation en ging daarna verder met Gran Turismo 2 (1999) op PlayStation, Gran Turismo 3: A-Spec (2001) en Gran Turismo 4 (2004) op PS2, Gran Turismo 5 (2010) en Gran Turismo 6 (2013) op PS3, Gran Turismo Sport (2017) op PS4 en Gran Turismo 7 (2022) op PS4 en PS5.
+
+De serie staat vooral bekend om haar grote wagenroosters, licentietests en balans tussen toegankelijke voortgang en serieuze autocultuur. Hoewel latere delen online competitie en esport-achtige speelvormen uitbreidden, blijft de hoofdidentiteit van Gran Turismo nauw verbonden met PlayStation en met Polyphony Digitals simgerichte benadering van weg- en racewagens.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gran Turismoは、ライセンス車両、緻密なハンドリング、そして家庭用レースゲームを定義する一助となった進行構造を特徴とするPolyphony Digitalのドライビングシミュレーションシリーズです。1997年にPlayStationのGran Turismoから始まり、その後はPlayStationのGran Turismo 2 (1999)、PS2のGran Turismo 3: A-Spec (2001) とGran Turismo 4 (2004)、PS3のGran Turismo 5 (2010) とGran Turismo 6 (2013)、PS4のGran Turismo Sport (2017)、そしてPS4とPS5のGran Turismo 7 (2022) へと続きました。
+
+このシリーズは、とくに豊富な収録車種、ライセンステスト、そして遊びやすい進行と本格的な自動車文化の両立で知られています。後期作品ではオンライン競技やesport的な要素も強まりましたが、Gran Turismoの中心にある個性は今もPlayStationと、Polyphony Digitalによるロードカーとレーシングカーへのシミュレーション志向に強く結びついています。</CustomColDescription>
+
+</variables>
+</theme>

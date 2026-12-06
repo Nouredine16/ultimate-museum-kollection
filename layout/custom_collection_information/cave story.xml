@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Cave Story</CustomColName>
+
+<CustomColReleaseDate>2004</CustomColReleaseDate>
+
+<CustomColManufacturer>Studio Pixel</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>cave story is an action-platform game family created by daisuke amaya in 2004. it became one of the most influential indie releases of its era through its mix of exploration, shooting, and character-driven storytelling.
+
+the original cave story began as freeware on windows, later followed by cave story+ on windows, macos, linux, and nintendo switch, as well as cave story 3d on nintendo 3ds. the original remains the landmark entry, while cave story+ and cave story 3d reworked it for commercial release on later systems.</CustomColDescription>
+
+<CustomColDescription lang="pl">cave story to rodzina gier akcji i platformówek stworzona przez daisuke amayę w 2004 roku. stała się jedną z najbardziej wpływowych niezależnych produkcji swojej epoki dzięki połączeniu eksploracji, strzelania i narracji opartej na postaciach.
+
+oryginalne cave story zaczęło jako freeware na windows, a później doczekało się cave story+ na windows, macos, linux i nintendo switch, a także cave story 3d na nintendo 3ds. oryginał pozostaje najważniejszą odsłoną, podczas gdy cave story+ i cave story 3d dostosowały go do komercyjnych wydań na późniejszych systemach.</CustomColDescription>
+
+<CustomColDescription lang="ru">cave story - это семейство платформенных экшен-игр, созданное daisuke amaya в 2004 году. серия стала одной из самых влиятельных инди-игр своей эпохи благодаря сочетанию исследования, стрельбы и сюжетного повествования, построенного вокруг персонажей.
+
+оригинальная cave story сначала вышла как freeware на windows, а позже получила версии cave story+ для windows, macos, linux и nintendo switch, а также cave story 3d для nintendo 3ds. оригинал остаётся ключевой игрой серии, а cave story+ и cave story 3d переработали её для коммерческих выпусков на более поздних системах.</CustomColDescription>
+
+<CustomColDescription lang="es">cave story es una familia de juegos de acción y plataformas creada por daisuke amaya en 2004. se convirtió en uno de los lanzamientos indie más influyentes de su época gracias a su mezcla de exploración, disparos y narrativa centrada en los personajes.
+
+el cave story original comenzó como freeware en windows, y más tarde fue seguido por cave story+ en windows, macos, linux y nintendo switch, así como cave story 3d en nintendo 3ds. el original sigue siendo la entrega clave, mientras que cave story+ y cave story 3d lo adaptaron para lanzamientos comerciales en sistemas posteriores.</CustomColDescription>
+
+<CustomColDescription lang="de">cave story ist eine action-plattformspielreihe, die 2004 von daisuke amaya geschaffen wurde. sie wurde durch ihre mischung aus erkundung, schussaction und figurengetriebener erzählweise zu einer der einflussreichsten indie-veröffentlichungen ihrer zeit.
+
+das ursprüngliche cave story erschien zuerst als freeware für windows, später gefolgt von cave story+ für windows, macos, linux und nintendo switch sowie cave story 3d für nintendo 3ds. das original bleibt der maßgebliche teil der reihe, während cave story+ und cave story 3d es für kommerzielle veröffentlichungen auf späteren systemen neu aufbereiteten.</CustomColDescription>
+
+<CustomColDescription lang="fr">cave story est une famille de jeux d’action-plateforme créée par daisuke amaya en 2004. elle est devenue l’une des sorties indépendantes les plus influentes de son époque grâce à son mélange d’exploration, de tir et de narration centrée sur les personnages.
+
+le cave story original a commencé comme freeware sur windows, avant d’être suivi par cave story+ sur windows, macos, linux et nintendo switch, ainsi que par cave story 3d sur nintendo 3ds. l’original reste l’épisode repère, tandis que cave story+ et cave story 3d l’ont retravaillé pour des sorties commerciales sur des systèmes plus récents.</CustomColDescription>
+
+<CustomColDescription lang="it">cave story è una famiglia di giochi action-platform creata da daisuke amaya nel 2004. è diventata una delle uscite indie più influenti della sua epoca grazie al suo mix di esplorazione, sparatorie e narrazione incentrata sui personaggi.
+
+l’originale cave story nacque come freeware su windows, poi seguito da cave story+ su windows, macos, linux e nintendo switch, oltre a cave story 3d su nintendo 3ds. l’originale resta il capitolo di riferimento, mentre cave story+ e cave story 3d lo hanno rielaborato per uscite commerciali su sistemi successivi.</CustomColDescription>
+
+<CustomColDescription lang="pt">cave story é uma família de jogos de ação e plataformas criada por daisuke amaya em 2004. tornou-se um dos lançamentos indie mais influentes da sua época graças à sua mistura de exploração, tiroteio e narrativa centrada nas personagens.
+
+o cave story original começou como freeware em windows, sendo mais tarde seguido por cave story+ em windows, macos, linux e nintendo switch, bem como por cave story 3d em nintendo 3ds. o original continua a ser a entrada de referência, enquanto cave story+ e cave story 3d o reformularam para lançamentos comerciais em sistemas posteriores.</CustomColDescription>
+
+<CustomColDescription lang="nl">cave story is een action-platformgamereeks die in 2004 door daisuke amaya werd gemaakt. de reeks groeide uit tot een van de invloedrijkste indie-uitgaven van haar tijd dankzij de mix van verkenning, schietactie en verhalende nadruk op personages.
+
+het oorspronkelijke cave story begon als freeware op windows en werd later gevolgd door cave story+ op windows, macos, linux en nintendo switch, evenals cave story 3d op nintendo 3ds. het origineel blijft de belangrijkste titel, terwijl cave story+ en cave story 3d het herwerkten voor commerciële uitgaven op latere systemen.</CustomColDescription>
+
+<CustomColDescription lang="ja">cave storyは、2004年にdaisuke amayaが制作したアクションプラットフォームゲームシリーズです。探索、シューティング、そしてキャラクターを軸にした物語性を組み合わせたことで、その時代を代表するもっとも影響力のあるインディー作品のひとつになりました。
+
+オリジナルのcave storyはwindows向けフリーウェアとして始まり、その後windows、macos、linux、nintendo switch向けのcave story+、さらにnintendo 3ds向けのcave story 3dへと展開されました。オリジナルはいまもシリーズの代表作であり、cave story+とcave story 3dはそれを後年の商用向けに作り直した作品です。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>EverQuest</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Sony Online Entertainment</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>EverQuest is a major MMORPG series that began with EverQuest (1999) on PC and expanded with EverQuest II (2004), plus spin-offs such as EverQuest Online Adventures (2003) on PS2 and Champions of Norrath (2004). The core of the series remains the first two online games, both set in Norrath and built around large-scale multiplayer fantasy worlds.
+
+The series is mainly remembered for helping define 3D online RPGs, with EverQuest becoming one of the landmark early MMOs and EverQuest II continuing that line with a more modern follow-up. Later projects like EverQuest Next were announced but ultimately cancelled.</CustomColDescription>
+
+<CustomColDescription lang="fr">EverQuest est une grande série de MMORPG commencée avec EverQuest (1999) sur PC, puis étendue avec EverQuest II (2004), ainsi que des spin-offs comme EverQuest Online Adventures (2003) sur PS2 et Champions of Norrath (2004). Le coeur de la série reste les deux premiers jeux en ligne, tous deux situés dans Norrath et construits autour de vastes mondes fantasy multijoueur.
+
+La série est surtout retenue pour avoir aidé à définir les RPG en ligne en 3D, EverQuest étant devenu l'un des MMO pionniers du genre, et EverQuest II poursuivant cette lignée avec une suite plus moderne. Des projets ultérieurs comme EverQuest Next ont été annoncés, puis finalement annulés.</CustomColDescription>
+
+<CustomColDescription lang="es">EverQuest es una gran serie de MMORPG iniciada con EverQuest (1999) en PC y ampliada después con EverQuest II (2004), además de spin-offs como EverQuest Online Adventures (2003) en PS2 y Champions of Norrath (2004). El núcleo de la serie sigue siendo los dos primeros juegos online, ambos ambientados en Norrath y construidos alrededor de grandes mundos de fantasía multijugador.
+
+La serie se recuerda sobre todo por haber ayudado a definir los RPG online en 3D, con EverQuest convertido en uno de los MMO pioneros más importantes y EverQuest II continuando esa línea con una secuela más moderna. Proyectos posteriores como EverQuest Next fueron anunciados, pero finalmente cancelados.</CustomColDescription>
+
+<CustomColDescription lang="it">EverQuest è una grande serie di MMORPG iniziata con EverQuest (1999) su PC e poi ampliata con EverQuest II (2004), oltre a spin-off come EverQuest Online Adventures (2003) su PS2 e Champions of Norrath (2004). Il cuore della serie resta nei primi due giochi online, entrambi ambientati a Norrath e costruiti attorno a grandi mondi fantasy multigiocatore.
+
+La serie è ricordata soprattutto per aver contribuito a definire i giochi di ruolo online in 3D, con EverQuest diventato uno dei primi MMO più importanti e EverQuest II a proseguire quella linea con un seguito più moderno. Progetti successivi come EverQuest Next furono annunciati, ma infine cancellati.</CustomColDescription>
+
+<CustomColDescription lang="pt">EverQuest é uma grande série de MMORPG iniciada com EverQuest (1999) no PC e depois expandida com EverQuest II (2004), além de spin-offs como EverQuest Online Adventures (2003) na PS2 e Champions of Norrath (2004). O núcleo da série continua a ser formado pelos dois primeiros jogos online, ambos passados em Norrath e construídos em torno de grandes mundos de fantasia multijogador.
+
+A série é sobretudo lembrada por ter ajudado a definir os RPG online em 3D, com EverQuest a tornar-se um dos MMO pioneiros mais marcantes e EverQuest II a continuar essa linha com uma sequência mais moderna. Projetos posteriores como EverQuest Next foram anunciados, mas acabaram por ser cancelados.</CustomColDescription>
+
+<CustomColDescription lang="de">EverQuest ist eine bedeutende MMORPG-Reihe, die mit EverQuest (1999) auf dem PC begann und später mit EverQuest II (2004) erweitert wurde, dazu kamen Spin-offs wie EverQuest Online Adventures (2003) auf der PS2 und Champions of Norrath (2004). Das Zentrum der Reihe bleiben die beiden ersten Online-Spiele, die beide in Norrath spielen und auf groß angelegten Fantasy-Mehrspielerwelten basieren.
+
+Die Reihe ist vor allem dafür bekannt, 3D-Online-RPGs mitgeprägt zu haben. EverQuest wurde zu einem der prägenden frühen MMOs, und EverQuest II führte diese Linie mit einer moderneren Fortsetzung weiter. Spätere Projekte wie EverQuest Next wurden angekündigt, letztlich aber eingestellt.</CustomColDescription>
+
+<CustomColDescription lang="ru">EverQuest - это крупная серия MMORPG, начавшаяся с EverQuest (1999) на PC и продолженная в EverQuest II (2004), а также spin-off'ами вроде EverQuest Online Adventures (2003) на PS2 и Champions of Norrath (2004). Основу серии составляют первые две онлайн-игры, обе происходящие в Norrath и построенные вокруг больших многопользовательских фэнтезийных миров.
+
+Серия прежде всего запомнилась тем, что помогла сформировать 3D online RPG, а EverQuest стал одним из ключевых ранних MMO. EverQuest II продолжил эту линию в более современной форме. Более поздние проекты, такие как EverQuest Next, были анонсированы, но в итоге отменены.</CustomColDescription>
+
+<CustomColDescription lang="pl">EverQuest to duża seria MMORPG zapoczątkowana przez EverQuest (1999) na PC, a później rozwinięta w EverQuest II (2004), a także spin-offy takie jak EverQuest Online Adventures (2003) na PS2 i Champions of Norrath (2004). Trzon serii stanowią dwie pierwsze gry online, obie osadzone w Norrath i zbudowane wokół rozległych wieloosobowych światów fantasy.
+
+Seria jest przede wszystkim pamiętana za to, że pomogła zdefiniować trójwymiarowe RPG online, a EverQuest stał się jednym z najważniejszych wczesnych MMO. EverQuest II kontynuował tę linię jako nowocześniejsza kontynuacja. Późniejsze projekty, takie jak EverQuest Next, zostały zapowiedziane, ale ostatecznie je anulowano.</CustomColDescription>
+
+<CustomColDescription lang="nl">EverQuest is een grote MMORPG-reeks die begon met EverQuest (1999) op pc en later werd uitgebreid met EverQuest II (2004), plus spin-offs zoals EverQuest Online Adventures (2003) op PS2 en Champions of Norrath (2004). De kern van de reeks blijft gevormd door de eerste twee online games, allebei gesitueerd in Norrath en opgebouwd rond grootschalige fantasywerelden voor meerdere spelers.
+
+De reeks wordt vooral herinnerd omdat ze hielp bij het definiëren van 3D-online-RPG's, met EverQuest als een van de belangrijkste vroege MMO's en EverQuest II als een modernere voortzetting daarvan. Latere projecten zoals EverQuest Next werden aangekondigd, maar uiteindelijk geannuleerd.</CustomColDescription>
+
+<CustomColDescription lang="ja">EverQuestは、PCのEverQuest (1999) から始まり、その後EverQuest II (2004) へと続いた大規模なMMORPGシリーズで、PS2のEverQuest Online Adventures (2003) やChampions of Norrath (2004) などのspin-offも展開されました。シリーズの中心は、いずれもNorrathを舞台にした大規模マルチプレイヤー型ファンタジー世界の最初の2本です。
+
+このシリーズは、3DオンラインRPGを形作った代表作のひとつとして主に知られており、EverQuestは初期MMOの重要作となり、EverQuest IIはそれをより現代的な形で受け継ぎました。後年のEverQuest Nextのような企画も発表されましたが、最終的には中止されています。</CustomColDescription>
+
+</variables>
+</theme>

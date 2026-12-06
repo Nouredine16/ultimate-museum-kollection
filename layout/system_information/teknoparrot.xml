@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>wr</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>TeknoParrot is an arcade compatibility layer and game launcher that lets selected arcade titles run on a PC. It brings together games designed for a range of arcade hardware, rather than representing a single arcade board.
+
+It maps cabinet-specific controls and hardware to standard PC peripherals and applies game-specific compatibility fixes. Supported inputs include keyboards, mice, gamepads, joysticks, and steering wheels.
+
+Technical characteristics:
+&#160;&#160;&#160;&#160; - Host platform: PC; hardware requirements vary by game
+&#160;&#160;&#160;&#160; - Input devices: keyboard, mouse, gamepad, joystick, and steering wheel
+&#160;&#160;&#160;&#160; - Supported hardware families include Taito Type X, X2, and X3; Examu eX-Board; Namco System ES3 and N2; and SEGA Lindbergh, RingEdge, RingWide, and ALLS
+
+Notable games:
+&#160;&#160;&#160;&#160; - House of the Dead 4 (SEGA Lindbergh, 2005)
+&#160;&#160;&#160;&#160; - After Burner Climax (SEGA Lindbergh Yellow, 2006)
+&#160;&#160;&#160;&#160; - Mario Kart Arcade GP DX (Namco System ES3A, 2013)
+&#160;&#160;&#160;&#160; - STAR WARS: Battle Pod (Namco System ES3X, 2014)
+&#160;&#160;&#160;&#160; - Luigi’s Mansion Arcade (SEGA Nu 1.1, 2015)
+
+TeknoParrot shares the arcade-preservation space with projects such as MAME, while focusing on game-specific support for a broad range of arcade platforms and cabinet controls.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">TeknoParrot est une couche de compatibilité et un lanceur de jeux d’arcade qui permet à certains titres d’arcade de fonctionner sur PC. Il réunit des jeux conçus pour différentes plateformes d’arcade, sans représenter une carte d’arcade unique.
+
+Il adapte les commandes et le matériel propres aux bornes aux périphériques PC courants et applique des correctifs de compatibilité propres à chaque jeu. Les périphériques pris en charge comprennent les claviers, souris, manettes, joysticks et volants.
+
+Caractéristiques techniques :
+&#160;&#160;&#160;&#160; - Plateforme hôte : PC ; la configuration requise varie selon le jeu
+&#160;&#160;&#160;&#160; - Périphériques d’entrée : clavier, souris, manette, joystick et volant
+&#160;&#160;&#160;&#160; - Familles de matériel prises en charge : Taito Type X, X2 et X3 ; Examu eX-Board ; Namco System ES3 et N2 ; SEGA Lindbergh, RingEdge, RingWide et ALLS
+
+Jeux notables :
+&#160;&#160;&#160;&#160; - House of the Dead 4 (SEGA Lindbergh, 2005)
+&#160;&#160;&#160;&#160; - After Burner Climax (SEGA Lindbergh Yellow, 2006)
+&#160;&#160;&#160;&#160; - Mario Kart Arcade GP DX (Namco System ES3A, 2013)
+&#160;&#160;&#160;&#160; - STAR WARS: Battle Pod (Namco System ES3X, 2014)
+&#160;&#160;&#160;&#160; - Luigi’s Mansion Arcade (SEGA Nu 1.1, 2015)
+
+TeknoParrot partage avec des projets comme MAME le domaine de la préservation de l’arcade, tout en se concentrant sur la prise en charge propre à chaque jeu d’un large éventail de plateformes d’arcade et de commandes de bornes.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">TeknoParrot ist eine Kompatibilitätsschicht und ein Spiele-Launcher für Arcade-Spiele, mit dem ausgewählte Titel auf einem PC ausgeführt werden können. Es vereint Spiele, die für verschiedene Arcade-Plattformen entwickelt wurden, und steht nicht für ein einzelnes Arcade-System.
+
+TeknoParrot ordnet die speziellen Bedienelemente und die Hardware eines Automaten gängigen PC-Geräten zu und bietet spielbezogene Kompatibilitätskorrekturen. Unterstützt werden unter anderem Tastaturen, Mäuse, Gamepads, Joysticks und Lenkräder.
+
+Technische Merkmale:
+&#160;&#160;&#160;&#160; - Host-Plattform: PC; die Hardwareanforderungen hängen vom jeweiligen Spiel ab
+&#160;&#160;&#160;&#160; - Eingabegeräte: Tastatur, Maus, Gamepad, Joystick und Lenkrad
+&#160;&#160;&#160;&#160; - Unterstützte Hardwarefamilien: Taito Type X, X2 und X3; Examu eX-Board; Namco System ES3 und N2; SEGA Lindbergh, RingEdge, RingWide und ALLS
+
+Bekannte Spiele:
+&#160;&#160;&#160;&#160; - House of the Dead 4 (SEGA Lindbergh, 2005)
+&#160;&#160;&#160;&#160; - After Burner Climax (SEGA Lindbergh Yellow, 2006)
+&#160;&#160;&#160;&#160; - Mario Kart Arcade GP DX (Namco System ES3A, 2013)
+&#160;&#160;&#160;&#160; - STAR WARS: Battle Pod (Namco System ES3X, 2014)
+&#160;&#160;&#160;&#160; - Luigi’s Mansion Arcade (SEGA Nu 1.1, 2015)
+
+Wie Projekte wie MAME ist TeknoParrot im Bereich der Bewahrung von Arcade-Spielen angesiedelt. Der Schwerpunkt liegt auf der spielbezogenen Unterstützung zahlreicher Arcade-Plattformen und Automatensteuerungen.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">TeknoParrot es una capa de compatibilidad y un lanzador de juegos arcade que permite ejecutar determinados títulos arcade en un PC. Reúne juegos diseñados para distintas plataformas arcade, en lugar de representar una única placa arcade.
+
+Adapta los controles y el hardware específicos de las máquinas recreativas a periféricos estándar de PC y aplica correcciones de compatibilidad para cada juego. Entre los dispositivos de entrada compatibles se encuentran teclados, ratones, mandos, joysticks y volantes.
+
+Características técnicas:
+&#160;&#160;&#160;&#160; - Plataforma anfitriona: PC; los requisitos de hardware varían según el juego
+&#160;&#160;&#160;&#160; - Dispositivos de entrada: teclado, ratón, mando, joystick y volante
+&#160;&#160;&#160;&#160; - Familias de hardware compatibles: Taito Type X, X2 y X3; Examu eX-Board; Namco System ES3 y N2; SEGA Lindbergh, RingEdge, RingWide y ALLS
+
+Juegos destacados:
+&#160;&#160;&#160;&#160; - House of the Dead 4 (SEGA Lindbergh, 2005)
+&#160;&#160;&#160;&#160; - After Burner Climax (SEGA Lindbergh Yellow, 2006)
+&#160;&#160;&#160;&#160; - Mario Kart Arcade GP DX (Namco System ES3A, 2013)
+&#160;&#160;&#160;&#160; - STAR WARS: Battle Pod (Namco System ES3X, 2014)
+&#160;&#160;&#160;&#160; - Luigi’s Mansion Arcade (SEGA Nu 1.1, 2015)
+
+TeknoParrot comparte con proyectos como MAME el ámbito de la preservación de juegos arcade, y se centra en ofrecer compatibilidad específica para cada juego con una amplia variedad de plataformas arcade y controles de máquinas recreativas.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">TeknoParrot è un livello di compatibilità e un launcher per giochi arcade che consente di eseguire su PC alcuni titoli arcade selezionati. Riunisce giochi progettati per diverse piattaforme arcade, anziché rappresentare una singola scheda arcade.
+
+Adatta i controlli e l’hardware specifici delle cabine alle periferiche PC standard e applica correzioni di compatibilità specifiche per ciascun gioco. I dispositivi di input supportati includono tastiere, mouse, gamepad, joystick e volanti.
+
+Caratteristiche tecniche:
+&#160;&#160;&#160;&#160; - Piattaforma host: PC; i requisiti hardware variano in base al gioco
+&#160;&#160;&#160;&#160; - Dispositivi di input: tastiera, mouse, gamepad, joystick e volante
+&#160;&#160;&#160;&#160; - Famiglie hardware supportate: Taito Type X, X2 e X3; Examu eX-Board; Namco System ES3 e N2; SEGA Lindbergh, RingEdge, RingWide e ALLS
+
+Giochi principali:
+&#160;&#160;&#160;&#160; - House of the Dead 4 (SEGA Lindbergh, 2005)
+&#160;&#160;&#160;&#160; - After Burner Climax (SEGA Lindbergh Yellow, 2006)
+&#160;&#160;&#160;&#160; - Mario Kart Arcade GP DX (Namco System ES3A, 2013)
+&#160;&#160;&#160;&#160; - STAR WARS: Battle Pod (Namco System ES3X, 2014)
+&#160;&#160;&#160;&#160; - Luigi’s Mansion Arcade (SEGA Nu 1.1, 2015)
+
+TeknoParrot opera nell’ambito della preservazione dei giochi arcade, condiviso con progetti come MAME, concentrandosi sul supporto specifico per ciascun gioco per un’ampia gamma di piattaforme arcade e controlli delle cabine.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">TeknoParrot é uma camada de compatibilidade e um iniciador de jogos arcade que permite executar determinados títulos arcade num PC. Reúne jogos concebidos para várias plataformas arcade, em vez de representar uma única placa arcade.
+
+Adapta os controlos e o hardware específicos das máquinas aos periféricos padrão de PC e aplica correções de compatibilidade próprias de cada jogo. Os dispositivos de entrada compatíveis incluem teclados, ratos, comandos, joysticks e volantes.
+
+Características técnicas:
+&#160;&#160;&#160;&#160; - Plataforma anfitriã: PC; os requisitos de hardware variam conforme o jogo
+&#160;&#160;&#160;&#160; - Dispositivos de entrada: teclado, rato, comando, joystick e volante
+&#160;&#160;&#160;&#160; - Famílias de hardware compatíveis: Taito Type X, X2 e X3; Examu eX-Board; Namco System ES3 e N2; SEGA Lindbergh, RingEdge, RingWide e ALLS
+
+Jogos de destaque:
+&#160;&#160;&#160;&#160; - House of the Dead 4 (SEGA Lindbergh, 2005)
+&#160;&#160;&#160;&#160; - After Burner Climax (SEGA Lindbergh Yellow, 2006)
+&#160;&#160;&#160;&#160; - Mario Kart Arcade GP DX (Namco System ES3A, 2013)
+&#160;&#160;&#160;&#160; - STAR WARS: Battle Pod (Namco System ES3X, 2014)
+&#160;&#160;&#160;&#160; - Luigi’s Mansion Arcade (SEGA Nu 1.1, 2015)
+
+Tal como projetos como o MAME, o TeknoParrot atua na preservação de jogos arcade, com foco na compatibilidade específica de cada jogo com uma ampla variedade de plataformas arcade e controlos de máquinas.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">TeknoParrot — это слой совместимости и программа запуска аркадных игр, позволяющая запускать на ПК отдельные аркадные игры. Она объединяет игры, созданные для разных аркадных платформ, и не представляет собой отдельную аркадную плату.
+
+Программа сопоставляет специфичные для игровых автоматов органы управления и оборудование со стандартными периферийными устройствами ПК, а также применяет исправления совместимости для отдельных игр. Поддерживаются клавиатуры, мыши, геймпады, джойстики и игровые рули.
+
+Технические характеристики:
+&#160;&#160;&#160;&#160; - Хост-платформа: ПК; требования к оборудованию зависят от игры
+&#160;&#160;&#160;&#160; - Устройства ввода: клавиатура, мышь, геймпад, джойстик и игровой руль
+&#160;&#160;&#160;&#160; - Поддерживаемые семейства оборудования: Taito Type X, X2 и X3; Examu eX-Board; Namco System ES3 и N2; SEGA Lindbergh, RingEdge, RingWide и ALLS
+
+Известные игры:
+&#160;&#160;&#160;&#160; - House of the Dead 4 (SEGA Lindbergh, 2005)
+&#160;&#160;&#160;&#160; - After Burner Climax (SEGA Lindbergh Yellow, 2006)
+&#160;&#160;&#160;&#160; - Mario Kart Arcade GP DX (Namco System ES3A, 2013)
+&#160;&#160;&#160;&#160; - STAR WARS: Battle Pod (Namco System ES3X, 2014)
+&#160;&#160;&#160;&#160; - Luigi’s Mansion Arcade (SEGA Nu 1.1, 2015)
+
+TeknoParrot работает в той же области сохранения аркадных игр, что и такие проекты, как MAME, уделяя особое внимание совместимости отдельных игр с широким спектром аркадных платформ и органов управления автоматов.</SystemDescription>
+
+
+</variables>
+</theme>

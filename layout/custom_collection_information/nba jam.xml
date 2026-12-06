@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>NBA Jam</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>NBA Jam is an arcade basketball line built around exaggerated two-on-two play, huge dunks, secret characters, and a loud showman style rather than full NBA simulation. First created by Midway in arcades, it became one of the defining sports series of the 1990s, then passed through Acclaim and later EA, which gave the name a longer afterlife across several distinct eras.
+
+Its key run includes NBA Jam (1993, Arcade / SNES / Genesis / Game Boy / Game Gear / Sega CD), NBA Jam: Tournament Edition (1994, Arcade / SNES / Genesis / Game Gear / PlayStation / Saturn / 32X / Jaguar / PC / Game Boy), NBA Jam Extreme (1996, Arcade / PlayStation / Saturn / Windows), NBA Jam 99 (1998, N64 / Game Boy Color), NBA Jam 2000 (1999, N64), NBA Jam (2003, PS2 / Xbox), NBA Jam (2010, Wii / PS3 / Xbox 360), and NBA Jam: On Fire Edition (2011, PS3 / Xbox 360). The series is most closely associated with the original arcade game and Tournament Edition, while the 2010 revival remains the other major landmark for bringing the formula back to a newer generation.</CustomColDescription>
+
+<CustomColDescription lang="fr">NBA Jam est une série de basket arcade construite autour du deux contre deux exagéré, des dunks spectaculaires, des personnages cachés et d’un style très démonstratif, plutôt que d’une simulation NBA complète. D’abord créée par Midway en arcade, elle est devenue l’une des séries sportives les plus marquantes des années 1990, avant de passer chez Acclaim puis plus tard chez EA, ce qui a prolongé la licence à travers plusieurs périodes distinctes.
+
+Ses principaux épisodes incluent NBA Jam (1993, Arcade / SNES / Genesis / Game Boy / Game Gear / Sega CD), NBA Jam: Tournament Edition (1994, Arcade / SNES / Genesis / Game Gear / PlayStation / Saturn / 32X / Jaguar / PC / Game Boy), NBA Jam Extreme (1996, Arcade / PlayStation / Saturn / Windows), NBA Jam 99 (1998, N64 / Game Boy Color), NBA Jam 2000 (1999, N64), NBA Jam (2003, PS2 / Xbox), NBA Jam (2010, Wii / PS3 / Xbox 360), et NBA Jam: On Fire Edition (2011, PS3 / Xbox 360). La série reste surtout associée au jeu d’arcade original et à Tournament Edition, tandis que le revival de 2010 demeure l’autre grand repère de la licence pour avoir relancé sa formule auprès d’une nouvelle génération.</CustomColDescription>
+
+<CustomColDescription lang="es">NBA Jam es una serie de baloncesto arcade construida en torno al dos contra dos exagerado, mates espectaculares, personajes secretos y un estilo muy llamativo, más que a una simulación completa de la NBA. Creada primero por Midway en los arcades, se convirtió en una de las series deportivas más emblemáticas de los años 1990, antes de pasar por Acclaim y más tarde por EA, lo que dio al nombre una vida más larga a través de varias etapas distintas.
+
+Su recorrido principal incluye NBA Jam (1993, Arcade / SNES / Genesis / Game Boy / Game Gear / Sega CD), NBA Jam: Tournament Edition (1994, Arcade / SNES / Genesis / Game Gear / PlayStation / Saturn / 32X / Jaguar / PC / Game Boy), NBA Jam Extreme (1996, Arcade / PlayStation / Saturn / Windows), NBA Jam 99 (1998, N64 / Game Boy Color), NBA Jam 2000 (1999, N64), NBA Jam (2003, PS2 / Xbox), NBA Jam (2010, Wii / PS3 / Xbox 360), y NBA Jam: On Fire Edition (2011, PS3 / Xbox 360). La serie se asocia sobre todo con el arcade original y con Tournament Edition, mientras que el relanzamiento de 2010 sigue siendo el otro gran hito por devolver la fórmula a una generación más nueva.</CustomColDescription>
+
+<CustomColDescription lang="it">NBA Jam è una serie di basket arcade costruita attorno al due contro due esagerato, alle schiacciate spettacolari, ai personaggi segreti e a uno stile molto vistoso, più che a una simulazione NBA completa. Creata inizialmente da Midway nelle sale giochi, è diventata una delle serie sportive più rappresentative degli anni 1990, per poi passare ad Acclaim e più tardi a EA, dando al nome una vita più lunga attraverso diverse fasi distinte.
+
+Il suo percorso principale comprende NBA Jam (1993, Arcade / SNES / Genesis / Game Boy / Game Gear / Sega CD), NBA Jam: Tournament Edition (1994, Arcade / SNES / Genesis / Game Gear / PlayStation / Saturn / 32X / Jaguar / PC / Game Boy), NBA Jam Extreme (1996, Arcade / PlayStation / Saturn / Windows), NBA Jam 99 (1998, N64 / Game Boy Color), NBA Jam 2000 (1999, N64), NBA Jam (2003, PS2 / Xbox), NBA Jam (2010, Wii / PS3 / Xbox 360), e NBA Jam: On Fire Edition (2011, PS3 / Xbox 360). La serie è soprattutto associata al gioco arcade originale e a Tournament Edition, mentre il rilancio del 2010 resta l’altro grande punto di riferimento per aver riportato la formula a una generazione più recente.</CustomColDescription>
+
+<CustomColDescription lang="pt">NBA Jam é uma série de basquetebol arcade construída em torno de partidas exageradas de dois contra dois, afundanços enormes, personagens secretos e um estilo muito espalhafatoso, em vez de uma simulação completa da NBA. Criada primeiro pela Midway nas arcades, tornou-se uma das séries desportivas mais marcantes dos anos 1990, antes de passar pela Acclaim e mais tarde pela EA, o que deu ao nome uma vida mais longa através de várias fases distintas.
+
+O seu percurso principal inclui NBA Jam (1993, Arcade / SNES / Genesis / Game Boy / Game Gear / Sega CD), NBA Jam: Tournament Edition (1994, Arcade / SNES / Genesis / Game Gear / PlayStation / Saturn / 32X / Jaguar / PC / Game Boy), NBA Jam Extreme (1996, Arcade / PlayStation / Saturn / Windows), NBA Jam 99 (1998, N64 / Game Boy Color), NBA Jam 2000 (1999, N64), NBA Jam (2003, PS2 / Xbox), NBA Jam (2010, Wii / PS3 / Xbox 360), e NBA Jam: On Fire Edition (2011, PS3 / Xbox 360). A série está sobretudo associada ao arcade original e a Tournament Edition, enquanto o relançamento de 2010 continua a ser o outro grande marco por ter trazido a fórmula de volta a uma geração mais recente.</CustomColDescription>
+
+<CustomColDescription lang="de">NBA Jam ist eine Arcade-Basketballreihe, die auf überzeichnetes Zwei-gegen-zwei, gewaltige Dunks, Geheimcharaktere und einen lauten Showstil setzt, statt auf eine vollständige NBA-Simulation. Zuerst von Midway für Spielhallen geschaffen, wurde sie zu einer der prägenden Sportserien der 1990er-Jahre und ging später über Acclaim schließlich auch zu EA, was dem Namen über mehrere klar unterscheidbare Phasen hinweg ein längeres Leben gab.
+
+Zu den wichtigsten Spielen gehören NBA Jam (1993, Arcade / SNES / Genesis / Game Boy / Game Gear / Sega CD), NBA Jam: Tournament Edition (1994, Arcade / SNES / Genesis / Game Gear / PlayStation / Saturn / 32X / Jaguar / PC / Game Boy), NBA Jam Extreme (1996, Arcade / PlayStation / Saturn / Windows), NBA Jam 99 (1998, N64 / Game Boy Color), NBA Jam 2000 (1999, N64), NBA Jam (2003, PS2 / Xbox), NBA Jam (2010, Wii / PS3 / Xbox 360) und NBA Jam: On Fire Edition (2011, PS3 / Xbox 360). Am engsten verbunden ist die Reihe mit dem originalen Arcade-Spiel und Tournament Edition, während das Revival von 2010 als der andere große Meilenstein gilt, weil es die Formel für eine neue Generation zurückbrachte.</CustomColDescription>
+
+<CustomColDescription lang="ru">NBA Jam - это аркадная баскетбольная серия, построенная вокруг преувеличенного формата два на два, огромных данков, секретных персонажей и яркого шоу-стиля, а не вокруг полноценной симуляции NBA. Сначала созданная Midway для аркадных автоматов, она стала одной из определяющих спортивных серий 1990-х, а затем прошла через Acclaim и позже EA, что дало названию более долгую жизнь в нескольких разных эпохах.
+
+Ключевая линейка включает NBA Jam (1993, Arcade / SNES / Genesis / Game Boy / Game Gear / Sega CD), NBA Jam: Tournament Edition (1994, Arcade / SNES / Genesis / Game Gear / PlayStation / Saturn / 32X / Jaguar / PC / Game Boy), NBA Jam Extreme (1996, Arcade / PlayStation / Saturn / Windows), NBA Jam 99 (1998, N64 / Game Boy Color), NBA Jam 2000 (1999, N64), NBA Jam (2003, PS2 / Xbox), NBA Jam (2010, Wii / PS3 / Xbox 360) и NBA Jam: On Fire Edition (2011, PS3 / Xbox 360). Серия в наибольшей степени ассоциируется с оригинальной аркадной игрой и Tournament Edition, тогда как перезапуск 2010 года остаётся другим крупным этапом, вернувшим эту формулу новому поколению игроков.</CustomColDescription>
+
+<CustomColDescription lang="pl">NBA Jam to zręcznościowa seria koszykarska oparta na przesadzonej grze dwóch na dwóch, potężnych wsadach, ukrytych postaciach i głośnym, widowiskowym stylu, a nie na pełnej symulacji NBA. Najpierw stworzona przez Midway do salonów arcade, stała się jedną z najbardziej charakterystycznych serii sportowych lat 1990., a później przeszła przez Acclaim i następnie EA, co dało tej nazwie dłuższe życie w kilku wyraźnie różnych epokach.
+
+Jej najważniejsze odsłony to NBA Jam (1993, Arcade / SNES / Genesis / Game Boy / Game Gear / Sega CD), NBA Jam: Tournament Edition (1994, Arcade / SNES / Genesis / Game Gear / PlayStation / Saturn / 32X / Jaguar / PC / Game Boy), NBA Jam Extreme (1996, Arcade / PlayStation / Saturn / Windows), NBA Jam 99 (1998, N64 / Game Boy Color), NBA Jam 2000 (1999, N64), NBA Jam (2003, PS2 / Xbox), NBA Jam (2010, Wii / PS3 / Xbox 360) oraz NBA Jam: On Fire Edition (2011, PS3 / Xbox 360). Seria jest najmocniej kojarzona z oryginalną grą arcade i Tournament Edition, a odświeżenie z 2010 roku pozostaje drugim wielkim punktem odniesienia za przywrócenie tej formuły nowemu pokoleniu.</CustomColDescription>
+
+<CustomColDescription lang="ja">NBA Jamは、本格的なNBAシミュレーションではなく、誇張された2対2、豪快なダンク、隠しキャラクター、そして派手なショーマン的スタイルを軸にしたアーケードバスケットボールシリーズです。最初はMidwayがアーケードで生み出し、1990年代を代表するスポーツシリーズのひとつとなり、その後はAcclaim、さらにEAへと受け継がれたことで、いくつかの異なる時代をまたいで名前が長く生き残りました。
+
+主な作品にはNBA Jam (1993, Arcade / SNES / Genesis / Game Boy / Game Gear / Sega CD)、NBA Jam: Tournament Edition (1994, Arcade / SNES / Genesis / Game Gear / PlayStation / Saturn / 32X / Jaguar / PC / Game Boy)、NBA Jam Extreme (1996, Arcade / PlayStation / Saturn / Windows)、NBA Jam 99 (1998, N64 / Game Boy Color)、NBA Jam 2000 (1999, N64)、NBA Jam (2003, PS2 / Xbox)、NBA Jam (2010, Wii / PS3 / Xbox 360)、そしてNBA Jam: On Fire Edition (2011, PS3 / Xbox 360)があります。シリーズは特にオリジナルのアーケード版とTournament Editionで最も強く記憶されており、2010年の復活作もこの方式を新しい世代へ戻したもうひとつの大きな節目として残っています。</CustomColDescription>
+
+</variables>
+</theme>

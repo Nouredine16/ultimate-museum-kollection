@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Silkroad</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>UNiCO</CustomColManufacturer>
+
+<CustomColRegion>kr</CustomColRegion>
+
+<CustomColDescription>Silkroad is a fantasy beat 'em up line by UNiCO, rooted in arcade action and loosely inspired by mythic Silk Road settings. It began with The Legend of Silkroad (1999, Arcade), combining side-scrolling combat, magic attacks, and large enemy waves.
+
+It later continued with The Age of Heroes: Silkroad 2 (2000, Arcade), which expanded the formula with new characters, branching action, and a stronger Golden Axe-style feel. Rather than a broad franchise, Silkroad is mainly remembered as a short UNiCO arcade series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Silkroad est une gamme de beat 'em up fantasy par UNiCO, ancrée dans l'action arcade et librement inspirée par un imaginaire lié à la route de la soie. Elle débute avec The Legend of Silkroad (1999, Arcade), mêlant combat à défilement horizontal, attaques magiques et grandes vagues d'ennemis.
+
+Elle se poursuit ensuite avec The Age of Heroes: Silkroad 2 (2000, Arcade), qui développe la formule avec de nouveaux personnages, une action à embranchements et une approche plus marquée à la Golden Axe. Plus qu'une vaste franchise, Silkroad reste surtout connue comme une courte série arcade de UNiCO.</CustomColDescription>
+
+<CustomColDescription lang="es">Silkroad es una línea fantasy beat 'em up de UNiCO, arraigada en la acción arcade e inspirada libremente en un imaginario de la Ruta de la Seda. Comenzó con The Legend of Silkroad (1999, Arcade), combinando combate de desplazamiento lateral, ataques mágicos y grandes oleadas de enemigos.
+
+Más tarde continuó con The Age of Heroes: Silkroad 2 (2000, Arcade), que amplió la fórmula con nuevos personajes, acción con ramificaciones y un estilo más cercano a Golden Axe. Más que una franquicia amplia, Silkroad se recuerda sobre todo como una breve serie arcade de UNiCO.</CustomColDescription>
+
+<CustomColDescription lang="it">Silkroad è una linea fantasy beat 'em up di UNiCO, radicata nell'azione arcade e liberamente ispirata a un immaginario legato alla Via della Seta. Iniziò con The Legend of Silkroad (1999, Arcade), unendo combattimento a scorrimento laterale, attacchi magici e grandi ondate di nemici.
+
+Proseguì poi con The Age of Heroes: Silkroad 2 (2000, Arcade), che ampliò la formula con nuovi personaggi, azione ramificata e un'impronta più vicina a Golden Axe. Più che una vasta franchise, Silkroad è ricordata soprattutto come una breve serie arcade di UNiCO.</CustomColDescription>
+
+<CustomColDescription lang="pt">Silkroad é uma linha fantasy beat 'em up da UNiCO, enraizada na ação arcade e livremente inspirada por um imaginário ligado à Rota da Seda. Começou com The Legend of Silkroad (1999, Arcade), combinando combate de deslocação lateral, ataques mágicos e grandes vagas de inimigos.
+
+Mais tarde continuou com The Age of Heroes: Silkroad 2 (2000, Arcade), que expandiu a fórmula com novas personagens, ação ramificada e uma abordagem mais próxima de Golden Axe. Mais do que uma ampla franquia, Silkroad é lembrada sobretudo como uma curta série arcade da UNiCO.</CustomColDescription>
+
+<CustomColDescription lang="de">Silkroad ist eine Fantasy-Beat-'em-up-Reihe von UNiCO, verwurzelt in Arcade-Action und lose von mythischen Seidenstraßen-Motiven inspiriert. Sie begann mit The Legend of Silkroad (1999, Arcade) und verband Side-Scrolling-Kämpfe, Magieangriffe und große Gegnerwellen.
+
+Später folgte The Age of Heroes: Silkroad 2 (2000, Arcade), das die Formel mit neuen Figuren, verzweigter Action und einem stärkeren Golden-Axe-Gefühl ausbaute. Statt einer großen Franchise ist Silkroad vor allem als kurze Arcade-Reihe von UNiCO in Erinnerung geblieben.</CustomColDescription>
+
+<CustomColDescription lang="ru">Silkroad - это fantasy beat 'em up линейка от UNiCO, основанная на arcade-экшене и свободно вдохновлённая мифическим образом Шёлкового пути. Серия началась с The Legend of Silkroad (1999, Arcade), сочетая сайд-скроллинговые бои, магические атаки и большие волны врагов.
+
+Позже она продолжилась в The Age of Heroes: Silkroad 2 (2000, Arcade), где формула была расширена новыми персонажами, разветвлённым действием и более выраженным духом Golden Axe. Это не широкая франшиза, а прежде всего короткая arcade-серия от UNiCO, которой её и запомнили.</CustomColDescription>
+
+<CustomColDescription lang="pl">Silkroad to fantasy beat 'em up od UNiCO, zakorzeniona w arcade'owej akcji i luźno inspirowana mitycznymi motywami Jedwabnego Szlaku. Zaczęła się od The Legend of Silkroad (1999, Arcade), łącząc walkę z przewijaniem bocznym, magiczne ataki i duże fale przeciwników.
+
+Później doczekała się kontynuacji w The Age of Heroes: Silkroad 2 (2000, Arcade), które rozwinęło formułę o nowych bohaterów, rozgałęzioną akcję i wyraźniejsze skojarzenia z Golden Axe. Zamiast dużej franczyzy, Silkroad zapisało się głównie jako krótka seria arcade od UNiCO.</CustomColDescription>
+
+<CustomColDescription lang="ja">Silkroadは、UNiCOによるfantasy beat 'em up作品群で、arcade actionを土台にしつつ、神話的なシルクロードの世界観をゆるやかに取り入れている。始まりはThe Legend of Silkroad (1999, Arcade)で、横スクロール戦闘、魔法攻撃、大量の敵集団を組み合わせていた。
+
+その後はThe Age of Heroes: Silkroad 2 (2000, Arcade)へ続き、新キャラクター、分岐するアクション、そしてよりGolden Axeに近い感触で方式を広げた。大きなフランチャイズというより、Silkroadは短期間のUNiCO arcadeシリーズとして主に記憶されている。</CustomColDescription>
+
+</variables>
+</theme>

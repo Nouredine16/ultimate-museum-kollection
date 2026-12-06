@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gun &amp; Frontier</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>TAITO</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Gun Frontier is a TAITO shooting series centered on gritty sci-fi western imagery and vertically scrolling arcade action. It began with Gun Frontier (1991) on TAITO F2 System arcade hardware, later reaching Sega Saturn, and is best known for its revolver-shaped ship, gold-rush setting, and harsh difficulty.
+
+Its closest follow-up is Metal Black (1991), developed by much of the same team as "Project Gun Frontier 2" on TAITO F1 System hardware, though its link to the original is loose. Together, the two games are remembered as distinctive TAITO shooters with darker tone and strong arcade identity.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gun Frontier est une série de shoot'em up de TAITO centrée sur une imagerie western sci-fi sombre et une action arcade à défilement vertical. Elle débute avec Gun Frontier (1991) sur hardware arcade TAITO F2 System, puis arrive plus tard sur Sega Saturn, et reste surtout connue pour son vaisseau en forme de revolver, son décor de ruée vers l'or et sa difficulté élevée.
+
+Son suivi le plus proche est Metal Black (1991), développé par une grande partie de la même équipe comme "Project Gun Frontier 2" sur hardware TAITO F1 System, même si son lien avec l'original reste assez lâche. Ensemble, les deux jeux sont retenus comme des shoot'em up TAITO marquants, au ton plus sombre et à la forte identité arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">Gun Frontier es una serie de shooters de TAITO centrada en una imaginería sci-fi western oscura y acción arcade de desplazamiento vertical. Comenzó con Gun Frontier (1991) en hardware arcade TAITO F2 System, más tarde llegó a Sega Saturn, y es recordada sobre todo por su nave con forma de revólver, su ambientación de fiebre del oro y su alta dificultad.
+
+Su continuación más cercana es Metal Black (1991), desarrollado por gran parte del mismo equipo como "Project Gun Frontier 2" en hardware TAITO F1 System, aunque su vínculo con el original es bastante suelto. Juntos, ambos juegos son recordados como shooters distintivos de TAITO, con un tono más oscuro y una fuerte identidad arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">Gun Frontier è una serie di shooter di TAITO incentrata su un'immaginario western sci-fi cupo e su azione arcade a scorrimento verticale. Iniziò con Gun Frontier (1991) su hardware arcade TAITO F2 System, arrivò poi su Sega Saturn, ed è ricordata soprattutto per la nave a forma di revolver, l'ambientazione da corsa all'oro e l'elevata difficoltà.
+
+Il seguito più vicino è Metal Black (1991), sviluppato da gran parte dello stesso team come "Project Gun Frontier 2" su hardware TAITO F1 System, anche se il suo legame con l'originale resta piuttosto debole. Insieme, i due giochi sono ricordati come shooter TAITO distintivi, dal tono più cupo e dalla forte identità arcade.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gun Frontier é uma série de shooters da TAITO centrada em uma estética sci-fi western sombria e ação arcade de rolagem vertical. Começou com Gun Frontier (1991) no hardware arcade TAITO F2 System, mais tarde chegou ao Sega Saturn, e é mais lembrada por sua nave em forma de revólver, ambientação de corrida do ouro e dificuldade elevada.
+
+Seu seguimento mais próximo é Metal Black (1991), desenvolvido por boa parte da mesma equipe como "Project Gun Frontier 2" no hardware TAITO F1 System, embora sua ligação com o original seja solta. Juntos, os dois jogos são lembrados como shooters marcantes da TAITO, com tom mais sombrio e forte identidade arcade.</CustomColDescription>
+
+<CustomColDescription lang="de">Gun Frontier ist eine Shooter-Reihe von TAITO, die auf düstere Sci-Fi-Western-Bilder und vertikal scrollende Arcade-Action setzt. Sie begann mit Gun Frontier (1991) auf der Arcade-Hardware TAITO F2 System, erschien später auch für Sega Saturn und ist vor allem für ihr revolverförmiges Schiff, ihr Goldrausch-Szenario und ihren hohen Schwierigkeitsgrad bekannt.
+
+Der engste Nachfolger ist Metal Black (1991), das von einem großen Teil desselben Teams als "Project Gun Frontier 2" auf TAITO F1 System-Hardware entwickelt wurde, auch wenn die Verbindung zum Original eher lose ist. Zusammen gelten die beiden Spiele als markante TAITO-Shooter mit düsterem Ton und starker Arcade-Identität.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gun Frontier - это серия шутеров TAITO, построенная вокруг мрачной sci-fi western эстетики и вертикального arcade-экшена. Серия началась с Gun Frontier (1991) на arcade hardware TAITO F2 System, позже добралась до Sega Saturn и больше всего запомнилась кораблем в форме револьвера, атмосферой золотой лихорадки и высокой сложностью.
+
+Наиболее близким продолжением считается Metal Black (1991), созданная большей частью той же команды как "Project Gun Frontier 2" на hardware TAITO F1 System, хотя связь с оригиналом остается довольно условной. Вместе эти две игры помнят как самобытные шутеры TAITO с более мрачным тоном и сильной arcade-идентичностью.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gun Frontier to seria shooterów firmy TAITO, oparta na mrocznej stylistyce sci-fi western i pionowo przewijanej akcji arcade. Zaczęła się od Gun Frontier (1991) na arcade hardware TAITO F2 System, później trafiła także na Sega Saturn i najlepiej jest pamiętana dzięki statkowi w kształcie rewolweru, scenerii gorączki złota i wysokiemu poziomowi trudności.
+
+Najbliższą kontynuacją jest Metal Black (1991), stworzone przez dużą część tego samego zespołu jako "Project Gun Frontier 2" na hardware TAITO F1 System, choć jego związek z oryginałem pozostaje luźny. Razem te dwie gry są pamiętane jako charakterystyczne shootery TAITO o mroczniejszym tonie i silnej tożsamości arcade.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gun Frontier は、荒々しい Sci-Fi Western の世界観と縦スクロールの Arcade Action を軸にした TAITO のシューティングシリーズである。始まりは TAITO F2 System 基板の Gun Frontier (1991) で、その後 Sega Saturn にも移植され、リボルバー型の自機、ゴールドラッシュ風の舞台、そして高い難易度でよく知られている。
+
+最も近い続編にあたるのは Metal Black (1991) で、同じスタッフの多くが "Project Gun Frontier 2" として TAITO F1 System 基板向けに開発した作品だが、オリジナルとのつながりは緩い。2作あわせて、よりダークな雰囲気と強い arcade 色を持つ個性的な TAITO シューティングとして記憶されている。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Nazoler Land</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Sunsoft</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Nazoler Land is a small Sunsoft collection built around puzzle, quiz, maze, and mini-game content rather than a single recurring gameplay formula or character-driven series. Released only on the Famicom Disk System, it was framed as a “magazine disk” line, which gave the collection a more experimental and variety-based identity than most standard Sunsoft releases of the period.
+
+Its core run covers Nazoler Land Soukan Gou (1987, Famicom Disk System), Nazoler Land Dai 2 Gou (1987, Famicom Disk System), Nazoler Land Special!! Quiz Ou wo Sagase (1987, Famicom Disk System), and Nazoler Land Dai 3 Gou (1988, Famicom Disk System). The series remains mostly notable as one of Sunsoft’s early Disk System curiosities, with each release mixing several short game types into a single package instead of building around one main title.</CustomColDescription>
+
+<CustomColDescription lang="fr">Nazoler Land est une petite collection de Sunsoft construite autour de jeux de réflexion, de quiz, de labyrinthe et de mini-jeux, plutôt qu’autour d’une formule de gameplay unique ou d’une série centrée sur un personnage. Sortie uniquement sur Famicom Disk System, elle était présentée comme une gamme de “magazine disks”, ce qui lui donnait une identité plus expérimentale et variée que la plupart des productions standard de Sunsoft à cette époque.
+
+Son noyau principal comprend Nazoler Land Soukan Gou (1987, Famicom Disk System), Nazoler Land Dai 2 Gou (1987, Famicom Disk System), Nazoler Land Special!! Quiz Ou wo Sagase (1987, Famicom Disk System) et Nazoler Land Dai 3 Gou (1988, Famicom Disk System). La série reste surtout connue comme l’une des curiosités du début de l’ère Disk System chez Sunsoft, chaque épisode réunissant plusieurs petits types de jeux dans un même ensemble au lieu de reposer sur un titre principal unique.</CustomColDescription>
+
+<CustomColDescription lang="es">Nazoler Land es una pequeña colección de Sunsoft construida en torno a juegos de puzles, concursos, laberintos y minijuegos, más que a una sola fórmula jugable recurrente o a una serie centrada en personajes. Lanzada solo en Famicom Disk System, fue planteada como una línea de “magazine disks”, lo que dio a la colección una identidad más experimental y variada que la mayoría de los lanzamientos estándar de Sunsoft en ese periodo.
+
+Su recorrido principal incluye Nazoler Land Soukan Gou (1987, Famicom Disk System), Nazoler Land Dai 2 Gou (1987, Famicom Disk System), Nazoler Land Special!! Quiz Ou wo Sagase (1987, Famicom Disk System) y Nazoler Land Dai 3 Gou (1988, Famicom Disk System). La serie sigue siendo sobre todo recordada como una de las curiosidades tempranas de Sunsoft en Disk System, con cada entrega mezclando varios tipos de juegos cortos en un solo paquete en lugar de construirse alrededor de un título principal.</CustomColDescription>
+
+<CustomColDescription lang="it">Nazoler Land è una piccola raccolta di Sunsoft costruita attorno a contenuti di puzzle, quiz, labirinti e mini-giochi, più che a una formula di gioco ricorrente o a una serie guidata da personaggi. Pubblicata solo su Famicom Disk System, fu presentata come una linea di “magazine disk”, dando alla raccolta un’identità più sperimentale e varia rispetto alla maggior parte delle uscite standard di Sunsoft del periodo.
+
+Il suo nucleo principale comprende Nazoler Land Soukan Gou (1987, Famicom Disk System), Nazoler Land Dai 2 Gou (1987, Famicom Disk System), Nazoler Land Special!! Quiz Ou wo Sagase (1987, Famicom Disk System) e Nazoler Land Dai 3 Gou (1988, Famicom Disk System). La serie resta soprattutto nota come una delle prime curiosità di Sunsoft su Disk System, con ogni uscita che mescola diversi tipi di giochi brevi in un unico pacchetto invece di ruotare attorno a un solo titolo principale.</CustomColDescription>
+
+<CustomColDescription lang="pt">Nazoler Land é uma pequena coleção da Sunsoft construída em torno de conteúdos de puzzle, quiz, labirinto e mini-jogos, em vez de uma única fórmula de jogabilidade recorrente ou de uma série centrada numa personagem. Lançada apenas no Famicom Disk System, foi apresentada como uma linha de “magazine disks”, o que deu à coleção uma identidade mais experimental e variada do que a maioria dos lançamentos padrão da Sunsoft nesse período.
+
+O seu núcleo principal inclui Nazoler Land Soukan Gou (1987, Famicom Disk System), Nazoler Land Dai 2 Gou (1987, Famicom Disk System), Nazoler Land Special!! Quiz Ou wo Sagase (1987, Famicom Disk System) e Nazoler Land Dai 3 Gou (1988, Famicom Disk System). A série continua a ser sobretudo lembrada como uma das curiosidades iniciais da Sunsoft no Disk System, com cada lançamento a misturar vários tipos de jogos curtos num único pacote em vez de se apoiar num título principal.</CustomColDescription>
+
+<CustomColDescription lang="de">Nazoler Land ist eine kleine Sunsoft-Sammlung, die auf Puzzle-, Quiz-, Labyrinth- und Minispiel-Inhalten basiert, statt auf einer einzigen wiederkehrenden Spielmechanik oder einer charaktergetriebenen Reihe. Sie erschien ausschließlich für das Famicom Disk System und wurde als „Magazine Disk“-Reihe aufgebaut, was der Sammlung eine experimentellere und abwechslungsreichere Identität gab als den meisten regulären Sunsoft-Veröffentlichungen dieser Zeit.
+
+Zu ihrem Kernlauf gehören Nazoler Land Soukan Gou (1987, Famicom Disk System), Nazoler Land Dai 2 Gou (1987, Famicom Disk System), Nazoler Land Special!! Quiz Ou wo Sagase (1987, Famicom Disk System) und Nazoler Land Dai 3 Gou (1988, Famicom Disk System). Die Reihe ist heute vor allem als eine frühe Disk-System-Kuriosität von Sunsoft bekannt, wobei jede Veröffentlichung mehrere kurze Spielarten in einem Paket bündelte, statt sich um einen einzelnen Haupttitel aufzubauen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Nazoler Land - это небольшая серия от Sunsoft, построенная вокруг головоломок, викторин, лабиринтов и мини-игр, а не вокруг одной повторяющейся игровой формулы или персонажной франшизы. Она выходила только на Famicom Disk System и подавалась как линейка “magazine disk”, что придало ей более экспериментальный и разнообразный характер по сравнению с большинством стандартных релизов Sunsoft того времени.
+
+Основную линейку составляют Nazoler Land Soukan Gou (1987, Famicom Disk System), Nazoler Land Dai 2 Gou (1987, Famicom Disk System), Nazoler Land Special!! Quiz Ou wo Sagase (1987, Famicom Disk System) и Nazoler Land Dai 3 Gou (1988, Famicom Disk System). Серия в основном запомнилась как одна из ранних любопытных работ Sunsoft для Disk System, где каждый выпуск объединял несколько коротких игровых форматов в одном наборе вместо того, чтобы строиться вокруг одного главного проекта.</CustomColDescription>
+
+<CustomColDescription lang="pl">Nazoler Land to niewielka kolekcja Sunsoft oparta na grach logicznych, quizach, labiryntach i minigrach, a nie na jednej powracającej formule rozgrywki czy serii opartej na postaciach. Wydana wyłącznie na Famicom Disk System, była przedstawiana jako linia „magazine disk”, co nadało jej bardziej eksperymentalny i zróżnicowany charakter niż większości standardowych produkcji Sunsoft z tego okresu.
+
+Jej główny trzon obejmuje Nazoler Land Soukan Gou (1987, Famicom Disk System), Nazoler Land Dai 2 Gou (1987, Famicom Disk System), Nazoler Land Special!! Quiz Ou wo Sagase (1987, Famicom Disk System) oraz Nazoler Land Dai 3 Gou (1988, Famicom Disk System). Seria jest dziś pamiętana głównie jako jedna z wczesnych ciekawostek Sunsoft na Disk System, a każda odsłona łączyła kilka krótkich typów gier w jednym pakiecie zamiast budować całość wokół jednego głównego tytułu.</CustomColDescription>
+
+<CustomColDescription lang="ja">Nazoler Landは、ひとつの定番ゲーム性やキャラクター中心のシリーズではなく、パズル、クイズ、迷路、ミニゲームをまとめた小規模なSunsoftのコレクションです。Famicom Disk System専用で展開され、“magazine disk”路線として作られたことで、当時のSunsoft作品の中でもより実験的でバラエティ色の強い存在になりました。
+
+中心となる作品は、Nazoler Land Soukan Gou (1987, Famicom Disk System)、Nazoler Land Dai 2 Gou (1987, Famicom Disk System)、Nazoler Land Special!! Quiz Ou wo Sagase (1987, Famicom Disk System)、そしてNazoler Land Dai 3 Gou (1988, Famicom Disk System)です。シリーズは、ひとつの主力タイトルに絞るのではなく、毎回いくつもの短いゲームタイプを1本にまとめた、Sunsoft初期のDisk System作品の中でも珍しいラインとして主に知られています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Krusty</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Matt Groening</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Krusty is a small Simpsons-related game line centered on Krusty the Clown, mainly represented by Krusty’s Fun House / Krusty’s Super Fun House (1992) on NES, SNES, Game Boy, Master System, Game Gear, Mega Drive, Amiga and DOS. Rather than a long-running standalone series, it is best known for turning Krusty into the lead of a puzzle-platform game built around guiding rats through trap-filled stages, with a colorful cartoon style and a strong early-1990s Simpsons identity.</CustomColDescription>
+
+<CustomColDescription lang="fr">Krusty est une petite collection de jeux liée aux Simpson et centrée sur Krusty le Clown, principalement représentée par Krusty’s Fun House / Krusty’s Super Fun House (1992) sur NES, SNES, Game Boy, Master System, Game Gear, Mega Drive, Amiga et DOS. Plus qu’une véritable série autonome de longue durée, elle est surtout connue pour faire de Krusty le personnage principal d’un puzzle-platformer fondé sur l’idée de guider des rats à travers des pièges, avec un style cartoon coloré et une identité très marquée des Simpson du début des années 1990.</CustomColDescription>
+
+<CustomColDescription lang="es">Krusty es una pequeña línea de juegos relacionada con Los Simpson y centrada en Krusty el Payaso, representada sobre todo por Krusty’s Fun House / Krusty’s Super Fun House (1992) en NES, SNES, Game Boy, Master System, Game Gear, Mega Drive, Amiga y DOS. Más que una serie independiente de larga duración, se la recuerda sobre todo por convertir a Krusty en el protagonista de un juego de puzles y plataformas basado en guiar ratas a través de niveles llenos de trampas, con un estilo caricaturesco colorido y una fuerte identidad de Los Simpson de comienzos de los años 1990.</CustomColDescription>
+
+<CustomColDescription lang="it">Krusty è una piccola linea di giochi legata ai Simpson e centrata su Krusty il Clown, rappresentata soprattutto da Krusty’s Fun House / Krusty’s Super Fun House (1992) su NES, SNES, Game Boy, Master System, Game Gear, Mega Drive, Amiga e DOS. Più che una vera serie autonoma di lunga durata, è nota soprattutto per aver reso Krusty il protagonista di un puzzle-platform costruito sull’idea di guidare i topi attraverso livelli pieni di trappole, con uno stile cartoon colorato e una forte identità dei Simpson dei primi anni 1990.</CustomColDescription>
+
+<CustomColDescription lang="pt">Krusty é uma pequena linha de jogos ligada aos Simpsons e centrada em Krusty the Clown, representada principalmente por Krusty’s Fun House / Krusty’s Super Fun House (1992) no NES, SNES, Game Boy, Master System, Game Gear, Mega Drive, Amiga e DOS. Mais do que uma série independente de longa duração, ela é mais conhecida por transformar Krusty no protagonista de um jogo de puzzle-platform baseado em guiar ratos por fases cheias de armadilhas, com um estilo de desenho colorido e uma forte identidade dos Simpsons do início dos anos 1990.</CustomColDescription>
+
+<CustomColDescription lang="de">Krusty ist eine kleine, mit den Simpsons verbundene Spielereihe rund um Krusty den Clown und wird vor allem durch Krusty’s Fun House / Krusty’s Super Fun House (1992) für NES, SNES, Game Boy, Master System, Game Gear, Mega Drive, Amiga und DOS repräsentiert. Statt einer langlebigen eigenständigen Serie ist sie vor allem dafür bekannt, Krusty zur Hauptfigur eines Puzzle-Plattformspiels zu machen, in dem Ratten durch mit Fallen gefüllte Level gelenkt werden, mit farbenfrohem Cartoon-Stil und einer starken Simpsons-Identität der frühen 1990er Jahre.</CustomColDescription>
+
+<CustomColDescription lang="ru">Krusty - это небольшая игровая линия, связанная с The Simpsons и сосредоточенная на Krusty the Clown, главным образом представленная Krusty’s Fun House / Krusty’s Super Fun House (1992) на NES, SNES, Game Boy, Master System, Game Gear, Mega Drive, Amiga и DOS. Это не длинная самостоятельная серия, а скорее известный пример того, как Krusty сделали главным героем puzzle-platform игры, построенной вокруг проведения крыс через уровни с ловушками, с ярким мультяшным стилем и сильной атмосферой Simpsons начала 1990-х годов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Krusty to niewielka linia gier związana z The Simpsons i skupiona na Krustym Klaunie, reprezentowana głównie przez Krusty’s Fun House / Krusty’s Super Fun House (1992) na NES, SNES, Game Boya, Master System, Game Gear, Mega Drive, Amidze i DOS. Zamiast długiej samodzielnej serii, jest ona najbardziej znana z uczynienia Krusty’ego główną postacią gry logiczno-platformowej opartej na prowadzeniu szczurów przez poziomy pełne pułapek, z kolorową kreskówkową oprawą i silną tożsamością Simpsons z początku lat 1990.</CustomColDescription>
+
+<CustomColDescription lang="ja">Krusty は、The Simpsons に関連する小規模なゲームラインで、Krusty the Clown を中心にした作品群として、主に NES、SNES、Game Boy、Master System、Game Gear、Mega Drive、Amiga、DOS の Krusty’s Fun House / Krusty’s Super Fun House (1992) で知られています。長く続いた独立シリーズというより、Krusty を主人公にして、罠だらけのステージでネズミを誘導していく puzzle-platform 作品として記憶されており、色鮮やかなカートゥーン調の作風と 1990 年代前半の Simpsons らしい個性が強く出ています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>SEGA</CustomColName>
+
+<CustomColReleaseDate>1960</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>SEGA is a Japanese game company whose roots go back to Service Games and the 1960 founding of Nihon Goraku Bussan, later becoming SEGA Enterprises. It became a major arcade force with titles such as Periscope (1966, arcade), Monaco GP (1979, arcade), Zaxxon (1982, arcade), Hang-On (1985, arcade), Space Harrier (1985, arcade), Out Run (1986, arcade) and After Burner (1987, arcade).
+
+Its console history includes SG-1000, Master System, Mega Drive, Game Gear, Saturn and Dreamcast, with key releases such as Phantasy Star (1987, Master System), Sonic the Hedgehog (1991, Mega Drive), Streets of Rage (1991, Mega Drive), Virtua Fighter (1993, arcade, Saturn), Nights into Dreams (1996, Saturn), Sakura Wars (1996, Saturn), Shenmue (1999, Dreamcast) and Crazy Taxi (1999, arcade, Dreamcast).
+
+After leaving the console hardware market in 2001, SEGA became a multi-platform publisher while keeping strong arcade and Japanese development roots. Its catalog includes Sonic, Virtua Fighter, Yakuza / Like a Dragon, Phantasy Star, Puyo Puyo, Shining, Total War, Football Manager, Persona, Shin Megami Tensei, Etrian Odyssey, Bayonetta, Valkyria Chronicles, Super Monkey Ball and Hatsune Miku: Project DIVA.
+
+The company merged with Sammy in 2004 to form SEGA Sammy Holdings, linking SEGA's video game, arcade and animation history with Sammy's pachislot business. SEGA later expanded through studios and subsidiaries such as Creative Assembly, Sports Interactive, Atlus, Relic Entertainment before its sale, Two Point Studios and Rovio Entertainment, bringing series like Angry Birds, Total War, Football Manager and Persona into its wider group.
+
+SEGA is also defined by arcade hardware such as System 16, System 32, Model 1, Model 2, Model 3, NAOMI and Lindbergh, which powered many of its most important arcade releases. Its identity mixes blue-sky arcade design, fast action, experimental hardware, character-driven franchises and a long shift from console manufacturer to global publisher.</CustomColDescription>
+
+<CustomColDescription lang="fr">SEGA est une entreprise japonaise de jeux vidéo dont les racines remontent à Service Games et à la fondation de Nihon Goraku Bussan en 1960, devenue ensuite SEGA Enterprises. Elle devient une force majeure de l'arcade avec des titres comme Periscope (1966, arcade), Monaco GP (1979, arcade), Zaxxon (1982, arcade), Hang-On (1985, arcade), Space Harrier (1985, arcade), Out Run (1986, arcade) et After Burner (1987, arcade).
+
+Son histoire console inclut SG-1000, Master System, Mega Drive, Game Gear, Saturn et Dreamcast, avec des sorties clés comme Phantasy Star (1987, Master System), Sonic the Hedgehog (1991, Mega Drive), Streets of Rage (1991, Mega Drive), Virtua Fighter (1993, arcade, Saturn), Nights into Dreams (1996, Saturn), Sakura Wars (1996, Saturn), Shenmue (1999, Dreamcast) et Crazy Taxi (1999, arcade, Dreamcast).
+
+Après avoir quitté le marché du hardware console en 2001, SEGA devient un éditeur multi-plateformes tout en gardant de fortes racines arcade et de développement japonais. Son catalogue inclut Sonic, Virtua Fighter, Yakuza / Like a Dragon, Phantasy Star, Puyo Puyo, Shining, Total War, Football Manager, Persona, Shin Megami Tensei, Etrian Odyssey, Bayonetta, Valkyria Chronicles, Super Monkey Ball et Hatsune Miku: Project DIVA.
+
+L'entreprise fusionne avec Sammy en 2004 pour former SEGA Sammy Holdings, reliant l'histoire jeu vidéo, arcade et animation de SEGA au business pachislot de Sammy. SEGA s'étend ensuite avec des studios et filiales comme Creative Assembly, Sports Interactive, Atlus, Relic Entertainment avant sa vente, Two Point Studios et Rovio Entertainment, apportant des séries comme Angry Birds, Total War, Football Manager et Persona dans son groupe élargi.
+
+SEGA se définit aussi par des hardwares arcade comme System 16, System 32, Model 1, Model 2, Model 3, NAOMI et Lindbergh, qui alimentent beaucoup de ses sorties arcade les plus importantes. Son identité mélange design arcade blue-sky, action rapide, hardware expérimental, franchises fortes en personnages et long passage de constructeur console à éditeur mondial.</CustomColDescription>
+
+<CustomColDescription lang="es">SEGA es una empresa japonesa de videojuegos cuyas raíces se remontan a Service Games y a la fundación de Nihon Goraku Bussan en 1960, que más tarde se convirtió en SEGA Enterprises. Se convirtió en una gran fuerza arcade con títulos como Periscope (1966, arcade), Monaco GP (1979, arcade), Zaxxon (1982, arcade), Hang-On (1985, arcade), Space Harrier (1985, arcade), Out Run (1986, arcade) y After Burner (1987, arcade).
+
+Su historia en consolas incluye SG-1000, Master System, Mega Drive, Game Gear, Saturn y Dreamcast, con lanzamientos clave como Phantasy Star (1987, Master System), Sonic the Hedgehog (1991, Mega Drive), Streets of Rage (1991, Mega Drive), Virtua Fighter (1993, arcade, Saturn), Nights into Dreams (1996, Saturn), Sakura Wars (1996, Saturn), Shenmue (1999, Dreamcast) y Crazy Taxi (1999, arcade, Dreamcast).
+
+Después de abandonar el mercado del hardware de consolas en 2001, SEGA se convirtió en una editora multiplataforma manteniendo fuertes raíces arcade y de desarrollo japonés. Su catálogo incluye Sonic, Virtua Fighter, Yakuza / Like a Dragon, Phantasy Star, Puyo Puyo, Shining, Total War, Football Manager, Persona, Shin Megami Tensei, Etrian Odyssey, Bayonetta, Valkyria Chronicles, Super Monkey Ball y Hatsune Miku: Project DIVA.
+
+La compañía se fusionó con Sammy en 2004 para formar SEGA Sammy Holdings, vinculando la historia de videojuegos, arcade y animación de SEGA con el negocio pachislot de Sammy. SEGA se expandió después mediante estudios y filiales como Creative Assembly, Sports Interactive, Atlus, Relic Entertainment antes de su venta, Two Point Studios y Rovio Entertainment, llevando series como Angry Birds, Total War, Football Manager y Persona a su grupo más amplio.
+
+SEGA también se define por hardware arcade como System 16, System 32, Model 1, Model 2, Model 3, NAOMI y Lindbergh, que impulsaron muchos de sus lanzamientos arcade más importantes. Su identidad mezcla diseño arcade blue-sky, acción rápida, hardware experimental, franquicias centradas en personajes y un largo cambio de fabricante de consolas a editora global.</CustomColDescription>
+
+<CustomColDescription lang="it">SEGA è un'azienda giapponese di videogiochi le cui radici risalgono a Service Games e alla fondazione di Nihon Goraku Bussan nel 1960, poi diventata SEGA Enterprises. Diventa una grande forza arcade con titoli come Periscope (1966, arcade), Monaco GP (1979, arcade), Zaxxon (1982, arcade), Hang-On (1985, arcade), Space Harrier (1985, arcade), Out Run (1986, arcade) e After Burner (1987, arcade).
+
+La sua storia console include SG-1000, Master System, Mega Drive, Game Gear, Saturn e Dreamcast, con uscite chiave come Phantasy Star (1987, Master System), Sonic the Hedgehog (1991, Mega Drive), Streets of Rage (1991, Mega Drive), Virtua Fighter (1993, arcade, Saturn), Nights into Dreams (1996, Saturn), Sakura Wars (1996, Saturn), Shenmue (1999, Dreamcast) e Crazy Taxi (1999, arcade, Dreamcast).
+
+Dopo l'uscita dal mercato hardware console nel 2001, SEGA diventa un publisher multipiattaforma mantenendo forti radici arcade e di sviluppo giapponese. Il suo catalogo include Sonic, Virtua Fighter, Yakuza / Like a Dragon, Phantasy Star, Puyo Puyo, Shining, Total War, Football Manager, Persona, Shin Megami Tensei, Etrian Odyssey, Bayonetta, Valkyria Chronicles, Super Monkey Ball e Hatsune Miku: Project DIVA.
+
+L'azienda si fonde con Sammy nel 2004 per formare SEGA Sammy Holdings, collegando la storia videoludica, arcade e animata di SEGA al business pachislot di Sammy. SEGA si espande poi attraverso studi e sussidiarie come Creative Assembly, Sports Interactive, Atlus, Relic Entertainment prima della sua vendita, Two Point Studios e Rovio Entertainment, portando serie come Angry Birds, Total War, Football Manager e Persona nel suo gruppo più ampio.
+
+SEGA è definita anche da hardware arcade come System 16, System 32, Model 1, Model 2, Model 3, NAOMI e Lindbergh, che hanno alimentato molte delle sue uscite arcade più importanti. La sua identità mescola design arcade blue-sky, azione rapida, hardware sperimentale, franchise basate sui personaggi e un lungo passaggio da produttore di console a publisher globale.</CustomColDescription>
+
+<CustomColDescription lang="pt">SEGA é uma empresa japonesa de videojogos cujas raízes remontam à Service Games e à fundação da Nihon Goraku Bussan em 1960, mais tarde transformada em SEGA Enterprises. Tornou-se uma grande força arcade com títulos como Periscope (1966, arcade), Monaco GP (1979, arcade), Zaxxon (1982, arcade), Hang-On (1985, arcade), Space Harrier (1985, arcade), Out Run (1986, arcade) e After Burner (1987, arcade).
+
+A sua história nas consolas inclui SG-1000, Master System, Mega Drive, Game Gear, Saturn e Dreamcast, com lançamentos-chave como Phantasy Star (1987, Master System), Sonic the Hedgehog (1991, Mega Drive), Streets of Rage (1991, Mega Drive), Virtua Fighter (1993, arcade, Saturn), Nights into Dreams (1996, Saturn), Sakura Wars (1996, Saturn), Shenmue (1999, Dreamcast) e Crazy Taxi (1999, arcade, Dreamcast).
+
+Depois de deixar o mercado de hardware de consolas em 2001, a SEGA tornou-se uma editora multiplataforma mantendo fortes raízes arcade e de desenvolvimento japonês. O seu catálogo inclui Sonic, Virtua Fighter, Yakuza / Like a Dragon, Phantasy Star, Puyo Puyo, Shining, Total War, Football Manager, Persona, Shin Megami Tensei, Etrian Odyssey, Bayonetta, Valkyria Chronicles, Super Monkey Ball e Hatsune Miku: Project DIVA.
+
+A empresa fundiu-se com a Sammy em 2004 para formar a SEGA Sammy Holdings, ligando a história de videojogos, arcade e animação da SEGA ao negócio pachislot da Sammy. A SEGA expandiu-se depois através de estúdios e subsidiárias como Creative Assembly, Sports Interactive, Atlus, Relic Entertainment antes da sua venda, Two Point Studios e Rovio Entertainment, trazendo séries como Angry Birds, Total War, Football Manager e Persona para o seu grupo mais amplo.
+
+A SEGA também é definida por hardware arcade como System 16, System 32, Model 1, Model 2, Model 3, NAOMI e Lindbergh, que alimentaram muitos dos seus lançamentos arcade mais importantes. A sua identidade mistura design arcade blue-sky, ação rápida, hardware experimental, franchises centradas em personagens e uma longa transição de fabricante de consolas para editora global.</CustomColDescription>
+
+<CustomColDescription lang="de">SEGA ist ein japanisches Spieleunternehmen, dessen Wurzeln auf Service Games und die Gründung von Nihon Goraku Bussan im Jahr 1960 zurückgehen, später bekannt als SEGA Enterprises. Es wurde zu einer großen Arcade-Kraft mit Titeln wie Periscope (1966, Arcade), Monaco GP (1979, Arcade), Zaxxon (1982, Arcade), Hang-On (1985, Arcade), Space Harrier (1985, Arcade), Out Run (1986, Arcade) und After Burner (1987, Arcade).
+
+Die Konsolengeschichte umfasst SG-1000, Master System, Mega Drive, Game Gear, Saturn und Dreamcast, mit wichtigen Veröffentlichungen wie Phantasy Star (1987, Master System), Sonic the Hedgehog (1991, Mega Drive), Streets of Rage (1991, Mega Drive), Virtua Fighter (1993, Arcade, Saturn), Nights into Dreams (1996, Saturn), Sakura Wars (1996, Saturn), Shenmue (1999, Dreamcast) und Crazy Taxi (1999, Arcade, Dreamcast).
+
+Nach dem Ausstieg aus dem Konsolenhardware-Markt 2001 wurde SEGA ein Multiplattform-Publisher, behielt aber starke Arcade- und japanische Entwicklungswurzeln. Der Katalog umfasst Sonic, Virtua Fighter, Yakuza / Like a Dragon, Phantasy Star, Puyo Puyo, Shining, Total War, Football Manager, Persona, Shin Megami Tensei, Etrian Odyssey, Bayonetta, Valkyria Chronicles, Super Monkey Ball und Hatsune Miku: Project DIVA.
+
+Das Unternehmen fusionierte 2004 mit Sammy zur SEGA Sammy Holdings und verband SEGAs Videospiel-, Arcade- und Animationsgeschichte mit Sammys Pachislot-Geschäft. SEGA expandierte später durch Studios und Tochterunternehmen wie Creative Assembly, Sports Interactive, Atlus, Relic Entertainment vor dessen Verkauf, Two Point Studios und Rovio Entertainment, wodurch Reihen wie Angry Birds, Total War, Football Manager und Persona in die größere Gruppe kamen.
+
+SEGA wird außerdem durch Arcade-Hardware wie System 16, System 32, Model 1, Model 2, Model 3, NAOMI und Lindbergh geprägt, die viele seiner wichtigsten Arcade-Veröffentlichungen antrieben. Seine Identität verbindet Blue-Sky-Arcade-Design, schnelle Action, experimentelle Hardware, charaktergetriebene Franchises und den langen Wandel vom Konsolenhersteller zum globalen Publisher.</CustomColDescription>
+
+<CustomColDescription lang="ru">SEGA - это японская игровая компания, чьи корни восходят к Service Games и основанию Nihon Goraku Bussan в 1960 году, позже ставшей SEGA Enterprises. Она стала крупной arcade-силой с такими играми, как Periscope (1966, arcade), Monaco GP (1979, arcade), Zaxxon (1982, arcade), Hang-On (1985, arcade), Space Harrier (1985, arcade), Out Run (1986, arcade) и After Burner (1987, arcade).
+
+Ее консольная история включает SG-1000, Master System, Mega Drive, Game Gear, Saturn и Dreamcast, с ключевыми релизами вроде Phantasy Star (1987, Master System), Sonic the Hedgehog (1991, Mega Drive), Streets of Rage (1991, Mega Drive), Virtua Fighter (1993, arcade, Saturn), Nights into Dreams (1996, Saturn), Sakura Wars (1996, Saturn), Shenmue (1999, Dreamcast) и Crazy Taxi (1999, arcade, Dreamcast).
+
+После ухода с рынка console hardware в 2001 году SEGA стала multi-platform publisher, сохранив сильные arcade и японские development roots. Ее каталог включает Sonic, Virtua Fighter, Yakuza / Like a Dragon, Phantasy Star, Puyo Puyo, Shining, Total War, Football Manager, Persona, Shin Megami Tensei, Etrian Odyssey, Bayonetta, Valkyria Chronicles, Super Monkey Ball и Hatsune Miku: Project DIVA.
+
+Компания слилась с Sammy в 2004 году, образовав SEGA Sammy Holdings и связав историю SEGA в video game, arcade и animation с pachislot-бизнесом Sammy. Позже SEGA расширилась через studios и subsidiaries, такие как Creative Assembly, Sports Interactive, Atlus, Relic Entertainment до его продажи, Two Point Studios и Rovio Entertainment, введя series вроде Angry Birds, Total War, Football Manager и Persona в свою более широкую группу.
+
+SEGA также определяется arcade hardware вроде System 16, System 32, Model 1, Model 2, Model 3, NAOMI и Lindbergh, которые питали многие из ее важнейших arcade releases. Ее идентичность смешивает blue-sky arcade design, fast action, experimental hardware, character-driven franchises и долгий переход от console manufacturer к global publisher.</CustomColDescription>
+
+<CustomColDescription lang="pl">SEGA to japońska firma gier, której korzenie sięgają Service Games i założenia Nihon Goraku Bussan w 1960 roku, później znanej jako SEGA Enterprises. Stała się dużą siłą arcade dzięki tytułom takim jak Periscope (1966, arcade), Monaco GP (1979, arcade), Zaxxon (1982, arcade), Hang-On (1985, arcade), Space Harrier (1985, arcade), Out Run (1986, arcade) i After Burner (1987, arcade).
+
+Jej historia konsol obejmuje SG-1000, Master System, Mega Drive, Game Gear, Saturn i Dreamcast, z kluczowymi wydaniami takimi jak Phantasy Star (1987, Master System), Sonic the Hedgehog (1991, Mega Drive), Streets of Rage (1991, Mega Drive), Virtua Fighter (1993, arcade, Saturn), Nights into Dreams (1996, Saturn), Sakura Wars (1996, Saturn), Shenmue (1999, Dreamcast) i Crazy Taxi (1999, arcade, Dreamcast).
+
+Po opuszczeniu rynku console hardware w 2001 roku SEGA stała się multi-platform publisher, zachowując silne arcade i japońskie development roots. Jej katalog obejmuje Sonic, Virtua Fighter, Yakuza / Like a Dragon, Phantasy Star, Puyo Puyo, Shining, Total War, Football Manager, Persona, Shin Megami Tensei, Etrian Odyssey, Bayonetta, Valkyria Chronicles, Super Monkey Ball i Hatsune Miku: Project DIVA.
+
+Firma połączyła się z Sammy w 2004 roku, tworząc SEGA Sammy Holdings i łącząc historię SEGA w video game, arcade i animation z pachislotowym biznesem Sammy. SEGA później rozszerzyła się przez studios i subsidiaries takie jak Creative Assembly, Sports Interactive, Atlus, Relic Entertainment przed sprzedażą, Two Point Studios i Rovio Entertainment, wprowadzając series takie jak Angry Birds, Total War, Football Manager i Persona do szerszej grupy.
+
+SEGA jest także definiowana przez arcade hardware takie jak System 16, System 32, Model 1, Model 2, Model 3, NAOMI i Lindbergh, które napędzały wiele jej najważniejszych arcade releases. Jej tożsamość łączy blue-sky arcade design, fast action, experimental hardware, character-driven franchises i długie przejście od console manufacturer do global publisher.</CustomColDescription>
+
+<CustomColDescription lang="ja">SEGAは、Service Gamesと1960年設立のNihon Goraku Bussanにルーツを持ち、後にSEGA Enterprisesとなった日本のゲーム会社である。Periscope (1966, arcade)、Monaco GP (1979, arcade)、Zaxxon (1982, arcade)、Hang-On (1985, arcade)、Space Harrier (1985, arcade)、Out Run (1986, arcade)、After Burner (1987, arcade)などで、arcadeの大きな存在となった。
+
+コンソールの歴史にはSG-1000、Master System、Mega Drive、Game Gear、Saturn、Dreamcastがあり、Phantasy Star (1987, Master System)、Sonic the Hedgehog (1991, Mega Drive)、Streets of Rage (1991, Mega Drive)、Virtua Fighter (1993, arcade, Saturn)、Nights into Dreams (1996, Saturn)、Sakura Wars (1996, Saturn)、Shenmue (1999, Dreamcast)、Crazy Taxi (1999, arcade, Dreamcast)などの主要作がある。
+
+2001年にconsole hardware市場から離れた後、SEGAは強いarcadeと日本のdevelopment rootsを保ちながらmulti-platform publisherとなった。カタログにはSonic、Virtua Fighter、Yakuza / Like a Dragon、Phantasy Star、Puyo Puyo、Shining、Total War、Football Manager、Persona、Shin Megami Tensei、Etrian Odyssey、Bayonetta、Valkyria Chronicles、Super Monkey Ball、Hatsune Miku: Project DIVAが含まれる。
+
+同社は2004年にSammyと合併してSEGA Sammy Holdingsを形成し、SEGAのvideo game、arcade、animationの歴史をSammyのpachislot事業と結びつけた。SEGAはその後、Creative Assembly、Sports Interactive、Atlus、売却前のRelic Entertainment、Two Point Studios、Rovio Entertainmentなどのstudiosとsubsidiariesを通じて拡大し、Angry Birds、Total War、Football Manager、Personaなどのseriesをより広いグループに加えた。
+
+SEGAはSystem 16、System 32、Model 1、Model 2、Model 3、NAOMI、Lindberghといったarcade hardwareによっても定義され、多くの重要なarcade releasesを支えた。その個性は、blue-sky arcade design、fast action、experimental hardware、character-driven franchises、そしてconsole manufacturerからglobal publisherへの長い転換を組み合わせている。</CustomColDescription>
+
+</variables>
+</theme>

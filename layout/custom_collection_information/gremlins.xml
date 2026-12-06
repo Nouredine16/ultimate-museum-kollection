@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gremlins</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Warner Bros.</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Gremlins is a game collection based on the 1984 film and its sequel, spread across a few distinct adaptations rather than one long standalone series. The best-known titles are Gremlins (1984) on Atari 2600, and Gremlins 2: The New Batch (1990) on NES, Game Boy, Amiga, Atari ST, Commodore 64, DOS, MSX, Amstrad CPC and ZX Spectrum, which remains the main video game branch of the license.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gremlins est une collection de jeux basée sur le film de 1984 et sa suite, répartie entre quelques adaptations distinctes plutôt qu'une longue série vidéoludique autonome. Les titres les plus connus sont Gremlins (1984) sur Atari 2600, et Gremlins 2: The New Batch (1990) sur NES, Game Boy, Amiga, Atari ST, Commodore 64, DOS, MSX, Amstrad CPC et ZX Spectrum, qui reste la principale branche vidéoludique de la licence.</CustomColDescription>
+
+<CustomColDescription lang="es">Gremlins es una colección de juegos basada en la película de 1984 y su secuela, repartida entre varias adaptaciones distintas más que en una larga serie independiente de videojuegos. Las entregas más conocidas son Gremlins (1984) en Atari 2600, y Gremlins 2: The New Batch (1990) en NES, Game Boy, Amiga, Atari ST, Commodore 64, DOS, MSX, Amstrad CPC y ZX Spectrum, que sigue siendo la principal rama de videojuegos de la licencia.</CustomColDescription>
+
+<CustomColDescription lang="it">Gremlins è una raccolta di giochi basata sul film del 1984 e sul suo seguito, distribuita tra alcuni adattamenti distinti più che in una lunga serie videoludica autonoma. I titoli più noti sono Gremlins (1984) su Atari 2600, e Gremlins 2: The New Batch (1990) su NES, Game Boy, Amiga, Atari ST, Commodore 64, DOS, MSX, Amstrad CPC e ZX Spectrum, che resta il principale ramo videoludico della licenza.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gremlins é uma coleção de jogos baseada no filme de 1984 e na sua sequela, espalhada por algumas adaptações distintas em vez de uma longa série autónoma de videojogos. Os títulos mais conhecidos são Gremlins (1984) na Atari 2600, e Gremlins 2: The New Batch (1990) na NES, Game Boy, Amiga, Atari ST, Commodore 64, DOS, MSX, Amstrad CPC e ZX Spectrum, que continua a ser o principal ramo de videojogos da licença.</CustomColDescription>
+
+<CustomColDescription lang="de">Gremlins ist eine Spielesammlung auf Basis des Films von 1984 und seiner Fortsetzung, verteilt auf einige unterschiedliche Adaptionen statt auf eine lange eigenständige Videospielreihe. Die bekanntesten Titel sind Gremlins (1984) auf Atari 2600 und Gremlins 2: The New Batch (1990) auf NES, Game Boy, Amiga, Atari ST, Commodore 64, DOS, MSX, Amstrad CPC und ZX Spectrum, das bis heute den wichtigsten Videospielzweig der Lizenz bildet.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gremlins - это игровая коллекция, основанная на фильме 1984 года и его продолжении, состоящая из нескольких отдельных адаптаций, а не одной длинной самостоятельной серии. Самые известные игры - Gremlins (1984) для Atari 2600 и Gremlins 2: The New Batch (1990) для NES, Game Boy, Amiga, Atari ST, Commodore 64, DOS, MSX, Amstrad CPC и ZX Spectrum, которая остаётся основной видеоигровой ветвью этой лицензии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gremlins to kolekcja gier oparta na filmie z 1984 roku i jego sequelu, rozłożona na kilka odrębnych adaptacji zamiast jednej długiej, samodzielnej serii gier. Najbardziej znane tytuły to Gremlins (1984) na Atari 2600 oraz Gremlins 2: The New Batch (1990) na NES, Game Boy, Amiga, Atari ST, Commodore 64, DOS, MSX, Amstrad CPC i ZX Spectrum, które pozostaje główną grową gałęzią tej licencji.</CustomColDescription>
+
+<CustomColDescription lang="nl">Gremlins is een gamecollectie gebaseerd op de film uit 1984 en het vervolg daarop, verspreid over enkele afzonderlijke adaptaties in plaats van één lange zelfstandige gamereeks. De bekendste titels zijn Gremlins (1984) op Atari 2600 en Gremlins 2: The New Batch (1990) op NES, Game Boy, Amiga, Atari ST, Commodore 64, DOS, MSX, Amstrad CPC en ZX Spectrum, dat de belangrijkste gamevertakking van de licentie blijft.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gremlinsは、1984年の映画とその続編をもとにしたゲームコレクションで、長く続く独立シリーズというより、いくつかの個別Adaptationに分かれて展開された作品群です。代表的なタイトルは、Atari 2600のGremlins (1984) と、NES、Game Boy、Amiga、Atari ST、Commodore 64、DOS、MSX、Amstrad CPC、ZX Spectrumで展開されたGremlins 2: The New Batch (1990) で、こちらがライセンスの主なゲーム系統として知られています。</CustomColDescription>
+
+</variables>
+</theme>

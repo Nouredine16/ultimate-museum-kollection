@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Crackin' DJ</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Crackin' DJ is a SEGA arcade rhythm game series beginning with Crackin' DJ (2000, Arcade – Sega Naomi). Using two rotating turntables and a crossfader, players perform DJ-style mixes by scratching, cutting and switching between tracks in time with on-screen cues.
+
+Crackin' DJ Part 2 (2001, Arcade – Sega Naomi) expanded the concept with 22 tracks, additional difficulty levels and more complex mixing patterns while retaining the distinctive dual-turntable and crossfader control system.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Crackin' DJ est une série de jeux de rythme d'arcade de SEGA débutant avec Crackin' DJ (2000, Arcade – Sega Naomi). À l'aide de deux platines rotatives et d'un crossfader, les joueurs réalisent des mixages de DJ en scratchant, en effectuant des coupures et en passant d'une piste à l'autre au rythme des indications affichées à l'écran.
+
+Crackin' DJ Part 2 (2001, Arcade – Sega Naomi) a enrichi le concept avec 22 morceaux, des niveaux de difficulté supplémentaires et des séquences de mixage plus complexes, tout en conservant son système de contrôle distinctif à deux platines et crossfader.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Crackin' DJ es una serie de juegos de ritmo para arcade de SEGA que comenzó con Crackin' DJ (2000, Arcade – Sega Naomi). Utilizando dos platos giratorios y un crossfader, los jugadores realizan mezclas al estilo DJ haciendo scratch, cortes y cambiando entre pistas al ritmo de las indicaciones en pantalla.
+
+Crackin' DJ Part 2 (2001, Arcade – Sega Naomi) amplió el concepto con 22 pistas, niveles de dificultad adicionales y patrones de mezcla más complejos, manteniendo el característico sistema de control con dos platos y crossfader.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Crackin' DJ è una serie di giochi ritmici arcade di SEGA iniziata con Crackin' DJ (2000, Arcade – Sega Naomi). Utilizzando due giradischi rotanti e un crossfader, i giocatori eseguono mix in stile DJ facendo scratch, tagli e passando da una traccia all'altra seguendo le indicazioni sullo schermo.
+
+Crackin' DJ Part 2 (2001, Arcade – Sega Naomi) ampliò il concetto con 22 tracce, livelli di difficoltà aggiuntivi e sequenze di mixaggio più complesse, mantenendo il caratteristico sistema di controllo con due giradischi e crossfader.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Crackin' DJ é uma série de jogos de ritmo para arcade da SEGA iniciada com Crackin' DJ (2000, Arcade – Sega Naomi). Utilizando dois gira-discos rotativos e um crossfader, os jogadores realizam misturas ao estilo DJ fazendo scratch, cortes e alternando entre faixas ao ritmo das indicações apresentadas no ecrã.
+
+Crackin' DJ Part 2 (2001, Arcade – Sega Naomi) expandiu o conceito com 22 faixas, níveis de dificuldade adicionais e padrões de mistura mais complexos, mantendo o distintivo sistema de controlo com dois gira-discos e crossfader.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Crackin' DJ ist eine Arcade-Rhythmusspielserie von SEGA, die mit Crackin' DJ (2000, Arcade – Sega Naomi) begann. Mit zwei drehbaren Plattentellern und einem Crossfader erstellen die Spieler DJ-Mixe, indem sie scratchen, Cuts ausführen und im Rhythmus der Bildschirmanweisungen zwischen den Tracks wechseln.
+
+Crackin' DJ Part 2 (2001, Arcade – Sega Naomi) erweiterte das Konzept um 22 Tracks, zusätzliche Schwierigkeitsstufen und komplexere Mixmuster, behielt dabei aber das charakteristische Steuerungssystem mit zwei Plattentellern und Crossfader bei.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Crackin' DJ — серия аркадных ритм-игр от SEGA, начавшаяся с Crackin' DJ (2000, Arcade – Sega Naomi). Используя две вращающиеся вертушки и кроссфейдер, игроки создают DJ-миксы, выполняя скретчи, резкие переключения и переходы между композициями в соответствии с подсказками на экране.
+
+Crackin' DJ Part 2 (2001, Arcade – Sega Naomi) расширила концепцию, добавив 22 композиции, дополнительные уровни сложности и более сложные схемы микширования, сохранив характерную систему управления с двумя вертушками и кроссфейдером.</CustomColDescription>
+
+
+</variables>
+</theme>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Test Drive</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Accolade</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Test Drive is Accolade’s long-running racing line, built around licensed cars, road traffic and shifting formats from exotic road races to open-world driving. Its foundation is Test Drive (1987, Amiga, Atari ST, C64, DOS, Apple II, PC-98), Test Drive II: The Duel (1989, Amiga, Atari ST, C64, DOS) and Test Drive III: The Passion (1990, Amiga, Atari ST, DOS).
+
+The series later split into major sub-lines with Test Drive: Off-Road (1997, Windows, PlayStation), Test Drive 4 (1997, PlayStation, Windows), Test Drive Le Mans (2000, Dreamcast, PlayStation, Windows) and Test Drive Off-Road Wide Open / Test Drive Off-Road 3 (2000, PS2, Windows). These games broadened the brand from highway supercars to off-road racing and endurance themes.
+
+Its biggest reinvention came with Test Drive Unlimited (2006, Xbox 360, Windows, PS2, PSP) and Test Drive Unlimited 2 (2011, PS3, Xbox 360, Windows), which turned the series toward open-world driving, lifestyle presentation and online play. The modern line later returned with Test Drive Unlimited Solar Crown (2024, PS5, Xbox Series X|S, Switch, Windows).</CustomColDescription>
+
+<CustomColDescription lang="fr">Test Drive est la longue série de course d’Accolade, construite autour de voitures sous licence, du trafic routier et de formats changeants allant des courses exotiques sur route à la conduite en monde ouvert. Sa base repose sur Test Drive (1987, Amiga, Atari ST, C64, DOS, Apple II, PC-98), Test Drive II: The Duel (1989, Amiga, Atari ST, C64, DOS) et Test Drive III: The Passion (1990, Amiga, Atari ST, DOS).
+
+La série s’est ensuite divisée en grandes sous-branches avec Test Drive: Off-Road (1997, Windows, PlayStation), Test Drive 4 (1997, PlayStation, Windows), Test Drive Le Mans (2000, Dreamcast, PlayStation, Windows) et Test Drive Off-Road Wide Open / Test Drive Off-Road 3 (2000, PS2, Windows). Ces jeux ont élargi la marque des supercars sur route vers le hors-piste et l’endurance.
+
+Sa plus grande réinvention est venue avec Test Drive Unlimited (2006, Xbox 360, Windows, PS2, PSP) et Test Drive Unlimited 2 (2011, PS3, Xbox 360, Windows), qui ont orienté la série vers la conduite en monde ouvert, une mise en scène lifestyle et le jeu en ligne. La ligne moderne est ensuite revenue avec Test Drive Unlimited Solar Crown (2024, PS5, Xbox Series X|S, Switch, Windows).</CustomColDescription>
+
+<CustomColDescription lang="es">Test Drive es la larga serie de carreras de Accolade, construida alrededor de coches con licencia, tráfico en carretera y formatos cambiantes que van desde carreras exóticas por carretera hasta conducción en mundo abierto. Su base la forman Test Drive (1987, Amiga, Atari ST, C64, DOS, Apple II, PC-98), Test Drive II: The Duel (1989, Amiga, Atari ST, C64, DOS) y Test Drive III: The Passion (1990, Amiga, Atari ST, DOS).
+
+La serie se dividió después en grandes sublíneas con Test Drive: Off-Road (1997, Windows, PlayStation), Test Drive 4 (1997, PlayStation, Windows), Test Drive Le Mans (2000, Dreamcast, PlayStation, Windows) y Test Drive Off-Road Wide Open / Test Drive Off-Road 3 (2000, PS2, Windows). Estos juegos ampliaron la marca desde los superdeportivos en carretera hacia el off-road y la resistencia.
+
+Su mayor reinvención llegó con Test Drive Unlimited (2006, Xbox 360, Windows, PS2, PSP) y Test Drive Unlimited 2 (2011, PS3, Xbox 360, Windows), que orientaron la serie hacia la conducción en mundo abierto, la presentación de estilo de vida y el juego en línea. La línea moderna volvió después con Test Drive Unlimited Solar Crown (2024, PS5, Xbox Series X|S, Switch, Windows).</CustomColDescription>
+
+<CustomColDescription lang="it">Test Drive è la lunga serie di corse di Accolade, costruita attorno a vetture su licenza, traffico stradale e formati mutevoli che vanno dalle corse esotiche su strada alla guida open world. Le sue basi sono Test Drive (1987, Amiga, Atari ST, C64, DOS, Apple II, PC-98), Test Drive II: The Duel (1989, Amiga, Atari ST, C64, DOS) e Test Drive III: The Passion (1990, Amiga, Atari ST, DOS).
+
+La serie si divise poi in grandi sotto-linee con Test Drive: Off-Road (1997, Windows, PlayStation), Test Drive 4 (1997, PlayStation, Windows), Test Drive Le Mans (2000, Dreamcast, PlayStation, Windows) e Test Drive Off-Road Wide Open / Test Drive Off-Road 3 (2000, PS2, Windows). Questi giochi ampliarono il marchio dalle supercar su strada alle corse off-road e ai temi endurance.
+
+La sua più grande reinvenzione arrivò con Test Drive Unlimited (2006, Xbox 360, Windows, PS2, PSP) e Test Drive Unlimited 2 (2011, PS3, Xbox 360, Windows), che portarono la serie verso la guida open world, una presentazione lifestyle e il gioco online. La linea moderna è poi tornata con Test Drive Unlimited Solar Crown (2024, PS5, Xbox Series X|S, Switch, Windows).</CustomColDescription>
+
+<CustomColDescription lang="pt">Test Drive é a longa série de corridas da Accolade, construída em torno de carros licenciados, trânsito rodoviário e formatos em mudança, desde corridas exóticas em estrada até condução em mundo aberto. A sua base é formada por Test Drive (1987, Amiga, Atari ST, C64, DOS, Apple II, PC-98), Test Drive II: The Duel (1989, Amiga, Atari ST, C64, DOS) e Test Drive III: The Passion (1990, Amiga, Atari ST, DOS).
+
+A série dividiu-se depois em grandes sublinhas com Test Drive: Off-Road (1997, Windows, PlayStation), Test Drive 4 (1997, PlayStation, Windows), Test Drive Le Mans (2000, Dreamcast, PlayStation, Windows) e Test Drive Off-Road Wide Open / Test Drive Off-Road 3 (2000, PS2, Windows). Estes jogos alargaram a marca dos supercarros de estrada para as corridas off-road e os temas de endurance.
+
+A sua maior reinvenção chegou com Test Drive Unlimited (2006, Xbox 360, Windows, PS2, PSP) e Test Drive Unlimited 2 (2011, PS3, Xbox 360, Windows), que levaram a série para a condução em mundo aberto, uma apresentação lifestyle e o jogo online. A linha moderna regressou depois com Test Drive Unlimited Solar Crown (2024, PS5, Xbox Series X|S, Switch, Windows).</CustomColDescription>
+
+<CustomColDescription lang="de">Test Drive ist Accolades langlebige Rennspielreihe, aufgebaut auf lizenzierten Autos, Straßenverkehr und wechselnden Formaten von exotischen Straßenrennen bis hin zu Open-World-Fahren. Ihr Fundament bilden Test Drive (1987, Amiga, Atari ST, C64, DOS, Apple II, PC-98), Test Drive II: The Duel (1989, Amiga, Atari ST, C64, DOS) und Test Drive III: The Passion (1990, Amiga, Atari ST, DOS).
+
+Später teilte sich die Reihe in große Unterlinien mit Test Drive: Off-Road (1997, Windows, PlayStation), Test Drive 4 (1997, PlayStation, Windows), Test Drive Le Mans (2000, Dreamcast, PlayStation, Windows) und Test Drive Off-Road Wide Open / Test Drive Off-Road 3 (2000, PS2, Windows). Diese Spiele erweiterten die Marke von Straßen-Supersportwagen hin zu Offroad-Rennen und Ausdauer-Themen.
+
+Ihre größte Neuerfindung kam mit Test Drive Unlimited (2006, Xbox 360, Windows, PS2, PSP) und Test Drive Unlimited 2 (2011, PS3, Xbox 360, Windows), die die Reihe in Richtung Open-World-Fahren, Lifestyle-Präsentation und Online-Spiel ausrichteten. Die moderne Linie kehrte später mit Test Drive Unlimited Solar Crown (2024, PS5, Xbox Series X|S, Switch, Windows) zurück.</CustomColDescription>
+
+<CustomColDescription lang="ru">Test Drive - это долгая гоночная серия Accolade, построенная вокруг лицензированных автомобилей, дорожного трафика и меняющихся форматов - от экзотических шоссейных гонок до вождения в открытом мире. Её основу составляют Test Drive (1987, Amiga, Atari ST, C64, DOS, Apple II, PC-98), Test Drive II: The Duel (1989, Amiga, Atari ST, C64, DOS) и Test Drive III: The Passion (1990, Amiga, Atari ST, DOS).
+
+Позже серия разделилась на крупные подлинии с Test Drive: Off-Road (1997, Windows, PlayStation), Test Drive 4 (1997, PlayStation, Windows), Test Drive Le Mans (2000, Dreamcast, PlayStation, Windows) и Test Drive Off-Road Wide Open / Test Drive Off-Road 3 (2000, PS2, Windows). Эти игры расширили бренд от дорожных суперкаров к внедорожным гонкам и тематике endurance.
+
+Её крупнейшее переосмысление пришло с Test Drive Unlimited (2006, Xbox 360, Windows, PS2, PSP) и Test Drive Unlimited 2 (2011, PS3, Xbox 360, Windows), которые направили серию в сторону открытого мира, lifestyle-подачи и онлайн-игры. Современная линия позже вернулась с Test Drive Unlimited Solar Crown (2024, PS5, Xbox Series X|S, Switch, Windows).</CustomColDescription>
+
+<CustomColDescription lang="pl">Test Drive to długowieczna seria wyścigowa Accolade, oparta na licencjonowanych samochodach, ruchu drogowym i zmieniających się formatach - od egzotycznych wyścigów drogowych po jazdę w otwartym świecie. Jej fundament stanowią Test Drive (1987, Amiga, Atari ST, C64, DOS, Apple II, PC-98), Test Drive II: The Duel (1989, Amiga, Atari ST, C64, DOS) oraz Test Drive III: The Passion (1990, Amiga, Atari ST, DOS).
+
+Później seria podzieliła się na duże podgałęzie wraz z Test Drive: Off-Road (1997, Windows, PlayStation), Test Drive 4 (1997, PlayStation, Windows), Test Drive Le Mans (2000, Dreamcast, PlayStation, Windows) i Test Drive Off-Road Wide Open / Test Drive Off-Road 3 (2000, PS2, Windows). Gry te poszerzyły markę od drogowych supersamochodów w stronę off-roadu i motywów wyścigów długodystansowych.
+
+Jej największe przekształcenie przyszło wraz z Test Drive Unlimited (2006, Xbox 360, Windows, PS2, PSP) i Test Drive Unlimited 2 (2011, PS3, Xbox 360, Windows), które skierowały serię ku jeździe w otwartym świecie, prezentacji lifestyle i rozgrywce online. Współczesna linia powróciła później z Test Drive Unlimited Solar Crown (2024, PS5, Xbox Series X|S, Switch, Windows).</CustomColDescription>
+
+<CustomColDescription lang="ja">Test Driveは、licensed car、road traffic、そしてexotic road raceからopen-world drivingまで変化していくformatを軸にした、Accoladeの長寿racingシリーズです。その基盤となるのはTest Drive (1987, Amiga, Atari ST, C64, DOS, Apple II, PC-98)、Test Drive II: The Duel (1989, Amiga, Atari ST, C64, DOS)、Test Drive III: The Passion (1990, Amiga, Atari ST, DOS) です。
+
+シリーズはその後、Test Drive: Off-Road (1997, Windows, PlayStation)、Test Drive 4 (1997, PlayStation, Windows)、Test Drive Le Mans (2000, Dreamcast, PlayStation, Windows)、Test Drive Off-Road Wide Open / Test Drive Off-Road 3 (2000, PS2, Windows) といった大きなsub-lineへ分かれていきました。これらの作品は、ブランドをhighway supercar中心からoff-road racingやendurance themeへと広げました。
+
+最大のreinventionはTest Drive Unlimited (2006, Xbox 360, Windows, PS2, PSP) と Test Drive Unlimited 2 (2011, PS3, Xbox 360, Windows) で訪れ、シリーズはopen-world driving、lifestyle presentation、online playへと方向転換しました。現代のラインは、その後Test Drive Unlimited Solar Crown (2024, PS5, Xbox Series X|S, Switch, Windows) で戻ってきました。</CustomColDescription>
+
+</variables>
+</theme>

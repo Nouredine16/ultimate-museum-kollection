@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Decathlon</CustomColName>
+
+<CustomColReleaseDate>1980</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>wr</CustomColRegion>
+
+<CustomColDescription>Decathlon is a sports game collection built around the ten-event athletics discipline, mixing sprinting, jumping, and throwing contests that test speed, timing, and endurance. Notable releases include Olympic Decathlon on TRS-80, Apple II, and IBM PC, Daley Thompson’s Decathlon on ZX Spectrum, Commodore 64, Amstrad CPC, and Amiga, and Decathlon on NES.</CustomColDescription>
+
+<CustomColDescription lang="pl">Decathlon to kolekcja gier sportowych oparta na dziesięcioboju lekkoatletycznym, łącząca biegi, skoki i konkurencje rzutowe sprawdzające szybkość, wyczucie czasu i wytrzymałość. Do najważniejszych tytułów należą Olympic Decathlon na TRS-80, Apple II i IBM PC, Daley Thompson’s Decathlon na ZX Spectrum, Commodore 64, Amstrad CPC i Amidze oraz Decathlon na NES.</CustomColDescription>
+
+<CustomColDescription lang="ru">Decathlon - это коллекция спортивных игр, построенная вокруг легкоатлетического десятиборья, объединяющая беговые, прыжковые и метательные дисциплины, проверяющие скорость, чувство ритма и выносливость. Среди наиболее заметных релизов - Olympic Decathlon на TRS-80, Apple II и IBM PC, Daley Thompson’s Decathlon на ZX Spectrum, Commodore 64, Amstrad CPC и Amiga, а также Decathlon на NES.</CustomColDescription>
+
+<CustomColDescription lang="es">Decathlon es una colección de juegos deportivos basada en la disciplina atlética de diez pruebas, que mezcla carreras, saltos y lanzamientos poniendo a prueba la velocidad, la precisión y la resistencia. Entre los lanzamientos más destacados se encuentran Olympic Decathlon en TRS-80, Apple II e IBM PC, Daley Thompson’s Decathlon en ZX Spectrum, Commodore 64, Amstrad CPC y Amiga, y Decathlon en NES.</CustomColDescription>
+
+<CustomColDescription lang="de">Decathlon ist eine Sammlung von Sportspielen rund um den Zehnkampf, die Sprint-, Sprung- und Wurfdisziplinen miteinander verbindet und dabei Geschwindigkeit, Timing und Ausdauer fordert. Zu den bekanntesten Veröffentlichungen zählen Olympic Decathlon für TRS-80, Apple II und IBM PC, Daley Thompson’s Decathlon für ZX Spectrum, Commodore 64, Amstrad CPC und Amiga sowie Decathlon für NES.</CustomColDescription>
+
+<CustomColDescription lang="fr">Decathlon est une collection de jeux de sport fondée sur l’épreuve d’athlétisme du décathlon, mêlant courses, sauts et lancers qui mettent à l’épreuve la vitesse, le timing et l’endurance. Parmi les sorties les plus notables figurent Olympic Decathlon sur TRS-80, Apple II et IBM PC, Daley Thompson’s Decathlon sur ZX Spectrum, Commodore 64, Amstrad CPC et Amiga, ainsi que Decathlon sur NES.</CustomColDescription>
+
+<CustomColDescription lang="it">Decathlon è una raccolta di giochi sportivi costruita attorno alla disciplina atletica del decathlon, che unisce gare di corsa, salto e lancio mettendo alla prova velocità, tempismo e resistenza. Tra le uscite più note figurano Olympic Decathlon su TRS-80, Apple II e IBM PC, Daley Thompson’s Decathlon su ZX Spectrum, Commodore 64, Amstrad CPC e Amiga, e Decathlon su NES.</CustomColDescription>
+
+<CustomColDescription lang="pt">Decathlon é uma coleção de jogos de desporto baseada na disciplina atlética do decatlo, misturando corridas, saltos e lançamentos que testam velocidade, precisão temporal e resistência. Entre os lançamentos mais marcantes estão Olympic Decathlon no TRS-80, Apple II e IBM PC, Daley Thompson’s Decathlon no ZX Spectrum, Commodore 64, Amstrad CPC e Amiga, e Decathlon na NES.</CustomColDescription>
+
+<CustomColDescription lang="nl">Decathlon is een sportspelcollectie rond de tienkamp, met sprint-, spring- en werponderdelen die snelheid, timing en uithoudingsvermogen op de proef stellen. Opvallende uitgaven zijn onder meer Olympic Decathlon op TRS-80, Apple II en IBM PC, Daley Thompson’s Decathlon op ZX Spectrum, Commodore 64, Amstrad CPC en Amiga, en Decathlon op NES.</CustomColDescription>
+
+<CustomColDescription lang="ja">Decathlonは、陸上競技の十種競技を題材にしたスポーツゲームコレクションで、走種目、跳躍種目、投てき種目を組み合わせながら、スピード、タイミング、持久力が試されます。代表的な作品には、TRS-80、Apple II、IBM PCのOlympic Decathlon、ZX Spectrum、Commodore 64、Amstrad CPC、AmigaのDaley Thompson’s Decathlon、そしてNESのDecathlonがあります。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Knightmare</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Knightmare began on MSX with Knightmare (1986), followed by The Maze of Galious: Knightmare II (1987) on MSX and Family Computer, then Shalom: Knightmare III (1987) on MSX. Rather than repeating one formula, the series is notable for changing genre across its trilogy, moving from vertical shooting to exploration-heavy action-platforming and then to adventure.
+
+The first game is the best-known entry, but The Maze of Galious became especially important for its more open structure and lasting reputation among Konami’s MSX titles. The series is also tied together by Popolon, Aphrodite and its Greek-fantasy setting, which gave this small Konami trilogy a clear identity despite the very different gameplay styles.</CustomColDescription>
+
+<CustomColDescription lang="fr">Knightmare débute sur MSX avec Knightmare (1986), suivi de The Maze of Galious: Knightmare II (1987) sur MSX et Family Computer, puis de Shalom: Knightmare III (1987) sur MSX. Plutôt que de répéter une seule formule, la série se distingue par son changement de genre au fil de sa trilogie, passant du shoot vertical à l’action-plateforme tournée vers l’exploration, puis à l’aventure.
+
+Le premier jeu reste l’épisode le plus connu, mais The Maze of Galious est devenu particulièrement important pour sa structure plus ouverte et sa réputation durable parmi les titres MSX de Konami. La série est aussi liée par Popolon, Aphrodite et son univers de fantasy grecque, ce qui donne à cette petite trilogie Konami une identité claire malgré des styles de jeu très différents.</CustomColDescription>
+
+<CustomColDescription lang="es">Knightmare comenzó en MSX con Knightmare (1986), seguido por The Maze of Galious: Knightmare II (1987) en MSX y Family Computer, y luego por Shalom: Knightmare III (1987) en MSX. En lugar de repetir una sola fórmula, la serie destaca por cambiar de género a lo largo de su trilogía, pasando del matamarcianos vertical a la acción de plataformas centrada en la exploración y luego a la aventura.
+
+El primer juego es la entrega más conocida, pero The Maze of Galious se volvió especialmente importante por su estructura más abierta y su reputación duradera entre los títulos MSX de Konami. La serie también está unida por Popolon, Aphrodite y su ambientación de fantasía griega, lo que dio a esta pequeña trilogía de Konami una identidad clara a pesar de sus estilos de juego muy distintos.</CustomColDescription>
+
+<CustomColDescription lang="it">Knightmare iniziò su MSX con Knightmare (1986), seguito da The Maze of Galious: Knightmare II (1987) su MSX e Family Computer, poi da Shalom: Knightmare III (1987) su MSX. Invece di ripetere una sola formula, la serie si distingue per il cambio di genere lungo la trilogia, passando dallo shooter verticale all’action-platform incentrato sull’esplorazione e poi all’avventura.
+
+Il primo gioco resta l’episodio più noto, ma The Maze of Galious è diventato particolarmente importante per la sua struttura più aperta e la sua reputazione duratura tra i titoli MSX di Konami. La serie è inoltre legata da Popolon, Aphrodite e dalla sua ambientazione fantasy greca, che diedero a questa piccola trilogia Konami un’identità chiara nonostante gli stili di gioco molto diversi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Knightmare começou no MSX com Knightmare (1986), seguido por The Maze of Galious: Knightmare II (1987) no MSX e Family Computer, e depois por Shalom: Knightmare III (1987) no MSX. Em vez de repetir uma única fórmula, a série se destaca por mudar de gênero ao longo da trilogia, passando do tiro vertical para a ação de plataforma voltada à exploração e depois para a aventura.
+
+O primeiro jogo é a entrada mais conhecida, mas The Maze of Galious se tornou especialmente importante por sua estrutura mais aberta e sua reputação duradoura entre os títulos de MSX da Konami. A série também é unida por Popolon, Aphrodite e sua ambientação de fantasia grega, o que deu a esta pequena trilogia da Konami uma identidade clara apesar dos estilos de jogo muito diferentes.</CustomColDescription>
+
+<CustomColDescription lang="de">Knightmare begann auf MSX mit Knightmare (1986), gefolgt von The Maze of Galious: Knightmare II (1987) für MSX und Family Computer und danach Shalom: Knightmare III (1987) für MSX. Statt eine einzige Formel zu wiederholen, ist die Reihe dafür bekannt, innerhalb ihrer Trilogie das Genre zu wechseln, vom vertikalen Shoot-'em-up über erkundungsorientierte Action-Plattformkost bis hin zum Adventure.
+
+Das erste Spiel ist der bekannteste Teil, aber The Maze of Galious wurde besonders wichtig wegen seiner offeneren Struktur und seines anhaltenden Rufs unter Konamis MSX-Titeln. Die Reihe wird außerdem durch Popolon, Aphrodite und ihr griechisch-fantastisches Setting zusammengehalten, was dieser kleinen Konami-Trilogie trotz der sehr unterschiedlichen Spielstile eine klare Identität gab.</CustomColDescription>
+
+<CustomColDescription lang="ru">Knightmare началась на MSX с Knightmare (1986), затем последовали The Maze of Galious: Knightmare II (1987) на MSX и Family Computer, а потом Shalom: Knightmare III (1987) на MSX. Вместо повторения одной формулы серия примечательна тем, что меняет жанр в рамках своей трилогии, переходя от вертикального шутера к экшен-платформеру с упором на исследование, а затем к приключению.
+
+Первая игра остается самой известной, но The Maze of Galious стала особенно важной благодаря более открытой структуре и своей долгой репутации среди MSX-игр Konami. Серию также объединяют Popolon, Aphrodite и греческо-фэнтезийный антураж, что придало этой небольшой трилогии Konami четкую индивидуальность несмотря на очень разные игровые стили.</CustomColDescription>
+
+<CustomColDescription lang="pl">Knightmare rozpoczęło się na MSX od Knightmare (1986), po czym ukazały się The Maze of Galious: Knightmare II (1987) na MSX i Family Computer oraz Shalom: Knightmare III (1987) na MSX. Zamiast powtarzać jedną formułę, seria wyróżnia się zmianą gatunku na przestrzeni trylogii, przechodząc od pionowej strzelanki do platformowej gry akcji nastawionej na eksplorację, a następnie do przygodówki.
+
+Pierwsza gra pozostaje najbardziej znaną odsłoną, ale The Maze of Galious stało się szczególnie ważne dzięki bardziej otwartej strukturze i trwałej reputacji wśród tytułów MSX firmy Konami. Serię łączą także Popolon, Aphrodite i jej grecko-fantastyczna oprawa, co nadało tej niewielkiej trylogii Konami wyraźną tożsamość mimo bardzo różnych stylów rozgrywki.</CustomColDescription>
+
+<CustomColDescription lang="ja">Knightmare は、MSX の Knightmare (1986) から始まり、その後 MSX と Family Computer の The Maze of Galious: Knightmare II (1987)、さらに MSX の Shalom: Knightmare III (1987) へと続きました。ひとつの形式を繰り返すのではなく、このシリーズは三部作の中でジャンルを変えていく点が特徴で、縦スクロールシューティングから探索色の強いアクションプラットフォームへ、さらにアドベンチャーへと発展していきます。
+
+最初の作品がもっともよく知られていますが、The Maze of Galious はより開かれた構造と Konami の MSX 作品の中でも長く評価される存在として特に重要です。シリーズは Popolon、Aphrodite、そしてギリシャ風ファンタジーの世界観でも結び付いており、ゲーム性が大きく異なっていても、この小さな Konami 三部作に明確な個性を与えています。</CustomColDescription>
+
+</variables>
+</theme>

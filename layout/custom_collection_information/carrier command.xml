@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Carrier Command</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Rainbird</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Carrier Command is a hybrid action-strategy game family launched in 1988. It is built around controlling a futuristic carrier and capturing islands with air and ground units.
+
+The series began with Carrier Command on Amiga, Atari ST, MS-DOS, Amstrad CPC, ZX Spectrum, Commodore 64, and Macintosh, then returned much later with Carrier Command: Gaea Mission on Windows and Xbox 360. The original remains the key entry, noted for mixing vehicle control and strategy unusually early.</CustomColDescription>
+
+<CustomColDescription lang="pl">Carrier Command to rodzina hybrydowych gier akcji i strategii zapoczątkowana w 1988 roku. Opiera się na sterowaniu futurystycznym lotniskowcem i przejmowaniu wysp przy użyciu jednostek powietrznych i lądowych.
+
+Seria rozpoczęła się od Carrier Command na Amigę, Atari ST, MS-DOS, Amstrad CPC, ZX Spectrum, Commodore 64 i Macintosh, po czym powróciła znacznie później z Carrier Command: Gaea Mission na Windows i Xbox 360. Oryginał pozostaje najważniejszą odsłoną, znaną z bardzo wczesnego połączenia sterowania pojazdami i strategii.</CustomColDescription>
+
+<CustomColDescription lang="ru">Carrier Command - это семейство гибридных action-strategy игр, начавшееся в 1988 году. В его основе - управление футуристическим авианосцем и захват островов при помощи воздушных и наземных юнитов.
+
+Серия началась с Carrier Command на Amiga, Atari ST, MS-DOS, Amstrad CPC, ZX Spectrum, Commodore 64 и Macintosh, а много позже вернулась с Carrier Command: Gaea Mission на Windows и Xbox 360. Оригинальная игра остаётся ключевой частью серии и примечательна тем, что очень рано объединила управление техникой и стратегию.</CustomColDescription>
+
+<CustomColDescription lang="es">Carrier Command es una familia de juegos híbridos de acción y estrategia lanzada en 1988. Se basa en controlar un portaaviones futurista y capturar islas con unidades aéreas y terrestres.
+
+La serie comenzó con Carrier Command en Amiga, Atari ST, MS-DOS, Amstrad CPC, ZX Spectrum, Commodore 64 y Macintosh, y regresó mucho después con Carrier Command: Gaea Mission en Windows y Xbox 360. El original sigue siendo la entrega clave, destacada por combinar control de vehículos y estrategia de forma muy temprana.</CustomColDescription>
+
+<CustomColDescription lang="de">Carrier Command ist eine hybride Action-Strategie-Reihe, die 1988 begann. Sie dreht sich um die Steuerung eines futuristischen Flugzeugträgers und die Eroberung von Inseln mit Luft- und Bodeneinheiten.
+
+Die Reihe begann mit Carrier Command für Amiga, Atari ST, MS-DOS, Amstrad CPC, ZX Spectrum, Commodore 64 und Macintosh und kehrte viel später mit Carrier Command: Gaea Mission für Windows und Xbox 360 zurück. Das Original bleibt der wichtigste Teil und ist dafür bekannt, Fahrzeugsteuerung und Strategie ungewöhnlich früh miteinander verbunden zu haben.</CustomColDescription>
+
+<CustomColDescription lang="fr">Carrier Command est une famille de jeux hybride entre action et stratégie lancée en 1988. Elle repose sur le contrôle d’un porte-avions futuriste et la conquête d’îles avec des unités aériennes et terrestres.
+
+La série débute avec Carrier Command sur Amiga, Atari ST, MS-DOS, Amstrad CPC, ZX Spectrum, Commodore 64 et Macintosh, puis revient bien plus tard avec Carrier Command: Gaea Mission sur Windows et Xbox 360. L’original reste l’épisode clé, remarqué pour avoir mêlé très tôt contrôle de véhicules et stratégie.</CustomColDescription>
+
+<CustomColDescription lang="it">Carrier Command è una famiglia di giochi ibrida tra azione e strategia lanciata nel 1988. Si basa sul controllo di una portaerei futuristica e sulla conquista di isole con unità aeree e terrestri.
+
+La serie iniziò con Carrier Command su Amiga, Atari ST, MS-DOS, Amstrad CPC, ZX Spectrum, Commodore 64 e Macintosh, per poi tornare molto più tardi con Carrier Command: Gaea Mission su Windows e Xbox 360. L’originale resta l’episodio chiave, noto per aver unito in modo insolitamente precoce il controllo dei veicoli e la strategia.</CustomColDescription>
+
+<CustomColDescription lang="pt">Carrier Command é uma família de jogos híbrida de ação e estratégia lançada em 1988. Baseia-se no controlo de um porta-aviões futurista e na captura de ilhas com unidades aéreas e terrestres.
+
+A série começou com Carrier Command no Amiga, Atari ST, MS-DOS, Amstrad CPC, ZX Spectrum, Commodore 64 e Macintosh, regressando muito mais tarde com Carrier Command: Gaea Mission em Windows e Xbox 360. O original continua a ser a entrada-chave, notável por combinar controlo de veículos e estratégia muito cedo.</CustomColDescription>
+
+<CustomColDescription lang="nl">Carrier Command is een hybride actie-strategiereeks die in 1988 begon. De reeks draait om het besturen van een futuristisch vliegdekschip en het veroveren van eilanden met lucht- en grondeenheden.
+
+De reeks begon met Carrier Command op Amiga, Atari ST, MS-DOS, Amstrad CPC, ZX Spectrum, Commodore 64 en Macintosh en keerde veel later terug met Carrier Command: Gaea Mission op Windows en Xbox 360. Het origineel blijft de belangrijkste titel, bekend doordat het voertuigbesturing en strategie ongewoon vroeg combineerde.</CustomColDescription>
+
+<CustomColDescription lang="ja">Carrier Commandは、1988年に始まったアクションとストラテジーを組み合わせたゲームシリーズです。未来的な空母を操作し、航空ユニットと地上ユニットで島々を制圧していく内容が中心になっています。
+
+シリーズはAmiga、Atari ST、MS-DOS、Amstrad CPC、ZX Spectrum、Commodore 64、MacintoshのCarrier Commandから始まり、かなり後になってWindowsとXbox 360のCarrier Command: Gaea Missionで復活しました。初代は、乗り物操作と戦略性をかなり早い時期に融合させた作品として、今でもシリーズの中心作と見なされています。</CustomColDescription>
+
+</variables>
+</theme>

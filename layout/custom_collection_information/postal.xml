@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Postal</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Running With Scissors</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Postal is Running With Scissors’ cult black-comedy shooter series, built around the Postal Dude, crude satire and deliberately provocative violence. First launched in 1997 as a top-down action game, it later became best known for its chaotic first-person entries and its status as one of PC gaming’s most controversial franchises.
+
+The main releases are Postal (1997, PC), Postal 2 (2003, PC), Postal III (2011, PC), Postal Redux (2016, PC, PS4, Switch), Postal 4: No Regerts (2022, PC, PS4, PS5) and Postal: Brain Damaged (2022, PC, PS4, PS5, Switch, Xbox One, Xbox Series X|S). Postal 2 remains the defining entry, while Postal III became notorious for its poor reception and for Running With Scissors distancing itself from the game.</CustomColDescription>
+
+<CustomColDescription lang="fr">Postal est la série culte de shooters en humour noir de Running With Scissors, construite autour du Postal Dude, d’une satire grossière et d’une violence volontairement provocatrice. Lancée en 1997 comme un jeu d’action en vue de dessus, elle est ensuite devenue surtout connue pour ses épisodes chaotiques à la première personne et pour son statut de l’une des franchises les plus controversées du jeu vidéo sur PC.
+
+Les principaux épisodes sont Postal (1997, PC), Postal 2 (2003, PC), Postal III (2011, PC), Postal Redux (2016, PC, PS4, Switch), Postal 4: No Regerts (2022, PC, PS4, PS5) et Postal: Brain Damaged (2022, PC, PS4, PS5, Switch, Xbox One, Xbox Series X|S). Postal 2 reste l’épisode de référence, tandis que Postal III est surtout devenu célèbre pour son mauvais accueil et pour le fait que Running With Scissors ait pris ses distances avec le jeu.</CustomColDescription>
+
+<CustomColDescription lang="es">Postal es la serie de shooters de comedia negra de culto de Running With Scissors, construida en torno al Postal Dude, la sátira grosera y la violencia deliberadamente provocadora. Lanzada por primera vez en 1997 como un juego de acción con vista cenital, más tarde se hizo conocida sobre todo por sus entregas caóticas en primera persona y por su reputación como una de las franquicias más controvertidas del juego en PC.
+
+Los principales títulos son Postal (1997, PC), Postal 2 (2003, PC), Postal III (2011, PC), Postal Redux (2016, PC, PS4, Switch), Postal 4: No Regerts (2022, PC, PS4, PS5) y Postal: Brain Damaged (2022, PC, PS4, PS5, Switch, Xbox One, Xbox Series X|S). Postal 2 sigue siendo la entrega clave, mientras que Postal III se volvió especialmente conocido por su mala recepción y porque Running With Scissors se distanció públicamente del juego.</CustomColDescription>
+
+<CustomColDescription lang="it">Postal è la serie cult di shooter black comedy di Running With Scissors, costruita attorno al Postal Dude, a una satira volutamente rozza e a una violenza deliberatamente provocatoria. Lanciata nel 1997 come gioco d’azione con visuale dall’alto, in seguito è diventata nota soprattutto per i suoi episodi caotici in prima persona e per la sua reputazione come una delle serie più controverse del gioco su PC.
+
+Le uscite principali sono Postal (1997, PC), Postal 2 (2003, PC), Postal III (2011, PC), Postal Redux (2016, PC, PS4, Switch), Postal 4: No Regerts (2022, PC, PS4, PS5) e Postal: Brain Damaged (2022, PC, PS4, PS5, Switch, Xbox One, Xbox Series X|S). Postal 2 resta l’episodio più rappresentativo, mentre Postal III è diventato noto soprattutto per la sua pessima accoglienza e per il fatto che Running With Scissors abbia preso le distanze dal gioco.</CustomColDescription>
+
+<CustomColDescription lang="pt">Postal é a série cult de shooters de comédia negra da Running With Scissors, construída em torno do Postal Dude, da sátira grosseira e da violência deliberadamente provocadora. Lançada em 1997 como um jogo de ação com vista de cima, tornou-se mais tarde conhecida sobretudo pelas suas entradas caóticas na primeira pessoa e pelo seu estatuto como uma das franquias mais controversas dos jogos para PC.
+
+Os principais lançamentos são Postal (1997, PC), Postal 2 (2003, PC), Postal III (2011, PC), Postal Redux (2016, PC, PS4, Switch), Postal 4: No Regerts (2022, PC, PS4, PS5) e Postal: Brain Damaged (2022, PC, PS4, PS5, Switch, Xbox One, Xbox Series X|S). Postal 2 continua a ser o episódio definidor, enquanto Postal III ficou especialmente conhecido pela sua má receção e pelo facto de a Running With Scissors se ter distanciado do jogo.</CustomColDescription>
+
+<CustomColDescription lang="de">Postal ist die kultige Black-Comedy-Shooter-Reihe von Running With Scissors, aufgebaut um den Postal Dude, grobe Satire und bewusst provokante Gewalt. 1997 zunächst als Top-Down-Actionspiel veröffentlicht, wurde die Serie später vor allem für ihre chaotischen First-Person-Episoden und ihren Ruf als eine der umstrittensten PC-Spielreihen bekannt.
+
+Zu den wichtigsten Veröffentlichungen gehören Postal (1997, PC), Postal 2 (2003, PC), Postal III (2011, PC), Postal Redux (2016, PC, PS4, Switch), Postal 4: No Regerts (2022, PC, PS4, PS5) und Postal: Brain Damaged (2022, PC, PS4, PS5, Switch, Xbox One, Xbox Series X|S). Postal 2 bleibt der prägende Teil der Reihe, während Postal III vor allem wegen seiner schlechten Aufnahme bekannt wurde und weil sich Running With Scissors öffentlich davon distanzierte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Postal - культовая серия шутеров с чёрным юмором от Running With Scissors, построенная вокруг Postal Dude, грубой сатиры и намеренно провокационного насилия. Впервые вышедшая в 1997 году как экшен с видом сверху, позднее серия стала наиболее известна своими хаотичными играми от первого лица и репутацией одной из самых скандальных франшиз в истории PC-игр.
+
+Основные игры серии - Postal (1997, PC), Postal 2 (2003, PC), Postal III (2011, PC), Postal Redux (2016, PC, PS4, Switch), Postal 4: No Regerts (2022, PC, PS4, PS5) и Postal: Brain Damaged (2022, PC, PS4, PS5, Switch, Xbox One, Xbox Series X|S). Postal 2 остаётся главным выпуском серии, тогда как Postal III стал печально известен из-за плохого приёма и того, что Running With Scissors публично дистанцировалась от этой игры.</CustomColDescription>
+
+<CustomColDescription lang="pl">Postal to kultowa seria strzelanek z czarnym humorem od Running With Scissors, zbudowana wokół Postal Dude’a, przaśnej satyry i celowo prowokacyjnej przemocy. Zadebiutowała w 1997 roku jako gra akcji z widokiem z góry, a później stała się najbardziej znana dzięki swoim chaotycznym odsłonom pierwszoosobowym i reputacji jednej z najbardziej kontrowersyjnych marek gier PC.
+
+Główne odsłony to Postal (1997, PC), Postal 2 (2003, PC), Postal III (2011, PC), Postal Redux (2016, PC, PS4, Switch), Postal 4: No Regerts (2022, PC, PS4, PS5) oraz Postal: Brain Damaged (2022, PC, PS4, PS5, Switch, Xbox One, Xbox Series X|S). Postal 2 pozostaje najważniejszą częścią serii, podczas gdy Postal III zasłynęło głównie z fatalnego odbioru i z tego, że Running With Scissors zdystansowało się od tej gry.</CustomColDescription>
+
+<CustomColDescription lang="ja">Postalは、Postal Dude、下品な風刺、そして意図的に挑発的な暴力性を軸にした、Running With Scissorsのカルト的人気を持つブラックコメディ・シューターシリーズです。1997年に見下ろし型アクションゲームとして始まり、その後は混沌とした一人称視点作品群と、PCゲーム史でも特に物議を醸したシリーズのひとつとして知られるようになりました。
+
+主な作品は、Postal (1997, PC)、Postal 2 (2003, PC)、Postal III (2011, PC)、Postal Redux (2016, PC, PS4, Switch)、Postal 4: No Regerts (2022, PC, PS4, PS5)、Postal: Brain Damaged (2022, PC, PS4, PS5, Switch, Xbox One, Xbox Series X|S) です。Postal 2がシリーズの代表作であり続ける一方で、Postal IIIは評価の低さと、Running With Scissorsが公に距離を置いた作品として悪名高くなりました。</CustomColDescription>
+
+</variables>
+</theme>

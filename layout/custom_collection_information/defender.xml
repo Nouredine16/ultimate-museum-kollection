@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Defender</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Williams Electronics</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Defender is a classic arcade shooter collection built around fast horizontal scrolling combat, alien waves, and the constant rescue of stranded humans. It is mainly known for Defender in arcades and across many home ports, followed by Stargate, also known as Defender II, and the later 2002 Defender remake on PlayStation 2, Xbox, and GameCube.
+
+The collection is especially tied to Williams Electronics and to the original 1981 game’s importance in early arcade history, as one of the landmark releases of the golden age and a major influence on horizontal shooters.</CustomColDescription>
+
+<CustomColDescription lang="pl">Defender to klasyczna kolekcja arcade shooter oparta na szybkiej poziomej walce, falach obcych i nieustannym ratowaniu uwięzionych ludzi. Najbardziej znana jest z Defendera w salonach arcade i z wielu portów domowych, a następnie ze Stargate, znanego także jako Defender II, oraz późniejszego remake’u Defender z 2002 roku na PlayStation 2, Xbox i GameCube.
+
+Kolekcja jest szczególnie związana z Williams Electronics oraz z ważną pozycją oryginalnej gry z 1981 roku w historii wczesnego arcade, jako jednego z kluczowych tytułów złotej ery i dużego wpływu na poziome shootery.</CustomColDescription>
+
+<CustomColDescription lang="ru">Defender - это классическая коллекция arcade shooter, построенная вокруг быстрого горизонтального боя, волн пришельцев и постоянного спасения оказавшихся в ловушке людей. Она прежде всего известна по Defender в аркадах и многочисленным домашним портам, затем по Stargate, также известной как Defender II, а также по более позднему ремейку Defender 2002 года для PlayStation 2, Xbox и GameCube.
+
+Коллекция особенно тесно связана с Williams Electronics и с важностью оригинальной игры 1981 года для ранней истории аркад, как одного из знаковых релизов золотой эпохи и крупного влияния на горизонтальные shooter-игры.</CustomColDescription>
+
+<CustomColDescription lang="es">Defender es una colección clásica de arcade shooter construida alrededor de un rápido combate de desplazamiento horizontal, oleadas alienígenas y el rescate constante de humanos atrapados. Es conocida sobre todo por Defender en recreativas y a través de numerosos ports domésticos, seguida por Stargate, también conocido como Defender II, y el posterior remake de Defender de 2002 en PlayStation 2, Xbox y GameCube.
+
+La colección está especialmente ligada a Williams Electronics y a la importancia del juego original de 1981 en la historia temprana del arcade, como uno de los lanzamientos emblemáticos de la edad de oro y una gran influencia sobre los shooters horizontales.</CustomColDescription>
+
+<CustomColDescription lang="de">Defender ist eine klassische Arcade-Shooter-Sammlung, die auf schnellem horizontalem Scrolling-Kampf, Alien-Wellen und der ständigen Rettung gestrandeter Menschen basiert. Bekannt ist sie vor allem durch Defender in Arcades und seine zahlreichen Heimversionen, gefolgt von Stargate, auch bekannt als Defender II, sowie dem späteren Defender-Remake von 2002 für PlayStation 2, Xbox und GameCube.
+
+Die Sammlung ist besonders eng mit Williams Electronics und mit der Bedeutung des Originalspiels von 1981 für die frühe Arcade-Geschichte verbunden, als eine der prägenden Veröffentlichungen des goldenen Zeitalters und als wichtiger Einfluss auf horizontale Shooter.</CustomColDescription>
+
+<CustomColDescription lang="fr">Defender est une collection classique de arcade shooter fondée sur des combats rapides à défilement horizontal, des vagues d’aliens et le sauvetage constant d’humains piégés. Elle est surtout connue pour Defender en arcade et à travers de nombreux portages domestiques, suivie de Stargate, également connu sous le nom de Defender II, puis du remake Defender de 2002 sur PlayStation 2, Xbox et GameCube.
+
+La collection reste particulièrement liée à Williams Electronics et à l’importance du jeu original de 1981 dans l’histoire des débuts de l’arcade, comme l’un des grands titres de l’âge d’or et une influence majeure sur les shooters horizontaux.</CustomColDescription>
+
+<CustomColDescription lang="it">Defender è una classica raccolta di arcade shooter costruita attorno a un rapido combattimento a scorrimento orizzontale, ondate di alieni e al continuo salvataggio di esseri umani in pericolo. È conosciuta soprattutto per Defender nelle sale giochi e attraverso molte conversioni domestiche, seguita da Stargate, noto anche come Defender II, e dal successivo remake di Defender del 2002 su PlayStation 2, Xbox e GameCube.
+
+La raccolta è particolarmente legata a Williams Electronics e all’importanza del gioco originale del 1981 nella storia iniziale dell’arcade, come uno dei titoli simbolo dell’età d’oro e una grande influenza sugli shooter orizzontali.</CustomColDescription>
+
+<CustomColDescription lang="pt">Defender é uma coleção clássica de arcade shooter construída em torno de combate rápido com deslocação horizontal, vagas de alienígenas e o resgate constante de humanos isolados. É principalmente conhecida por Defender nas arcades e através de muitas conversões domésticas, seguida por Stargate, também conhecido como Defender II, e pelo posterior remake de Defender de 2002 na PlayStation 2, Xbox e GameCube.
+
+A coleção está especialmente ligada à Williams Electronics e à importância do jogo original de 1981 na história inicial das arcades, como um dos lançamentos marcantes da era dourada e uma grande influência nos shooters horizontais.</CustomColDescription>
+
+<CustomColDescription lang="nl">Defender is een klassieke arcade shooter-collectie die draait om snelle horizontaal scrollende gevechten, golven aliens en het voortdurend redden van gestrande mensen. De collectie is vooral bekend van Defender in de arcadehallen en via vele thuisports, gevolgd door Stargate, ook bekend als Defender II, en de latere Defender-remake uit 2002 op PlayStation 2, Xbox en GameCube.
+
+De collectie is vooral verbonden met Williams Electronics en met het belang van de originele game uit 1981 voor de vroege arcadegeschiedenis, als een van de markante releases uit de gouden periode en een grote invloed op horizontale shooters.</CustomColDescription>
+
+<CustomColDescription lang="ja">Defenderは、高速な横スクロール戦闘、エイリアンの波状攻撃、そして取り残された人々を救出し続けることを軸にした、古典的なarcade shooterコレクションです。代表作はアーケード版Defenderとその数多くの家庭用移植版で、続いてDefender IIとしても知られるStargate、さらに2002年のPlayStation 2、Xbox、GameCube向けDefenderリメイクがあります。
+
+このコレクションはWilliams Electronicsと特に強く結びついており、1981年のオリジナル作品はアーケード初期史における重要作として知られています。黄金期を代表する作品のひとつであり、横スクロールshooterにも大きな影響を与えました。</CustomColDescription>
+
+</variables>
+</theme>

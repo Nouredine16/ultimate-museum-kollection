@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>HeroQuest</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Milton Bradley</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>HeroQuest is a fantasy dungeon-crawling game collection based on the board game, built around turn-based exploration, traps, monsters, and four-hero party play. Its main video game entries are HeroQuest (1991) on Amiga, Atari ST, Commodore 64, Amstrad CPC, DOS, and ZX Spectrum, then HeroQuest II: Legacy of Sorasil (1994) on Amiga and Amiga CD32.
+
+The first game is the core title, closely adapting the board game format, while HeroQuest II expanded it with larger isometric RPG missions and a more original campaign.</CustomColDescription>
+
+<CustomColDescription lang="fr">HeroQuest est une collection de jeux de dungeon crawler fantasy basée sur le jeu de plateau, construite autour de l'exploration au tour par tour, des pièges, des monstres et d'un groupe de quatre héros. Ses principaux jeux vidéo sont HeroQuest (1991) sur Amiga, Atari ST, Commodore 64, Amstrad CPC, DOS et ZX Spectrum, puis HeroQuest II: Legacy of Sorasil (1994) sur Amiga et Amiga CD32.
+
+Le premier jeu est le titre central, en adaptant de près le format du jeu de plateau, tandis que HeroQuest II l'a élargi avec des missions RPG isométriques plus vastes et une campagne plus originale.</CustomColDescription>
+
+<CustomColDescription lang="es">HeroQuest es una colección de juegos de dungeon crawler de fantasía basada en el juego de mesa, construida alrededor de exploración por turnos, trampas, monstruos y grupos de cuatro héroes. Sus principales videojuegos son HeroQuest (1991) en Amiga, Atari ST, Commodore 64, Amstrad CPC, DOS y ZX Spectrum, y luego HeroQuest II: Legacy of Sorasil (1994) en Amiga y Amiga CD32.
+
+El primer juego es el título central, adaptando de cerca el formato del juego de mesa, mientras que HeroQuest II lo amplió con misiones RPG isométricas más grandes y una campaña más original.</CustomColDescription>
+
+<CustomColDescription lang="it">HeroQuest è una raccolta di giochi fantasy dungeon crawler basata sul gioco da tavolo, costruita attorno a esplorazione a turni, trappole, mostri e gruppi di quattro eroi. I suoi principali videogiochi sono HeroQuest (1991) su Amiga, Atari ST, Commodore 64, Amstrad CPC, DOS e ZX Spectrum, poi HeroQuest II: Legacy of Sorasil (1994) su Amiga e Amiga CD32.
+
+Il primo gioco è il titolo centrale, adattando da vicino il formato del gioco da tavolo, mentre HeroQuest II lo ampliò con missioni RPG isometriche più grandi e una campagna più originale.</CustomColDescription>
+
+<CustomColDescription lang="pt">HeroQuest é uma coleção de jogos fantasy dungeon crawler baseada no jogo de tabuleiro, construída em torno de exploração por turnos, armadilhas, monstros e grupos de quatro heróis. Seus principais videogames são HeroQuest (1991) no Amiga, Atari ST, Commodore 64, Amstrad CPC, DOS e ZX Spectrum, depois HeroQuest II: Legacy of Sorasil (1994) no Amiga e Amiga CD32.
+
+O primeiro jogo é o título central, adaptando de perto o formato do jogo de tabuleiro, enquanto HeroQuest II ampliou isso com missões RPG isométricas maiores e uma campanha mais original.</CustomColDescription>
+
+<CustomColDescription lang="de">HeroQuest ist eine Fantasy-Dungeon-Crawler-Spielesammlung auf Basis des Brettspiels und setzt auf rundenbasierte Erkundung, Fallen, Monster und eine Vier-Helden-Gruppe. Die wichtigsten Videospiele sind HeroQuest (1991) auf Amiga, Atari ST, Commodore 64, Amstrad CPC, DOS und ZX Spectrum sowie danach HeroQuest II: Legacy of Sorasil (1994) auf Amiga und Amiga CD32.
+
+Das erste Spiel ist der zentrale Titel und adaptiert das Brettspiel-Format sehr eng, während HeroQuest II es mit größeren isometrischen RPG-Missionen und einer originelleren Kampagne erweiterte.</CustomColDescription>
+
+<CustomColDescription lang="ru">HeroQuest - это коллекция fantasy dungeon crawler игр, основанная на настольной игре, построенная вокруг пошагового исследования, ловушек, монстров и группы из четырех героев. Ее главные видеоигры - HeroQuest (1991) на Amiga, Atari ST, Commodore 64, Amstrad CPC, DOS и ZX Spectrum, а затем HeroQuest II: Legacy of Sorasil (1994) на Amiga и Amiga CD32.
+
+Первая игра является центральной, довольно близко адаптируя формат настольной игры, тогда как HeroQuest II расширила его более крупными изометрическими RPG-миссиями и более оригинальной кампанией.</CustomColDescription>
+
+<CustomColDescription lang="pl">HeroQuest to kolekcja fantasy dungeon crawlerów oparta na grze planszowej, zbudowana wokół turowej eksploracji, pułapek, potworów i drużyny czterech bohaterów. Jej główne gry wideo to HeroQuest (1991) na Amiga, Atari ST, Commodore 64, Amstrad CPC, DOS i ZX Spectrum, a następnie HeroQuest II: Legacy of Sorasil (1994) na Amiga i Amiga CD32.
+
+Pierwsza gra jest centralnym tytułem, blisko adaptując format gry planszowej, podczas gdy HeroQuest II rozwinęło go o większe izometryczne misje RPG i bardziej oryginalną kampanię.</CustomColDescription>
+
+<CustomColDescription lang="ja">HeroQuest は、Board Game をもとにした Fantasy Dungeon-Crawling Game Collection で、Turn-Based Exploration、Trap、Monster、そして 4 人の Hero Party を軸にしている。主な Video Game は、Amiga、Atari ST、Commodore 64、Amstrad CPC、DOS、ZX Spectrum の HeroQuest (1991)、そして Amiga と Amiga CD32 の HeroQuest II: Legacy of Sorasil (1994) である。
+
+第1作は Board Game Format をかなり忠実に再現した中心作であり、HeroQuest II はより大きな Isometric RPG Mission と、より独自色の強い Campaign でそれを拡張した。</CustomColDescription>
+
+</variables>
+</theme>

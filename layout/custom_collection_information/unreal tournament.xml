@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Unreal Tournament</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Epic Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Unreal Tournament is Epic Games' arena first-person shooter series, focused on fast movement, weapon control, bots and competitive multiplayer. Unreal Tournament (1999, PC, Dreamcast, PS2) separated the multiplayer arena formula from Unreal, with modes such as Deathmatch, Capture the Flag, Domination and Assault.
+
+The series continued with Unreal Tournament 2003 (2002, PC), Unreal Tournament 2004 (2004, PC) and Unreal Tournament 3 (2007, PC, PS3, Xbox 360), adding vehicles, Onslaught, Warfare and larger team-based maps. It remains closely linked to modding, LAN play and the early growth of PC esports.</CustomColDescription>
+
+<CustomColDescription lang="fr">Unreal Tournament est la série de first-person shooter en arène d'Epic Games, centrée sur les déplacements rapides, le contrôle des armes, les bots et le multijoueur compétitif. Unreal Tournament (1999, PC, Dreamcast, PS2) a séparé la formule d'arène multijoueur d'Unreal, avec des modes comme Deathmatch, Capture the Flag, Domination et Assault.
+
+La série a continué avec Unreal Tournament 2003 (2002, PC), Unreal Tournament 2004 (2004, PC) et Unreal Tournament 3 (2007, PC, PS3, Xbox 360), ajoutant véhicules, Onslaught, Warfare et cartes plus grandes en équipe. Elle reste étroitement liée au modding, au jeu en LAN et aux débuts de l'esport PC.</CustomColDescription>
+
+<CustomColDescription lang="es">Unreal Tournament es la serie de first-person shooter en arena de Epic Games, centrada en movimiento rápido, control de armas, bots y multijugador competitivo. Unreal Tournament (1999, PC, Dreamcast, PS2) separó la fórmula de arena multijugador de Unreal, con modos como Deathmatch, Capture the Flag, Domination y Assault.
+
+La serie continuó con Unreal Tournament 2003 (2002, PC), Unreal Tournament 2004 (2004, PC) y Unreal Tournament 3 (2007, PC, PS3, Xbox 360), añadiendo vehículos, Onslaught, Warfare y mapas más grandes por equipos. Sigue muy ligada al modding, el juego en LAN y el crecimiento temprano del esport en PC.</CustomColDescription>
+
+<CustomColDescription lang="it">Unreal Tournament è la serie first-person shooter in arena di Epic Games, incentrata su movimento rapido, controllo delle armi, bot e multiplayer competitivo. Unreal Tournament (1999, PC, Dreamcast, PS2) separò la formula arena multiplayer da Unreal, con modalità come Deathmatch, Capture the Flag, Domination e Assault.
+
+La serie continuò con Unreal Tournament 2003 (2002, PC), Unreal Tournament 2004 (2004, PC) e Unreal Tournament 3 (2007, PC, PS3, Xbox 360), aggiungendo veicoli, Onslaught, Warfare e mappe di squadra più grandi. Resta strettamente legata al modding, al gioco LAN e alla crescita iniziale degli esport su PC.</CustomColDescription>
+
+<CustomColDescription lang="pt">Unreal Tournament é a série de first-person shooter em arena da Epic Games, focada em movimento rápido, controlo de armas, bots e multijogador competitivo. Unreal Tournament (1999, PC, Dreamcast, PS2) separou a fórmula de arena multijogador de Unreal, com modos como Deathmatch, Capture the Flag, Domination e Assault.
+
+A série continuou com Unreal Tournament 2003 (2002, PC), Unreal Tournament 2004 (2004, PC) e Unreal Tournament 3 (2007, PC, PS3, Xbox 360), adicionando veículos, Onslaught, Warfare e mapas de equipa maiores. Continua muito ligada ao modding, ao jogo em LAN e ao crescimento inicial dos esports no PC.</CustomColDescription>
+
+<CustomColDescription lang="de">Unreal Tournament ist Epic Games' Arena-First-Person-Shooter-Serie, fokussiert auf schnelle Bewegung, Waffenkontrolle, Bots und kompetitiven Mehrspieler. Unreal Tournament (1999, PC, Dreamcast, PS2) trennte die Multiplayer-Arena-Formel von Unreal, mit Modi wie Deathmatch, Capture the Flag, Domination und Assault.
+
+Die Serie wurde mit Unreal Tournament 2003 (2002, PC), Unreal Tournament 2004 (2004, PC) und Unreal Tournament 3 (2007, PC, PS3, Xbox 360) fortgesetzt und fügte Fahrzeuge, Onslaught, Warfare und größere teambasierte Karten hinzu. Sie bleibt eng mit Modding, LAN-Spiel und dem frühen Wachstum des PC-Esports verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Unreal Tournament - серия arena first-person shooter от Epic Games, сосредоточенная на fast movement, weapon control, bots и competitive multiplayer. Unreal Tournament (1999, PC, Dreamcast, PS2) отделила multiplayer arena formula от Unreal, с режимами вроде Deathmatch, Capture the Flag, Domination и Assault.
+
+Серия продолжилась Unreal Tournament 2003 (2002, PC), Unreal Tournament 2004 (2004, PC) и Unreal Tournament 3 (2007, PC, PS3, Xbox 360), добавив vehicles, Onslaught, Warfare и более крупные team-based maps. Она остается тесно связанной с modding, LAN play и ранним ростом PC esports.</CustomColDescription>
+
+<CustomColDescription lang="pl">Unreal Tournament to seria arena first-person shooter od Epic Games, skupiona na fast movement, weapon control, bots i competitive multiplayer. Unreal Tournament (1999, PC, Dreamcast, PS2) oddzieliło multiplayer arena formula od Unreal, z trybami takimi jak Deathmatch, Capture the Flag, Domination i Assault.
+
+Seria była kontynuowana przez Unreal Tournament 2003 (2002, PC), Unreal Tournament 2004 (2004, PC) i Unreal Tournament 3 (2007, PC, PS3, Xbox 360), dodając vehicles, Onslaught, Warfare i większe team-based maps. Pozostaje silnie związana z modding, LAN play i wczesnym rozwojem PC esports.</CustomColDescription>
+
+<CustomColDescription lang="ja">Unreal TournamentはEpic Gamesによるarena first-person shooterシリーズで、fast movement、weapon control、bots、competitive multiplayerを中心にしている。Unreal Tournament (1999, PC, Dreamcast, PS2)は、Unrealからmultiplayer arena formulaを独立させ、Deathmatch、Capture the Flag、Domination、Assaultなどのモードを備えていた。
+
+シリーズはUnreal Tournament 2003 (2002, PC)、Unreal Tournament 2004 (2004, PC)、Unreal Tournament 3 (2007, PC, PS3, Xbox 360)へ続き、vehicles、Onslaught、Warfare、より大きなteam-based mapsを追加した。modding、LAN play、PC esports初期の成長と強く結び付いている。</CustomColDescription>
+
+</variables>
+</theme>

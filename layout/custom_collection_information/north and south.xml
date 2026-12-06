@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>North &amp; South / Les Tuniques Bleues</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Infogrames</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>North &amp; South is a strategy-action line built around the American Civil War, map-based conquest, and humorous arcade sequences rather than a pure wargame approach. Created by Infogrames and adapted from the French-Belgian comic Les Tuniques Bleues, it became one of the best-known comic-based strategy games of the late 1980s through its mix of territorial planning, fort assaults, and train raids.
+
+Its core line is mainly North &amp; South (1989, Amiga / Atari ST, later C64 / DOS / MSX / NES / ZX Spectrum / Amstrad CPC) and the later remake The Bluecoats: North vs South (2012, Windows / iOS / Android, later Switch in 2020). The original game remains by far the key reference point for the name, while the later releases are better understood as revivals of a classic Infogrames title than as the basis for a large ongoing series.</CustomColDescription>
+
+<CustomColDescription lang="fr">North &amp; South est une série de stratégie-action construite autour de la guerre de Sécession, de la conquête sur carte, et de séquences arcade humoristiques plutôt que d’une approche de pur wargame. Créée par Infogrames et adaptée de la bande dessinée franco-belge Les Tuniques Bleues, elle est devenue l’un des jeux de stratégie tirés d’une BD les plus connus de la fin des années 1980 grâce à son mélange de planification territoriale, d’assauts de forts, et d’attaques de trains.
+
+Son noyau principal se résume surtout à North &amp; South (1989, Amiga / Atari ST, puis C64 / DOS / MSX / NES / ZX Spectrum / Amstrad CPC) et au remake plus tardif The Bluecoats: North vs South (2012, Windows / iOS / Android, puis Switch en 2020). Le jeu d’origine reste de très loin la référence centrale du nom, tandis que les sorties ultérieures se comprennent surtout comme des revivals d’un classique d’Infogrames plutôt que comme la base d’une grande série continue.</CustomColDescription>
+
+<CustomColDescription lang="es">North &amp; South es una serie de estrategia y acción construida en torno a la guerra civil estadounidense, la conquista sobre mapa y secuencias arcade humorísticas más que a un enfoque de wargame puro. Creada por Infogrames y adaptada del cómic franco-belga Les Tuniques Bleues, se convirtió en uno de los juegos de estrategia basados en cómic más conocidos de finales de los años 1980 gracias a su mezcla de planificación territorial, asaltos a fuertes y ataques a trenes.
+
+Su núcleo principal se reduce sobre todo a North &amp; South (1989, Amiga / Atari ST, más tarde C64 / DOS / MSX / NES / ZX Spectrum / Amstrad CPC) y al remake posterior The Bluecoats: North vs South (2012, Windows / iOS / Android, más tarde Switch en 2020). El juego original sigue siendo con mucha diferencia la referencia central del nombre, mientras que los lanzamientos posteriores se entienden mejor como revivals de un clásico de Infogrames que como la base de una gran serie continua.</CustomColDescription>
+
+<CustomColDescription lang="it">North &amp; South è una serie di strategia e azione costruita attorno alla guerra civile americana, alla conquista su mappa e a sequenze arcade umoristiche più che a un approccio da puro wargame. Creata da Infogrames e adattata dal fumetto franco-belga Les Tuniques Bleues, è diventata uno dei giochi strategici tratti da fumetto più noti della fine degli anni 1980 grazie al suo mix di pianificazione territoriale, assalti ai forti e attacchi ai treni.
+
+Il suo nucleo principale si riduce soprattutto a North &amp; South (1989, Amiga / Atari ST, poi C64 / DOS / MSX / NES / ZX Spectrum / Amstrad CPC) e al remake successivo The Bluecoats: North vs South (2012, Windows / iOS / Android, poi Switch nel 2020). Il gioco originale resta di gran lunga il punto di riferimento centrale del nome, mentre le uscite successive sono da intendersi soprattutto come revival di un classico Infogrames più che come base per una grande serie continuativa.</CustomColDescription>
+
+<CustomColDescription lang="pt">North &amp; South é uma série de estratégia e ação construída em torno da guerra civil americana, da conquista em mapa e de sequências arcade humorísticas, mais do que de uma abordagem de puro wargame. Criada pela Infogrames e adaptada da banda desenhada franco-belga Les Tuniques Bleues, tornou-se um dos jogos de estratégia baseados em banda desenhada mais conhecidos do final dos anos 1980 graças à sua mistura de planeamento territorial, assaltos a fortes e ataques a comboios.
+
+O seu núcleo principal resume-se sobretudo a North &amp; South (1989, Amiga / Atari ST, mais tarde C64 / DOS / MSX / NES / ZX Spectrum / Amstrad CPC) e ao remake posterior The Bluecoats: North vs South (2012, Windows / iOS / Android, mais tarde Switch em 2020). O jogo original continua a ser de longe a principal referência do nome, enquanto os lançamentos posteriores são melhor entendidos como revivals de um clássico da Infogrames do que como a base de uma grande série contínua.</CustomColDescription>
+
+<CustomColDescription lang="de">North &amp; South ist eine Strategie-Action-Reihe, die auf dem amerikanischen Bürgerkrieg, kartenbasierter Eroberung und humorvollen Arcade-Sequenzen aufbaut statt auf einem reinen Wargame-Ansatz. Entwickelt von Infogrames und basierend auf dem franco-belgischen Comic Les Tuniques Bleues, wurde es durch seine Mischung aus territorialer Planung, Fortangriffen und Zugüberfällen zu einem der bekanntesten comicbasierten Strategiespiele der späten 1980er-Jahre.
+
+Im Kern besteht die Reihe vor allem aus North &amp; South (1989, Amiga / Atari ST, später C64 / DOS / MSX / NES / ZX Spectrum / Amstrad CPC) und dem späteren Remake The Bluecoats: North vs South (2012, Windows / iOS / Android, später Switch im Jahr 2020). Das Originalspiel bleibt mit großem Abstand der zentrale Bezugspunkt des Namens, während die späteren Veröffentlichungen eher als Wiederbelebungen eines klassischen Infogrames-Titels zu verstehen sind als als Grundlage einer großen fortlaufenden Reihe.</CustomColDescription>
+
+<CustomColDescription lang="ru">North &amp; South - это стратегическо-экшеновая серия, построенная вокруг гражданской войны в США, завоевания на карте и юмористических arcade-сцен вместо подхода чистого wargame. Созданная Infogrames и адаптированная по франко-бельгийскому комиксу Les Tuniques Bleues, она стала одной из самых известных стратегических игр по комиксам конца 1980-х благодаря сочетанию территориального планирования, штурма фортов и налётов на поезда.
+
+Её основное ядро сводится прежде всего к North &amp; South (1989, Amiga / Atari ST, позже C64 / DOS / MSX / NES / ZX Spectrum / Amstrad CPC) и более позднему ремейку The Bluecoats: North vs South (2012, Windows / iOS / Android, позже Switch в 2020 году). Оригинальная игра остаётся главным ориентиром для этого названия, тогда как более поздние релизы лучше понимать как revival классики Infogrames, а не как основу большой продолжающейся серии.</CustomColDescription>
+
+<CustomColDescription lang="pl">North &amp; South to seria strategiczno-akcyjna oparta na wojnie secesyjnej, podboju na mapie i humorystycznych sekwencjach arcade zamiast na czysto wojennej formule. Stworzona przez Infogrames i zaadaptowana z franko-belgijskiego komiksu Les Tuniques Bleues, stała się jedną z najbardziej znanych gier strategicznych opartych na komiksie pod koniec lat 1980. dzięki połączeniu planowania terytorialnego, szturmów na forty i napadów na pociągi.
+
+Jej główny trzon obejmuje przede wszystkim North &amp; South (1989, Amiga / Atari ST, później C64 / DOS / MSX / NES / ZX Spectrum / Amstrad CPC) oraz późniejszy remake The Bluecoats: North vs South (2012, Windows / iOS / Android, później Switch w 2020 roku). Oryginalna gra pozostaje zdecydowanie centralnym punktem odniesienia dla tej nazwy, podczas gdy późniejsze wydania lepiej rozumieć jako odświeżenia klasycznego tytułu Infogrames niż jako podstawę dużej, kontynuowanej serii.</CustomColDescription>
+
+<CustomColDescription lang="ja">North &amp; Southは、純粋なwargame路線ではなく、アメリカ南北戦争、マップ上の領土制圧、そしてユーモラスなarcade風シーンを軸にしたストラテジーアクション系統です。Infogramesによって作られ、フランス・ベルギーのコミックLes Tuniques Bleuesを原作としており、領土計画、砦への突撃、列車襲撃を組み合わせた内容によって、1980年代後半を代表するコミック原作ストラテジーゲームのひとつになりました。
+
+中心となる作品は、North &amp; South (1989, Amiga / Atari ST、その後 C64 / DOS / MSX / NES / ZX Spectrum / Amstrad CPC に展開) と、後のリメイクである The Bluecoats: North vs South (2012, Windows / iOS / Android、後に 2020年に Switch) です。圧倒的な中心作はオリジナル版であり、後年の作品群は大きな継続シリーズの土台というより、Infogramesの古典作を現代向けに復活させたものとして理解するのが適切です。</CustomColDescription>
+
+</variables>
+</theme>

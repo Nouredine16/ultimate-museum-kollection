@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dungeon Master</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>FTL Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Dungeon Master is a dungeon-crawling RPG name built around real-time exploration, grid-based movement, pressure-plate puzzles, and party survival in underground labyrinths. It is mainly known for Dungeon Master (1987) on Atari ST, later on Amiga, Apple IIGS, PC-98, X68000, FM Towns, Super Famicom, Turbo Systems, and other ports, Chaos Strikes Back (1989) on Atari ST, Amiga, X68000, PC-98, and FM Towns, and Dungeon Master II: The Legend of Skullkeep (1993) on MS-DOS, Sega CD / Mega-CD, PC-98, FM Towns, and other computer versions.
+
+The name stayed especially tied to early real-time dungeon crawling on computers, with Dungeon Master setting the template and Chaos Strikes Back and Dungeon Master II expanding it into a harder sequel path and a larger fantasy world.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dungeon Master to nazwa dungeon-crawling RPG oparta na eksploracji w czasie rzeczywistym, ruchu po siatce, zagadkach z płytami naciskowymi i walce o przetrwanie drużyny w podziemnych labiryntach. Najbardziej znana jest z Dungeon Master (1987) na Atari ST, później także na Amidze, Apple IIGS, PC-98, X68000, FM Towns, Super Famicom, Turbo Systems i innych portach, Chaos Strikes Back (1989) na Atari ST, Amidze, X68000, PC-98 i FM Towns oraz Dungeon Master II: The Legend of Skullkeep (1993) na MS-DOS, Sega CD / Mega-CD, PC-98, FM Towns i innych komputerowych wersjach.
+
+Nazwa pozostała szczególnie związana z wczesnym dungeon crawlingiem w czasie rzeczywistym na komputerach, gdzie Dungeon Master ustanowiło wzorzec, a Chaos Strikes Back i Dungeon Master II rozwinęły go w trudniejszy kierunek sequela i większy świat fantasy.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dungeon Master - это название dungeon-crawling RPG, построенное вокруг исследования в реальном времени, перемещения по клеткам, головоломок с нажимными плитами и выживания партии в подземных лабиринтах. Оно прежде всего известно по Dungeon Master (1987) на Atari ST, позже также на Amiga, Apple IIGS, PC-98, X68000, FM Towns, Super Famicom, Turbo Systems и других портах, Chaos Strikes Back (1989) на Atari ST, Amiga, X68000, PC-98 и FM Towns, а также Dungeon Master II: The Legend of Skullkeep (1993) на MS-DOS, Sega CD / Mega-CD, PC-98, FM Towns и других компьютерных версиях.
+
+Это имя особенно тесно связано с ранним real-time dungeon crawling на компьютерах, где Dungeon Master задала шаблон, а Chaos Strikes Back и Dungeon Master II развили его в более сложное продолжение и более крупный fantasy-мир.</CustomColDescription>
+
+<CustomColDescription lang="es">Dungeon Master es un nombre de dungeon-crawling RPG construido alrededor de exploración en tiempo real, movimiento sobre cuadrícula, puzles con placas de presión y supervivencia del grupo en laberintos subterráneos. Es conocido sobre todo por Dungeon Master (1987) en Atari ST, más tarde también en Amiga, Apple IIGS, PC-98, X68000, FM Towns, Super Famicom, Turbo Systems y otros ports, Chaos Strikes Back (1989) en Atari ST, Amiga, X68000, PC-98 y FM Towns, y Dungeon Master II: The Legend of Skullkeep (1993) en MS-DOS, Sega CD / Mega-CD, PC-98, FM Towns y otras versiones de ordenador.
+
+El nombre siguió especialmente ligado al dungeon crawling en tiempo real de los primeros ordenadores, con Dungeon Master marcando la plantilla y Chaos Strikes Back y Dungeon Master II ampliándola hacia una secuela más dura y un mundo fantasy más amplio.</CustomColDescription>
+
+<CustomColDescription lang="de">Dungeon Master ist ein Dungeon-Crawling-RPG-Name, der auf Echtzeit-Erkundung, rasterbasierten Bewegungen, Druckplatten-Rätseln und dem Überleben einer Gruppe in unterirdischen Labyrinthen aufbaut. Bekannt ist er vor allem durch Dungeon Master (1987) für Atari ST, später auch für Amiga, Apple IIGS, PC-98, X68000, FM Towns, Super Famicom, Turbo Systems und weitere Portierungen, Chaos Strikes Back (1989) für Atari ST, Amiga, X68000, PC-98 und FM Towns sowie Dungeon Master II: The Legend of Skullkeep (1993) für MS-DOS, Sega CD / Mega-CD, PC-98, FM Towns und weitere Computerversionen.
+
+Der Name blieb besonders eng mit frühem Echtzeit-Dungeon-Crawling auf Computern verbunden, wobei Dungeon Master die Vorlage setzte und Chaos Strikes Back sowie Dungeon Master II sie zu einem härteren Fortsetzungsweg und einer größeren Fantasy-Welt ausbauten.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dungeon Master est un nom de dungeon-crawling RPG fondé sur l’exploration en temps réel, les déplacements sur grille, les énigmes à plaques de pression et la survie d’un groupe dans des labyrinthes souterrains. Il est surtout connu pour Dungeon Master (1987) sur Atari ST, puis sur Amiga, Apple IIGS, PC-98, X68000, FM Towns, Super Famicom, Turbo Systems et d’autres portages, Chaos Strikes Back (1989) sur Atari ST, Amiga, X68000, PC-98 et FM Towns, et Dungeon Master II: The Legend of Skullkeep (1993) sur MS-DOS, Sega CD / Mega-CD, PC-98, FM Towns et d’autres versions micro.
+
+Le nom est resté particulièrement lié aux débuts du dungeon crawling en temps réel sur ordinateur, Dungeon Master servant de modèle, puis Chaos Strikes Back et Dungeon Master II l’élargissant vers une suite plus difficile et un monde fantasy plus vaste.</CustomColDescription>
+
+<CustomColDescription lang="it">Dungeon Master è un nome dungeon-crawling RPG costruito attorno a esplorazione in tempo reale, movimento su griglia, enigmi con piastre a pressione e sopravvivenza del gruppo in labirinti sotterranei. È conosciuto soprattutto per Dungeon Master (1987) su Atari ST, poi anche su Amiga, Apple IIGS, PC-98, X68000, FM Towns, Super Famicom, Turbo Systems e altri porting, Chaos Strikes Back (1989) su Atari ST, Amiga, X68000, PC-98 e FM Towns, e Dungeon Master II: The Legend of Skullkeep (1993) su MS-DOS, Sega CD / Mega-CD, PC-98, FM Towns e altre versioni per computer.
+
+Il nome è rimasto particolarmente legato al primo dungeon crawling in tempo reale su computer, con Dungeon Master a fissare il modello e Chaos Strikes Back e Dungeon Master II ad ampliarlo verso un seguito più difficile e un mondo fantasy più grande.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dungeon Master é um nome de dungeon-crawling RPG construído em torno de exploração em tempo real, movimento em grelha, puzzles com placas de pressão e sobrevivência do grupo em labirintos subterrâneos. É principalmente conhecido por Dungeon Master (1987) no Atari ST, mais tarde também em Amiga, Apple IIGS, PC-98, X68000, FM Towns, Super Famicom, Turbo Systems e outros ports, Chaos Strikes Back (1989) no Atari ST, Amiga, X68000, PC-98 e FM Towns, e Dungeon Master II: The Legend of Skullkeep (1993) em MS-DOS, Sega CD / Mega-CD, PC-98, FM Towns e outras versões para computador.
+
+O nome manteve-se especialmente ligado ao dungeon crawling em tempo real dos primeiros computadores, com Dungeon Master a definir o modelo e Chaos Strikes Back e Dungeon Master II a expandi-lo para uma sequela mais difícil e um mundo fantasy mais amplo.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dungeon Master is een dungeon-crawling RPG-naam die draait om realtime verkenning, roosterbeweging, drukplaatpuzzels en overleven met een groep in ondergrondse labyrinten. De naam is vooral bekend van Dungeon Master (1987) op Atari ST, later ook op Amiga, Apple IIGS, PC-98, X68000, FM Towns, Super Famicom, Turbo Systems en andere ports, Chaos Strikes Back (1989) op Atari ST, Amiga, X68000, PC-98 en FM Towns, en Dungeon Master II: The Legend of Skullkeep (1993) op MS-DOS, Sega CD / Mega-CD, PC-98, FM Towns en andere computerversies.
+
+De naam bleef vooral verbonden met vroege realtime dungeon crawling op computers, waarbij Dungeon Master het sjabloon zette en Chaos Strikes Back en Dungeon Master II dat uitbouwden tot een moeilijker vervolgpad en een grotere fantasywereld.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dungeon Masterは、リアルタイム探索、グリッド移動、プレッシャープレートの謎解き、そして地下迷宮でのパーティ生存を軸にしたdungeon-crawling RPG名義です。代表作はAtari STのDungeon Master (1987)、その後のAmiga、Apple IIGS、PC-98、X68000、FM Towns、Super Famicom、Turbo Systemsなどへの移植版、Atari ST、Amiga、X68000、PC-98、FM TownsのChaos Strikes Back (1989)、そしてMS-DOS、Sega CD / Mega-CD、PC-98、FM TownsなどのDungeon Master II: The Legend of Skullkeep (1993)です。
+
+この名前は特にコンピュータ向け初期リアルタイム dungeon crawling と強く結びついており、Dungeon Masterが雛形を作り、Chaos Strikes BackとDungeon Master IIがそれをより難しい続編路線と広いfantasy世界へ発展させました。</CustomColDescription>
+
+</variables>
+</theme>

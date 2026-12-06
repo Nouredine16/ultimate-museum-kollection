@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>Angel Island Revisited is an open-source game engine developed to recreate the Sonic the Hedgehog 2 experience using a modern graphics style while retaining the retro feel. The engine is based on the Retro Engine used in Sonic Mania, offering high-definition graphics and improved physics. It allows players to rediscover classic levels such as Angel Island, with new mechanics and enriched visual effects.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Angel Island Revisited est un moteur de jeu open-source développé pour recréer l'expérience du jeu Sonic the Hedgehog 2 en utilisant un style graphique moderne tout en conservant la sensation rétro. Le moteur repose sur le Retro Engine utilisé par Sonic Mania, offrant des graphismes en haute définition et une physique améliorée. Il permet aux joueurs de redécouvrir des niveaux classiques comme Angel Island, avec de nouvelles mécaniques et des effets visuels enrichis.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Angel Island Revisited es un motor de juego de código abierto desarrollado para recrear la experiencia de Sonic the Hedgehog 2 con un estilo gráfico moderno manteniendo la sensación retro. El motor está basado en el Retro Engine utilizado en Sonic Mania, ofreciendo gráficos en alta definición y físicas mejoradas. Permite a los jugadores redescubrir niveles clásicos como Angel Island, con nuevas mecánicas y efectos visuales mejorados.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Angel Island Revisited ist eine Open-Source-Spiel-Engine, die entwickelt wurde, um das Erlebnis von Sonic the Hedgehog 2 mit einem modernen Grafikstil nachzubilden und gleichzeitig das Retro-Gefühl zu bewahren. Die Engine basiert auf der Retro Engine, die in Sonic Mania verwendet wird, und bietet hochauflösende Grafiken sowie verbesserte Physik. Sie ermöglicht es den Spielern, klassische Level wie Angel Island mit neuen Mechaniken und erweiterten visuellen Effekten neu zu entdecken.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Angel Island Revisited è un motore di gioco open-source sviluppato per ricreare l’esperienza di Sonic the Hedgehog 2 con uno stile grafico moderno mantenendo l’atmosfera retrò. Il motore è basato sul Retro Engine utilizzato in Sonic Mania, offrendo grafica in alta definizione e fisica migliorata. Permette ai giocatori di riscoprire livelli classici come Angel Island, con nuove meccaniche ed effetti visivi arricchiti.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Angel Island Revisited é um motor de jogo open-source desenvolvido para recriar a experiência de Sonic the Hedgehog 2 com um estilo gráfico moderno, mantendo a sensação retrô. O motor é baseado no Retro Engine usado em Sonic Mania, oferecendo gráficos em alta definição e física aprimorada. Ele permite que os jogadores redescubram fases clássicas como Angel Island, com novas mecânicas e efeitos visuais enriquecidos.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Angel Island Revisited — это игровой движок с открытым исходным кодом, разработанный для воссоздания опыта Sonic the Hedgehog 2 с современным графическим стилем при сохранении ретро-атмосферы. Движок основан на Retro Engine, используемом в Sonic Mania, и предлагает графику высокого разрешения и улучшенную физику. Он позволяет игрокам заново открыть классические уровни, такие как Angel Island, с новыми механиками и расширенными визуальными эффектами.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Angel Island Revisited to silnik gier open-source opracowany w celu odtworzenia doświadczenia Sonic the Hedgehog 2 z nowoczesnym stylem graficznym przy zachowaniu retro klimatu. Silnik oparty jest na Retro Engine używanym w Sonic Mania, oferując grafikę w wysokiej rozdzielczości i ulepszoną fizykę. Pozwala graczom ponownie odkryć klasyczne poziomy, takie jak Angel Island, z nowymi mechanikami i wzbogaconymi efektami wizualnymi.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">Angel Island Revisited is een open-source game-engine die is ontwikkeld om de ervaring van Sonic the Hedgehog 2 te recreëren met een moderne grafische stijl, terwijl het retrogevoel behouden blijft. De engine is gebaseerd op de Retro Engine die in Sonic Mania wordt gebruikt en biedt high-definition graphics en verbeterde physics. Het stelt spelers in staat om klassieke levels zoals Angel Island opnieuw te ontdekken, met nieuwe mechanics en verrijkte visuele effecten.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Angel Island Revisitedは、レトロな雰囲気を保ちながら現代的なグラフィックスタイルでSonic the Hedgehog 2の体験を再現するために開発されたオープンソースのゲームエンジンです。このエンジンはSonic Maniaで使用されたRetro Engineをベースにしており、高解像度グラフィックと改良された物理演算を提供します。プレイヤーはAngel Islandのようなクラシックなステージを、新しいメカニクスと強化された視覚効果とともに再発見することができます。</SystemDescription>
+
+</variables>
+</theme>

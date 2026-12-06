@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>V-Rally</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Infogrames</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>V-Rally is a rally racing series originally developed by Eden Studios and published by Infogrames, mixing arcade handling with licensed cars, real-world stages and split-screen competition. It began with V-Rally: 97 Championship Edition (1997, PS1), then expanded through ports to Nintendo 64, Game Boy Color and PC.
+
+V-Rally 2: Championship Edition (1999, PS1, Dreamcast, PC) added more tracks, a track editor and stronger multiplayer options. The name later returned with V-Rally 3 (2002, PS2, Xbox, GameCube, Game Boy Advance) and V-Rally 4 (2018, PS4, Xbox One, Switch, PC), published by Bigben Interactive.</CustomColDescription>
+
+<CustomColDescription lang="fr">V-Rally est une série de course de rallye développée à l'origine par Eden Studios et publiée par Infogrames, mêlant conduite arcade, voitures licenciées, spéciales réelles et compétition en écran partagé. Elle débute avec V-Rally: 97 Championship Edition (1997, PS1), puis s'étend par des portages sur Nintendo 64, Game Boy Color et PC.
+
+V-Rally 2: Championship Edition (1999, PS1, Dreamcast, PC) ajoute plus de pistes, un éditeur de circuits et des options multijoueur renforcées. Le nom revient plus tard avec V-Rally 3 (2002, PS2, Xbox, GameCube, Game Boy Advance) et V-Rally 4 (2018, PS4, Xbox One, Switch, PC), publié par Bigben Interactive.</CustomColDescription>
+
+<CustomColDescription lang="es">V-Rally es una serie de carreras de rally desarrollada originalmente por Eden Studios y publicada por Infogrames, que mezcla conducción arcade con coches licenciados, tramos reales y competición a pantalla dividida. Comenzó con V-Rally: 97 Championship Edition (1997, PS1), y luego se expandió mediante conversiones a Nintendo 64, Game Boy Color y PC.
+
+V-Rally 2: Championship Edition (1999, PS1, Dreamcast, PC) añadió más pistas, un editor de circuitos y opciones multijugador más sólidas. El nombre regresó más tarde con V-Rally 3 (2002, PS2, Xbox, GameCube, Game Boy Advance) y V-Rally 4 (2018, PS4, Xbox One, Switch, PC), publicado por Bigben Interactive.</CustomColDescription>
+
+<CustomColDescription lang="it">V-Rally è una serie di corse rally sviluppata originariamente da Eden Studios e pubblicata da Infogrames, che unisce guida arcade, auto con licenza, prove reali e competizione a schermo diviso. Inizia con V-Rally: 97 Championship Edition (1997, PS1), poi si espande con conversioni per Nintendo 64, Game Boy Color e PC.
+
+V-Rally 2: Championship Edition (1999, PS1, Dreamcast, PC) aggiunge più tracciati, un editor di piste e opzioni multiplayer più solide. Il nome torna più tardi con V-Rally 3 (2002, PS2, Xbox, GameCube, Game Boy Advance) e V-Rally 4 (2018, PS4, Xbox One, Switch, PC), pubblicato da Bigben Interactive.</CustomColDescription>
+
+<CustomColDescription lang="pt">V-Rally é uma série de corridas de rally originalmente desenvolvida pela Eden Studios e publicada pela Infogrames, misturando condução arcade com carros licenciados, etapas reais e competição em ecrã dividido. Começou com V-Rally: 97 Championship Edition (1997, PS1), expandindo-se depois através de conversões para Nintendo 64, Game Boy Color e PC.
+
+V-Rally 2: Championship Edition (1999, PS1, Dreamcast, PC) adicionou mais pistas, um editor de circuitos e opções multijogador mais fortes. O nome regressou mais tarde com V-Rally 3 (2002, PS2, Xbox, GameCube, Game Boy Advance) e V-Rally 4 (2018, PS4, Xbox One, Switch, PC), publicado pela Bigben Interactive.</CustomColDescription>
+
+<CustomColDescription lang="de">V-Rally ist eine Rallye-Rennspielserie, ursprünglich entwickelt von Eden Studios und veröffentlicht von Infogrames, die Arcade-Fahrverhalten mit lizenzierten Autos, realen Wertungsprüfungen und Splitscreen-Wettbewerb verbindet. Sie begann mit V-Rally: 97 Championship Edition (1997, PS1) und wurde später auf Nintendo 64, Game Boy Color und PC portiert.
+
+V-Rally 2: Championship Edition (1999, PS1, Dreamcast, PC) fügte mehr Strecken, einen Streckeneditor und stärkere Mehrspieleroptionen hinzu. Der Name kehrte später mit V-Rally 3 (2002, PS2, Xbox, GameCube, Game Boy Advance) und V-Rally 4 (2018, PS4, Xbox One, Switch, PC) zurück, veröffentlicht von Bigben Interactive.</CustomColDescription>
+
+<CustomColDescription lang="ru">V-Rally - это серия раллийных гонок, изначально разработанная Eden Studios и изданная Infogrames, сочетающая аркадное управление с лицензированными машинами, реальными спецучастками и соревнованием на разделенном экране. Она началась с V-Rally: 97 Championship Edition (1997, PS1), затем получила порты на Nintendo 64, Game Boy Color и PC.
+
+V-Rally 2: Championship Edition (1999, PS1, Dreamcast, PC) добавила больше трасс, редактор маршрутов и более сильные многопользовательские возможности. Позже название вернулось с V-Rally 3 (2002, PS2, Xbox, GameCube, Game Boy Advance) и V-Rally 4 (2018, PS4, Xbox One, Switch, PC), выпущенной Bigben Interactive.</CustomColDescription>
+
+<CustomColDescription lang="pl">V-Rally to seria rajdowych gier wyścigowych, pierwotnie opracowana przez Eden Studios i wydana przez Infogrames, łącząca arcade'owy model jazdy z licencjonowanymi samochodami, prawdziwymi odcinkami i rywalizacją na podzielonym ekranie. Rozpoczęła się od V-Rally: 97 Championship Edition (1997, PS1), a potem trafiła także na Nintendo 64, Game Boy Color i PC.
+
+V-Rally 2: Championship Edition (1999, PS1, Dreamcast, PC) dodało więcej tras, edytor torów i mocniejsze opcje multiplayer. Nazwa powróciła później wraz z V-Rally 3 (2002, PS2, Xbox, GameCube, Game Boy Advance) i V-Rally 4 (2018, PS4, Xbox One, Switch, PC), wydanym przez Bigben Interactive.</CustomColDescription>
+
+<CustomColDescription lang="ja">V-Rallyは、もともとEden Studiosが開発しInfogramesが発売したラリーレースシリーズで、アーケード寄りの操作、ライセンス車両、実在ステージ、画面分割対戦を組み合わせている。V-Rally: 97 Championship Edition (1997, PS1)から始まり、その後Nintendo 64、Game Boy Color、PCへ移植された。
+
+V-Rally 2: Championship Edition (1999, PS1, Dreamcast, PC)では、より多くのコース、トラックエディター、強化されたマルチプレイ要素が追加された。名称は後にV-Rally 3 (2002, PS2, Xbox, GameCube, Game Boy Advance)と、Bigben Interactive発売のV-Rally 4 (2018, PS4, Xbox One, Switch, PC)で復活した。</CustomColDescription>
+
+</variables>
+</theme>

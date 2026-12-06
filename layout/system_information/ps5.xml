@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>The PlayStation 5 (PS5) is a home video game console developed and marketed by Sony Interactive Entertainment. It belongs to the ninth generation of consoles alongside Microsoft's Xbox Series X|S; both platforms launched in November 2020.
+
+At launch, the standard PS5 and the PS5 Digital Edition were released simultaneously. The standard model includes an Ultra HD Blu-ray drive, while the lower-priced Digital Edition has no disc drive and plays games purchased digitally.
+
+Its custom SSD was designed for high-speed data streaming and shorter loading times. The AMD GPU supports 4K output at up to 120 frames per second and hardware-accelerated ray tracing; Sony's Tempest engine provides 3D audio.
+
+The DualSense controller introduced haptic feedback and adaptive triggers. The console is backward-compatible with most PS4 games and supports PlayStation VR titles; PlayStation VR2 launched as a separate PS5 headset. Sony later released a smaller Slim model and the higher-performance PS5 Pro.
+
+Technical specifications:
+&#160;&#160;&#160;&#160; - Processor: AMD Ryzen Zen 2, 8 cores / 16 threads, up to 3.5 GHz
+&#160;&#160;&#160;&#160; - Graphics: AMD Radeon RDNA 2; up to 10.3 TFLOPS (PS5), 16.7 TFLOPS (PS5 Pro)
+&#160;&#160;&#160;&#160; - System memory: 16 GB GDDR6
+&#160;&#160;&#160;&#160; - Storage: 825 GB SSD (original models); 1 TB SSD (Slim); 2 TB SSD (Pro)
+&#160;&#160;&#160;&#160; - Disc drive: Ultra HD Blu-ray on disc models; sold separately for Slim Digital Edition and PS5 Pro
+&#160;&#160;&#160;&#160; - Video: 4K at up to 120 Hz, ray tracing, VRR
+&#160;&#160;&#160;&#160; - Audio: Tempest 3D AudioTech
+
+Models — European launch prices:
+&#160;&#160;&#160;&#160; - PlayStation 5 (2020, 500 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Digital Edition (2020, 400 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim (2023, 550 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim Digital Edition (2023, 450 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Pro (2024, 800 €)
+
+Notable games:
+&#160;&#160;&#160;&#160; - Demon’s Souls (2020)
+&#160;&#160;&#160;&#160; - Astro’s Playroom (2020)
+&#160;&#160;&#160;&#160; - Ratchet &amp; Clank: Rift Apart (2021)
+&#160;&#160;&#160;&#160; - God of War Ragnarök (2022)
+&#160;&#160;&#160;&#160; - Marvel’s Spider-Man 2 (2023)
+&#160;&#160;&#160;&#160; - Astro Bot (2024)
+
+PS5 competes with Xbox Series X|S and Nintendo Switch 2. Approximate 2025 unit-sales shares among PS5, Switch 2, Nintendo Switch and Xbox Series were 14% in Japan, 36% in the United States, and 58% in Europe; Nintendo led Japan, while PS5 led Europe.
+
+In 2026, the console faced a component crisis as memory-chip costs surged. From April 2, Sony’s recommended European prices were 650 € for PS5, 600 € for PS5 Digital Edition, and 900 € for PS5 Pro.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">La PlayStation 5 (PS5) est une console de jeux vidéo de salon développée et commercialisée par Sony Interactive Entertainment. Elle appartient à la neuvième génération de consoles, aux côtés de la Xbox Series X|S de Microsoft ; les deux plateformes sont sorties en novembre 2020.
+
+À leur lancement, la PS5 standard et la PS5 Édition numérique sont sorties simultanément. Le modèle standard intègre un lecteur Ultra HD Blu-ray, tandis que l’Édition numérique, moins chère, ne possède pas de lecteur et permet de jouer aux jeux achetés en téléchargement.
+
+Son SSD personnalisé a été conçu pour diffuser rapidement les données et réduire les temps de chargement. Le GPU AMD prend en charge l’affichage 4K jusqu’à 120 images par seconde et le ray tracing accéléré matériellement ; le moteur Tempest de Sony produit un son 3D.
+
+La manette DualSense a introduit le retour haptique et les gâchettes adaptatives. La console est rétrocompatible avec la plupart des jeux PS4 et prend en charge les titres PlayStation VR ; PlayStation VR2 est un casque distinct conçu pour la PS5. Sony a ensuite lancé un modèle Slim plus compact et la PS5 Pro, plus puissante.
+
+Caractéristiques techniques :
+&#160;&#160;&#160;&#160; - Processeur: AMD Ryzen Zen 2, 8 cœurs / 16 threads, jusqu’à 3,5 GHz
+&#160;&#160;&#160;&#160; - Graphismes: AMD Radeon RDNA 2 ; jusqu’à 10,3 TFLOPS (PS5), 16,7 TFLOPS (PS5 Pro)
+&#160;&#160;&#160;&#160; - Mémoire système: 16 Go GDDR6
+&#160;&#160;&#160;&#160; - Stockage: SSD de 825 Go (modèles d’origine) ; 1 To (Slim) ; 2 To (Pro)
+&#160;&#160;&#160;&#160; - Lecteur de disque: Ultra HD Blu-ray sur les modèles avec lecteur ; vendu séparément pour les Slim Édition numérique et PS5 Pro
+&#160;&#160;&#160;&#160; - Vidéo: 4K jusqu’à 120 Hz, ray tracing, VRR
+&#160;&#160;&#160;&#160; - Audio: Tempest 3D AudioTech
+
+Modèles — prix de lancement en Europe :
+&#160;&#160;&#160;&#160; - PlayStation 5 (2020, 500 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Édition numérique (2020, 400 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim (2023, 550 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim Édition numérique (2023, 450 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Pro (2024, 800 €)
+
+Jeux marquants :
+&#160;&#160;&#160;&#160; - Demon’s Souls (2020)
+&#160;&#160;&#160;&#160; - Astro’s Playroom (2020)
+&#160;&#160;&#160;&#160; - Ratchet &amp; Clank: Rift Apart (2021)
+&#160;&#160;&#160;&#160; - God of War Ragnarök (2022)
+&#160;&#160;&#160;&#160; - Marvel’s Spider-Man 2 (2023)
+&#160;&#160;&#160;&#160; - Astro Bot (2024)
+
+La PS5 est en concurrence avec la Xbox Series X|S et la Nintendo Switch 2. Selon des estimations approximatives des ventes de consoles en 2025, sa part parmi les ventes de PS5, Switch 2, Nintendo Switch et Xbox Series était d’environ 14 % au Japon, 36 % aux États-Unis et 58 % en Europe ; Nintendo dominait au Japon, tandis que la PS5 arrivait en tête en Europe.
+
+En 2026, la console a traversé une crise des composants marquée par la hausse du coût des puces mémoire. Depuis le 2 avril, les prix conseillés par Sony en Europe sont de 650 € pour la PS5, 600 € pour la PS5 Édition numérique et 900 € pour la PS5 Pro.</SystemDescription>
+
+<!-- German -->
+<SystemDescription lang="de">Die PlayStation 5 (PS5) ist eine von Sony Interactive Entertainment entwickelte und vertriebene Heimvideospielkonsole. Sie gehört zur neunten Konsolengeneration und erschien zusammen mit Microsofts Xbox Series X|S im November 2020.
+
+Das Standardmodell der PS5 und die PS5 Digital Edition kamen gleichzeitig auf den Markt. Das Standardmodell verfügt über ein Ultra-HD-Blu-ray-Laufwerk, während die günstigere Digital Edition kein Laufwerk besitzt und Spiele ausschließlich als Downloads nutzt.
+
+Die speziell angepasste SSD wurde für schnelles Datenstreaming und kürzere Ladezeiten entwickelt. Die AMD-GPU unterstützt eine 4K-Ausgabe mit bis zu 120 Bildern pro Sekunde und hardwarebeschleunigtes Raytracing; Sonys Tempest-Engine erzeugt 3D-Audio.
+
+Der DualSense-Controller führte haptisches Feedback und adaptive Trigger ein. Die Konsole ist mit den meisten PS4-Spielen abwärtskompatibel und unterstützt PlayStation-VR-Titel; PlayStation VR2 ist ein separates Headset für die PS5. Später brachte Sony ein kompakteres Slim-Modell und die leistungsstärkere PS5 Pro heraus.
+
+Technische Daten:
+&#160;&#160;&#160;&#160; - Prozessor: AMD Ryzen Zen 2, 8 Kerne / 16 Threads, bis zu 3,5 GHz
+&#160;&#160;&#160;&#160; - Grafik: AMD Radeon RDNA 2; bis zu 10,3 TFLOPS (PS5), 16,7 TFLOPS (PS5 Pro)
+&#160;&#160;&#160;&#160; - Systemspeicher: 16 GB GDDR6
+&#160;&#160;&#160;&#160; - Speicher: 825-GB-SSD (ursprüngliche Modelle); 1 TB (Slim); 2 TB (Pro)
+&#160;&#160;&#160;&#160; - Laufwerk: Ultra-HD-Blu-ray bei Modellen mit Laufwerk; separat erhältlich für Slim Digital Edition und PS5 Pro
+&#160;&#160;&#160;&#160; - Video: 4K mit bis zu 120 Hz, Raytracing, VRR
+&#160;&#160;&#160;&#160; - Audio: Tempest 3D AudioTech
+
+Modelle — europäische Einführungspreise:
+&#160;&#160;&#160;&#160; - PlayStation 5 (2020, 500 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Digital Edition (2020, 400 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim (2023, 550 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim Digital Edition (2023, 450 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Pro (2024, 800 €)
+
+Bedeutende Spiele:
+&#160;&#160;&#160;&#160; - Demon’s Souls (2020)
+&#160;&#160;&#160;&#160; - Astro’s Playroom (2020)
+&#160;&#160;&#160;&#160; - Ratchet &amp; Clank: Rift Apart (2021)
+&#160;&#160;&#160;&#160; - God of War Ragnarök (2022)
+&#160;&#160;&#160;&#160; - Marvel’s Spider-Man 2 (2023)
+&#160;&#160;&#160;&#160; - Astro Bot (2024)
+
+Die PS5 konkurriert mit der Xbox Series X|S und der Nintendo Switch 2. Schätzungen der Hardware-Verkäufe für 2025 zufolge lag ihr Anteil an den Verkäufen von PS5, Switch 2, Nintendo Switch und Xbox Series bei etwa 14 % in Japan, 36 % in den USA und 58 % in Europa; in Japan führte Nintendo, in Europa die PS5.
+
+2026 war die Konsole von einer Komponentenkrise betroffen, da die Kosten für Speicherchips stark stiegen. Seit dem 2. April gelten in Europa Sonys neue Preisempfehlungen: 650 € für PS5, 600 € für PS5 Digital Edition und 900 € für PS5 Pro.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">PlayStation 5 (PS5) es una consola de videojuegos doméstica desarrollada y comercializada por Sony Interactive Entertainment. Pertenece a la novena generación de consolas, junto con Xbox Series X|S de Microsoft; ambas plataformas se lanzaron en noviembre de 2020.
+
+La PS5 estándar y la PS5 Edición Digital se lanzaron simultáneamente. El modelo estándar incluye una unidad Ultra HD Blu-ray, mientras que la Edición Digital, más económica, no tiene unidad de disco y permite jugar a títulos comprados en formato digital.
+
+Su SSD personalizado se diseñó para transmitir datos a gran velocidad y reducir los tiempos de carga. La GPU de AMD admite salida 4K de hasta 120 fotogramas por segundo y trazado de rayos acelerado por hardware; el motor Tempest de Sony proporciona audio 3D.
+
+El mando DualSense introdujo la respuesta háptica y los gatillos adaptativos. La consola es retrocompatible con la mayoría de los juegos de PS4 y admite títulos de PlayStation VR; PlayStation VR2 es un visor independiente para PS5. Más adelante, Sony lanzó un modelo Slim más compacto y la PS5 Pro, más potente.
+
+Especificaciones técnicas:
+&#160;&#160;&#160;&#160; - Procesador: AMD Ryzen Zen 2, 8 núcleos / 16 hilos, hasta 3,5 GHz
+&#160;&#160;&#160;&#160; - Gráficos: AMD Radeon RDNA 2; hasta 10,3 TFLOPS (PS5), 16,7 TFLOPS (PS5 Pro)
+&#160;&#160;&#160;&#160; - Memoria del sistema: 16 GB GDDR6
+&#160;&#160;&#160;&#160; - Almacenamiento: SSD de 825 GB (modelos originales); 1 TB (Slim); 2 TB (Pro)
+&#160;&#160;&#160;&#160; - Unidad de disco: Ultra HD Blu-ray en los modelos con lector; se vende por separado para Slim Edición Digital y PS5 Pro
+&#160;&#160;&#160;&#160; - Vídeo: 4K hasta 120 Hz, trazado de rayos, VRR
+&#160;&#160;&#160;&#160; - Audio: Tempest 3D AudioTech
+
+Modelos — precios de lanzamiento en Europa:
+&#160;&#160;&#160;&#160; - PlayStation 5 (2020, 500 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Edición Digital (2020, 400 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim (2023, 550 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim Edición Digital (2023, 450 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Pro (2024, 800 €)
+
+Juegos destacados:
+&#160;&#160;&#160;&#160; - Demon’s Souls (2020)
+&#160;&#160;&#160;&#160; - Astro’s Playroom (2020)
+&#160;&#160;&#160;&#160; - Ratchet &amp; Clank: Rift Apart (2021)
+&#160;&#160;&#160;&#160; - God of War Ragnarök (2022)
+&#160;&#160;&#160;&#160; - Marvel’s Spider-Man 2 (2023)
+&#160;&#160;&#160;&#160; - Astro Bot (2024)
+
+La PS5 compite con Xbox Series X|S y Nintendo Switch 2. Según estimaciones aproximadas de ventas de hardware de 2025, su cuota entre las ventas de PS5, Switch 2, Nintendo Switch y Xbox Series fue de alrededor del 14 % en Japón, el 36 % en Estados Unidos y el 58 % en Europa; Nintendo lideró en Japón y PS5 en Europa.
+
+En 2026, la consola atravesó una crisis de componentes marcada por el aumento del coste de los chips de memoria. Desde el 2 de abril, los precios recomendados por Sony en Europa son de 650 € para PS5, 600 € para PS5 Digital Edition y 900 € para PS5 Pro.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">PlayStation 5 (PS5) è una console domestica per videogiochi sviluppata e commercializzata da Sony Interactive Entertainment. Appartiene alla nona generazione di console, insieme a Xbox Series X|S di Microsoft; entrambe le piattaforme sono state lanciate nel novembre 2020.
+
+La PS5 standard e la PS5 Digital Edition sono state lanciate contemporaneamente. Il modello standard include un lettore Ultra HD Blu-ray, mentre la Digital Edition, più economica, non dispone di un lettore e riproduce i giochi acquistati in formato digitale.
+
+Il suo SSD personalizzato è stato progettato per trasmettere i dati ad alta velocità e ridurre i tempi di caricamento. La GPU AMD supporta l’uscita 4K fino a 120 fotogrammi al secondo e il ray tracing accelerato via hardware; il motore Tempest di Sony offre audio 3D.
+
+Il controller DualSense ha introdotto il feedback aptico e i grilletti adattivi. La console è retrocompatibile con la maggior parte dei giochi PS4 e supporta i titoli PlayStation VR; PlayStation VR2 è un visore separato per PS5. In seguito, Sony ha lanciato un modello Slim più compatto e la PS5 Pro, più potente.
+
+Specifiche tecniche:
+&#160;&#160;&#160;&#160; - Processore: AMD Ryzen Zen 2, 8 core / 16 thread, fino a 3,5 GHz
+&#160;&#160;&#160;&#160; - Grafica: AMD Radeon RDNA 2; fino a 10,3 TFLOPS (PS5), 16,7 TFLOPS (PS5 Pro)
+&#160;&#160;&#160;&#160; - Memoria di sistema: 16 GB GDDR6
+&#160;&#160;&#160;&#160; - Archiviazione: SSD da 825 GB (modelli originali); 1 TB (Slim); 2 TB (Pro)
+&#160;&#160;&#160;&#160; - Lettore ottico: Ultra HD Blu-ray sui modelli con lettore; venduto separatamente per Slim Digital Edition e PS5 Pro
+&#160;&#160;&#160;&#160; - Video: 4K fino a 120 Hz, ray tracing, VRR
+&#160;&#160;&#160;&#160; - Audio: Tempest 3D AudioTech
+
+Modelli — prezzi di lancio europei:
+&#160;&#160;&#160;&#160; - PlayStation 5 (2020, 500 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Digital Edition (2020, 400 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim (2023, 550 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim Digital Edition (2023, 450 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Pro (2024, 800 €)
+
+Giochi più rappresentativi:
+&#160;&#160;&#160;&#160; - Demon’s Souls (2020)
+&#160;&#160;&#160;&#160; - Astro’s Playroom (2020)
+&#160;&#160;&#160;&#160; - Ratchet &amp; Clank: Rift Apart (2021)
+&#160;&#160;&#160;&#160; - God of War Ragnarök (2022)
+&#160;&#160;&#160;&#160; - Marvel’s Spider-Man 2 (2023)
+&#160;&#160;&#160;&#160; - Astro Bot (2024)
+
+La PS5 compete con Xbox Series X|S e Nintendo Switch 2. Secondo stime approssimative delle vendite hardware del 2025, la sua quota tra le vendite di PS5, Switch 2, Nintendo Switch e Xbox Series era di circa il 14 % in Giappone, il 36 % negli Stati Uniti e il 58 % in Europa; Nintendo era in testa in Giappone e PS5 in Europa.
+
+Nel 2026 la console ha attraversato una crisi dei componenti, segnata dall’aumento dei costi dei chip di memoria. Dal 2 aprile, i prezzi consigliati da Sony in Europa sono di 650 € per PS5, 600 € per PS5 Digital Edition e 900 € per PS5 Pro.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">A PlayStation 5 (PS5) é uma consola doméstica de videojogos desenvolvida e comercializada pela Sony Interactive Entertainment. Pertence à nona geração de consolas, juntamente com a Xbox Series X|S da Microsoft; ambas as plataformas foram lançadas em novembro de 2020.
+
+A PS5 padrão e a PS5 Edição Digital foram lançadas em simultâneo. O modelo padrão inclui uma unidade Ultra HD Blu-ray, enquanto a Edição Digital, mais barata, não tem unidade de disco e permite jogar títulos comprados em formato digital.
+
+O SSD personalizado foi concebido para transmitir dados a alta velocidade e reduzir os tempos de carregamento. A GPU AMD suporta saída 4K até 120 fotogramas por segundo e ray tracing acelerado por hardware; o motor Tempest da Sony proporciona áudio 3D.
+
+O comando DualSense introduziu resposta háptica e gatilhos adaptativos. A consola é retrocompatível com a maioria dos jogos PS4 e suporta títulos PlayStation VR; o PlayStation VR2 é um headset separado para PS5. Mais tarde, a Sony lançou um modelo Slim mais compacto e a PS5 Pro, mais potente.
+
+Especificações técnicas:
+&#160;&#160;&#160;&#160; - Processador: AMD Ryzen Zen 2, 8 núcleos / 16 threads, até 3,5 GHz
+&#160;&#160;&#160;&#160; - Gráficos: AMD Radeon RDNA 2; até 10,3 TFLOPS (PS5), 16,7 TFLOPS (PS5 Pro)
+&#160;&#160;&#160;&#160; - Memória do sistema: 16 GB GDDR6
+&#160;&#160;&#160;&#160; - Armazenamento: SSD de 825 GB (modelos originais); 1 TB (Slim); 2 TB (Pro)
+&#160;&#160;&#160;&#160; - Unidade de disco: Ultra HD Blu-ray nos modelos com leitor; vendida separadamente para Slim Edição Digital e PS5 Pro
+&#160;&#160;&#160;&#160; - Vídeo: 4K até 120 Hz, ray tracing, VRR
+&#160;&#160;&#160;&#160; - Áudio: Tempest 3D AudioTech
+
+Modelos — preços de lançamento na Europa:
+&#160;&#160;&#160;&#160; - PlayStation 5 (2020, 500 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Edição Digital (2020, 400 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim (2023, 550 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim Edição Digital (2023, 450 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Pro (2024, 800 €)
+
+Jogos marcantes:
+&#160;&#160;&#160;&#160; - Demon’s Souls (2020)
+&#160;&#160;&#160;&#160; - Astro’s Playroom (2020)
+&#160;&#160;&#160;&#160; - Ratchet &amp; Clank: Rift Apart (2021)
+&#160;&#160;&#160;&#160; - God of War Ragnarök (2022)
+&#160;&#160;&#160;&#160; - Marvel’s Spider-Man 2 (2023)
+&#160;&#160;&#160;&#160; - Astro Bot (2024)
+
+A PS5 concorre com a Xbox Series X|S e a Nintendo Switch 2. Segundo estimativas aproximadas das vendas de hardware de 2025, a sua quota entre as vendas de PS5, Switch 2, Nintendo Switch e Xbox Series foi de cerca de 14 % no Japão, 36 % nos Estados Unidos e 58 % na Europa; a Nintendo liderou no Japão e a PS5 na Europa.
+
+Em 2026, a consola atravessou uma crise de componentes, marcada pela subida dos custos dos chips de memória. Desde 2 de abril, os preços recomendados pela Sony na Europa são de 650 € para a PS5, 600 € para a PS5 Digital Edition e 900 € para a PS5 Pro.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">PlayStation 5 (PS5) — домашняя игровая консоль, разработанная и выпускаемая Sony Interactive Entertainment. Она относится к девятому поколению игровых консолей наряду с Xbox Series X|S от Microsoft; обе платформы вышли в ноябре 2020 года.
+
+Стандартная PS5 и PS5 Digital Edition поступили в продажу одновременно. Стандартная модель оснащена приводом Ultra HD Blu-ray, а более доступная Digital Edition не имеет дисковода и предназначена для игр, купленных в цифровом формате.
+
+Специально разработанный SSD обеспечивает быструю потоковую передачу данных и сокращает время загрузки. Графический процессор AMD поддерживает вывод изображения в разрешении 4K с частотой до 120 кадров в секунду и аппаратную трассировку лучей; движок Tempest от Sony отвечает за 3D-звук.
+
+Контроллер DualSense представил тактильную отдачу и адаптивные триггеры. Консоль обратно совместима с большинством игр для PS4 и поддерживает игры PlayStation VR; PlayStation VR2 — отдельная гарнитура для PS5. Позже Sony выпустила более компактную модель Slim и более мощную PS5 Pro.
+
+Технические характеристики:
+&#160;&#160;&#160;&#160; - Процессор: AMD Ryzen Zen 2, 8 ядер / 16 потоков, до 3,5 ГГц
+&#160;&#160;&#160;&#160; - Графика: AMD Radeon RDNA 2; до 10,3 TFLOPS (PS5), 16,7 TFLOPS (PS5 Pro)
+&#160;&#160;&#160;&#160; - Системная память: 16 ГБ GDDR6
+&#160;&#160;&#160;&#160; - Накопитель: SSD 825 ГБ (первые модели); 1 ТБ (Slim); 2 ТБ (Pro)
+&#160;&#160;&#160;&#160; - Дисковод: Ultra HD Blu-ray в моделях с приводом; продаётся отдельно для Slim Digital Edition и PS5 Pro
+&#160;&#160;&#160;&#160; - Видео: 4K до 120 Гц, трассировка лучей, VRR
+&#160;&#160;&#160;&#160; - Аудио: Tempest 3D AudioTech
+
+Модели — стартовые цены в Европе:
+&#160;&#160;&#160;&#160; - PlayStation 5 (2020, 500 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Digital Edition (2020, 400 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim (2023, 550 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Slim Digital Edition (2023, 450 €)
+&#160;&#160;&#160;&#160; - PlayStation 5 Pro (2024, 800 €)
+
+Знаковые игры:
+&#160;&#160;&#160;&#160; - Demon’s Souls (2020)
+&#160;&#160;&#160;&#160; - Astro’s Playroom (2020)
+&#160;&#160;&#160;&#160; - Ratchet &amp; Clank: Rift Apart (2021)
+&#160;&#160;&#160;&#160; - God of War Ragnarök (2022)
+&#160;&#160;&#160;&#160; - Marvel’s Spider-Man 2 (2023)
+&#160;&#160;&#160;&#160; - Astro Bot (2024)
+
+PS5 конкурирует с Xbox Series X|S и Nintendo Switch 2. По приблизительным оценкам продаж консолей за 2025 год, доля PS5 среди продаж PS5, Switch 2, Nintendo Switch и Xbox Series составила около 14 % в Японии, 36 % в США и 58 % в Европе; в Японии лидировала Nintendo, а в Европе — PS5.
+
+В 2026 году консоль столкнулась с кризисом компонентов на фоне резкого роста цен на микросхемы памяти. С 2 апреля рекомендованные Sony цены в Европе составляют 650 € за PS5, 600 € за PS5 Digital Edition и 900 € за PS5 Pro.</SystemDescription>
+
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Captain America</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Captain America is a small action game family based on Marvel’s superhero, led by side-scrolling combat and comic-book storytelling. Unlike larger Marvel game lines, it remained limited in size, with only a few stand-alone titles built specifically around the character.
+
+The best-known entry is Captain America and the Avengers, released in arcades and later on NES, Mega Drive, Super Nintendo, Game Boy, and Game Gear. The character later returned as the lead of Captain America: Super Soldier on PlayStation 3, Xbox 360, Wii, Nintendo DS, and Windows, tying the license more directly to the 2011 film era.</CustomColDescription>
+
+<CustomColDescription lang="pl">Captain America to niewielka rodzina gier akcji oparta na superbohaterze Marvela, zdominowana przez walkę w stylu side-scrolling i komiksową narrację. W przeciwieństwie do większych serii gier Marvela, pozostała ograniczona rozmiarem i obejmuje tylko kilka samodzielnych tytułów poświęconych bezpośrednio tej postaci.
+
+Najbardziej znaną grą jest Captain America and the Avengers, wydane w salonach arcade, a później także na NES, Mega Drive, Super Nintendo, Game Boy i Game Gear. Postać powróciła później jako główny bohater Captain America: Super Soldier na PlayStation 3, Xbox 360, Wii, Nintendo DS i Windows, co mocniej powiązało markę z filmową erą z 2011 roku.</CustomColDescription>
+
+<CustomColDescription lang="ru">Captain America - это небольшое семейство экшен-игр по мотивам супергероя Marvel, основанное на сайд-скроллинговых боях и комиксовом повествовании. В отличие от более крупных игровых линеек Marvel, оно осталось сравнительно небольшим и включает лишь несколько самостоятельных игр, целиком посвящённых этому персонажу.
+
+Самая известная игра серии - Captain America and the Avengers, вышедшая сначала в аркадах, а затем на NES, Mega Drive, Super Nintendo, Game Boy и Game Gear. Позже персонаж вернулся в качестве главного героя Captain America: Super Soldier на PlayStation 3, Xbox 360, Wii, Nintendo DS и Windows, что уже напрямую связывало лицензию с эпохой фильма 2011 года.</CustomColDescription>
+
+<CustomColDescription lang="es">Captain America es una pequeña familia de juegos de acción basada en el superhéroe de Marvel, marcada por el combate lateral y la narrativa de estilo cómic. A diferencia de líneas más grandes de juegos de Marvel, se mantuvo limitada en tamaño, con solo unos pocos títulos independientes centrados específicamente en el personaje.
+
+La entrega más conocida es Captain America and the Avengers, lanzada en recreativas y más tarde en NES, Mega Drive, Super Nintendo, Game Boy y Game Gear. El personaje regresó después como protagonista de Captain America: Super Soldier en PlayStation 3, Xbox 360, Wii, Nintendo DS y Windows, vinculando la licencia de forma más directa con la era de la película de 2011.</CustomColDescription>
+
+<CustomColDescription lang="de">Captain America ist eine kleine Actionspiel-Reihe, die auf Marvels Superhelden basiert und von Side-Scrolling-Kämpfen sowie Comic-Erzählweise geprägt ist. Im Gegensatz zu größeren Marvel-Spielreihen blieb sie überschaubar und umfasst nur wenige eigenständige Titel, die speziell um diese Figur aufgebaut wurden.
+
+Der bekannteste Titel ist Captain America and the Avengers, das zuerst in Spielhallen und später auch für NES, Mega Drive, Super Nintendo, Game Boy und Game Gear erschien. Später kehrte die Figur als Hauptheld von Captain America: Super Soldier für PlayStation 3, Xbox 360, Wii, Nintendo DS und Windows zurück, wodurch die Lizenz stärker mit der Filmära von 2011 verknüpft wurde.</CustomColDescription>
+
+<CustomColDescription lang="fr">Captain America est une petite famille de jeux d’action basée sur le super-héros de Marvel, dominée par le combat en défilement horizontal et une narration de style comic book. Contrairement aux lignées plus vastes de jeux Marvel, elle est restée limitée, avec seulement quelques titres autonomes construits spécifiquement autour du personnage.
+
+L’épisode le plus connu est Captain America and the Avengers, sorti en arcade puis sur NES, Mega Drive, Super Nintendo, Game Boy et Game Gear. Le personnage est revenu plus tard comme héros principal de Captain America: Super Soldier sur PlayStation 3, Xbox 360, Wii, Nintendo DS et Windows, rattachant plus directement la licence à la période du film de 2011.</CustomColDescription>
+
+<CustomColDescription lang="it">Captain America è una piccola famiglia di giochi d’azione basata sul supereroe Marvel, caratterizzata da combattimenti a scorrimento laterale e da una narrazione in stile fumetto. A differenza delle linee di giochi Marvel più ampie, è rimasta piuttosto limitata, con solo pochi titoli autonomi costruiti specificamente attorno al personaggio.
+
+Il titolo più noto è Captain America and the Avengers, pubblicato prima nelle sale giochi e poi su NES, Mega Drive, Super Nintendo, Game Boy e Game Gear. Il personaggio tornò in seguito come protagonista di Captain America: Super Soldier su PlayStation 3, Xbox 360, Wii, Nintendo DS e Windows, collegando la licenza in modo più diretto all’era del film del 2011.</CustomColDescription>
+
+<CustomColDescription lang="pt">Captain America é uma pequena família de jogos de ação baseada no super-herói da Marvel, marcada pelo combate em deslocação lateral e por uma narrativa em estilo de banda desenhada. Ao contrário de linhas maiores de jogos da Marvel, manteve-se limitada em dimensão, com apenas alguns títulos autónomos construídos especificamente em torno da personagem.
+
+A entrada mais conhecida é Captain America and the Avengers, lançada nos arcades e mais tarde na NES, Mega Drive, Super Nintendo, Game Boy e Game Gear. A personagem regressou depois como protagonista de Captain America: Super Soldier na PlayStation 3, Xbox 360, Wii, Nintendo DS e Windows, ligando a licença de forma mais direta à era do filme de 2011.</CustomColDescription>
+
+<CustomColDescription lang="nl">Captain America is een kleine actiegamereeks gebaseerd op Marvels superheld, met side-scrolling-gevechten en een vertelstijl uit de stripwereld. In tegenstelling tot grotere Marvel-gamelijnen bleef deze reeks beperkt van omvang, met slechts een paar op zichzelf staande titels die specifiek rond het personage zijn opgebouwd.
+
+De bekendste titel is Captain America and the Avengers, uitgebracht in de arcadehallen en later op NES, Mega Drive, Super Nintendo, Game Boy en Game Gear. Het personage keerde later terug als hoofdrolspeler in Captain America: Super Soldier op PlayStation 3, Xbox 360, Wii, Nintendo DS en Windows, waardoor de licentie directer werd verbonden met het filmtijdperk van 2011.</CustomColDescription>
+
+<CustomColDescription lang="ja">Captain Americaは、Marvelのスーパーヒーローを題材にした小規模なアクションゲームシリーズで、横スクロールの戦闘とコミック調の演出が特徴です。より大きなMarvel作品群のゲームシリーズと比べると規模は限られており、このキャラクターに特化した単独作品はごく少数にとどまっています。
+
+もっとも知られている作品はCaptain America and the Avengersで、アーケードで登場した後、NES、Mega Drive、Super Nintendo、Game Boy、Game Gearにも移植されました。その後、Captain America: Super SoldierではPlayStation 3、Xbox 360、Wii、Nintendo DS、Windowsで主人公として再登場し、ライセンスは2011年の映画時代とより直接結び付くことになりました。</CustomColDescription>
+
+</variables>
+</theme>

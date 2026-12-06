@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>F1</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>EA Sports</CustomColManufacturer>
+
+<CustomColRegion>wr</CustomColRegion>
+
+<CustomColDescription>F1 is the official Formula One game series, beginning with F1 2000 (2000) and later becoming especially identified with Codemasters' yearly run from F1 2009 onward. Major entries include F1 2000 (2000), F1 2010 (2010), F1 2013 (2013), F1 2020 (2020), F1 23 (2023) and F1 25 (2025), released across PlayStation, Xbox and PC.
+
+The series is mainly remembered for carrying the official FIA Formula One World Championship license and for evolving from earlier EA Sports entries into Codemasters' long-running simulation-focused line, later published under the EA Sports banner.</CustomColDescription>
+
+<CustomColDescription lang="fr">F1 est la série officielle de jeux vidéo de Formule 1, commencée avec F1 2000 (2000), puis surtout associée à la série annuelle de Codemasters à partir de F1 2009. Ses épisodes majeurs incluent F1 2000 (2000), F1 2010 (2010), F1 2013 (2013), F1 2020 (2020), F1 23 (2023) et F1 25 (2025), sortis sur PlayStation, Xbox et PC.
+
+La série est surtout retenue pour sa licence officielle du FIA Formula One World Championship et pour son évolution des premiers épisodes EA Sports vers la longue lignée plus orientée simulation de Codemasters, ensuite publiée sous la bannière EA Sports.</CustomColDescription>
+
+<CustomColDescription lang="es">F1 es la serie oficial de videojuegos de Fórmula 1, iniciada con F1 2000 (2000), y más tarde especialmente asociada a la etapa anual de Codemasters desde F1 2009. Sus entregas principales incluyen F1 2000 (2000), F1 2010 (2010), F1 2013 (2013), F1 2020 (2020), F1 23 (2023) y F1 25 (2025), lanzadas en PlayStation, Xbox y PC.
+
+La serie se recuerda sobre todo por contar con la licencia oficial del FIA Formula One World Championship y por haber evolucionado desde las primeras entregas de EA Sports hasta la larga línea más centrada en la simulación de Codemasters, publicada después bajo el sello EA Sports.</CustomColDescription>
+
+<CustomColDescription lang="it">F1 è la serie ufficiale di videogiochi di Formula 1, iniziata con F1 2000 (2000) e poi identificata soprattutto con la linea annuale di Codemasters a partire da F1 2009. I capitoli principali includono F1 2000 (2000), F1 2010 (2010), F1 2013 (2013), F1 2020 (2020), F1 23 (2023) e F1 25 (2025), usciti su PlayStation, Xbox e PC.
+
+La serie è ricordata soprattutto per la licenza ufficiale del FIA Formula One World Championship e per essere passata dai primi episodi EA Sports alla lunga linea più orientata alla simulazione di Codemasters, in seguito pubblicata sotto il marchio EA Sports.</CustomColDescription>
+
+<CustomColDescription lang="pt">F1 é a série oficial de videojogos de Fórmula 1, iniciada com F1 2000 (2000) e mais tarde sobretudo associada à linha anual da Codemasters desde F1 2009. Os seus principais jogos incluem F1 2000 (2000), F1 2010 (2010), F1 2013 (2013), F1 2020 (2020), F1 23 (2023) e F1 25 (2025), lançados em PlayStation, Xbox e PC.
+
+A série é sobretudo lembrada por ter a licença oficial do FIA Formula One World Championship e por ter evoluído das primeiras entradas da EA Sports para a longa linha mais focada na simulação da Codemasters, depois publicada sob a marca EA Sports.</CustomColDescription>
+
+<CustomColDescription lang="de">F1 ist die offizielle Videospielreihe zur Formel 1, die mit F1 2000 (2000) begann und später vor allem mit Codemasters' jährlicher Reihe ab F1 2009 verbunden wurde. Zu den wichtigsten Spielen gehören F1 2000 (2000), F1 2010 (2010), F1 2013 (2013), F1 2020 (2020), F1 23 (2023) und F1 25 (2025), erschienen für PlayStation, Xbox und PC.
+
+Die Reihe ist vor allem für ihre offizielle Lizenz der FIA Formula One World Championship bekannt und dafür, dass sie sich von den frühen EA-Sports-Teilen zur langjährigen, stärker simulationsorientierten Codemasters-Linie entwickelte, die später unter dem EA-Sports-Banner veröffentlicht wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">F1 - это официальная серия видеоигр по Формуле 1, начавшаяся с F1 2000 (2000) и позднее особенно связанная с ежегодной линейкой Codemasters, начиная с F1 2009. К её главным играм относятся F1 2000 (2000), F1 2010 (2010), F1 2013 (2013), F1 2020 (2020), F1 23 (2023) и F1 25 (2025), выходившие на PlayStation, Xbox и PC.
+
+Серию прежде всего помнят за официальную лицензию FIA Formula One World Championship и за то, как она прошла путь от ранних выпусков EA Sports к долгой более симуляционной линии Codemasters, позднее выпускавшейся под брендом EA Sports.</CustomColDescription>
+
+<CustomColDescription lang="pl">F1 to oficjalna seria gier wideo o Formule 1, zapoczątkowana przez F1 2000 (2000), a później szczególnie kojarzona z coroczną linią Codemasters od F1 2009. Jej główne odsłony to F1 2000 (2000), F1 2010 (2010), F1 2013 (2013), F1 2020 (2020), F1 23 (2023) i F1 25 (2025), wydawane na PlayStation, Xbox i PC.
+
+Seria jest przede wszystkim pamiętana za oficjalną licencję FIA Formula One World Championship oraz za ewolucję od wczesnych części EA Sports do długiej, bardziej symulacyjnej linii Codemasters, później publikowanej pod marką EA Sports.</CustomColDescription>
+
+<CustomColDescription lang="nl">F1 is de officiële Formule 1-videogamereeks, begonnen met F1 2000 (2000) en later vooral verbonden met Codemasters' jaarlijkse reeks vanaf F1 2009. De belangrijkste games zijn F1 2000 (2000), F1 2010 (2010), F1 2013 (2013), F1 2020 (2020), F1 23 (2023) en F1 25 (2025), uitgebracht op PlayStation, Xbox en PC.
+
+De reeks wordt vooral herinnerd om haar officiële FIA Formula One World Championship-licentie en om haar evolutie van de vroege EA Sports-delen naar de langlopende, meer simulatiegerichte Codemasters-lijn, later uitgegeven onder het EA Sports-label.</CustomColDescription>
+
+<CustomColDescription lang="ja">F1は、F1 2000 (2000) から始まり、その後はF1 2009以降のCodemastersによる年次展開で特に知られるようになった、公式のフォーミュラ1ゲームシリーズです。主な作品にはF1 2000 (2000)、F1 2010 (2010)、F1 2013 (2013)、F1 2020 (2020)、F1 23 (2023)、F1 25 (2025) があり、PlayStation、Xbox、PCで展開されました。
+
+このシリーズは、FIA Formula One World Championshipの公式ライセンスを持つ点と、初期のEA Sports作品からCodemastersの長期的なシミュレーション寄り路線へ発展し、その後EA Sportsブランドの下で展開されるようになった点で主に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

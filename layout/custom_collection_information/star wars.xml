@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Star Wars</CustomColName>
+
+<CustomColReleaseDate>1977</CustomColReleaseDate>
+
+<CustomColManufacturer>Lucasfilm</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Star Wars covers a vast line of licensed games based on the film and television franchise, moving between arcade action, flight combat, shooters, RPGs and narrative adventures rather than one fixed formula. Early landmarks include Star Wars: Strategic Operations Simulator (1983, arcade) and Star Wars: X-Wing (1993, DOS).
+
+The licence reached some of its most influential peaks with Star Wars: Dark Forces (1995, DOS), Star Wars: Rogue Squadron (1998, N64, Windows), Star Wars: Knights of the Old Republic (2003, Xbox, Windows) and LEGO Star Wars: The Complete Saga (2007, PS3, Xbox 360, Wii, DS).
+
+More recent highlights include Star Wars Jedi: Fallen Order (2019, PS4, Xbox One), Star Wars Jedi: Survivor (2023, PS5, Xbox Series X/S; 2024, PS4, Xbox One), Star Wars Outlaws (2024, PS5, Xbox Series X/S) and Star Wars: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S).</CustomColDescription>
+
+<CustomColDescription lang="fr">Star Wars regroupe une vaste lignée de jeux sous licence tirés de la franchise de films et de séries, passant de l’action arcade au combat spatial, au shooter, au RPG et à l’aventure narrative plutôt que de suivre une formule unique. Parmi les premiers repères figurent Star Wars: Strategic Operations Simulator (1983, arcade) et Star Wars: X-Wing (1993, DOS).
+
+La licence a atteint plusieurs de ses sommets les plus influents avec Star Wars: Dark Forces (1995, DOS), Star Wars: Rogue Squadron (1998, N64, Windows), Star Wars: Knights of the Old Republic (2003, Xbox, Windows) et LEGO Star Wars: The Complete Saga (2007, PS3, Xbox 360, Wii, DS).
+
+Parmi les épisodes plus récents les plus marquants figurent Star Wars Jedi: Fallen Order (2019, PS4, Xbox One), Star Wars Jedi: Survivor (2023, PS5, Xbox Series X/S ; 2024, PS4, Xbox One), Star Wars Outlaws (2024, PS5, Xbox Series X/S) et Star Wars: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S).</CustomColDescription>
+
+<CustomColDescription lang="es">Star Wars reúne una vasta línea de juegos con licencia basados en la franquicia de cine y televisión, pasando entre acción arcade, combate espacial, shooters, RPG y aventuras narrativas en lugar de una fórmula fija. Entre los primeros referentes se encuentran Star Wars: Strategic Operations Simulator (1983, arcade) y Star Wars: X-Wing (1993, DOS).
+
+La licencia alcanzó varios de sus picos más influyentes con Star Wars: Dark Forces (1995, DOS), Star Wars: Rogue Squadron (1998, N64, Windows), Star Wars: Knights of the Old Republic (2003, Xbox, Windows) y LEGO Star Wars: The Complete Saga (2007, PS3, Xbox 360, Wii, DS).
+
+Entre los títulos recientes más destacados están Star Wars Jedi: Fallen Order (2019, PS4, Xbox One), Star Wars Jedi: Survivor (2023, PS5, Xbox Series X/S; 2024, PS4, Xbox One), Star Wars Outlaws (2024, PS5, Xbox Series X/S) y Star Wars: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S).</CustomColDescription>
+
+<CustomColDescription lang="it">Star Wars raccoglie una vasta linea di giochi su licenza basati sulla franchise cinematografica e televisiva, passando tra azione arcade, combattimento spaziale, shooter, RPG e avventure narrative invece di seguire una formula fissa. Tra i primi punti di riferimento figurano Star Wars: Strategic Operations Simulator (1983, arcade) e Star Wars: X-Wing (1993, DOS).
+
+La licenza ha raggiunto alcuni dei suoi picchi più influenti con Star Wars: Dark Forces (1995, DOS), Star Wars: Rogue Squadron (1998, N64, Windows), Star Wars: Knights of the Old Republic (2003, Xbox, Windows) e LEGO Star Wars: The Complete Saga (2007, PS3, Xbox 360, Wii, DS).
+
+Tra i titoli più recenti e importanti ci sono Star Wars Jedi: Fallen Order (2019, PS4, Xbox One), Star Wars Jedi: Survivor (2023, PS5, Xbox Series X/S; 2024, PS4, Xbox One), Star Wars Outlaws (2024, PS5, Xbox Series X/S) e Star Wars: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S).</CustomColDescription>
+
+<CustomColDescription lang="pt">Star Wars reúne uma vasta linha de jogos licenciados baseados na franchise de cinema e televisão, passando entre ação arcade, combate espacial, shooters, RPG e aventuras narrativas em vez de uma fórmula fixa. Entre os primeiros marcos estão Star Wars: Strategic Operations Simulator (1983, arcade) e Star Wars: X-Wing (1993, DOS).
+
+A licença atingiu alguns dos seus picos mais influentes com Star Wars: Dark Forces (1995, DOS), Star Wars: Rogue Squadron (1998, N64, Windows), Star Wars: Knights of the Old Republic (2003, Xbox, Windows) e LEGO Star Wars: The Complete Saga (2007, PS3, Xbox 360, Wii, DS).
+
+Entre os destaques mais recentes estão Star Wars Jedi: Fallen Order (2019, PS4, Xbox One), Star Wars Jedi: Survivor (2023, PS5, Xbox Series X/S; 2024, PS4, Xbox One), Star Wars Outlaws (2024, PS5, Xbox Series X/S) e Star Wars: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S).</CustomColDescription>
+
+<CustomColDescription lang="de">Star Wars umfasst eine riesige Reihe lizenzierter Spiele auf Basis der Film- und Fernsehfranchise und bewegt sich zwischen arcadeartiger Action, Weltraumkampf, Shootern, RPGs und narrativen Abenteuern statt einer festen Formel zu folgen. Zu den frühen Meilensteinen gehören Star Wars: Strategic Operations Simulator (1983, arcade) und Star Wars: X-Wing (1993, DOS).
+
+Einige seiner einflussreichsten Höhepunkte erreichte die Lizenz mit Star Wars: Dark Forces (1995, DOS), Star Wars: Rogue Squadron (1998, N64, Windows), Star Wars: Knights of the Old Republic (2003, Xbox, Windows) und LEGO Star Wars: The Complete Saga (2007, PS3, Xbox 360, Wii, DS).
+
+Zu den neueren Höhepunkten zählen Star Wars Jedi: Fallen Order (2019, PS4, Xbox One), Star Wars Jedi: Survivor (2023, PS5, Xbox Series X/S; 2024, PS4, Xbox One), Star Wars Outlaws (2024, PS5, Xbox Series X/S) und Star Wars: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S).</CustomColDescription>
+
+<CustomColDescription lang="ru">Star Wars объединяет огромную линию лицензированных игр по кино- и телевизионной франшизе, переходя между аркадным экшеном, космическими боями, шутерами, RPG и повествовательными приключениями вместо одной фиксированной формулы. Среди ранних вех выделяются Star Wars: Strategic Operations Simulator (1983, arcade) и Star Wars: X-Wing (1993, DOS).
+
+Лицензия достигла некоторых из своих самых влиятельных вершин с Star Wars: Dark Forces (1995, DOS), Star Wars: Rogue Squadron (1998, N64, Windows), Star Wars: Knights of the Old Republic (2003, Xbox, Windows) и LEGO Star Wars: The Complete Saga (2007, PS3, Xbox 360, Wii, DS).
+
+Среди более поздних заметных выпусков - Star Wars Jedi: Fallen Order (2019, PS4, Xbox One), Star Wars Jedi: Survivor (2023, PS5, Xbox Series X/S; 2024, PS4, Xbox One), Star Wars Outlaws (2024, PS5, Xbox Series X/S) и Star Wars: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S).</CustomColDescription>
+
+<CustomColDescription lang="pl">Star Wars obejmuje ogromną linię licencjonowanych gier opartych na filmowej i telewizyjnej franczyzie, przechodząc między arcade’ową akcją, walką kosmiczną, shooterami, RPG i narracyjnymi przygodówkami zamiast jednej stałej formuły. Do wczesnych punktów odniesienia należą Star Wars: Strategic Operations Simulator (1983, arcade) i Star Wars: X-Wing (1993, DOS).
+
+Licencja osiągnęła jedne ze swoich najbardziej wpływowych szczytów dzięki Star Wars: Dark Forces (1995, DOS), Star Wars: Rogue Squadron (1998, N64, Windows), Star Wars: Knights of the Old Republic (2003, Xbox, Windows) i LEGO Star Wars: The Complete Saga (2007, PS3, Xbox 360, Wii, DS).
+
+Wśród nowszych najważniejszych tytułów są Star Wars Jedi: Fallen Order (2019, PS4, Xbox One), Star Wars Jedi: Survivor (2023, PS5, Xbox Series X/S; 2024, PS4, Xbox One), Star Wars Outlaws (2024, PS5, Xbox Series X/S) oraz Star Wars: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S).</CustomColDescription>
+
+<CustomColDescription lang="ja">Star Warsは、映画とテレビのフランチャイズを原作にした非常に大きなライセンスゲーム群で、固定したひとつの形式ではなく、アーケードアクション、宇宙戦闘、シューティング、RPG、物語重視のアドベンチャーへと幅広く展開してきました。初期の代表例としては Star Wars: Strategic Operations Simulator (1983, arcade) と Star Wars: X-Wing (1993, DOS) があります。
+
+このライセンスは、Star Wars: Dark Forces (1995, DOS)、Star Wars: Rogue Squadron (1998, N64, Windows)、Star Wars: Knights of the Old Republic (2003, Xbox, Windows)、LEGO Star Wars: The Complete Saga (2007, PS3, Xbox 360, Wii, DS) などによって、とくに大きな影響を残しました。
+
+近年の代表作には Star Wars Jedi: Fallen Order (2019, PS4, Xbox One)、Star Wars Jedi: Survivor (2023, PS5, Xbox Series X/S; 2024, PS4, Xbox One)、Star Wars Outlaws (2024, PS5, Xbox Series X/S)、Star Wars: Resurgence (2023, PS4, PS5, Xbox One, Xbox Series X/S) があります。Star Warsは、ひとつの連続したゲーム性の系譜というより、Star Wars世界をさまざまなジャンルとhardware世代へ繰り返し翻訳してきたシリーズ群として特徴づけられます。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Square Enix</CustomColName>
+
+<CustomColReleaseDate>2003</CustomColReleaseDate>
+
+<CustomColManufacturer>Square Enix</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Square Enix is a Japanese game company formed in 2003 through the merger of Square and Enix, two major RPG publishers with roots in the 1980s. Enix built its identity around Dragon Quest (1986, NES), while Square became known for Final Fantasy (1987, NES), later expanding with SaGa, Mana, Front Mission, Chrono Trigger, Parasite Eve, Xenogears and Vagrant Story.
+
+The merged company brought together franchises such as Dragon Quest, Final Fantasy, Kingdom Hearts, Star Ocean, Valkyrie Profile, Romancing SaGa, Mana, Front Mission, Tactics Ogre, Chrono, The World Ends with You, NieR and Octopath Traveler. Major releases include Final Fantasy X (2001, PS2), Kingdom Hearts (2002, PS2), Dragon Quest VIII (2004, PS2), Final Fantasy XII (2006, PS2), The World Ends with You (2007, DS), NieR (2010, PS3, Xbox 360) and Bravely Default (2012, 3DS).
+
+Square Enix also expanded through acquisitions and publishing labels, including Taito in 2005 and Eidos in 2009, which brought Tomb Raider, Deus Ex, Legacy of Kain, Thief and Hitman into its wider group. It later sold Crystal Dynamics, Eidos-Montréal and several western IPs in 2022, while keeping Japanese studios, Taito, HD-2D projects and its major RPG brands as central pillars.
+
+Its modern catalog includes Final Fantasy XIV, Final Fantasy VII Remake, Final Fantasy XVI, Dragon Quest XI, Kingdom Hearts III, NieR:Automata, Octopath Traveler, Triangle Strategy, Dragon Quest Builders and Taito arcade or puzzle lines such as Space Invaders, Bubble Bobble and Darius. Square Enix is defined by cinematic RPGs, turn-based and action combat, orchestral music, large fantasy worlds and long-running reinventions of its main series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Square Enix est une entreprise japonaise de jeux vidéo formée en 2003 par la fusion de Square et Enix, deux grands éditeurs de RPG aux racines dans les années 1980. Enix construit son identité autour de Dragon Quest (1986, NES), tandis que Square devient connu pour Final Fantasy (1987, NES), puis s'étend avec SaGa, Mana, Front Mission, Chrono Trigger, Parasite Eve, Xenogears et Vagrant Story.
+
+L'entreprise fusionnée réunit des franchises comme Dragon Quest, Final Fantasy, Kingdom Hearts, Star Ocean, Valkyrie Profile, Romancing SaGa, Mana, Front Mission, Tactics Ogre, Chrono, The World Ends with You, NieR et Octopath Traveler. Les sorties majeures incluent Final Fantasy X (2001, PS2), Kingdom Hearts (2002, PS2), Dragon Quest VIII (2004, PS2), Final Fantasy XII (2006, PS2), The World Ends with You (2007, DS), NieR (2010, PS3, Xbox 360) et Bravely Default (2012, 3DS).
+
+Square Enix s'étend aussi par des acquisitions et labels d'édition, incluant Taito en 2005 et Eidos en 2009, ce qui apporte Tomb Raider, Deus Ex, Legacy of Kain, Thief et Hitman dans son groupe élargi. Elle vend ensuite Crystal Dynamics, Eidos-Montréal et plusieurs IP occidentales en 2022, tout en gardant les studios japonais, Taito, les projets HD-2D et ses grandes marques RPG comme piliers centraux.
+
+Son catalogue moderne inclut Final Fantasy XIV, Final Fantasy VII Remake, Final Fantasy XVI, Dragon Quest XI, Kingdom Hearts III, NieR:Automata, Octopath Traveler, Triangle Strategy, Dragon Quest Builders et les lignes arcade ou puzzle de Taito comme Space Invaders, Bubble Bobble et Darius. Square Enix se définit par des RPG cinématiques, le combat au tour par tour et action, la musique orchestrale, les grands mondes fantasy et les réinventions durables de ses séries principales.</CustomColDescription>
+
+<CustomColDescription lang="es">Square Enix es una empresa japonesa de videojuegos formada en 2003 mediante la fusión de Square y Enix, dos grandes editoras de RPG con raíces en los años 1980. Enix construyó su identidad alrededor de Dragon Quest (1986, NES), mientras Square se hizo conocida por Final Fantasy (1987, NES), expandiéndose después con SaGa, Mana, Front Mission, Chrono Trigger, Parasite Eve, Xenogears y Vagrant Story.
+
+La compañía fusionada reunió franquicias como Dragon Quest, Final Fantasy, Kingdom Hearts, Star Ocean, Valkyrie Profile, Romancing SaGa, Mana, Front Mission, Tactics Ogre, Chrono, The World Ends with You, NieR y Octopath Traveler. Los lanzamientos importantes incluyen Final Fantasy X (2001, PS2), Kingdom Hearts (2002, PS2), Dragon Quest VIII (2004, PS2), Final Fantasy XII (2006, PS2), The World Ends with You (2007, DS), NieR (2010, PS3, Xbox 360) y Bravely Default (2012, 3DS).
+
+Square Enix también se expandió mediante adquisiciones y sellos de publicación, incluyendo Taito en 2005 y Eidos en 2009, que llevaron Tomb Raider, Deus Ex, Legacy of Kain, Thief y Hitman a su grupo más amplio. Más tarde vendió Crystal Dynamics, Eidos-Montréal y varias IP occidentales en 2022, manteniendo los estudios japoneses, Taito, los proyectos HD-2D y sus grandes marcas RPG como pilares centrales.
+
+Su catálogo moderno incluye Final Fantasy XIV, Final Fantasy VII Remake, Final Fantasy XVI, Dragon Quest XI, Kingdom Hearts III, NieR:Automata, Octopath Traveler, Triangle Strategy, Dragon Quest Builders y líneas arcade o puzzle de Taito como Space Invaders, Bubble Bobble y Darius. Square Enix se define por RPGs cinemáticos, combate por turnos y de acción, música orquestal, grandes mundos de fantasía y reinvenciones duraderas de sus series principales.</CustomColDescription>
+
+<CustomColDescription lang="it">Square Enix è un'azienda giapponese di videogiochi formata nel 2003 dalla fusione di Square ed Enix, due grandi publisher RPG con radici negli anni 1980. Enix costruisce la sua identità attorno a Dragon Quest (1986, NES), mentre Square diventa nota per Final Fantasy (1987, NES), poi si espande con SaGa, Mana, Front Mission, Chrono Trigger, Parasite Eve, Xenogears e Vagrant Story.
+
+La compagnia fusa riunisce franchise come Dragon Quest, Final Fantasy, Kingdom Hearts, Star Ocean, Valkyrie Profile, Romancing SaGa, Mana, Front Mission, Tactics Ogre, Chrono, The World Ends with You, NieR e Octopath Traveler. Le uscite principali includono Final Fantasy X (2001, PS2), Kingdom Hearts (2002, PS2), Dragon Quest VIII (2004, PS2), Final Fantasy XII (2006, PS2), The World Ends with You (2007, DS), NieR (2010, PS3, Xbox 360) e Bravely Default (2012, 3DS).
+
+Square Enix si espande anche tramite acquisizioni e label di pubblicazione, includendo Taito nel 2005 ed Eidos nel 2009, che portano Tomb Raider, Deus Ex, Legacy of Kain, Thief e Hitman nel gruppo più ampio. In seguito vende Crystal Dynamics, Eidos-Montréal e diverse IP occidentali nel 2022, mantenendo studi giapponesi, Taito, progetti HD-2D e i suoi principali marchi RPG come pilastri centrali.
+
+Il catalogo moderno include Final Fantasy XIV, Final Fantasy VII Remake, Final Fantasy XVI, Dragon Quest XI, Kingdom Hearts III, NieR:Automata, Octopath Traveler, Triangle Strategy, Dragon Quest Builders e linee arcade o puzzle di Taito come Space Invaders, Bubble Bobble e Darius. Square Enix è definita da RPG cinematografici, combattimento a turni e action, musica orchestrale, grandi mondi fantasy e reinvenzioni durature delle sue serie principali.</CustomColDescription>
+
+<CustomColDescription lang="pt">Square Enix é uma empresa japonesa de videojogos formada em 2003 através da fusão da Square e da Enix, dois grandes publishers de RPG com raízes nos anos 1980. A Enix construiu a sua identidade em torno de Dragon Quest (1986, NES), enquanto a Square ficou conhecida por Final Fantasy (1987, NES), expandindo-se depois com SaGa, Mana, Front Mission, Chrono Trigger, Parasite Eve, Xenogears e Vagrant Story.
+
+A empresa fundida reuniu franchises como Dragon Quest, Final Fantasy, Kingdom Hearts, Star Ocean, Valkyrie Profile, Romancing SaGa, Mana, Front Mission, Tactics Ogre, Chrono, The World Ends with You, NieR e Octopath Traveler. Os principais lançamentos incluem Final Fantasy X (2001, PS2), Kingdom Hearts (2002, PS2), Dragon Quest VIII (2004, PS2), Final Fantasy XII (2006, PS2), The World Ends with You (2007, DS), NieR (2010, PS3, Xbox 360) e Bravely Default (2012, 3DS).
+
+A Square Enix também se expandiu através de aquisições e selos de publicação, incluindo a Taito em 2005 e a Eidos em 2009, que trouxeram Tomb Raider, Deus Ex, Legacy of Kain, Thief e Hitman para o seu grupo mais amplo. Mais tarde vendeu Crystal Dynamics, Eidos-Montréal e várias IPs ocidentais em 2022, mantendo estúdios japoneses, Taito, projetos HD-2D e as suas grandes marcas RPG como pilares centrais.
+
+O seu catálogo moderno inclui Final Fantasy XIV, Final Fantasy VII Remake, Final Fantasy XVI, Dragon Quest XI, Kingdom Hearts III, NieR:Automata, Octopath Traveler, Triangle Strategy, Dragon Quest Builders e linhas arcade ou puzzle da Taito como Space Invaders, Bubble Bobble e Darius. A Square Enix é definida por RPGs cinematográficos, combate por turnos e action, música orquestral, grandes mundos fantasy e reinvenções duradouras das suas séries principais.</CustomColDescription>
+
+<CustomColDescription lang="de">Square Enix ist ein japanisches Spieleunternehmen, das 2003 durch die Fusion von Square und Enix entstand, zwei großen RPG-Publishern mit Wurzeln in den 1980er Jahren. Enix baute seine Identität um Dragon Quest (1986, NES) auf, während Square durch Final Fantasy (1987, NES) bekannt wurde und später mit SaGa, Mana, Front Mission, Chrono Trigger, Parasite Eve, Xenogears und Vagrant Story expandierte.
+
+Das fusionierte Unternehmen brachte Franchises wie Dragon Quest, Final Fantasy, Kingdom Hearts, Star Ocean, Valkyrie Profile, Romancing SaGa, Mana, Front Mission, Tactics Ogre, Chrono, The World Ends with You, NieR und Octopath Traveler zusammen. Wichtige Veröffentlichungen umfassen Final Fantasy X (2001, PS2), Kingdom Hearts (2002, PS2), Dragon Quest VIII (2004, PS2), Final Fantasy XII (2006, PS2), The World Ends with You (2007, DS), NieR (2010, PS3, Xbox 360) und Bravely Default (2012, 3DS).
+
+Square Enix expandierte außerdem durch Übernahmen und Publishing-Labels, darunter Taito 2005 und Eidos 2009, wodurch Tomb Raider, Deus Ex, Legacy of Kain, Thief und Hitman in die größere Gruppe kamen. Später verkaufte es 2022 Crystal Dynamics, Eidos-Montréal und mehrere westliche IPs, während japanische Studios, Taito, HD-2D-Projekte und die großen RPG-Marken zentrale Säulen blieben.
+
+Der moderne Katalog umfasst Final Fantasy XIV, Final Fantasy VII Remake, Final Fantasy XVI, Dragon Quest XI, Kingdom Hearts III, NieR:Automata, Octopath Traveler, Triangle Strategy, Dragon Quest Builders und Taitos Arcade- oder Puzzle-Reihen wie Space Invaders, Bubble Bobble und Darius. Square Enix wird durch filmische RPGs, rundenbasierte und Action-Kämpfe, Orchestermusik, große Fantasywelten und langfristige Neuerfindungen seiner Hauptserien geprägt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Square Enix - это японская игровая компания, образованная в 2003 году через слияние Square и Enix, двух крупных RPG publishers с корнями в 1980-х. Enix построила свою идентичность вокруг Dragon Quest (1986, NES), а Square стала известна благодаря Final Fantasy (1987, NES), позже расширившись через SaGa, Mana, Front Mission, Chrono Trigger, Parasite Eve, Xenogears и Vagrant Story.
+
+Объединенная компания собрала franchises вроде Dragon Quest, Final Fantasy, Kingdom Hearts, Star Ocean, Valkyrie Profile, Romancing SaGa, Mana, Front Mission, Tactics Ogre, Chrono, The World Ends with You, NieR и Octopath Traveler. Крупные релизы включают Final Fantasy X (2001, PS2), Kingdom Hearts (2002, PS2), Dragon Quest VIII (2004, PS2), Final Fantasy XII (2006, PS2), The World Ends with You (2007, DS), NieR (2010, PS3, Xbox 360) и Bravely Default (2012, 3DS).
+
+Square Enix также расширилась через acquisitions и publishing labels, включая Taito в 2005 году и Eidos в 2009 году, что привело Tomb Raider, Deus Ex, Legacy of Kain, Thief и Hitman в ее более широкую группу. Позже она продала Crystal Dynamics, Eidos-Montréal и несколько западных IPs в 2022 году, сохранив японские studios, Taito, HD-2D projects и свои крупные RPG brands как центральные опоры.
+
+Современный каталог включает Final Fantasy XIV, Final Fantasy VII Remake, Final Fantasy XVI, Dragon Quest XI, Kingdom Hearts III, NieR:Automata, Octopath Traveler, Triangle Strategy, Dragon Quest Builders и arcade или puzzle lines Taito, такие как Space Invaders, Bubble Bobble и Darius. Square Enix определяется cinematic RPGs, turn-based и action combat, orchestral music, большими fantasy worlds и долгими reinventions своих основных серий.</CustomColDescription>
+
+<CustomColDescription lang="pl">Square Enix to japońska firma gier utworzona w 2003 roku przez fuzję Square i Enix, dwóch dużych RPG publishers z korzeniami w latach 1980. Enix zbudował swoją tożsamość wokół Dragon Quest (1986, NES), a Square stało się znane dzięki Final Fantasy (1987, NES), później rozwijając się przez SaGa, Mana, Front Mission, Chrono Trigger, Parasite Eve, Xenogears i Vagrant Story.
+
+Połączona firma zebrała franchises takie jak Dragon Quest, Final Fantasy, Kingdom Hearts, Star Ocean, Valkyrie Profile, Romancing SaGa, Mana, Front Mission, Tactics Ogre, Chrono, The World Ends with You, NieR i Octopath Traveler. Ważne wydania obejmują Final Fantasy X (2001, PS2), Kingdom Hearts (2002, PS2), Dragon Quest VIII (2004, PS2), Final Fantasy XII (2006, PS2), The World Ends with You (2007, DS), NieR (2010, PS3, Xbox 360) i Bravely Default (2012, 3DS).
+
+Square Enix rozszerzyło się także przez acquisitions i publishing labels, w tym Taito w 2005 roku i Eidos w 2009 roku, co wprowadziło Tomb Raider, Deus Ex, Legacy of Kain, Thief i Hitman do szerszej grupy. Później sprzedało Crystal Dynamics, Eidos-Montréal i kilka zachodnich IPs w 2022 roku, zachowując japońskie studios, Taito, HD-2D projects i swoje główne RPG brands jako centralne filary.
+
+Nowoczesny katalog obejmuje Final Fantasy XIV, Final Fantasy VII Remake, Final Fantasy XVI, Dragon Quest XI, Kingdom Hearts III, NieR:Automata, Octopath Traveler, Triangle Strategy, Dragon Quest Builders oraz arcade lub puzzle lines Taito, takie jak Space Invaders, Bubble Bobble i Darius. Square Enix definiują cinematic RPGs, turn-based i action combat, orchestral music, duże fantasy worlds oraz długotrwałe reinventions głównych serii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Square Enixは、1980年代にルーツを持つ2つの主要RPG publishersであるSquareとEnixの合併により、2003年に誕生した日本のゲーム会社である。EnixはDragon Quest (1986, NES)を中心に個性を築き、SquareはFinal Fantasy (1987, NES)で知られるようになり、その後SaGa、Mana、Front Mission、Chrono Trigger、Parasite Eve、Xenogears、Vagrant Storyへ広がった。
+
+合併後の会社はDragon Quest、Final Fantasy、Kingdom Hearts、Star Ocean、Valkyrie Profile、Romancing SaGa、Mana、Front Mission、Tactics Ogre、Chrono、The World Ends with You、NieR、Octopath Travelerなどのfranchisesをまとめた。主要作にはFinal Fantasy X (2001, PS2)、Kingdom Hearts (2002, PS2)、Dragon Quest VIII (2004, PS2)、Final Fantasy XII (2006, PS2)、The World Ends with You (2007, DS)、NieR (2010, PS3, Xbox 360)、Bravely Default (2012, 3DS)が含まれる。
+
+Square Enixはacquisitionsとpublishing labelsでも拡大し、2005年のTaito、2009年のEidosを含み、Tomb Raider、Deus Ex、Legacy of Kain、Thief、Hitmanをより広いグループに加えた。その後2022年にCrystal Dynamics、Eidos-Montréal、複数の西洋IPsを売却し、日本のstudios、Taito、HD-2D projects、主要RPG brandsを中心的な柱として残した。
+
+現代のカタログにはFinal Fantasy XIV、Final Fantasy VII Remake、Final Fantasy XVI、Dragon Quest XI、Kingdom Hearts III、NieR:Automata、Octopath Traveler、Triangle Strategy、Dragon Quest Builders、そしてSpace Invaders、Bubble Bobble、DariusなどのTaito arcadeまたはpuzzle linesが含まれる。Square Enixはcinematic RPGs、turn-basedとaction combat、orchestral music、大きなfantasy worlds、主要シリーズの長期的なreinventionsで定義される。</CustomColDescription>
+
+</variables>
+</theme>

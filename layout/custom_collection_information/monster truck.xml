@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Monster Truck</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Monster Truck is a broad off-road racing and stunt game collection built around oversized trucks, stadium events, obstacle courses, mud tracks, and arcade-style destruction rather than realistic simulation. Across the years, these games have mixed racing, freestyle, and vehicular combat elements, making monster trucks a recurring theme in both licensed and non-licensed driving games.
+
+Key titles include Monster Truck Rally (1991, NES), Monster Truck Madness (1996, Windows), Monster Truck Madness 2 (1998, Windows), Monster Truck Racer (2009, Wii), and Monster Truck Championship (2020, PS4 / Xbox One / Switch / Windows, later PS5 / Xbox Series X|S). The collection is especially associated with the shift from simple arcade racing to more varied off-road handling, licensed circuits, and modern physics-driven truck events.</CustomColDescription>
+
+<CustomColDescription lang="fr">Monster Truck est une collection large de jeux de course off-road et de stunt construite autour de camions surdimensionnés, d'événements en stade, de parcours d'obstacles, de pistes boueuses, et d'une destruction en style arcade plutôt que d'une simulation réaliste. Au fil des années, ces jeux ont mêlé course, freestyle et parfois combat motorisé, faisant des monster trucks un thème récurrent dans les jeux de conduite sous licence comme hors licence.
+
+Parmi les titres marquants figurent Monster Truck Rally (1991, NES), Monster Truck Madness (1996, Windows), Monster Truck Madness 2 (1998, Windows), Monster Truck Racer (2009, Wii), et Monster Truck Championship (2020, PS4 / Xbox One / Switch / Windows, puis PS5 / Xbox Series X|S). La collection reste particulièrement associée au passage d'une course arcade simple vers une conduite off-road plus variée, des circuits sous licence, et des épreuves modernes davantage centrées sur la physique des trucks.</CustomColDescription>
+
+<CustomColDescription lang="es">Monster Truck es una colección amplia de juegos de carreras off-road y acrobacias construida alrededor de camiones sobredimensionados, eventos en estadios, circuitos de obstáculos, pistas de barro y destrucción de estilo arcade más que de simulación realista. A lo largo de los años, estos juegos han mezclado carreras, freestyle y a veces combate vehicular, convirtiendo a los monster trucks en un tema recurrente tanto en juegos de conducción con licencia como sin licencia.
+
+Entre los títulos clave están Monster Truck Rally (1991, NES), Monster Truck Madness (1996, Windows), Monster Truck Madness 2 (1998, Windows), Monster Truck Racer (2009, Wii), y Monster Truck Championship (2020, PS4 / Xbox One / Switch / Windows, más tarde PS5 / Xbox Series X|S). La colección está especialmente asociada al paso de las carreras arcade simples a una conducción off-road más variada, circuitos con licencia y eventos modernos de trucks más centrados en la física.</CustomColDescription>
+
+<CustomColDescription lang="it">Monster Truck è una vasta raccolta di giochi di corse off-road e stunt costruita attorno a camion sovradimensionati, eventi negli stadi, percorsi a ostacoli, piste fangose e distruzione in stile arcade più che a una simulazione realistica. Nel corso degli anni, questi giochi hanno mescolato corse, freestyle e a volte combattimento tra veicoli, rendendo i monster truck un tema ricorrente sia nei giochi di guida su licenza sia in quelli senza licenza.
+
+Tra i titoli principali ci sono Monster Truck Rally (1991, NES), Monster Truck Madness (1996, Windows), Monster Truck Madness 2 (1998, Windows), Monster Truck Racer (2009, Wii), e Monster Truck Championship (2020, PS4 / Xbox One / Switch / Windows, poi PS5 / Xbox Series X|S). La raccolta è particolarmente associata al passaggio dalle semplici corse arcade a una guida off-road più varia, a circuiti su licenza e a eventi moderni maggiormente basati sulla fisica dei truck.</CustomColDescription>
+
+<CustomColDescription lang="pt">Monster Truck é uma coleção ampla de jogos de corridas off-road e acrobacias construída em torno de camiões sobredimensionados, eventos em estádios, percursos com obstáculos, pistas de lama e destruição em estilo arcade em vez de simulação realista. Ao longo dos anos, estes jogos misturaram corridas, freestyle e por vezes combate veicular, tornando os monster trucks um tema recorrente tanto em jogos de condução licenciados como não licenciados.
+
+Os títulos principais incluem Monster Truck Rally (1991, NES), Monster Truck Madness (1996, Windows), Monster Truck Madness 2 (1998, Windows), Monster Truck Racer (2009, Wii), e Monster Truck Championship (2020, PS4 / Xbox One / Switch / Windows, mais tarde PS5 / Xbox Series X|S). A coleção está especialmente associada à passagem de corridas arcade simples para uma condução off-road mais variada, circuitos licenciados e eventos modernos de trucks mais orientados pela física.</CustomColDescription>
+
+<CustomColDescription lang="de">Monster Truck ist eine breite Offroad-Renn- und Stuntspiel-Sammlung, die auf übergroße Trucks, Stadion-Events, Hindernisparcours, Schlammpisten und Arcade-Zerstörung statt auf realistische Simulation setzt. Im Lauf der Jahre mischten diese Spiele Rennen, Freestyle und teils Fahrzeugkampf, wodurch Monster Trucks zu einem wiederkehrenden Thema in lizenzierten und nicht lizenzierten Fahrspielen wurden.
+
+Zu den wichtigsten Titeln zählen Monster Truck Rally (1991, NES), Monster Truck Madness (1996, Windows), Monster Truck Madness 2 (1998, Windows), Monster Truck Racer (2009, Wii) und Monster Truck Championship (2020, PS4 / Xbox One / Switch / Windows, später PS5 / Xbox Series X|S). Die Sammlung wird besonders mit dem Wandel von einfachem Arcade-Racing hin zu abwechslungsreicherem Offroad-Fahrverhalten, lizenzierten Strecken und modernen, physikgetriebenen Truck-Events verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Monster Truck - это широкая коллекция off-road гоночных и stunt-игр, построенная вокруг огромных грузовиков, стадионных событий, полос препятствий, грязевых трасс и разрушений в аркадном стиле, а не реалистичной симуляции. На протяжении лет такие игры сочетали гонки, freestyle и иногда боевые элементы на технике, делая monster truck постоянной темой как в лицензированных, так и в нелицензированных гоночных играх.
+
+К ключевым играм относятся Monster Truck Rally (1991, NES), Monster Truck Madness (1996, Windows), Monster Truck Madness 2 (1998, Windows), Monster Truck Racer (2009, Wii), и Monster Truck Championship (2020, PS4 / Xbox One / Switch / Windows, позже PS5 / Xbox Series X|S). Коллекция особенно ассоциируется с переходом от простых аркадных гонок к более разнообразному off-road управлению, лицензированным трассам и современным truck-соревнованиям, сильнее завязанным на физике.</CustomColDescription>
+
+<CustomColDescription lang="pl">Monster Truck to szeroka kolekcja gier wyścigowych off-road i stunt oparta na ogromnych ciężarówkach, wydarzeniach stadionowych, torach przeszkód, błotnistych trasach i arcade'owej destrukcji zamiast realistycznej symulacji. Z biegiem lat gry te łączyły wyścigi, freestyle i czasem walkę pojazdami, czyniąc monster trucki powracającym motywem zarówno w licencjonowanych, jak i nielicencjonowanych grach wyścigowych.
+
+Do kluczowych tytułów należą Monster Truck Rally (1991, NES), Monster Truck Madness (1996, Windows), Monster Truck Madness 2 (1998, Windows), Monster Truck Racer (2009, Wii), oraz Monster Truck Championship (2020, PS4 / Xbox One / Switch / Windows, później PS5 / Xbox Series X|S). Kolekcja jest szczególnie kojarzona z przejściem od prostych wyścigów arcade do bardziej zróżnicowanego prowadzenia off-road, licencjonowanych torów i nowoczesnych wydarzeń truckowych opartych mocniej na fizyce.</CustomColDescription>
+
+<CustomColDescription lang="ja">Monster Truckは、リアルなシミュレーションではなく、巨大なトラック、スタジアムイベント、障害物コース、泥道、そしてアーケード的な破壊表現を軸にした、広義のoff-roadレース＆stuntゲームコレクションです。長年にわたり、これらのゲームはレース、freestyle、時には車両戦闘要素まで取り入れ、monster truckをライセンス作品と非ライセンス作品の両方で繰り返し使われる題材にしてきました。
+
+主な作品には、Monster Truck Rally (1991, NES)、Monster Truck Madness (1996, Windows)、Monster Truck Madness 2 (1998, Windows)、Monster Truck Racer (2009, Wii)、そしてMonster Truck Championship (2020, PS4 / Xbox One / Switch / Windows, later PS5 / Xbox Series X|S) があります。このコレクションは特に、単純なアーケードレースから、より多様なoff-road挙動、ライセンスサーキット、そして物理挙動を重視した現代的なtruckイベントへの移行で知られています。</CustomColDescription>
+
+</variables>
+</theme>

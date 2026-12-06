@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>UFO / X-COM</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Mythos Games</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>UFO is a tactical strategy line best known through UFO: Enemy Unknown / X-COM: UFO Defense (1994, Amiga, PC, PlayStation), created by Mythos Games and published by MicroProse. It mixed global defense management, base building, research, interception and turn-based squad combat against an alien invasion.
+
+The name continued through related tactical games such as UFO: Aftermath (2003, PC), UFO: Aftershock (2005, PC) and UFO: Afterlight (2007, PC), developed by ALTAR Interactive with real-time tactical missions and strategic survival management. The original formula also led into the wider X-COM / XCOM identity, including X-COM: Terror from the Deep (1995, PC, PlayStation) and XCOM: Enemy Unknown (2012, PS3, Xbox 360, PC).</CustomColDescription>
+
+<CustomColDescription lang="fr">UFO est une ligne de stratégie tactique surtout connue avec UFO: Enemy Unknown / X-COM: UFO Defense (1994, Amiga, PC, PlayStation), créée par Mythos Games et publiée par MicroProse. Elle mêlait gestion de défense mondiale, construction de bases, recherche, interception et combats d'escouade au tour par tour contre une invasion extraterrestre.
+
+Le nom a continué à travers des jeux tactiques liés comme UFO: Aftermath (2003, PC), UFO: Aftershock (2005, PC) et UFO: Afterlight (2007, PC), développés par ALTAR Interactive avec missions tactiques en temps réel et gestion stratégique de survie. La formule originale a aussi mené à l'identité plus large X-COM / XCOM, incluant X-COM: Terror from the Deep (1995, PC, PlayStation) et XCOM: Enemy Unknown (2012, PS3, Xbox 360, PC).</CustomColDescription>
+
+<CustomColDescription lang="es">UFO es una línea de estrategia táctica conocida sobre todo por UFO: Enemy Unknown / X-COM: UFO Defense (1994, Amiga, PC, PlayStation), creada por Mythos Games y publicada por MicroProse. Mezclaba gestión de defensa global, construcción de bases, investigación, intercepción y combate de escuadrón por turnos contra una invasión alienígena.
+
+El nombre continuó mediante juegos tácticos relacionados como UFO: Aftermath (2003, PC), UFO: Aftershock (2005, PC) y UFO: Afterlight (2007, PC), desarrollados por ALTAR Interactive con misiones tácticas en tiempo real y gestión estratégica de supervivencia. La fórmula original también llevó a la identidad más amplia X-COM / XCOM, incluyendo X-COM: Terror from the Deep (1995, PC, PlayStation) y XCOM: Enemy Unknown (2012, PS3, Xbox 360, PC).</CustomColDescription>
+
+<CustomColDescription lang="it">UFO è una linea di strategia tattica nota soprattutto attraverso UFO: Enemy Unknown / X-COM: UFO Defense (1994, Amiga, PC, PlayStation), creata da Mythos Games e pubblicata da MicroProse. Mescolava gestione della difesa globale, costruzione di basi, ricerca, intercettazione e combattimenti di squadra a turni contro un'invasione aliena.
+
+Il nome continuò attraverso giochi tattici collegati come UFO: Aftermath (2003, PC), UFO: Aftershock (2005, PC) e UFO: Afterlight (2007, PC), sviluppati da ALTAR Interactive con missioni tattiche in tempo reale e gestione strategica della sopravvivenza. La formula originale portò anche alla più ampia identità X-COM / XCOM, inclusi X-COM: Terror from the Deep (1995, PC, PlayStation) e XCOM: Enemy Unknown (2012, PS3, Xbox 360, PC).</CustomColDescription>
+
+<CustomColDescription lang="pt">UFO é uma linha de estratégia tática mais conhecida por UFO: Enemy Unknown / X-COM: UFO Defense (1994, Amiga, PC, PlayStation), criada pela Mythos Games e publicada pela MicroProse. Misturava gestão de defesa global, construção de bases, investigação, interceção e combate por turnos em esquadrão contra uma invasão alienígena.
+
+O nome continuou através de jogos táticos relacionados como UFO: Aftermath (2003, PC), UFO: Aftershock (2005, PC) e UFO: Afterlight (2007, PC), desenvolvidos pela ALTAR Interactive com missões táticas em tempo real e gestão estratégica de sobrevivência. A fórmula original também levou à identidade mais ampla X-COM / XCOM, incluindo X-COM: Terror from the Deep (1995, PC, PlayStation) e XCOM: Enemy Unknown (2012, PS3, Xbox 360, PC).</CustomColDescription>
+
+<CustomColDescription lang="de">UFO ist eine taktische Strategiespiellinie, am bekanntesten durch UFO: Enemy Unknown / X-COM: UFO Defense (1994, Amiga, PC, PlayStation), entwickelt von Mythos Games und veröffentlicht von MicroProse. Sie mischte globale Verteidigungsverwaltung, Basenbau, Forschung, Abfangjäger-Einsätze und rundenbasierte Truppkämpfe gegen eine Alien-Invasion.
+
+Der Name wurde durch verwandte taktische Spiele wie UFO: Aftermath (2003, PC), UFO: Aftershock (2005, PC) und UFO: Afterlight (2007, PC) fortgeführt, entwickelt von ALTAR Interactive mit Echtzeit-Taktikmissionen und strategischem Überlebensmanagement. Die ursprüngliche Formel führte auch zur breiteren X-COM / XCOM-Identität, darunter X-COM: Terror from the Deep (1995, PC, PlayStation) und XCOM: Enemy Unknown (2012, PS3, Xbox 360, PC).</CustomColDescription>
+
+<CustomColDescription lang="ru">UFO - линия tactical strategy, наиболее известная через UFO: Enemy Unknown / X-COM: UFO Defense (1994, Amiga, PC, PlayStation), созданную Mythos Games и изданную MicroProse. Она сочетала global defense management, base building, research, interception и turn-based squad combat против инопланетного вторжения.
+
+Название продолжилось через связанные tactical games, такие как UFO: Aftermath (2003, PC), UFO: Aftershock (2005, PC) и UFO: Afterlight (2007, PC), разработанные ALTAR Interactive с real-time tactical missions и strategic survival management. Оригинальная формула также привела к более широкой идентичности X-COM / XCOM, включая X-COM: Terror from the Deep (1995, PC, PlayStation) и XCOM: Enemy Unknown (2012, PS3, Xbox 360, PC).</CustomColDescription>
+
+<CustomColDescription lang="pl">UFO to linia tactical strategy, najbardziej znana przez UFO: Enemy Unknown / X-COM: UFO Defense (1994, Amiga, PC, PlayStation), stworzone przez Mythos Games i wydane przez MicroProse. Łączyła global defense management, base building, research, interception i turn-based squad combat przeciw inwazji obcych.
+
+Nazwa była kontynuowana przez powiązane tactical games, takie jak UFO: Aftermath (2003, PC), UFO: Aftershock (2005, PC) i UFO: Afterlight (2007, PC), opracowane przez ALTAR Interactive z real-time tactical missions i strategic survival management. Oryginalna formuła doprowadziła też do szerszej tożsamości X-COM / XCOM, obejmującej X-COM: Terror from the Deep (1995, PC, PlayStation) i XCOM: Enemy Unknown (2012, PS3, Xbox 360, PC).</CustomColDescription>
+
+<CustomColDescription lang="ja">UFOはtactical strategyラインで、Mythos Gamesが制作しMicroProseが発売したUFO: Enemy Unknown / X-COM: UFO Defense (1994, Amiga, PC, PlayStation)で特に知られている。global defense management、base building、research、interception、alien invasionに対するturn-based squad combatを組み合わせていた。
+
+名称はALTAR Interactiveが開発したUFO: Aftermath (2003, PC)、UFO: Aftershock (2005, PC)、UFO: Afterlight (2007, PC)などの関連tactical gamesへ続き、real-time tactical missionsとstrategic survival managementを扱った。元の形式はX-COM / XCOMというより広いidentityにもつながり、X-COM: Terror from the Deep (1995, PC, PlayStation)とXCOM: Enemy Unknown (2012, PS3, Xbox 360, PC)を含む。</CustomColDescription>
+
+</variables>
+</theme>

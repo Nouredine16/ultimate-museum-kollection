@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>Capcom Play System II / CPS-2 (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1993</AutoColReleaseDate>
+
+<AutoColManufacturer>Capcom Co., Ltd.</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>Capcom Play System II, or CPS-2 (Arcade), was Capcom’s arcade system board introduced in 1993 as the successor to CPS-1. Its library includes 41 official games, beginning with Super Street Fighter II: The New Challengers (1993), Eco Fighters / Ultimate Ecology (1993) and Dungeons & Dragons: Tower of Doom (1994).
+
+The hardware became one of Capcom’s strongest 2D arcade platforms, powering fighting games, beat ’em ups and shooters such as Super Street Fighter II Turbo (1994), Alien vs. Predator (1994), Darkstalkers / Vampire (1994), X-Men: Children of the Atom (1994), Cyberbots: Fullmetal Madness (1995) and 19XX: The War Against Destiny (1996).
+
+Technically, CPS-2 used a Motorola 68000 main CPU at 16 MHz with a Zilog Z80 sound CPU, QSound audio, 384x224 resolution and up to 4096 colors on screen. Its A-board and B-board cartridge design used region-coded plastic shells and encryption keys stored by battery-backed memory.
+
+The system continued with Street Fighter Alpha / Zero (1995), Dungeons & Dragons: Shadow over Mystara (1996), X-Men vs. Street Fighter (1996), Marvel Super Heroes vs. Street Fighter (1997), Vampire Savior (1997), Marvel vs. Capcom (1998), Progear (2001) and Hyper Street Fighter II (2003). CPS-2 was later followed by CPS-3, but stayed active far longer in arcades.</AutoColDescription>
+
+<AutoColDescription lang="fr">Capcom Play System II, ou CPS-2 (Arcade), était une carte système arcade de Capcom introduite en 1993 comme successeur du CPS-1. Sa ludothèque comprend 41 jeux officiels, en commençant par Super Street Fighter II: The New Challengers (1993), Eco Fighters / Ultimate Ecology (1993) et Dungeons & Dragons: Tower of Doom (1994).
+
+Le hardware devint l’une des plateformes arcade 2D les plus solides de Capcom, alimentant des jeux de combat, beat ’em ups et shoot ’em ups comme Super Street Fighter II Turbo (1994), Alien vs. Predator (1994), Darkstalkers / Vampire (1994), X-Men: Children of the Atom (1994), Cyberbots: Fullmetal Madness (1995) et 19XX: The War Against Destiny (1996).
+
+Techniquement, le CPS-2 utilisait un CPU principal Motorola 68000 à 16 MHz avec un CPU sonore Zilog Z80, l’audio QSound, une résolution de 384x224 et jusqu’à 4096 couleurs à l’écran. Son design en cartouches A-board et B-board utilisait des coques plastiques codées par région et des clés de chiffrement stockées par mémoire sauvegardée par batterie.
+
+Le système continua avec Street Fighter Alpha / Zero (1995), Dungeons & Dragons: Shadow over Mystara (1996), X-Men vs. Street Fighter (1996), Marvel Super Heroes vs. Street Fighter (1997), Vampire Savior (1997), Marvel vs. Capcom (1998), Progear (2001) et Hyper Street Fighter II (2003). Le CPS-2 fut ensuite suivi par le CPS-3, mais resta actif bien plus longtemps en arcade.</AutoColDescription>
+
+<AutoColDescription lang="es">Capcom Play System II, o CPS-2 (Arcade), fue una placa de sistema arcade de Capcom introducida en 1993 como sucesora de CPS-1. Su catálogo incluye 41 juegos oficiales, empezando por Super Street Fighter II: The New Challengers (1993), Eco Fighters / Ultimate Ecology (1993) y Dungeons & Dragons: Tower of Doom (1994).
+
+El hardware se convirtió en una de las plataformas arcade 2D más fuertes de Capcom, impulsando juegos de lucha, beat ’em ups y shoot ’em ups como Super Street Fighter II Turbo (1994), Alien vs. Predator (1994), Darkstalkers / Vampire (1994), X-Men: Children of the Atom (1994), Cyberbots: Fullmetal Madness (1995) y 19XX: The War Against Destiny (1996).
+
+Técnicamente, CPS-2 usaba una CPU principal Motorola 68000 a 16 MHz con una CPU de sonido Zilog Z80, audio QSound, resolución de 384x224 y hasta 4096 colores en pantalla. Su diseño de cartuchos A-board y B-board usaba carcasas plásticas codificadas por región y claves de cifrado almacenadas en memoria respaldada por batería.
+
+El sistema continuó con Street Fighter Alpha / Zero (1995), Dungeons & Dragons: Shadow over Mystara (1996), X-Men vs. Street Fighter (1996), Marvel Super Heroes vs. Street Fighter (1997), Vampire Savior (1997), Marvel vs. Capcom (1998), Progear (2001) y Hyper Street Fighter II (2003). CPS-2 fue sucedido después por CPS-3, pero se mantuvo activo mucho más tiempo en arcades.</AutoColDescription>
+
+<AutoColDescription lang="it">Capcom Play System II, o CPS-2 (Arcade), era una scheda di sistema arcade di Capcom introdotta nel 1993 come successore di CPS-1. La sua libreria include 41 giochi ufficiali, a partire da Super Street Fighter II: The New Challengers (1993), Eco Fighters / Ultimate Ecology (1993) e Dungeons & Dragons: Tower of Doom (1994).
+
+L’hardware divenne una delle piattaforme arcade 2D più forti di Capcom, alimentando giochi di combattimento, beat ’em up e shoot ’em up come Super Street Fighter II Turbo (1994), Alien vs. Predator (1994), Darkstalkers / Vampire (1994), X-Men: Children of the Atom (1994), Cyberbots: Fullmetal Madness (1995) e 19XX: The War Against Destiny (1996).
+
+Tecnicamente, CPS-2 usava una CPU principale Motorola 68000 a 16 MHz con una CPU audio Zilog Z80, audio QSound, risoluzione 384x224 e fino a 4096 colori su schermo. Il design a cartucce A-board e B-board usava gusci plastici codificati per regione e chiavi di cifratura conservate in memoria alimentata da batteria.
+
+Il sistema continuò con Street Fighter Alpha / Zero (1995), Dungeons & Dragons: Shadow over Mystara (1996), X-Men vs. Street Fighter (1996), Marvel Super Heroes vs. Street Fighter (1997), Vampire Savior (1997), Marvel vs. Capcom (1998), Progear (2001) e Hyper Street Fighter II (2003). CPS-2 fu poi seguito da CPS-3, ma rimase attivo molto più a lungo nelle sale giochi.</AutoColDescription>
+
+<AutoColDescription lang="pt">Capcom Play System II, ou CPS-2 (Arcade), foi uma placa de sistema arcade da Capcom introduzida em 1993 como sucessora do CPS-1. Sua biblioteca inclui 41 jogos oficiais, começando com Super Street Fighter II: The New Challengers (1993), Eco Fighters / Ultimate Ecology (1993) e Dungeons & Dragons: Tower of Doom (1994).
+
+O hardware tornou-se uma das plataformas arcade 2D mais fortes da Capcom, impulsionando jogos de luta, beat ’em ups e shoot ’em ups como Super Street Fighter II Turbo (1994), Alien vs. Predator (1994), Darkstalkers / Vampire (1994), X-Men: Children of the Atom (1994), Cyberbots: Fullmetal Madness (1995) e 19XX: The War Against Destiny (1996).
+
+Tecnicamente, o CPS-2 usava uma CPU principal Motorola 68000 a 16 MHz com uma CPU de som Zilog Z80, áudio QSound, resolução de 384x224 e até 4096 cores na tela. Seu design de cartuchos A-board e B-board usava carcaças plásticas codificadas por região e chaves de criptografia armazenadas em memória sustentada por bateria.
+
+O sistema continuou com Street Fighter Alpha / Zero (1995), Dungeons & Dragons: Shadow over Mystara (1996), X-Men vs. Street Fighter (1996), Marvel Super Heroes vs. Street Fighter (1997), Vampire Savior (1997), Marvel vs. Capcom (1998), Progear (2001) e Hyper Street Fighter II (2003). O CPS-2 foi depois sucedido pelo CPS-3, mas permaneceu ativo por muito mais tempo nos arcades.</AutoColDescription>
+
+<AutoColDescription lang="de">Capcom Play System II, oder CPS-2 (Arcade), war ein Arcade-Systemboard von Capcom, das 1993 als Nachfolger von CPS-1 eingeführt wurde. Die Bibliothek umfasst 41 offizielle Spiele, beginnend mit Super Street Fighter II: The New Challengers (1993), Eco Fighters / Ultimate Ecology (1993) und Dungeons & Dragons: Tower of Doom (1994).
+
+Die Hardware wurde zu einer der stärksten 2D-Arcade-Plattformen von Capcom und trieb Kampfspiele, Beat ’em ups und Shoot ’em ups wie Super Street Fighter II Turbo (1994), Alien vs. Predator (1994), Darkstalkers / Vampire (1994), X-Men: Children of the Atom (1994), Cyberbots: Fullmetal Madness (1995) und 19XX: The War Against Destiny (1996) an.
+
+Technisch nutzte CPS-2 eine Motorola 68000-Haupt-CPU mit 16 MHz, eine Zilog Z80-Sound-CPU, QSound-Audio, 384x224 Auflösung und bis zu 4096 Farben gleichzeitig auf dem Bildschirm. Das A-board- und B-board-Cartridge-Design verwendete regionscodierte Kunststoffgehäuse und Verschlüsselungsschlüssel in batteriegepufferter Speicherung.
+
+Das System wurde mit Street Fighter Alpha / Zero (1995), Dungeons & Dragons: Shadow over Mystara (1996), X-Men vs. Street Fighter (1996), Marvel Super Heroes vs. Street Fighter (1997), Vampire Savior (1997), Marvel vs. Capcom (1998), Progear (2001) und Hyper Street Fighter II (2003) fortgeführt. CPS-2 wurde später von CPS-3 abgelöst, blieb aber deutlich länger in Spielhallen aktiv.</AutoColDescription>
+
+<AutoColDescription lang="ru">Capcom Play System II, или CPS-2 (Arcade), - аркадная системная плата Capcom, представленная в 1993 году как преемник CPS-1. Ее библиотека включает 41 официальную игру, начиная с Super Street Fighter II: The New Challengers (1993), Eco Fighters / Ultimate Ecology (1993) и Dungeons & Dragons: Tower of Doom (1994).
+
+Hardware стала одной из самых сильных 2D arcade-платформ Capcom, поддерживая файтинги, beat ’em up и shoot ’em up, такие как Super Street Fighter II Turbo (1994), Alien vs. Predator (1994), Darkstalkers / Vampire (1994), X-Men: Children of the Atom (1994), Cyberbots: Fullmetal Madness (1995) и 19XX: The War Against Destiny (1996).
+
+Технически CPS-2 использовала основной CPU Motorola 68000 на 16 MHz с sound CPU Zilog Z80, QSound audio, разрешение 384x224 и до 4096 цветов на экране. Конструкция картриджей A-board и B-board использовала пластиковые корпуса с региональной кодировкой и ключи шифрования, хранившиеся в памяти с батарейным питанием.
+
+Система продолжилась играми Street Fighter Alpha / Zero (1995), Dungeons & Dragons: Shadow over Mystara (1996), X-Men vs. Street Fighter (1996), Marvel Super Heroes vs. Street Fighter (1997), Vampire Savior (1997), Marvel vs. Capcom (1998), Progear (2001) и Hyper Street Fighter II (2003). CPS-2 позже была сменена CPS-3, но оставалась активной в аркадах значительно дольше.</AutoColDescription>
+
+<AutoColDescription lang="pl">Capcom Play System II, czyli CPS-2 (Arcade), było płytą systemową arcade firmy Capcom wprowadzoną w 1993 roku jako następca CPS-1. Biblioteka obejmuje 41 oficjalnych gier, zaczynając od Super Street Fighter II: The New Challengers (1993), Eco Fighters / Ultimate Ecology (1993) i Dungeons & Dragons: Tower of Doom (1994).
+
+Hardware stał się jedną z najmocniejszych platform arcade 2D Capcom, napędzając bijatyki, beat ’em upy i shoot ’em upy, takie jak Super Street Fighter II Turbo (1994), Alien vs. Predator (1994), Darkstalkers / Vampire (1994), X-Men: Children of the Atom (1994), Cyberbots: Fullmetal Madness (1995) i 19XX: The War Against Destiny (1996).
+
+Technicznie CPS-2 używał głównego CPU Motorola 68000 16 MHz z dźwiękowym CPU Zilog Z80, audio QSound, rozdzielczości 384x224 i do 4096 kolorów na ekranie. Konstrukcja kartridży A-board i B-board wykorzystywała plastikowe obudowy kodowane regionalnie oraz klucze szyfrowania zapisane w pamięci podtrzymywanej baterią.
+
+System kontynuowano przez Street Fighter Alpha / Zero (1995), Dungeons & Dragons: Shadow over Mystara (1996), X-Men vs. Street Fighter (1996), Marvel Super Heroes vs. Street Fighter (1997), Vampire Savior (1997), Marvel vs. Capcom (1998), Progear (2001) i Hyper Street Fighter II (2003). CPS-2 został później zastąpiony przez CPS-3, ale pozostał aktywny w salonach arcade znacznie dłużej.</AutoColDescription>
+
+<AutoColDescription lang="ja">Capcom Play System II、またはCPS-2 (Arcade)は、CPS-1の後継として1993年に導入されたCapcomのアーケードシステム基板です。ライブラリは41本の公式ゲームを含み、Super Street Fighter II: The New Challengers (1993)、Eco Fighters / Ultimate Ecology (1993)、Dungeons & Dragons: Tower of Doom (1994)から始まりました。
+
+このhardwareはCapcomの強力な2Dアーケードプラットフォームの一つとなり、Super Street Fighter II Turbo (1994)、Alien vs. Predator (1994)、Darkstalkers / Vampire (1994)、X-Men: Children of the Atom (1994)、Cyberbots: Fullmetal Madness (1995)、19XX: The War Against Destiny (1996)などの格闘ゲーム、beat ’em up、shoot ’em upを支えました。
+
+技術的には、CPS-2は16 MHzのMotorola 68000メインCPU、Zilog Z80サウンドCPU、QSound audio、384x224解像度、画面上最大4096色を使用しました。A-boardとB-boardによるカートリッジ設計は、地域別に色分けされたプラスチックシェルと、バッテリーバックアップメモリに保存された暗号化キーを用いていました。
+
+システムはStreet Fighter Alpha / Zero (1995)、Dungeons & Dragons: Shadow over Mystara (1996)、X-Men vs. Street Fighter (1996)、Marvel Super Heroes vs. Street Fighter (1997)、Vampire Savior (1997)、Marvel vs. Capcom (1998)、Progear (2001)、Hyper Street Fighter II (2003)へ続きました。CPS-2は後にCPS-3へ引き継がれましたが、アーケードではより長く現役で使われました。</AutoColDescription>
+
+</variables>
+</theme>

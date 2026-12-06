@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Truxton / Tatsujin</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Toaplan</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Truxton / Tatsujin is a vertical shoot 'em up series by Toaplan, known for fast enemy waves, large bosses, bombs and the powerful skull-shaped Tatsujin Beam. Truxton / Tatsujin (1988, arcade, Toaplan hardware, Mega Drive, PC Engine) became one of Toaplan's key shooters.
+
+The sequel, Truxton II / Tatsujin Oh (1992, arcade, Toaplan hardware), expanded the formula with denser patterns, larger sprites and a harder arcade structure. Both games are closely tied to Toaplan's influence on later Japanese arcade shoot 'em ups.</CustomColDescription>
+
+<CustomColDescription lang="fr">Truxton / Tatsujin est une série de shoot 'em up vertical de Toaplan, connue pour ses vagues ennemies rapides, ses grands boss, ses bombes et le puissant Tatsujin Beam en forme de crâne. Truxton / Tatsujin (1988, arcade, Toaplan hardware, Mega Drive, PC Engine) est devenu l'un des shooters majeurs de Toaplan.
+
+La suite, Truxton II / Tatsujin Oh (1992, arcade, Toaplan hardware), a élargi la formule avec des patterns plus denses, des sprites plus grands et une structure arcade plus difficile. Les deux jeux sont étroitement liés à l'influence de Toaplan sur les shoot 'em ups arcade japonais ultérieurs.</CustomColDescription>
+
+<CustomColDescription lang="es">Truxton / Tatsujin es una serie de shoot 'em up vertical de Toaplan, conocida por rápidas oleadas enemigas, grandes jefes, bombas y el potente Tatsujin Beam con forma de calavera. Truxton / Tatsujin (1988, arcade, Toaplan hardware, Mega Drive, PC Engine) se convirtió en uno de los shooters clave de Toaplan.
+
+La secuela, Truxton II / Tatsujin Oh (1992, arcade, Toaplan hardware), amplió la fórmula con patrones más densos, sprites más grandes y una estructura arcade más difícil. Ambos juegos están estrechamente ligados a la influencia de Toaplan en los shoot 'em ups arcade japoneses posteriores.</CustomColDescription>
+
+<CustomColDescription lang="it">Truxton / Tatsujin è una serie shoot 'em up verticale di Toaplan, nota per rapide ondate nemiche, grandi boss, bombe e il potente Tatsujin Beam a forma di teschio. Truxton / Tatsujin (1988, arcade, Toaplan hardware, Mega Drive, PC Engine) divenne uno degli shooter chiave di Toaplan.
+
+Il seguito, Truxton II / Tatsujin Oh (1992, arcade, Toaplan hardware), ampliò la formula con pattern più densi, sprite più grandi e una struttura arcade più difficile. Entrambi i giochi sono strettamente legati all'influenza di Toaplan sui successivi shoot 'em up arcade giapponesi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Truxton / Tatsujin é uma série de shoot 'em up vertical da Toaplan, conhecida por vagas inimigas rápidas, grandes bosses, bombas e o poderoso Tatsujin Beam em forma de caveira. Truxton / Tatsujin (1988, arcade, Toaplan hardware, Mega Drive, PC Engine) tornou-se um dos shooters principais da Toaplan.
+
+A sequela, Truxton II / Tatsujin Oh (1992, arcade, Toaplan hardware), expandiu a fórmula com padrões mais densos, sprites maiores e uma estrutura arcade mais difícil. Ambos os jogos estão estreitamente ligados à influência da Toaplan nos shoot 'em ups arcade japoneses posteriores.</CustomColDescription>
+
+<CustomColDescription lang="de">Truxton / Tatsujin ist eine vertikale Shoot-'em-up-Serie von Toaplan, bekannt für schnelle Gegnerwellen, große Bosse, Bomben und den mächtigen schädelförmigen Tatsujin Beam. Truxton / Tatsujin (1988, arcade, Toaplan hardware, Mega Drive, PC Engine) wurde zu einem von Toaplans wichtigsten Shootern.
+
+Die Fortsetzung, Truxton II / Tatsujin Oh (1992, arcade, Toaplan hardware), erweiterte die Formel mit dichteren Mustern, größeren Sprites und einer härteren Arcade-Struktur. Beide Spiele sind eng mit Toaplans Einfluss auf spätere japanische Arcade-Shoot-'em-ups verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Truxton / Tatsujin - серия вертикальных shoot 'em up от Toaplan, известная быстрыми волнами врагов, крупными боссами, бомбами и мощным Tatsujin Beam в форме черепа. Truxton / Tatsujin (1988, arcade, Toaplan hardware, Mega Drive, PC Engine) стала одним из ключевых shooters Toaplan.
+
+Сиквел, Truxton II / Tatsujin Oh (1992, arcade, Toaplan hardware), расширил формулу более плотными patterns, крупными sprites и более сложной arcade structure. Обе игры тесно связаны с влиянием Toaplan на последующие японские arcade shoot 'em ups.</CustomColDescription>
+
+<CustomColDescription lang="pl">Truxton / Tatsujin to seria pionowych shoot 'em up od Toaplan, znana z szybkich fal wrogów, dużych bossów, bomb i potężnego Tatsujin Beam w kształcie czaszki. Truxton / Tatsujin (1988, arcade, Toaplan hardware, Mega Drive, PC Engine) stało się jednym z kluczowych shooters Toaplan.
+
+Sequel, Truxton II / Tatsujin Oh (1992, arcade, Toaplan hardware), rozszerzył formułę o gęstsze patterns, większe sprites i trudniejszą arcade structure. Obie gry są blisko związane z wpływem Toaplan na późniejsze japońskie arcade shoot 'em ups.</CustomColDescription>
+
+<CustomColDescription lang="ja">Truxton / TatsujinはToaplanによる縦スクロールshoot 'em upシリーズで、速い敵の波、大型ボス、ボム、髑髏型の強力なTatsujin Beamで知られている。Truxton / Tatsujin (1988, arcade, Toaplan hardware, Mega Drive, PC Engine)はToaplanを代表するshootersの一つとなった。
+
+続編のTruxton II / Tatsujin Oh (1992, arcade, Toaplan hardware)は、より密度の高いpatterns、大きなsprites、さらに難しいarcade structureで基本形を拡張した。両作は、後の日本製arcade shoot 'em upsに対するToaplanの影響と強く結び付いている。</CustomColDescription>
+
+</variables>
+</theme>

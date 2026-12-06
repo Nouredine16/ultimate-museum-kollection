@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Alone in the Dark</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Infogrames</CustomColManufacturer>
+
+<CustomColRegion>eu</CustomColRegion>
+
+<CustomColDescription>Alone in the Dark is a survival horror game series developed by Infogrames, debuting in 1992 on PC and widely considered one of the pioneers of the survival horror genre.
+
+The series includes Alone in the Dark (1992), Alone in the Dark 2 (1993), Alone in the Dark 3 (1994), and later entries such as Alone in the Dark: The New Nightmare (2001) on PlayStation and Dreamcast, and Alone in the Dark (2008) on PC, PlayStation 3, and Xbox 360. The franchise is known for its cinematic presentation, fixed camera angles, and strong influence on later horror games like Resident Evil.</CustomColDescription>
+
+<CustomColDescription lang="pl">Alone in the Dark to seria gier survival horror opracowana przez Infogrames, która zadebiutowała w 1992 roku na PC i jest uznawana za jednego z pionierów gatunku.
+
+Seria obejmuje Alone in the Dark (1992), Alone in the Dark 2 (1993), Alone in the Dark 3 (1994) oraz późniejsze części, takie jak Alone in the Dark: The New Nightmare (2001) na PlayStation i Dreamcast oraz Alone in the Dark (2008) na PC, PlayStation 3 i Xbox 360. Seria znana jest z filmowej prezentacji, stałych kamer i dużego wpływu na późniejsze gry grozy, takie jak Resident Evil.</CustomColDescription>
+
+<CustomColDescription lang="ru">Alone in the Dark — это серия игр в жанре survival horror, разработанная компанией Infogrames, дебютировавшая в 1992 году на PC и считающаяся одним из пионеров жанра.
+
+В серию входят Alone in the Dark (1992), Alone in the Dark 2 (1993), Alone in the Dark 3 (1994), а также более поздние части, такие как Alone in the Dark: The New Nightmare (2001) для PlayStation и Dreamcast и Alone in the Dark (2008) для PC, PlayStation 3 и Xbox 360. Серия известна своей кинематографичностью, фиксированными камерами и влиянием на такие игры, как Resident Evil.</CustomColDescription>
+
+<CustomColDescription lang="es">Alone in the Dark es una serie de juegos de terror de supervivencia desarrollada por Infogrames, que debutó en 1992 en PC y es considerada una de las pioneras del género.
+
+La serie incluye Alone in the Dark (1992), Alone in the Dark 2 (1993), Alone in the Dark 3 (1994), y entregas posteriores como Alone in the Dark: The New Nightmare (2001) en PlayStation y Dreamcast, y Alone in the Dark (2008) en PC, PlayStation 3 y Xbox 360. La franquicia es conocida por su presentación cinematográfica, cámaras fijas y su influencia en juegos posteriores como Resident Evil.</CustomColDescription>
+
+<CustomColDescription lang="de">Alone in the Dark ist eine Survival-Horror-Spielreihe, die von Infogrames entwickelt wurde und 1992 auf dem PC debütierte und als einer der Pioniere des Genres gilt.
+
+Zur Serie gehören Alone in the Dark (1992), Alone in the Dark 2 (1993), Alone in the Dark 3 (1994) sowie spätere Titel wie Alone in the Dark: The New Nightmare (2001) für PlayStation und Dreamcast und Alone in the Dark (2008) für PC, PlayStation 3 und Xbox 360. Die Reihe ist bekannt für ihre filmische Präsentation, feste Kameraperspektiven und ihren Einfluss auf spätere Horrorspiele wie Resident Evil.</CustomColDescription>
+
+<CustomColDescription lang="fr">Alone in the Dark est une série de jeux de survival horror développée par Infogrames, lancée en 1992 sur PC et considérée comme l’un des pionniers du genre.
+
+La série comprend Alone in the Dark (1992), Alone in the Dark 2 (1993), Alone in the Dark 3 (1994), ainsi que des épisodes plus récents comme Alone in the Dark: The New Nightmare (2001) sur PlayStation et Dreamcast et Alone in the Dark (2008) sur PC, PlayStation 3 et Xbox 360. La franchise est connue pour sa mise en scène cinématographique, ses caméras fixes et son influence sur des jeux d’horreur ultérieurs comme Resident Evil.</CustomColDescription>
+
+<CustomColDescription lang="it">Alone in the Dark è una serie di giochi survival horror sviluppata da Infogrames, che ha debuttato nel 1992 su PC ed è considerata una delle pioniere del genere.
+
+La serie include Alone in the Dark (1992), Alone in the Dark 2 (1993), Alone in the Dark 3 (1994), oltre a titoli successivi come Alone in the Dark: The New Nightmare (2001) su PlayStation e Dreamcast e Alone in the Dark (2008) su PC, PlayStation 3 e Xbox 360. La serie è nota per la sua presentazione cinematografica, le telecamere fisse e l’influenza su giochi horror successivi come Resident Evil.</CustomColDescription>
+
+<CustomColDescription lang="pt">Alone in the Dark é uma série de jogos de terror de sobrevivência desenvolvida pela Infogrames, que estreou em 1992 no PC e é considerada uma das pioneiras do género.
+
+A série inclui Alone in the Dark (1992), Alone in the Dark 2 (1993), Alone in the Dark 3 (1994), bem como títulos posteriores como Alone in the Dark: The New Nightmare (2001) para PlayStation e Dreamcast e Alone in the Dark (2008) para PC, PlayStation 3 e Xbox 360. A franquia é conhecida pela sua apresentação cinematográfica, câmaras fixas e influência em jogos posteriores como Resident Evil.</CustomColDescription>
+
+<CustomColDescription lang="nl">Alone in the Dark is een survival-horrorgameserie ontwikkeld door Infogrames, die in 1992 debuteerde op de pc en wordt beschouwd als een van de pioniers van het genre.
+
+De serie omvat Alone in the Dark (1992), Alone in the Dark 2 (1993), Alone in the Dark 3 (1994), evenals latere titels zoals Alone in the Dark: The New Nightmare (2001) voor PlayStation en Dreamcast en Alone in the Dark (2008) voor pc, PlayStation 3 en Xbox 360. De reeks staat bekend om zijn filmische presentatie, vaste camerastandpunten en invloed op latere horrorgames zoals Resident Evil.</CustomColDescription>
+
+<CustomColDescription lang="ja">Alone in the Darkは、Infogramesによって開発されたサバイバルホラーゲームシリーズで、1992年にPCで登場し、このジャンルの先駆けの一つとされています。
+
+シリーズには、Alone in the Dark（1992年）、Alone in the Dark 2（1993年）、Alone in the Dark 3（1994年）に加え、PlayStationやDreamcast向けのAlone in the Dark: The New Nightmare（2001年）、PCやPlayStation 3、Xbox 360向けのAlone in the Dark（2008年）などがあります。映画的な演出や固定カメラ、そしてResident Evilなど後のホラーゲームへの影響で知られています。</CustomColDescription>
+
+</variables>
+</theme>

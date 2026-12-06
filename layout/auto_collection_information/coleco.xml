@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>Coleco (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1982</AutoColReleaseDate>
+
+<AutoColManufacturer>Coleco Industries, Inc.</AutoColManufacturer>
+
+<AutoColRegion>us</AutoColRegion>
+
+<AutoColDescription>Coleco (Arcade) was an American company better known for bringing arcade names into homes than for producing coin-op machines itself. Its arcade-related identity came through licensed ColecoVision conversions such as Donkey Kong (1982, ColecoVision), Zaxxon (1982, ColecoVision), Venture (1982, ColecoVision) and Mouse Trap (1982, ColecoVision).
+
+The line continued with ports and adaptations including Time Pilot (1983, ColecoVision), Mr. Do! (1983, ColecoVision), Gorf (1983, ColecoVision), Space Fury (1983, ColecoVision), Q*bert (1983, ColecoVision), Congo Bongo (1984, ColecoVision) and BurgerTime (1984, ColecoVision).
+
+Coleco expanded through handheld and tabletop arcade-style electronics, but its video game business collapsed after the 1983 market crash and the failed Adam computer. The company filed for bankruptcy in 1988, leaving its arcade legacy mostly tied to home adaptations of coin-op hits.</AutoColDescription>
+
+<AutoColDescription lang="fr">Coleco (Arcade) était une société américaine plus connue pour avoir amené des noms de l’arcade dans les foyers que pour avoir produit elle-même des machines coin-op. Son identité liée à l’arcade passa par des conversions sous licence sur ColecoVision comme Donkey Kong (1982, ColecoVision), Zaxxon (1982, ColecoVision), Venture (1982, ColecoVision) et Mouse Trap (1982, ColecoVision).
+
+La ligne continua avec des portages et adaptations incluant Time Pilot (1983, ColecoVision), Mr. Do! (1983, ColecoVision), Gorf (1983, ColecoVision), Space Fury (1983, ColecoVision), Q*bert (1983, ColecoVision), Congo Bongo (1984, ColecoVision) et BurgerTime (1984, ColecoVision).
+
+Coleco s’étendit aussi avec des appareils électroniques portables et de table inspirés de l’arcade, mais son activité jeu vidéo s’effondra après le crash de 1983 et l’échec de l’ordinateur Adam. La société déposa le bilan en 1988, laissant un héritage arcade surtout lié aux adaptations domestiques de succès coin-op.</AutoColDescription>
+
+<AutoColDescription lang="es">Coleco (Arcade) fue una compañía estadounidense más conocida por llevar nombres del arcade a los hogares que por producir máquinas coin-op propias. Su identidad ligada al arcade llegó mediante conversiones con licencia para ColecoVision como Donkey Kong (1982, ColecoVision), Zaxxon (1982, ColecoVision), Venture (1982, ColecoVision) y Mouse Trap (1982, ColecoVision).
+
+La línea continuó con ports y adaptaciones que incluyeron Time Pilot (1983, ColecoVision), Mr. Do! (1983, ColecoVision), Gorf (1983, ColecoVision), Space Fury (1983, ColecoVision), Q*bert (1983, ColecoVision), Congo Bongo (1984, ColecoVision) y BurgerTime (1984, ColecoVision).
+
+Coleco se expandió con electrónicos portátiles y de mesa de estilo arcade, pero su negocio de videojuegos colapsó tras el crash de 1983 y el fracaso del ordenador Adam. La compañía se declaró en bancarrota en 1988, dejando un legado arcade ligado sobre todo a adaptaciones domésticas de éxitos coin-op.</AutoColDescription>
+
+<AutoColDescription lang="it">Coleco (Arcade) era una compagnia americana più nota per aver portato nomi dell’arcade nelle case che per aver prodotto direttamente macchine coin-op. La sua identità legata all’arcade arrivò tramite conversioni su licenza per ColecoVision come Donkey Kong (1982, ColecoVision), Zaxxon (1982, ColecoVision), Venture (1982, ColecoVision) e Mouse Trap (1982, ColecoVision).
+
+La linea continuò con port e adattamenti tra cui Time Pilot (1983, ColecoVision), Mr. Do! (1983, ColecoVision), Gorf (1983, ColecoVision), Space Fury (1983, ColecoVision), Q*bert (1983, ColecoVision), Congo Bongo (1984, ColecoVision) e BurgerTime (1984, ColecoVision).
+
+Coleco si espanse anche con elettronici portatili e da tavolo in stile arcade, ma il suo business videoludico crollò dopo il crash del 1983 e il fallimento del computer Adam. La compagnia dichiarò bancarotta nel 1988, lasciando un’eredità arcade legata soprattutto agli adattamenti domestici di successi coin-op.</AutoColDescription>
+
+<AutoColDescription lang="pt">Coleco (Arcade) foi uma empresa americana mais conhecida por levar nomes do arcade para dentro de casa do que por produzir suas próprias máquinas coin-op. Sua identidade ligada ao arcade veio por meio de conversões licenciadas para ColecoVision como Donkey Kong (1982, ColecoVision), Zaxxon (1982, ColecoVision), Venture (1982, ColecoVision) e Mouse Trap (1982, ColecoVision).
+
+A linha continuou com ports e adaptações incluindo Time Pilot (1983, ColecoVision), Mr. Do! (1983, ColecoVision), Gorf (1983, ColecoVision), Space Fury (1983, ColecoVision), Q*bert (1983, ColecoVision), Congo Bongo (1984, ColecoVision) e BurgerTime (1984, ColecoVision).
+
+A Coleco também se expandiu com eletrônicos portáteis e de mesa em estilo arcade, mas seu negócio de videogames entrou em colapso após o crash de 1983 e o fracasso do computador Adam. A empresa declarou falência em 1988, deixando um legado arcade ligado principalmente a adaptações domésticas de sucessos coin-op.</AutoColDescription>
+
+<AutoColDescription lang="de">Coleco (Arcade) war ein amerikanisches Unternehmen, das eher dafür bekannt wurde, Arcade-Namen in die Haushalte zu bringen, als selbst Coin-op-Maschinen zu produzieren. Die arcadebezogene Identität entstand durch lizenzierte ColecoVision-Umsetzungen wie Donkey Kong (1982, ColecoVision), Zaxxon (1982, ColecoVision), Venture (1982, ColecoVision) und Mouse Trap (1982, ColecoVision).
+
+Die Linie wurde mit Ports und Adaptionen fortgesetzt, darunter Time Pilot (1983, ColecoVision), Mr. Do! (1983, ColecoVision), Gorf (1983, ColecoVision), Space Fury (1983, ColecoVision), Q*bert (1983, ColecoVision), Congo Bongo (1984, ColecoVision) und BurgerTime (1984, ColecoVision).
+
+Coleco expandierte mit tragbaren und Tisch-Elektronikgeräten im Arcade-Stil, doch das Videospielgeschäft brach nach dem Marktcrash von 1983 und dem gescheiterten Adam-Computer zusammen. Das Unternehmen meldete 1988 Insolvenz an und hinterließ ein Arcade-Erbe, das vor allem mit Heimadaptionen von Coin-op-Hits verbunden ist.</AutoColDescription>
+
+<AutoColDescription lang="ru">Coleco (Arcade) - американская компания, более известная переносом аркадных имен в дома, чем производством собственных coin-op-автоматов. Ее связь с arcade сформировалась через лицензированные версии для ColecoVision, такие как Donkey Kong (1982, ColecoVision), Zaxxon (1982, ColecoVision), Venture (1982, ColecoVision) и Mouse Trap (1982, ColecoVision).
+
+Линейка продолжилась портами и адаптациями, включая Time Pilot (1983, ColecoVision), Mr. Do! (1983, ColecoVision), Gorf (1983, ColecoVision), Space Fury (1983, ColecoVision), Q*bert (1983, ColecoVision), Congo Bongo (1984, ColecoVision) и BurgerTime (1984, ColecoVision).
+
+Coleco также развивала портативную и настольную электронику в arcade-стиле, но ее видеоигровой бизнес рухнул после кризиса рынка 1983 года и провала компьютера Adam. Компания объявила о банкротстве в 1988 году, оставив arcade-наследие в основном связанным с домашними адаптациями coin-op-хитов.</AutoColDescription>
+
+<AutoColDescription lang="pl">Coleco (Arcade) było amerykańską firmą bardziej znaną z przenoszenia nazw arcade do domów niż z produkcji własnych maszyn coin-op. Jej arcade’owa tożsamość powstała dzięki licencjonowanym konwersjom na ColecoVision, takim jak Donkey Kong (1982, ColecoVision), Zaxxon (1982, ColecoVision), Venture (1982, ColecoVision) i Mouse Trap (1982, ColecoVision).
+
+Linia była kontynuowana przez porty i adaptacje, w tym Time Pilot (1983, ColecoVision), Mr. Do! (1983, ColecoVision), Gorf (1983, ColecoVision), Space Fury (1983, ColecoVision), Q*bert (1983, ColecoVision), Congo Bongo (1984, ColecoVision) i BurgerTime (1984, ColecoVision).
+
+Coleco rozwijało też przenośną i stołową elektronikę w stylu arcade, ale jego biznes gier wideo załamał się po crashu rynku w 1983 roku i porażce komputera Adam. Firma ogłosiła bankructwo w 1988 roku, zostawiając arcade’owe dziedzictwo związane głównie z domowymi adaptacjami hitów coin-op.</AutoColDescription>
+
+<AutoColDescription lang="ja">Coleco (Arcade)は、自社でcoin-opマシンを生産した会社というより、アーケードの名前を家庭へ持ち込んだことで知られるアメリカの企業です。アーケード関連の存在感は、Donkey Kong (1982, ColecoVision)、Zaxxon (1982, ColecoVision)、Venture (1982, ColecoVision)、Mouse Trap (1982, ColecoVision)など、ColecoVision向けのライセンス移植によって築かれました。
+
+その流れはTime Pilot (1983, ColecoVision)、Mr. Do! (1983, ColecoVision)、Gorf (1983, ColecoVision)、Space Fury (1983, ColecoVision)、Q*bert (1983, ColecoVision)、Congo Bongo (1984, ColecoVision)、BurgerTime (1984, ColecoVision)といった移植や適応作品へ続きました。
+
+Colecoは携帯型やテーブル型のアーケード風電子玩具にも広がりましたが、1983年の市場崩壊とAdamコンピューターの失敗でビデオゲーム事業は崩壊しました。同社は1988年に破産し、アーケードでの遺産は主にcoin-opヒットの家庭用 адаптацииに結びついています。</AutoColDescription>
+
+</variables>
+</theme>

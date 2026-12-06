@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Gunstar</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Treasure</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Gunstar is a run and gun series by Treasure, known for its fast action, weapon mixing, and explosive boss fights. It began with Gunstar Heroes (1993) on Mega Drive / Genesis, later also released on Game Gear, and returned with Gunstar Super Heroes (2005) on Game Boy Advance.
+
+The original game is the key title and was also Treasure's debut, helping define the studio's style. Gunstar Super Heroes kept the same chaotic action and mobility while updating the formula for handheld play.</CustomColDescription>
+
+<CustomColDescription lang="fr">Gunstar est une série de run and gun par Treasure, connue pour son action rapide, son mélange d'armes et ses combats de boss explosifs. Elle débute avec Gunstar Heroes (1993) sur Mega Drive / Genesis, puis sort aussi sur Game Gear, avant de revenir avec Gunstar Super Heroes (2005) sur Game Boy Advance.
+
+Le jeu original est le titre principal et marque aussi les débuts de Treasure, en aidant à définir le style du studio. Gunstar Super Heroes conserve la même action chaotique et la même mobilité tout en adaptant la formule au jeu portable.</CustomColDescription>
+
+<CustomColDescription lang="es">Gunstar es una serie de run and gun de Treasure, conocida por su acción rápida, mezcla de armas y combates contra jefes explosivos. Comenzó con Gunstar Heroes (1993) en Mega Drive / Genesis, luego también fue lanzado en Game Gear, y regresó con Gunstar Super Heroes (2005) en Game Boy Advance.
+
+El juego original es el título clave y también fue el debut de Treasure, ayudando a definir el estilo del estudio. Gunstar Super Heroes mantuvo la misma acción caótica y movilidad mientras actualizaba la fórmula para el juego portátil.</CustomColDescription>
+
+<CustomColDescription lang="it">Gunstar è una serie run and gun di Treasure, nota per la sua azione veloce, la combinazione di armi e gli scontri esplosivi con i boss. Iniziò con Gunstar Heroes (1993) su Mega Drive / Genesis, poi uscì anche su Game Gear, e tornò con Gunstar Super Heroes (2005) su Game Boy Advance.
+
+Il gioco originale è il titolo principale ed è stato anche il debutto di Treasure, contribuendo a definire lo stile dello studio. Gunstar Super Heroes ha mantenuto la stessa azione caotica e mobilità aggiornando la formula per il gioco portatile.</CustomColDescription>
+
+<CustomColDescription lang="pt">Gunstar é uma série de run and gun da Treasure, conhecida por sua ação rápida, mistura de armas e lutas explosivas contra chefes. Começou com Gunstar Heroes (1993) no Mega Drive / Genesis, depois também foi lançado no Game Gear, e voltou com Gunstar Super Heroes (2005) no Game Boy Advance.
+
+O jogo original é o título principal e também foi a estreia da Treasure, ajudando a definir o estilo do estúdio. Gunstar Super Heroes manteve a mesma ação caótica e mobilidade enquanto atualizava a fórmula para o jogo portátil.</CustomColDescription>
+
+<CustomColDescription lang="de">Gunstar ist eine Run-and-Gun-Reihe von Treasure, bekannt für ihre schnelle Action, Waffenkombinationen und explosiven Bosskämpfe. Sie begann mit Gunstar Heroes (1993) auf Mega Drive / Genesis, erschien später auch für Game Gear und kehrte mit Gunstar Super Heroes (2005) auf dem Game Boy Advance zurück.
+
+Das Originalspiel ist der wichtigste Titel und war zugleich Treasures Debüt, das den Stil des Studios mitprägte. Gunstar Super Heroes behielt die gleiche chaotische Action und Beweglichkeit bei und passte die Formel zugleich für Handheld-Spiel an.</CustomColDescription>
+
+<CustomColDescription lang="ru">Gunstar - это серия run and gun от Treasure, известная быстрым экшеном, смешиванием оружия и взрывными битвами с боссами. Серия началась с Gunstar Heroes (1993) на Mega Drive / Genesis, позже также вышла на Game Gear, а затем вернулась с Gunstar Super Heroes (2005) на Game Boy Advance.
+
+Оригинальная игра является ключевой и одновременно стала дебютом Treasure, помогая сформировать стиль студии. Gunstar Super Heroes сохранила тот же хаотичный экшен и мобильность, адаптировав формулу для портативной игры.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gunstar to seria run and gun od Treasure, znana z szybkiej akcji, łączenia broni i widowiskowych walk z bossami. Zaczęła się od Gunstar Heroes (1993) na Mega Drive / Genesis, później trafiła także na Game Gear, a następnie wróciła jako Gunstar Super Heroes (2005) na Game Boy Advance.
+
+Oryginalna gra jest kluczowym tytułem i była też debiutem Treasure, pomagając ukształtować styl studia. Gunstar Super Heroes zachowało tę samą chaotyczną akcję i mobilność, jednocześnie dostosowując formułę do gry przenośnej.</CustomColDescription>
+
+<CustomColDescription lang="ja">Gunstar は、素早い Action、武器の組み合わせ、そして派手な Boss Fight で知られる Treasure の Run and Gun シリーズである。始まりは Mega Drive / Genesis の Gunstar Heroes (1993) で、その後 Game Gear にも移植され、のちに Game Boy Advance の Gunstar Super Heroes (2005) で復活した。
+
+オリジナル作品は中心的なタイトルであると同時に Treasure のデビュー作でもあり、スタジオの作風を形作る重要な存在となった。Gunstar Super Heroes は同じく混沌とした Action と高い機動性を保ちながら、携帯機向けにその方式を更新している。</CustomColDescription>
+
+</variables>
+</theme>

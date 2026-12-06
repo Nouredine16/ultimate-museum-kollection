@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Blades of Steel</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Konami</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Blades of Steel is an ice hockey game series developed by Konami, first released in 1987 in arcades before being adapted to home systems including the Famicom Disk System, NES, and Game Boy.
+
+The series is centered on Blades of Steel (1987), the defining arcade original, later released on Famicom Disk System and NES in 1988, with additional versions for Commodore 64, MS-DOS, Amiga, and Game Boy. The game is especially known for its fast arcade hockey action and its memorable fighting mechanic, which made it one of Konami's most recognizable sports titles of the period.</CustomColDescription>
+
+<CustomColDescription lang="pl">Blades of Steel to seria gier hokejowych stworzona przez Konami, wydana po raz pierwszy w 1987 roku w salonach arcade, a następnie przeniesiona na domowe systemy, takie jak Famicom Disk System, NES i Game Boy.
+
+Seria koncentruje się wokół Blades of Steel (1987), podstawowej odsłony arcade, później wydanej także na Famicom Disk System i NES w 1988 roku, z dodatkowymi wersjami na Commodore 64, MS-DOS, Amigę i Game Boya. Gra zasłynęła szybką zręcznościową akcją hokejową oraz charakterystycznym systemem bójek.</CustomColDescription>
+
+<CustomColDescription lang="ru">Blades of Steel - это серия хоккейных игр от Konami, впервые выпущенная в 1987 году в аркадных автоматах, а затем перенесённая на домашние системы, включая Famicom Disk System, NES и Game Boy.
+
+В центре серии находится Blades of Steel (1987), основная аркадная игра, позже выпущенная на Famicom Disk System и NES в 1988 году, а также на Commodore 64, MS-DOS, Amiga и Game Boy. Игра особенно известна своим быстрым аркадным хоккеем и запоминающейся механикой драк.</CustomColDescription>
+
+<CustomColDescription lang="es">Blades of Steel es una serie de juegos de hockey sobre hielo desarrollada por Konami, lanzada por primera vez en 1987 en recreativas antes de adaptarse a sistemas domésticos como Famicom Disk System, NES y Game Boy.
+
+La serie se centra en Blades of Steel (1987), el arcade original y más representativo, lanzado más tarde en Famicom Disk System y NES en 1988, con versiones adicionales para Commodore 64, MS-DOS, Amiga y Game Boy. El juego es especialmente conocido por su rápida acción arcade de hockey y por su recordado sistema de peleas.</CustomColDescription>
+
+<CustomColDescription lang="de">Blades of Steel ist eine Eishockey-Spielreihe von Konami, die 1987 erstmals in Spielhallen erschien und später auf Heimsysteme wie das Famicom Disk System, NES und Game Boy umgesetzt wurde.
+
+Im Mittelpunkt der Reihe steht Blades of Steel (1987), das prägende Arcade-Original, das 1988 auch für Famicom Disk System und NES erschien, mit weiteren Versionen für Commodore 64, MS-DOS, Amiga und Game Boy. Das Spiel ist besonders für seine schnelle Arcade-Hockey-Action und seine markante Prügelmechanik bekannt.</CustomColDescription>
+
+<CustomColDescription lang="fr">Blades of Steel est une série de jeux de hockey sur glace développée par Konami, sortie pour la première fois en 1987 en arcade avant d’être adaptée sur des systèmes domestiques comme le Famicom Disk System, la NES et la Game Boy.
+
+La série est centrée sur Blades of Steel (1987), l’épisode arcade original et le plus marquant, ensuite sorti sur Famicom Disk System et NES en 1988, avec des versions supplémentaires sur Commodore 64, MS-DOS, Amiga et Game Boy. Le jeu est surtout connu pour son action de hockey arcade rapide et son système de bagarres mémorable.</CustomColDescription>
+
+<CustomColDescription lang="it">Blades of Steel è una serie di giochi di hockey su ghiaccio sviluppata da Konami, pubblicata per la prima volta nel 1987 nelle sale arcade prima di essere adattata a sistemi domestici come Famicom Disk System, NES e Game Boy.
+
+La serie ruota attorno a Blades of Steel (1987), il capitolo arcade originale e più rappresentativo, pubblicato successivamente su Famicom Disk System e NES nel 1988, con versioni aggiuntive per Commodore 64, MS-DOS, Amiga e Game Boy. Il gioco è noto soprattutto per la sua veloce azione arcade su ghiaccio e per il memorabile sistema di risse.</CustomColDescription>
+
+<CustomColDescription lang="pt">Blades of Steel é uma série de jogos de hóquei no gelo desenvolvida pela Konami, lançada pela primeira vez em 1987 nos arcades antes de ser adaptada para sistemas domésticos como Famicom Disk System, NES e Game Boy.
+
+A série é centrada em Blades of Steel (1987), o original de arcade mais marcante, lançado depois para Famicom Disk System e NES em 1988, com versões adicionais para Commodore 64, MS-DOS, Amiga e Game Boy. O jogo é especialmente conhecido por sua ação rápida de hóquei arcade e por seu sistema de lutas memorável.</CustomColDescription>
+
+<CustomColDescription lang="nl">Blades of Steel is een ijshockeyspelreeks ontwikkeld door Konami, voor het eerst uitgebracht in 1987 in arcades voordat het werd aangepast naar thuisplatforms zoals het Famicom Disk System, de NES en de Game Boy.
+
+De reeks draait om Blades of Steel (1987), het bepalende arcade-origineel, later uitgebracht op het Famicom Disk System en de NES in 1988, met extra versies voor Commodore 64, MS-DOS, Amiga en Game Boy. De game staat vooral bekend om zijn snelle arcade-ijshockeyactie en zijn memorabele vechtmechaniek.</CustomColDescription>
+
+<CustomColDescription lang="ja">Blades of Steelは、コナミが開発したアイスホッケーゲームシリーズで、1987年にアーケードで初登場し、その後ファミコンディスクシステム、nes、game boyなどの家庭用機種に移植されました。
+
+シリーズの中心となるのはBlades of Steel（1987年）で、1988年にはファミコンディスクシステムとnesにも発売され、さらにcommodore 64、ms-dos、amiga、game boy版も登場しました。高速なアーケードホッケーアクションと印象的な乱闘システムで知られています。</CustomColDescription>
+
+</variables>
+</theme>

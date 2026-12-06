@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sensible Soccer</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Sensible Software</CustomColManufacturer>
+
+<CustomColRegion>uk</CustomColRegion>
+
+<CustomColDescription>Sensible Soccer is Sensible Software's football series, built around a fast top-down view, simple controls and an emphasis on quick, fluid play rather than simulation. Its key entries are Sensible Soccer: European Champions / Sensible Soccer 92/93 (1992, Amiga, Atari ST, DOS; later SNES, Mega Drive, Game Boy, Master System, Game Gear), Sensible Soccer International Edition (1994, Amiga, CD32, Atari ST, Mega Drive, Jaguar, SNES) and especially Sensible World of Soccer (1994, Amiga; later DOS and Xbox 360), the best-known evolution of the formula with management elements and a huge database of clubs and players.</CustomColDescription>
+
+<CustomColDescription lang="fr">Sensible Soccer est la série de football de Sensible Software, construite autour d'une vue rapide de dessus, de commandes simples et d'un gameplay fluide et immédiat plutôt que d'une approche simulation. Ses épisodes clés sont Sensible Soccer: European Champions / Sensible Soccer 92/93 (1992, Amiga, Atari ST, DOS ; puis SNES, Mega Drive, Game Boy, Master System, Game Gear), Sensible Soccer International Edition (1994, Amiga, CD32, Atari ST, Mega Drive, Jaguar, SNES) et surtout Sensible World of Soccer (1994, Amiga ; puis DOS et Xbox 360), l'évolution la plus connue de la formule avec des éléments de gestion et une immense base de clubs et de joueurs.</CustomColDescription>
+
+<CustomColDescription lang="es">Sensible Soccer es la serie de fútbol de Sensible Software, construida alrededor de una vista rápida desde arriba, controles simples y un énfasis en un juego ágil y fluido más que en la simulación. Sus entregas clave son Sensible Soccer: European Champions / Sensible Soccer 92/93 (1992, Amiga, Atari ST, DOS; más tarde SNES, Mega Drive, Game Boy, Master System, Game Gear), Sensible Soccer International Edition (1994, Amiga, CD32, Atari ST, Mega Drive, Jaguar, SNES) y sobre todo Sensible World of Soccer (1994, Amiga; más tarde DOS y Xbox 360), la evolución más conocida de la fórmula con elementos de gestión y una enorme base de clubes y jugadores.</CustomColDescription>
+
+<CustomColDescription lang="it">Sensible Soccer è la serie calcistica di Sensible Software, costruita attorno a una visuale rapida dall'alto, controlli semplici e un'enfasi su un gioco veloce e fluido più che sulla simulazione. I suoi capitoli chiave sono Sensible Soccer: European Champions / Sensible Soccer 92/93 (1992, Amiga, Atari ST, DOS; poi SNES, Mega Drive, Game Boy, Master System, Game Gear), Sensible Soccer International Edition (1994, Amiga, CD32, Atari ST, Mega Drive, Jaguar, SNES) e soprattutto Sensible World of Soccer (1994, Amiga; poi DOS e Xbox 360), l'evoluzione più nota della formula con elementi manageriali e un enorme database di club e giocatori.</CustomColDescription>
+
+<CustomColDescription lang="pt">Sensible Soccer é a série de futebol da Sensible Software, construída em torno de uma vista rápida de cima, controlos simples e uma ênfase num jogo fluido e imediato em vez da simulação. As suas entradas principais são Sensible Soccer: European Champions / Sensible Soccer 92/93 (1992, Amiga, Atari ST, DOS; depois SNES, Mega Drive, Game Boy, Master System, Game Gear), Sensible Soccer International Edition (1994, Amiga, CD32, Atari ST, Mega Drive, Jaguar, SNES) e sobretudo Sensible World of Soccer (1994, Amiga; depois DOS e Xbox 360), a evolução mais conhecida da fórmula com elementos de gestão e uma enorme base de clubes e jogadores.</CustomColDescription>
+
+<CustomColDescription lang="de">Sensible Soccer ist die Fußballreihe von Sensible Software, aufgebaut um eine schnelle Draufsicht, einfache Steuerung und einen Fokus auf flüssiges, direktes Spiel statt auf Simulation. Zu den wichtigsten Teilen gehören Sensible Soccer: European Champions / Sensible Soccer 92/93 (1992, Amiga, Atari ST, DOS; später SNES, Mega Drive, Game Boy, Master System, Game Gear), Sensible Soccer International Edition (1994, Amiga, CD32, Atari ST, Mega Drive, Jaguar, SNES) und vor allem Sensible World of Soccer (1994, Amiga; später DOS und Xbox 360), die bekannteste Weiterentwicklung der Formel mit Management-Elementen und einer riesigen Datenbank aus Vereinen und Spielern.</CustomColDescription>
+
+<CustomColDescription lang="ru">Sensible Soccer - это футбольная серия Sensible Software, построенная вокруг быстрого вида сверху, простого управления и акцента на динамичную, плавную игру, а не на симуляцию. К ключевым частям относятся Sensible Soccer: European Champions / Sensible Soccer 92/93 (1992, Amiga, Atari ST, DOS; позже SNES, Mega Drive, Game Boy, Master System, Game Gear), Sensible Soccer International Edition (1994, Amiga, CD32, Atari ST, Mega Drive, Jaguar, SNES) и прежде всего Sensible World of Soccer (1994, Amiga; позже DOS и Xbox 360), наиболее известное развитие формулы с элементами менеджмента и огромной базой клубов и игроков.</CustomColDescription>
+
+<CustomColDescription lang="pl">Sensible Soccer to piłkarska seria studia Sensible Software, oparta na szybkiej perspektywie z góry, prostym sterowaniu i nacisku na płynną, dynamiczną rozgrywkę zamiast symulacji. Jej kluczowe odsłony to Sensible Soccer: European Champions / Sensible Soccer 92/93 (1992, Amiga, Atari ST, DOS; później SNES, Mega Drive, Game Boy, Master System, Game Gear), Sensible Soccer International Edition (1994, Amiga, CD32, Atari ST, Mega Drive, Jaguar, SNES) oraz przede wszystkim Sensible World of Soccer (1994, Amiga; później DOS i Xbox 360), najbardziej znane rozwinięcie formuły z elementami zarządzania i ogromną bazą klubów oraz zawodników.</CustomColDescription>
+
+<CustomColDescription lang="ja">Sensible Soccer は、素早い見下ろし視点、シンプルな操作、そしてシミュレーション性よりもテンポの良い滑らかなプレイを重視した Sensible Software のサッカーシリーズです。主な作品は Sensible Soccer: European Champions / Sensible Soccer 92/93 (1992, Amiga, Atari ST, DOS; のちに SNES, Mega Drive, Game Boy, Master System, Game Gear)、Sensible Soccer International Edition (1994, Amiga, CD32, Atari ST, Mega Drive, Jaguar, SNES)、そして特に、マネジメント要素と膨大なクラブ・選手データを加えて公式を発展させた Sensible World of Soccer (1994, Amiga; のちに DOS と Xbox 360) です。</CustomColDescription>
+
+</variables>
+</theme>

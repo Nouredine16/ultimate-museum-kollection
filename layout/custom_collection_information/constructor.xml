@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Constructor</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>System 3</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Constructor is a real-time strategy and management game family launched by System 3 in 1997. It is known for mixing city-building, property management, gang warfare, and dark humor rather than following a straight simulation style.
+
+The series began with Constructor on MS-DOS, Windows, Mac OS, and PlayStation, then continued with Mob Rule, also known as Constructor: Street Wars, on Windows. The original remains the key entry, while the 2017 HD return brought Constructor back to modern systems including PlayStation 4, Xbox One, and later Nintendo Switch.</CustomColDescription>
+
+<CustomColDescription lang="pl">Constructor to rodzina gier strategiczno-zarządczych czasu rzeczywistego zapoczątkowana przez System 3 w 1997 roku. Jest znana z połączenia budowy miasta, zarządzania nieruchomościami, gangsterskich działań i czarnego humoru, zamiast klasycznej symulacji.
+
+Seria zaczęła się od Constructor na MS-DOS, Windows, Mac OS i PlayStation, a następnie była kontynuowana przez Mob Rule, znane także jako Constructor: Street Wars, na Windows. Oryginał pozostaje najważniejszą odsłoną, a powrót w wersji HD z 2017 roku przywrócił Constructor na nowoczesne systemy, w tym PlayStation 4, Xbox One i później Nintendo Switch.</CustomColDescription>
+
+<CustomColDescription lang="ru">Constructor - это семейство стратегических и управленческих игр в реальном времени, начатое System 3 в 1997 году. Серия известна тем, что сочетает строительство города, управление недвижимостью, гангстерские разборки и мрачный юмор, а не следует прямой симуляционной формуле.
+
+Серия началась с Constructor на MS-DOS, Windows, Mac OS и PlayStation, а затем продолжилась игрой Mob Rule, также известной как Constructor: Street Wars, на Windows. Оригинальная игра остаётся ключевой частью серии, а HD-возвращение 2017 года вновь вывело Constructor на современные системы, включая PlayStation 4, Xbox One и позже Nintendo Switch.</CustomColDescription>
+
+<CustomColDescription lang="es">Constructor es una familia de juegos de estrategia y gestión en tiempo real lanzada por System 3 en 1997. Es conocida por mezclar construcción de ciudades, gestión inmobiliaria, guerras de bandas y humor negro, en lugar de seguir una simulación más directa.
+
+La serie comenzó con Constructor en MS-DOS, Windows, Mac OS y PlayStation, y continuó con Mob Rule, también conocido como Constructor: Street Wars, en Windows. El original sigue siendo la entrega clave, mientras que el regreso en HD de 2017 devolvió Constructor a sistemas modernos como PlayStation 4, Xbox One y más tarde Nintendo Switch.</CustomColDescription>
+
+<CustomColDescription lang="de">Constructor ist eine Echtzeit-Strategie- und Managementspielreihe, die 1997 von System 3 gestartet wurde. Sie ist dafür bekannt, Städtebau, Immobilienverwaltung, Bandenkrieg und schwarzen Humor zu verbinden, statt einer geradlinigen Simulationsformel zu folgen.
+
+Die Reihe begann mit Constructor für MS-DOS, Windows, Mac OS und PlayStation und wurde dann mit Mob Rule, auch bekannt als Constructor: Street Wars, für Windows fortgesetzt. Das Original bleibt der wichtigste Teil, während die HD-Rückkehr von 2017 Constructor auf moderne Systeme wie PlayStation 4, Xbox One und später Nintendo Switch zurückbrachte.</CustomColDescription>
+
+<CustomColDescription lang="fr">Constructor est une famille de jeux de stratégie et de gestion en temps réel lancée par System 3 en 1997. Elle est connue pour mêler construction de ville, gestion immobilière, guerre de gangs et humour noir plutôt que de suivre une formule de simulation classique.
+
+La série débute avec Constructor sur MS-DOS, Windows, Mac OS et PlayStation, puis se poursuit avec Mob Rule, aussi connu sous le nom Constructor: Street Wars, sur Windows. L’original reste l’épisode clé, tandis que le retour HD de 2017 a ramené Constructor sur des systèmes modernes comme PlayStation 4, Xbox One et plus tard Nintendo Switch.</CustomColDescription>
+
+<CustomColDescription lang="it">Constructor è una famiglia di giochi di strategia e gestione in tempo reale lanciata da System 3 nel 1997. È nota per mescolare costruzione di città, gestione immobiliare, guerra tra bande e umorismo nero, invece di seguire una formula di simulazione più lineare.
+
+La serie iniziò con Constructor su MS-DOS, Windows, Mac OS e PlayStation, per poi continuare con Mob Rule, noto anche come Constructor: Street Wars, su Windows. L’originale resta il capitolo chiave, mentre il ritorno HD del 2017 ha riportato Constructor su sistemi moderni come PlayStation 4, Xbox One e più tardi Nintendo Switch.</CustomColDescription>
+
+<CustomColDescription lang="pt">Constructor é uma família de jogos de estratégia e gestão em tempo real lançada pela System 3 em 1997. É conhecida por misturar construção de cidades, gestão imobiliária, guerra de gangues e humor negro, em vez de seguir uma fórmula de simulação mais direta.
+
+A série começou com Constructor em MS-DOS, Windows, Mac OS e PlayStation, e depois continuou com Mob Rule, também conhecido como Constructor: Street Wars, em Windows. O original continua a ser a entrada-chave, enquanto o regresso em HD de 2017 trouxe Constructor de volta a sistemas modernos como PlayStation 4, Xbox One e mais tarde Nintendo Switch.</CustomColDescription>
+
+<CustomColDescription lang="nl">Constructor is een real-time strategie- en managementgamereeks die in 1997 door System 3 werd gelanceerd. De reeks staat bekend om de mix van stadsbouw, vastgoedbeheer, bendeoorlog en zwarte humor, in plaats van een rechtlijnige simulatieformule te volgen.
+
+De reeks begon met Constructor op MS-DOS, Windows, Mac OS en PlayStation en werd daarna voortgezet met Mob Rule, ook bekend als Constructor: Street Wars, op Windows. Het origineel blijft de belangrijkste titel, terwijl de HD-terugkeer van 2017 Constructor terugbracht naar moderne systemen zoals PlayStation 4, Xbox One en later Nintendo Switch.</CustomColDescription>
+
+<CustomColDescription lang="ja">Constructorは、1997年にSystem 3が始めたリアルタイムストラテジーと経営ゲームのシリーズです。都市建設、不動産管理、ギャング同士の争い、そしてブラックユーモアを組み合わせていることで知られており、一般的なシミュレーション一直線の作風とは異なります。
+
+シリーズはMS-DOS、Windows、Mac OS、PlayStationのConstructorから始まり、その後WindowsでMob Rule、別名Constructor: Street Warsへと続きました。初代作品はいまもシリーズの中心作であり、2017年のHD版によってConstructorはPlayStation 4、Xbox One、そして後にはNintendo Switchなどの現代機に戻ってきました。</CustomColDescription>
+
+</variables>
+</theme>

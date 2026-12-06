@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Daffy Duck</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Daffy Duck is a small licensed platform game family based on the Looney Tunes character. It is mainly known for cartoon platforming and for shifting between Daffy’s classic identity and his Duck Dodgers version.
+
+The series includes Daffy Duck: The Marvin Missions on Super NES and Game Boy, Daffy Duck in Hollywood on Mega Drive, Master System, and Game Gear, Daffy Duck: Fowl Play on Game Boy Color, and Duck Dodgers Starring Daffy Duck on Nintendo 64. The Marvin Missions remains the main title most closely associated with the family.</CustomColDescription>
+
+<CustomColDescription lang="pl">Daffy Duck to niewielka rodzina licencjonowanych gier platformowych oparta na postaci z Looney Tunes. Jest głównie znana z kreskówkowej platformowej rozgrywki oraz z przechodzenia między klasyczną tożsamością Daffy’ego a jego wersją Duck Dodgers.
+
+Seria obejmuje Daffy Duck: The Marvin Missions na Super NES i Game Boy, Daffy Duck in Hollywood na Mega Drive, Master System i Game Gear, Daffy Duck: Fowl Play na Game Boy Color oraz Duck Dodgers Starring Daffy Duck na Nintendo 64. The Marvin Missions pozostaje głównym tytułem najmocniej kojarzonym z tą rodziną.</CustomColDescription>
+
+<CustomColDescription lang="ru">Daffy Duck - это небольшое семейство лицензированных платформенных игр, основанное на персонаже Looney Tunes. Оно в основном известно мультяшным платформингом и тем, что колеблется между классическим образом Даффи и его версией Duck Dodgers.
+
+В серию входят Daffy Duck: The Marvin Missions на Super NES и Game Boy, Daffy Duck in Hollywood на Mega Drive, Master System и Game Gear, Daffy Duck: Fowl Play на Game Boy Color и Duck Dodgers Starring Daffy Duck на Nintendo 64. The Marvin Missions остаётся главным тайтлом, наиболее тесно связанным с этим семейством.</CustomColDescription>
+
+<CustomColDescription lang="es">Daffy Duck es una pequeña familia de juegos de plataformas con licencia basada en el personaje de Looney Tunes. Se conoce sobre todo por su plataformas de estilo caricaturesco y por alternar entre la identidad clásica de Daffy y su versión de Duck Dodgers.
+
+La serie incluye Daffy Duck: The Marvin Missions en Super NES y Game Boy, Daffy Duck in Hollywood en Mega Drive, Master System y Game Gear, Daffy Duck: Fowl Play en Game Boy Color y Duck Dodgers Starring Daffy Duck en Nintendo 64. The Marvin Missions sigue siendo el título principal más estrechamente asociado con la familia.</CustomColDescription>
+
+<CustomColDescription lang="de">Daffy Duck ist eine kleine lizenzierte Plattformspiel-Familie auf Basis der Looney-Tunes-Figur. Sie ist vor allem für cartoonhaftes Plattforming bekannt und dafür, zwischen Daffys klassischer Identität und seiner Duck-Dodgers-Version zu wechseln.
+
+Zur Reihe gehören Daffy Duck: The Marvin Missions für Super NES und Game Boy, Daffy Duck in Hollywood für Mega Drive, Master System und Game Gear, Daffy Duck: Fowl Play für Game Boy Color sowie Duck Dodgers Starring Daffy Duck für Nintendo 64. The Marvin Missions bleibt der Haupttitel, der am stärksten mit dieser Familie verbunden wird.</CustomColDescription>
+
+<CustomColDescription lang="fr">Daffy Duck est une petite famille de jeux de plateforme sous licence basée sur le personnage des Looney Tunes. Elle est surtout connue pour sa plateforme cartoon et pour son passage entre l’identité classique de Daffy et sa version Duck Dodgers.
+
+La série comprend Daffy Duck: The Marvin Missions sur Super NES et Game Boy, Daffy Duck in Hollywood sur Mega Drive, Master System et Game Gear, Daffy Duck: Fowl Play sur Game Boy Color, et Duck Dodgers Starring Daffy Duck sur Nintendo 64. The Marvin Missions reste le titre principal le plus étroitement associé à cette famille.</CustomColDescription>
+
+<CustomColDescription lang="it">Daffy Duck è una piccola famiglia di giochi platform su licenza basata sul personaggio dei Looney Tunes. È nota soprattutto per il platform in stile cartone animato e per il passaggio tra l’identità classica di Daffy e la sua versione Duck Dodgers.
+
+La serie include Daffy Duck: The Marvin Missions su Super NES e Game Boy, Daffy Duck in Hollywood su Mega Drive, Master System e Game Gear, Daffy Duck: Fowl Play su Game Boy Color e Duck Dodgers Starring Daffy Duck su Nintendo 64. The Marvin Missions resta il titolo principale più strettamente associato alla famiglia.</CustomColDescription>
+
+<CustomColDescription lang="pt">Daffy Duck é uma pequena família de jogos de plataformas licenciados baseada na personagem dos Looney Tunes. É sobretudo conhecida pelo platforming em estilo cartoon e por alternar entre a identidade clássica de Daffy e a sua versão Duck Dodgers.
+
+A série inclui Daffy Duck: The Marvin Missions na Super NES e Game Boy, Daffy Duck in Hollywood na Mega Drive, Master System e Game Gear, Daffy Duck: Fowl Play na Game Boy Color e Duck Dodgers Starring Daffy Duck na Nintendo 64. The Marvin Missions continua a ser o título principal mais fortemente associado à família.</CustomColDescription>
+
+<CustomColDescription lang="nl">Daffy Duck is een kleine gelicentieerde platformgamefamilie gebaseerd op het Looney Tunes-personage. De reeks staat vooral bekend om cartoonesk platformen en om de verschuiving tussen Daffy’s klassieke identiteit en zijn Duck Dodgers-versie.
+
+De reeks omvat Daffy Duck: The Marvin Missions op Super NES en Game Boy, Daffy Duck in Hollywood op Mega Drive, Master System en Game Gear, Daffy Duck: Fowl Play op Game Boy Color en Duck Dodgers Starring Daffy Duck op Nintendo 64. The Marvin Missions blijft de hoofdgame die het sterkst met deze familie wordt geassocieerd.</CustomColDescription>
+
+<CustomColDescription lang="ja">Daffy Duckは、Looney Tunesのキャラクターを原作とした小規模なライセンスプラットフォームゲームシリーズです。カートゥーン調のプラットフォームアクションと、クラシックなDaffy像からDuck Dodgers版までをまたぐ作風で主に知られています。
+
+シリーズには、Super NESとGame BoyのDaffy Duck: The Marvin Missions、Mega Drive、Master System、Game GearのDaffy Duck in Hollywood、Game Boy ColorのDaffy Duck: Fowl Play、Nintendo 64のDuck Dodgers Starring Daffy Duckがあります。The Marvin Missionsは、今もこのシリーズ群ともっとも強く結び付く中心作です。</CustomColDescription>
+
+</variables>
+</theme>

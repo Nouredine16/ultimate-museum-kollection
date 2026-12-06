@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Toki Tori</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Two Tribes</CustomColManufacturer>
+
+<CustomColRegion>nl</CustomColRegion>
+
+<CustomColDescription>Toki Tori is a puzzle-platform series by Two Tribes, centered on a small chick solving stages with limited tools rather than direct combat. Toki Tori (2001, Game Boy Color) introduced the formula with bridges, telewarps, freeze shots and strict resource management.
+
+The series returned with Toki Tori (2008, Wii, PC) as a remake, then expanded with Toki Tori 2 (2013, Wii U, PC, Switch). The sequel removed the item inventory and focused on environmental interactions, whistling, stomping and puzzle-chain logic.</CustomColDescription>
+
+<CustomColDescription lang="fr">Toki Tori est une série de puzzle-platform de Two Tribes, centrée sur un petit poussin qui résout des stages avec des outils limités plutôt que par le combat direct. Toki Tori (2001, Game Boy Color) a introduit la formule avec ponts, téléporteurs, tirs gelants et gestion stricte des ressources.
+
+La série est revenue avec Toki Tori (2008, Wii, PC) comme remake, puis s'est développée avec Toki Tori 2 (2013, Wii U, PC, Switch). La suite a supprimé l'inventaire d'objets et s'est concentrée sur les interactions avec l'environnement, les sifflements, les coups au sol et la logique de chaînes de puzzles.</CustomColDescription>
+
+<CustomColDescription lang="es">Toki Tori es una serie de puzzle-platform de Two Tribes, centrada en un pequeño pollito que resuelve fases con herramientas limitadas en lugar de combate directo. Toki Tori (2001, Game Boy Color) introdujo la fórmula con puentes, telewarps, disparos congelantes y gestión estricta de recursos.
+
+La serie regresó con Toki Tori (2008, Wii, PC) como remake, y después se expandió con Toki Tori 2 (2013, Wii U, PC, Switch). La secuela eliminó el inventario de objetos y se centró en interacciones ambientales, silbidos, pisotones y lógica de cadenas de puzles.</CustomColDescription>
+
+<CustomColDescription lang="it">Toki Tori è una serie puzzle-platform di Two Tribes, incentrata su un piccolo pulcino che risolve stage con strumenti limitati invece del combattimento diretto. Toki Tori (2001, Game Boy Color) introdusse la formula con ponti, teletrasporti, colpi congelanti e gestione rigida delle risorse.
+
+La serie tornò con Toki Tori (2008, Wii, PC) come remake, poi si espanse con Toki Tori 2 (2013, Wii U, PC, Switch). Il seguito eliminò l'inventario degli oggetti e si concentrò su interazioni ambientali, fischi, pestoni e logica a catena dei puzzle.</CustomColDescription>
+
+<CustomColDescription lang="pt">Toki Tori é uma série puzzle-platform da Two Tribes, centrada num pequeno pintainho que resolve fases com ferramentas limitadas em vez de combate direto. Toki Tori (2001, Game Boy Color) introduziu a fórmula com pontes, teletransportes, tiros congelantes e gestão rígida de recursos.
+
+A série regressou com Toki Tori (2008, Wii, PC) como remake, depois expandiu-se com Toki Tori 2 (2013, Wii U, PC, Switch). A sequela removeu o inventário de objetos e focou-se em interações ambientais, assobios, pisões e lógica em cadeia de puzzles.</CustomColDescription>
+
+<CustomColDescription lang="de">Toki Tori ist eine Puzzle-Plattform-Serie von Two Tribes, zentriert auf ein kleines Küken, das Stufen mit begrenzten Werkzeugen statt direktem Kampf löst. Toki Tori (2001, Game Boy Color) führte die Formel mit Brücken, Telewarps, Gefrierschüssen und strenger Ressourcenverwaltung ein.
+
+Die Serie kehrte mit Toki Tori (2008, Wii, PC) als Remake zurück und wurde dann mit Toki Tori 2 (2013, Wii U, PC, Switch) erweitert. Die Fortsetzung entfernte das Objektinventar und konzentrierte sich auf Umweltinteraktionen, Pfeifen, Stampfen und Puzzle-Kettenlogik.</CustomColDescription>
+
+<CustomColDescription lang="ru">Toki Tori - puzzle-platform series от Two Tribes, сосредоточенная на маленьком цыпленке, который проходит stages с ограниченными инструментами вместо прямого боя. Toki Tori (2001, Game Boy Color) ввела формулу с мостами, telewarps, freeze shots и строгим управлением ресурсами.
+
+Серия вернулась с Toki Tori (2008, Wii, PC) как remake, затем расширилась Toki Tori 2 (2013, Wii U, PC, Switch). Продолжение убрало инвентарь предметов и сосредоточилось на взаимодействиях с окружением, свисте, топоте и puzzle-chain logic.</CustomColDescription>
+
+<CustomColDescription lang="pl">Toki Tori to puzzle-platform series od Two Tribes, skupiona na małym kurczaku rozwiązującym stages z ograniczonymi narzędziami zamiast bezpośredniej walki. Toki Tori (2001, Game Boy Color) wprowadziło formułę z mostami, telewarps, freeze shots i ścisłym zarządzaniem zasobami.
+
+Seria wróciła z Toki Tori (2008, Wii, PC) jako remake, a potem rozwinęła się przez Toki Tori 2 (2013, Wii U, PC, Switch). Sequel usunął inwentarz przedmiotów i skupił się na interakcjach środowiskowych, gwizdaniu, tupaniu i puzzle-chain logic.</CustomColDescription>
+
+<CustomColDescription lang="ja">Toki ToriはTwo Tribesによるpuzzle-platform seriesで、小さなヒヨコが直接戦闘ではなく限られた道具でstageを解く内容を中心にしている。Toki Tori (2001, Game Boy Color)は、橋、telewarps、freeze shots、厳密なリソース管理による形式を導入した。
+
+シリーズはremakeとしてToki Tori (2008, Wii, PC)で戻り、その後Toki Tori 2 (2013, Wii U, PC, Switch)で拡張された。続編ではアイテムインベントリをなくし、環境との相互作用、口笛、踏みつけ、puzzle-chain logicに焦点を当てた。</CustomColDescription>
+
+</variables>
+</theme>

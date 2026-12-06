@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>U.N. Squadron / Area 88</CustomColName>
+
+<CustomColReleaseDate>1979</CustomColReleaseDate>
+
+<CustomColManufacturer>Shogakukan</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>U.N. Squadron / Area 88 is a Capcom horizontal shoot 'em up based on Kaoru Shintani's manga, mixing mercenary pilots, desert warfare and aircraft upgrades. U.N. Squadron / Area 88 (1989, arcade, CP System, SNES) used selectable planes, purchasable weapons and mission-based enemy targets.
+
+The game is strongly tied to Capcom's late-1980s arcade shooter style, with detailed military hardware, large bosses and a structure closer to a campaign than a simple stage list. Its manga origin also makes Area 88 the official Japanese identity of the license.</CustomColDescription>
+
+<CustomColDescription lang="fr">U.N. Squadron / Area 88 est un shoot 'em up horizontal de Capcom basé sur le manga de Kaoru Shintani, mêlant pilotes mercenaires, guerre dans le désert et améliorations d'avions. U.N. Squadron / Area 88 (1989, arcade, CP System, SNES) utilisait avions sélectionnables, armes achetables et cibles ennemies basées sur les missions.
+
+Le jeu est fortement lié au style des shooters arcade de Capcom de la fin des années 1980, avec matériel militaire détaillé, grands boss et une structure plus proche d'une campagne que d'une simple liste de stages. Son origine manga fait aussi d'Area 88 l'identité japonaise officielle de la licence.</CustomColDescription>
+
+<CustomColDescription lang="es">U.N. Squadron / Area 88 es un shoot 'em up horizontal de Capcom basado en el manga de Kaoru Shintani, que mezcla pilotos mercenarios, guerra en el desierto y mejoras de aviones. U.N. Squadron / Area 88 (1989, arcade, CP System, SNES) usaba aviones seleccionables, armas comprables y objetivos enemigos basados en misiones.
+
+El juego está muy ligado al estilo de los shooters arcade de Capcom de finales de los años 1980, con hardware militar detallado, grandes jefes y una estructura más cercana a una campaña que a una simple lista de fases. Su origen manga también convierte a Area 88 en la identidad japonesa oficial de la licencia.</CustomColDescription>
+
+<CustomColDescription lang="it">U.N. Squadron / Area 88 è uno shoot 'em up orizzontale di Capcom basato sul manga di Kaoru Shintani, che mescola piloti mercenari, guerra nel deserto e potenziamenti degli aerei. U.N. Squadron / Area 88 (1989, arcade, CP System, SNES) usava aerei selezionabili, armi acquistabili e bersagli nemici basati sulle missioni.
+
+Il gioco è fortemente legato allo stile degli shooter arcade Capcom della fine degli anni 1980, con hardware militare dettagliato, grandi boss e una struttura più vicina a una campagna che a una semplice lista di stage. La sua origine manga rende anche Area 88 l'identità giapponese ufficiale della licenza.</CustomColDescription>
+
+<CustomColDescription lang="pt">U.N. Squadron / Area 88 é um shoot 'em up horizontal da Capcom baseado no manga de Kaoru Shintani, misturando pilotos mercenários, guerra no deserto e melhorias de aviões. U.N. Squadron / Area 88 (1989, arcade, CP System, SNES) usava aviões selecionáveis, armas compráveis e alvos inimigos baseados em missões.
+
+O jogo está fortemente ligado ao estilo dos shooters arcade da Capcom do final dos anos 1980, com hardware militar detalhado, grandes bosses e uma estrutura mais próxima de uma campanha do que de uma simples lista de fases. A sua origem manga também torna Area 88 a identidade japonesa oficial da licença.</CustomColDescription>
+
+<CustomColDescription lang="de">U.N. Squadron / Area 88 ist ein horizontales Shoot-'em-up von Capcom, basierend auf Kaoru Shintanis Manga, mit Söldnerpiloten, Wüstenkrieg und Flugzeug-Upgrades. U.N. Squadron / Area 88 (1989, arcade, CP System, SNES) nutzte auswählbare Flugzeuge, kaufbare Waffen und missionsbasierte Gegnerziele.
+
+Das Spiel ist stark mit Capcoms Arcade-Shooter-Stil der späten 1980er verbunden, mit detaillierter Militärtechnik, großen Bossen und einer Struktur, die eher einer Kampagne als einer einfachen Stufenliste ähnelt. Sein Manga-Ursprung macht Area 88 auch zur offiziellen japanischen Identität der Lizenz.</CustomColDescription>
+
+<CustomColDescription lang="ru">U.N. Squadron / Area 88 - горизонтальный shoot 'em up от Capcom, основанный на манге Kaoru Shintani и сочетающий pilots-наемников, desert warfare и aircraft upgrades. U.N. Squadron / Area 88 (1989, arcade, CP System, SNES) использовала selectable planes, purchasable weapons и mission-based enemy targets.
+
+Игра тесно связана со стилем arcade shooters Capcom конца 1980-х, с детализированной военной техникой, крупными боссами и структурой, более близкой к кампании, чем к простой stage list. Манга-источник также делает Area 88 официальной японской идентичностью лицензии.</CustomColDescription>
+
+<CustomColDescription lang="pl">U.N. Squadron / Area 88 to poziomy shoot 'em up od Capcom, oparty na mandze Kaoru Shintani, łączący najemnych pilotów, desert warfare i aircraft upgrades. U.N. Squadron / Area 88 (1989, arcade, CP System, SNES) używało selectable planes, purchasable weapons i mission-based enemy targets.
+
+Gra jest mocno związana ze stylem arcade shooters Capcom z końca lat 1980, z detalicznym sprzętem wojskowym, dużymi bossami i strukturą bliższą kampanii niż prostej stage list. Jej mangowe pochodzenie sprawia też, że Area 88 jest oficjalną japońską tożsamością licencji.</CustomColDescription>
+
+<CustomColDescription lang="ja">U.N. Squadron / Area 88はKaoru Shintaniの漫画を基にしたCapcomの横スクロールshoot 'em upで、傭兵パイロット、desert warfare、aircraft upgradesを組み合わせている。U.N. Squadron / Area 88 (1989, arcade, CP System, SNES)は、selectable planes、purchasable weapons、mission-based enemy targetsを使っていた。
+
+このゲームは1980年代後半のCapcomのarcade shooterスタイルと強く結び付いており、細かい軍事ハードウェア、大型ボス、単なるstage listよりキャンペーンに近い構造を持つ。漫画由来のため、Area 88はライセンスの正式な日本名でもある。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Space Hulk</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Games Workshop</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Space Hulk covers video game adaptations of Games Workshop’s board game set in the Warhammer 40,000 universe, focused on Space Marine Terminators fighting Genestealers inside derelict ships. It began with Space Hulk (1993, Amiga, DOS, PC-98), a hybrid of tactics and first-person action, then continued with Space Hulk: Vengeance of the Blood Angels (1995, 3DO, PlayStation, Saturn).
+
+Later adaptations returned to the board game more directly with Space Hulk (2013, PS3, PS Vita, PS4, Wii U) and Space Hulk: Tactics (2018, PS4, Xbox One). Across these releases, the line shifted between real-time pressure, turn-based tactics and more faithful digital recreations rather than one fixed formula.</CustomColDescription>
+
+<CustomColDescription lang="fr">Space Hulk regroupe les adaptations vidéoludiques du jeu de plateau de Games Workshop situé dans l’univers de Warhammer 40,000, centré sur des Space Marine Terminators affrontant des Genestealers dans des vaisseaux abandonnés. La lignée a commencé avec Space Hulk (1993, Amiga, DOS, PC-98), un mélange de tactique et d’action à la première personne, puis s’est poursuivie avec Space Hulk: Vengeance of the Blood Angels (1995, 3DO, PlayStation, Saturn).
+
+Des adaptations plus récentes sont revenues plus directement au jeu de plateau avec Space Hulk (2013, PS3, PS Vita, PS4, Wii U) et Space Hulk: Tactics (2018, PS4, Xbox One). À travers ces sorties, la lignée a alterné entre pression en temps réel, tactique au tour par tour et recréations numériques plus fidèles plutôt qu’une formule unique.</CustomColDescription>
+
+<CustomColDescription lang="es">Space Hulk reúne las adaptaciones en videojuego del juego de mesa de Games Workshop ambientado en el universo de Warhammer 40,000, centrado en Space Marine Terminators luchando contra Genestealers dentro de naves abandonadas. Comenzó con Space Hulk (1993, Amiga, DOS, PC-98), una mezcla de táctica y acción en primera persona, y luego continuó con Space Hulk: Vengeance of the Blood Angels (1995, 3DO, PlayStation, Saturn).
+
+Adaptaciones posteriores volvieron de forma más directa al juego de mesa con Space Hulk (2013, PS3, PS Vita, PS4, Wii U) y Space Hulk: Tactics (2018, PS4, Xbox One). A lo largo de estos lanzamientos, la línea alternó entre presión en tiempo real, táctica por turnos y recreaciones digitales más fieles, en lugar de una fórmula fija.</CustomColDescription>
+
+<CustomColDescription lang="it">Space Hulk raccoglie gli adattamenti videoludici del gioco da tavolo di Games Workshop ambientato nell’universo di Warhammer 40,000, incentrato su Space Marine Terminators impegnati contro i Genestealers all’interno di relitti spaziali. Iniziň con Space Hulk (1993, Amiga, DOS, PC-98), un ibrido tra tattica e azione in prima persona, poi continuò con Space Hulk: Vengeance of the Blood Angels (1995, 3DO, PlayStation, Saturn).
+
+Adattamenti successivi tornarono in modo più diretto al gioco da tavolo con Space Hulk (2013, PS3, PS Vita, PS4, Wii U) e Space Hulk: Tactics (2018, PS4, Xbox One). Attraverso queste uscite, la linea ha alternato pressione in tempo reale, tattica a turni e ricreazioni digitali più fedeli invece di una formula fissa.</CustomColDescription>
+
+<CustomColDescription lang="pt">Space Hulk reúne as adaptações em videojogo do jogo de tabuleiro da Games Workshop ambientado no universo de Warhammer 40,000, centrado em Space Marine Terminators a combater Genestealers dentro de naves abandonadas. Começou com Space Hulk (1993, Amiga, DOS, PC-98), um híbrido de tática e ação na primeira pessoa, e depois continuou com Space Hulk: Vengeance of the Blood Angels (1995, 3DO, PlayStation, Saturn).
+
+Adaptações posteriores regressaram de forma mais direta ao jogo de tabuleiro com Space Hulk (2013, PS3, PS Vita, PS4, Wii U) e Space Hulk: Tactics (2018, PS4, Xbox One). Ao longo destes lançamentos, a linha alternou entre pressão em tempo real, tática por turnos e recriações digitais mais fiéis, em vez de uma fórmula fixa.</CustomColDescription>
+
+<CustomColDescription lang="de">Space Hulk umfasst Videospieladaptionen des Brettspiels von Games Workshop im Warhammer-40,000-Universum, das sich auf Space-Marine-Terminators konzentriert, die in verlassenen Raumschiffen gegen Genestealers kämpfen. Es begann mit Space Hulk (1993, Amiga, DOS, PC-98), einer Mischung aus Taktik und Ego-Action, und wurde dann mit Space Hulk: Vengeance of the Blood Angels (1995, 3DO, PlayStation, Saturn) fortgesetzt.
+
+Spätere Adaptionen kehrten mit Space Hulk (2013, PS3, PS Vita, PS4, Wii U) und Space Hulk: Tactics (2018, PS4, Xbox One) direkter zum Brettspiel zurück. Über diese Veröffentlichungen hinweg wechselte die Reihe zwischen Echtzeitdruck, rundenbasierter Taktik und getreueren digitalen Umsetzungen statt einer festen Formel.</CustomColDescription>
+
+<CustomColDescription lang="ru">Space Hulk объединяет видеоигровые адаптации настольной игры Games Workshop во вселенной Warhammer 40,000, сосредоточенной на том, как Space Marine Terminators сражаются с Genestealers внутри заброшенных кораблей. Всё началось с Space Hulk (1993, Amiga, DOS, PC-98), гибрида тактики и экшена от первого лица, а затем продолжилось в Space Hulk: Vengeance of the Blood Angels (1995, 3DO, PlayStation, Saturn).
+
+Более поздние адаптации вернулись к настольной игре заметно ближе в Space Hulk (2013, PS3, PS Vita, PS4, Wii U) и Space Hulk: Tactics (2018, PS4, Xbox One). Во всех этих выпусках линия колебалась между давлением реального времени, пошаговой тактикой и более точными цифровыми воссозданиями, а не одной фиксированной формулой.</CustomColDescription>
+
+<CustomColDescription lang="pl">Space Hulk obejmuje growe adaptacje planszówki Games Workshop osadzonej w uniwersum Warhammer 40,000, skupionej na walce Space Marine Terminators z Genestealers wewnątrz opuszczonych statków. Zaczęło się od Space Hulk (1993, Amiga, DOS, PC-98), hybrydy taktyki i akcji first-person, a następnie było kontynuowane przez Space Hulk: Vengeance of the Blood Angels (1995, 3DO, PlayStation, Saturn).
+
+Późniejsze adaptacje wróciły bliżej planszowego pierwowzoru w Space Hulk (2013, PS3, PS Vita, PS4, Wii U) oraz Space Hulk: Tactics (2018, PS4, Xbox One). Na przestrzeni tych wydań linia przechodziła między presją czasu rzeczywistego, taktyką turową i wierniejszymi cyfrowymi rekreacjami zamiast jednej stałej formuły.</CustomColDescription>
+
+<CustomColDescription lang="ja">Space Hulkは、Warhammer 40,000世界を舞台にしたGames Workshopのボードゲームを原作とするビデオゲーム群で、放棄された宇宙船内でSpace Marine TerminatorsがGenestealersと戦う内容を中心にしています。Space Hulk (1993, Amiga, DOS, PC-98) から始まり、これは戦術要素と一人称アクションを組み合わせた作品でした。その後、Space Hulk: Vengeance of the Blood Angels (1995, 3DO, PlayStation, Saturn) が続きました。
+
+後年の作品では、Space Hulk (2013, PS3, PS Vita, PS4, Wii U) や Space Hulk: Tactics (2018, PS4, Xbox One) のように、より直接的にボードゲームへ立ち返る形も見られました。これらの作品群は、固定したひとつの形式ではなく、リアルタイムの緊張感、ターン制戦術、そしてより忠実なデジタル再現のあいだを行き来してきた点に特徴があります。</CustomColDescription>
+
+</variables>
+</theme>

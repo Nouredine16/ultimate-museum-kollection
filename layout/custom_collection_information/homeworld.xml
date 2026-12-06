@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Homeworld</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Relic Entertainment</CustomColManufacturer>
+
+<CustomColRegion>ca</CustomColRegion>
+
+<CustomColDescription>Homeworld is a real-time strategy series built around 3D space battles, fleet tactics, and a science-fiction story of exile and return. It began with Homeworld (1999) on PC, followed by Homeworld: Cataclysm (2000), Homeworld 2 (2003), the ground-based prequel Homeworld: Deserts of Kharak (2016), and Homeworld 3 (2024).
+
+The key titles are usually Homeworld, Homeworld 2, and Deserts of Kharak, with the series best known for full 3D movement in space, large-scale fleet combat, and the Kushan / Hiigaran setting.</CustomColDescription>
+
+<CustomColDescription lang="fr">Homeworld est une série de stratégie en temps réel construite autour de batailles spatiales en 3D, de tactiques de flotte et d'un récit de science-fiction sur l'exil et le retour. Elle débute avec Homeworld (1999) sur PC, suivi par Homeworld: Cataclysm (2000), Homeworld 2 (2003), le préquel terrestre Homeworld: Deserts of Kharak (2016), et Homeworld 3 (2024).
+
+Les titres clés sont généralement Homeworld, Homeworld 2 et Deserts of Kharak, la série étant surtout connue pour son déplacement spatial complet en 3D, ses combats de flotte à grande échelle et l'univers Kushan / Hiigaran.</CustomColDescription>
+
+<CustomColDescription lang="es">Homeworld es una serie de estrategia en tiempo real construida alrededor de batallas espaciales en 3D, tácticas de flota y una historia de ciencia ficción sobre exilio y regreso. Comenzó con Homeworld (1999) en PC, seguido por Homeworld: Cataclysm (2000), Homeworld 2 (2003), la precuela terrestre Homeworld: Deserts of Kharak (2016), y Homeworld 3 (2024).
+
+Los títulos clave suelen ser Homeworld, Homeworld 2 y Deserts of Kharak, y la serie es más conocida por su movimiento completo en 3D en el espacio, sus combates de flotas a gran escala y el escenario Kushan / Hiigaran.</CustomColDescription>
+
+<CustomColDescription lang="it">Homeworld è una serie di strategia in tempo reale costruita attorno a battaglie spaziali in 3D, tattiche di flotta e una storia di fantascienza su esilio e ritorno. Iniziò con Homeworld (1999) su PC, seguito da Homeworld: Cataclysm (2000), Homeworld 2 (2003), il prequel terrestre Homeworld: Deserts of Kharak (2016), e Homeworld 3 (2024).
+
+I titoli chiave sono di solito Homeworld, Homeworld 2 e Deserts of Kharak, con la serie nota soprattutto per il movimento spaziale completo in 3D, i combattimenti tra flotte su larga scala e l'ambientazione Kushan / Hiigaran.</CustomColDescription>
+
+<CustomColDescription lang="pt">Homeworld é uma série de estratégia em tempo real construída em torno de batalhas espaciais em 3D, táticas de frota e uma história de ficção científica sobre exílio e retorno. Começou com Homeworld (1999) no PC, seguido por Homeworld: Cataclysm (2000), Homeworld 2 (2003), a prequela terrestre Homeworld: Deserts of Kharak (2016), e Homeworld 3 (2024).
+
+Os títulos principais costumam ser Homeworld, Homeworld 2 e Deserts of Kharak, e a série é mais conhecida pelo movimento espacial completo em 3D, pelos combates de frotas em grande escala e pelo cenário Kushan / Hiigaran.</CustomColDescription>
+
+<CustomColDescription lang="de">Homeworld ist eine Echtzeitstrategie-Reihe, die auf 3D-Weltraumschlachten, Flottentaktik und einer Science-Fiction-Geschichte über Exil und Rückkehr aufbaut. Sie begann mit Homeworld (1999) auf PC, gefolgt von Homeworld: Cataclysm (2000), Homeworld 2 (2003), dem bodengebundenen Prequel Homeworld: Deserts of Kharak (2016) und Homeworld 3 (2024).
+
+Zu den wichtigsten Titeln zählen meist Homeworld, Homeworld 2 und Deserts of Kharak, wobei die Reihe vor allem für vollständige 3D-Bewegung im All, groß angelegte Flottenkämpfe und das Kushan / Hiigaran-Setting bekannt ist.</CustomColDescription>
+
+<CustomColDescription lang="ru">Homeworld - это серия стратегий в реальном времени, построенная вокруг 3D-космических сражений, тактики флота и научно-фантастической истории об изгнании и возвращении. Серия началась с Homeworld (1999) на PC, затем вышли Homeworld: Cataclysm (2000), Homeworld 2 (2003), наземный приквел Homeworld: Deserts of Kharak (2016), и Homeworld 3 (2024).
+
+Ключевыми играми обычно считаются Homeworld, Homeworld 2 и Deserts of Kharak, а сама серия больше всего известна полным 3D-перемещением в космосе, крупномасштабными боями флотов и сеттингом Kushan / Hiigaran.</CustomColDescription>
+
+<CustomColDescription lang="pl">Homeworld to seria strategii czasu rzeczywistego zbudowana wokół kosmicznych bitew 3D, taktyki flot i historii science fiction o wygnaniu oraz powrocie. Zaczęła się od Homeworld (1999) na PC, po czym ukazały się Homeworld: Cataclysm (2000), Homeworld 2 (2003), naziemny prequel Homeworld: Deserts of Kharak (2016), oraz Homeworld 3 (2024).
+
+Za kluczowe tytuły zwykle uznaje się Homeworld, Homeworld 2 i Deserts of Kharak, a seria jest najbardziej znana z pełnego ruchu 3D w przestrzeni, wielkoskalowych starć flot i realiów Kushan / Hiigaran.</CustomColDescription>
+
+<CustomColDescription lang="ja">Homeworld は、3D の宇宙戦闘、艦隊戦術、そして追放と帰還を描く science-fiction story を軸にした real-time strategy series である。始まりは PC の Homeworld (1999) で、その後に Homeworld: Cataclysm (2000)、Homeworld 2 (2003)、地上戦を描く prequel の Homeworld: Deserts of Kharak (2016)、そして Homeworld 3 (2024) へと続いた。
+
+中心的な作品として挙げられるのは、通常 Homeworld、Homeworld 2、Deserts of Kharak であり、この series は宇宙空間での完全な 3D movement、大規模な fleet combat、そして Kushan / Hiigaran setting で特によく知られている。</CustomColDescription>
+
+</variables>
+</theme>

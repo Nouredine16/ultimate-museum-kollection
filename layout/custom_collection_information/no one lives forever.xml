@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>No One Lives Forever</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Monolith Productions</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>No One Lives Forever is a spy action line built around Cate Archer, 1960s secret-agent style, stealth, shooting, and a more playful tone than most shooters of its time. Created by Monolith, it became especially known for its mix of espionage parody, stylish period atmosphere, and story-driven action rather than as a long-running franchise.
+
+Its main titles are The Operative: No One Lives Forever (2000, Windows / later PS2 / Mac), No One Lives Forever 2: A Spy in H.A.R.M.’s Way (2002, Windows / later Mac), and Contract J.A.C.K. (2003, Windows). The first game remains the clear landmark of the series, while No One Lives Forever 2 stands as the other major pillar of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">No One Lives Forever est une série d’action-espionnage construite autour de Cate Archer, d’un style d’agent secret des années 1960, de furtivité, de tir, et d’un ton plus léger que la plupart des shooters de son époque. Créée par Monolith, elle est surtout connue pour son mélange de parodie d’espionnage, d’ambiance rétro élégante, et d’action scénarisée plutôt que comme une franchise installée sur la durée.
+
+Ses principaux titres sont The Operative: No One Lives Forever (2000, Windows / puis PS2 / Mac), No One Lives Forever 2: A Spy in H.A.R.M.’s Way (2002, Windows / puis Mac), et Contract J.A.C.K. (2003, Windows). Le premier jeu reste le repère central de la série, tandis que No One Lives Forever 2 constitue l’autre grand pilier de la licence.</CustomColDescription>
+
+<CustomColDescription lang="es">No One Lives Forever es una serie de acción y espionaje construida en torno a Cate Archer, el estilo de agente secreto de los años 1960, el sigilo, los disparos y un tono más juguetón que el de la mayoría de los shooters de su época. Creada por Monolith, se hizo especialmente conocida por su mezcla de parodia de espionaje, atmósfera retro estilizada y acción guiada por la historia, más que como una franquicia de larga duración.
+
+Sus títulos principales son The Operative: No One Lives Forever (2000, Windows / más tarde PS2 / Mac), No One Lives Forever 2: A Spy in H.A.R.M.’s Way (2002, Windows / más tarde Mac), y Contract J.A.C.K. (2003, Windows). El primer juego sigue siendo el gran punto de referencia de la serie, mientras que No One Lives Forever 2 representa el otro gran pilar de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">No One Lives Forever è una serie di azione e spionaggio costruita attorno a Cate Archer, allo stile da agente segreto degli anni 1960, alla furtività, agli scontri a fuoco e a un tono più leggero rispetto alla maggior parte degli shooter del suo periodo. Creata da Monolith, è diventata soprattutto nota per il suo mix di parodia dello spionaggio, atmosfera rétro elegante e azione guidata dalla storia, più che come una franchise di lunga durata.
+
+I suoi titoli principali sono The Operative: No One Lives Forever (2000, Windows / poi PS2 / Mac), No One Lives Forever 2: A Spy in H.A.R.M.’s Way (2002, Windows / poi Mac), e Contract J.A.C.K. (2003, Windows). Il primo gioco resta il punto di riferimento centrale della serie, mentre No One Lives Forever 2 costituisce l’altro grande pilastro della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">No One Lives Forever é uma série de ação e espionagem construída em torno de Cate Archer, do estilo de agente secreto dos anos 1960, de furtividade, tiros e de um tom mais leve do que o da maioria dos shooters do seu tempo. Criada pela Monolith, tornou-se especialmente conhecida pela sua mistura de paródia de espionagem, atmosfera retro estilizada e ação guiada pela narrativa, mais do que como uma franquia de longa duração.
+
+Os seus títulos principais são The Operative: No One Lives Forever (2000, Windows / mais tarde PS2 / Mac), No One Lives Forever 2: A Spy in H.A.R.M.’s Way (2002, Windows / mais tarde Mac), e Contract J.A.C.K. (2003, Windows). O primeiro jogo continua a ser o principal marco da série, enquanto No One Lives Forever 2 representa o outro grande pilar da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">No One Lives Forever ist eine Spionage-Actionreihe, die auf Cate Archer, Geheimagentenstil der 1960er-Jahre, Schleichen, Schusswechsel und einen spielerischeren Ton als die meisten Shooter ihrer Zeit setzt. Entwickelt von Monolith, wurde sie besonders für ihre Mischung aus Spionage-Parodie, stilvoller Zeitatmosphäre und storygetriebener Action bekannt und nicht als langlebige Franchise.
+
+Zu den Haupttiteln gehören The Operative: No One Lives Forever (2000, Windows / später PS2 / Mac), No One Lives Forever 2: A Spy in H.A.R.M.’s Way (2002, Windows / später Mac) und Contract J.A.C.K. (2003, Windows). Das erste Spiel bleibt der klare Meilenstein der Reihe, während No One Lives Forever 2 den anderen großen Pfeiler der Linie bildet.</CustomColDescription>
+
+<CustomColDescription lang="ru">No One Lives Forever - это шпионская экшен-серия, построенная вокруг Кейт Арчер, стилистики секретных агентов 1960-х, скрытности, стрельбы и более игривого тона, чем у большинства шутеров своего времени. Созданная Monolith, она особенно известна своим сочетанием шпионской пародии, стильной ретро-атмосферы и сюжетного экшена, а не как долгоживущая франшиза.
+
+К её главным играм относятся The Operative: No One Lives Forever (2000, Windows / позже PS2 / Mac), No One Lives Forever 2: A Spy in H.A.R.M.’s Way (2002, Windows / позже Mac) и Contract J.A.C.K. (2003, Windows). Первая игра остаётся главным ориентиром серии, тогда как No One Lives Forever 2 выступает другим большим столпом этой линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">No One Lives Forever to seria szpiegowskich gier akcji oparta na Cate Archer, stylistyce agentów z lat 1960., skradaniu się, strzelaniu i bardziej lekkim tonie niż w większości shooterów swojego czasu. Stworzona przez Monolith, zasłynęła przede wszystkim połączeniem parodii szpiegowskiej, stylowej atmosfery epoki i fabularnej akcji, a nie jako długowieczna franczyza.
+
+Do jej głównych tytułów należą The Operative: No One Lives Forever (2000, Windows / później PS2 / Mac), No One Lives Forever 2: A Spy in H.A.R.M.’s Way (2002, Windows / później Mac) oraz Contract J.A.C.K. (2003, Windows). Pierwsza gra pozostaje głównym punktem odniesienia dla serii, podczas gdy No One Lives Forever 2 stanowi drugi wielki filar tej linii.</CustomColDescription>
+
+<CustomColDescription lang="ja">No One Lives Foreverは、Cate Archer、1960年代風のスパイ像、ステルス、銃撃、そして同時代の多くのシューティング作品よりも軽妙な雰囲気を軸にしたスパイアクションシリーズです。Monolithによって作られ、長く続く大規模フランチャイズというより、スパイパロディ、洗練された時代感、そして物語重視のアクションを組み合わせた個性的な作品群として特に知られています。
+
+主な作品は、The Operative: No One Lives Forever (2000, Windows / 後に PS2 / Mac)、No One Lives Forever 2: A Spy in H.A.R.M.’s Way (2002, Windows / 後に Mac)、そして Contract J.A.C.K. (2003, Windows) です。初代作がシリーズの明確な代表作であり、No One Lives Forever 2 はもうひとつの大きな柱となる作品です。</CustomColDescription>
+
+</variables>
+</theme>

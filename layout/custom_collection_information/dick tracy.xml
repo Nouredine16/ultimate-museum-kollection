@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dick Tracy</CustomColName>
+
+<CustomColReleaseDate>1931</CustomColReleaseDate>
+
+<CustomColManufacturer>Chicago Tribune New York News Syndicate</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Dick Tracy is a comic-based action game family mainly tied to the wave of titles released around the 1990 film. It is chiefly known for Dick Tracy on NES and GB, the Sega versions on Master System and Genesis, and computer versions on Amiga, Atari ST, C64, DOS, Amstrad CPC, and ZX Spectrum.
+
+It is built mostly around that short run of movie-era adaptations, with action, shooting, and crime-solving elements drawn from the comic strip’s gangster setting.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dick Tracy to rodzina komiksowych gier akcji, kojarzona głównie z falą tytułów wydanych wokół filmu z 1990 roku. Najbardziej znana jest z Dick Tracy na NES i GB, wersji Segi na Master System i Genesis oraz komputerowych odsłon na Amidze, Atari ST, C64, DOS, Amstrad CPC i ZX Spectrum.
+
+Opiera się głównie na tej krótkiej fali adaptacji z okresu filmu, z elementami akcji, strzelania i rozwiązywania spraw zaczerpniętymi z gangsterskiego świata komiksu.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dick Tracy - это семейство action-игр по мотивам комикса, в первую очередь связанное с волной релизов, вышедших вокруг фильма 1990 года. Оно прежде всего известно по Dick Tracy на NES и GB, версиям Sega на Master System и Genesis, а также компьютерным версиям на Amiga, Atari ST, C64, DOS, Amstrad CPC и ZX Spectrum.
+
+В его основе в основном лежит эта короткая серия адаптаций эпохи фильма, с экшеном, стрельбой и элементами расследования, взятыми из гангстерского мира оригинального комикса.</CustomColDescription>
+
+<CustomColDescription lang="es">Dick Tracy es una familia de juegos de acción basada en cómic, ligada sobre todo a la ola de títulos lanzados alrededor de la película de 1990. Se conoce principalmente por Dick Tracy en NES y GB, las versiones de Sega en Master System y Genesis, y las versiones de ordenador en Amiga, Atari ST, C64, DOS, Amstrad CPC y ZX Spectrum.
+
+Se construye en gran parte sobre esa breve serie de adaptaciones de la época de la película, con elementos de acción, disparos y resolución de crímenes tomados del entorno gangsteril de la tira cómica.</CustomColDescription>
+
+<CustomColDescription lang="de">Dick Tracy ist eine comicbasierte Actionspielfamilie, die vor allem mit der Welle von Titeln rund um den Film von 1990 verbunden ist. Bekannt ist sie vor allem durch Dick Tracy für NES und GB, die Sega-Versionen für Master System und Genesis sowie Computerfassungen für Amiga, Atari ST, C64, DOS, Amstrad CPC und ZX Spectrum.
+
+Sie basiert größtenteils auf dieser kurzen Reihe von Adaptionen aus der Filmzeit, mit Action-, Schuss- und Kriminalfall-Elementen aus dem Gangsterumfeld des Comicstrips.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dick Tracy est une famille de jeux d’action tirée d’un comic strip, surtout liée à la vague de titres sortis autour du film de 1990. Elle est principalement connue pour Dick Tracy sur NES et GB, les versions Sega sur Master System et Genesis, et les versions micro sur Amiga, Atari ST, C64, DOS, Amstrad CPC et ZX Spectrum.
+
+Elle repose surtout sur cette courte série d’adaptations de l’époque du film, avec de l’action, du tir et des éléments d’enquête tirés de l’univers gangster du comic strip.</CustomColDescription>
+
+<CustomColDescription lang="it">Dick Tracy è una famiglia di giochi action tratti da un fumetto, legata soprattutto all’ondata di titoli usciti attorno al film del 1990. È conosciuta principalmente per Dick Tracy su NES e GB, per le versioni Sega su Master System e Genesis e per le versioni computer su Amiga, Atari ST, C64, DOS, Amstrad CPC e ZX Spectrum.
+
+Si basa soprattutto su quella breve serie di adattamenti dell’epoca del film, con elementi di azione, sparatorie e risoluzione di casi presi dall’ambientazione gangsteristica del fumetto.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dick Tracy é uma família de jogos de ação baseada em banda desenhada, sobretudo ligada à vaga de títulos lançados em torno do filme de 1990. É principalmente conhecida por Dick Tracy na NES e GB, pelas versões Sega na Master System e Genesis, e pelas versões para computador em Amiga, Atari ST, C64, DOS, Amstrad CPC e ZX Spectrum.
+
+Baseia-se sobretudo nessa curta vaga de adaptações da época do filme, com ação, tiros e elementos de investigação retirados do ambiente gangster da banda desenhada.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dick Tracy is een op een strip gebaseerde actiefamilie van games, vooral verbonden met de golf titels die rond de film van 1990 uitkwam. Ze is vooral bekend van Dick Tracy op NES en GB, de Sega-versies op Master System en Genesis, en computerversies op Amiga, Atari ST, C64, DOS, Amstrad CPC en ZX Spectrum.
+
+Ze draait vooral om die korte reeks adaptaties uit het filmtijdperk, met actie, schietwerk en misdaadoplossende elementen uit de gangsterwereld van de strip.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dick Tracyは、1990年の映画公開前後に展開された作品群で主に知られる、コミック原作のアクションゲーム系統です。代表作はNESとGBのDick Tracy、Master SystemとGenesisのSega版、そしてAmiga、Atari ST、C64、DOS、Amstrad CPC、ZX Spectrumのコンピュータ版です。
+
+内容は主にその映画時代の短いアダプテーション群を中心としており、アクション、銃撃、そして犯罪捜査の要素が、原作コミックのギャング世界観から取り入れられています。</CustomColDescription>
+
+</variables>
+</theme>

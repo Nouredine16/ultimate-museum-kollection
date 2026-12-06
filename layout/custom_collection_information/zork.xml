@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Zork</CustomColName>
+
+<CustomColReleaseDate>1980</CustomColReleaseDate>
+
+<CustomColManufacturer>Infocom</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Zork is an Infocom text adventure series known for parser-based exploration, underground ruins, puzzles and the Great Underground Empire setting. It began with Zork I: The Great Underground Empire (1980, PC, Apple II, TRS-80), followed by Zork II: The Wizard of Frobozz (1981, PC, Apple II) and Zork III: The Dungeon Master (1982, PC, Apple II).
+
+The series later expanded with Beyond Zork (1987, PC, Apple II), Zork Zero (1988, PC, Apple II) and graphical entries such as Return to Zork (1993, PC, 3DO, Saturn) and Zork Nemesis (1996, PC). Its identity stays close to classic interactive fiction, with witty writing, detailed commands and puzzle-driven progression.</CustomColDescription>
+
+<CustomColDescription lang="fr">Zork est une série d'aventures textuelles d'Infocom connue pour son exploration à parser, ses ruines souterraines, ses énigmes et l'univers du Great Underground Empire. Elle débute avec Zork I: The Great Underground Empire (1980, PC, Apple II, TRS-80), suivi de Zork II: The Wizard of Frobozz (1981, PC, Apple II) et Zork III: The Dungeon Master (1982, PC, Apple II).
+
+La série s'étend ensuite avec Beyond Zork (1987, PC, Apple II), Zork Zero (1988, PC, Apple II) et des épisodes graphiques comme Return to Zork (1993, PC, 3DO, Saturn) et Zork Nemesis (1996, PC). Son identité reste proche de l'interactive fiction classique, avec écriture spirituelle, commandes détaillées et progression par énigmes.</CustomColDescription>
+
+<CustomColDescription lang="es">Zork es una serie de aventuras textuales de Infocom conocida por exploración basada en parser, ruinas subterráneas, puzzles y el escenario del Great Underground Empire. Comenzó con Zork I: The Great Underground Empire (1980, PC, Apple II, TRS-80), seguido de Zork II: The Wizard of Frobozz (1981, PC, Apple II) y Zork III: The Dungeon Master (1982, PC, Apple II).
+
+La serie se expandió después con Beyond Zork (1987, PC, Apple II), Zork Zero (1988, PC, Apple II) y entregas gráficas como Return to Zork (1993, PC, 3DO, Saturn) y Zork Nemesis (1996, PC). Su identidad se mantiene cercana a la interactive fiction clásica, con escritura ingeniosa, comandos detallados y progresión basada en puzzles.</CustomColDescription>
+
+<CustomColDescription lang="it">Zork è una serie di avventure testuali di Infocom nota per esplorazione basata su parser, rovine sotterranee, enigmi e ambientazione del Great Underground Empire. Inizia con Zork I: The Great Underground Empire (1980, PC, Apple II, TRS-80), seguito da Zork II: The Wizard of Frobozz (1981, PC, Apple II) e Zork III: The Dungeon Master (1982, PC, Apple II).
+
+La serie si espande poi con Beyond Zork (1987, PC, Apple II), Zork Zero (1988, PC, Apple II) ed episodi grafici come Return to Zork (1993, PC, 3DO, Saturn) e Zork Nemesis (1996, PC). La sua identità resta vicina alla interactive fiction classica, con scrittura arguta, comandi dettagliati e progressione basata su enigmi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Zork é uma série de aventuras textuais da Infocom conhecida pela exploração baseada em parser, ruínas subterrâneas, puzzles e o cenário do Great Underground Empire. Começou com Zork I: The Great Underground Empire (1980, PC, Apple II, TRS-80), seguido por Zork II: The Wizard of Frobozz (1981, PC, Apple II) e Zork III: The Dungeon Master (1982, PC, Apple II).
+
+A série expandiu-se depois com Beyond Zork (1987, PC, Apple II), Zork Zero (1988, PC, Apple II) e entradas gráficas como Return to Zork (1993, PC, 3DO, Saturn) e Zork Nemesis (1996, PC). A sua identidade mantém-se próxima da interactive fiction clássica, com escrita espirituosa, comandos detalhados e progressão baseada em puzzles.</CustomColDescription>
+
+<CustomColDescription lang="de">Zork ist eine Textadventure-Serie von Infocom, bekannt für parserbasierte Erkundung, unterirdische Ruinen, Rätsel und das Great-Underground-Empire-Setting. Sie begann mit Zork I: The Great Underground Empire (1980, PC, Apple II, TRS-80), gefolgt von Zork II: The Wizard of Frobozz (1981, PC, Apple II) und Zork III: The Dungeon Master (1982, PC, Apple II).
+
+Die Serie wurde später mit Beyond Zork (1987, PC, Apple II), Zork Zero (1988, PC, Apple II) und grafischen Einträgen wie Return to Zork (1993, PC, 3DO, Saturn) und Zork Nemesis (1996, PC) erweitert. Ihre Identität bleibt nah an klassischer Interactive Fiction, mit witzigem Schreiben, detaillierten Befehlen und rätselbasierter Progression.</CustomColDescription>
+
+<CustomColDescription lang="ru">Zork - это серия текстовых adventure игр Infocom, известная parser-based exploration, подземными руинами, puzzles и сеттингом Great Underground Empire. Она началась с Zork I: The Great Underground Empire (1980, PC, Apple II, TRS-80), за которой последовали Zork II: The Wizard of Frobozz (1981, PC, Apple II) и Zork III: The Dungeon Master (1982, PC, Apple II).
+
+Серия позже расширилась Beyond Zork (1987, PC, Apple II), Zork Zero (1988, PC, Apple II) и графическими частями вроде Return to Zork (1993, PC, 3DO, Saturn) и Zork Nemesis (1996, PC). Ее идентичность остается близкой к classic interactive fiction, с остроумным текстом, подробными командами и puzzle-driven progression.</CustomColDescription>
+
+<CustomColDescription lang="pl">Zork to seria tekstowych adventure od Infocom, znana z parser-based exploration, podziemnych ruin, puzzles i świata Great Underground Empire. Rozpoczęła się od Zork I: The Great Underground Empire (1980, PC, Apple II, TRS-80), po którym ukazały się Zork II: The Wizard of Frobozz (1981, PC, Apple II) i Zork III: The Dungeon Master (1982, PC, Apple II).
+
+Seria później rozwinęła się przez Beyond Zork (1987, PC, Apple II), Zork Zero (1988, PC, Apple II) i graficzne odsłony takie jak Return to Zork (1993, PC, 3DO, Saturn) oraz Zork Nemesis (1996, PC). Jej tożsamość pozostaje bliska classic interactive fiction, z dowcipnym pisaniem, szczegółowymi komendami i puzzle-driven progression.</CustomColDescription>
+
+<CustomColDescription lang="ja">Zorkは、Infocomによるテキストadventureシリーズで、parser-based exploration、地下遺跡、puzzles、Great Underground Empireの舞台設定で知られる。Zork I: The Great Underground Empire (1980, PC, Apple II, TRS-80)から始まり、Zork II: The Wizard of Frobozz (1981, PC, Apple II)、Zork III: The Dungeon Master (1982, PC, Apple II)へ続いた。
+
+シリーズは後にBeyond Zork (1987, PC, Apple II)、Zork Zero (1988, PC, Apple II)、Return to Zork (1993, PC, 3DO, Saturn)やZork Nemesis (1996, PC)などのグラフィック作品へ広がった。その個性は、機知に富んだ文章、詳細なコマンド、puzzle-driven progressionを備えたclassic interactive fictionに近い。</CustomColDescription>
+
+</variables>
+</theme>

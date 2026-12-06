@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>Gong is a standalone Pong clone written as a libretro core by Brad Parker. It recreates the 1972 arcade game’s two-paddle, one-ball matches, with players returning the ball across the screen and scoring when their opponent misses.
+
+Gong runs as a game rather than emulating dedicated hardware, so it requires no original ROM or BIOS. The second paddle can be controlled by another player or by the computer.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Gong est un clone autonome de Pong, écrit par Brad Parker sous la forme d’un cœur libretro. Il reprend les matchs d’arcade de 1972, avec deux raquettes et une balle : les joueurs renvoient la balle à l’écran et marquent lorsque l’adversaire la manque.
+
+Gong fonctionne comme un jeu, et non comme l’émulation d’un matériel dédié ; il ne nécessite donc ni ROM ni BIOS d’origine. La deuxième raquette peut être contrôlée par un autre joueur ou par l’ordinateur.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Gong ist ein eigenständiger Pong-Klon, den Brad Parker als Libretro-Core geschrieben hat. Er bildet die Arcade-Duelle von 1972 mit zwei Schlägern und einem Ball nach: Die Spieler schlagen den Ball über den Bildschirm zurück und erzielen Punkte, wenn der Gegner ihn verfehlt.
+
+Gong läuft als eigenständiges Spiel und emuliert keine spezielle Hardware. Daher werden weder ein originales ROM noch ein BIOS benötigt. Der zweite Schläger kann von einem weiteren Spieler oder vom Computer gesteuert werden.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Gong es un clon independiente de Pong, escrito por Brad Parker como núcleo de libretro. Recrea los partidos arcade de 1972, con dos palas y una pelota: los jugadores devuelven la pelota a través de la pantalla y anotan cuando su rival no consigue alcanzarla.
+
+Gong funciona como un juego, no como un emulador de hardware específico, por lo que no necesita una ROM ni una BIOS originales. La segunda pala puede controlarla otro jugador o el ordenador.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Gong è un clone autonomo di Pong, scritto da Brad Parker come core libretro. Ripropone le partite arcade del 1972 con due racchette e una pallina: i giocatori la rilanciano attraverso lo schermo e segnano quando l’avversario non riesce a respingerla.
+
+Gong funziona come un gioco e non emula hardware dedicato, quindi non richiede ROM o BIOS originali. La seconda racchetta può essere controllata da un altro giocatore o dal computer.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">Gong é um clone autónomo de Pong, escrito por Brad Parker como um núcleo libretro. Recria as partidas arcade de 1972, com duas raquetes e uma bola: os jogadores devolvem a bola pelo ecrã e marcam pontos quando o adversário falha.
+
+Gong funciona como um jogo, em vez de emular hardware dedicado, por isso não necessita de uma ROM nem de uma BIOS originais. A segunda raquete pode ser controlada por outro jogador ou pelo computador.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Gong — это самостоятельный клон Pong, написанный Брэдом Паркером в виде ядра libretro. Он воспроизводит аркадные матчи 1972 года с двумя ракетками и одним мячом: игроки отбивают мяч через экран и набирают очки, когда соперник промахивается.
+
+Gong запускается как игра, а не эмулирует отдельное аппаратное устройство, поэтому оригинальные ROM-файл и BIOS не требуются. Второй ракеткой может управлять другой игрок или компьютер.</SystemDescription>
+
+
+</variables>
+</theme>

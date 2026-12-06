@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Combat Flight Simulator</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Microsoft</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Combat Flight Simulator is a combat flight simulation family launched by Microsoft in 1998. It is known for its World War II focus and for extending the Microsoft Flight Simulator line into military air combat.
+
+The series began with Microsoft Combat Flight Simulator on Windows, followed by Combat Flight Simulator 2: WWII Pacific Theater in 2000 and Combat Flight Simulator 3: Battle for Europe in 2002, also on Windows. The original remains the key entry, while the sequels expanded the series from Europe to the Pacific and back to the European air war.</CustomColDescription>
+
+<CustomColDescription lang="pl">Combat Flight Simulator to rodzina symulatorów lotu bojowego zapoczątkowana przez Microsoft w 1998 roku. Jest znana z koncentracji na drugiej wojnie światowej i z rozszerzenia linii Microsoft Flight Simulator o wojskową walkę powietrzną.
+
+Seria zaczęła się od Microsoft Combat Flight Simulator na Windows, a następnie była kontynuowana przez Combat Flight Simulator 2: WWII Pacific Theater w 2000 roku oraz Combat Flight Simulator 3: Battle for Europe w 2002 roku, również na Windows. Oryginał pozostaje najważniejszą odsłoną, a sequele rozszerzyły serię z Europy na Pacyfik, a potem z powrotem na europejską wojnę powietrzną.</CustomColDescription>
+
+<CustomColDescription lang="ru">Combat Flight Simulator - это семейство симуляторов боевого полёта, начатое Microsoft в 1998 году. Серия известна своей направленностью на Вторую мировую войну и тем, что перенесла линейку Microsoft Flight Simulator в область военной воздушной войны.
+
+Серия началась с Microsoft Combat Flight Simulator на Windows, затем продолжилась Combat Flight Simulator 2: WWII Pacific Theater в 2000 году и Combat Flight Simulator 3: Battle for Europe в 2002 году, также на Windows. Оригинальная игра остаётся ключевой частью серии, а продолжения расширили её путь от Европы к Тихому океану, а затем снова к европейской воздушной войне.</CustomColDescription>
+
+<CustomColDescription lang="es">Combat Flight Simulator es una familia de simuladores de vuelo de combate lanzada por Microsoft en 1998. Es conocida por su enfoque en la Segunda Guerra Mundial y por extender la línea Microsoft Flight Simulator hacia el combate aéreo militar.
+
+La serie comenzó con Microsoft Combat Flight Simulator en Windows, seguida por Combat Flight Simulator 2: WWII Pacific Theater en 2000 y Combat Flight Simulator 3: Battle for Europe en 2002, también en Windows. El original sigue siendo la entrega clave, mientras que las secuelas ampliaron la serie desde Europa hacia el Pacífico y luego de vuelta a la guerra aérea europea.</CustomColDescription>
+
+<CustomColDescription lang="de">Combat Flight Simulator ist eine Reihe von Kampfflugsimulationen, die 1998 von Microsoft gestartet wurde. Sie ist für ihren Fokus auf den Zweiten Weltkrieg bekannt und dafür, die Microsoft-Flight-Simulator-Reihe in den Bereich militärischer Luftkämpfe erweitert zu haben.
+
+Die Reihe begann mit Microsoft Combat Flight Simulator für Windows, gefolgt von Combat Flight Simulator 2: WWII Pacific Theater im Jahr 2000 und Combat Flight Simulator 3: Battle for Europe im Jahr 2002, ebenfalls für Windows. Das Original bleibt der wichtigste Teil, während die Fortsetzungen die Reihe von Europa in den Pazifik und dann zurück in den europäischen Luftkrieg ausweiteten.</CustomColDescription>
+
+<CustomColDescription lang="fr">Combat Flight Simulator est une famille de simulateurs de vol de combat lancée par Microsoft en 1998. Elle est connue pour son orientation vers la Seconde Guerre mondiale et pour avoir prolongé la lignée Microsoft Flight Simulator vers le combat aérien militaire.
+
+La série débute avec Microsoft Combat Flight Simulator sur Windows, puis continue avec Combat Flight Simulator 2: WWII Pacific Theater en 2000 et Combat Flight Simulator 3: Battle for Europe en 2002, également sur Windows. L’original reste l’épisode clé, tandis que les suites étendent la série de l’Europe au Pacifique, puis reviennent vers la guerre aérienne européenne.</CustomColDescription>
+
+<CustomColDescription lang="it">Combat Flight Simulator è una famiglia di simulatori di volo da combattimento lanciata da Microsoft nel 1998. È nota per il suo focus sulla Seconda guerra mondiale e per aver esteso la linea Microsoft Flight Simulator al combattimento aereo militare.
+
+La serie iniziò con Microsoft Combat Flight Simulator su Windows, seguita da Combat Flight Simulator 2: WWII Pacific Theater nel 2000 e Combat Flight Simulator 3: Battle for Europe nel 2002, anch’essi su Windows. L’originale resta il capitolo chiave, mentre i seguiti ampliarono la serie dall’Europa al Pacifico e poi di nuovo alla guerra aerea europea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Combat Flight Simulator é uma família de simuladores de voo de combate lançada pela Microsoft em 1998. É conhecida pelo seu foco na Segunda Guerra Mundial e por estender a linha Microsoft Flight Simulator ao combate aéreo militar.
+
+A série começou com Microsoft Combat Flight Simulator em Windows, seguida por Combat Flight Simulator 2: WWII Pacific Theater em 2000 e Combat Flight Simulator 3: Battle for Europe em 2002, também em Windows. O original continua a ser a entrada-chave, enquanto as sequelas expandiram a série da Europa para o Pacífico e depois de volta à guerra aérea europeia.</CustomColDescription>
+
+<CustomColDescription lang="nl">Combat Flight Simulator is een reeks gevechtsvluchtsimulaties die in 1998 door Microsoft werd gelanceerd. De reeks staat bekend om haar focus op de Tweede Wereldoorlog en omdat ze de Microsoft Flight Simulator-lijn uitbreidde naar militair luchtgevecht.
+
+De reeks begon met Microsoft Combat Flight Simulator op Windows, gevolgd door Combat Flight Simulator 2: WWII Pacific Theater in 2000 en Combat Flight Simulator 3: Battle for Europe in 2002, eveneens op Windows. Het origineel blijft de belangrijkste titel, terwijl de vervolgen de reeks uitbreidden van Europa naar de Stille Oceaan en daarna weer terug naar de Europese luchtoorlog.</CustomColDescription>
+
+<CustomColDescription lang="ja">Combat Flight Simulatorは、1998年にMicrosoftが始めた戦闘フライトシミュレーションシリーズです。第二次世界大戦を主題にしていること、そしてMicrosoft Flight Simulatorの系譜を軍用航空戦へ広げたことで知られています。
+
+シリーズはWindowsのMicrosoft Combat Flight Simulatorから始まり、その後2000年にCombat Flight Simulator 2: WWII Pacific Theater、2002年にCombat Flight Simulator 3: Battle for Europeが、いずれもWindows向けに発売されました。初代作品はいまもシリーズの中心作であり、続編では舞台がヨーロッパから太平洋、そして再びヨーロッパの航空戦へと広がっていきました。</CustomColDescription>
+
+</variables>
+</theme>

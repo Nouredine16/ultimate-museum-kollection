@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>GeGeGe no Kitarō</CustomColName>
+
+<CustomColReleaseDate>1960</CustomColReleaseDate>
+
+<CustomColManufacturer>Toei Animation</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>GeGeGe no Kitarō is a game collection based on Shigeru Mizuki's manga and anime, with most entries rooted in Japanese consoles and computers rather than one long continuous game series. The best-known titles include GeGeGe no Kitarō: Yōkai Daimakyō (1986) and GeGeGe no Kitarō 2: Yōkai Gundan no Chōsen (1987) on Famicom, GeGeGe no Kitarō: Fukkatsu! Tenma Daiō (1993) on Super Famicom, and later entries on PlayStation, PS2, Game Boy Advance, Wii and Nintendo DS.</CustomColDescription>
+
+<CustomColDescription lang="fr">GeGeGe no Kitarō est une collection de jeux basée sur le manga et l'anime de Shigeru Mizuki, avec la plupart des titres ancrés dans les consoles et micro-ordinateurs japonais plutôt que dans une longue série vidéoludique continue. Les jeux les plus connus incluent GeGeGe no Kitarō: Yōkai Daimakyō (1986) et GeGeGe no Kitarō 2: Yōkai Gundan no Chōsen (1987) sur Famicom, GeGeGe no Kitarō: Fukkatsu! Tenma Daiō (1993) sur Super Famicom, ainsi que des épisodes plus tard sur PlayStation, PS2, Game Boy Advance, Wii et Nintendo DS.</CustomColDescription>
+
+<CustomColDescription lang="es">GeGeGe no Kitarō es una colección de juegos basada en el manga y el anime de Shigeru Mizuki, con la mayoría de sus títulos ligados a consolas y ordenadores japoneses más que a una larga serie continua de videojuegos. Las entregas más conocidas incluyen GeGeGe no Kitarō: Yōkai Daimakyō (1986) y GeGeGe no Kitarō 2: Yōkai Gundan no Chōsen (1987) en Famicom, GeGeGe no Kitarō: Fukkatsu! Tenma Daiō (1993) en Super Famicom, y títulos posteriores en PlayStation, PS2, Game Boy Advance, Wii y Nintendo DS.</CustomColDescription>
+
+<CustomColDescription lang="it">GeGeGe no Kitarō è una raccolta di giochi basata sul manga e sull'anime di Shigeru Mizuki, con la maggior parte dei titoli legata a console e computer giapponesi più che a una lunga serie videoludica continua. I giochi più noti includono GeGeGe no Kitarō: Yōkai Daimakyō (1986) e GeGeGe no Kitarō 2: Yōkai Gundan no Chōsen (1987) su Famicom, GeGeGe no Kitarō: Fukkatsu! Tenma Daiō (1993) su Super Famicom, e uscite successive su PlayStation, PS2, Game Boy Advance, Wii e Nintendo DS.</CustomColDescription>
+
+<CustomColDescription lang="pt">GeGeGe no Kitarō é uma coleção de jogos baseada no manga e anime de Shigeru Mizuki, com a maioria dos títulos ligada a consolas e computadores japoneses em vez de uma longa série contínua de videojogos. Os títulos mais conhecidos incluem GeGeGe no Kitarō: Yōkai Daimakyō (1986) e GeGeGe no Kitarō 2: Yōkai Gundan no Chōsen (1987) na Famicom, GeGeGe no Kitarō: Fukkatsu! Tenma Daiō (1993) na Super Famicom, e entradas posteriores na PlayStation, PS2, Game Boy Advance, Wii e Nintendo DS.</CustomColDescription>
+
+<CustomColDescription lang="de">GeGeGe no Kitarō ist eine Spielesammlung auf Basis des Mangas und Anime von Shigeru Mizuki, wobei die meisten Titel eher auf japanischen Konsolen und Computern erschienen als als eine lange zusammenhängende Videospielreihe. Zu den bekanntesten Spielen zählen GeGeGe no Kitarō: Yōkai Daimakyō (1986) und GeGeGe no Kitarō 2: Yōkai Gundan no Chōsen (1987) auf Famicom, GeGeGe no Kitarō: Fukkatsu! Tenma Daiō (1993) auf Super Famicom sowie spätere Titel auf PlayStation, PS2, Game Boy Advance, Wii und Nintendo DS.</CustomColDescription>
+
+<CustomColDescription lang="ru">GeGeGe no Kitarō - это игровая коллекция, основанная на манге и аниме Сигэру Мидзуки, причём большинство игр связано с японскими консолями и компьютерами, а не с одной длинной непрерывной игровой серией. К наиболее известным относятся GeGeGe no Kitarō: Yōkai Daimakyō (1986) и GeGeGe no Kitarō 2: Yōkai Gundan no Chōsen (1987) на Famicom, GeGeGe no Kitarō: Fukkatsu! Tenma Daiō (1993) на Super Famicom, а также более поздние игры на PlayStation, PS2, Game Boy Advance, Wii и Nintendo DS.</CustomColDescription>
+
+<CustomColDescription lang="pl">GeGeGe no Kitarō to kolekcja gier oparta na mandze i anime Shigeru Mizukiego, przy czym większość tytułów była związana z japońskimi konsolami i komputerami, a nie z jedną długą, ciągłą serią gier. Najbardziej znane tytuły to GeGeGe no Kitarō: Yōkai Daimakyō (1986) i GeGeGe no Kitarō 2: Yōkai Gundan no Chōsen (1987) na Famicom, GeGeGe no Kitarō: Fukkatsu! Tenma Daiō (1993) na Super Famicom, a także późniejsze odsłony na PlayStation, PS2, Game Boy Advance, Wii i Nintendo DS.</CustomColDescription>
+
+<CustomColDescription lang="nl">GeGeGe no Kitarō is een gamecollectie gebaseerd op de manga en anime van Shigeru Mizuki, waarbij de meeste titels verbonden zijn met Japanse consoles en computers in plaats van met één lange doorlopende gamereeks. De bekendste titels zijn onder meer GeGeGe no Kitarō: Yōkai Daimakyō (1986) en GeGeGe no Kitarō 2: Yōkai Gundan no Chōsen (1987) op Famicom, GeGeGe no Kitarō: Fukkatsu! Tenma Daiō (1993) op Super Famicom, en latere delen op PlayStation, PS2, Game Boy Advance, Wii en Nintendo DS.</CustomColDescription>
+
+<CustomColDescription lang="ja">GeGeGe no Kitarōは、Shigeru Mizukiの漫画とアニメをもとにしたゲームコレクションで、長く続くひとつのゲームシリーズというより、日本の家庭用機やパソコン向けに断続的に展開された作品群として知られています。代表的なタイトルには、FamicomのGeGeGe no Kitarō: Yōkai Daimakyō (1986) とGeGeGe no Kitarō 2: Yōkai Gundan no Chōsen (1987)、Super FamicomのGeGeGe no Kitarō: Fukkatsu! Tenma Daiō (1993) があり、その後もPlayStation、PS2、Game Boy Advance、Wii、Nintendo DSで作品が出ました。</CustomColDescription>
+
+</variables>
+</theme>

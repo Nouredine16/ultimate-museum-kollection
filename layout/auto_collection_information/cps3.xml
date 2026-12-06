@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>Capcom Play System III / CPS-3 (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1996</AutoColReleaseDate>
+
+<AutoColManufacturer>Capcom Co., Ltd.</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>Capcom Play System III, or CPS-3 (Arcade), was Capcom’s arcade system board introduced in 1996 as the successor to CPS-2. Its library includes 6 official games, beginning with Red Earth / Warzard (1996), followed by Street Fighter III: New Generation (1997) and Street Fighter III: 2nd Impact - Giant Attack (1997).
+
+The system was almost entirely focused on high-end 2D fighting games, with JoJo’s Venture (1998), JoJo’s Bizarre Adventure: Heritage for the Future (1999) and Street Fighter III: 3rd Strike - Fight for the Future (1999). Its small catalogue gave it a more specialized identity than CPS-1 or CPS-2.
+
+Technically, CPS-3 used a Hitachi SH-2 CPU at 25 MHz, SCSI CD-ROM storage, Flash ROM SIMMs, a custom 16-channel stereo sound chip and up to 32768 colors on screen. It also supported sprite scaling, multiple scrolling layers and a 384x224 standard resolution, with 496x224 widescreen support used by Street Fighter III: 2nd Impact.
+
+Capcom used CPS-3 as its last proprietary arcade board before moving toward platforms such as Naomi. Its battery-backed security cartridges made the system fragile for operators and collectors, but its animation quality and fluid 2D presentation made it one of Capcom’s most technically distinctive arcade platforms.</AutoColDescription>
+
+<AutoColDescription lang="fr">Capcom Play System III, ou CPS-3 (Arcade), était une carte système arcade de Capcom introduite en 1996 comme successeur du CPS-2. Sa ludothèque comprend 6 jeux officiels, en commençant par Red Earth / Warzard (1996), suivi de Street Fighter III: New Generation (1997) et Street Fighter III: 2nd Impact - Giant Attack (1997).
+
+Le système fut presque entièrement centré sur les jeux de combat 2D haut de gamme, avec JoJo’s Venture (1998), JoJo’s Bizarre Adventure: Heritage for the Future (1999) et Street Fighter III: 3rd Strike - Fight for the Future (1999). Son petit catalogue lui donna une identité plus spécialisée que le CPS-1 ou le CPS-2.
+
+Techniquement, le CPS-3 utilisait un CPU Hitachi SH-2 à 25 MHz, un stockage SCSI CD-ROM, des Flash ROM SIMMs, une puce sonore stéréo custom 16 canaux et jusqu’à 32768 couleurs à l’écran. Il supportait aussi le scaling des sprites, plusieurs couches de défilement et une résolution standard de 384x224, avec un support widescreen 496x224 utilisé par Street Fighter III: 2nd Impact.
+
+Capcom utilisa le CPS-3 comme sa dernière carte arcade propriétaire avant de se tourner vers des plateformes comme Naomi. Ses cartouches de sécurité sauvegardées par batterie rendaient le système fragile pour les exploitants et les collectionneurs, mais sa qualité d’animation et sa présentation 2D fluide en firent l’une des plateformes arcade les plus distinctives de Capcom.</AutoColDescription>
+
+<AutoColDescription lang="es">Capcom Play System III, o CPS-3 (Arcade), fue una placa de sistema arcade de Capcom introducida en 1996 como sucesora de CPS-2. Su catálogo incluye 6 juegos oficiales, empezando por Red Earth / Warzard (1996), seguido de Street Fighter III: New Generation (1997) y Street Fighter III: 2nd Impact - Giant Attack (1997).
+
+El sistema estuvo casi totalmente centrado en juegos de lucha 2D de alto nivel, con JoJo’s Venture (1998), JoJo’s Bizarre Adventure: Heritage for the Future (1999) y Street Fighter III: 3rd Strike - Fight for the Future (1999). Su pequeño catálogo le dio una identidad más especializada que CPS-1 o CPS-2.
+
+Técnicamente, CPS-3 usaba una CPU Hitachi SH-2 a 25 MHz, almacenamiento SCSI CD-ROM, Flash ROM SIMMs, un chip de sonido estéreo personalizado de 16 canales y hasta 32768 colores en pantalla. También soportaba escalado de sprites, múltiples capas de desplazamiento y una resolución estándar de 384x224, con soporte widescreen 496x224 usado por Street Fighter III: 2nd Impact.
+
+Capcom usó CPS-3 como su última placa arcade propietaria antes de pasar a plataformas como Naomi. Sus cartuchos de seguridad respaldados por batería hacían el sistema frágil para operadores y coleccionistas, pero su calidad de animación y presentación 2D fluida lo convirtieron en una de las plataformas arcade más distintivas de Capcom.</AutoColDescription>
+
+<AutoColDescription lang="it">Capcom Play System III, o CPS-3 (Arcade), era una scheda di sistema arcade di Capcom introdotta nel 1996 come successore di CPS-2. La sua libreria include 6 giochi ufficiali, a partire da Red Earth / Warzard (1996), seguito da Street Fighter III: New Generation (1997) e Street Fighter III: 2nd Impact - Giant Attack (1997).
+
+Il sistema era quasi interamente concentrato su giochi di combattimento 2D di alto livello, con JoJo’s Venture (1998), JoJo’s Bizarre Adventure: Heritage for the Future (1999) e Street Fighter III: 3rd Strike - Fight for the Future (1999). Il suo piccolo catalogo gli diede un’identità più specializzata rispetto a CPS-1 o CPS-2.
+
+Tecnicamente, CPS-3 usava una CPU Hitachi SH-2 a 25 MHz, storage SCSI CD-ROM, Flash ROM SIMMs, un chip audio stereo custom a 16 canali e fino a 32768 colori su schermo. Supportava anche scaling degli sprite, più livelli di scorrimento e una risoluzione standard 384x224, con supporto widescreen 496x224 usato da Street Fighter III: 2nd Impact.
+
+Capcom usò CPS-3 come ultima scheda arcade proprietaria prima di passare a piattaforme come Naomi. Le sue cartucce di sicurezza alimentate da batteria rendevano il sistema fragile per operatori e collezionisti, ma la qualità dell’animazione e la presentazione 2D fluida lo resero una delle piattaforme arcade più distintive di Capcom.</AutoColDescription>
+
+<AutoColDescription lang="pt">Capcom Play System III, ou CPS-3 (Arcade), foi uma placa de sistema arcade da Capcom introduzida em 1996 como sucessora do CPS-2. Sua biblioteca inclui 6 jogos oficiais, começando com Red Earth / Warzard (1996), seguido por Street Fighter III: New Generation (1997) e Street Fighter III: 2nd Impact - Giant Attack (1997).
+
+O sistema foi quase totalmente focado em jogos de luta 2D de alto nível, com JoJo’s Venture (1998), JoJo’s Bizarre Adventure: Heritage for the Future (1999) e Street Fighter III: 3rd Strike - Fight for the Future (1999). Seu pequeno catálogo deu a ele uma identidade mais especializada que CPS-1 ou CPS-2.
+
+Tecnicamente, o CPS-3 usava uma CPU Hitachi SH-2 a 25 MHz, armazenamento SCSI CD-ROM, Flash ROM SIMMs, um chip de som estéreo customizado de 16 canais e até 32768 cores na tela. Também suportava scaling de sprites, múltiplas camadas de rolagem e resolução padrão de 384x224, com suporte widescreen 496x224 usado por Street Fighter III: 2nd Impact.
+
+A Capcom usou o CPS-3 como sua última placa arcade proprietária antes de migrar para plataformas como Naomi. Seus cartuchos de segurança com bateria tornavam o sistema frágil para operadores e colecionadores, mas sua qualidade de animação e apresentação 2D fluida fizeram dele uma das plataformas arcade mais distintas da Capcom.</AutoColDescription>
+
+<AutoColDescription lang="de">Capcom Play System III, oder CPS-3 (Arcade), war ein Arcade-Systemboard von Capcom, das 1996 als Nachfolger von CPS-2 eingeführt wurde. Die Bibliothek umfasst 6 offizielle Spiele, beginnend mit Red Earth / Warzard (1996), gefolgt von Street Fighter III: New Generation (1997) und Street Fighter III: 2nd Impact - Giant Attack (1997).
+
+Das System war fast vollständig auf hochwertige 2D-Kampfspiele ausgerichtet, mit JoJo’s Venture (1998), JoJo’s Bizarre Adventure: Heritage for the Future (1999) und Street Fighter III: 3rd Strike - Fight for the Future (1999). Sein kleiner Katalog gab ihm eine stärker spezialisierte Identität als CPS-1 oder CPS-2.
+
+Technisch nutzte CPS-3 eine Hitachi SH-2-CPU mit 25 MHz, SCSI-CD-ROM-Speicher, Flash ROM SIMMs, einen custom 16-Kanal-Stereo-Soundchip und bis zu 32768 Farben gleichzeitig auf dem Bildschirm. Es unterstützte außerdem Sprite-Scaling, mehrere Scrolling-Ebenen und eine Standardauflösung von 384x224, mit 496x224-Widescreen-Unterstützung in Street Fighter III: 2nd Impact.
+
+Capcom nutzte CPS-3 als letztes eigenes Arcade-Board, bevor das Unternehmen zu Plattformen wie Naomi wechselte. Die batteriegestützten Sicherheits-Cartridges machten das System für Betreiber und Sammler fragil, aber seine Animationsqualität und flüssige 2D-Darstellung machten es zu einer der technisch markantesten Arcade-Plattformen von Capcom.</AutoColDescription>
+
+<AutoColDescription lang="ru">Capcom Play System III, или CPS-3 (Arcade), - аркадная системная плата Capcom, представленная в 1996 году как преемник CPS-2. Ее библиотека включает 6 официальных игр, начиная с Red Earth / Warzard (1996), затем Street Fighter III: New Generation (1997) и Street Fighter III: 2nd Impact - Giant Attack (1997).
+
+Система почти полностью была сосредоточена на высококлассных 2D-файтингах, включая JoJo’s Venture (1998), JoJo’s Bizarre Adventure: Heritage for the Future (1999) и Street Fighter III: 3rd Strike - Fight for the Future (1999). Небольшой каталог придал ей более специализированную идентичность, чем CPS-1 или CPS-2.
+
+Технически CPS-3 использовала CPU Hitachi SH-2 на 25 MHz, SCSI CD-ROM storage, Flash ROM SIMMs, custom 16-channel stereo sound chip и до 32768 цветов на экране. Она также поддерживала sprite scaling, несколько scrolling layers и стандартное разрешение 384x224, с widescreen support 496x224, использованным в Street Fighter III: 2nd Impact.
+
+Capcom использовала CPS-3 как свою последнюю собственную arcade-плату перед переходом к платформам вроде Naomi. Ее battery-backed security cartridges делали систему хрупкой для операторов и коллекционеров, но качество анимации и плавная 2D-презентация сделали ее одной из самых технически distinctive arcade-платформ Capcom.</AutoColDescription>
+
+<AutoColDescription lang="pl">Capcom Play System III, czyli CPS-3 (Arcade), było płytą systemową arcade firmy Capcom wprowadzoną w 1996 roku jako następca CPS-2. Biblioteka obejmuje 6 oficjalnych gier, zaczynając od Red Earth / Warzard (1996), a następnie Street Fighter III: New Generation (1997) i Street Fighter III: 2nd Impact - Giant Attack (1997).
+
+System był prawie całkowicie skupiony na wysokiej klasy bijatykach 2D, z JoJo’s Venture (1998), JoJo’s Bizarre Adventure: Heritage for the Future (1999) i Street Fighter III: 3rd Strike - Fight for the Future (1999). Mały katalog nadał mu bardziej wyspecjalizowaną tożsamość niż CPS-1 lub CPS-2.
+
+Technicznie CPS-3 używał CPU Hitachi SH-2 25 MHz, SCSI CD-ROM storage, Flash ROM SIMMs, customowego 16-kanałowego układu dźwięku stereo i do 32768 kolorów na ekranie. Obsługiwał także sprite scaling, wiele warstw przewijania i standardową rozdzielczość 384x224, z obsługą widescreen 496x224 używaną przez Street Fighter III: 2nd Impact.
+
+Capcom użył CPS-3 jako swojej ostatniej własnej płyty arcade przed przejściem na platformy takie jak Naomi. Kartridże zabezpieczające podtrzymywane baterią czyniły system delikatnym dla operatorów i kolekcjonerów, ale jakość animacji i płynna prezentacja 2D uczyniły go jedną z najbardziej technicznie wyróżniających się platform arcade Capcom.</AutoColDescription>
+
+<AutoColDescription lang="ja">Capcom Play System III、またはCPS-3 (Arcade)は、CPS-2の後継として1996年に導入されたCapcomのアーケードシステム基板です。ライブラリは6本の公式ゲームを含み、Red Earth / Warzard (1996)から始まり、Street Fighter III: New Generation (1997)とStreet Fighter III: 2nd Impact - Giant Attack (1997)が続きました。
+
+このシステムは、JoJo’s Venture (1998)、JoJo’s Bizarre Adventure: Heritage for the Future (1999)、Street Fighter III: 3rd Strike - Fight for the Future (1999)を含む、高品質な2D格闘ゲームにほぼ特化していました。小規模なカタログは、CPS-1やCPS-2よりも専門的な個性を与えました。
+
+技術的には、CPS-3は25 MHzのHitachi SH-2 CPU、SCSI CD-ROM storage、Flash ROM SIMMs、custom 16-channel stereo sound chip、画面上最大32768色を使用しました。また、sprite scaling、複数のscrolling layers、標準解像度384x224に対応し、Street Fighter III: 2nd Impactでは496x224のwidescreen supportも使われました。
+
+CapcomはCPS-3を、Naomiなどのプラットフォームへ移行する前の最後の自社製アーケード基板として使用しました。バッテリーバックアップ式のsecurity cartridgesはオペレーターやコレクターにとって脆弱な要素でしたが、アニメーション品質と滑らかな2D表現により、Capcomの中でも技術的に非常に特徴的なアーケードプラットフォームとなりました。</AutoColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Spelunky</CustomColName>
+
+<CustomColReleaseDate>2008</CustomColReleaseDate>
+
+<CustomColManufacturer>Mossmouth</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Spelunky is Derek Yu’s roguelike platform series, built around procedural caves, permanent death and fast interactions between traps, enemies and items. It began with Spelunky (2008, Windows), then reached a wider audience with the expanded HD remake Spelunky (2012, Xbox 360; later PS3, PS4, PS Vita, Switch).
+
+The formula returned in Spelunky 2 (2020, PS4, Switch), which kept the same systemic platforming foundation while adding larger routes, mounts, camp features and denser chain reactions. More than a simple retro platform game, Spelunky became one of the clearest models for modern action roguelikes.</CustomColDescription>
+
+<CustomColDescription lang="fr">Spelunky est la série de plateformes roguelike de Derek Yu, construite autour de grottes procédurales, de mort permanente et d’interactions rapides entre pièges, ennemis et objets. Elle a commencé avec Spelunky (2008, Windows), puis a touché un public plus large avec le remake HD enrichi Spelunky (2012, Xbox 360 ; plus tard PS3, PS4, PS Vita, Switch).
+
+La formule est revenue avec Spelunky 2 (2020, PS4, Switch), qui a conservé la même base systémique de plateforme tout en ajoutant des routes plus vastes, des montures, des éléments de camp et des réactions en chaîne plus denses. Plus qu’un simple jeu de plateformes rétro, Spelunky est devenu l’un des modèles les plus nets du roguelike d’action moderne.</CustomColDescription>
+
+<CustomColDescription lang="es">Spelunky es la serie de plataformas roguelike de Derek Yu, construida alrededor de cuevas procedurales, muerte permanente e interacciones rápidas entre trampas, enemigos y objetos. Comenzó con Spelunky (2008, Windows), y luego llegó a un público más amplio con el remake HD ampliado Spelunky (2012, Xbox 360; más tarde PS3, PS4, PS Vita, Switch).
+
+La fórmula regresó con Spelunky 2 (2020, PS4, Switch), que mantuvo la misma base sistémica de plataformas mientras añadía rutas más grandes, monturas, elementos de campamento y reacciones en cadena más densas. Más que un simple juego de plataformas retro, Spelunky se convirtió en uno de los modelos más claros del roguelike de acción moderno.</CustomColDescription>
+
+<CustomColDescription lang="it">Spelunky è la serie platform roguelike di Derek Yu, costruita attorno a caverne procedurali, morte permanente e interazioni rapide tra trappole, nemici e oggetti. Iniziň con Spelunky (2008, Windows), poi raggiunse un pubblico più ampio con il remake HD ampliato Spelunky (2012, Xbox 360; poi PS3, PS4, PS Vita, Switch).
+
+La formula tornò con Spelunky 2 (2020, PS4, Switch), che mantenne la stessa base platform sistemica aggiungendo percorsi più ampi, cavalcature, elementi da campo e reazioni a catena più dense. Più che un semplice platform rétro, Spelunky è diventato uno dei modelli più chiari del roguelike action moderno.</CustomColDescription>
+
+<CustomColDescription lang="pt">Spelunky é a série de plataformas roguelike de Derek Yu, construída em torno de cavernas procedurais, morte permanente e interações rápidas entre armadilhas, inimigos e itens. Começou com Spelunky (2008, Windows), e depois alcançou um público mais amplo com o remake HD expandido Spelunky (2012, Xbox 360; mais tarde PS3, PS4, PS Vita, Switch).
+
+A fórmula regressou com Spelunky 2 (2020, PS4, Switch), que manteve a mesma base sistémica de plataformas enquanto acrescentava rotas maiores, montadas, elementos de acampamento e reações em cadeia mais densas. Mais do que um simples jogo de plataformas retro, Spelunky tornou-se um dos modelos mais claros do roguelike de ação moderno.</CustomColDescription>
+
+<CustomColDescription lang="de">Spelunky ist Derek Yus Roguelike-Platform-Reihe, aufgebaut um prozedurale Höhlen, permanenten Tod und schnelle Interaktionen zwischen Fallen, Gegnern und Gegenständen. Sie begann mit Spelunky (2008, Windows) und erreichte später ein breiteres Publikum mit dem erweiterten HD-Remake Spelunky (2012, Xbox 360; später PS3, PS4, PS Vita, Switch).
+
+Die Formel kehrte mit Spelunky 2 (2020, PS4, Switch) zurück, das dieselbe systemische Platform-Grundlage beibehielt und zugleich größere Routen, Reittiere, Lager-Elemente und dichtere Kettenreaktionen hinzufügte. Mehr als ein einfaches Retro-Platformspiel wurde Spelunky zu einem der klarsten Vorbilder für moderne Action-Roguelikes.</CustomColDescription>
+
+<CustomColDescription lang="ru">Spelunky - это roguelike-платформенная серия Derek Yu, построенная вокруг процедурных пещер, постоянной смерти и быстрых взаимодействий между ловушками, врагами и предметами. Она началась с Spelunky (2008, Windows), а затем вышла на более широкую аудиторию благодаря расширенному HD-ремейку Spelunky (2012, Xbox 360; позже PS3, PS4, PS Vita, Switch).
+
+Формула вернулась в Spelunky 2 (2020, PS4, Switch), которая сохранила ту же системную платформенную основу, добавив более крупные маршруты, ездовых существ, лагерные элементы и более плотные цепные реакции. Больше чем просто ретро-платформер, Spelunky стала одним из самых наглядных образцов современного action roguelike.</CustomColDescription>
+
+<CustomColDescription lang="pl">Spelunky to roguelike’owa seria platformowa Dereka Yu, zbudowana wokół proceduralnych jaskiń, permanentnej śmierci i szybkich interakcji między pułapkami, przeciwnikami i przedmiotami. Zaczęła się od Spelunky (2008, Windows), a następnie dotarła do szerszej publiczności dzięki rozszerzonemu remake’owi HD Spelunky (2012, Xbox 360; później PS3, PS4, PS Vita, Switch).
+
+Formuła wróciła w Spelunky 2 (2020, PS4, Switch), które zachowało tę samą systemową bazę platformową, dodając większe trasy, wierzchowce, elementy obozowe i gęstsze reakcje łańcuchowe. Bardziej niż zwykła retro platformówka, Spelunky stało się jednym z najwyraźniejszych wzorców nowoczesnych action roguelike.</CustomColDescription>
+
+<CustomColDescription lang="ja">Spelunkyは、Derek Yuによるローグライク系プラットフォームシリーズで、手続き生成の洞窟、永久死亡、そして罠・敵・アイテムの素早い相互作用を軸にしています。Spelunky (2008, Windows) から始まり、その後は拡張されたHDリメイク版Spelunky (2012, Xbox 360; のちにPS3, PS4, PS Vita, Switch) によってより広い層へ届きました。
+
+この路線はSpelunky 2 (2020, PS4, Switch) で受け継がれ、同じシステム重視のプラットフォーム基盤を保ちながら、より大きな分岐ルート、乗り物、キャンプ要素、さらに密度の高い連鎖反応が加えられました。単なるレトロ風プラットフォーム作品以上に、Spelunkyは現代アクションローグライクの代表的な雛形のひとつになりました。</CustomColDescription>
+
+</variables>
+</theme>

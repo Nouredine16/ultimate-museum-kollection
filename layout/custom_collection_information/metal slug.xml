@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Metal Slug</CustomColName>
+
+<CustomColReleaseDate>1996</CustomColReleaseDate>
+
+<CustomColManufacturer>SNK</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Metal Slug is a run and gun series built around fast side-scrolling shooting, co-op action, exaggerated animation, and a mix of military combat, aliens, zombies, and slapstick humor. Originally created by Nazca and SNK for Neo-Geo hardware, it became one of SNK's best-known arcade franchises and is especially associated with its detailed hand-drawn sprite work and arcade pacing.
+
+The core series was defined by Metal Slug: Super Vehicle-001 (1996, Neo-Geo), Metal Slug 2: Super Vehicle-001/II (1998, Neo-Geo), Metal Slug X (1999, Neo-Geo), Metal Slug 3 (2000, Neo-Geo), Metal Slug 4 (2002, Neo-Geo), and Metal Slug 5 (2003, Neo-Geo). These games established the series' signature mix of tight shooting, branching routes, large bosses, and constant visual gags.
+
+Later entries carried the series beyond Neo-Geo with Metal Slug 6 (2006, Atomiswave / PS2), Metal Slug 7 (2008, DS), and Metal Slug XX (2009, PSP). Even as the hardware changed, the series kept the same focus on immediate arcade action, 2D sprite-based presentation, and local co-op play.</CustomColDescription>
+
+<CustomColDescription lang="fr">Metal Slug est une série de run and gun fondée sur un tir horizontal rapide, l'action en coopération, une animation exagérée, et un mélange de combats militaires, d'aliens, de zombies et d'humour slapstick. Créée à l'origine par Nazca et SNK pour le hardware Neo-Geo, elle est devenue l'une des franchises arcade les plus connues de SNK et reste particulièrement associée à son travail détaillé en sprites dessinés à la main et à son rythme arcade.
+
+Le cœur de la série s'est construit avec Metal Slug: Super Vehicle-001 (1996, Neo-Geo), Metal Slug 2: Super Vehicle-001/II (1998, Neo-Geo), Metal Slug X (1999, Neo-Geo), Metal Slug 3 (2000, Neo-Geo), Metal Slug 4 (2002, Neo-Geo), et Metal Slug 5 (2003, Neo-Geo). Ces jeux ont fixé la formule emblématique de la série, entre tir nerveux, routes alternatives, gros boss et gags visuels constants.
+
+Les épisodes suivants ont prolongé la série au-delà du Neo-Geo avec Metal Slug 6 (2006, Atomiswave / PS2), Metal Slug 7 (2008, DS), et Metal Slug XX (2009, PSP). Malgré le changement de hardware, la série a conservé le même accent sur l'action arcade immédiate, la présentation en sprites 2D et le jeu en coopération locale.</CustomColDescription>
+
+<CustomColDescription lang="es">Metal Slug es una serie de run and gun construida alrededor de disparos laterales rápidos, acción cooperativa, animación exagerada y una mezcla de combate militar, alienígenas, zombis y humor slapstick. Creada originalmente por Nazca y SNK para el hardware Neo-Geo, se convirtió en una de las franquicias arcade más conocidas de SNK y quedó especialmente asociada a su detallado trabajo con sprites dibujados a mano y a su ritmo arcade.
+
+El núcleo de la serie quedó definido por Metal Slug: Super Vehicle-001 (1996, Neo-Geo), Metal Slug 2: Super Vehicle-001/II (1998, Neo-Geo), Metal Slug X (1999, Neo-Geo), Metal Slug 3 (2000, Neo-Geo), Metal Slug 4 (2002, Neo-Geo), y Metal Slug 5 (2003, Neo-Geo). Estos juegos establecieron la mezcla característica de la serie entre disparos precisos, rutas alternativas, grandes jefes y gags visuales constantes.
+
+Las entregas posteriores llevaron la serie más allá de Neo-Geo con Metal Slug 6 (2006, Atomiswave / PS2), Metal Slug 7 (2008, DS), y Metal Slug XX (2009, PSP). Aunque el hardware cambió, la serie mantuvo el mismo enfoque en la acción arcade inmediata, la presentación con sprites 2D y el cooperativo local.</CustomColDescription>
+
+<CustomColDescription lang="it">Metal Slug è una serie run and gun costruita attorno a sparatorie laterali veloci, azione cooperativa, animazione esagerata e un mix di combattimento militare, alieni, zombie e umorismo slapstick. Creata originariamente da Nazca e SNK per l'hardware Neo-Geo, divenne una delle franchise arcade più note di SNK ed è particolarmente associata al suo dettagliato lavoro in sprite disegnati a mano e al suo ritmo arcade.
+
+Il cuore della serie è stato definito da Metal Slug: Super Vehicle-001 (1996, Neo-Geo), Metal Slug 2: Super Vehicle-001/II (1998, Neo-Geo), Metal Slug X (1999, Neo-Geo), Metal Slug 3 (2000, Neo-Geo), Metal Slug 4 (2002, Neo-Geo), e Metal Slug 5 (2003, Neo-Geo). Questi giochi hanno fissato la miscela tipica della serie fatta di sparatorie serrate, percorsi alternativi, grandi boss e gag visive continue.
+
+I capitoli successivi portarono la serie oltre Neo-Geo con Metal Slug 6 (2006, Atomiswave / PS2), Metal Slug 7 (2008, DS), e Metal Slug XX (2009, PSP). Anche con il cambio di hardware, la serie mantenne lo stesso focus su azione arcade immediata, presentazione in sprite 2D e cooperativa locale.</CustomColDescription>
+
+<CustomColDescription lang="pt">Metal Slug é uma série run and gun construída em torno de tiros laterais rápidos, ação cooperativa, animação exagerada e uma mistura de combate militar, alienígenas, zombies e humor slapstick. Criada originalmente por Nazca e SNK para o hardware Neo-Geo, tornou-se uma das franquias arcade mais conhecidas da SNK e ficou especialmente associada ao seu detalhado trabalho em sprites desenhados à mão e ao seu ritmo arcade.
+
+O núcleo da série foi definido por Metal Slug: Super Vehicle-001 (1996, Neo-Geo), Metal Slug 2: Super Vehicle-001/II (1998, Neo-Geo), Metal Slug X (1999, Neo-Geo), Metal Slug 3 (2000, Neo-Geo), Metal Slug 4 (2002, Neo-Geo), e Metal Slug 5 (2003, Neo-Geo). Estes jogos estabeleceram a mistura característica da série entre tiro intenso, rotas alternativas, grandes bosses e gags visuais constantes.
+
+As entradas posteriores levaram a série para além do Neo-Geo com Metal Slug 6 (2006, Atomiswave / PS2), Metal Slug 7 (2008, DS), e Metal Slug XX (2009, PSP). Mesmo com a mudança de hardware, a série manteve o mesmo foco em ação arcade imediata, apresentação em sprites 2D e cooperação local.</CustomColDescription>
+
+<CustomColDescription lang="de">Metal Slug ist eine Run-and-Gun-Reihe, die auf schnelles seitliches Schießen, Koop-Action, überzeichnete Animationen und eine Mischung aus Militärkampf, Aliens, Zombies und Slapstick-Humor setzt. Ursprünglich von Nazca und SNK für die Neo-Geo-Hardware geschaffen, wurde sie zu einer der bekanntesten Arcade-Marken von SNK und ist besonders für ihre detaillierten handgezeichneten Sprites und ihr Arcade-Tempo bekannt.
+
+Der Kern der Reihe wurde durch Metal Slug: Super Vehicle-001 (1996, Neo-Geo), Metal Slug 2: Super Vehicle-001/II (1998, Neo-Geo), Metal Slug X (1999, Neo-Geo), Metal Slug 3 (2000, Neo-Geo), Metal Slug 4 (2002, Neo-Geo) und Metal Slug 5 (2003, Neo-Geo) geprägt. Diese Spiele etablierten die typische Mischung der Reihe aus präzisem Schießen, verzweigten Routen, großen Bossen und ständigen visuellen Gags.
+
+Spätere Teile führten die Reihe über Neo-Geo hinaus mit Metal Slug 6 (2006, Atomiswave / PS2), Metal Slug 7 (2008, DS) und Metal Slug XX (2009, PSP). Auch mit neuer Hardware behielt die Reihe ihren Fokus auf unmittelbare Arcade-Action, 2D-Sprite-Präsentation und lokalen Koop bei.</CustomColDescription>
+
+<CustomColDescription lang="ru">Metal Slug - это серия run and gun, построенная вокруг быстрого горизонтального шутера, кооперативного экшена, преувеличенной анимации и смеси военного боя, пришельцев, зомби и slapstick-юмора. Изначально созданная Nazca и SNK для hardware Neo-Geo, она стала одной из самых известных аркадных франшиз SNK и особенно запомнилась своей детальной рисованной sprite-графикой и аркадным темпом.
+
+Основу серии сформировали Metal Slug: Super Vehicle-001 (1996, Neo-Geo), Metal Slug 2: Super Vehicle-001/II (1998, Neo-Geo), Metal Slug X (1999, Neo-Geo), Metal Slug 3 (2000, Neo-Geo), Metal Slug 4 (2002, Neo-Geo), и Metal Slug 5 (2003, Neo-Geo). Эти игры закрепили фирменное сочетание плотной стрельбы, разветвлённых маршрутов, крупных боссов и постоянных визуальных шуток.
+
+Поздние части вывели серию за пределы Neo-Geo с Metal Slug 6 (2006, Atomiswave / PS2), Metal Slug 7 (2008, DS), и Metal Slug XX (2009, PSP). Даже при смене hardware серия сохранила тот же акцент на мгновенном аркадном экшене, 2D sprite-подаче и локальном кооперативе.</CustomColDescription>
+
+<CustomColDescription lang="pl">Metal Slug to seria run and gun oparta na szybkiej strzelaninie z boku, kooperacyjnej akcji, przesadzonej animacji oraz mieszance militarnej walki, obcych, zombie i slapstickowego humoru. Stworzona pierwotnie przez Nazca i SNK dla sprzętu Neo-Geo, stała się jedną z najbardziej znanych marek arcade SNK i jest szczególnie kojarzona ze swoimi szczegółowymi ręcznie rysowanymi sprite'ami oraz tempem typowym dla gier arcade.
+
+Trzon serii ukształtowały Metal Slug: Super Vehicle-001 (1996, Neo-Geo), Metal Slug 2: Super Vehicle-001/II (1998, Neo-Geo), Metal Slug X (1999, Neo-Geo), Metal Slug 3 (2000, Neo-Geo), Metal Slug 4 (2002, Neo-Geo), oraz Metal Slug 5 (2003, Neo-Geo). Gry te ustaliły charakterystyczne połączenie intensywnego strzelania, rozgałęzionych tras, dużych bossów i stałych wizualnych gagów.
+
+Późniejsze odsłony przeniosły serię poza Neo-Geo wraz z Metal Slug 6 (2006, Atomiswave / PS2), Metal Slug 7 (2008, DS), oraz Metal Slug XX (2009, PSP). Nawet przy zmianie sprzętu seria zachowała ten sam nacisk na natychmiastową akcję arcade, prezentację opartą na sprite'ach 2D i lokalną kooperację.</CustomColDescription>
+
+<CustomColDescription lang="ja">Metal Slugは、素早い横スクロールシューティング、協力プレイ、誇張されたアニメーション、そして軍事戦闘、エイリアン、ゾンビ、スラップスティック的なユーモアを組み合わせたrun and gunシリーズです。もともとはNazcaとSNKがNeo-Geo向けに制作し、SNKを代表するアーケードフランチャイズのひとつとなりました。特に、描き込みの細かい手描きスプライトとアーケードらしいテンポで知られています。
+
+シリーズの中核は、Metal Slug: Super Vehicle-001 (1996, Neo-Geo)、Metal Slug 2: Super Vehicle-001/II (1998, Neo-Geo)、Metal Slug X (1999, Neo-Geo)、Metal Slug 3 (2000, Neo-Geo)、Metal Slug 4 (2002, Neo-Geo)、そしてMetal Slug 5 (2003, Neo-Geo) によって形作られました。これらの作品が、引き締まった射撃、分岐ルート、大型ボス、そして絶え間ない視覚ギャグというシリーズの個性を確立しました。
+
+その後の作品では、Metal Slug 6 (2006, Atomiswave / PS2)、Metal Slug 7 (2008, DS)、そしてMetal Slug XX (2009, PSP) によって、シリーズはNeo-Geo以外のハードへ広がっていきました。ハードが変わっても、即応性の高いアーケードアクション、2Dスプライト表現、そしてローカル協力プレイという軸は維持されました。</CustomColDescription>
+
+</variables>
+</theme>

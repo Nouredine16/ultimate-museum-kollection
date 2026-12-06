@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Q*bert</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>Gottlieb</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Q*bert is Gottlieb’s arcade puzzle-action series, built around isometric hopping, color-changing cubes and a character-driven style that became one of the most recognizable symbols of early arcade gaming. Launched in 1982, it stood out through its unusual diagonal controls, abstract pseudo-3D playfield and the expressive personality of Q*bert himself.
+
+Across the collection, the best-known titles are Q*bert (1982, Arcade, Atari 2600, ColecoVision, Intellivision, Commodore 64, NES, Game Boy), Q*bert’s Qubes (1983, Arcade), Q*bert 3 (1992, SNES) and the 1999 Q*bert remake (1999-2000, PlayStation, PC, Game Boy Color, Dreamcast). The original game remains the clear reference point of the collection, while the series is especially remembered for Q*bert’s “swearing” speech bubble style and for remaining one of the higher-profile names of the arcade golden age.</CustomColDescription>
+
+<CustomColDescription lang="fr">Q*bert est la série puzzle-action arcade de Gottlieb, construite autour de sauts isométriques, de cubes changeant de couleur et d’un style très centré sur le personnage, devenu l’un des symboles les plus reconnaissables du début de l’arcade. Lancée en 1982, elle s’est distinguée par ses commandes diagonales inhabituelles, son terrain de jeu pseudo-3D abstrait et la personnalité très expressive de Q*bert lui-même.
+
+À travers la collection, les titres les plus connus sont Q*bert (1982, Arcade, Atari 2600, ColecoVision, Intellivision, Commodore 64, NES, Game Boy), Q*bert’s Qubes (1983, Arcade), Q*bert 3 (1992, SNES) et le remake de Q*bert de 1999 (1999-2000, PlayStation, PC, Game Boy Color, Dreamcast). Le jeu original reste le point de référence évident de la collection, tandis que la série est surtout retenue pour le style de bulles “jurées” de Q*bert et pour être restée l’un des noms marquants de l’âge d’or de l’arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">Q*bert es la serie arcade de puzzle-acción de Gottlieb, construida en torno a saltos isométricos, cubos que cambian de color y un estilo muy centrado en el personaje que se convirtió en uno de los símbolos más reconocibles de los primeros años del arcade. Lanzada en 1982, destacó por sus inusuales controles diagonales, su campo de juego abstracto en pseudo-3D y la expresiva personalidad del propio Q*bert.
+
+A lo largo de la colección, los títulos más conocidos son Q*bert (1982, Arcade, Atari 2600, ColecoVision, Intellivision, Commodore 64, NES, Game Boy), Q*bert’s Qubes (1983, Arcade), Q*bert 3 (1992, SNES) y el remake de Q*bert de 1999 (1999-2000, PlayStation, PC, Game Boy Color, Dreamcast). El juego original sigue siendo el punto de referencia claro de la colección, mientras que la serie es especialmente recordada por el estilo de bocadillos “blasfemos” de Q*bert y por seguir siendo uno de los nombres destacados de la edad de oro del arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">Q*bert è la serie arcade puzzle-action di Gottlieb, costruita attorno a salti isometrici, cubi che cambiano colore e a uno stile fortemente centrato sul personaggio, diventato uno dei simboli più riconoscibili dei primi anni dell’arcade. Lanciata nel 1982, si distinse per gli insoliti controlli diagonali, il suo campo di gioco astratto in pseudo-3D e la personalità molto espressiva di Q*bert stesso.
+
+Attraverso la collection, i titoli più noti sono Q*bert (1982, Arcade, Atari 2600, ColecoVision, Intellivision, Commodore 64, NES, Game Boy), Q*bert’s Qubes (1983, Arcade), Q*bert 3 (1992, SNES) e il remake di Q*bert del 1999 (1999-2000, PlayStation, PC, Game Boy Color, Dreamcast). Il gioco originale resta il chiaro punto di riferimento della collection, mentre la serie è ricordata soprattutto per lo stile delle nuvolette “imprecanti” di Q*bert e per essere rimasta uno dei nomi più importanti dell’età d’oro dell’arcade.</CustomColDescription>
+
+<CustomColDescription lang="pt">Q*bert é a série arcade de puzzle-action da Gottlieb, construída em torno de saltos isométricos, cubos que mudam de cor e um estilo fortemente centrado na personagem, que se tornou um dos símbolos mais reconhecíveis dos primeiros tempos dos arcades. Lançada em 1982, destacou-se pelos seus controlos diagonais invulgares, pelo seu campo de jogo abstrato em pseudo-3D e pela personalidade expressiva do próprio Q*bert.
+
+Ao longo da coleção, os títulos mais conhecidos são Q*bert (1982, Arcade, Atari 2600, ColecoVision, Intellivision, Commodore 64, NES, Game Boy), Q*bert’s Qubes (1983, Arcade), Q*bert 3 (1992, SNES) e o remake de Q*bert de 1999 (1999-2000, PlayStation, PC, Game Boy Color, Dreamcast). O jogo original continua a ser o ponto de referência claro da coleção, enquanto a série é especialmente lembrada pelo estilo de balões “a praguejar” de Q*bert e por permanecer um dos nomes de maior destaque da era dourada dos arcades.</CustomColDescription>
+
+<CustomColDescription lang="de">Q*bert ist Gottliebs Arcade-Puzzle-Action-Reihe, die auf isometrischem Hüpfen, farbwechselnden Würfeln und einem stark figurengetragenen Stil basiert, der zu einem der bekanntesten Symbole der frühen Arcade-Zeit wurde. Seit ihrem Start 1982 fiel sie durch ihre ungewöhnlichen diagonalen Steuerungen, ihr abstraktes Pseudo-3D-Spielfeld und die ausdrucksstarke Persönlichkeit von Q*bert selbst auf.
+
+Über die Sammlung hinweg sind die bekanntesten Titel Q*bert (1982, Arcade, Atari 2600, ColecoVision, Intellivision, Commodore 64, NES, Game Boy), Q*bert’s Qubes (1983, Arcade), Q*bert 3 (1992, SNES) und das Q*bert-Remake von 1999 (1999-2000, PlayStation, PC, Game Boy Color, Dreamcast). Das Originalspiel bleibt der klare Bezugspunkt der Sammlung, während die Reihe besonders für Q*berts “fluchende” Sprechblasenoptik und dafür in Erinnerung geblieben ist, einer der prominenteren Namen des goldenen Arcade-Zeitalters geblieben zu sein.</CustomColDescription>
+
+<CustomColDescription lang="ru">Q*bert - это аркадная серия puzzle-action от Gottlieb, построенная вокруг изометрических прыжков, меняющих цвет кубов и ярко выраженного персонажного стиля, ставшего одним из самых узнаваемых символов ранней аркадной эпохи. Запущенная в 1982 году, она выделялась необычным диагональным управлением, абстрактным псевдо-3D игровым полем и очень выразительной личностью самого Q*bert.
+
+В рамках коллекции наиболее известными играми являются Q*bert (1982, Arcade, Atari 2600, ColecoVision, Intellivision, Commodore 64, NES, Game Boy), Q*bert’s Qubes (1983, Arcade), Q*bert 3 (1992, SNES) и ремейк Q*bert 1999 года (1999-2000, PlayStation, PC, Game Boy Color, Dreamcast). Оригинальная игра остаётся очевидной точкой отсчёта для этой коллекции, а сама серия особенно запомнилась “ругающимся” стилем речевых пузырей Q*bert и тем, что осталась одним из более заметных имён золотого века аркад.</CustomColDescription>
+
+<CustomColDescription lang="pl">Q*bert to arcade’owa seria puzzle-action od Gottlieb, zbudowana wokół izometrycznych skoków, zmieniających kolor kostek i mocno opartego na postaci stylu, który stał się jednym z najbardziej rozpoznawalnych symboli wczesnej ery arcade. Uruchomiona w 1982 roku, wyróżniała się nietypowym ukośnym sterowaniem, abstrakcyjnym pseudo-3D polem gry oraz bardzo ekspresyjną osobowością samego Q*berta.
+
+W obrębie tej kolekcji najbardziej znane tytuły to Q*bert (1982, Arcade, Atari 2600, ColecoVision, Intellivision, Commodore 64, NES, Game Boy), Q*bert’s Qubes (1983, Arcade), Q*bert 3 (1992, SNES) oraz remake Q*bert z 1999 roku (1999-2000, PlayStation, PC, Game Boy Color, Dreamcast). Oryginalna gra pozostaje wyraźnym punktem odniesienia całej kolekcji, a sama seria jest szczególnie pamiętana za “przeklinające” dymki dialogowe Q*berta i za to, że pozostała jedną z bardziej rozpoznawalnych nazw złotej ery arcade.</CustomColDescription>
+
+<CustomColDescription lang="ja">Q*bertは、isometricなジャンプ、色が変わるキューブ、そして初期アーケード時代を象徴する存在となったキャラクター性の強いスタイルを軸にしたGottliebのarcade puzzle-actionシリーズです。1982年に登場し、独特な斜め入力の操作、抽象的なpseudo-3Dのプレイフィールド、そしてQ*bert自身の表情豊かな個性によって際立っていました。
+
+このコレクションの中でもっともよく知られた作品には、Q*bert (1982, Arcade, Atari 2600, ColecoVision, Intellivision, Commodore 64, NES, Game Boy)、Q*bert’s Qubes (1983, Arcade)、Q*bert 3 (1992, SNES)、そして1999年のQ*bertリメイク (1999-2000, PlayStation, PC, Game Boy Color, Dreamcast) があります。オリジナル作品はいまもこのコレクションの明確な基準作であり、シリーズ全体としても、Q*bertの“悪態のような”吹き出し表現と、アーケード黄金時代を代表する知名度の高い名前のひとつであり続けたことによって特に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

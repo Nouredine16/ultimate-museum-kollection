@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>Sammy (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1992</AutoColReleaseDate>
+
+<AutoColManufacturer>Sammy Corporation</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>Sammy Corporation (Arcade) was a Japanese amusement and arcade company active before its merger with SEGA. Its arcade catalogue included Viewpoint (1992, Neo-Geo), Survival Arts (1993), Daioh (1993), Change Air Blade (1999) and Guilty Gear X (2000, Naomi).
+
+The company became more visible in arcades through Atomiswave, a cartridge-based system released in 2003 with Dreamcast-derived hardware. Its games included Demolish Fist (2003, Atomiswave), Dolphin Blue (2003, Atomiswave), Maximum Speed (2003, Atomiswave) and Sports Shooting USA (2003, Atomiswave).
+
+Sammy merged with SEGA in 2004 to form SEGA Sammy Holdings. Its arcade identity is mainly tied to Atomiswave, later SNK Playmore releases on the system, and the transition from independent amusement company to part of SEGA’s wider arcade business.</AutoColDescription>
+
+<AutoColDescription lang="fr">Sammy Corporation (Arcade) était une société japonaise d’amusement et d’arcade active avant sa fusion avec SEGA. Son catalogue arcade inclut Viewpoint (1992, Neo-Geo), Survival Arts (1993), Daioh (1993), Change Air Blade (1999) et Guilty Gear X (2000, Naomi).
+
+La société devint plus visible en arcade grâce à Atomiswave, un système à cartouches sorti en 2003 avec un hardware dérivé de la Dreamcast. Ses jeux incluent Demolish Fist (2003, Atomiswave), Dolphin Blue (2003, Atomiswave), Maximum Speed (2003, Atomiswave) et Sports Shooting USA (2003, Atomiswave).
+
+Sammy fusionna avec SEGA en 2004 pour former SEGA Sammy Holdings. Son identité arcade reste surtout liée à Atomiswave, aux sorties ultérieures de SNK Playmore sur le système et à la transition d’une société d’amusement indépendante vers une partie de l’activité arcade plus large de SEGA.</AutoColDescription>
+
+<AutoColDescription lang="es">Sammy Corporation (Arcade) fue una compañía japonesa de amusement y arcade activa antes de su fusión con SEGA. Su catálogo arcade incluyó Viewpoint (1992, Neo-Geo), Survival Arts (1993), Daioh (1993), Change Air Blade (1999) y Guilty Gear X (2000, Naomi).
+
+La compañía se hizo más visible en arcades mediante Atomiswave, un sistema basado en cartuchos lanzado en 2003 con hardware derivado de Dreamcast. Sus juegos incluyeron Demolish Fist (2003, Atomiswave), Dolphin Blue (2003, Atomiswave), Maximum Speed (2003, Atomiswave) y Sports Shooting USA (2003, Atomiswave).
+
+Sammy se fusionó con SEGA en 2004 para formar SEGA Sammy Holdings. Su identidad arcade está ligada principalmente a Atomiswave, a los lanzamientos posteriores de SNK Playmore en el sistema y a la transición de compañía amusement independiente a parte del negocio arcade más amplio de SEGA.</AutoColDescription>
+
+<AutoColDescription lang="it">Sammy Corporation (Arcade) era una compagnia giapponese di amusement e arcade attiva prima della fusione con SEGA. Il suo catalogo arcade includeva Viewpoint (1992, Neo-Geo), Survival Arts (1993), Daioh (1993), Change Air Blade (1999) e Guilty Gear X (2000, Naomi).
+
+La compagnia divenne più visibile nelle sale giochi tramite Atomiswave, un sistema a cartucce uscito nel 2003 con hardware derivato da Dreamcast. I suoi giochi includevano Demolish Fist (2003, Atomiswave), Dolphin Blue (2003, Atomiswave), Maximum Speed (2003, Atomiswave) e Sports Shooting USA (2003, Atomiswave).
+
+Sammy si fuse con SEGA nel 2004 per formare SEGA Sammy Holdings. La sua identità arcade è legata soprattutto ad Atomiswave, alle successive uscite SNK Playmore sul sistema e alla transizione da compagnia amusement indipendente a parte del più ampio business arcade di SEGA.</AutoColDescription>
+
+<AutoColDescription lang="pt">Sammy Corporation (Arcade) foi uma empresa japonesa de amusement e arcade ativa antes de sua fusão com a SEGA. Seu catálogo arcade incluiu Viewpoint (1992, Neo-Geo), Survival Arts (1993), Daioh (1993), Change Air Blade (1999) e Guilty Gear X (2000, Naomi).
+
+A empresa tornou-se mais visível nos arcades por meio do Atomiswave, um sistema baseado em cartuchos lançado em 2003 com hardware derivado do Dreamcast. Seus jogos incluíram Demolish Fist (2003, Atomiswave), Dolphin Blue (2003, Atomiswave), Maximum Speed (2003, Atomiswave) e Sports Shooting USA (2003, Atomiswave).
+
+A Sammy se fundiu com a SEGA em 2004 para formar a SEGA Sammy Holdings. Sua identidade arcade está ligada principalmente ao Atomiswave, aos lançamentos posteriores da SNK Playmore no sistema e à transição de empresa amusement independente para parte do negócio arcade mais amplo da SEGA.</AutoColDescription>
+
+<AutoColDescription lang="de">Sammy Corporation (Arcade) war ein japanisches Amusement- und Arcade-Unternehmen, das vor seiner Fusion mit SEGA aktiv war. Der Arcade-Katalog umfasste Viewpoint (1992, Neo-Geo), Survival Arts (1993), Daioh (1993), Change Air Blade (1999) und Guilty Gear X (2000, Naomi).
+
+Das Unternehmen wurde in Spielhallen durch Atomiswave sichtbarer, ein 2003 veröffentlichtes cartridge-basiertes System mit Dreamcast-abgeleiteter Hardware. Zu den Spielen gehörten Demolish Fist (2003, Atomiswave), Dolphin Blue (2003, Atomiswave), Maximum Speed (2003, Atomiswave) und Sports Shooting USA (2003, Atomiswave).
+
+Sammy fusionierte 2004 mit SEGA zu SEGA Sammy Holdings. Die Arcade-Identität ist vor allem mit Atomiswave, späteren SNK Playmore-Veröffentlichungen auf dem System und dem Übergang von einem unabhängigen Amusement-Unternehmen zu einem Teil von SEGAs größerem Arcade-Geschäft verbunden.</AutoColDescription>
+
+<AutoColDescription lang="ru">Sammy Corporation (Arcade) - японская amusement и arcade компания, активная до слияния с SEGA. Ее arcade-каталог включал Viewpoint (1992, Neo-Geo), Survival Arts (1993), Daioh (1993), Change Air Blade (1999) и Guilty Gear X (2000, Naomi).
+
+Компания стала заметнее в arcade благодаря Atomiswave, cartridge-based system, выпущенной в 2003 году с Dreamcast-derived hardware. Ее игры включали Demolish Fist (2003, Atomiswave), Dolphin Blue (2003, Atomiswave), Maximum Speed (2003, Atomiswave) и Sports Shooting USA (2003, Atomiswave).
+
+Sammy объединилась с SEGA в 2004 году, образовав SEGA Sammy Holdings. Ее arcade-идентичность в основном связана с Atomiswave, более поздними релизами SNK Playmore на этой системе и переходом от независимой amusement-компании к части более широкого arcade-бизнеса SEGA.</AutoColDescription>
+
+<AutoColDescription lang="pl">Sammy Corporation (Arcade) było japońską firmą amusement i arcade aktywną przed połączeniem z SEGA. Katalog arcade obejmował Viewpoint (1992, Neo-Geo), Survival Arts (1993), Daioh (1993), Change Air Blade (1999) i Guilty Gear X (2000, Naomi).
+
+Firma stała się bardziej widoczna w arcade dzięki Atomiswave, systemowi kartridżowemu wydanemu w 2003 roku z hardware wywodzącym się z Dreamcast. Jego gry obejmowały Demolish Fist (2003, Atomiswave), Dolphin Blue (2003, Atomiswave), Maximum Speed (2003, Atomiswave) i Sports Shooting USA (2003, Atomiswave).
+
+Sammy połączyła się z SEGA w 2004 roku, tworząc SEGA Sammy Holdings. Jej tożsamość arcade jest głównie związana z Atomiswave, późniejszymi wydaniami SNK Playmore na tym systemie oraz przejściem od niezależnej firmy amusement do części szerszego biznesu arcade SEGA.</AutoColDescription>
+
+<AutoColDescription lang="ja">Sammy Corporation (Arcade)は、SEGAとの合併前に活動していた日本のamusementおよびアーケード企業です。アーケードカタログにはViewpoint (1992, Neo-Geo)、Survival Arts (1993)、Daioh (1993)、Change Air Blade (1999)、Guilty Gear X (2000, Naomi)があります。
+
+同社は、Dreamcast-derived hardwareを用いた2003年発売のカートリッジ式システムAtomiswaveによって、アーケードでより目立つ存在になりました。そのゲームにはDemolish Fist (2003, Atomiswave)、Dolphin Blue (2003, Atomiswave)、Maximum Speed (2003, Atomiswave)、Sports Shooting USA (2003, Atomiswave)があります。
+
+Sammyは2004年にSEGAと合併し、SEGA Sammy Holdingsを形成しました。そのアーケードでの存在感は主にAtomiswave、同システムでの後期SNK Playmore作品、そして独立したamusement企業からSEGAのより広いアーケード事業の一部へ移行した流れに結びついています。</AutoColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Cloudy with a Chance of Meatballs</CustomColName>
+
+<CustomColReleaseDate>2009</CustomColReleaseDate>
+
+<CustomColManufacturer>Ubisoft</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Cloudy with a Chance of Meatballs is a small action-adventure game family based on the film series. It centers on Flint Lockwood’s gadgets, food-based enemies, and a light comic style aimed at younger players.
+
+The series began with Cloudy with a Chance of Meatballs in 2009 on PlayStation 3, Xbox 360, Wii, Nintendo DS, PSP, and Windows, then later returned with Cloudy with a Chance of Meatballs 2 on Nintendo DS and Nintendo 3DS. The original remains the key entry, while the sequel stayed a much smaller handheld follow-up.</CustomColDescription>
+
+<CustomColDescription lang="pl">Cloudy with a Chance of Meatballs to niewielka rodzina gier action-adventure oparta na serii filmowej. Skupia się na gadżetach Flinta Lockwooda, przeciwnikach z jedzenia i lekkim komediowym stylu skierowanym do młodszych graczy.
+
+Seria zaczęła się od Cloudy with a Chance of Meatballs w 2009 roku na PlayStation 3, Xbox 360, Wii, Nintendo DS, PSP i Windows, a później powróciła z Cloudy with a Chance of Meatballs 2 na Nintendo DS i Nintendo 3DS. Oryginał pozostaje najważniejszą odsłoną, podczas gdy sequel był znacznie mniejszą kontynuacją przeznaczoną głównie na handheldy.</CustomColDescription>
+
+<CustomColDescription lang="ru">Cloudy with a Chance of Meatballs - это небольшое семейство action-adventure игр по мотивам киносерии. Серия сосредоточена на гаджетах Флинта Локвуда, врагах из еды и лёгком комедийном стиле, ориентированном на более молодую аудиторию.
+
+Серия началась с Cloudy with a Chance of Meatballs в 2009 году на PlayStation 3, Xbox 360, Wii, Nintendo DS, PSP и Windows, а позже вернулась с Cloudy with a Chance of Meatballs 2 на Nintendo DS и Nintendo 3DS. Оригинальная игра остаётся ключевой частью серии, тогда как продолжение было значительно более скромным портативным выпуском.</CustomColDescription>
+
+<CustomColDescription lang="es">Cloudy with a Chance of Meatballs es una pequeña familia de juegos de acción y aventura basada en la serie de películas. Se centra en los inventos de Flint Lockwood, enemigos hechos de comida y un estilo cómico ligero orientado a jugadores más jóvenes.
+
+La serie comenzó con Cloudy with a Chance of Meatballs en 2009 para PlayStation 3, Xbox 360, Wii, Nintendo DS, PSP y Windows, y más tarde regresó con Cloudy with a Chance of Meatballs 2 en Nintendo DS y Nintendo 3DS. El original sigue siendo la entrega clave, mientras que la secuela fue una continuación portátil mucho más modesta.</CustomColDescription>
+
+<CustomColDescription lang="de">Cloudy with a Chance of Meatballs ist eine kleine Action-Adventure-Spielreihe auf Basis der Filmserie. Sie konzentriert sich auf Flint Lockwoods Erfindungen, essensbasierte Gegner und einen leichten, komischen Stil für ein jüngeres Publikum.
+
+Die Reihe begann 2009 mit Cloudy with a Chance of Meatballs für PlayStation 3, Xbox 360, Wii, Nintendo DS, PSP und Windows und kehrte später mit Cloudy with a Chance of Meatballs 2 für Nintendo DS und Nintendo 3DS zurück. Das Original bleibt der wichtigste Teil, während die Fortsetzung eine deutlich kleinere Handheld-Nachfolge blieb.</CustomColDescription>
+
+<CustomColDescription lang="fr">Cloudy with a Chance of Meatballs est une petite famille de jeux d’action-aventure basée sur la série de films. Elle repose sur les gadgets de Flint Lockwood, des ennemis faits de nourriture et un ton comique léger destiné à un jeune public.
+
+La série débute avec Cloudy with a Chance of Meatballs en 2009 sur PlayStation 3, Xbox 360, Wii, Nintendo DS, PSP et Windows, puis revient plus tard avec Cloudy with a Chance of Meatballs 2 sur Nintendo DS et Nintendo 3DS. L’original reste l’épisode clé, tandis que la suite est restée une continuation portable bien plus modeste.</CustomColDescription>
+
+<CustomColDescription lang="it">Cloudy with a Chance of Meatballs è una piccola famiglia di giochi action-adventure basata sulla serie cinematografica. Si concentra sui gadget di Flint Lockwood, sui nemici fatti di cibo e su uno stile comico leggero pensato per i giocatori più giovani.
+
+La serie iniziò con Cloudy with a Chance of Meatballs nel 2009 su PlayStation 3, Xbox 360, Wii, Nintendo DS, PSP e Windows, per poi tornare più tardi con Cloudy with a Chance of Meatballs 2 su Nintendo DS e Nintendo 3DS. L’originale resta il capitolo chiave, mentre il seguito è rimasto una continuazione portatile molto più piccola.</CustomColDescription>
+
+<CustomColDescription lang="pt">Cloudy with a Chance of Meatballs é uma pequena família de jogos de ação e aventura baseada na série de filmes. Centra-se nos gadgets de Flint Lockwood, em inimigos feitos de comida e num estilo cómico leve voltado para jogadores mais jovens.
+
+A série começou com Cloudy with a Chance of Meatballs em 2009 na PlayStation 3, Xbox 360, Wii, Nintendo DS, PSP e Windows, regressando mais tarde com Cloudy with a Chance of Meatballs 2 na Nintendo DS e Nintendo 3DS. O original continua a ser a entrada-chave, enquanto a sequela permaneceu uma continuação portátil bem mais modesta.</CustomColDescription>
+
+<CustomColDescription lang="nl">Cloudy with a Chance of Meatballs is een kleine action-adventure-gamereeks gebaseerd op de filmreeks. De reeks draait om Flint Lockwoods gadgets, vijanden van voedsel en een lichte komische stijl gericht op jongere spelers.
+
+De reeks begon met Cloudy with a Chance of Meatballs in 2009 op PlayStation 3, Xbox 360, Wii, Nintendo DS, PSP en Windows, en keerde later terug met Cloudy with a Chance of Meatballs 2 op Nintendo DS en Nintendo 3DS. Het origineel blijft de belangrijkste titel, terwijl het vervolg een veel kleinere handheld-opvolger bleef.</CustomColDescription>
+
+<CustomColDescription lang="ja">Cloudy with a Chance of Meatballsは、映画シリーズを原作とした小規模なアクションアドベンチャーゲームシリーズです。Flint Lockwoodの発明品、食べ物をモチーフにした敵、そして若いプレイヤー向けの軽いコミカルな作風が特徴です。
+
+シリーズは2009年のCloudy with a Chance of Meatballsから始まり、PlayStation 3、Xbox 360、Wii、Nintendo DS、PSP、Windowsで発売されました。その後、Nintendo DSとNintendo 3DS向けにCloudy with a Chance of Meatballs 2が登場しましたが、中心となるのは今も初代作品であり、続編はより小規模な携帯機向けフォローアップにとどまりました。</CustomColDescription>
+
+</variables>
+</theme>

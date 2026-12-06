@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Family Guy</CustomColName>
+
+<CustomColReleaseDate>2006</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Family Guy is a licensed game line based on the animated series, built mainly around Family Guy Video Game! (2006) on PS2, Xbox and PSP, and Family Guy: Back to the Multiverse (2012) on PS3, Xbox 360 and PC. Other games also appeared on mobile, but the console titles remained the main entries.
+
+The series stayed centered on Peter, Stewie, Brian and the show's cutaway-style humor, usually turning its world into action or platform-based adaptations rather than a long-running game franchise with many major sequels.</CustomColDescription>
+
+<CustomColDescription lang="fr">Family Guy est une lignée de jeux sous licence basée sur la série animée, construite principalement autour de Family Guy Video Game! (2006) sur PS2, Xbox et PSP, et de Family Guy: Back to the Multiverse (2012) sur PS3, Xbox 360 et PC. D'autres jeux sont aussi sortis sur mobile, mais les titres sur consoles sont restés les entrées principales.
+
+La série est restée centrée sur Peter, Stewie, Brian et l'humour à base de cutaways propre à la série, transformant le plus souvent cet univers en adaptations d'action ou de plateforme plutôt qu'en grande franchise vidéoludique à nombreuses suites majeures.</CustomColDescription>
+
+<CustomColDescription lang="es">Family Guy es una línea de juegos con licencia basada en la serie animada, construida principalmente alrededor de Family Guy Video Game! (2006) en PS2, Xbox y PSP, y Family Guy: Back to the Multiverse (2012) en PS3, Xbox 360 y PC. También aparecieron otros juegos en móvil, pero los títulos de consola siguieron siendo las entradas principales.
+
+La serie se mantuvo centrada en Peter, Stewie, Brian y el humor de cutaways del programa, convirtiendo normalmente su universo en adaptaciones de acción o plataformas más que en una gran franquicia de videojuegos con muchas secuelas importantes.</CustomColDescription>
+
+<CustomColDescription lang="it">Family Guy è una linea di giochi su licenza basata sulla serie animata, costruita soprattutto attorno a Family Guy Video Game! (2006) su PS2, Xbox e PSP, e Family Guy: Back to the Multiverse (2012) su PS3, Xbox 360 e PC. Altri giochi sono usciti anche su mobile, ma i titoli per console sono rimasti le entrate principali.
+
+La serie è rimasta centrata su Peter, Stewie, Brian e sull'umorismo a cutaway dello show, trasformando di solito il suo universo in adattamenti action o platform piuttosto che in una lunga franchise videoludica con molte grandi sequenze.</CustomColDescription>
+
+<CustomColDescription lang="pt">Family Guy é uma linha de jogos licenciados baseada na série animada, construída principalmente em torno de Family Guy Video Game! (2006) na PS2, Xbox e PSP, e Family Guy: Back to the Multiverse (2012) na PS3, Xbox 360 e PC. Outros jogos também apareceram em mobile, mas os títulos de consola continuaram a ser as entradas principais.
+
+A série manteve-se centrada em Peter, Stewie, Brian e no humor de cutaways do programa, transformando geralmente o seu mundo em adaptações de ação ou plataformas, em vez de uma longa franquia de videojogos com muitas grandes sequelas.</CustomColDescription>
+
+<CustomColDescription lang="de">Family Guy ist eine lizenzierte Spielreihe auf Basis der Zeichentrickserie, die vor allem aus Family Guy Video Game! (2006) für PS2, Xbox und PSP sowie Family Guy: Back to the Multiverse (2012) für PS3, Xbox 360 und PC besteht. Weitere Spiele erschienen auch für Mobilgeräte, doch die Konsolentitel blieben die wichtigsten Einträge.
+
+Die Reihe blieb auf Peter, Stewie, Brian und den typischen Cutaway-Humor der Serie fokussiert und verwandelte deren Welt meist in Action- oder Plattform-Adaptionen statt in eine langlaufende Spielreihe mit vielen großen Fortsetzungen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Family Guy - это линия лицензированных игр по мотивам анимационного сериала, построенная в основном вокруг Family Guy Video Game! (2006) на PS2, Xbox и PSP, а также Family Guy: Back to the Multiverse (2012) на PS3, Xbox 360 и PC. Другие игры тоже выходили на мобильных устройствах, но именно консольные версии остались основными.
+
+Серия оставалась сосредоточенной на Питере, Стьюи, Брайане и фирменном юморе сериала с cutaway-сценами, обычно превращая этот мир в action- или platform-адаптации, а не в большую игровую франшизу со множеством крупных сиквелов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Family Guy to linia gier licencyjnych oparta na serialu animowanym, zbudowana głównie wokół Family Guy Video Game! (2006) na PS2, Xbox i PSP oraz Family Guy: Back to the Multiverse (2012) na PS3, Xbox 360 i PC. Inne gry pojawiały się także na urządzeniach mobilnych, ale to wersje konsolowe pozostały głównymi odsłonami.
+
+Seria pozostawała skupiona na Peterze, Stewiem, Brianie i humorze opartym na cutawayach, zwykle zamieniając ten świat w adaptacje action lub platformowe, a nie w długą grową franczyzę z wieloma dużymi sequelami.</CustomColDescription>
+
+<CustomColDescription lang="nl">Family Guy is een gelicentieerde gamelijn gebaseerd op de animatieserie, vooral opgebouwd rond Family Guy Video Game! (2006) op PS2, Xbox en PSP en Family Guy: Back to the Multiverse (2012) op PS3, Xbox 360 en PC. Er verschenen ook andere games op mobiel, maar de consoletitels bleven de belangrijkste delen.
+
+De reeks bleef gericht op Peter, Stewie, Brian en de cutaway-achtige humor van de show, en zette die wereld meestal om in actie- of platformadaptaties in plaats van in een langlopende gamefranchise met veel grote vervolgen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Family Guyは、アニメシリーズを原作としたライセンスゲーム系統で、主にPS2、Xbox、PSPのFamily Guy Video Game! (2006) と、PS3、Xbox 360、PCのFamily Guy: Back to the Multiverse (2012) を中心に展開されました。モバイル向け作品も存在しましたが、中心となったのは家庭用ゲーム機向けの作品です。
+
+このシリーズは、Peter、Stewie、Brian、そして番組特有のcutaway風ユーモアを軸にしており、多くの場合は大規模な続編型フランチャイズというより、アクションやプラットフォーム型のライセンス作品として展開されました。</CustomColDescription>
+
+</variables>
+</theme>

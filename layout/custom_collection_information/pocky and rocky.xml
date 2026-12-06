@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pocky &amp; Rocky / Kiki Kaikai</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>TAITO</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Pocky &amp; Rocky is a cute but demanding run-and-gun shooter line rooted in Japanese folklore, built around the shrine maiden Pocky and the tanuki Rocky fighting yōkai with fast top-down action. The series began with TAITO’s Kiki Kaikai (1986, arcade), then took its best-known form with Pocky &amp; Rocky (1992, SNES), followed by Pocky &amp; Rocky 2 (1994, SNES) and Pocky &amp; Rocky with Becky (2001, Game Boy Advance).
+
+More than a huge long-running franchise, Pocky &amp; Rocky is mainly defined by that small line of arcade and console shooters and by its mix of cooperative action, supernatural Japanese setting and colorful Natsume style. The series later returned with Pocky &amp; Rocky Reshrined (2022, PS4, Switch, Windows, Xbox Series X|S), which helped reconnect the modern series to its SNES roots.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pocky &amp; Rocky est une lignée de shooters run-and-gun mignonne mais exigeante, enracinée dans le folklore japonais, construite autour de la prêtresse Pocky et du tanuki Rocky combattant des yōkai dans une action vue de dessus très rapide. La série débute avec Kiki Kaikai de TAITO (1986, arcade), puis prend sa forme la plus connue avec Pocky &amp; Rocky (1992, SNES), suivi de Pocky &amp; Rocky 2 (1994, SNES) et Pocky &amp; Rocky with Becky (2001, Game Boy Advance).
+
+Plus qu’une immense franchise sur la durée, Pocky &amp; Rocky se définit surtout par cette petite lignée de shooters arcade et console, ainsi que par son mélange d’action coopérative, de décor surnaturel japonais et de style coloré propre à Natsume. La série est ensuite revenue avec Pocky &amp; Rocky Reshrined (2022, PS4, Switch, Windows, Xbox Series X|S), qui a permis de reconnecter la série moderne à ses racines SNES.</CustomColDescription>
+
+<CustomColDescription lang="es">Pocky &amp; Rocky es una línea de shooters run-and-gun adorable pero exigente, arraigada en el folclore japonés y construida alrededor de la sacerdotisa Pocky y el tanuki Rocky luchando contra yōkai en una rápida acción cenital. La serie comenzó con Kiki Kaikai de TAITO (1986, arcade), y luego encontró su forma más conocida con Pocky &amp; Rocky (1992, SNES), seguido por Pocky &amp; Rocky 2 (1994, SNES) y Pocky &amp; Rocky with Becky (2001, Game Boy Advance).
+
+Más que una enorme franquicia de larga duración, Pocky &amp; Rocky se define sobre todo por esa pequeña línea de shooters de arcade y consola, y por su mezcla de acción cooperativa, ambientación sobrenatural japonesa y colorido estilo de Natsume. La serie regresó más tarde con Pocky &amp; Rocky Reshrined (2022, PS4, Switch, Windows, Xbox Series X|S), que ayudó a reconectar la serie moderna con sus raíces de SNES.</CustomColDescription>
+
+<CustomColDescription lang="it">Pocky &amp; Rocky è una linea di shooter run-and-gun carina ma impegnativa, radicata nel folklore giapponese e costruita attorno alla sacerdotessa Pocky e al tanuki Rocky che combattono yōkai in una veloce azione dall’alto. La serie iniziò con Kiki Kaikai di TAITO (1986, arcade), per poi trovare la sua forma più nota con Pocky &amp; Rocky (1992, SNES), seguito da Pocky &amp; Rocky 2 (1994, SNES) e Pocky &amp; Rocky with Becky (2001, Game Boy Advance).
+
+Più che una grande franchise di lunga durata, Pocky &amp; Rocky si definisce soprattutto attraverso quella piccola linea di shooter arcade e console e per il suo mix di azione cooperativa, ambientazione soprannaturale giapponese e colorato stile Natsume. La serie è poi tornata con Pocky &amp; Rocky Reshrined (2022, PS4, Switch, Windows, Xbox Series X|S), che ha aiutato a ricollegare la serie moderna alle sue radici SNES.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pocky &amp; Rocky é uma linha de shooters run-and-gun fofa mas exigente, enraizada no folclore japonês e construída em torno da sacerdotisa Pocky e do tanuki Rocky a combater yōkai numa rápida ação vista de cima. A série começou com Kiki Kaikai da TAITO (1986, arcade), e depois encontrou a sua forma mais conhecida com Pocky &amp; Rocky (1992, SNES), seguido por Pocky &amp; Rocky 2 (1994, SNES) e Pocky &amp; Rocky with Becky (2001, Game Boy Advance).
+
+Mais do que uma enorme franquia de longa duração, Pocky &amp; Rocky define-se sobretudo por essa pequena linha de shooters arcade e consola, e pela sua mistura de ação cooperativa, cenário sobrenatural japonês e colorido estilo da Natsume. A série regressou mais tarde com Pocky &amp; Rocky Reshrined (2022, PS4, Switch, Windows, Xbox Series X|S), que ajudou a reconectar a série moderna às suas raízes de SNES.</CustomColDescription>
+
+<CustomColDescription lang="de">Pocky &amp; Rocky ist eine niedliche, aber fordernde Run-and-Gun-Shooter-Reihe mit Wurzeln in der japanischen Folklore, aufgebaut um die Schreinmaid Pocky und den Tanuki Rocky, die in schneller Top-Down-Action gegen Yōkai kämpfen. Die Reihe begann mit TAITOs Kiki Kaikai (1986, Arcade) und fand ihre bekannteste Form mit Pocky &amp; Rocky (1992, SNES), gefolgt von Pocky &amp; Rocky 2 (1994, SNES) und Pocky &amp; Rocky with Becky (2001, Game Boy Advance).
+
+Mehr als eine riesige langlebige Franchise wird Pocky &amp; Rocky vor allem durch diese kleine Linie von Arcade- und Konsolen-Shootern sowie durch ihre Mischung aus kooperativer Action, übernatürlichem japanischem Setting und farbenfrohem Natsume-Stil definiert. Später kehrte die Reihe mit Pocky &amp; Rocky Reshrined (2022, PS4, Switch, Windows, Xbox Series X|S) zurück, das die moderne Reihe wieder stärker mit ihren SNES-Wurzeln verband.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pocky &amp; Rocky - это милая, но требовательная линия shooters run-and-gun, уходящая корнями в японский фольклор и построенная вокруг храмовой жрицы Pocky и тануки Rocky, сражающихся с yōkai в быстром экшене с видом сверху. Серия началась с Kiki Kaikai от TAITO (1986, arcade), а затем обрела свою самую известную форму в Pocky &amp; Rocky (1992, SNES), после чего вышли Pocky &amp; Rocky 2 (1994, SNES) и Pocky &amp; Rocky with Becky (2001, Game Boy Advance).
+
+Больше чем огромная долгая франшиза, Pocky &amp; Rocky определяется прежде всего этой небольшой линией arcade- и консольных shooters, а также сочетанием кооперативного экшена, японского сверхъестественного сеттинга и яркого стиля Natsume. Позже серия вернулась с Pocky &amp; Rocky Reshrined (2022, PS4, Switch, Windows, Xbox Series X|S), что помогло снова связать современную серию с её корнями эпохи SNES.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pocky &amp; Rocky to urocza, ale wymagająca linia shooterów run-and-gun zakorzeniona w japońskim folklorze, zbudowana wokół kapłanki Pocky i tanuki Rocky’ego walczących z yōkai w szybkiej akcji z góry. Seria zaczęła się od Kiki Kaikai od TAITO (1986, arcade), a swoją najbardziej znaną formę znalazła w Pocky &amp; Rocky (1992, SNES), po którym ukazały się Pocky &amp; Rocky 2 (1994, SNES) i Pocky &amp; Rocky with Becky (2001, Game Boy Advance).
+
+Bardziej niż ogromną długowieczną franczyzę, Pocky &amp; Rocky definiuje przede wszystkim ta niewielka linia arcade’owych i konsolowych shooterów oraz jej połączenie kooperacyjnej akcji, japońskiego nadprzyrodzonego klimatu i kolorowego stylu Natsume. Seria wróciła później wraz z Pocky &amp; Rocky Reshrined (2022, PS4, Switch, Windows, Xbox Series X|S), co pomogło ponownie połączyć współczesną odsłonę z jej korzeniami z epoki SNES.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pocky &amp; Rockyは、日本のfolkloreに根ざした、かわいらしい見た目ながら高難度のrun-and-gun shooter系統で、巫女のPockyとtanukiのRockyがyōkaiと戦う高速top-down actionを特徴としています。シリーズはTAITOのKiki Kaikai (1986, arcade)から始まり、その後Pocky &amp; Rocky (1992, SNES)、Pocky &amp; Rocky 2 (1994, SNES)、Pocky &amp; Rocky with Becky (2001, Game Boy Advance)によってもっともよく知られる形になりました。
+
+巨大で長く続くfranchiseというより、Pocky &amp; Rockyはこの小規模なarcade / console shooter群と、co-op action、日本的なsupernatural setting、そしてNatsumeらしいcolorful styleによって主に特徴づけられます。のちにPocky &amp; Rocky Reshrined (2022, PS4, Switch, Windows, Xbox Series X|S)でシリーズは再び展開され、現代の作品をSNES時代のrootsへつなぎ直す役割を果たしました。</CustomColDescription>
+
+</variables>
+</theme>

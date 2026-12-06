@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>Toaplan (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1985</AutoColReleaseDate>
+
+<AutoColManufacturer>Toaplan Co., Ltd.</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>Toaplan (Arcade) was a Japanese developer active from the 1980s, best known for vertically scrolling shoot ’em ups and precise arcade action design. Its early arcade work included Tiger-Heli (1985), Slap Fight / Alcon (1986), Twin Cobra / Kyukyoku Tiger (1987), Flying Shark / Hishouzame (1987) and Truxton / Tatsujin (1988).
+
+The company became one of the key names in arcade shooters with Hellfire (1989), Fire Shark / Same! Same! Same! (1989), Zero Wing (1989), Out Zone (1990), Truxton II / Tatsujin Oh (1992), Dogyuun (1992), Vimana (1991), Batsugun (1993) and Grind Stormer / V-V (1993).
+
+Toaplan closed in 1994, but several staff later founded or joined studios such as CAVE, Raizing, Takumi and Gazelle. Its arcade legacy remains central to Japanese shoot ’em up history, especially for weapon systems, enemy waves and the transition toward more complex bullet patterns.</AutoColDescription>
+
+<AutoColDescription lang="fr">Toaplan (Arcade) était un développeur japonais actif depuis les années 1980, surtout connu pour ses shoot ’em ups à défilement vertical et son design d’action arcade précis. Ses premiers travaux arcade incluent Tiger-Heli (1985), Slap Fight / Alcon (1986), Twin Cobra / Kyukyoku Tiger (1987), Flying Shark / Hishouzame (1987) et Truxton / Tatsujin (1988).
+
+La société devint l’un des noms clés du shooter arcade avec Hellfire (1989), Fire Shark / Same! Same! Same! (1989), Zero Wing (1989), Out Zone (1990), Truxton II / Tatsujin Oh (1992), Dogyuun (1992), Vimana (1991), Batsugun (1993) et Grind Stormer / V-V (1993).
+
+Toaplan ferma en 1994, mais plusieurs membres fondèrent ou rejoignirent ensuite des studios comme CAVE, Raizing, Takumi et Gazelle. Son héritage arcade reste central dans l’histoire japonaise du shoot ’em up, surtout pour les systèmes d’armes, les vagues ennemies et la transition vers des patterns de tirs plus complexes.</AutoColDescription>
+
+<AutoColDescription lang="es">Toaplan (Arcade) fue un desarrollador japonés activo desde los años 1980, conocido sobre todo por shoot ’em ups de desplazamiento vertical y diseño preciso de acción arcade. Sus primeros trabajos arcade incluyeron Tiger-Heli (1985), Slap Fight / Alcon (1986), Twin Cobra / Kyukyoku Tiger (1987), Flying Shark / Hishouzame (1987) y Truxton / Tatsujin (1988).
+
+La compañía se convirtió en uno de los nombres clave del shooter arcade con Hellfire (1989), Fire Shark / Same! Same! Same! (1989), Zero Wing (1989), Out Zone (1990), Truxton II / Tatsujin Oh (1992), Dogyuun (1992), Vimana (1991), Batsugun (1993) y Grind Stormer / V-V (1993).
+
+Toaplan cerró en 1994, pero varios miembros fundaron o se unieron después a estudios como CAVE, Raizing, Takumi y Gazelle. Su legado arcade sigue siendo central en la historia japonesa del shoot ’em up, especialmente por sistemas de armas, oleadas enemigas y la transición hacia patrones de disparo más complejos.</AutoColDescription>
+
+<AutoColDescription lang="it">Toaplan (Arcade) era uno sviluppatore giapponese attivo dagli anni 1980, noto soprattutto per shoot ’em up a scorrimento verticale e design d’azione arcade preciso. I suoi primi lavori arcade includevano Tiger-Heli (1985), Slap Fight / Alcon (1986), Twin Cobra / Kyukyoku Tiger (1987), Flying Shark / Hishouzame (1987) e Truxton / Tatsujin (1988).
+
+La compagnia divenne uno dei nomi chiave dello shooter arcade con Hellfire (1989), Fire Shark / Same! Same! Same! (1989), Zero Wing (1989), Out Zone (1990), Truxton II / Tatsujin Oh (1992), Dogyuun (1992), Vimana (1991), Batsugun (1993) e Grind Stormer / V-V (1993).
+
+Toaplan chiuse nel 1994, ma diversi membri fondarono o entrarono poi in studi come CAVE, Raizing, Takumi e Gazelle. La sua eredità arcade resta centrale nella storia giapponese dello shoot ’em up, soprattutto per sistemi d’arma, ondate nemiche e transizione verso pattern di proiettili più complessi.</AutoColDescription>
+
+<AutoColDescription lang="pt">Toaplan (Arcade) foi uma desenvolvedora japonesa ativa desde os anos 1980, mais conhecida por shoot ’em ups de rolagem vertical e design preciso de ação arcade. Seus primeiros trabalhos arcade incluíram Tiger-Heli (1985), Slap Fight / Alcon (1986), Twin Cobra / Kyukyoku Tiger (1987), Flying Shark / Hishouzame (1987) e Truxton / Tatsujin (1988).
+
+A empresa tornou-se um dos nomes-chave dos shooters arcade com Hellfire (1989), Fire Shark / Same! Same! Same! (1989), Zero Wing (1989), Out Zone (1990), Truxton II / Tatsujin Oh (1992), Dogyuun (1992), Vimana (1991), Batsugun (1993) e Grind Stormer / V-V (1993).
+
+A Toaplan fechou em 1994, mas vários membros depois fundaram ou entraram em estúdios como CAVE, Raizing, Takumi e Gazelle. Seu legado arcade permanece central na história japonesa do shoot ’em up, especialmente por sistemas de armas, ondas inimigas e a transição para padrões de tiro mais complexos.</AutoColDescription>
+
+<AutoColDescription lang="de">Toaplan (Arcade) war ein japanischer Entwickler, der seit den 1980er Jahren aktiv war und vor allem für vertikal scrollende Shoot ’em ups und präzises Arcade-Action-Design bekannt wurde. Zu den frühen Arcade-Arbeiten gehörten Tiger-Heli (1985), Slap Fight / Alcon (1986), Twin Cobra / Kyukyoku Tiger (1987), Flying Shark / Hishouzame (1987) und Truxton / Tatsujin (1988).
+
+Das Unternehmen wurde mit Hellfire (1989), Fire Shark / Same! Same! Same! (1989), Zero Wing (1989), Out Zone (1990), Truxton II / Tatsujin Oh (1992), Dogyuun (1992), Vimana (1991), Batsugun (1993) und Grind Stormer / V-V (1993) zu einem der wichtigsten Namen der Arcade-Shooter.
+
+Toaplan schloss 1994, doch mehrere Mitarbeiter gründeten später oder wechselten zu Studios wie CAVE, Raizing, Takumi und Gazelle. Sein Arcade-Erbe bleibt zentral für die japanische Shoot ’em up-Geschichte, besonders wegen Waffensystemen, Gegnerwellen und dem Übergang zu komplexeren Bullet-Patterns.</AutoColDescription>
+
+<AutoColDescription lang="ru">Toaplan (Arcade) - японский разработчик, активный с 1980-х годов и наиболее известный vertically scrolling shoot ’em ups и точным arcade action design. Ранние arcade-работы включали Tiger-Heli (1985), Slap Fight / Alcon (1986), Twin Cobra / Kyukyoku Tiger (1987), Flying Shark / Hishouzame (1987) и Truxton / Tatsujin (1988).
+
+Компания стала одним из ключевых имен в arcade shooters благодаря Hellfire (1989), Fire Shark / Same! Same! Same! (1989), Zero Wing (1989), Out Zone (1990), Truxton II / Tatsujin Oh (1992), Dogyuun (1992), Vimana (1991), Batsugun (1993) и Grind Stormer / V-V (1993).
+
+Toaplan закрылась в 1994 году, но несколько сотрудников позже основали или присоединились к студиям CAVE, Raizing, Takumi и Gazelle. Ее arcade-наследие остается центральным для истории японского shoot ’em up, особенно из-за weapon systems, enemy waves и перехода к более сложным bullet patterns.</AutoColDescription>
+
+<AutoColDescription lang="pl">Toaplan (Arcade) było japońskim deweloperem aktywnym od lat 1980, znanym głównie z vertically scrolling shoot ’em upów i precyzyjnego arcade action design. Wczesne prace arcade obejmowały Tiger-Heli (1985), Slap Fight / Alcon (1986), Twin Cobra / Kyukyoku Tiger (1987), Flying Shark / Hishouzame (1987) i Truxton / Tatsujin (1988).
+
+Firma stała się jedną z kluczowych nazw w arcade shooters dzięki Hellfire (1989), Fire Shark / Same! Same! Same! (1989), Zero Wing (1989), Out Zone (1990), Truxton II / Tatsujin Oh (1992), Dogyuun (1992), Vimana (1991), Batsugun (1993) i Grind Stormer / V-V (1993).
+
+Toaplan zamknęło się w 1994 roku, ale kilku pracowników później założyło lub dołączyło do studiów takich jak CAVE, Raizing, Takumi i Gazelle. Jego dziedzictwo arcade pozostaje centralne dla japońskiej historii shoot ’em upów, szczególnie przez weapon systems, enemy waves i przejście ku bardziej złożonym bullet patterns.</AutoColDescription>
+
+<AutoColDescription lang="ja">Toaplan (Arcade)は、1980年代から活動した日本の開発会社で、vertically scrolling shoot ’em upsと精密なarcade action designで最もよく知られました。初期のアーケード作品にはTiger-Heli (1985)、Slap Fight / Alcon (1986)、Twin Cobra / Kyukyoku Tiger (1987)、Flying Shark / Hishouzame (1987)、Truxton / Tatsujin (1988)があります。
+
+同社はHellfire (1989)、Fire Shark / Same! Same! Same! (1989)、Zero Wing (1989)、Out Zone (1990)、Truxton II / Tatsujin Oh (1992)、Dogyuun (1992)、Vimana (1991)、Batsugun (1993)、Grind Stormer / V-V (1993)によって、arcade shootersの重要な名前の一つになりました。
+
+Toaplanは1994年に閉鎖されましたが、複数のスタッフが後にCAVE、Raizing、Takumi、Gazelleなどのスタジオを設立または参加しました。そのアーケード遺産は、weapon systems、enemy waves、そしてより複雑なbullet patternsへの移行を通じて、日本のshoot ’em up史の中心に残っています。</AutoColDescription>
+
+</variables>
+</theme>

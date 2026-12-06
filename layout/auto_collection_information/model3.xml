@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>SEGA Model 3 (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1996</AutoColReleaseDate>
+
+<AutoColManufacturer>SEGA Enterprises, Ltd.</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>SEGA Model 3 (Arcade) was SEGA’s high-end 3D arcade system board introduced in 1996 as the successor to Model 2. Its library includes around 30 official games, starting with Virtua Fighter 3 (1996), Scud Race / Sega Super GT (1996), The Lost World: Jurassic Park (1997) and Le Mans 24 (1997).
+
+The system powered some of SEGA’s most advanced late-1990s arcade releases, including Daytona USA 2: Battle on the Edge (1998), Sega Rally 2 (1998), Star Wars Trilogy Arcade (1998), Virtua Striker 2 (1997), Fighting Vipers 2 (1998), SpikeOut (1998) and Harley-Davidson & L.A. Riders (1997).
+
+Technically, Model 3 used an IBM PowerPC 603 CPU, Real3D graphics technology developed with Lockheed Martin, texture-mapped 3D polygons, lighting effects, Gouraud shading, advanced geometry handling and large dedicated cabinets. Its Step 1.0, 1.5, 2.0 and 2.1 revisions improved performance and supported different game requirements.
+
+Model 3 followed Model 2 before SEGA moved toward Naomi and PC-derived arcade platforms. Its legacy is tied to high-resolution 3D visuals, large-scale racing cabinets, light-gun spectacle games and some of SEGA’s most impressive arcade presentation of the 1990s.</AutoColDescription>
+
+<AutoColDescription lang="fr">SEGA Model 3 (Arcade) était une carte système arcade 3D haut de gamme de SEGA, introduite en 1996 comme successeur du Model 2. Sa ludothèque comprend environ 30 jeux officiels, avec Virtua Fighter 3 (1996), Scud Race / Sega Super GT (1996), The Lost World: Jurassic Park (1997) et Le Mans 24 (1997).
+
+Le système fit tourner plusieurs des sorties arcade SEGA les plus avancées de la fin des années 1990, dont Daytona USA 2: Battle on the Edge (1998), Sega Rally 2 (1998), Star Wars Trilogy Arcade (1998), Virtua Striker 2 (1997), Fighting Vipers 2 (1998), SpikeOut (1998) et Harley-Davidson & L.A. Riders (1997).
+
+Techniquement, le Model 3 utilisait un CPU IBM PowerPC 603, la technologie graphique Real3D développée avec Lockheed Martin, des polygones 3D texturés, des effets de lumière, le Gouraud shading, une gestion géométrique avancée et de grandes bornes dédiées. Ses révisions Step 1.0, 1.5, 2.0 et 2.1 amélioraient les performances et répondaient aux besoins de différents jeux.
+
+Model 3 succéda au Model 2 avant que SEGA ne se tourne vers Naomi et des plateformes arcade dérivées du PC. Son héritage reste lié aux visuels 3D haute résolution, aux grandes bornes de course, aux spectacles light-gun et à certaines des présentations arcade SEGA les plus impressionnantes des années 1990.</AutoColDescription>
+
+<AutoColDescription lang="es">SEGA Model 3 (Arcade) fue una placa de sistema arcade 3D de gama alta de SEGA, introducida en 1996 como sucesora de Model 2. Su biblioteca incluye alrededor de 30 juegos oficiales, empezando por Virtua Fighter 3 (1996), Scud Race / Sega Super GT (1996), The Lost World: Jurassic Park (1997) y Le Mans 24 (1997).
+
+El sistema impulsó algunos de los lanzamientos arcade más avanzados de SEGA a finales de los años 1990, incluyendo Daytona USA 2: Battle on the Edge (1998), Sega Rally 2 (1998), Star Wars Trilogy Arcade (1998), Virtua Striker 2 (1997), Fighting Vipers 2 (1998), SpikeOut (1998) y Harley-Davidson & L.A. Riders (1997).
+
+Técnicamente, Model 3 usaba una CPU IBM PowerPC 603, tecnología gráfica Real3D desarrollada con Lockheed Martin, polígonos 3D con texturas, efectos de iluminación, Gouraud shading, gestión geométrica avanzada y grandes cabinas dedicadas. Sus revisiones Step 1.0, 1.5, 2.0 y 2.1 mejoraron el rendimiento y soportaron diferentes necesidades de juego.
+
+Model 3 sucedió a Model 2 antes de que SEGA pasara a Naomi y plataformas arcade derivadas de PC. Su legado está ligado a visuales 3D de alta resolución, grandes cabinas de carreras, espectáculos light-gun y algunas de las presentaciones arcade más impresionantes de SEGA en los años 1990.</AutoColDescription>
+
+<AutoColDescription lang="it">SEGA Model 3 (Arcade) era una scheda di sistema arcade 3D high-end di SEGA, introdotta nel 1996 come successore di Model 2. La sua libreria include circa 30 giochi ufficiali, a partire da Virtua Fighter 3 (1996), Scud Race / Sega Super GT (1996), The Lost World: Jurassic Park (1997) e Le Mans 24 (1997).
+
+Il sistema alimentò alcune delle uscite arcade SEGA più avanzate della fine degli anni 1990, tra cui Daytona USA 2: Battle on the Edge (1998), Sega Rally 2 (1998), Star Wars Trilogy Arcade (1998), Virtua Striker 2 (1997), Fighting Vipers 2 (1998), SpikeOut (1998) e Harley-Davidson & L.A. Riders (1997).
+
+Tecnicamente, Model 3 usava una CPU IBM PowerPC 603, tecnologia grafica Real3D sviluppata con Lockheed Martin, poligoni 3D texturizzati, effetti di luce, Gouraud shading, gestione geometrica avanzata e grandi cabinet dedicati. Le revisioni Step 1.0, 1.5, 2.0 e 2.1 migliorarono le prestazioni e supportarono esigenze diverse dei giochi.
+
+Model 3 seguì Model 2 prima che SEGA passasse a Naomi e a piattaforme arcade derivate da PC. La sua eredità è legata a visuali 3D ad alta risoluzione, grandi cabinet da corsa, spettacoli light-gun e alcune delle presentazioni arcade SEGA più impressionanti degli anni 1990.</AutoColDescription>
+
+<AutoColDescription lang="pt">SEGA Model 3 (Arcade) foi uma placa de sistema arcade 3D high-end da SEGA, introduzida em 1996 como sucessora do Model 2. Sua biblioteca inclui cerca de 30 jogos oficiais, começando com Virtua Fighter 3 (1996), Scud Race / Sega Super GT (1996), The Lost World: Jurassic Park (1997) e Le Mans 24 (1997).
+
+O sistema impulsionou alguns dos lançamentos arcade mais avançados da SEGA no fim dos anos 1990, incluindo Daytona USA 2: Battle on the Edge (1998), Sega Rally 2 (1998), Star Wars Trilogy Arcade (1998), Virtua Striker 2 (1997), Fighting Vipers 2 (1998), SpikeOut (1998) e Harley-Davidson & L.A. Riders (1997).
+
+Tecnicamente, o Model 3 usava uma CPU IBM PowerPC 603, tecnologia gráfica Real3D desenvolvida com a Lockheed Martin, polígonos 3D com textura, efeitos de iluminação, Gouraud shading, gerenciamento geométrico avançado e grandes gabinetes dedicados. Suas revisões Step 1.0, 1.5, 2.0 e 2.1 melhoraram o desempenho e suportaram diferentes necessidades dos jogos.
+
+Model 3 sucedeu o Model 2 antes de a SEGA migrar para Naomi e plataformas arcade derivadas de PC. Seu legado está ligado a visuais 3D de alta resolução, grandes gabinetes de corrida, espetáculos light-gun e algumas das apresentações arcade mais impressionantes da SEGA nos anos 1990.</AutoColDescription>
+
+<AutoColDescription lang="de">SEGA Model 3 (Arcade) war ein High-End-3D-Arcade-Systemboard von SEGA, das 1996 als Nachfolger von Model 2 eingeführt wurde. Die Bibliothek umfasst rund 30 offizielle Spiele, beginnend mit Virtua Fighter 3 (1996), Scud Race / Sega Super GT (1996), The Lost World: Jurassic Park (1997) und Le Mans 24 (1997).
+
+Das System trieb einige von SEGAs fortschrittlichsten Arcade-Veröffentlichungen der späten 1990er Jahre an, darunter Daytona USA 2: Battle on the Edge (1998), Sega Rally 2 (1998), Star Wars Trilogy Arcade (1998), Virtua Striker 2 (1997), Fighting Vipers 2 (1998), SpikeOut (1998) und Harley-Davidson & L.A. Riders (1997).
+
+Technisch nutzte Model 3 eine IBM PowerPC 603-CPU, Real3D-Grafiktechnologie, die mit Lockheed Martin entwickelt wurde, texture-mapped 3D polygons, lighting effects, Gouraud shading, fortgeschrittene Geometrieverarbeitung und große dedicated cabinets. Die Revisionen Step 1.0, 1.5, 2.0 und 2.1 verbesserten die Leistung und unterstützten unterschiedliche Spielanforderungen.
+
+Model 3 folgte auf Model 2, bevor SEGA zu Naomi und PC-abgeleiteten Arcade-Plattformen wechselte. Sein Erbe ist mit hochauflösenden 3D-Visuals, großen Racing-Cabinets, Light-gun-Spektakelspielen und einigen der beeindruckendsten Arcade-Präsentationen SEGA’s der 1990er Jahre verbunden.</AutoColDescription>
+
+<AutoColDescription lang="ru">SEGA Model 3 (Arcade) - high-end 3D arcade system board компании SEGA, представленная в 1996 году как преемник Model 2. Ее библиотека включает около 30 официальных игр, начиная с Virtua Fighter 3 (1996), Scud Race / Sega Super GT (1996), The Lost World: Jurassic Park (1997) и Le Mans 24 (1997).
+
+Система поддерживала одни из самых продвинутых arcade-релизов SEGA конца 1990-х, включая Daytona USA 2: Battle on the Edge (1998), Sega Rally 2 (1998), Star Wars Trilogy Arcade (1998), Virtua Striker 2 (1997), Fighting Vipers 2 (1998), SpikeOut (1998) и Harley-Davidson & L.A. Riders (1997).
+
+Технически Model 3 использовала IBM PowerPC 603 CPU, Real3D graphics technology, разработанную с Lockheed Martin, texture-mapped 3D polygons, lighting effects, Gouraud shading, advanced geometry handling и большие dedicated cabinets. Ревизии Step 1.0, 1.5, 2.0 и 2.1 улучшали производительность и поддерживали разные требования игр.
+
+Model 3 последовала за Model 2 до перехода SEGA к Naomi и PC-derived arcade platforms. Ее наследие связано с high-resolution 3D visuals, large-scale racing cabinets, light-gun spectacle games и некоторыми из самых впечатляющих arcade-презентаций SEGA 1990-х годов.</AutoColDescription>
+
+<AutoColDescription lang="pl">SEGA Model 3 (Arcade) było high-end 3D arcade system board firmy SEGA, wprowadzonym w 1996 roku jako następca Model 2. Biblioteka obejmuje około 30 oficjalnych gier, zaczynając od Virtua Fighter 3 (1996), Scud Race / Sega Super GT (1996), The Lost World: Jurassic Park (1997) i Le Mans 24 (1997).
+
+System napędzał jedne z najbardziej zaawansowanych wydań arcade SEGA z końca lat 1990, w tym Daytona USA 2: Battle on the Edge (1998), Sega Rally 2 (1998), Star Wars Trilogy Arcade (1998), Virtua Striker 2 (1997), Fighting Vipers 2 (1998), SpikeOut (1998) i Harley-Davidson & L.A. Riders (1997).
+
+Technicznie Model 3 używał IBM PowerPC 603 CPU, Real3D graphics technology opracowanej z Lockheed Martin, texture-mapped 3D polygons, lighting effects, Gouraud shading, zaawansowanej obsługi geometrii i dużych dedicated cabinets. Rewizje Step 1.0, 1.5, 2.0 i 2.1 poprawiały wydajność i wspierały różne wymagania gier.
+
+Model 3 nastąpił po Model 2, zanim SEGA przeszła na Naomi i PC-derived arcade platforms. Jego dziedzictwo jest związane z high-resolution 3D visuals, dużymi racing cabinets, light-gun spectacle games i jednymi z najbardziej imponujących prezentacji arcade SEGA lat 1990.</AutoColDescription>
+
+<AutoColDescription lang="ja">SEGA Model 3 (Arcade)は、Model 2の後継として1996年に導入されたSEGAのhigh-end 3D arcade system boardです。ライブラリは約30本の公式ゲームを含み、Virtua Fighter 3 (1996)、Scud Race / Sega Super GT (1996)、The Lost World: Jurassic Park (1997)、Le Mans 24 (1997)から始まりました。
+
+このシステムは、Daytona USA 2: Battle on the Edge (1998)、Sega Rally 2 (1998)、Star Wars Trilogy Arcade (1998)、Virtua Striker 2 (1997)、Fighting Vipers 2 (1998)、SpikeOut (1998)、Harley-Davidson & L.A. Riders (1997)など、1990年代後半のSEGAで最も高度なアーケード作品を支えました。
+
+技術的には、Model 3はIBM PowerPC 603 CPU、Lockheed Martinと開発したReal3D graphics technology、texture-mapped 3D polygons、lighting effects、Gouraud shading、高度なgeometry handling、大型dedicated cabinetsを使用しました。Step 1.0、1.5、2.0、2.1の各リビジョンは性能を改善し、異なるゲーム要件に対応しました。
+
+Model 3はModel 2の後に登場し、SEGAがNaomiやPC-derived arcade platformsへ移行する前のシステムでした。その遺産は、high-resolution 3D visuals、大型racing cabinets、light-gun spectacle games、そして1990年代のSEGAで最も印象的なアーケード演出に結びついています。</AutoColDescription>
+
+</variables>
+</theme>

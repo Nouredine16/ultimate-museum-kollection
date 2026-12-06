@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mega Man Battle Network / Rockman.EXE</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Mega Man Battle Network reimagined Mega Man as a network-age action-RPG series, following Lan Hikari and MegaMan.EXE in a world built around the internet, NetNavis, and cybercrime. The core run spans six GBA games from Mega Man Battle Network (2001) to Mega Man Battle Network 6 (2005), blending grid-based real-time battles, Battle Chip deck-building, and a setting that later expanded into the MegaMan NT Warrior anime.
+
+The main releases are the six GBA entries, with side titles such as Mega Man Network Transmission (2003) on GameCube and Rockman.EXE: Operate Shooting Star (2009) on DS in Japan. A notable anecdote is that the series was shaped in part by the rise of Pokémon and collectible card games, which influenced its chip-collecting structure and alternate-timeline take on the Mega Man universe.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mega Man Battle Network a réinventé Mega Man en série d'action-RPG à l'ère des réseaux, suivant Lan Hikari et MegaMan.EXE dans un monde construit autour d'internet, des NetNavis et de la cybercriminalité. Le cœur de la série couvre six jeux GBA, de Mega Man Battle Network (2001) à Mega Man Battle Network 6 (2005), en mêlant combats en temps réel sur grille, construction de decks de Battle Chips et un univers ensuite étendu avec l'anime MegaMan NT Warrior.
+
+Les principales sorties sont les six épisodes GBA, avec des titres parallèles comme Mega Man Network Transmission (2003) sur GameCube et Rockman.EXE: Operate Shooting Star (2009) sur DS au Japon. Une anecdote notable est que la série a été en partie façonnée par l'essor de Pokémon et des jeux de cartes à collectionner, qui ont influencé sa structure de collection de puces et sa relecture en timeline alternative de l'univers Mega Man.</CustomColDescription>
+
+<CustomColDescription lang="es">Mega Man Battle Network reinventó Mega Man como una serie de acción-RPG de la era de las redes, siguiendo a Lan Hikari y MegaMan.EXE en un mundo construido alrededor de internet, los NetNavis y el cibercrimen. El núcleo de la serie abarca seis juegos de GBA, desde Mega Man Battle Network (2001) hasta Mega Man Battle Network 6 (2005), mezclando combates en tiempo real sobre cuadrícula, construcción de mazos de Battle Chips y un universo que después se amplió con el anime MegaMan NT Warrior.
+
+Los lanzamientos principales son las seis entregas de GBA, con títulos paralelos como Mega Man Network Transmission (2003) en GameCube y Rockman.EXE: Operate Shooting Star (2009) en DS en Japón. Una anécdota destacada es que la serie estuvo moldeada en parte por el auge de Pokémon y de los juegos de cartas coleccionables, que influyeron en su estructura de colección de chips y en su visión de línea temporal alternativa del universo Mega Man.</CustomColDescription>
+
+<CustomColDescription lang="it">Mega Man Battle Network ha reinventato Mega Man come una serie action-RPG dell'era delle reti, seguendo Lan Hikari e MegaMan.EXE in un mondo costruito attorno a internet, ai NetNavis e al crimine informatico. Il nucleo della serie comprende sei giochi GBA, da Mega Man Battle Network (2001) a Mega Man Battle Network 6 (2005), mescolando battaglie in tempo reale su griglia, costruzione di mazzi di Battle Chip e un'ambientazione poi espansa anche nell'anime MegaMan NT Warrior.
+
+Le uscite principali sono i sei capitoli per GBA, con titoli paralleli come Mega Man Network Transmission (2003) su GameCube e Rockman.EXE: Operate Shooting Star (2009) su DS in Giappone. Un aneddoto notevole è che la serie fu modellata in parte dalla crescita di Pokémon e dei giochi di carte collezionabili, che influenzarono la sua struttura basata sulla raccolta di chip e la sua rilettura in linea temporale alternativa dell'universo di Mega Man.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mega Man Battle Network reinventou Mega Man como uma série de ação-RPG da era das redes, acompanhando Lan Hikari e MegaMan.EXE num mundo construído em torno da internet, dos NetNavis e do cibercrime. O núcleo da série abrange seis jogos de GBA, de Mega Man Battle Network (2001) a Mega Man Battle Network 6 (2005), misturando batalhas em tempo real em grelha, construção de baralhos de Battle Chips e um universo que mais tarde também se expandiu no anime MegaMan NT Warrior.
+
+Os principais lançamentos são os seis episódios de GBA, com títulos paralelos como Mega Man Network Transmission (2003) na GameCube e Rockman.EXE: Operate Shooting Star (2009) na DS no Japão. Um detalhe notável é que a série foi moldada em parte pela ascensão de Pokémon e dos jogos de cartas colecionáveis, que influenciaram a sua estrutura de recolha de chips e a sua abordagem de linha temporal alternativa ao universo Mega Man.</CustomColDescription>
+
+<CustomColDescription lang="de">Mega Man Battle Network interpretierte Mega Man als Action-RPG-Reihe des Netzwerkzeitalters neu und folgt Lan Hikari und MegaMan.EXE in einer Welt rund um das Internet, NetNavis und Cyberkriminalität. Der Kern der Reihe umfasst sechs GBA-Spiele von Mega Man Battle Network (2001) bis Mega Man Battle Network 6 (2005) und verbindet rasterbasierte Echtzeitkämpfe, Battle-Chip-Deckbau und ein Szenario, das später auch in den Anime MegaMan NT Warrior ausgeweitet wurde.
+
+Zu den Hauptveröffentlichungen zählen die sechs GBA-Teile sowie Nebentitel wie Mega Man Network Transmission (2003) auf dem GameCube und Rockman.EXE: Operate Shooting Star (2009) auf dem DS in Japan. Eine bemerkenswerte Anekdote ist, dass die Reihe teilweise vom Aufstieg von Pokémon und Sammelkartenspielen geprägt wurde, was ihre chipbasierte Sammelstruktur und ihre alternative Zeitlinien-Version des Mega-Man-Universums beeinflusste.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mega Man Battle Network переосмыслила Mega Man как action-RPG эпохи сетей, рассказывая о Lan Hikari и MegaMan.EXE в мире, построенном вокруг интернета, NetNavis и киберпреступности. Основная серия включает шесть игр для GBA, от Mega Man Battle Network (2001) до Mega Man Battle Network 6 (2005), сочетая бои в реальном времени на сетке, построение колоды Battle Chips и мир, который позднее был расширен в аниме MegaMan NT Warrior.
+
+Главные релизы - это шесть частей на GBA, а также дополнительные игры, такие как Mega Man Network Transmission (2003) на GameCube и Rockman.EXE: Operate Shooting Star (2009) на DS в Японии. Примечательная деталь состоит в том, что на серию частично повлияли рост популярности Pokémon и коллекционных карточных игр, что отразилось на её структуре сбора чипов и альтернативной временной линии во вселенной Mega Man.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mega Man Battle Network przedstawiło Mega Mana na nowo jako serię action-RPG ery sieci, śledząc Lan Hikari i MegaMan.EXE w świecie zbudowanym wokół internetu, NetNavis i cyberprzestępczości. Główny trzon serii obejmuje sześć gier na GBA, od Mega Man Battle Network (2001) do Mega Man Battle Network 6 (2005), łącząc walkę w czasie rzeczywistym na planszy, budowanie talii Battle Chipów i świat, który później rozszerzono także o anime MegaMan NT Warrior.
+
+Do głównych odsłon należą sześć części na GBA, a także poboczne tytuły, takie jak Mega Man Network Transmission (2003) na GameCube i Rockman.EXE: Operate Shooting Star (2009) na DS w Japonii. Ciekawostką jest to, że seria była częściowo kształtowana przez wzrost popularności Pokémona i kolekcjonerskich gier karcianych, co wpłynęło na jej strukturę zbierania chipów i alternatywną linię czasu w uniwersum Mega Mana.</CustomColDescription>
+
+<CustomColDescription lang="ja">Mega Man Battle Networkは、Mega Manをネットワーク時代のアクションRPGとして再構築し、Lan HikariとMegaMan.EXEをインターネット、NetNavis、そしてサイバー犯罪を軸にした世界で描いています。シリーズ本編はMega Man Battle Network (2001) からMega Man Battle Network 6 (2005) までのGBA6作品で構成され、グリッド上のリアルタイムバトル、Battle Chipのデッキ構築、そして後にMegaMan NT Warriorのアニメへ広がった世界観が特徴です。
+
+主な作品はGBAの6作品で、派生タイトルとしてGameCubeのMega Man Network Transmission (2003) や、日本で発売されたDSのRockman.EXE: Operate Shooting Star (2009) があります。特筆すべき逸話として、このシリーズはPokémonやトレーディングカードゲームの流行から部分的に影響を受けており、それがチップ収集の仕組みやMega Man世界のもうひとつの時間軸という発想に反映されています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Galaxy Force</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Galaxy Force is SEGA's arcade rail shooter line built around fast pseudo-3D space combat and some of the most ambitious motion cabinets of the Super Scaler era. It began with Galaxy Force (1988) on SEGA Y Board hardware, then was quickly refined into Galaxy Force II (1988), the best-known version of the series and the basis for most later ports and reissues.
+
+Small in size but technically important, the series stood out for its rotating sprite-scaling visuals, cockpit presentation and deluxe arcade setups, especially the Super Deluxe cabinet. Later revivals mostly focused on Galaxy Force II, including SEGA Ages releases and 3D Galaxy Force II on 3DS.</CustomColDescription>
+
+<CustomColDescription lang="fr">Galaxy Force est la série de rail shooters arcade de SEGA, construite autour de combats spatiaux pseudo-3D très rapides et de certaines des bornes à mouvements les plus ambitieuses de l'ère Super Scaler. Elle débute avec Galaxy Force (1988) sur hardware SEGA Y Board, puis est rapidement affinée avec Galaxy Force II (1988), la version la plus connue de la série et la base de la plupart des portages et rééditions ultérieurs.
+
+Petite par sa taille mais importante sur le plan technique, la série se distingue par ses effets de rotation et de zoom sur sprites, sa vue cockpit et ses configurations arcade deluxe, surtout la borne Super Deluxe. Les retours plus tardifs se sont surtout concentrés sur Galaxy Force II, notamment via les gammes SEGA Ages et 3D Galaxy Force II sur 3DS.</CustomColDescription>
+
+<CustomColDescription lang="es">Galaxy Force es la línea de rail shooters arcade de SEGA, construida alrededor de combates espaciales pseudo-3D muy rápidos y algunas de las cabinas con movimiento más ambiciosas de la era Super Scaler. Comenzó con Galaxy Force (1988) en hardware SEGA Y Board, y fue refinada rápidamente con Galaxy Force II (1988), la versión más conocida de la serie y la base de la mayoría de los ports y reediciones posteriores.
+
+Pequeña en tamaño pero importante a nivel técnico, la serie destacó por sus efectos de rotación y escalado de sprites, su vista en cabina y sus configuraciones arcade deluxe, especialmente la cabina Super Deluxe. Los regresos posteriores se centraron sobre todo en Galaxy Force II, incluyendo lanzamientos de SEGA Ages y 3D Galaxy Force II en 3DS.</CustomColDescription>
+
+<CustomColDescription lang="it">Galaxy Force è la linea di rail shooter arcade di SEGA, costruita attorno a combattimenti spaziali pseudo-3D molto rapidi e ad alcuni dei cabinati in movimento più ambiziosi dell'era Super Scaler. Iniziò con Galaxy Force (1988) su hardware SEGA Y Board, poi fu rapidamente perfezionata con Galaxy Force II (1988), la versione più nota della serie e la base della maggior parte delle conversioni e riedizioni successive.
+
+Piccola per dimensioni ma importante sul piano tecnico, la serie si distinse per gli effetti di rotazione e scaling degli sprite, la visuale cockpit e le configurazioni arcade deluxe, soprattutto il cabinato Super Deluxe. I ritorni successivi si concentrarono soprattutto su Galaxy Force II, comprese le uscite SEGA Ages e 3D Galaxy Force II su 3DS.</CustomColDescription>
+
+<CustomColDescription lang="pt">Galaxy Force é a linha de rail shooters arcade da SEGA, construída em torno de combates espaciais pseudo-3D muito rápidos e de alguns dos cabinets com movimento mais ambiciosos da era Super Scaler. Começou com Galaxy Force (1988) em hardware SEGA Y Board, e foi rapidamente refinada com Galaxy Force II (1988), a versão mais conhecida da série e a base da maioria dos ports e reedições posteriores.
+
+Pequena em tamanho mas importante do ponto de vista técnico, a série destacou-se pelos seus efeitos de rotação e scaling de sprites, pela vista cockpit e pelas configurações arcade deluxe, especialmente o cabinet Super Deluxe. Os regressos posteriores concentraram-se sobretudo em Galaxy Force II, incluindo lançamentos SEGA Ages e 3D Galaxy Force II na 3DS.</CustomColDescription>
+
+<CustomColDescription lang="de">Galaxy Force ist SEGAs Arcade-Rail-Shooter-Reihe, aufgebaut um schnelle pseudo-3D-Weltraumkämpfe und einige der ehrgeizigsten beweglichen Automaten der Super-Scaler-Ära. Sie begann mit Galaxy Force (1988) auf SEGA-Y-Board-Hardware und wurde dann schnell mit Galaxy Force II (1988) verfeinert, der bekanntesten Version der Reihe und Grundlage der meisten späteren Portierungen und Neuauflagen.
+
+Die Reihe ist klein, aber technisch wichtig: Sie fiel durch ihre rotierenden und skalierenden Sprite-Effekte, ihre Cockpit-Präsentation und ihre Deluxe-Arcade-Aufbauten auf, besonders durch den Super-Deluxe-Automaten. Spätere Rückkehrer konzentrierten sich meist auf Galaxy Force II, darunter Veröffentlichungen in der SEGA-Ages-Reihe und 3D Galaxy Force II auf dem 3DS.</CustomColDescription>
+
+<CustomColDescription lang="ru">Galaxy Force - это аркадная серия rail shooter от SEGA, построенная вокруг быстрых псевдо-3D космических боёв и одних из самых амбициозных подвижных кабинетов эпохи Super Scaler. Она началась с Galaxy Force (1988) на hardware SEGA Y Board, а затем была быстро доработана в Galaxy Force II (1988), самой известной версии серии и основе большинства более поздних портов и переизданий.
+
+Небольшая по масштабу, но важная технически, серия выделялась эффектами вращения и масштабирования спрайтов, видом из кабины и deluxe-конфигурациями аркадных автоматов, особенно кабинетом Super Deluxe. Более поздние возвращения в основном были сосредоточены на Galaxy Force II, включая линейку SEGA Ages и 3D Galaxy Force II на 3DS.</CustomColDescription>
+
+<CustomColDescription lang="pl">Galaxy Force to arcade'owa seria rail shooterów od SEGA, zbudowana wokół szybkich pseudo-3D bitew kosmicznych i jednych z najbardziej ambitnych ruchomych kabinetów ery Super Scaler. Zaczęła się od Galaxy Force (1988) na hardware SEGA Y Board, a następnie szybko została dopracowana w Galaxy Force II (1988), najbardziej znaną wersję serii i podstawę większości późniejszych portów oraz wznowień.
+
+Niewielka rozmiarem, ale ważna technicznie, seria wyróżniała się efektami obrotu i skalowania sprite'ów, widokiem kokpitu oraz arcade'owymi konfiguracjami deluxe, zwłaszcza kabinetem Super Deluxe. Późniejsze powroty skupiały się głównie na Galaxy Force II, w tym na wydaniach z linii SEGA Ages i 3D Galaxy Force II na 3DS.</CustomColDescription>
+
+<CustomColDescription lang="nl">Galaxy Force is SEGA's arcade railshooterserie, opgebouwd rond snelle pseudo-3D-ruimtegevechten en enkele van de meest ambitieuze bewegende cabinets uit het Super Scaler-tijdperk. De reeks begon met Galaxy Force (1988) op SEGA Y Board-hardware en werd daarna snel verfijnd met Galaxy Force II (1988), de bekendste versie van de serie en de basis voor de meeste latere ports en heruitgaven.
+
+Klein in omvang maar technisch belangrijk, viel de serie op door haar roterende en schalende sprite-effecten, cockpitpresentatie en deluxe-arcadeopstellingen, vooral de Super Deluxe-cabinet. Latere terugkeerreleases richtten zich vooral op Galaxy Force II, waaronder uitgaven in de SEGA Ages-lijn en 3D Galaxy Force II op 3DS.</CustomColDescription>
+
+<CustomColDescription lang="ja">Galaxy Forceは、高速な疑似3D宇宙戦闘と、Super Scaler時代でも特に野心的だった可動筐体を軸にしたSEGAのアーケードrail shooterシリーズです。1988年にSEGA Y Board基板のGalaxy Forceで始まり、その後すぐにGalaxy Force II (1988) へと発展し、こちらがシリーズでもっとも知られた版となり、以後の多くの移植や再発売の基礎になりました。
+
+作品数は少ないものの技術的には重要なシリーズで、回転や拡大縮小を使ったスプライト表現、コックピット視点、そしてとくにSuper Deluxe筐体に代表されるdeluxe仕様のアーケード構成で強い印象を残しました。後年の展開も主にGalaxy Force IIに集中しており、SEGA Agesや3DSの3D Galaxy Force IIなどがその代表です。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>f.e.a.r.</CustomColName>
+
+<CustomColReleaseDate>2005</CustomColReleaseDate>
+
+<CustomColManufacturer>Sierra Entertainment</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>f.e.a.r. is a psychological horror fps series created by Monolith Productions, starting with f.e.a.r. (2005) on PC, then continuing with f.e.a.r. 2: Project Origin (2009) and f.e.a.r. 3 (2011). The first game also had the standalone expansions Extraction Point (2006) and Perseus Mandate (2007), and the series later appeared on Xbox 360 and PS3.
+
+The series is mainly remembered for its mix of slow-motion gunfights, aggressive enemy AI and supernatural horror built around Alma Wade, making the first game the key entry and one of the standout fps titles of the mid-2000s.</CustomColDescription>
+
+<CustomColDescription lang="fr">f.e.a.r. est une série de fps horrifique psychologique créée par Monolith Productions, commencée avec f.e.a.r. (2005) sur PC, puis poursuivie avec f.e.a.r. 2: Project Origin (2009) et f.e.a.r. 3 (2011). Le premier jeu a aussi reçu les extensions autonomes Extraction Point (2006) et Perseus Mandate (2007), et la série est ensuite arrivée sur Xbox 360 et PS3.
+
+La série est surtout retenue pour son mélange de fusillades au ralenti, d'ennemis à l'IA agressive et d'horreur surnaturelle autour d'Alma Wade, ce qui fait du premier jeu l'épisode clé et l'un des fps marquants du milieu des années 2000.</CustomColDescription>
+
+<CustomColDescription lang="es">f.e.a.r. es una serie de fps de terror psicológico creada por Monolith Productions, iniciada con f.e.a.r. (2005) en PC, y continuada con f.e.a.r. 2: Project Origin (2009) y f.e.a.r. 3 (2011). El primer juego también tuvo las expansiones independientes Extraction Point (2006) y Perseus Mandate (2007), y la serie llegó después a Xbox 360 y PS3.
+
+La serie se recuerda sobre todo por su mezcla de tiroteos a cámara lenta, enemigos con IA agresiva y terror sobrenatural alrededor de Alma Wade, lo que convierte al primer juego en la entrega clave y en uno de los fps más destacados de mediados de los años 2000.</CustomColDescription>
+
+<CustomColDescription lang="it">f.e.a.r. è una serie di fps horror psicologico creata da Monolith Productions, iniziata con f.e.a.r. (2005) su PC, poi proseguita con f.e.a.r. 2: Project Origin (2009) e f.e.a.r. 3 (2011). Il primo gioco ha avuto anche le espansioni standalone Extraction Point (2006) e Perseus Mandate (2007), e la serie è poi arrivata su Xbox 360 e PS3.
+
+La serie è ricordata soprattutto per il suo mix di sparatorie al rallentatore, nemici con IA aggressiva e horror soprannaturale attorno ad Alma Wade, rendendo il primo gioco il capitolo chiave e uno degli fps più notevoli della metà degli anni 2000.</CustomColDescription>
+
+<CustomColDescription lang="pt">f.e.a.r. é uma série de fps de horror psicológico criada pela Monolith Productions, iniciada com f.e.a.r. (2005) no PC, e continuada com f.e.a.r. 2: Project Origin (2009) e f.e.a.r. 3 (2011). O primeiro jogo também recebeu as expansões independentes Extraction Point (2006) e Perseus Mandate (2007), e a série chegou mais tarde à Xbox 360 e PS3.
+
+A série é sobretudo lembrada pela sua mistura de tiroteios em câmara lenta, inimigos com IA agressiva e horror sobrenatural em torno de Alma Wade, fazendo do primeiro jogo a entrada central e um dos fps marcantes de meados dos anos 2000.</CustomColDescription>
+
+<CustomColDescription lang="de">f.e.a.r. ist eine psychologische Horror-fps-Reihe von Monolith Productions, die mit f.e.a.r. (2005) auf dem PC begann und später mit f.e.a.r. 2: Project Origin (2009) und f.e.a.r. 3 (2011) fortgesetzt wurde. Das erste Spiel erhielt außerdem die eigenständigen Erweiterungen Extraction Point (2006) und Perseus Mandate (2007), und die Reihe erschien später auch für Xbox 360 und PS3.
+
+Die Reihe ist vor allem für ihre Mischung aus Zeitlupen-Schusswechseln, aggressiver Gegner-KI und übernatürlichem Horror rund um Alma Wade bekannt, wodurch das erste Spiel zum zentralen Teil und zu einem der prägenden fps-Titel der mittleren 2000er wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">f.e.a.r. - это серия психологических хоррор-fps, созданная Monolith Productions и начавшаяся с f.e.a.r. (2005) на PC, а затем продолженная в f.e.a.r. 2: Project Origin (2009) и f.e.a.r. 3 (2011). Первая игра также получила самостоятельные дополнения Extraction Point (2006) и Perseus Mandate (2007), а позже серия вышла и на Xbox 360 и PS3.
+
+Серия прежде всего запомнилась сочетанием перестрелок с замедлением времени, агрессивного enemy AI и сверхъестественного хоррора вокруг Alma Wade, поэтому именно первая часть считается ключевой и одним из заметных fps середины 2000-х.</CustomColDescription>
+
+<CustomColDescription lang="pl">f.e.a.r. to seria psychologicznych horror-fps od Monolith Productions, zapoczątkowana przez f.e.a.r. (2005) na PC, a następnie rozwinięta w f.e.a.r. 2: Project Origin (2009) i f.e.a.r. 3 (2011). Pierwsza gra otrzymała także samodzielne dodatki Extraction Point (2006) i Perseus Mandate (2007), a później seria trafiła również na Xbox 360 i PS3.
+
+Seria jest przede wszystkim pamiętana za połączenie strzelanin w zwolnionym tempie, agresywnej enemy AI i nadprzyrodzonego horroru wokół Alma Wade, dlatego pierwsza część pozostaje kluczowa i należy do ważniejszych fps-ów połowy lat 2000.</CustomColDescription>
+
+<CustomColDescription lang="nl">f.e.a.r. is een psychologische horror-fps-reeks van Monolith Productions, begonnen met f.e.a.r. (2005) op PC en later voortgezet met f.e.a.r. 2: Project Origin (2009) en f.e.a.r. 3 (2011). De eerste game kreeg ook de zelfstandige uitbreidingen Extraction Point (2006) en Perseus Mandate (2007), en de reeks verscheen later ook op Xbox 360 en PS3.
+
+De reeks wordt vooral herinnerd om haar mix van schietgevechten in slow motion, agressieve enemy AI en bovennatuurlijke horror rond Alma Wade, waardoor de eerste game het centrale deel blijft en een van de opvallende fps-titels van het midden van de jaren 2000 is.</CustomColDescription>
+
+<CustomColDescription lang="ja">f.e.a.r.は、Monolith Productionsが手がけたサイコロジカルホラーfpsシリーズで、PCのf.e.a.r. (2005) から始まり、その後f.e.a.r. 2: Project Origin (2009) とf.e.a.r. 3 (2011) へと続きました。第1作にはstandalone拡張のExtraction Point (2006) とPerseus Mandate (2007) もあり、その後シリーズはXbox 360とPS3にも展開されました。
+
+このシリーズは、スローモーション銃撃戦、攻撃的なenemy AI、そしてAlma Wadeを軸にした超常ホラーの組み合わせで主に知られており、第1作はシリーズの中心作であると同時に、2000年代半ばを代表するfpsのひとつと見なされています。</CustomColDescription>
+
+</variables>
+</theme>

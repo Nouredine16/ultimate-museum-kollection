@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dungeon Keeper</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Bullfrog Productions</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Dungeon Keeper is a strategy and dungeon management name built around building an evil lair, training monsters, laying traps, and defending the Dungeon Heart against invading heroes. It is mainly known for Dungeon Keeper (1997) on DOS and Windows, Dungeon Keeper 2 (1999) on Windows, and the later Dungeon Keeper mobile game (2014) on iOS and Android.
+
+The name stays especially tied to Bullfrog’s late-1990s PC design, with its identity centered on dark humor, real-time dungeon building, creature management, and the reversal of the usual fantasy role by putting the player in control of the villain’s side.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dungeon Keeper to nazwa gier strategicznych i zarządzania lochami, oparta na budowie złowrogiej kryjówki, szkoleniu potworów, zastawianiu pułapek i obronie Dungeon Heart przed atakującymi bohaterami. Najbardziej znana jest z Dungeon Keeper (1997) na DOS i Windows, Dungeon Keeper 2 (1999) na Windows oraz późniejszej mobilnej gry Dungeon Keeper (2014) na iOS i Androida.
+
+Nazwa pozostaje szczególnie związana z pecetowym stylem Bullfrog z końca lat 90., a jej tożsamość opiera się na czarnym humorze, budowie lochów w czasie rzeczywistym, zarządzaniu stworami i odwróceniu klasycznej roli fantasy przez oddanie graczowi kontroli nad stroną złoczyńcy.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dungeon Keeper - это название стратегических игр и управления подземельем, построенное вокруг создания злого логова, тренировки монстров, установки ловушек и защиты Dungeon Heart от вторгающихся героев. Оно прежде всего известно по Dungeon Keeper (1997) на DOS и Windows, Dungeon Keeper 2 (1999) на Windows, а также по более поздней мобильной игре Dungeon Keeper (2014) на iOS и Android.
+
+Это имя особенно тесно связано с PC-дизайном Bullfrog конца 1990-х годов, а его суть строится на чёрном юморе, строительстве подземелья в реальном времени, управлении существами и переворачивании привычной fantasy-роли, когда игрок управляет стороной злодея.</CustomColDescription>
+
+<CustomColDescription lang="es">Dungeon Keeper es un nombre de estrategia y gestión de mazmorras construido alrededor de levantar una guarida malvada, entrenar monstruos, colocar trampas y defender el Dungeon Heart de héroes invasores. Es conocido sobre todo por Dungeon Keeper (1997) en DOS y Windows, Dungeon Keeper 2 (1999) en Windows, y el posterior juego móvil Dungeon Keeper (2014) en iOS y Android.
+
+El nombre sigue especialmente ligado al diseño de PC de Bullfrog de finales de los años 90, con una identidad centrada en humor negro, construcción de mazmorras en tiempo real, gestión de criaturas y la inversión del rol fantasy habitual al poner al jugador del lado del villano.</CustomColDescription>
+
+<CustomColDescription lang="de">Dungeon Keeper ist ein Strategie- und Dungeon-Management-Name, der auf dem Bau eines bösen Unterschlupfs, dem Trainieren von Monstern, dem Platzieren von Fallen und der Verteidigung des Dungeon Heart gegen eindringende Helden aufbaut. Bekannt ist er vor allem durch Dungeon Keeper (1997) für DOS und Windows, Dungeon Keeper 2 (1999) für Windows sowie das spätere mobile Spiel Dungeon Keeper (2014) für iOS und Android.
+
+Der Name bleibt besonders eng mit Bullfrogs PC-Design der späten 1990er Jahre verbunden, wobei seine Identität auf schwarzem Humor, Echtzeit-Dungeonbau, Kreaturenverwaltung und der Umkehr der üblichen fantasy-Rolle beruht, indem der Spieler die Seite des Schurken kontrolliert.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dungeon Keeper est un nom de stratégie et de gestion de donjon fondé sur la construction d’un repaire maléfique, l’entraînement de monstres, la pose de pièges et la défense du Dungeon Heart contre les héros envahisseurs. Il est surtout connu pour Dungeon Keeper (1997) sur DOS et Windows, Dungeon Keeper 2 (1999) sur Windows, et le jeu mobile Dungeon Keeper (2014) sur iOS et Android.
+
+Le nom reste particulièrement lié au style PC de Bullfrog de la fin des années 1990, avec une identité centrée sur l’humour noir, la construction de donjon en temps réel, la gestion des créatures et l’inversion du rôle fantasy habituel en plaçant le joueur du côté du méchant.</CustomColDescription>
+
+<CustomColDescription lang="it">Dungeon Keeper è un nome di strategia e gestione del dungeon costruito attorno alla creazione di un covo malvagio, all’addestramento di mostri, al posizionamento di trappole e alla difesa del Dungeon Heart contro gli eroi invasori. È conosciuto soprattutto per Dungeon Keeper (1997) su DOS e Windows, Dungeon Keeper 2 (1999) su Windows, e il successivo gioco mobile Dungeon Keeper (2014) su iOS e Android.
+
+Il nome resta particolarmente legato al design PC di Bullfrog della fine degli anni 90, con un’identità centrata su umorismo nero, costruzione del dungeon in tempo reale, gestione delle creature e rovesciamento del classico ruolo fantasy mettendo il giocatore dalla parte del cattivo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dungeon Keeper é um nome de estratégia e gestão de masmorra construído em torno da criação de um covil maligno, do treino de monstros, da colocação de armadilhas e da defesa do Dungeon Heart contra heróis invasores. É principalmente conhecido por Dungeon Keeper (1997) em DOS e Windows, Dungeon Keeper 2 (1999) em Windows, e pelo posterior jogo móvel Dungeon Keeper (2014) em iOS e Android.
+
+O nome mantém-se especialmente ligado ao design para PC da Bullfrog do final dos anos 90, com uma identidade centrada em humor negro, construção de masmorras em tempo real, gestão de criaturas e inversão do papel fantasy habitual ao colocar o jogador no lado do vilão.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dungeon Keeper is een strategie- en dungeonmanagement-naam die draait om het bouwen van een kwaadaardig hol, het trainen van monsters, het plaatsen van vallen en het verdedigen van het Dungeon Heart tegen binnenvallende helden. De naam is vooral bekend van Dungeon Keeper (1997) op DOS en Windows, Dungeon Keeper 2 (1999) op Windows, en de latere mobiele game Dungeon Keeper (2014) op iOS en Android.
+
+De naam blijft vooral verbonden met Bullfrogs PC-ontwerp uit de late jaren 90, met een identiteit rond zwarte humor, realtime dungeonbouw, creature management en de omkering van de gebruikelijke fantasy-rol doordat de speler de kant van de schurk bestuurt.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dungeon Keeperは、邪悪な地下要塞の建設、モンスターの訓練、罠の設置、そして侵入してくる勇者たちからDungeon Heartを守ることを軸にした、ストラテジーとダンジョン運営の名義です。代表作はDOSとWindowsのDungeon Keeper (1997)、WindowsのDungeon Keeper 2 (1999)、そしてiOSとAndroidのモバイル版Dungeon Keeper (2014)です。
+
+この名前は特に1990年代後半のBullfrogによるPC作品らしい作りと強く結びついており、ブラックユーモア、リアルタイムでのダンジョン構築、クリーチャー管理、そしてプレイヤーが悪役側を操作することで従来のfantasy構図を反転させた点が特徴です。</CustomColDescription>
+
+</variables>
+</theme>

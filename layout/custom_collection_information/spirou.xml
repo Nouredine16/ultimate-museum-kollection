@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Spirou</CustomColName>
+
+<CustomColReleaseDate>1938</CustomColReleaseDate>
+
+<CustomColManufacturer>Dupuis</CustomColManufacturer>
+
+<CustomColRegion>be</CustomColRegion>
+
+<CustomColDescription>Spirou covers a small line of licensed games based on the Franco-Belgian comic series, usually built around platform action rather than one long-running formula. It began with Spirou (1995, Mega Drive; 1996, SNES, Game Boy, DOS), an Infogrames platformer centered on Cyanida, Count Champignac and a comic-inspired version of New York.
+
+Later adaptations remained limited, but the name returned with Spirou: The Robot Invasion (2000, Game Boy Color, Game Boy Advance), again using side-scrolling action in the same comic universe. More than a major video game franchise, Spirou is mainly defined by these few licensed platform games and their attempt to translate the series’ European comic style into straightforward action gameplay.</CustomColDescription>
+
+<CustomColDescription lang="fr">Spirou regroupe une petite lignée de jeux sous licence tirés de la série de bande dessinée franco-belge, généralement construits autour de l’action-plateforme plutôt que d’une formule durable. Elle a commencé avec Spirou (1995, Mega Drive ; 1996, SNES, Game Boy, DOS), un jeu de plates-formes d’Infogrames centré sur Cyanida, le comte de Champignac et une version de New York inspirée de la bande dessinée.
+
+Les adaptations suivantes sont restées limitées, mais le nom est revenu avec Spirou: The Robot Invasion (2000, Game Boy Color, Game Boy Advance), reprenant une action à défilement horizontal dans le même univers de bande dessinée. Plus qu’une grande franchise vidéoludique, Spirou reste surtout défini par ce petit groupe de jeux de plates-formes sous licence et par leur tentative de traduire le style de la bande dessinée européenne en gameplay d’action direct.</CustomColDescription>
+
+<CustomColDescription lang="es">Spirou reúne una pequeña línea de juegos con licencia basados en la serie de cómic franco-belga, normalmente construidos alrededor de la acción de plataformas más que de una fórmula duradera. Comenzó con Spirou (1995, Mega Drive; 1996, SNES, Game Boy, DOS), un plataformas de Infogrames centrado en Cyanida, el conde Champignac y una versión de Nueva York inspirada en el cómic.
+
+Las adaptaciones posteriores siguieron siendo limitadas, pero el nombre volvió con Spirou: The Robot Invasion (2000, Game Boy Color, Game Boy Advance), retomando la acción de desplazamiento lateral en el mismo universo del cómic. Más que una gran franquicia de videojuegos, Spirou queda definido sobre todo por este pequeño grupo de juegos de plataformas con licencia y por su intento de trasladar el estilo del cómic europeo a una jugabilidad de acción directa.</CustomColDescription>
+
+<CustomColDescription lang="it">Spirou raccoglie una piccola linea di giochi su licenza basati sulla serie a fumetti franco-belga, di solito costruiti attorno all’azione platform più che a una formula duratura. Iniziň con Spirou (1995, Mega Drive; 1996, SNES, Game Boy, DOS), un platform di Infogrames incentrato su Cyanida, il conte Champignac e una versione di New York ispirata al fumetto.
+
+Gli adattamenti successivi rimasero limitati, ma il nome tornò con Spirou: The Robot Invasion (2000, Game Boy Color, Game Boy Advance), riprendendo l’azione a scorrimento laterale nello stesso universo a fumetti. Più che una grande franchise videoludica, Spirou resta definito soprattutto da questo piccolo gruppo di platform su licenza e dal loro tentativo di tradurre lo stile del fumetto europeo in un gameplay d’azione diretto.</CustomColDescription>
+
+<CustomColDescription lang="pt">Spirou reúne uma pequena linha de jogos licenciados baseados na série de banda desenhada franco-belga, normalmente construída em torno da ação de plataformas em vez de uma fórmula duradoura. Começou com Spirou (1995, Mega Drive; 1996, SNES, Game Boy, DOS), um jogo de plataformas da Infogrames centrado em Cyanida, no conde Champignac e numa versão de Nova Iorque inspirada na banda desenhada.
+
+As adaptações posteriores continuaram limitadas, mas o nome regressou com Spirou: The Robot Invasion (2000, Game Boy Color, Game Boy Advance), retomando a ação de deslocamento lateral no mesmo universo da banda desenhada. Mais do que uma grande franquia de videojogos, Spirou é sobretudo definido por este pequeno conjunto de jogos de plataformas licenciados e pela sua tentativa de traduzir o estilo da banda desenhada europeia para uma jogabilidade de ação direta.</CustomColDescription>
+
+<CustomColDescription lang="de">Spirou umfasst eine kleine Reihe lizenzierter Spiele auf Basis der franco-belgischen Comicserie, die meist auf Platform-Action statt auf eine langlebige feste Formel setzen. Sie begann mit Spirou (1995, Mega Drive; 1996, SNES, Game Boy, DOS), einem Infogrames-Platformer rund um Cyanida, Graf Champignac und eine vom Comic inspirierte Version von New York.
+
+Spätere Umsetzungen blieben selten, doch der Name kehrte mit Spirou: The Robot Invasion (2000, Game Boy Color, Game Boy Advance) zurück und nutzte erneut Side-Scrolling-Action im selben Comic-Universum. Mehr als eine große Videospiel-Franchise wird Spirou vor allem durch diese wenigen lizenzierten Platform-Spiele und ihren Versuch geprägt, den europäischen Comicstil der Reihe in direktes Action-Gameplay zu übersetzen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Spirou объединяет небольшую линейку лицензированных игр по франко-бельгийской серии комиксов, обычно построенных вокруг платформенного экшена, а не одной долговечной формулы. Всё началось с Spirou (1995, Mega Drive; 1996, SNES, Game Boy, DOS), платформера от Infogrames, сосредоточенного на Cyanida, графе Champignac и комиксовой версии Нью-Йорка.
+
+Поздние адаптации оставались немногочисленными, но имя вернулось в Spirou: The Robot Invasion (2000, Game Boy Color, Game Boy Advance), снова используя сайд-скроллинговый экшен в той же комиксовой вселенной. Больше чем крупная игровая франшиза, Spirou определяется прежде всего этой небольшой группой лицензированных платформеров и их попыткой перевести европейский стиль комикса в прямолинейный экшен-геймплей.</CustomColDescription>
+
+<CustomColDescription lang="pl">Spirou obejmuje niewielką linię licencjonowanych gier opartych na franko-belgijskiej serii komiksowej, zwykle zbudowanych wokół platformowej akcji zamiast jednej trwałej formuły. Zaczęło się od Spirou (1995, Mega Drive; 1996, SNES, Game Boy, DOS), platformówki Infogrames skupionej na Cyanidzie, hrabim Champignac i komiksowej wersji Nowego Jorku.
+
+Późniejsze adaptacje pozostały nieliczne, ale nazwa wróciła wraz z Spirou: The Robot Invasion (2000, Game Boy Color, Game Boy Advance), ponownie stawiając na side-scrollowaną akcję w tym samym komiksowym uniwersum. Bardziej niż duża franczyza growa, Spirou definiuje przede wszystkim ta niewielka grupa licencjonowanych platformówek i ich próba przełożenia europejskiego stylu komiksowego na bezpośredni gameplay akcji.</CustomColDescription>
+
+<CustomColDescription lang="ja">Spirouは、フランコ・ベルギー系コミックシリーズを原作にした少数のライセンスゲーム群で、長く続く一定の形式というより、主にアクションプラットフォーム路線で作られてきました。Spirou (1995, Mega Drive; 1996, SNES, Game Boy, DOS) から始まり、これはCyanida、Champignac伯爵、そしてコミック風に描かれたNew Yorkを中心にしたInfogramesのプラットフォーム作品でした。
+
+その後の展開は多くありませんでしたが、Spirou: The Robot Invasion (2000, Game Boy Color, Game Boy Advance) で再び名前が使われ、同じコミック世界で横スクロールアクションが採用されました。大きなゲームフランチャイズというより、Spirouはこの少数のライセンスプラットフォーム作品と、シリーズのヨーロッパ的コミック表現をそのまま分かりやすいアクションゲームへ置き換えようとした点で主に特徴づけられます。</CustomColDescription>
+
+</variables>
+</theme>

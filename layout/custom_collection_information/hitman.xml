@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Hitman</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>IO Interactive</CustomColManufacturer>
+
+<CustomColRegion>dk</CustomColRegion>
+
+<CustomColDescription>Hitman is a stealth action series by IO Interactive, built around Agent 47, assassination sandboxes, disguises, and open-ended mission design. It began with Hitman: Codename 47 (2000) on PC, then continued with Hitman 2: Silent Assassin (2002) on PC, PS2, Xbox, and GameCube, Hitman: Contracts (2004) on PC, PS2, and Xbox, Hitman: Blood Money (2006) on PC, PS2, Xbox, and Xbox 360, Hitman: Absolution (2012) on PC, PS3, and Xbox 360, and the World of Assassination era with Hitman (2016), Hitman 2 (2018), and Hitman 3 (2021) on PC, PS4, PS5, Xbox One, and Xbox Series X/S.
+
+The series is best known for its social stealth, silent kills, and replayable levels built around multiple approaches, with Blood Money and the modern trilogy usually seen as the key titles.</CustomColDescription>
+
+<CustomColDescription lang="fr">Hitman est une série d'action-infiltration par IO Interactive, construite autour d'Agent 47, de bacs à sable d'assassinat, de déguisements et d'un level design ouvert. Elle débute avec Hitman: Codename 47 (2000) sur PC, puis continue avec Hitman 2: Silent Assassin (2002) sur PC, PS2, Xbox et GameCube, Hitman: Contracts (2004) sur PC, PS2 et Xbox, Hitman: Blood Money (2006) sur PC, PS2, Xbox et Xbox 360, Hitman: Absolution (2012) sur PC, PS3 et Xbox 360, puis l'ère World of Assassination avec Hitman (2016), Hitman 2 (2018) et Hitman 3 (2021) sur PC, PS4, PS5, Xbox One et Xbox Series X/S.
+
+La série est surtout connue pour son infiltration sociale, ses éliminations silencieuses et ses niveaux rejouables construits autour de multiples approches, Blood Money et la trilogie moderne étant généralement vus comme les titres clés.</CustomColDescription>
+
+<CustomColDescription lang="es">Hitman es una serie de acción y sigilo de IO Interactive, construida alrededor de Agent 47, sandboxes de asesinato, disfraces y diseño de misiones abierto. Comenzó con Hitman: Codename 47 (2000) en PC, y luego continuó con Hitman 2: Silent Assassin (2002) en PC, PS2, Xbox y GameCube, Hitman: Contracts (2004) en PC, PS2 y Xbox, Hitman: Blood Money (2006) en PC, PS2, Xbox y Xbox 360, Hitman: Absolution (2012) en PC, PS3 y Xbox 360, y la era World of Assassination con Hitman (2016), Hitman 2 (2018) y Hitman 3 (2021) en PC, PS4, PS5, Xbox One y Xbox Series X/S.
+
+La serie es más conocida por su sigilo social, asesinatos silenciosos y niveles rejugables construidos alrededor de múltiples enfoques, con Blood Money y la trilogía moderna normalmente vistos como los títulos clave.</CustomColDescription>
+
+<CustomColDescription lang="it">Hitman è una serie stealth action di IO Interactive, costruita attorno ad Agent 47, sandbox di assassinio, travestimenti e mission design aperto. Iniziò con Hitman: Codename 47 (2000) su PC, poi continuò con Hitman 2: Silent Assassin (2002) su PC, PS2, Xbox e GameCube, Hitman: Contracts (2004) su PC, PS2 e Xbox, Hitman: Blood Money (2006) su PC, PS2, Xbox e Xbox 360, Hitman: Absolution (2012) su PC, PS3 e Xbox 360, e l'era World of Assassination con Hitman (2016), Hitman 2 (2018) e Hitman 3 (2021) su PC, PS4, PS5, Xbox One e Xbox Series X/S.
+
+La serie è soprattutto nota per il suo social stealth, le uccisioni silenziose e i livelli rigiocabili costruiti attorno a molteplici approcci, con Blood Money e la trilogia moderna generalmente visti come i titoli chiave.</CustomColDescription>
+
+<CustomColDescription lang="pt">Hitman é uma série de ação stealth da IO Interactive, construída em torno de Agent 47, sandboxes de assassinato, disfarces e design de missão aberto. Começou com Hitman: Codename 47 (2000) no PC, depois continuou com Hitman 2: Silent Assassin (2002) no PC, PS2, Xbox e GameCube, Hitman: Contracts (2004) no PC, PS2 e Xbox, Hitman: Blood Money (2006) no PC, PS2, Xbox e Xbox 360, Hitman: Absolution (2012) no PC, PS3 e Xbox 360, e a era World of Assassination com Hitman (2016), Hitman 2 (2018) e Hitman 3 (2021) no PC, PS4, PS5, Xbox One e Xbox Series X/S.
+
+A série é mais conhecida por seu social stealth, mortes silenciosas e fases rejogáveis construídas em torno de múltiplas abordagens, com Blood Money e a trilogia moderna geralmente vistos como os títulos principais.</CustomColDescription>
+
+<CustomColDescription lang="de">Hitman ist eine Stealth-Action-Reihe von IO Interactive, aufgebaut um Agent 47, Attentats-Sandboxes, Verkleidungen und offenes Missionsdesign. Sie begann mit Hitman: Codename 47 (2000) auf PC und wurde dann mit Hitman 2: Silent Assassin (2002) auf PC, PS2, Xbox und GameCube, Hitman: Contracts (2004) auf PC, PS2 und Xbox, Hitman: Blood Money (2006) auf PC, PS2, Xbox und Xbox 360, Hitman: Absolution (2012) auf PC, PS3 und Xbox 360 sowie der World-of-Assassination-Ära mit Hitman (2016), Hitman 2 (2018) und Hitman 3 (2021) auf PC, PS4, PS5, Xbox One und Xbox Series X/S fortgesetzt.
+
+Die Reihe ist vor allem für Social Stealth, lautlose Kills und wiederspielbare Levels mit mehreren Vorgehensweisen bekannt, wobei Blood Money und die moderne Trilogie meist als die wichtigsten Titel gelten.</CustomColDescription>
+
+<CustomColDescription lang="ru">Hitman - это stealth action серия от IO Interactive, построенная вокруг Agent 47, assassination sandboxes, маскировок и открытого дизайна миссий. Серия началась с Hitman: Codename 47 (2000) на PC, затем продолжилась Hitman 2: Silent Assassin (2002) на PC, PS2, Xbox и GameCube, Hitman: Contracts (2004) на PC, PS2 и Xbox, Hitman: Blood Money (2006) на PC, PS2, Xbox и Xbox 360, Hitman: Absolution (2012) на PC, PS3 и Xbox 360, а затем эпохой World of Assassination с Hitman (2016), Hitman 2 (2018) и Hitman 3 (2021) на PC, PS4, PS5, Xbox One и Xbox Series X/S.
+
+Серия больше всего известна social stealth, тихими убийствами и переигрываемыми уровнями, построенными вокруг нескольких подходов, а Blood Money и современная трилогия обычно считаются ключевыми играми.</CustomColDescription>
+
+<CustomColDescription lang="pl">Hitman to seria stealth action od IO Interactive, zbudowana wokół Agent 47, sandboxów zabójstw, przebrań i otwartego projektu misji. Zaczęła się od Hitman: Codename 47 (2000) na PC, a potem była kontynuowana przez Hitman 2: Silent Assassin (2002) na PC, PS2, Xbox i GameCube, Hitman: Contracts (2004) na PC, PS2 i Xbox, Hitman: Blood Money (2006) na PC, PS2, Xbox i Xbox 360, Hitman: Absolution (2012) na PC, PS3 i Xbox 360, oraz erę World of Assassination z Hitman (2016), Hitman 2 (2018) i Hitman 3 (2021) na PC, PS4, PS5, Xbox One i Xbox Series X/S.
+
+Seria jest najbardziej znana z social stealth, cichych zabójstw i grywalnych ponownie poziomów zbudowanych wokół wielu podejść, a Blood Money i nowoczesna trylogia są zwykle uznawane za kluczowe tytuły.</CustomColDescription>
+
+<CustomColDescription lang="ja">Hitman は、Agent 47、Assassination Sandbox、Disguise、そして Open-Ended Mission Design を軸にした IO Interactive の Stealth Action Series である。始まりは PC の Hitman: Codename 47 (2000) で、その後は PC、PS2、Xbox、GameCube の Hitman 2: Silent Assassin (2002)、PC、PS2、Xbox の Hitman: Contracts (2004)、PC、PS2、Xbox、Xbox 360 の Hitman: Blood Money (2006)、PC、PS3、Xbox 360 の Hitman: Absolution (2012)、そして PC、PS4、PS5、Xbox One、Xbox Series X/S の Hitman (2016)、Hitman 2 (2018)、Hitman 3 (2021) へと続いた。
+
+このシリーズは、Social Stealth、Silent Kill、そして複数の攻略法を前提にした Replayable Level で特によく知られており、Blood Money と現代 trilogy が中心的な作品と見なされることが多い。</CustomColDescription>
+
+</variables>
+</theme>

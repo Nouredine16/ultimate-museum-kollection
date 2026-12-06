@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mercs</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Mercs is a top-down run and gun series tied to Capcom's Commando line, built around fast military action, heavy firepower, vehicle sections, and co-op play. The arcade game stood out for its 3-player action and its CPS-1 hardware presentation, while keeping the simple, aggressive style of late-1980s Capcom arcade shooters.
+
+Key titles include Mercs (1990, arcade CPS-1), the Mega Drive/Genesis version of Mercs (1991, Mega Drive / Genesis) with its added Original Mode, and the computer ports released in 1991 for Amiga, Atari ST, Commodore 64, ZX Spectrum, and Amstrad CPC.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mercs est une série de run and gun en vue de dessus liée à la lignée Commando de Capcom, fondée sur une action militaire rapide, une grosse puissance de feu, des séquences en véhicule et le jeu en coopération. La version arcade s'est distinguée par son action à 3 joueurs et sa présentation sur hardware CPS-1, tout en conservant le style simple et agressif des shoots arcade Capcom de la fin des années 1980.
+
+Parmi les titres marquants figurent Mercs (1990, arcade CPS-1), la version Mega Drive/Genesis de Mercs (1991, Mega Drive / Genesis) avec son Original Mode ajouté, ainsi que les adaptations micro sorties en 1991 sur Amiga, Atari ST, Commodore 64, ZX Spectrum et Amstrad CPC.</CustomColDescription>
+
+<CustomColDescription lang="es">Mercs es una serie de run and gun con vista cenital ligada a la línea Commando de Capcom, construida alrededor de acción militar rápida, gran potencia de fuego, secciones con vehículos y juego cooperativo. La versión arcade destacó por su acción para 3 jugadores y su presentación en hardware CPS-1, manteniendo al mismo tiempo el estilo simple y agresivo de los arcades de Capcom de finales de los años 1980.
+
+Entre los títulos clave están Mercs (1990, arcade CPS-1), la versión de Mega Drive/Genesis de Mercs (1991, Mega Drive / Genesis) con su Original Mode añadido, y los ports para ordenador lanzados en 1991 para Amiga, Atari ST, Commodore 64, ZX Spectrum y Amstrad CPC.</CustomColDescription>
+
+<CustomColDescription lang="it">Mercs è una serie run and gun a scorrimento con visuale dall'alto legata alla linea Commando di Capcom, costruita attorno ad azione militare veloce, grande potenza di fuoco, sezioni con veicoli e gioco cooperativo. La versione arcade si distinse per l'azione a 3 giocatori e per la sua presentazione su hardware CPS-1, mantenendo allo stesso tempo lo stile semplice e aggressivo degli arcade Capcom della fine degli anni 1980.
+
+Tra i titoli principali ci sono Mercs (1990, arcade CPS-1), la versione Mega Drive/Genesis di Mercs (1991, Mega Drive / Genesis) con l'Original Mode aggiunto, e i porting per computer usciti nel 1991 su Amiga, Atari ST, Commodore 64, ZX Spectrum e Amstrad CPC.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mercs é uma série run and gun com vista de cima ligada à linha Commando da Capcom, construída em torno de ação militar rápida, grande poder de fogo, secções com veículos e jogo cooperativo. A versão arcade destacou-se pela sua ação para 3 jogadores e pela apresentação em hardware CPS-1, mantendo ao mesmo tempo o estilo simples e agressivo dos arcades Capcom do final dos anos 1980.
+
+Os títulos principais incluem Mercs (1990, arcade CPS-1), a versão Mega Drive/Genesis de Mercs (1991, Mega Drive / Genesis) com o seu Original Mode adicional, e os ports para computador lançados em 1991 para Amiga, Atari ST, Commodore 64, ZX Spectrum e Amstrad CPC.</CustomColDescription>
+
+<CustomColDescription lang="de">Mercs ist eine Top-Down-Run-and-Gun-Reihe aus Capcoms Commando-Linie, aufgebaut um schnelle Militär-Action, starke Feuerkraft, Fahrzeugabschnitte und Koop-Spiel. Die Arcade-Version fiel besonders durch ihre Action für 3 Spieler und ihre Präsentation auf CPS-1-Hardware auf, behielt dabei aber den einfachen, aggressiven Stil der Capcom-Arcade-Shooter der späten 1980er Jahre bei.
+
+Zu den wichtigsten Titeln zählen Mercs (1990, arcade CPS-1), die Mega-Drive/Genesis-Version von Mercs (1991, Mega Drive / Genesis) mit ihrem zusätzlichen Original Mode sowie die 1991 erschienenen Computerumsetzungen für Amiga, Atari ST, Commodore 64, ZX Spectrum und Amstrad CPC.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mercs - это серия run and gun с видом сверху, связанная с линейкой Commando от Capcom, построенная на быстрой военной action, мощном оружии, секциях с техникой и кооперативной игре. Аркадная версия выделялась режимом на 3 игроков и использованием hardware CPS-1, сохраняя при этом простой и агрессивный стиль аркадных шутеров Capcom конца 1980-х.
+
+К ключевым версиям относятся Mercs (1990, arcade CPS-1), версия Mercs для Mega Drive / Genesis (1991, Mega Drive / Genesis) с добавленным Original Mode, а также компьютерные порты, выпущенные в 1991 году для Amiga, Atari ST, Commodore 64, ZX Spectrum и Amstrad CPC.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mercs to seria run and gun z widokiem z góry powiązana z linią Commando od Capcom, oparta na szybkiej militarnej akcji, dużej sile ognia, sekcjach z pojazdami i rozgrywce kooperacyjnej. Wersja arcade wyróżniała się akcją dla 3 graczy i oprawą na hardware CPS-1, zachowując przy tym prosty, agresywny styl automatowych shooterów Capcom z końca lat 1980.
+
+Do kluczowych odsłon należą Mercs (1990, arcade CPS-1), wersja Mercs na Mega Drive / Genesis (1991, Mega Drive / Genesis) z dodanym Original Mode, a także komputerowe porty wydane w 1991 roku na Amigę, Atari ST, Commodore 64, ZX Spectrum i Amstrad CPC.</CustomColDescription>
+
+<CustomColDescription lang="ja">Mercsは、CapcomのCommando系列につながる見下ろし型のrun and gunシリーズで、素早いミリタリーアクション、大量の火力、ビークルパート、そして協力プレイを軸にしています。アーケード版は3人同時プレイとCPS-1ハードウェアによる表現で目立ちつつ、1980年代後半のCapcom製アーケードシューターらしいシンプルで攻撃的なスタイルを保っていました。
+
+主な作品には、Mercs (1990, arcade CPS-1)、Original Modeが追加されたMega Drive / Genesis版のMercs (1991, Mega Drive / Genesis)、そして1991年に発売されたAmiga、Atari ST、Commodore 64、ZX Spectrum、Amstrad CPC向けのコンピュータ移植版があります。</CustomColDescription>
+
+</variables>
+</theme>

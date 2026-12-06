@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Blizzard Entertainment</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Blizzard Entertainment</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Blizzard Entertainment is an American video game publisher and developer founded in 1991, best known for its major role in PC gaming. The company is especially associated with fantasy, science-fiction, and online multiplayer titles, with many of its most important releases first appearing on Windows PC before later expanding to Mac and modern consoles.
+
+Its most defining releases include Warcraft: Orcs & Humans (1994), Diablo (1997), StarCraft (1998), World of Warcraft (2004), StarCraft II (2010), Diablo III (2012), and Overwatch (2016). Originally founded as Silicon & Synapse before becoming Blizzard Entertainment, the company later passed through Vivendi and Activision Blizzard, and is now part of Microsoft.</CustomColDescription>
+
+<CustomColDescription lang="pl">Blizzard Entertainment to amerykański wydawca i producent gier wideo założony w 1991 roku, szczególnie znany ze swojej ważnej roli w historii gier PC. Firma jest silnie kojarzona z tytułami fantasy, science fiction i grami sieciowymi, a wiele jej najważniejszych produkcji debiutowało najpierw na Windows PC, zanim trafiły także na Maca i współczesne konsole.
+
+Do jej najbardziej charakterystycznych premier należą Warcraft: Orcs & Humans (1994), Diablo (1997), StarCraft (1998), World of Warcraft (2004), StarCraft II (2010), Diablo III (2012) i Overwatch (2016). Założona pierwotnie jako Silicon & Synapse, firma stała się później Blizzard Entertainment, następnie przeszła przez Vivendi i Activision Blizzard, a obecnie należy do Microsoftu.</CustomColDescription>
+
+<CustomColDescription lang="ru">Blizzard Entertainment - американский издатель и разработчик видеоигр, основанный в 1991 году и особенно известный своей важной ролью в истории PC-игр. Компания прежде всего ассоциируется с фэнтези, научной фантастикой и многопользовательскими играми, а многие ее крупнейшие проекты сначала выходили на Windows PC, а затем появлялись на Mac и современных консолях.
+
+К ее наиболее знаковым релизам относятся Warcraft: Orcs & Humans (1994), Diablo (1997), StarCraft (1998), World of Warcraft (2004), StarCraft II (2010), Diablo III (2012) и Overwatch (2016). Изначально основанная как Silicon & Synapse, компания позже стала Blizzard Entertainment, затем прошла через Vivendi и Activision Blizzard, а теперь входит в состав Microsoft.</CustomColDescription>
+
+<CustomColDescription lang="es">Blizzard Entertainment es una editora y desarrolladora estadounidense de videojuegos fundada en 1991, especialmente conocida por su papel clave en la historia del juego en PC. La compañía está muy asociada a títulos de fantasía, ciencia ficción y multijugador en línea, y muchos de sus lanzamientos más importantes aparecieron primero en Windows PC antes de llegar a Mac y a las consolas modernas.
+
+Entre sus títulos más representativos se encuentran Warcraft: Orcs & Humans (1994), Diablo (1997), StarCraft (1998), World of Warcraft (2004), StarCraft II (2010), Diablo III (2012) y Overwatch (2016). Fundada originalmente como Silicon & Synapse, la empresa pasó a llamarse Blizzard Entertainment y más tarde formó parte de Vivendi y Activision Blizzard, antes de integrarse en Microsoft.</CustomColDescription>
+
+<CustomColDescription lang="de">Blizzard Entertainment ist ein amerikanischer Videospielentwickler und -publisher, der 1991 gegründet wurde und vor allem für seine bedeutende Rolle in der PC-Spielgeschichte bekannt ist. Das Unternehmen wird besonders mit Fantasy-, Science-Fiction- und Online-Multiplayer-Titeln verbunden, wobei viele seiner wichtigsten Veröffentlichungen zuerst auf Windows-PC erschienen und später auf Mac und moderne Konsolen ausgeweitet wurden.
+
+Zu den prägendsten Veröffentlichungen zählen Warcraft: Orcs & Humans (1994), Diablo (1997), StarCraft (1998), World of Warcraft (2004), StarCraft II (2010), Diablo III (2012) und Overwatch (2016). Ursprünglich als Silicon & Synapse gegründet, wurde das Unternehmen später zu Blizzard Entertainment, ging danach durch Vivendi und Activision Blizzard und gehört heute zu Microsoft.</CustomColDescription>
+
+<CustomColDescription lang="fr">Blizzard Entertainment est un éditeur et développeur américain de jeux vidéo fondé en 1991, surtout connu pour son rôle majeur dans l’histoire du jeu sur PC. La société est particulièrement associée aux univers de fantasy, de science-fiction et aux jeux multijoueurs en ligne, avec de nombreuses sorties majeures d’abord lancées sur Windows PC avant d’être étendues au Mac et aux consoles modernes.
+
+Ses sorties les plus marquantes incluent Warcraft: Orcs & Humans (1994), Diablo (1997), StarCraft (1998), World of Warcraft (2004), StarCraft II (2010), Diablo III (2012) et Overwatch (2016). Fondée à l’origine sous le nom de Silicon & Synapse avant de devenir Blizzard Entertainment, la société est ensuite passée par Vivendi puis Activision Blizzard, et fait désormais partie de Microsoft.</CustomColDescription>
+
+<CustomColDescription lang="it">Blizzard Entertainment è un editore e sviluppatore statunitense di videogiochi fondato nel 1991, noto soprattutto per il suo ruolo centrale nella storia del gaming su PC. L’azienda è particolarmente associata a titoli fantasy, di fantascienza e multiplayer online, e molte delle sue uscite più importanti sono apparse inizialmente su Windows PC prima di arrivare anche su Mac e console moderne.
+
+Tra le sue pubblicazioni più rappresentative figurano Warcraft: Orcs & Humans (1994), Diablo (1997), StarCraft (1998), World of Warcraft (2004), StarCraft II (2010), Diablo III (2012) e Overwatch (2016). Fondata originariamente come Silicon & Synapse, l’azienda è poi diventata Blizzard Entertainment, è passata attraverso Vivendi e Activision Blizzard, e oggi fa parte di Microsoft.</CustomColDescription>
+
+<CustomColDescription lang="pt">Blizzard Entertainment é uma editora e desenvolvedora norte-americana de videojogos fundada em 1991, especialmente conhecida pelo seu papel central na história dos jogos para PC. A empresa é particularmente associada a títulos de fantasia, ficção científica e multiplayer online, e muitos dos seus lançamentos mais importantes apareceram primeiro no Windows PC antes de chegarem ao Mac e às consolas modernas.
+
+Entre os seus lançamentos mais marcantes estão Warcraft: Orcs & Humans (1994), Diablo (1997), StarCraft (1998), World of Warcraft (2004), StarCraft II (2010), Diablo III (2012) e Overwatch (2016). Fundada originalmente como Silicon & Synapse, a empresa tornou-se depois Blizzard Entertainment, passou por Vivendi e Activision Blizzard, e hoje faz parte da Microsoft.</CustomColDescription>
+
+<CustomColDescription lang="nl">Blizzard Entertainment is een Amerikaanse uitgever en ontwikkelaar van videogames, opgericht in 1991 en vooral bekend om zijn grote rol in de geschiedenis van pc-gaming. Het bedrijf wordt vooral geassocieerd met fantasy-, sciencefiction- en online multiplayertitels, waarbij veel van zijn belangrijkste releases eerst op Windows-pc verschenen voordat ze later ook naar Mac en moderne consoles kwamen.
+
+Tot de meest bepalende releases behoren Warcraft: Orcs & Humans (1994), Diablo (1997), StarCraft (1998), World of Warcraft (2004), StarCraft II (2010), Diablo III (2012) en Overwatch (2016). Oorspronkelijk opgericht als Silicon & Synapse, werd het bedrijf later Blizzard Entertainment, ging vervolgens via Vivendi en Activision Blizzard, en maakt nu deel uit van Microsoft.</CustomColDescription>
+
+<CustomColDescription lang="ja">Blizzard Entertainmentは、1991年に設立されたアメリカのゲーム開発・販売会社で、pcゲーム史における重要な存在として特によく知られています。ファンタジー、sf、オンラインマルチプレイ作品との結びつきが強く、多くの代表作はまずWindows PCで登場し、その後Macや現代の家庭用ゲーム機にも広がりました。
+
+代表的な作品にはWarcraft: Orcs & Humans（1994年）、Diablo（1997年）、StarCraft（1998年）、World of Warcraft（2004年）、StarCraft II（2010年）、Diablo III（2012年）、Overwatch（2016年）があります。もともとはSilicon & Synapseとして設立され、その後Blizzard Entertainmentとなり、さらにVivendi、Activision Blizzardを経て、現在はMicrosoftの一員となっています。</CustomColDescription>
+
+</variables>
+</theme>

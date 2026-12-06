@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Sharp MZ-80K is a home computer manufactured by Sharp, released in 1978 in Japan and introduced to Europe in 1979. It was one of Sharp's first personal computers and a founding member of the long-running MZ series.
+
+The MZ-80K features a Sharp LH0080A CPU, Z80A-compatible, running at 2 MHz, 48 KB RAM, approximately 32 KB usable, and an all-in-one design integrating a monochrome CRT monitor, a 40×25 character text display, a keyboard, and a built-in cassette tape recorder. Graphics are character-based only, using preset shapes and icons via a character generator ROM, with no native high-resolution pixel-addressable graphics.
+
+The MZ-80K's most distinctive feature is its clean computer philosophy. The ROM contains only the SP-1002 monitor program for basic I/O and cassette loading, with no built-in BASIC or operating system. Users had to load their chosen programming language from cassette tape before doing anything.
+
+This approach encouraged third-party development. Companies like Hudson Soft produced multiple languages and operating systems for the platform, and users could choose from various BASIC interpreters, Pascal, FORTRAN, and assembly language tools.
+
+Models in this family include the MZ-80K, the original 1978 model sold as a kit in Japan; the MZ-80K2, a factory-assembled version; the MZ-80K2E, a lower-cost variant; the MZ-80C, with an improved keyboard and 48 KB memory; and the MZ-80A / MZ-1200, a 1982 upgraded successor with an improved keyboard and green-screen CRT.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Sharp MZ-80K to komputer domowy produkowany przez firmę Sharp, wydany w 1978 roku w Japonii i wprowadzony do Europy w 1979 roku. Był jednym z pierwszych komputerów osobistych Sharp i jednym z modeli założycielskich długiej serii MZ.
+
+MZ-80K ma procesor Sharp LH0080A zgodny z Z80A, pracujący z częstotliwością 2 MHz, 48 KB RAM, z czego około 32 KB było użyteczne, oraz konstrukcję all-in-one integrującą monochromatyczny monitor CRT, tekstowy ekran 40×25 znaków, klawiaturę i wbudowany magnetofon kasetowy. Grafika opiera się wyłącznie na znakach, z gotowymi kształtami i ikonami z ROM generatora znaków, bez natywnej grafiki wysokiej rozdzielczości adresowanej pikselowo.
+
+Najbardziej charakterystyczną cechą MZ-80K jest filozofia clean computer. ROM zawiera tylko program monitora SP-1002 do podstawowego I/O i ładowania z kasety, bez wbudowanego BASIC-a ani systemu operacyjnego. Użytkownicy musieli najpierw wczytać wybrany język programowania z kasety.
+
+To podejście zachęcało do rozwoju oprogramowania przez firmy zewnętrzne. Firmy takie jak Hudson Soft tworzyły dla tej platformy wiele języków i systemów operacyjnych, a użytkownicy mogli wybierać spośród różnych interpreterów BASIC-a, Pascala, FORTRAN-u i narzędzi asemblerowych.
+
+Modele w tej rodzinie obejmują MZ-80K, oryginalny model z 1978 roku sprzedawany w Japonii jako zestaw do montażu; MZ-80K2, wersję fabrycznie złożoną; MZ-80K2E, tańszy wariant; MZ-80C, z ulepszoną klawiaturą i 48 KB pamięci; oraz MZ-80A / MZ-1200, ulepszonego następcę z 1982 roku z lepszą klawiaturą i zielonym monitorem CRT.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Sharp MZ-80K - домашний компьютер, выпускавшийся компанией Sharp, вышедший в 1978 году в Японии и представленный в Европе в 1979 году. Это был один из первых персональных компьютеров Sharp и один из основателей долгоживущей серии MZ.
+
+MZ-80K оснащен процессором Sharp LH0080A, совместимым с Z80A, работающим на частоте 2 МГц, 48 КБ RAM, из которых около 32 КБ были доступны пользователю, и конструкцией all-in-one, объединяющей монохромный CRT-монитор, текстовый экран 40×25 символов, клавиатуру и встроенный кассетный магнитофон. Графика основана только на символах, с готовыми формами и значками из ROM генератора символов, без встроенной высокоразрешающей попиксельно адресуемой графики.
+
+Самая отличительная особенность MZ-80K - философия clean computer. ROM содержит только мониторную программу SP-1002 для базового I/O и загрузки с кассеты, без встроенного BASIC или операционной системы. Перед любой работой пользователям нужно было загрузить выбранный язык программирования с кассеты.
+
+Такой подход стимулировал разработку стороннего программного обеспечения. Компании вроде Hudson Soft выпускали для платформы несколько языков и операционных систем, а пользователи могли выбирать между разными интерпретаторами BASIC, Pascal, FORTRAN и инструментами на языке ассемблера.
+
+К моделям этой семьи относятся MZ-80K, оригинальная модель 1978 года, продававшаяся в Японии в виде набора; MZ-80K2, версия заводской сборки; MZ-80K2E, более дешевая модификация; MZ-80C, с улучшенной клавиатурой и 48 КБ памяти; и MZ-80A / MZ-1200, улучшенный преемник 1982 года с более удобной клавиатурой и зеленым CRT-экраном.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El Sharp MZ-80K es un ordenador doméstico fabricado por Sharp, lanzado en 1978 en Japón e introducido en Europa en 1979. Fue uno de los primeros ordenadores personales de Sharp y uno de los modelos fundadores de la longeva serie MZ.
+
+El MZ-80K cuenta con una CPU Sharp LH0080A compatible con Z80A a 2 MHz, 48 KB de RAM, aproximadamente 32 KB utilizables, y un diseño all-in-one que integra un monitor CRT monocromo, una pantalla de texto de 40×25 caracteres, un teclado y un grabador de casete integrado. Los gráficos se basan únicamente en caracteres, usando formas e iconos predefinidos mediante una ROM generadora de caracteres, sin gráficos nativos de alta resolución direccionables por píxel.
+
+La característica más distintiva del MZ-80K es su filosofía clean computer. La ROM contiene solo el programa monitor SP-1002 para I/O básico y carga desde casete, sin BASIC ni sistema operativo integrados. Los usuarios tenían que cargar desde cinta de casete el lenguaje de programación elegido antes de hacer cualquier cosa.
+
+Este enfoque fomentó el desarrollo por parte de terceros. Empresas como Hudson Soft produjeron varios lenguajes y sistemas operativos para la plataforma, y los usuarios podían elegir entre diferentes intérpretes BASIC, Pascal, FORTRAN y herramientas de lenguaje ensamblador.
+
+Los modelos de esta familia incluyen el MZ-80K, el modelo original de 1978 vendido como kit en Japón; el MZ-80K2, una versión ensamblada de fábrica; el MZ-80K2E, una variante de menor coste; el MZ-80C, con teclado mejorado y 48 KB de memoria; y el MZ-80A / MZ-1200, un sucesor mejorado de 1982 con teclado mejorado y CRT de pantalla verde.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der Sharp MZ-80K ist ein von Sharp hergestellter Heimcomputer, der 1978 in Japan erschien und 1979 in Europa eingeführt wurde. Er war einer der ersten Personal Computer von Sharp und ein Gründungsmodell der langlebigen MZ-Serie.
+
+Der MZ-80K besitzt eine Sharp LH0080A CPU, Z80A-kompatibel, mit 2 MHz, 48 KB RAM, davon etwa 32 KB nutzbar, und ein All-in-one-Design mit monochromem CRT-Monitor, 40×25-Zeichen-Textanzeige, Tastatur und eingebautem Kassettenrekorder. Die Grafik ist ausschließlich zeichenbasiert, mit vorgegebenen Formen und Symbolen aus dem Zeichengenerator-ROM, ohne native hochauflösende pixeladressierbare Grafik.
+
+Das markanteste Merkmal des MZ-80K ist seine clean computer Philosophie. Das ROM enthält nur das Monitorprogramm SP-1002 für grundlegende I/O-Funktionen und Kassettenladen, ohne eingebautes BASIC oder Betriebssystem. Benutzer mussten zuerst ihre gewählte Programmiersprache von Kassette laden, bevor sie etwas tun konnten.
+
+Dieser Ansatz förderte die Entwicklung durch Dritthersteller. Firmen wie Hudson Soft produzierten mehrere Sprachen und Betriebssysteme für die Plattform, und Nutzer konnten zwischen verschiedenen BASIC-Interpretern, Pascal, FORTRAN und Assemblersprachen-Werkzeugen wählen.
+
+Zu den Modellen dieser Familie gehören der MZ-80K, das ursprüngliche Modell von 1978, das in Japan als Bausatz verkauft wurde; der MZ-80K2, eine werkseitig montierte Version; der MZ-80K2E, eine günstigere Variante; der MZ-80C, mit verbesserter Tastatur und 48 KB Speicher; sowie der MZ-80A / MZ-1200, ein verbesserter Nachfolger von 1982 mit besserer Tastatur und grünem CRT-Bildschirm.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le Sharp MZ-80K est un ordinateur domestique fabriqué par Sharp, sorti en 1978 au Japon et introduit en Europe en 1979. Il fait partie des premiers ordinateurs personnels de Sharp et constitue l’un des modèles fondateurs de la longue série MZ.
+
+Le MZ-80K dispose d’un processeur Sharp LH0080A compatible Z80A cadencé à 2 MHz, de 48 KB de RAM, dont environ 32 KB utilisables, et d’un design all-in-one intégrant un moniteur CRT monochrome, un affichage texte 40×25 caractères, un clavier et un lecteur cassette intégré. Les graphismes sont uniquement basés sur les caractères, avec des formes et icônes prédéfinies via une ROM de générateur de caractères, sans véritable graphisme haute résolution adressable au pixel.
+
+La caractéristique la plus distinctive du MZ-80K est sa philosophie clean computer. La ROM ne contient que le programme moniteur SP-1002 pour les fonctions I/O de base et le chargement cassette, sans BASIC ni système d’exploitation intégrés. Les utilisateurs devaient charger depuis une cassette le langage de programmation choisi avant de faire quoi que ce soit.
+
+Cette approche a encouragé le développement par des tiers. Des sociétés comme Hudson Soft ont produit plusieurs langages et systèmes d’exploitation pour la plateforme, et les utilisateurs pouvaient choisir parmi différents interpréteurs BASIC, Pascal, FORTRAN et outils en langage assembleur.
+
+Les modèles de cette famille incluent le MZ-80K, modèle original de 1978 vendu en kit au Japon ; le MZ-80K2, version assemblée en usine ; le MZ-80K2E, variante à coût réduit ; le MZ-80C, avec clavier amélioré et 48 KB de mémoire ; et le MZ-80A / MZ-1200, successeur amélioré de 1982 avec meilleur clavier et CRT à écran vert.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Lo Sharp MZ-80K è un home computer prodotto da Sharp, uscito nel 1978 in Giappone e introdotto in Europa nel 1979. Fu uno dei primi personal computer di Sharp e uno dei modelli fondatori della longeva serie MZ.
+
+L’MZ-80K è dotato di una CPU Sharp LH0080A compatibile con Z80A a 2 MHz, 48 KB di RAM, circa 32 KB utilizzabili, e un design all-in-one che integra un monitor CRT monocromatico, un display testuale 40×25 caratteri, una tastiera e un registratore a cassette incorporato. La grafica è solo basata su caratteri, con forme e icone predefinite tramite una ROM generatrice di caratteri, senza grafica nativa ad alta risoluzione indirizzabile per pixel.
+
+La caratteristica più distintiva dell’MZ-80K è la sua filosofia clean computer. La ROM contiene solo il programma monitor SP-1002 per I/O di base e caricamento da cassette, senza BASIC o sistema operativo integrati. Gli utenti dovevano caricare da cassetta il linguaggio di programmazione scelto prima di fare qualsiasi cosa.
+
+Questo approccio favorì lo sviluppo di terze parti. Aziende come Hudson Soft produssero diversi linguaggi e sistemi operativi per la piattaforma, e gli utenti potevano scegliere tra vari interpreti BASIC, Pascal, FORTRAN e strumenti in linguaggio assembly.
+
+I modelli di questa famiglia includono l’MZ-80K, modello originale del 1978 venduto come kit in Giappone; l’MZ-80K2, versione assemblata in fabbrica; l’MZ-80K2E, variante a costo ridotto; l’MZ-80C, con tastiera migliorata e 48 KB di memoria; e l’MZ-80A / MZ-1200, successore potenziato del 1982 con tastiera migliorata e CRT a schermo verde.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O Sharp MZ-80K é um computador doméstico fabricado pela Sharp, lançado em 1978 no Japão e introduzido na Europa em 1979. Foi um dos primeiros computadores pessoais da Sharp e um dos modelos fundadores da longa série MZ.
+
+O MZ-80K possui uma CPU Sharp LH0080A compatível com Z80A a 2 MHz, 48 KB de RAM, aproximadamente 32 KB utilizáveis, e um design all-in-one que integra um monitor CRT monocromático, uma tela de texto de 40×25 caracteres, um teclado e um gravador de cassete embutido. Os gráficos são apenas baseados em caracteres, usando formas e ícones predefinidos por meio de uma ROM geradora de caracteres, sem gráficos nativos de alta resolução endereçáveis por pixel.
+
+A característica mais distintiva do MZ-80K é sua filosofia clean computer. A ROM contém apenas o programa monitor SP-1002 para I/O básico e carregamento por cassete, sem BASIC ou sistema operacional integrados. Os usuários precisavam carregar da fita cassete a linguagem de programação escolhida antes de fazer qualquer coisa.
+
+Essa abordagem incentivou o desenvolvimento por terceiros. Empresas como a Hudson Soft produziram vários idiomas e sistemas operacionais para a plataforma, e os usuários podiam escolher entre diversos interpretadores BASIC, Pascal, FORTRAN e ferramentas de linguagem assembly.
+
+Os modelos desta família incluem o MZ-80K, o modelo original de 1978 vendido como kit no Japão; o MZ-80K2, uma versão montada de fábrica; o MZ-80K2E, uma variante de menor custo; o MZ-80C, com teclado melhorado e 48 KB de memória; e o MZ-80A / MZ-1200, um sucessor aprimorado de 1982 com teclado melhorado e CRT de tela verde.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Sharp MZ-80K is een homecomputer geproduceerd door Sharp, uitgebracht in 1978 in Japan en geïntroduceerd in Europa in 1979. Het was een van Sharps eerste personal computers en een van de grondleggers van de langlopende MZ-serie.
+
+De MZ-80K heeft een Sharp LH0080A CPU, Z80A-compatibel, op 2 MHz, 48 KB RAM, waarvan ongeveer 32 KB bruikbaar, en een all-in-one ontwerp met een monochrome CRT-monitor, een 40×25 tekenscherm, een toetsenbord en een ingebouwde cassetterecorder. Graphics zijn uitsluitend gebaseerd op tekens, met vooraf ingestelde vormen en pictogrammen via een character generator ROM, zonder native hoge-resolutie pixeladresseerbare graphics.
+
+Het meest onderscheidende kenmerk van de MZ-80K is de clean computer filosofie. De ROM bevat alleen het SP-1002 monitorprogramma voor basis I/O en cassette-lading, zonder ingebouwde BASIC of besturingssysteem. Gebruikers moesten eerst hun gekozen programmeertaal vanaf cassette laden voordat ze iets konden doen.
+
+Deze aanpak stimuleerde ontwikkeling door derden. Bedrijven zoals Hudson Soft produceerden meerdere talen en besturingssystemen voor het platform, en gebruikers konden kiezen uit verschillende BASIC-interpreters, Pascal, FORTRAN en assemblertaal-tools.
+
+De modellen in deze familie omvatten de MZ-80K, het originele model uit 1978 dat in Japan als bouwpakket werd verkocht; de MZ-80K2, een in de fabriek geassembleerde versie; de MZ-80K2E, een goedkopere variant; de MZ-80C, met verbeterd toetsenbord en 48 KB geheugen; en de MZ-80A / MZ-1200, een verbeterde opvolger uit 1982 met beter toetsenbord en groen CRT-scherm.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Sharp MZ-80Kは、シャープが製造したホームコンピューターで、1978年に日本で発売され、1979年にヨーロッパへ導入されました。シャープ初期のパーソナルコンピューターの一つであり、長く続くMZシリーズの基礎となったモデルの一つです。
+
+MZ-80Kは、2 MHzで動作するZ80A互換のSharp LH0080A CPU、48 KB RAM、そのうち約32 KBが使用可能、そしてモノクロCRTモニター、40×25文字のテキスト表示、キーボード、内蔵カセットテープレコーダーを一体化したオールインワン設計を備えています。グラフィックは文字ベースのみで、キャラクタージェネレーターROMによる定義済みの図形やアイコンを使用し、ネイティブな高解像度ピクセルアドレス可能グラフィックはありません。
+
+MZ-80Kの最も特徴的な点は、clean computerの思想です。ROMには基本的なI/Oとカセット読み込み用のSP-1002モニタープログラムのみが収録され、BASICやオペレーティングシステムは内蔵されていません。ユーザーは何かを始める前に、選んだプログラミング言語をカセットテープから読み込む必要がありました。
+
+この方式はサードパーティ開発を促しました。Hudson Softのような会社は、このプラットフォーム向けに複数の言語やオペレーティングシステムを制作し、ユーザーはさまざまなBASICインタープリター、Pascal、FORTRAN、アセンブリ言語ツールから選ぶことができました。
+
+このファミリーのモデルには、1978年のオリジナルモデルで日本ではキットとして販売されたMZ-80K、工場組み立て版のMZ-80K2、低価格版のMZ-80K2E、改良キーボードと48 KBメモリーを備えたMZ-80C、そして改良キーボードとグリーンスクリーンCRTを備えた1982年の強化後継機MZ-80A / MZ-1200があります。</SystemDescription>
+
+</variables>
+</theme>

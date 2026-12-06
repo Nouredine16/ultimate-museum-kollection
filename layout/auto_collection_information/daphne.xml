@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>Daphne (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1983</AutoColReleaseDate>
+
+<AutoColManufacturer>Multiple Publishers</AutoColManufacturer>
+
+<AutoColRegion>wr</AutoColRegion>
+
+<AutoColDescription>Daphne (Arcade) is an emulator and preservation project focused on laserdisc arcade games rather than a traditional arcade publisher. It became the reference way to run and document titles such as Dragon’s Lair (1983, laserdisc), Space Ace (1984, laserdisc), Thayer’s Quest (1984, laserdisc) and Badlands (1984, laserdisc).
+
+Its scope also covers animated and FMV arcade releases like Cliff Hanger (1983, laserdisc), Cobra Command (1984, laserdisc), Astron Belt (1983, laserdisc) and Galaxy Ranger (1983, laserdisc). These games relied on synchronized video playback, simple interactive inputs and dedicated arcade hardware linked to laserdisc players.
+
+Daphne helped keep fragile laserdisc arcade software playable after many original cabinets became difficult to maintain. The project later influenced related preservation work, while its arcade identity remains tied to the survival of early 1980s laserdisc games.</AutoColDescription>
+
+<AutoColDescription lang="fr">Daphne (Arcade) est un émulateur et projet de préservation centré sur les jeux d’arcade laserdisc plutôt qu’un éditeur arcade traditionnel. Il est devenu une référence pour lancer et documenter des titres comme Dragon’s Lair (1983, laserdisc), Space Ace (1984, laserdisc), Thayer’s Quest (1984, laserdisc) et Badlands (1984, laserdisc).
+
+Son périmètre couvre aussi des sorties arcade animées et FMV comme Cliff Hanger (1983, laserdisc), Cobra Command (1984, laserdisc), Astron Belt (1983, laserdisc) et Galaxy Ranger (1983, laserdisc). Ces jeux reposaient sur une lecture vidéo synchronisée, des entrées interactives simples et un hardware arcade dédié relié à des lecteurs laserdisc.
+
+Daphne a aidé à garder jouables des jeux arcade laserdisc fragiles, alors que de nombreuses bornes originales devenaient difficiles à maintenir. Le projet a ensuite influencé d’autres travaux de préservation, tandis que son identité arcade reste liée à la survie des jeux laserdisc du début des années 1980.</AutoColDescription>
+
+<AutoColDescription lang="es">Daphne (Arcade) es un emulador y proyecto de preservación centrado en juegos arcade laserdisc, más que un editor arcade tradicional. Se convirtió en una referencia para ejecutar y documentar títulos como Dragon’s Lair (1983, laserdisc), Space Ace (1984, laserdisc), Thayer’s Quest (1984, laserdisc) y Badlands (1984, laserdisc).
+
+Su alcance también cubre lanzamientos arcade animados y FMV como Cliff Hanger (1983, laserdisc), Cobra Command (1984, laserdisc), Astron Belt (1983, laserdisc) y Galaxy Ranger (1983, laserdisc). Estos juegos dependían de reproducción de vídeo sincronizada, entradas interactivas simples y hardware arcade dedicado conectado a reproductores laserdisc.
+
+Daphne ayudó a mantener jugable software arcade laserdisc frágil cuando muchas cabinas originales se volvieron difíciles de mantener. El proyecto influyó después en otros trabajos de preservación, mientras que su identidad arcade sigue ligada a la supervivencia de los juegos laserdisc de principios de los años 1980.</AutoColDescription>
+
+<AutoColDescription lang="it">Daphne (Arcade) è un emulatore e progetto di preservazione incentrato sui giochi arcade laserdisc, più che un editore arcade tradizionale. È diventato un riferimento per eseguire e documentare titoli come Dragon’s Lair (1983, laserdisc), Space Ace (1984, laserdisc), Thayer’s Quest (1984, laserdisc) e Badlands (1984, laserdisc).
+
+Il suo ambito copre anche uscite arcade animate e FMV come Cliff Hanger (1983, laserdisc), Cobra Command (1984, laserdisc), Astron Belt (1983, laserdisc) e Galaxy Ranger (1983, laserdisc). Questi giochi si basavano su riproduzione video sincronizzata, input interattivi semplici e hardware arcade dedicato collegato a lettori laserdisc.
+
+Daphne ha aiutato a mantenere giocabile software arcade laserdisc fragile, quando molti cabinati originali divennero difficili da mantenere. Il progetto ha poi influenzato altri lavori di preservazione, mentre la sua identità arcade resta legata alla sopravvivenza dei giochi laserdisc dei primi anni 1980.</AutoColDescription>
+
+<AutoColDescription lang="pt">Daphne (Arcade) é um emulador e projeto de preservação focado em jogos arcade laserdisc, em vez de uma editora arcade tradicional. Tornou-se uma referência para executar e documentar títulos como Dragon’s Lair (1983, laserdisc), Space Ace (1984, laserdisc), Thayer’s Quest (1984, laserdisc) e Badlands (1984, laserdisc).
+
+Seu escopo também cobre lançamentos arcade animados e FMV como Cliff Hanger (1983, laserdisc), Cobra Command (1984, laserdisc), Astron Belt (1983, laserdisc) e Galaxy Ranger (1983, laserdisc). Esses jogos dependiam de reprodução de vídeo sincronizada, entradas interativas simples e hardware arcade dedicado ligado a leitores laserdisc.
+
+Daphne ajudou a manter jogável software arcade laserdisc frágil, quando muitos gabinetes originais se tornaram difíceis de manter. O projeto depois influenciou outros trabalhos de preservação, enquanto sua identidade arcade permanece ligada à sobrevivência dos jogos laserdisc do início dos anos 1980.</AutoColDescription>
+
+<AutoColDescription lang="de">Daphne (Arcade) ist ein Emulator und Preservation-Projekt für Laserdisc-Arcade-Spiele, statt ein traditioneller Arcade-Publisher. Es wurde zur Referenz, um Titel wie Dragon’s Lair (1983, laserdisc), Space Ace (1984, laserdisc), Thayer’s Quest (1984, laserdisc) und Badlands (1984, laserdisc) auszuführen und zu dokumentieren.
+
+Der Umfang umfasst auch animierte und FMV-Arcade-Veröffentlichungen wie Cliff Hanger (1983, laserdisc), Cobra Command (1984, laserdisc), Astron Belt (1983, laserdisc) und Galaxy Ranger (1983, laserdisc). Diese Spiele basierten auf synchronisierter Videowiedergabe, einfachen interaktiven Eingaben und spezieller Arcade-Hardware, die mit Laserdisc-Playern verbunden war.
+
+Daphne half dabei, fragile Laserdisc-Arcade-Software spielbar zu halten, nachdem viele originale Cabinets schwer zu warten wurden. Das Projekt beeinflusste später verwandte Preservation-Arbeiten, während seine Arcade-Identität mit dem Erhalt früher Laserdisc-Spiele der 1980er verbunden bleibt.</AutoColDescription>
+
+<AutoColDescription lang="ru">Daphne (Arcade) - эмулятор и проект сохранения, сосредоточенный на laserdisc arcade games, а не традиционный arcade publisher. Он стал эталонным способом запускать и документировать такие игры, как Dragon’s Lair (1983, laserdisc), Space Ace (1984, laserdisc), Thayer’s Quest (1984, laserdisc) и Badlands (1984, laserdisc).
+
+Его охват также включает animated и FMV arcade releases, такие как Cliff Hanger (1983, laserdisc), Cobra Command (1984, laserdisc), Astron Belt (1983, laserdisc) и Galaxy Ranger (1983, laserdisc). Эти игры полагались на synchronized video playback, простые interactive inputs и dedicated arcade hardware, связанное с laserdisc players.
+
+Daphne помог сохранить playable состояние хрупкого laserdisc arcade software после того, как многие оригинальные cabinets стало трудно обслуживать. Позже проект повлиял на смежные работы по preservation, а его arcade-идентичность осталась связана с выживанием laserdisc games начала 1980-х годов.</AutoColDescription>
+
+<AutoColDescription lang="pl">Daphne (Arcade) to emulator i projekt preservacji skupiony na grach arcade laserdisc, a nie tradycyjny wydawca arcade. Stał się referencyjnym sposobem uruchamiania i dokumentowania tytułów takich jak Dragon’s Lair (1983, laserdisc), Space Ace (1984, laserdisc), Thayer’s Quest (1984, laserdisc) i Badlands (1984, laserdisc).
+
+Jego zakres obejmuje także animowane i FMV wydania arcade, takie jak Cliff Hanger (1983, laserdisc), Cobra Command (1984, laserdisc), Astron Belt (1983, laserdisc) i Galaxy Ranger (1983, laserdisc). Te gry opierały się na zsynchronizowanym odtwarzaniu wideo, prostych wejściach interaktywnych i dedykowanym hardware arcade połączonym z odtwarzaczami laserdisc.
+
+Daphne pomogło utrzymać grywalność delikatnego oprogramowania arcade laserdisc, gdy wiele oryginalnych cabinetów stało się trudnych w utrzymaniu. Projekt później wpłynął na pokrewne prace preservacyjne, a jego arcade’owa tożsamość pozostaje związana z przetrwaniem gier laserdisc z początku lat 1980.</AutoColDescription>
+
+<AutoColDescription lang="ja">Daphne (Arcade)は、従来のアーケードパブリッシャーではなく、laserdiscアーケードゲームに特化したエミュレーター兼保存プロジェクトです。Dragon’s Lair (1983, laserdisc)、Space Ace (1984, laserdisc)、Thayer’s Quest (1984, laserdisc)、Badlands (1984, laserdisc)のような作品を起動し、記録するための基準となりました。
+
+その範囲はCliff Hanger (1983, laserdisc)、Cobra Command (1984, laserdisc)、Astron Belt (1983, laserdisc)、Galaxy Ranger (1983, laserdisc)のようなアニメーションおよびFMVアーケード作品にも及びます。これらのゲームは、同期した映像再生、シンプルな入力、laserdiscプレイヤーと接続された専用arcade hardwareに依存していました。
+
+Daphneは、多くのオリジナル筐体の維持が難しくなった後も、壊れやすいlaserdisc arcade softwareを遊べる状態に保つ助けとなりました。このプロジェクトは後の保存活動にも影響を与え、そのアーケードとしての存在意義は1980年代初頭のlaserdiscゲームの存続と結びついています。</AutoColDescription>
+
+</variables>
+</theme>

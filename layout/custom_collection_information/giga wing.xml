@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Giga Wing</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Takumi</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Giga Wing is Takumi and Capcom's arcade manic shooter series, built around dense bullet patterns, huge reflected attacks and extreme score chasing. It began with Giga Wing (1999) on Capcom CPS-2 and Dreamcast, then continued with Giga Wing 2 (2000) on SEGA Naomi and Dreamcast, which pushed the formula further with bigger spectacle and even more absurd scoring.
+
+Small in size but very recognizable among late arcade shooters, the series is especially known for its Reflect Force system, which turns enemy fire back into giant counters. Its main identity is tied to the Capcom/Takumi arcade era, with the first game on CPS-2 and the sequel on Naomi.</CustomColDescription>
+
+<CustomColDescription lang="fr">Giga Wing est la série de manic shooters arcade de Takumi et Capcom, construite autour de motifs de boulettes très denses, de gigantesques attaques réfléchies et d'une chasse au score extrême. Elle débute avec Giga Wing (1999) sur Capcom CPS-2 et Dreamcast, puis continue avec Giga Wing 2 (2000) sur SEGA Naomi et Dreamcast, qui pousse encore plus loin la formule avec un spectacle accru et un scoring encore plus démesuré.
+
+Petite par sa taille mais très reconnaissable parmi les shooters arcade de fin d'époque, la série est surtout connue pour son système Reflect Force, qui renvoie les tirs ennemis sous forme de gigantesques contre-attaques. Son identité principale reste liée à l'ère arcade Capcom/Takumi, avec un premier épisode sur CPS-2 et une suite sur Naomi.</CustomColDescription>
+
+<CustomColDescription lang="es">Giga Wing es la serie de manic shooters arcade de Takumi y Capcom, construida alrededor de patrones de disparos densos, enormes ataques reflejados y una persecución extrema de puntuación. Comenzó con Giga Wing (1999) en Capcom CPS-2 y Dreamcast, y continuó con Giga Wing 2 (2000) en SEGA Naomi y Dreamcast, que llevó la fórmula más lejos con un espectáculo mayor y una puntuación aún más absurda.
+
+Pequeña en tamaño pero muy reconocible entre los shooters arcade tardíos, la serie es especialmente conocida por su sistema Reflect Force, que devuelve el fuego enemigo en forma de gigantescos contraataques. Su identidad principal está ligada a la era arcade de Capcom/Takumi, con el primer juego en CPS-2 y la secuela en Naomi.</CustomColDescription>
+
+<CustomColDescription lang="it">Giga Wing è la serie di manic shooter arcade di Takumi e Capcom, costruita attorno a fitti schemi di proiettili, enormi attacchi riflessi e una caccia al punteggio estrema. Iniziò con Giga Wing (1999) su Capcom CPS-2 e Dreamcast, poi continuò con Giga Wing 2 (2000) su SEGA Naomi e Dreamcast, che spinse ancora oltre la formula con uno spettacolo più grande e un sistema di punteggio ancora più assurdo.
+
+Piccola per dimensioni ma molto riconoscibile tra gli shooter arcade di fine epoca, la serie è conosciuta soprattutto per il suo sistema Reflect Force, che rimanda il fuoco nemico sotto forma di giganteschi contrattacchi. La sua identità principale resta legata all'era arcade Capcom/Takumi, con il primo episodio su CPS-2 e il seguito su Naomi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Giga Wing é a série de manic shooters arcade da Takumi e da Capcom, construída em torno de padrões densos de projéteis, enormes ataques refletidos e uma perseguição extrema à pontuação. Começou com Giga Wing (1999) em Capcom CPS-2 e Dreamcast, e continuou com Giga Wing 2 (2000) em SEGA Naomi e Dreamcast, levando a fórmula mais longe com um espetáculo maior e pontuações ainda mais absurdas.
+
+Pequena em tamanho mas muito reconhecível entre os shooters arcade do final da era, a série é especialmente conhecida pelo seu sistema Reflect Force, que devolve o fogo inimigo em forma de gigantescos contra-ataques. A sua identidade principal está ligada à era arcade Capcom/Takumi, com o primeiro jogo em CPS-2 e a sequela em Naomi.</CustomColDescription>
+
+<CustomColDescription lang="de">Giga Wing ist die Arcade-Manic-Shooter-Reihe von Takumi und Capcom, aufgebaut um dichte Kugelmuster, riesige reflektierte Angriffe und extremes Score-Jagen. Sie begann mit Giga Wing (1999) auf Capcom CPS-2 und Dreamcast und wurde dann mit Giga Wing 2 (2000) auf SEGA Naomi und Dreamcast fortgesetzt, das die Formel mit größerem Spektakel und noch absurderem Scoring weiter ausbaute.
+
+Die Reihe ist klein, aber unter späten Arcade-Shootern sehr wiedererkennbar und besonders für ihr Reflect-Force-System bekannt, das feindliches Feuer in riesige Gegenangriffe zurückwirft. Ihre Hauptidentität ist eng mit der Capcom/Takumi-Arcade-Ära verbunden, mit dem ersten Spiel auf CPS-2 und dem Nachfolger auf Naomi.</CustomColDescription>
+
+<CustomColDescription lang="ru">Giga Wing - это аркадная серия manic shooter от Takumi и Capcom, построенная вокруг плотных узоров из пуль, огромных отражённых атак и экстремальной охоты за очками. Она началась с Giga Wing (1999) на Capcom CPS-2 и Dreamcast, а затем продолжилась Giga Wing 2 (2000) на SEGA Naomi и Dreamcast, где формула была развита ещё дальше с большим размахом и ещё более безумным набором очков.
+
+Небольшая по масштабу, но очень узнаваемая среди поздних аркадных шутеров, серия особенно известна своей системой Reflect Force, которая превращает вражеский огонь в гигантские контратаки. Её основная идентичность тесно связана с аркадной эпохой Capcom/Takumi, где первая игра вышла на CPS-2, а продолжение - на Naomi.</CustomColDescription>
+
+<CustomColDescription lang="pl">Giga Wing to arcade'owa seria manic shooterów od Takumi i Capcom, zbudowana wokół gęstych wzorów pocisków, wielkich odbitych ataków i ekstremalnego zdobywania punktów. Zaczęła się od Giga Wing (1999) na Capcom CPS-2 i Dreamcast, a następnie była kontynuowana przez Giga Wing 2 (2000) na SEGA Naomi i Dreamcast, która rozwinęła tę formułę jeszcze bardziej, oferując większy rozmach i jeszcze bardziej absurdalny scoring.
+
+Niewielka, ale bardzo rozpoznawalna wśród późnych arcade'owych shooterów, seria jest szczególnie znana z systemu Reflect Force, który zamienia ostrzał przeciwnika w ogromne kontrataki. Jej główna tożsamość jest silnie związana z erą arcade Capcom/Takumi, z pierwszą grą na CPS-2 i kontynuacją na Naomi.</CustomColDescription>
+
+<CustomColDescription lang="nl">Giga Wing is de arcade manic-shooterreeks van Takumi en Capcom, opgebouwd rond dichte kogelpatronen, enorme teruggekaatste aanvallen en extreme scorejacht. De reeks begon met Giga Wing (1999) op Capcom CPS-2 en Dreamcast en ging daarna verder met Giga Wing 2 (2000) op SEGA Naomi en Dreamcast, die de formule verder opdreef met groter spektakel en nog absurdere scores.
+
+Klein in omvang maar erg herkenbaar onder late arcadeshooters, staat de serie vooral bekend om haar Reflect Force-systeem, dat vijandelijk vuur terugstuurt als gigantische tegenaanvallen. Haar belangrijkste identiteit is verbonden met het Capcom/Takumi-arcadetijdperk, met de eerste game op CPS-2 en het vervolg op Naomi.</CustomColDescription>
+
+<CustomColDescription lang="ja">Giga Wingは、密度の高い弾幕、巨大な反射攻撃、そして極端なスコア稼ぎを特徴とするTakumiとCapcomのアーケードmanic shooterシリーズです。1999年にCapcom CPS-2とDreamcastのGiga Wingから始まり、その後はSEGA NaomiとDreamcastのGiga Wing 2 (2000) へと続き、さらに派手さと過剰なスコア性を強めていきました。
+
+規模は小さいものの、後期アーケードshooterの中では非常に印象的なシリーズで、とくに敵弾を巨大な反撃に変えるReflect Forceシステムで知られています。シリーズの核となる個性はCapcom/Takumiのアーケード時代に強く結びついており、初代がCPS-2、続編がNaomiで展開されたことも象徴的です。</CustomColDescription>
+
+</variables>
+</theme>

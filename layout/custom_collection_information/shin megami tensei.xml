@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Shin Megami Tensei</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>ATLUS</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Shin Megami Tensei is a Japanese role-playing game series developed by Atlus, beginning with Shin Megami Tensei (1992, Super Famicom). Set largely in apocalyptic or supernatural worlds, the series is known for demon negotiation and recruitment, turn-based combat, and choices between competing ideological paths.
+
+Shin Megami Tensei II (1994, Super Famicom) expanded its post-apocalyptic setting, while Shin Megami Tensei if... (1994, Super Famicom) introduced a smaller-scale school setting. Shin Megami Tensei: Nine (2002, Xbox) explored the series on Microsoft hardware before the arrival of its next major numbered entry.
+
+Shin Megami Tensei III: Nocturne (2003, PS2), released in Europe as Shin Megami Tensei: Lucifer's Call, brought the series into full 3D. Shin Megami Tensei: Strange Journey (2009, DS) later returned to first-person dungeon exploration with a science-fiction expedition into a demonic anomaly.
+
+Shin Megami Tensei IV (2013, 3DS) and Shin Megami Tensei IV: Apocalypse (2016, 3DS) combined demon collecting with branching narratives and modernized combat. Shin Megami Tensei III: Nocturne HD Remaster (2020, PS4, Switch, Windows) subsequently brought the influential third entry to newer platforms.
+
+Shin Megami Tensei V (2021, Switch) introduced large explorable environments while retaining the series' demon fusion and Press Turn combat. Shin Megami Tensei V: Vengeance (2024, PS4, PS5, Xbox One, Xbox Series, Switch, Windows) expanded the game with a new storyline, areas, demons and gameplay improvements.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Shin Megami Tensei est une série japonaise de jeux de rôle développée par Atlus, débutant avec Shin Megami Tensei (1992, Super Famicom). Se déroulant principalement dans des mondes apocalyptiques ou surnaturels, la série est connue pour la négociation et le recrutement de démons, les combats au tour par tour et les choix entre différentes voies idéologiques.
+
+Shin Megami Tensei II (1994, Super Famicom) a développé son univers post-apocalyptique, tandis que Shin Megami Tensei if... (1994, Super Famicom) a introduit un cadre scolaire à plus petite échelle. Shin Megami Tensei: Nine (2002, Xbox) a exploré la série sur le matériel de Microsoft avant l'arrivée du prochain épisode principal numéroté.
+
+Shin Megami Tensei III: Nocturne (2003, PS2), sorti en Europe sous le titre Shin Megami Tensei: Lucifer's Call, a fait passer la série à la 3D intégrale. Shin Megami Tensei: Strange Journey (2009, DS) est ensuite revenu à l'exploration de donjons à la première personne avec une expédition de science-fiction confrontée à une anomalie démoniaque.
+
+Shin Megami Tensei IV (2013, 3DS) et Shin Megami Tensei IV: Apocalypse (2016, 3DS) ont associé la collecte de démons à des récits à embranchements et à des combats modernisés. Shin Megami Tensei III: Nocturne HD Remaster (2020, PS4, Switch, Windows) a ensuite porté l'influent troisième épisode sur des plateformes plus récentes.
+
+Shin Megami Tensei V (2021, Switch) a introduit de vastes environnements explorables tout en conservant la fusion de démons et le système de combat Press Turn de la série. Shin Megami Tensei V: Vengeance (2024, PS4, PS5, Xbox One, Xbox Series, Switch, Windows) a enrichi le jeu avec une nouvelle histoire, de nouvelles zones, de nouveaux démons et des améliorations de gameplay.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Shin Megami Tensei es una serie japonesa de juegos de rol desarrollada por Atlus, que comenzó con Shin Megami Tensei (1992, Super Famicom). Ambientada principalmente en mundos apocalípticos o sobrenaturales, la serie es conocida por la negociación y el reclutamiento de demonios, los combates por turnos y las decisiones entre distintas vías ideológicas.
+
+Shin Megami Tensei II (1994, Super Famicom) amplió su escenario postapocalíptico, mientras que Shin Megami Tensei if... (1994, Super Famicom) introdujo una ambientación escolar a menor escala. Shin Megami Tensei: Nine (2002, Xbox) llevó la serie al hardware de Microsoft antes de la llegada de su siguiente entrega principal numerada.
+
+Shin Megami Tensei III: Nocturne (2003, PS2), publicado en Europa como Shin Megami Tensei: Lucifer's Call, llevó la serie a las tres dimensiones. Shin Megami Tensei: Strange Journey (2009, DS) regresó posteriormente a la exploración de mazmorras en primera persona con una expedición de ciencia ficción hacia una anomalía demoníaca.
+
+Shin Megami Tensei IV (2013, 3DS) y Shin Megami Tensei IV: Apocalypse (2016, 3DS) combinaron la colección de demonios con narrativas ramificadas y combates modernizados. Shin Megami Tensei III: Nocturne HD Remaster (2020, PS4, Switch, Windows) llevó posteriormente la influyente tercera entrega a plataformas más recientes.
+
+Shin Megami Tensei V (2021, Switch) introdujo grandes entornos explorables mientras conservaba la fusión de demonios y el sistema de combate Press Turn de la serie. Shin Megami Tensei V: Vengeance (2024, PS4, PS5, Xbox One, Xbox Series, Switch, Windows) amplió el juego con una nueva historia, zonas, demonios y mejoras de jugabilidad.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Shin Megami Tensei è una serie giapponese di giochi di ruolo sviluppata da Atlus, iniziata con Shin Megami Tensei (1992, Super Famicom). Ambientata principalmente in mondi apocalittici o soprannaturali, la serie è nota per la negoziazione e il reclutamento dei demoni, i combattimenti a turni e le scelte tra differenti percorsi ideologici.
+
+Shin Megami Tensei II (1994, Super Famicom) ampliò la sua ambientazione post-apocalittica, mentre Shin Megami Tensei if... (1994, Super Famicom) introdusse un'ambientazione scolastica su scala più ridotta. Shin Megami Tensei: Nine (2002, Xbox) portò la serie sull'hardware Microsoft prima dell'arrivo del successivo capitolo principale numerato.
+
+Shin Megami Tensei III: Nocturne (2003, PS2), pubblicato in Europa come Shin Megami Tensei: Lucifer's Call, portò la serie completamente in 3D. Shin Megami Tensei: Strange Journey (2009, DS) tornò in seguito all'esplorazione di dungeon in prima persona con una spedizione fantascientifica all'interno di un'anomalia demoniaca.
+
+Shin Megami Tensei IV (2013, 3DS) e Shin Megami Tensei IV: Apocalypse (2016, 3DS) combinarono la raccolta dei demoni con narrazioni ramificate e combattimenti modernizzati. Shin Megami Tensei III: Nocturne HD Remaster (2020, PS4, Switch, Windows) portò successivamente l'influente terzo capitolo su piattaforme più recenti.
+
+Shin Megami Tensei V (2021, Switch) introdusse ampi ambienti esplorabili mantenendo la fusione dei demoni e il sistema di combattimento Press Turn della serie. Shin Megami Tensei V: Vengeance (2024, PS4, PS5, Xbox One, Xbox Series, Switch, Windows) ampliò il gioco con una nuova storia, aree, demoni e miglioramenti al gameplay.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Shin Megami Tensei é uma série japonesa de jogos de RPG desenvolvida pela Atlus, iniciada com Shin Megami Tensei (1992, Super Famicom). Passada principalmente em mundos apocalípticos ou sobrenaturais, a série é conhecida pela negociação e recrutamento de demónios, combates por turnos e escolhas entre diferentes caminhos ideológicos.
+
+Shin Megami Tensei II (1994, Super Famicom) expandiu o seu cenário pós-apocalíptico, enquanto Shin Megami Tensei if... (1994, Super Famicom) introduziu um ambiente escolar de menor escala. Shin Megami Tensei: Nine (2002, Xbox) levou a série ao hardware da Microsoft antes da chegada da sua próxima entrada principal numerada.
+
+Shin Megami Tensei III: Nocturne (2003, PS2), lançado na Europa como Shin Megami Tensei: Lucifer's Call, levou a série totalmente para o 3D. Shin Megami Tensei: Strange Journey (2009, DS) regressou mais tarde à exploração de masmorras na primeira pessoa com uma expedição de ficção científica a uma anomalia demoníaca.
+
+Shin Megami Tensei IV (2013, 3DS) e Shin Megami Tensei IV: Apocalypse (2016, 3DS) combinaram a coleção de demónios com narrativas ramificadas e combates modernizados. Shin Megami Tensei III: Nocturne HD Remaster (2020, PS4, Switch, Windows) levou posteriormente o influente terceiro jogo a plataformas mais recentes.
+
+Shin Megami Tensei V (2021, Switch) introduziu grandes ambientes exploráveis, mantendo a fusão de demónios e o sistema de combate Press Turn da série. Shin Megami Tensei V: Vengeance (2024, PS4, PS5, Xbox One, Xbox Series, Switch, Windows) expandiu o jogo com uma nova história, áreas, demónios e melhorias de jogabilidade.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Shin Megami Tensei ist eine japanische Rollenspielserie von Atlus, die mit Shin Megami Tensei (1992, Super Famicom) begann. Die überwiegend in apokalyptischen oder übernatürlichen Welten angesiedelte Serie ist für Dämonenverhandlungen und -rekrutierung, rundenbasierte Kämpfe und Entscheidungen zwischen konkurrierenden ideologischen Pfaden bekannt.
+
+Shin Megami Tensei II (1994, Super Famicom) erweiterte das postapokalyptische Szenario, während Shin Megami Tensei if... (1994, Super Famicom) ein kleiner angelegtes Schulsetting einführte. Shin Megami Tensei: Nine (2002, Xbox) brachte die Serie auf Microsoft-Hardware, bevor der nächste große nummerierte Teil erschien.
+
+Shin Megami Tensei III: Nocturne (2003, PS2), in Europa als Shin Megami Tensei: Lucifer's Call veröffentlicht, führte die Serie vollständig in die 3D-Grafik. Shin Megami Tensei: Strange Journey (2009, DS) kehrte später mit einer Science-Fiction-Expedition in eine dämonische Anomalie zur Dungeon-Erkundung aus der Ego-Perspektive zurück.
+
+Shin Megami Tensei IV (2013, 3DS) und Shin Megami Tensei IV: Apocalypse (2016, 3DS) kombinierten das Sammeln von Dämonen mit verzweigten Handlungsverläufen und modernisierten Kämpfen. Shin Megami Tensei III: Nocturne HD Remaster (2020, PS4, Switch, Windows) brachte anschließend den einflussreichen dritten Teil auf neuere Plattformen.
+
+Shin Megami Tensei V (2021, Switch) führte große erkundbare Gebiete ein und behielt dabei die Dämonenfusion und das Press-Turn-Kampfsystem der Serie bei. Shin Megami Tensei V: Vengeance (2024, PS4, PS5, Xbox One, Xbox Series, Switch, Windows) erweiterte das Spiel um eine neue Handlung, Gebiete, Dämonen und Gameplay-Verbesserungen.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Shin Megami Tensei — японская серия ролевых игр, разработанная Atlus и начавшаяся с Shin Megami Tensei (1992, Super Famicom). Действие серии преимущественно происходит в апокалиптических или сверхъестественных мирах, а её отличительными чертами являются переговоры и вербовка демонов, пошаговые сражения и выбор между противоборствующими идеологическими путями.
+
+Shin Megami Tensei II (1994, Super Famicom) расширила постапокалиптический мир серии, а Shin Megami Tensei if... (1994, Super Famicom) перенесла действие в более камерную школьную обстановку. Shin Megami Tensei: Nine (2002, Xbox) представила серию на оборудовании Microsoft перед выходом следующей основной номерной части.
+
+Shin Megami Tensei III: Nocturne (2003, PS2), выпущенная в Европе под названием Shin Megami Tensei: Lucifer's Call, перевела серию в полноценное 3D. Shin Megami Tensei: Strange Journey (2009, DS) позднее вернулась к исследованию подземелий от первого лица, отправив научно-фантастическую экспедицию в демоническую аномалию.
+
+Shin Megami Tensei IV (2013, 3DS) и Shin Megami Tensei IV: Apocalypse (2016, 3DS) объединили коллекционирование демонов с разветвлённым повествованием и модернизированной боевой системой. Shin Megami Tensei III: Nocturne HD Remaster (2020, PS4, Switch, Windows) впоследствии перенесла влиятельную третью часть на более современные платформы.
+
+Shin Megami Tensei V (2021, Switch) представила большие доступные для исследования пространства, сохранив слияние демонов и боевую систему Press Turn. Shin Megami Tensei V: Vengeance (2024, PS4, PS5, Xbox One, Xbox Series, Switch, Windows) расширила игру новой сюжетной линией, областями, демонами и улучшениями игрового процесса.</CustomColDescription>
+
+
+</variables>
+</theme>

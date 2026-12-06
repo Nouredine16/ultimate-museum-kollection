@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sudoku</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Sudoku games adapt the number puzzle into dedicated video game form, focusing on clean grid play, note-taking and quick input rather than story or action. Early landmarks include Nikoli’s Sudoku (1989, Famicom) and Hudson’s Puzzle Series Vol. 3: Sudoku / Sudoku Gridmaster / Sudoku Master (2006, DS).
+
+The format stayed especially common on handhelds and casual platforms, with releases such as Sudoku Fever (2005, PSP), Sudoku Ball Detective (2007, DS) and dozens of later DS, 3DS, mobile and Windows adaptations. Most entries kept the appeal in accessibility, portability and large puzzle counts.</CustomColDescription>
+
+<CustomColDescription lang="fr">Les jeux Sudoku adaptent ce puzzle numérique en format vidéoludique dédié, en misant sur une grille lisible, la prise de notes et une saisie rapide plutôt que sur l’histoire ou l’action. Parmi les premiers repères figurent Sudoku de Nikoli (1989, Famicom) et Puzzle Series Vol. 3: Sudoku / Sudoku Gridmaster / Sudoku Master de Hudson (2006, DS).
+
+Le format est resté particulièrement courant sur consoles portables et supports casual, avec des sorties comme Sudoku Fever (2005, PSP), Sudoku Ball Detective (2007, DS) et des dizaines d’adaptations ultérieures sur DS, 3DS, mobile et Windows. La plupart des épisodes ont conservé cet attrait fondé sur l’accessibilité, la portabilité et un grand nombre de grilles.</CustomColDescription>
+
+<CustomColDescription lang="es">Los juegos de Sudoku adaptan el rompecabezas numérico al formato de videojuego, centrado en una cuadrícula clara, toma de notas e introducción rápida más que en historia o acción. Entre los primeros referentes están Sudoku de Nikoli (1989, Famicom) y Puzzle Series Vol. 3: Sudoku / Sudoku Gridmaster / Sudoku Master de Hudson (2006, DS).
+
+El formato siguió siendo especialmente común en portátiles y plataformas casual, con lanzamientos como Sudoku Fever (2005, PSP), Sudoku Ball Detective (2007, DS) y decenas de adaptaciones posteriores en DS, 3DS, móviles y Windows. La mayoría de las entregas mantuvieron su atractivo gracias a la accesibilidad, la portabilidad y la gran cantidad de puzles.</CustomColDescription>
+
+<CustomColDescription lang="it">I giochi di Sudoku adattano il rompicapo numerico al formato videoludico, puntando su una griglia pulita, annotazioni e inserimento rapido più che su storia o azione. Tra i primi riferimenti ci sono Sudoku di Nikoli (1989, Famicom) e Puzzle Series Vol. 3: Sudoku / Sudoku Gridmaster / Sudoku Master di Hudson (2006, DS).
+
+Il formato è rimasto particolarmente comune su portatili e piattaforme casual, con uscite come Sudoku Fever (2005, PSP), Sudoku Ball Detective (2007, DS) e decine di adattamenti successivi su DS, 3DS, mobile e Windows. La maggior parte dei titoli ha mantenuto il suo fascino grazie ad accessibilità, portabilità e un gran numero di schemi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Os jogos de Sudoku adaptam o puzzle numérico ao formato de videojogo, focando-se numa grelha limpa, anotações e introdução rápida em vez de história ou ação. Entre os primeiros marcos estão Sudoku da Nikoli (1989, Famicom) e Puzzle Series Vol. 3: Sudoku / Sudoku Gridmaster / Sudoku Master da Hudson (2006, DS).
+
+O formato continuou especialmente comum em portáteis e plataformas casuais, com lançamentos como Sudoku Fever (2005, PSP), Sudoku Ball Detective (2007, DS) e dezenas de adaptações posteriores para DS, 3DS, mobile e Windows. A maioria das entradas manteve o apelo na acessibilidade, portabilidade e grande quantidade de puzzles.</CustomColDescription>
+
+<CustomColDescription lang="de">Sudoku-Spiele übertragen das Zahlenrätsel in ein eigenständiges Videospiel-Format und setzen auf klare Rasterdarstellung, Notizen und schnelle Eingabe statt auf Handlung oder Action. Zu den frühen prägenden Titeln gehören Nikolis Sudoku (1989, Famicom) sowie Hudsons Puzzle Series Vol. 3: Sudoku / Sudoku Gridmaster / Sudoku Master (2006, DS).
+
+Das Format blieb besonders auf Handhelds und Casual-Plattformen verbreitet, mit Veröffentlichungen wie Sudoku Fever (2005, PSP), Sudoku Ball Detective (2007, DS) und vielen späteren Umsetzungen für DS, 3DS, Mobile und Windows. Die meisten Titel behielten ihren Reiz durch Zugänglichkeit, Portabilität und eine große Anzahl an Rätseln.</CustomColDescription>
+
+<CustomColDescription lang="ru">Игры Sudoku адаптируют числовую головоломку в формат отдельной видеоигры, делая ставку на чистую сетку, заметки и быстрый ввод, а не на сюжет или экшен. Ранними ориентирами стали Sudoku от Nikoli (1989, Famicom) и Puzzle Series Vol. 3: Sudoku / Sudoku Gridmaster / Sudoku Master от Hudson (2006, DS).
+
+Этот формат особенно широко распространился на портативных системах и casual-платформах, с такими релизами, как Sudoku Fever (2005, PSP), Sudoku Ball Detective (2007, DS), а также десятками более поздних адаптаций для DS, 3DS, mobile и Windows. Большинство таких игр сохраняло привлекательность за счёт доступности, портативности и большого количества головоломок.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gry Sudoku przenoszą liczbową łamigłówkę do formy samodzielnej gry wideo, stawiając na czytelną siatkę, notatki i szybkie wprowadzanie zamiast fabuły czy akcji. Wczesne ważne tytuły to Sudoku firmy Nikoli (1989, Famicom) oraz Puzzle Series Vol. 3: Sudoku / Sudoku Gridmaster / Sudoku Master od Hudsona (2006, DS).
+
+Format ten pozostał szczególnie popularny na handheldach i platformach casualowych, z wydaniami takimi jak Sudoku Fever (2005, PSP), Sudoku Ball Detective (2007, DS) oraz dziesiątkami późniejszych adaptacji na DS, 3DS, mobile i Windows. Większość tych gier zachowała atrakcyjność dzięki dostępności, przenośności i dużej liczbie łamigłówek.</CustomColDescription>
+
+<CustomColDescription lang="ja">Sudokuのゲームは、この数字パズルを専用のビデオゲーム形式に落とし込み、物語やアクションよりも、見やすいグリッド、メモ機能、素早い入力に重点を置いています。初期の代表例としては、NikoliのSudoku（1989, Famicom）や、HudsonのPuzzle Series Vol. 3: Sudoku / Sudoku Gridmaster / Sudoku Master（2006, DS）があります。
+
+この形式は携帯機やカジュアル向けプラットフォームで特に広まり、Sudoku Fever（2005, PSP）、Sudoku Ball Detective（2007, DS）、さらにその後のDS、3DS、mobile、Windows向けの多数の作品へと続きました。多くの作品は、遊びやすさ、携帯性、大量の問題数という魅力を保ち続けました。</CustomColDescription>
+
+</variables>
+</theme>

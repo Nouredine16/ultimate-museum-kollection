@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Ocean Software</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Ocean Software</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Ocean Software was founded in Manchester in 1983 by David Ward and Jon Woods, becoming one of the major British home-computer publishers. Early releases included Hunchback (1983, ZX Spectrum, Commodore 64), Daley Thompson's Decathlon (1984, ZX Spectrum, Commodore 64) and Match Day (1985, ZX Spectrum).
+
+The company became especially known for licensed games based on films, comics and TV, with Rambo: First Blood Part II (1985, ZX Spectrum, Commodore 64), Batman: The Caped Crusader (1988, Amiga, Atari ST, DOS), RoboCop (1988, ZX Spectrum, Commodore 64) and The Untouchables (1989, Amiga, Atari ST, DOS).
+
+Ocean also published original and arcade-style titles across 8-bit and 16-bit systems, including Head over Heels (1987, ZX Spectrum, Commodore 64), Wizball (1987, Commodore 64, ZX Spectrum), Operation Wolf (1988, ZX Spectrum, Commodore 64, licensed from Taito) and Chase H.Q. (1989, Amiga, Atari ST, licensed from Taito).
+
+During the 1990s, Ocean moved further into console and PC publishing with Jurassic Park (1993, SNES, Mega Drive), Waterworld (1995, SNES, Virtual Boy), Worms (1995, Amiga, DOS, PlayStation) and Mission: Impossible (1998, Nintendo 64). The company was acquired by Infogrames in 1996 and later absorbed into its global publishing structure.</CustomColDescription>
+
+<CustomColDescription lang="fr">Ocean Software a été fondé à Manchester en 1983 par David Ward et Jon Woods, devenant l'un des grands éditeurs britanniques pour ordinateurs familiaux. Les premières sorties incluent Hunchback (1983, ZX Spectrum, Commodore 64), Daley Thompson's Decathlon (1984, ZX Spectrum, Commodore 64) et Match Day (1985, ZX Spectrum).
+
+La société est devenue surtout connue pour ses jeux sous licence basés sur des films, comics et séries TV, avec Rambo: First Blood Part II (1985, ZX Spectrum, Commodore 64), Batman: The Caped Crusader (1988, Amiga, Atari ST, DOS), RoboCop (1988, ZX Spectrum, Commodore 64) et The Untouchables (1989, Amiga, Atari ST, DOS).
+
+Ocean a aussi publié des titres originaux et de style arcade sur systèmes 8-bit et 16-bit, dont Head over Heels (1987, ZX Spectrum, Commodore 64), Wizball (1987, Commodore 64, ZX Spectrum), Operation Wolf (1988, ZX Spectrum, Commodore 64, sous licence Taito) et Chase H.Q. (1989, Amiga, Atari ST, sous licence Taito).
+
+Durant les années 1990, Ocean est allé plus loin dans l'édition console et PC avec Jurassic Park (1993, SNES, Mega Drive), Waterworld (1995, SNES, Virtual Boy), Worms (1995, Amiga, DOS, PlayStation) et Mission: Impossible (1998, Nintendo 64). La société a été acquise par Infogrames en 1996 puis intégrée à sa structure mondiale d'édition.</CustomColDescription>
+
+<CustomColDescription lang="es">Ocean Software fue fundada en Manchester en 1983 por David Ward y Jon Woods, convirtiéndose en uno de los grandes editores británicos de ordenadores domésticos. Los primeros lanzamientos incluyeron Hunchback (1983, ZX Spectrum, Commodore 64), Daley Thompson's Decathlon (1984, ZX Spectrum, Commodore 64) y Match Day (1985, ZX Spectrum).
+
+La compañía se hizo especialmente conocida por juegos con licencia basados en películas, comics y televisión, con Rambo: First Blood Part II (1985, ZX Spectrum, Commodore 64), Batman: The Caped Crusader (1988, Amiga, Atari ST, DOS), RoboCop (1988, ZX Spectrum, Commodore 64) y The Untouchables (1989, Amiga, Atari ST, DOS).
+
+Ocean también publicó títulos originales y de estilo arcade en sistemas 8-bit y 16-bit, incluyendo Head over Heels (1987, ZX Spectrum, Commodore 64), Wizball (1987, Commodore 64, ZX Spectrum), Operation Wolf (1988, ZX Spectrum, Commodore 64, con licencia de Taito) y Chase H.Q. (1989, Amiga, Atari ST, con licencia de Taito).
+
+Durante los años 1990, Ocean avanzó más en la publicación para consola y PC con Jurassic Park (1993, SNES, Mega Drive), Waterworld (1995, SNES, Virtual Boy), Worms (1995, Amiga, DOS, PlayStation) y Mission: Impossible (1998, Nintendo 64). La compañía fue adquirida por Infogrames en 1996 y después absorbida en su estructura global de publicación.</CustomColDescription>
+
+<CustomColDescription lang="it">Ocean Software fu fondata a Manchester nel 1983 da David Ward e Jon Woods, diventando uno dei grandi publisher britannici per home computer. Le prime uscite inclusero Hunchback (1983, ZX Spectrum, Commodore 64), Daley Thompson's Decathlon (1984, ZX Spectrum, Commodore 64) e Match Day (1985, ZX Spectrum).
+
+La compagnia divenne particolarmente nota per giochi su licenza basati su film, comics e TV, con Rambo: First Blood Part II (1985, ZX Spectrum, Commodore 64), Batman: The Caped Crusader (1988, Amiga, Atari ST, DOS), RoboCop (1988, ZX Spectrum, Commodore 64) e The Untouchables (1989, Amiga, Atari ST, DOS).
+
+Ocean pubblicò anche titoli originali e in stile arcade su sistemi 8-bit e 16-bit, tra cui Head over Heels (1987, ZX Spectrum, Commodore 64), Wizball (1987, Commodore 64, ZX Spectrum), Operation Wolf (1988, ZX Spectrum, Commodore 64, su licenza Taito) e Chase H.Q. (1989, Amiga, Atari ST, su licenza Taito).
+
+Durante gli anni 1990, Ocean entrò più a fondo nella pubblicazione console e PC con Jurassic Park (1993, SNES, Mega Drive), Waterworld (1995, SNES, Virtual Boy), Worms (1995, Amiga, DOS, PlayStation) e Mission: Impossible (1998, Nintendo 64). La compagnia fu acquisita da Infogrames nel 1996 e poi assorbita nella sua struttura editoriale globale.</CustomColDescription>
+
+<CustomColDescription lang="pt">A Ocean Software foi fundada em Manchester em 1983 por David Ward e Jon Woods, tornando-se uma das grandes editoras britânicas de computadores domésticos. Os primeiros lançamentos incluíram Hunchback (1983, ZX Spectrum, Commodore 64), Daley Thompson's Decathlon (1984, ZX Spectrum, Commodore 64) e Match Day (1985, ZX Spectrum).
+
+A empresa ficou especialmente conhecida por jogos licenciados baseados em filmes, comics e TV, com Rambo: First Blood Part II (1985, ZX Spectrum, Commodore 64), Batman: The Caped Crusader (1988, Amiga, Atari ST, DOS), RoboCop (1988, ZX Spectrum, Commodore 64) e The Untouchables (1989, Amiga, Atari ST, DOS).
+
+A Ocean também publicou títulos originais e de estilo arcade em sistemas 8-bit e 16-bit, incluindo Head over Heels (1987, ZX Spectrum, Commodore 64), Wizball (1987, Commodore 64, ZX Spectrum), Operation Wolf (1988, ZX Spectrum, Commodore 64, licenciado pela Taito) e Chase H.Q. (1989, Amiga, Atari ST, licenciado pela Taito).
+
+Durante os anos 1990, a Ocean avançou mais na publicação para consola e PC com Jurassic Park (1993, SNES, Mega Drive), Waterworld (1995, SNES, Virtual Boy), Worms (1995, Amiga, DOS, PlayStation) e Mission: Impossible (1998, Nintendo 64). A empresa foi adquirida pela Infogrames em 1996 e depois absorvida na sua estrutura global de publicação.</CustomColDescription>
+
+<CustomColDescription lang="de">Ocean Software wurde 1983 in Manchester von David Ward und Jon Woods gegründet und wurde zu einem der großen britischen Heimcomputer-Publisher. Frühe Veröffentlichungen waren Hunchback (1983, ZX Spectrum, Commodore 64), Daley Thompson's Decathlon (1984, ZX Spectrum, Commodore 64) und Match Day (1985, ZX Spectrum).
+
+Das Unternehmen wurde besonders für Lizenzspiele auf Basis von Filmen, Comics und TV bekannt, mit Rambo: First Blood Part II (1985, ZX Spectrum, Commodore 64), Batman: The Caped Crusader (1988, Amiga, Atari ST, DOS), RoboCop (1988, ZX Spectrum, Commodore 64) und The Untouchables (1989, Amiga, Atari ST, DOS).
+
+Ocean veröffentlichte auch originale und arcadeartige Titel auf 8-bit- und 16-bit-Systemen, darunter Head over Heels (1987, ZX Spectrum, Commodore 64), Wizball (1987, Commodore 64, ZX Spectrum), Operation Wolf (1988, ZX Spectrum, Commodore 64, lizenziert von Taito) und Chase H.Q. (1989, Amiga, Atari ST, lizenziert von Taito).
+
+In den 1990ern ging Ocean stärker in Konsolen- und PC-Publishing mit Jurassic Park (1993, SNES, Mega Drive), Waterworld (1995, SNES, Virtual Boy), Worms (1995, Amiga, DOS, PlayStation) und Mission: Impossible (1998, Nintendo 64). Das Unternehmen wurde 1996 von Infogrames übernommen und später in dessen globale Publishing-Struktur integriert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Ocean Software была основана в Манчестере в 1983 году Дэвидом Уордом и Джоном Вудсом, став одним из крупных британских издателей для домашних компьютеров. Ранние релизы включали Hunchback (1983, ZX Spectrum, Commodore 64), Daley Thompson's Decathlon (1984, ZX Spectrum, Commodore 64) и Match Day (1985, ZX Spectrum).
+
+Компания стала особенно известна лицензионными играми по фильмам, comics и TV, с Rambo: First Blood Part II (1985, ZX Spectrum, Commodore 64), Batman: The Caped Crusader (1988, Amiga, Atari ST, DOS), RoboCop (1988, ZX Spectrum, Commodore 64) и The Untouchables (1989, Amiga, Atari ST, DOS).
+
+Ocean также издавала оригинальные и arcade-style игры на 8-bit и 16-bit системах, включая Head over Heels (1987, ZX Spectrum, Commodore 64), Wizball (1987, Commodore 64, ZX Spectrum), Operation Wolf (1988, ZX Spectrum, Commodore 64, лицензирована у Taito) и Chase H.Q. (1989, Amiga, Atari ST, лицензирована у Taito).
+
+В 1990-х Ocean глубже перешла в консольное и PC-издание с Jurassic Park (1993, SNES, Mega Drive), Waterworld (1995, SNES, Virtual Boy), Worms (1995, Amiga, DOS, PlayStation) и Mission: Impossible (1998, Nintendo 64). Компания была приобретена Infogrames в 1996 году и позже поглощена ее глобальной издательской структурой.</CustomColDescription>
+
+<CustomColDescription lang="pl">Ocean Software zostało założone w Manchesterze w 1983 roku przez Davida Warda i Jona Woodsa, stając się jednym z dużych brytyjskich wydawców na komputery domowe. Wczesne wydania obejmowały Hunchback (1983, ZX Spectrum, Commodore 64), Daley Thompson's Decathlon (1984, ZX Spectrum, Commodore 64) i Match Day (1985, ZX Spectrum).
+
+Firma stała się szczególnie znana z gier licencyjnych opartych na filmach, comics i TV, z Rambo: First Blood Part II (1985, ZX Spectrum, Commodore 64), Batman: The Caped Crusader (1988, Amiga, Atari ST, DOS), RoboCop (1988, ZX Spectrum, Commodore 64) i The Untouchables (1989, Amiga, Atari ST, DOS).
+
+Ocean wydawało też oryginalne i arcade-style tytuły na systemach 8-bit i 16-bit, w tym Head over Heels (1987, ZX Spectrum, Commodore 64), Wizball (1987, Commodore 64, ZX Spectrum), Operation Wolf (1988, ZX Spectrum, Commodore 64, licencjonowane od Taito) i Chase H.Q. (1989, Amiga, Atari ST, licencjonowane od Taito).
+
+W latach 1990 Ocean mocniej weszło w wydawanie na konsole i PC z Jurassic Park (1993, SNES, Mega Drive), Waterworld (1995, SNES, Virtual Boy), Worms (1995, Amiga, DOS, PlayStation) i Mission: Impossible (1998, Nintendo 64). Firma została przejęta przez Infogrames w 1996 roku i później wchłonięta w jego globalną strukturę wydawniczą.</CustomColDescription>
+
+<CustomColDescription lang="ja">Ocean Softwareは1983年にDavid WardとJon Woodsによってマンチェスターで設立され、イギリスの主要な家庭用コンピューター向けパブリッシャーの一つになった。初期作には Hunchback (1983, ZX Spectrum, Commodore 64)、Daley Thompson's Decathlon (1984, ZX Spectrum, Commodore 64)、Match Day (1985, ZX Spectrum) がある。
+
+同社は映画、comics、TVを基にしたライセンスゲームで特に知られ、Rambo: First Blood Part II (1985, ZX Spectrum, Commodore 64)、Batman: The Caped Crusader (1988, Amiga, Atari ST, DOS)、RoboCop (1988, ZX Spectrum, Commodore 64)、The Untouchables (1989, Amiga, Atari ST, DOS) を展開した。
+
+Oceanは8-bitおよび16-bitシステムでオリジナル作品やアーケード風タイトルも出版し、Head over Heels (1987, ZX Spectrum, Commodore 64)、Wizball (1987, Commodore 64, ZX Spectrum)、Operation Wolf (1988, ZX Spectrum, Commodore 64, licensed from Taito)、Chase H.Q. (1989, Amiga, Atari ST, licensed from Taito) が含まれる。
+
+1990年代、Oceanは Jurassic Park (1993, SNES, Mega Drive)、Waterworld (1995, SNES, Virtual Boy)、Worms (1995, Amiga, DOS, PlayStation)、Mission: Impossible (1998, Nintendo 64) でコンソールとPC出版へさらに進んだ。同社は1996年にInfogramesに買収され、その後グローバル出版体制に吸収された。</CustomColDescription>
+
+</variables>
+</theme>

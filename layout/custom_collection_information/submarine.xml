@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Submarine</CustomColName>
+
+<CustomColReleaseDate>1976</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>wr</CustomColRegion>
+
+<CustomColDescription>Submarine-themed games cover both arcade action and naval simulation, using underwater combat, sonar hunting and torpedo attacks as their core identity. Early landmarks include Sea Wolf (1976, arcade), Submarine Commander (1982, Atari 8-bit, VIC-20, Apple II) and In the Hunt (1993, arcade, PlayStation, Saturn, Windows).
+
+The simulation side became especially visible on PC with 688 Attack Sub (1989, Mega Drive, DOS), Fast Attack: High Tech Submarine Warfare (1995, DOS) and the Silent Hunter line, while later variations included AquaNox (2001, Windows) and U-Boat (1994, DOS).</CustomColDescription>
+
+<CustomColDescription lang="fr">Les jeux sur le thème des sous-marins couvrent à la fois l’action arcade et la simulation navale, avec comme base le combat sous-marin, la chasse au sonar et les attaques à la torpille. Parmi les premiers repères figurent Sea Wolf (1976, arcade), Submarine Commander (1982, Atari 8-bit, VIC-20, Apple II) et In the Hunt (1993, arcade, PlayStation, Saturn, Windows).
+
+Le versant simulation s’est surtout imposé sur PC avec 688 Attack Sub (1989, Mega Drive, DOS), Fast Attack: High Tech Submarine Warfare (1995, DOS) et la série Silent Hunter, tandis que des variantes plus tardives ont inclus AquaNox (2001, Windows) et U-Boat (1994, DOS).</CustomColDescription>
+
+<CustomColDescription lang="es">Los juegos con temática de submarinos abarcan tanto la acción arcade como la simulación naval, usando combate submarino, caza por sonar y ataques con torpedos como núcleo de su identidad. Entre los primeros referentes están Sea Wolf (1976, arcade), Submarine Commander (1982, Atari 8-bit, VIC-20, Apple II) e In the Hunt (1993, arcade, PlayStation, Saturn, Windows).
+
+La vertiente de simulación se hizo especialmente visible en PC con 688 Attack Sub (1989, Mega Drive, DOS), Fast Attack: High Tech Submarine Warfare (1995, DOS) y la serie Silent Hunter, mientras que variaciones posteriores incluyeron AquaNox (2001, Windows) y U-Boat (1994, DOS).</CustomColDescription>
+
+<CustomColDescription lang="it">I giochi a tema sottomarino coprono sia l’azione arcade sia la simulazione navale, usando combattimento subacqueo, caccia al sonar e attacchi con siluri come elementi centrali. Tra i primi punti di riferimento ci sono Sea Wolf (1976, arcade), Submarine Commander (1982, Atari 8-bit, VIC-20, Apple II) e In the Hunt (1993, arcade, PlayStation, Saturn, Windows).
+
+Il lato simulativo divenne particolarmente visibile su PC con 688 Attack Sub (1989, Mega Drive, DOS), Fast Attack: High Tech Submarine Warfare (1995, DOS) e la serie Silent Hunter, mentre varianti successive inclusero AquaNox (2001, Windows) e U-Boat (1994, DOS).</CustomColDescription>
+
+<CustomColDescription lang="pt">Os jogos com temática de submarinos cobrem tanto a ação arcade como a simulação naval, usando combate subaquático, caça por sonar e ataques com torpedos como núcleo da sua identidade. Entre os primeiros marcos estão Sea Wolf (1976, arcade), Submarine Commander (1982, Atari 8-bit, VIC-20, Apple II) e In the Hunt (1993, arcade, PlayStation, Saturn, Windows).
+
+O lado de simulação tornou-se especialmente visível no PC com 688 Attack Sub (1989, Mega Drive, DOS), Fast Attack: High Tech Submarine Warfare (1995, DOS) e a série Silent Hunter, enquanto variações posteriores incluíram AquaNox (2001, Windows) e U-Boat (1994, DOS).</CustomColDescription>
+
+<CustomColDescription lang="de">Spiele mit U-Boot-Thematik umfassen sowohl Arcade-Action als auch Marinesimulation und basieren auf Unterwasserkämpfen, Sonarjagd und Torpedoangriffen. Zu den frühen prägenden Titeln gehören Sea Wolf (1976, Arcade), Submarine Commander (1982, Atari 8-bit, VIC-20, Apple II) und In the Hunt (1993, Arcade, PlayStation, Saturn, Windows).
+
+Die Simulationsseite wurde vor allem auf dem PC sichtbar mit 688 Attack Sub (1989, Mega Drive, DOS), Fast Attack: High Tech Submarine Warfare (1995, DOS) und der Silent-Hunter-Reihe, während spätere Varianten AquaNox (2001, Windows) und U-Boat (1994, DOS) einschlossen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Игры на тему подводных лодок охватывают как аркадный экшен, так и военно-морские симуляторы, делая основой подводные бои, охоту с помощью сонара и торпедные атаки. Ранними ориентирами стали Sea Wolf (1976, arcade), Submarine Commander (1982, Atari 8-bit, VIC-20, Apple II) и In the Hunt (1993, arcade, PlayStation, Saturn, Windows).
+
+Симуляторное направление особенно заметно проявилось на PC с 688 Attack Sub (1989, Mega Drive, DOS), Fast Attack: High Tech Submarine Warfare (1995, DOS) и серией Silent Hunter, а среди более поздних вариаций были AquaNox (2001, Windows) и U-Boat (1994, DOS).</CustomColDescription>
+
+<CustomColDescription lang="pl">Gry o tematyce okrętów podwodnych obejmują zarówno akcję arcade, jak i symulację morską, opierając się na podwodnej walce, polowaniu z użyciem sonaru i atakach torpedowych. Wczesne ważne tytuły to Sea Wolf (1976, arcade), Submarine Commander (1982, Atari 8-bit, VIC-20, Apple II) oraz In the Hunt (1993, arcade, PlayStation, Saturn, Windows).
+
+Strona symulacyjna stała się szczególnie widoczna na PC dzięki 688 Attack Sub (1989, Mega Drive, DOS), Fast Attack: High Tech Submarine Warfare (1995, DOS) i serii Silent Hunter, podczas gdy późniejsze odmiany obejmowały AquaNox (2001, Windows) i U-Boat (1994, DOS).</CustomColDescription>
+
+<CustomColDescription lang="ja">潜水艦をテーマにしたゲームは、アーケードアクションと海軍シミュレーションの両方を含み、水中戦、ソナーによる索敵、魚雷攻撃を中核にしています。初期の代表例には、Sea Wolf (1976, arcade)、Submarine Commander (1982, Atari 8-bit, VIC-20, Apple II)、In the Hunt (1993, arcade, PlayStation, Saturn, Windows) があります。
+
+シミュレーション寄りの流れはPCで特に目立ち、688 Attack Sub (1989, Mega Drive, DOS)、Fast Attack: High Tech Submarine Warfare (1995, DOS)、そしてSilent Hunterシリーズがそれを支えました。後年の派生作にはAquaNox (2001, Windows) と U-Boat (1994, DOS) も含まれます。</CustomColDescription>
+
+</variables>
+</theme>

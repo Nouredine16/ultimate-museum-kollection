@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sudden Strike</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>wr</CustomColRegion>
+
+<CustomColDescription>Sudden Strike is a World War II real-time tactics line built around large-scale battles, direct unit control and almost no base-building. The defining entries are Sudden Strike (2000, Windows), Sudden Strike: Forever (2001, Windows), Sudden Strike 2 (2002, Windows) and Sudden Strike: Resource War (2004, Windows).
+
+The series later shifted with Sudden Strike 3: Arms for Victory (2007, Windows), which moved to full 3D, then returned under Kite Games and Kalypso with Sudden Strike 4 (2017, Windows, PS4) and Sudden Strike 4: Complete Collection (2019, Xbox One, PS4).</CustomColDescription>
+
+<CustomColDescription lang="fr">Sudden Strike est une série de tactique en temps réel sur la Seconde Guerre mondiale, construite autour de batailles à grande échelle, du contrôle direct des unités et de presque aucune gestion de base. Les épisodes majeurs sont Sudden Strike (2000, Windows), Sudden Strike: Forever (2001, Windows), Sudden Strike 2 (2002, Windows) et Sudden Strike: Resource War (2004, Windows).
+
+La série a ensuite évolué avec Sudden Strike 3: Arms for Victory (2007, Windows), passé à la 3D complète, avant de revenir chez Kite Games et Kalypso avec Sudden Strike 4 (2017, Windows, PS4) et Sudden Strike 4: Complete Collection (2019, Xbox One, PS4).</CustomColDescription>
+
+<CustomColDescription lang="es">Sudden Strike es una serie de táctica en tiempo real ambientada en la Segunda Guerra Mundial, centrada en batallas a gran escala, control directo de las unidades y casi ninguna construcción de bases. Las entregas clave son Sudden Strike (2000, Windows), Sudden Strike: Forever (2001, Windows), Sudden Strike 2 (2002, Windows) y Sudden Strike: Resource War (2004, Windows).
+
+La serie cambió después con Sudden Strike 3: Arms for Victory (2007, Windows), que pasó a la 3D completa, y regresó más tarde con Kite Games y Kalypso en Sudden Strike 4 (2017, Windows, PS4) y Sudden Strike 4: Complete Collection (2019, Xbox One, PS4).</CustomColDescription>
+
+<CustomColDescription lang="it">Sudden Strike è una serie di tattica in tempo reale sulla Seconda guerra mondiale, costruita attorno a battaglie su larga scala, controllo diretto delle unità e quasi nessuna costruzione di basi. Le voci principali sono Sudden Strike (2000, Windows), Sudden Strike: Forever (2001, Windows), Sudden Strike 2 (2002, Windows) e Sudden Strike: Resource War (2004, Windows).
+
+La serie cambiò poi con Sudden Strike 3: Arms for Victory (2007, Windows), che passò alla grafica 3D completa, prima di tornare con Kite Games e Kalypso in Sudden Strike 4 (2017, Windows, PS4) e Sudden Strike 4: Complete Collection (2019, Xbox One, PS4).</CustomColDescription>
+
+<CustomColDescription lang="pt">Sudden Strike é uma série de tática em tempo real sobre a Segunda Guerra Mundial, centrada em batalhas de grande escala, controlo direto das unidades e quase nenhuma construção de bases. As entradas principais são Sudden Strike (2000, Windows), Sudden Strike: Forever (2001, Windows), Sudden Strike 2 (2002, Windows) e Sudden Strike: Resource War (2004, Windows).
+
+A série mudou depois com Sudden Strike 3: Arms for Victory (2007, Windows), que adotou 3D completo, antes de regressar com a Kite Games e a Kalypso em Sudden Strike 4 (2017, Windows, PS4) e Sudden Strike 4: Complete Collection (2019, Xbox One, PS4).</CustomColDescription>
+
+<CustomColDescription lang="de">Sudden Strike ist eine Echtzeit-Taktikreihe zum Zweiten Weltkrieg, die auf groß angelegte Schlachten, direkte Einheitenkontrolle und fast keinen Basenbau setzt. Die prägenden Titel sind Sudden Strike (2000, Windows), Sudden Strike: Forever (2001, Windows), Sudden Strike 2 (2002, Windows) und Sudden Strike: Resource War (2004, Windows).
+
+Später veränderte sich die Reihe mit Sudden Strike 3: Arms for Victory (2007, Windows), das auf vollständiges 3D umstellte, und kehrte danach unter Kite Games und Kalypso mit Sudden Strike 4 (2017, Windows, PS4) sowie Sudden Strike 4: Complete Collection (2019, Xbox One, PS4) zurück.</CustomColDescription>
+
+<CustomColDescription lang="ru">Sudden Strike - это серия тактических игр в реальном времени о Второй мировой войне, построенная вокруг крупных сражений, прямого управления войсками и почти полного отсутствия строительства базы. Ключевые игры серии - Sudden Strike (2000, Windows), Sudden Strike: Forever (2001, Windows), Sudden Strike 2 (2002, Windows) и Sudden Strike: Resource War (2004, Windows).
+
+Позже серия изменилась с выходом Sudden Strike 3: Arms for Victory (2007, Windows), перешедшей на полноценную 3D-графику, а затем вернулась уже с Kite Games и Kalypso в Sudden Strike 4 (2017, Windows, PS4) и Sudden Strike 4: Complete Collection (2019, Xbox One, PS4).</CustomColDescription>
+
+<CustomColDescription lang="pl">Sudden Strike to seria taktycznych gier czasu rzeczywistego osadzonych w realiach II wojny światowej, oparta na wielkich bitwach, bezpośrednim sterowaniu oddziałami i niemal całkowitym braku rozbudowy bazy. Najważniejsze odsłony to Sudden Strike (2000, Windows), Sudden Strike: Forever (2001, Windows), Sudden Strike 2 (2002, Windows) i Sudden Strike: Resource War (2004, Windows).
+
+Później seria zmieniła się wraz z Sudden Strike 3: Arms for Victory (2007, Windows), które przeszło na pełne 3D, a następnie wróciła pod szyldem Kite Games i Kalypso w Sudden Strike 4 (2017, Windows, PS4) oraz Sudden Strike 4: Complete Collection (2019, Xbox One, PS4).</CustomColDescription>
+
+<CustomColDescription lang="ja">Sudden Strikeは、第二次世界大戦を題材にしたリアルタイム戦術シリーズで、大規模な戦闘、ユニットの直接操作、そしてほとんど基地建設のない構成が特徴です。代表作はSudden Strike（2000, Windows）、Sudden Strike: Forever（2001, Windows）、Sudden Strike 2（2002, Windows）、Sudden Strike: Resource War（2004, Windows）です。
+
+その後、シリーズはSudden Strike 3: Arms for Victory（2007, Windows）でフル3Dへ移行し、のちにKite GamesとKalypsoのもとでSudden Strike 4（2017, Windows, PS4）とSudden Strike 4: Complete Collection（2019, Xbox One, PS4）として復活しました。</CustomColDescription>
+
+</variables>
+</theme>

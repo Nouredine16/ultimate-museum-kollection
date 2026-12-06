@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Jaleco</CustomColName>
+
+<CustomColReleaseDate>1974</CustomColReleaseDate>
+
+<CustomColManufacturer>Jaleco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Jaleco was founded in Japan in 1974 as Japan Leisure, entering arcade and console games after early amusement and electronics work. Early releases included Exerion (1983, arcade), City Connection (1985, arcade), Argus (1986, arcade) and Momoko 120% (1986, arcade).
+
+The company became familiar on NES, Famicom, arcade and home systems through action, sports and puzzle titles, including Bases Loaded (1987, NES), Racket Attack (1988, NES), Astyanax (1989, arcade, NES), Hoops (1989, NES) and Rod Land (1990, arcade).
+
+Jaleco continued into the 1990s with Super Bases Loaded (1991, SNES), Rival Turf! / Rushing Beat (1992, SNES), Brawl Brothers / Rushing Beat Ran (1992, SNES), Tuff E Nuff / Dead Dance (1993, SNES) and Super Earth Defense Force (1991, SNES). The company later declined, changed ownership, and its game catalogue was eventually handled through reissues and licensing.</CustomColDescription>
+
+<CustomColDescription lang="fr">Jaleco a été fondé au Japon en 1974 sous le nom Japan Leisure, entrant dans les jeux d'arcade et console après des débuts dans le divertissement et l'électronique. Les premières sorties incluent Exerion (1983, arcade), City Connection (1985, arcade), Argus (1986, arcade) et Momoko 120% (1986, arcade).
+
+La société est devenue familière sur NES, Famicom, arcade et systèmes domestiques grâce à des jeux d'action, de sport et de puzzle, notamment Bases Loaded (1987, NES), Racket Attack (1988, NES), Astyanax (1989, arcade, NES), Hoops (1989, NES) et Rod Land (1990, arcade).
+
+Jaleco a continué dans les années 1990 avec Super Bases Loaded (1991, SNES), Rival Turf! / Rushing Beat (1992, SNES), Brawl Brothers / Rushing Beat Ran (1992, SNES), Tuff E Nuff / Dead Dance (1993, SNES) et Super Earth Defense Force (1991, SNES). La société a ensuite décliné, changé de propriétaire, et son catalogue a finalement été exploité par rééditions et licences.</CustomColDescription>
+
+<CustomColDescription lang="es">Jaleco fue fundada en Japón en 1974 como Japan Leisure, entrando en los juegos arcade y de consola tras sus primeros trabajos en entretenimiento y electrónica. Los primeros lanzamientos incluyeron Exerion (1983, arcade), City Connection (1985, arcade), Argus (1986, arcade) y Momoko 120% (1986, arcade).
+
+La compañía se hizo familiar en NES, Famicom, arcade y sistemas domésticos gracias a títulos de acción, deporte y puzzle, incluyendo Bases Loaded (1987, NES), Racket Attack (1988, NES), Astyanax (1989, arcade, NES), Hoops (1989, NES) y Rod Land (1990, arcade).
+
+Jaleco continuó en los años 1990 con Super Bases Loaded (1991, SNES), Rival Turf! / Rushing Beat (1992, SNES), Brawl Brothers / Rushing Beat Ran (1992, SNES), Tuff E Nuff / Dead Dance (1993, SNES) y Super Earth Defense Force (1991, SNES). La compañía luego decayó, cambió de propietario, y su catálogo de juegos acabó gestionado mediante reediciones y licencias.</CustomColDescription>
+
+<CustomColDescription lang="it">Jaleco fu fondata in Giappone nel 1974 come Japan Leisure, entrando nei giochi arcade e console dopo i primi lavori nell'intrattenimento e nell'elettronica. Le prime uscite inclusero Exerion (1983, arcade), City Connection (1985, arcade), Argus (1986, arcade) e Momoko 120% (1986, arcade).
+
+La compagnia divenne familiare su NES, Famicom, arcade e sistemi domestici attraverso titoli d'azione, sport e puzzle, tra cui Bases Loaded (1987, NES), Racket Attack (1988, NES), Astyanax (1989, arcade, NES), Hoops (1989, NES) e Rod Land (1990, arcade).
+
+Jaleco continuò negli anni 1990 con Super Bases Loaded (1991, SNES), Rival Turf! / Rushing Beat (1992, SNES), Brawl Brothers / Rushing Beat Ran (1992, SNES), Tuff E Nuff / Dead Dance (1993, SNES) e Super Earth Defense Force (1991, SNES). La compagnia poi declinò, cambiò proprietà, e il suo catalogo di giochi fu infine gestito tramite riedizioni e licenze.</CustomColDescription>
+
+<CustomColDescription lang="pt">A Jaleco foi fundada no Japão em 1974 como Japan Leisure, entrando nos jogos arcade e de consola depois de trabalhos iniciais em entretenimento e eletrónica. Os primeiros lançamentos incluíram Exerion (1983, arcade), City Connection (1985, arcade), Argus (1986, arcade) e Momoko 120% (1986, arcade).
+
+A empresa tornou-se familiar na NES, Famicom, arcade e sistemas domésticos através de títulos de ação, desporto e puzzle, incluindo Bases Loaded (1987, NES), Racket Attack (1988, NES), Astyanax (1989, arcade, NES), Hoops (1989, NES) e Rod Land (1990, arcade).
+
+A Jaleco continuou nos anos 1990 com Super Bases Loaded (1991, SNES), Rival Turf! / Rushing Beat (1992, SNES), Brawl Brothers / Rushing Beat Ran (1992, SNES), Tuff E Nuff / Dead Dance (1993, SNES) e Super Earth Defense Force (1991, SNES). A empresa depois entrou em declínio, mudou de proprietário, e o seu catálogo de jogos acabou gerido através de reedições e licenças.</CustomColDescription>
+
+<CustomColDescription lang="de">Jaleco wurde 1974 in Japan als Japan Leisure gegründet und stieg nach frühen Arbeiten im Unterhaltungs- und Elektronikbereich in Arcade- und Konsolenspiele ein. Frühe Veröffentlichungen waren Exerion (1983, arcade), City Connection (1985, arcade), Argus (1986, arcade) und Momoko 120% (1986, arcade).
+
+Das Unternehmen wurde auf NES, Famicom, Arcade und Heimsystemen durch Action-, Sport- und Puzzletitel bekannt, darunter Bases Loaded (1987, NES), Racket Attack (1988, NES), Astyanax (1989, arcade, NES), Hoops (1989, NES) und Rod Land (1990, arcade).
+
+Jaleco setzte sich in den 1990ern mit Super Bases Loaded (1991, SNES), Rival Turf! / Rushing Beat (1992, SNES), Brawl Brothers / Rushing Beat Ran (1992, SNES), Tuff E Nuff / Dead Dance (1993, SNES) und Super Earth Defense Force (1991, SNES) fort. Das Unternehmen ging später zurück, wechselte den Besitzer, und sein Spielekatalog wurde schließlich über Neuauflagen und Lizenzen verwaltet.</CustomColDescription>
+
+<CustomColDescription lang="ru">Jaleco была основана в Японии в 1974 году как Japan Leisure, войдя в аркадные и консольные игры после ранней работы в сфере развлечений и электроники. Ранние релизы включали Exerion (1983, arcade), City Connection (1985, arcade), Argus (1986, arcade) и Momoko 120% (1986, arcade).
+
+Компания стала знакомой на NES, Famicom, arcade и домашних системах благодаря action, sports и puzzle играм, включая Bases Loaded (1987, NES), Racket Attack (1988, NES), Astyanax (1989, arcade, NES), Hoops (1989, NES) и Rod Land (1990, arcade).
+
+Jaleco продолжила в 1990-х с Super Bases Loaded (1991, SNES), Rival Turf! / Rushing Beat (1992, SNES), Brawl Brothers / Rushing Beat Ran (1992, SNES), Tuff E Nuff / Dead Dance (1993, SNES) и Super Earth Defense Force (1991, SNES). Компания позже пришла в упадок, сменила владельца, а ее игровой каталог в итоге управлялся через переиздания и лицензирование.</CustomColDescription>
+
+<CustomColDescription lang="pl">Jaleco zostało założone w Japonii w 1974 roku jako Japan Leisure, wchodząc w gry arcade i konsolowe po wczesnej działalności w rozrywce i elektronice. Wczesne wydania obejmowały Exerion (1983, arcade), City Connection (1985, arcade), Argus (1986, arcade) i Momoko 120% (1986, arcade).
+
+Firma stała się rozpoznawalna na NES, Famicom, arcade i systemach domowych dzięki tytułom akcji, sportowym i puzzle, w tym Bases Loaded (1987, NES), Racket Attack (1988, NES), Astyanax (1989, arcade, NES), Hoops (1989, NES) i Rod Land (1990, arcade).
+
+Jaleco kontynuowało w latach 1990 z Super Bases Loaded (1991, SNES), Rival Turf! / Rushing Beat (1992, SNES), Brawl Brothers / Rushing Beat Ran (1992, SNES), Tuff E Nuff / Dead Dance (1993, SNES) i Super Earth Defense Force (1991, SNES). Firma później podupadła, zmieniła właściciela, a jej katalog gier ostatecznie obsługiwano przez reedycje i licencjonowanie.</CustomColDescription>
+
+<CustomColDescription lang="ja">Jalecoは1974年にJapan Leisureとして日本で設立され、娯楽と電子機器の初期事業を経てアーケードとコンソールゲームへ参入した。初期作には Exerion (1983, arcade)、City Connection (1985, arcade)、Argus (1986, arcade)、Momoko 120% (1986, arcade) がある。
+
+同社はNES、Famicom、アーケード、家庭用システムで、アクション、スポーツ、パズル作品を通じて知られるようになった。代表作には Bases Loaded (1987, NES)、Racket Attack (1988, NES)、Astyanax (1989, arcade, NES)、Hoops (1989, NES)、Rod Land (1990, arcade) が含まれる。
+
+Jalecoは1990年代も Super Bases Loaded (1991, SNES)、Rival Turf! / Rushing Beat (1992, SNES)、Brawl Brothers / Rushing Beat Ran (1992, SNES)、Tuff E Nuff / Dead Dance (1993, SNES)、Super Earth Defense Force (1991, SNES) で続いた。同社は後に衰退し、所有者が変わり、ゲームカタログは最終的に再発とライセンスで扱われるようになった。</CustomColDescription>
+
+</variables>
+</theme>

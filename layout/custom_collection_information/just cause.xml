@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Just Cause</CustomColName>
+
+<CustomColReleaseDate>2006</CustomColReleaseDate>
+
+<CustomColManufacturer>Avalanche Studios</CustomColManufacturer>
+
+<CustomColRegion>se</CustomColRegion>
+
+<CustomColDescription>Just Cause began with Just Cause (2006) on Windows, PS2, Xbox and Xbox 360, then continued with Just Cause 2 (2010), Just Cause 3 (2015) and Just Cause 4 (2018). The series is built around open-world action, large-scale destruction, vehicle stunts and Rico Rodriguez’s parachute, grappling hook and later wingsuit.
+
+The key games are Just Cause 2, Just Cause 3 and Just Cause 4, with each one expanding the series’ sandbox scale on PC and PlayStation/Xbox systems. An often-cited detail is that the name “Just Cause” comes from Operation Just Cause, the U.S. invasion of Panama.</CustomColDescription>
+
+<CustomColDescription lang="fr">Just Cause débute avec Just Cause (2006) sur Windows, PS2, Xbox et Xbox 360, puis continue avec Just Cause 2 (2010), Just Cause 3 (2015) et Just Cause 4 (2018). La série repose sur l’action en monde ouvert, la destruction à grande échelle, les cascades en véhicules et le parachute, le grappin puis plus tard la wingsuit de Rico Rodriguez.
+
+Les jeux les plus marquants sont Just Cause 2, Just Cause 3 et Just Cause 4, chacun élargissant l’ampleur du bac à sable sur PC et systèmes PlayStation/Xbox. Un détail souvent cité est que le nom “Just Cause” vient de l’opération Just Cause, l’invasion du Panama par les États-Unis.</CustomColDescription>
+
+<CustomColDescription lang="es">Just Cause comenzó con Just Cause (2006) en Windows, PS2, Xbox y Xbox 360, y continuó con Just Cause 2 (2010), Just Cause 3 (2015) y Just Cause 4 (2018). La serie se basa en la acción de mundo abierto, la destrucción a gran escala, las acrobacias con vehículos y el paracaídas, el gancho y más tarde el traje aéreo de Rico Rodriguez.
+
+Los juegos clave son Just Cause 2, Just Cause 3 y Just Cause 4, y cada uno amplió la escala del sandbox en PC y sistemas PlayStation/Xbox. Un detalle citado con frecuencia es que el nombre “Just Cause” proviene de la Operación Just Cause, la invasión estadounidense de Panamá.</CustomColDescription>
+
+<CustomColDescription lang="it">Just Cause iniziò con Just Cause (2006) su Windows, PS2, Xbox e Xbox 360, per poi continuare con Just Cause 2 (2010), Just Cause 3 (2015) e Just Cause 4 (2018). La serie è costruita attorno all’azione open world, alla distruzione su larga scala, alle acrobazie con veicoli e al paracadute, al rampino e in seguito alla tuta alare di Rico Rodriguez.
+
+I giochi chiave sono Just Cause 2, Just Cause 3 e Just Cause 4, ognuno dei quali ha ampliato la scala sandbox della serie su PC e sistemi PlayStation/Xbox. Un dettaglio spesso citato è che il nome “Just Cause” deriva da Operation Just Cause, l’invasione statunitense di Panama.</CustomColDescription>
+
+<CustomColDescription lang="pt">Just Cause começou com Just Cause (2006) no Windows, PS2, Xbox e Xbox 360, e continuou com Just Cause 2 (2010), Just Cause 3 (2015) e Just Cause 4 (2018). A série é construída em torno de ação em mundo aberto, destruição em grande escala, acrobacias com veículos e o paraquedas, o gancho e depois a wingsuit de Rico Rodriguez.
+
+Os jogos principais são Just Cause 2, Just Cause 3 e Just Cause 4, e cada um ampliou a escala sandbox da série no PC e nos sistemas PlayStation/Xbox. Um detalhe frequentemente citado é que o nome “Just Cause” vem da Operation Just Cause, a invasão dos Estados Unidos ao Panamá.</CustomColDescription>
+
+<CustomColDescription lang="de">Just Cause begann mit Just Cause (2006) für Windows, PS2, Xbox und Xbox 360 und wurde mit Just Cause 2 (2010), Just Cause 3 (2015) und Just Cause 4 (2018) fortgesetzt. Die Reihe basiert auf Open-World-Action, großflächiger Zerstörung, Fahrzeug-Stunts sowie Rico Rodriguez’ Fallschirm, Greifhaken und später Wingsuit.
+
+Die wichtigsten Spiele sind Just Cause 2, Just Cause 3 und Just Cause 4, wobei jeder Teil den Sandbox-Maßstab der Reihe auf PC- und PlayStation/Xbox-Systemen vergrößerte. Ein oft genannter Fakt ist, dass der Name “Just Cause” von der Operation Just Cause, der US-Invasion in Panama, stammt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Just Cause началась с Just Cause (2006) на Windows, PS2, Xbox и Xbox 360, а затем продолжилась играми Just Cause 2 (2010), Just Cause 3 (2015) и Just Cause 4 (2018). Серия построена вокруг открытого мира, масштабных разрушений, трюков на транспорте и парашюта, крюка-кошки, а позже и вингсьюта Рико Родригеса.
+
+Ключевыми играми считаются Just Cause 2, Just Cause 3 и Just Cause 4, и каждая из них расширяла масштаб песочницы на PC и системах PlayStation/Xbox. Часто упоминается, что название “Just Cause” происходит от Operation Just Cause, вторжения США в Панаму.</CustomColDescription>
+
+<CustomColDescription lang="pl">Just Cause rozpoczęło się od Just Cause (2006) na Windows, PS2, Xboxie i Xboxie 360, a następnie było kontynuowane przez Just Cause 2 (2010), Just Cause 3 (2015) i Just Cause 4 (2018). Seria opiera się na akcji w otwartym świecie, wielkiej skali zniszczeń, popisach pojazdami oraz spadochronie, haku i później wingsuicie Rico Rodrigueza.
+
+Najważniejsze gry to Just Cause 2, Just Cause 3 i Just Cause 4, a każda z nich powiększała skalę sandboksa na PC oraz systemach PlayStation/Xbox. Często przywoływanym szczegółem jest to, że nazwa “Just Cause” pochodzi od Operation Just Cause, amerykańskiej inwazji na Panamę.</CustomColDescription>
+
+<CustomColDescription lang="ja">Just Cause は、Windows、PS2、Xbox、Xbox 360 の Just Cause (2006) から始まり、その後 Just Cause 2 (2010)、Just Cause 3 (2015)、Just Cause 4 (2018) へと続きました。シリーズは、オープンワールドアクション、大規模な破壊、乗り物でのスタント、そして Rico Rodriguez のパラシュート、グラップリングフック、のちのウィングスーツを軸にしています。
+
+代表作は Just Cause 2、Just Cause 3、Just Cause 4 で、それぞれが PC と PlayStation/Xbox 系ハードでシリーズのサンドボックス性をさらに拡大しました。よく知られた点として、“Just Cause” という名前はアメリカによるパナマ侵攻 Operation Just Cause に由来しています。</CustomColDescription>
+
+</variables>
+</theme>

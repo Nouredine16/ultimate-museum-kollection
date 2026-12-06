@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dora the Explorer</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Nickelodeon</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Dora the Explorer is an educational adventure game name tied to Nickelodeon’s preschool franchise, built around simple exploration, problem-solving, and character-led mini-games. It is mainly known for Dora the Explorer: Barnyard Buddies (2003) on PlayStation, Dora the Explorer: Journey to the Purple Planet (2005) on GameCube and PS2, Dora Puppy (2009) on DS, and Dora Saves the Crystal Kingdom (2009) on Wii, PS2, and PC.
+
+The games stay closely linked to Dora’s early-learning style, with bright environments, easy objectives, and familiar characters from the TV series.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dora the Explorer to nazwa edukacyjnych gier przygodowych związana z przedszkolną marką Nickelodeon, oparta na prostej eksploracji, rozwiązywaniu problemów i mini-grach prowadzonych przez postacie. Najbardziej znana jest z Dora the Explorer: Barnyard Buddies (2003) na PlayStation, Dora the Explorer: Journey to the Purple Planet (2005) na GameCube i PS2, Dora Puppy (2009) na DS oraz Dora Saves the Crystal Kingdom (2009) na Wii, PS2 i PC.
+
+Gry pozostają mocno związane z wczesnoedukacyjnym stylem Dory, z kolorowymi otoczeniami, prostymi celami i znajomymi postaciami z serialu TV.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dora the Explorer - это название образовательных приключенческих игр, связанное с дошкольной франшизой Nickelodeon и построенное вокруг простой исследования, решения задач и мини-игр с участием персонажей. Оно прежде всего известно по Dora the Explorer: Barnyard Buddies (2003) на PlayStation, Dora the Explorer: Journey to the Purple Planet (2005) на GameCube и PS2, Dora Puppy (2009) на DS и Dora Saves the Crystal Kingdom (2009) на Wii, PS2 и PC.
+
+Игры остаются тесно связаны с обучающим стилем Dora, с яркими окружениями, простыми задачами и знакомыми персонажами из TV-сериала.</CustomColDescription>
+
+<CustomColDescription lang="es">Dora the Explorer es un nombre de juegos de aventura educativos ligado a la franquicia preescolar de Nickelodeon, construido alrededor de exploración sencilla, resolución de problemas y minijuegos guiados por personajes. Es conocido sobre todo por Dora the Explorer: Barnyard Buddies (2003) en PlayStation, Dora the Explorer: Journey to the Purple Planet (2005) en GameCube y PS2, Dora Puppy (2009) en DS, y Dora Saves the Crystal Kingdom (2009) en Wii, PS2 y PC.
+
+Los juegos siguen muy ligados al estilo de aprendizaje temprano de Dora, con entornos coloridos, objetivos fáciles y personajes familiares de la serie de TV.</CustomColDescription>
+
+<CustomColDescription lang="de">Dora the Explorer ist ein Name für Lern-Adventure-Spiele, der mit Nickelodeons Vorschul-Franchise verbunden ist und auf einfacher Erkundung, Problemlösung und charaktergeführten Minispielen aufbaut. Bekannt ist er vor allem durch Dora the Explorer: Barnyard Buddies (2003) für PlayStation, Dora the Explorer: Journey to the Purple Planet (2005) für GameCube und PS2, Dora Puppy (2009) für DS sowie Dora Saves the Crystal Kingdom (2009) für Wii, PS2 und PC.
+
+Die Spiele bleiben eng mit Doras Frühlern-Stil verbunden, mit farbenfrohen Umgebungen, einfachen Zielen und vertrauten Figuren aus der TV-Serie.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dora the Explorer est un nom de jeux d’aventure éducatifs lié à la franchise préscolaire de Nickelodeon, fondé sur une exploration simple, la résolution de problèmes et des mini-jeux menés par les personnages. Il est surtout connu pour Dora the Explorer: Barnyard Buddies (2003) sur PlayStation, Dora the Explorer: Journey to the Purple Planet (2005) sur GameCube et PS2, Dora Puppy (2009) sur DS, et Dora Saves the Crystal Kingdom (2009) sur Wii, PS2 et PC.
+
+Les jeux restent étroitement liés au style d’apprentissage précoce de Dora, avec des environnements colorés, des objectifs faciles et des personnages familiers de la série TV.</CustomColDescription>
+
+<CustomColDescription lang="it">Dora the Explorer è un nome di giochi educativi d’avventura legato alla franchise prescolare di Nickelodeon, costruito attorno a esplorazione semplice, risoluzione di problemi e mini-giochi guidati dai personaggi. È conosciuto soprattutto per Dora the Explorer: Barnyard Buddies (2003) su PlayStation, Dora the Explorer: Journey to the Purple Planet (2005) su GameCube e PS2, Dora Puppy (2009) su DS, e Dora Saves the Crystal Kingdom (2009) su Wii, PS2 e PC.
+
+I giochi restano strettamente legati allo stile di apprendimento iniziale di Dora, con ambienti colorati, obiettivi semplici e personaggi familiari della serie TV.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dora the Explorer é um nome de jogos de aventura educativos ligado à franquia pré-escolar da Nickelodeon, construído em torno de exploração simples, resolução de problemas e mini-jogos guiados por personagens. É principalmente conhecido por Dora the Explorer: Barnyard Buddies (2003) na PlayStation, Dora the Explorer: Journey to the Purple Planet (2005) na GameCube e PS2, Dora Puppy (2009) na DS, e Dora Saves the Crystal Kingdom (2009) na Wii, PS2 e PC.
+
+Os jogos mantêm-se fortemente ligados ao estilo de aprendizagem inicial de Dora, com ambientes coloridos, objetivos fáceis e personagens familiares da série TV.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dora the Explorer is een naam voor educatieve avonturenspellen die verbonden is met Nickelodeons kleuterfranchise en draait om eenvoudige verkenning, probleemoplossing en minigames rond de personages. De naam is vooral bekend van Dora the Explorer: Barnyard Buddies (2003) op PlayStation, Dora the Explorer: Journey to the Purple Planet (2005) op GameCube en PS2, Dora Puppy (2009) op DS, en Dora Saves the Crystal Kingdom (2009) op Wii, PS2 en PC.
+
+De spellen blijven nauw verbonden met Dora’s vroege leerstijl, met kleurrijke omgevingen, makkelijke doelen en vertrouwde personages uit de tv-serie.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dora the Explorerは、Nickelodeonの未就学児向けフランチャイズに結びついた教育アドベンチャーゲーム名義で、シンプルな探索、問題解決、そしてキャラクター主導のミニゲームを軸にしています。代表作はPlayStationのDora the Explorer: Barnyard Buddies (2003)、GameCubeとPS2のDora the Explorer: Journey to the Purple Planet (2005)、DSのDora Puppy (2009)、そしてWii、PS2、PCのDora Saves the Crystal Kingdom (2009)です。
+
+作品はDoraの初期学習スタイルと強く結びついており、明るい環境、わかりやすい目標、そしてTVシリーズでおなじみのキャラクターが中心になっています。</CustomColDescription>
+
+</variables>
+</theme>

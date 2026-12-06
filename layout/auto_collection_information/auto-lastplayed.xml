@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Last Played</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Dernier Joué</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Último Jugado</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Ultimo Giocato</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Último Jogado</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Zuletzt Gespielt</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Последнее Запущенное</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Ostatnio Grane</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">最後にプレイ</AutoColName>
+
+<AutoColDescription>Here’s a collection of all the games launched so far, across all systems, sorted by default from last played to oldest played.</AutoColDescription>
+
+<AutoColDescription lang="fr">Voici une collection de tous les jeux lancés jusqu’à présent, sur tous les systèmes, classés par défaut du dernier joué au plus ancien joué.</AutoColDescription>
+
+<AutoColDescription lang="es">Aquí tienes una colección de todos los juegos iniciados hasta ahora, en todos los sistemas, ordenados por defecto desde el último jugado hasta el más antiguo jugado.</AutoColDescription>
+
+<AutoColDescription lang="it">Ecco una raccolta di tutti i giochi avviati finora, su tutti i sistemi, ordinati per impostazione predefinita dall’ultimo giocato al più vecchio giocato.</AutoColDescription>
+
+<AutoColDescription lang="pt">Aqui está uma coleção de todos os jogos iniciados até agora, em todos os sistemas, ordenados por padrão do último jogado ao mais antigo jogado.</AutoColDescription>
+
+<AutoColDescription lang="de">Hier ist eine Sammlung aller bisher gestarteten Spiele, über alle Systeme hinweg, standardmäßig vom zuletzt gespielten bis zum am längsten nicht gespielten sortiert.</AutoColDescription>
+
+<AutoColDescription lang="ru">Вот коллекция всех игр, запущенных на данный момент, на всех системах, отсортированная по умолчанию от последней сыгранной к самой давно сыгранной.</AutoColDescription>
+
+<AutoColDescription lang="pl">Oto kolekcja wszystkich gier uruchomionych do tej pory, ze wszystkich systemów, domyślnie posortowana od ostatnio granej do najdawniej granej.</AutoColDescription>
+
+<AutoColDescription lang="ja">これまでに起動されたすべてのゲームを、すべてのシステムから集めたコレクションで、デフォルトでは最後にプレイしたものから最も古くプレイしたものの順に並んでいます。</AutoColDescription>
+
+</variables>
+</theme>

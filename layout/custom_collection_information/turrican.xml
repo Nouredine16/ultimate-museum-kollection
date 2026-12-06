@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Turrican</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Rainbow Arts</CustomColManufacturer>
+
+<CustomColRegion>de</CustomColRegion>
+
+<CustomColDescription>Turrican is a run-and-gun action series by Rainbow Arts and Factor 5, known for large exploratory stages, multi-directional shooting, the lightning beam and the morph ball-style wheel attack. Turrican (1990, Commodore 64, Amiga, Atari ST, Mega Drive, PC Engine) established its mix of platforming and shooter design.
+
+The series continued with Turrican II: The Final Fight (1991, Amiga, Commodore 64, Atari ST, PC, Mega Drive), Super Turrican (1993, SNES) and Mega Turrican (1994, Mega Drive). Later compilation releases preserved its fast action, Chris Huelsbeck soundtracks and European computer-game identity.</CustomColDescription>
+
+<CustomColDescription lang="fr">Turrican est une série d'action run-and-gun de Rainbow Arts et Factor 5, connue pour ses grands stages exploratoires, son tir multidirectionnel, le rayon de foudre et l'attaque en roue façon morph ball. Turrican (1990, Commodore 64, Amiga, Atari ST, Mega Drive, PC Engine) a établi son mélange de plateforme et de shooter.
+
+La série a continué avec Turrican II: The Final Fight (1991, Amiga, Commodore 64, Atari ST, PC, Mega Drive), Super Turrican (1993, SNES) et Mega Turrican (1994, Mega Drive). Les compilations ultérieures ont préservé son action rapide, les bandes-son de Chris Huelsbeck et son identité de jeu micro européen.</CustomColDescription>
+
+<CustomColDescription lang="es">Turrican es una serie de acción run-and-gun de Rainbow Arts y Factor 5, conocida por grandes fases exploratorias, disparo multidireccional, el rayo de relámpago y el ataque en rueda estilo morph ball. Turrican (1990, Commodore 64, Amiga, Atari ST, Mega Drive, PC Engine) estableció su mezcla de plataformas y shooter.
+
+La serie continuó con Turrican II: The Final Fight (1991, Amiga, Commodore 64, Atari ST, PC, Mega Drive), Super Turrican (1993, SNES) y Mega Turrican (1994, Mega Drive). Las compilaciones posteriores preservaron su acción rápida, las bandas sonoras de Chris Huelsbeck y su identidad de juego europeo de ordenador.</CustomColDescription>
+
+<CustomColDescription lang="it">Turrican è una serie action run-and-gun di Rainbow Arts e Factor 5, nota per grandi stage esplorativi, shooting multidirezionale, il raggio fulmine e l'attacco a ruota in stile morph ball. Turrican (1990, Commodore 64, Amiga, Atari ST, Mega Drive, PC Engine) stabilì il suo mix di platforming e shooter.
+
+La serie continuò con Turrican II: The Final Fight (1991, Amiga, Commodore 64, Atari ST, PC, Mega Drive), Super Turrican (1993, SNES) e Mega Turrican (1994, Mega Drive). Le compilation successive conservarono la sua azione rapida, le colonne sonore di Chris Huelsbeck e l'identità da computer game europeo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Turrican é uma série de ação run-and-gun da Rainbow Arts e da Factor 5, conhecida por grandes fases exploratórias, tiro multidirecional, o raio elétrico e o ataque em roda estilo morph ball. Turrican (1990, Commodore 64, Amiga, Atari ST, Mega Drive, PC Engine) estabeleceu a sua mistura de plataformas e shooter.
+
+A série continuou com Turrican II: The Final Fight (1991, Amiga, Commodore 64, Atari ST, PC, Mega Drive), Super Turrican (1993, SNES) e Mega Turrican (1994, Mega Drive). As compilações posteriores preservaram a sua ação rápida, as bandas sonoras de Chris Huelsbeck e a identidade de jogo europeu de computador.</CustomColDescription>
+
+<CustomColDescription lang="de">Turrican ist eine Run-and-Gun-Actionserie von Rainbow Arts und Factor 5, bekannt für große Erkundungsstufen, multidirektionales Schießen, den Blitzstrahl und den Morph-Ball-artigen Radangriff. Turrican (1990, Commodore 64, Amiga, Atari ST, Mega Drive, PC Engine) etablierte seine Mischung aus Plattforming und Shooter-Design.
+
+Die Serie wurde mit Turrican II: The Final Fight (1991, Amiga, Commodore 64, Atari ST, PC, Mega Drive), Super Turrican (1993, SNES) und Mega Turrican (1994, Mega Drive) fortgesetzt. Spätere Compilation-Veröffentlichungen bewahrten ihre schnelle Action, Chris Huelsbecks Soundtracks und die europäische Computerspiel-Identität.</CustomColDescription>
+
+<CustomColDescription lang="ru">Turrican - run-and-gun action series от Rainbow Arts и Factor 5, известная крупными exploratory stages, multi-directional shooting, lightning beam и атакой колесом в стиле morph ball. Turrican (1990, Commodore 64, Amiga, Atari ST, Mega Drive, PC Engine) закрепила смесь platforming и shooter design.
+
+Серия продолжилась Turrican II: The Final Fight (1991, Amiga, Commodore 64, Atari ST, PC, Mega Drive), Super Turrican (1993, SNES) и Mega Turrican (1994, Mega Drive). Более поздние сборники сохранили быстрый action, саундтреки Chris Huelsbeck и европейскую computer-game identity.</CustomColDescription>
+
+<CustomColDescription lang="pl">Turrican to run-and-gun action series od Rainbow Arts i Factor 5, znana z dużych exploratory stages, multi-directional shooting, lightning beam i ataku kołem w stylu morph ball. Turrican (1990, Commodore 64, Amiga, Atari ST, Mega Drive, PC Engine) ustanowiło mieszankę platforming i shooter design.
+
+Seria była kontynuowana przez Turrican II: The Final Fight (1991, Amiga, Commodore 64, Atari ST, PC, Mega Drive), Super Turrican (1993, SNES) i Mega Turrican (1994, Mega Drive). Późniejsze kompilacje zachowały szybką action, ścieżki dźwiękowe Chris Huelsbeck i europejską computer-game identity.</CustomColDescription>
+
+<CustomColDescription lang="ja">TurricanはRainbow ArtsとFactor 5によるrun-and-gun action seriesで、大きなexploratory stages、multi-directional shooting、lightning beam、morph ball風のホイール攻撃で知られている。Turrican (1990, Commodore 64, Amiga, Atari ST, Mega Drive, PC Engine)は、platformingとshooter designの組み合わせを確立した。
+
+シリーズはTurrican II: The Final Fight (1991, Amiga, Commodore 64, Atari ST, PC, Mega Drive)、Super Turrican (1993, SNES)、Mega Turrican (1994, Mega Drive)へ続いた。後のコンピレーションは、高速なaction、Chris Huelsbeckのサウンドトラック、ヨーロッパ製computer-game identityを保存した。</CustomColDescription>
+
+</variables>
+</theme>

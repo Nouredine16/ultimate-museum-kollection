@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Never Played</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Jamais Joué</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Nunca Jugado</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Mai Giocato</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Nunca Jogado</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Nie Gespielt</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Никогда Не Играл</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Nigdy Nie Grane</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">未プレイ</AutoColName>
+
+<AutoColDescription>Here's a collection of all the games, from all the systems, that have not been launched so far.</AutoColDescription>
+
+<AutoColDescription lang="pl">Oto kolekcja wszystkich gier, z wszystkich systemów jakie posiadasz w swojej retro kolekcji na tej maszynie.</AutoColDescription>
+
+<AutoColDescription lang="ru">Здесь собраны все игры со всех систем, которые до сих пор не были запущены.</AutoColDescription>
+
+<AutoColDescription lang="es">Aquí tienes una recopilación de todos los juegos, de todos los sistemas, que no se han lanzado hasta ahora.</AutoColDescription>
+
+<AutoColDescription lang="de">Hier finden Sie eine Sammlung aller Spiele für alle Systeme, die bisher noch nicht auf den Markt gekommen sind.</AutoColDescription>
+
+<AutoColDescription lang="fr">Voici une collection de tous les jeux, de tous les systèmes, qui n'ont pas encore été lancés.</AutoColDescription>
+
+<AutoColDescription lang="it">Ecco una raccolta di tutti i giochi, di tutti i sistemi, che non sono stati lanciati finora.</AutoColDescription>
+
+<AutoColDescription lang="pt">Esta é a coleção de todos os jogos, de todos os sistemas que você possui em sua coleção retrô nesta máquina.</AutoColDescription>
+
+<AutoColDescription lang="nl">Maar waarom? Angst? Tijdgebrek? Doe toch een poging om deze lijst in te korten!</AutoColDescription>
+
+<AutoColDescription lang="ja">でも、なぜ？恐怖心か？時間がないのか？とにかくこのリストを絞り込む努力をしましょう!</AutoColDescription>
+
+</variables>
+</theme>

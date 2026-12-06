@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>James Pond</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Millennium</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>James Pond brings together cartoon platforming, spy parody, and British computer-era humor across Amiga, Atari ST, Mega Drive, SNES, Game Boy, and other home systems. Key titles include James Pond: Underwater Agent (1990), James Pond 2: Codename Robocod (1991), James Pond 3: Operation Starfish (1993), and the spin-off The Aquatic Games Starring James Pond and the Aquabats (1992).
+
+Stretching mechanics, aquatic spy themes, and a comic tone define the line, with Robocod remaining the best-known entry. The early-1990s Amiga and Mega Drive games form the core of the series.</CustomColDescription>
+
+<CustomColDescription lang="fr">James Pond réunit plateforme cartoon, parodie d'espionnage, et humour britannique de l'ère micro-ordinateur sur Amiga, Atari ST, Mega Drive, SNES, Game Boy, et d'autres systèmes domestiques. Les titres majeurs incluent James Pond: Underwater Agent (1990), James Pond 2: Codename Robocod (1991), James Pond 3: Operation Starfish (1993), et le spin-off The Aquatic Games Starring James Pond and the Aquabats (1992).
+
+Des mécaniques d'étirement, des thèmes d'espionnage aquatique, et un ton comique définissent la ligne, Robocod restant l'épisode le plus connu. Les jeux Amiga et Mega Drive du début des années 1990 forment le cœur de la série.</CustomColDescription>
+
+<CustomColDescription lang="es">James Pond reúne plataformas de estilo cartoon, parodia de espionaje y humor británico de la era de los ordenadores domésticos en Amiga, Atari ST, Mega Drive, SNES, Game Boy y otros sistemas. Entre los títulos clave están James Pond: Underwater Agent (1990), James Pond 2: Codename Robocod (1991), James Pond 3: Operation Starfish (1993), y el spin-off The Aquatic Games Starring James Pond and the Aquabats (1992).
+
+Las mecánicas de estiramiento, los temas de espionaje acuático y un tono cómico definen la línea, con Robocod como la entrega más conocida. Los juegos de Amiga y Mega Drive de comienzos de los años 1990 forman el núcleo de la serie.</CustomColDescription>
+
+<CustomColDescription lang="it">James Pond riunisce platform cartoon, parodia spionistica e umorismo britannico dell'era home computer su Amiga, Atari ST, Mega Drive, SNES, Game Boy e altri sistemi domestici. I titoli principali includono James Pond: Underwater Agent (1990), James Pond 2: Codename Robocod (1991), James Pond 3: Operation Starfish (1993), e lo spin-off The Aquatic Games Starring James Pond and the Aquabats (1992).
+
+Meccaniche di allungamento, temi di spionaggio acquatico e un tono comico definiscono la linea, con Robocod che resta l'episodio più noto. I giochi Amiga e Mega Drive dei primi anni 1990 formano il cuore della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">James Pond reúne plataforma cartoon, paródia de espionagem e humor britânico da era dos computadores domésticos em Amiga, Atari ST, Mega Drive, SNES, Game Boy e outros sistemas. Entre os principais títulos estão James Pond: Underwater Agent (1990), James Pond 2: Codename Robocod (1991), James Pond 3: Operation Starfish (1993), e o spin-off The Aquatic Games Starring James Pond and the Aquabats (1992).
+
+Mecânicas de alongamento, temas de espionagem aquática e um tom cômico definem a linha, com Robocod permanecendo como a entrada mais conhecida. Os jogos de Amiga e Mega Drive do início dos anos 1990 formam o núcleo da série.</CustomColDescription>
+
+<CustomColDescription lang="de">James Pond verbindet Cartoon-Platforming, Spionage-Parodie und britischen Heimcomputer-Humor auf Amiga, Atari ST, Mega Drive, SNES, Game Boy und anderen Heimsystemen. Zu den wichtigsten Titeln gehören James Pond: Underwater Agent (1990), James Pond 2: Codename Robocod (1991), James Pond 3: Operation Starfish (1993) sowie das Spin-off The Aquatic Games Starring James Pond and the Aquabats (1992).
+
+Dehnmechaniken, aquatische Spionage-Themen und ein komischer Ton prägen die Reihe, wobei Robocod der bekannteste Teil bleibt. Die Amiga- und Mega-Drive-Spiele der frühen 1990er bilden den Kern der Serie.</CustomColDescription>
+
+<CustomColDescription lang="ru">James Pond объединяет мультяшный платформер, шпионскую пародию и британский юмор эпохи домашних компьютеров на Amiga, Atari ST, Mega Drive, SNES, Game Boy и других системах. Ключевые игры включают James Pond: Underwater Agent (1990), James Pond 2: Codename Robocod (1991), James Pond 3: Operation Starfish (1993), а также спин-офф The Aquatic Games Starring James Pond and the Aquabats (1992).
+
+Механика растягивания, темы водного шпионажа и комедийный тон определяют эту линию, а Robocod остается самой известной частью. Игры для Amiga и Mega Drive начала 1990-х составляют ядро серии.</CustomColDescription>
+
+<CustomColDescription lang="pl">James Pond łączy kreskówkowe platformówki, parodię szpiegowską i brytyjski humor ery komputerów domowych na Amiga, Atari ST, Mega Drive, SNES, Game Boy i innych systemach. Do kluczowych tytułów należą James Pond: Underwater Agent (1990), James Pond 2: Codename Robocod (1991), James Pond 3: Operation Starfish (1993), a także spin-off The Aquatic Games Starring James Pond and the Aquabats (1992).
+
+Mechanika rozciągania, motywy wodnego szpiegostwa i komediowy ton definiują tę linię, a Robocod pozostaje jej najbardziej znaną odsłoną. Gry na Amigę i Mega Drive z początku lat 1990 tworzą rdzeń serii.</CustomColDescription>
+
+<CustomColDescription lang="ja">James Pond は、Amiga、Atari ST、Mega Drive、SNES、Game Boy、その他の Home System で展開された、Cartoon Platforming、Spy Parody、そして British Computer-Era Humor を組み合わせたラインである。主な作品には James Pond: Underwater Agent (1990)、James Pond 2: Codename Robocod (1991)、James Pond 3: Operation Starfish (1993)、そしてスピンオフの The Aquatic Games Starring James Pond and the Aquabats (1992) がある。
+
+Stretching Mechanics、Aquatic Spy Theme、そして Comic Tone がこのラインを特徴づけており、Robocod が最もよく知られた作品となっている。1990年代前半の Amiga と Mega Drive の作品群がシリーズの中心である。</CustomColDescription>
+
+</variables>
+</theme>

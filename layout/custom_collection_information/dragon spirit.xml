@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Dragon Spirit / Dragon Saber</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Dragon Spirit is a vertical shooter name built around dragon-themed flying combat, separate air and ground attacks, and Namco’s late-1980s arcade style. It is mainly known for Dragon Spirit (1987) in arcade, later on TurboGrafx-16 / PC Engine and several computer ports, and Dragon Saber (1990) in arcade and on PC Engine.
+
+The name stays especially tied to Namco’s fantasy shooter line, with Dragon Saber extending it through two-player play, charged shots, and a broader sequel structure.</CustomColDescription>
+
+<CustomColDescription lang="pl">Dragon Spirit to nazwa vertical shootera oparta na smoczej walce powietrznej, oddzielnych atakach na cele powietrzne i naziemne oraz arcade’owym stylu Namco z końca lat 80. Najbardziej znana jest z Dragon Spirit (1987) w arcade, później na TurboGrafx-16 / PC Engine i w kilku portach komputerowych, oraz Dragon Saber (1990) w arcade i na PC Engine.
+
+Nazwa pozostaje szczególnie związana z linią fantasy shooterów Namco, a Dragon Saber rozwija ją przez tryb dla dwóch graczy, ładowane strzały i szerszą strukturę sequela.</CustomColDescription>
+
+<CustomColDescription lang="ru">Dragon Spirit - это название vertical shooter, построенное вокруг полётов в образе дракона, отдельных атак по воздушным и наземным целям и аркадного стиля Namco конца 1980-х годов. Оно прежде всего известно по Dragon Spirit (1987) в arcade, позднее на TurboGrafx-16 / PC Engine и в нескольких компьютерных портах, а также по Dragon Saber (1990) в arcade и на PC Engine.
+
+Это имя особенно тесно связано с fantasy shooter-линейкой Namco, а Dragon Saber развивает её через режим на двух игроков, заряжаемые выстрелы и более широкую структуру продолжения.</CustomColDescription>
+
+<CustomColDescription lang="es">Dragon Spirit es un nombre de vertical shooter construido alrededor de combate aéreo con temática de dragones, ataques separados para objetivos aéreos y terrestres, y el estilo arcade de finales de los años 80 de Namco. Es conocido sobre todo por Dragon Spirit (1987) en arcade, más tarde en TurboGrafx-16 / PC Engine y en varios ports de ordenador, y por Dragon Saber (1990) en arcade y PC Engine.
+
+El nombre sigue especialmente ligado a la línea de fantasy shooters de Namco, con Dragon Saber ampliándola mediante juego para dos jugadores, disparos cargados y una estructura de secuela más amplia.</CustomColDescription>
+
+<CustomColDescription lang="de">Dragon Spirit ist ein Vertical-Shooter-Name, der auf drachenthematischem Flugkampf, getrennten Luft- und Bodenangriffen und Namcos Arcade-Stil der späten 1980er Jahre aufbaut. Bekannt ist er vor allem durch Dragon Spirit (1987) in Arcade, später auf TurboGrafx-16 / PC Engine und in mehreren Computerportierungen, sowie durch Dragon Saber (1990) in Arcade und auf PC Engine.
+
+Der Name bleibt besonders eng mit Namcos Fantasy-Shooter-Linie verbunden, wobei Dragon Saber sie durch Zwei-Spieler-Modus, aufladbare Schüsse und eine breitere Fortsetzungsstruktur erweitert.</CustomColDescription>
+
+<CustomColDescription lang="fr">Dragon Spirit est un nom de vertical shooter fondé sur des combats aériens à thème draconique, des attaques séparées contre les cibles aériennes et terrestres, et le style arcade de Namco de la fin des années 1980. Il est surtout connu pour Dragon Spirit (1987) en arcade, puis sur TurboGrafx-16 / PC Engine et à travers plusieurs portages micro, ainsi que pour Dragon Saber (1990) en arcade et sur PC Engine.
+
+Le nom reste particulièrement lié à la lignée fantasy shooter de Namco, Dragon Saber l’étendant avec un mode à deux joueurs, des tirs chargés et une structure de suite plus large.</CustomColDescription>
+
+<CustomColDescription lang="it">Dragon Spirit è un nome di vertical shooter costruito attorno a combattimenti volanti a tema draconico, attacchi separati contro bersagli aerei e terrestri, e allo stile arcade di Namco della fine degli anni 80. È conosciuto soprattutto per Dragon Spirit (1987) in arcade, poi su TurboGrafx-16 / PC Engine e in diversi porting per computer, e per Dragon Saber (1990) in arcade e su PC Engine.
+
+Il nome resta particolarmente legato alla linea fantasy shooter di Namco, con Dragon Saber che la estende attraverso il gioco a due giocatori, colpi caricati e una struttura di seguito più ampia.</CustomColDescription>
+
+<CustomColDescription lang="pt">Dragon Spirit é um nome de vertical shooter construído em torno de combate aéreo com temática de dragões, ataques separados a alvos aéreos e terrestres, e do estilo arcade da Namco do final dos anos 80. É principalmente conhecido por Dragon Spirit (1987) em arcade, mais tarde na TurboGrafx-16 / PC Engine e em várias conversões para computador, e por Dragon Saber (1990) em arcade e na PC Engine.
+
+O nome mantém-se especialmente ligado à linha de fantasy shooters da Namco, com Dragon Saber a expandi-la através de jogo para dois jogadores, disparos carregados e uma estrutura de sequela mais ampla.</CustomColDescription>
+
+<CustomColDescription lang="nl">Dragon Spirit is een vertical shooter-naam die draait om vliegende gevechten met drakenthema, gescheiden aanvallen op lucht- en gronddoelen en Namco’s arcadestijl uit de late jaren 80. De naam is vooral bekend van Dragon Spirit (1987) in arcade, later op TurboGrafx-16 / PC Engine en in verschillende computerports, en van Dragon Saber (1990) in arcade en op PC Engine.
+
+De naam blijft vooral verbonden met Namco’s fantasy shooter-lijn, waarbij Dragon Saber die verder uitbouwt met spel voor twee spelers, opgeladen schoten en een bredere vervolgstructuur.</CustomColDescription>
+
+<CustomColDescription lang="ja">Dragon Spiritは、ドラゴンをテーマにした飛行戦闘、空中目標と地上目標への別々の攻撃、そして1980年代後半のNamcoらしいアーケードスタイルを軸にしたvertical shooter名義です。代表作はアーケードのDragon Spirit (1987)、その後のTurboGrafx-16 / PC Engine版と複数のコンピュータ移植版、そしてアーケードとPC EngineのDragon Saber (1990)です。
+
+この名前は特にNamcoのファンタジー系shooter路線と強く結びついており、Dragon Saberでは2人同時プレイ、チャージショット、そしてより広がった続編構成によってその路線が発展しました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Jewels of Darkness</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Level 9</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Jewels of Darkness is Level 9’s fantasy interactive fiction trilogy compilation, published by Rainbird in 1986, bringing together Colossal Adventure (1982), Adventure Quest (1982) and Dungeon Adventure (1982) with illustrated presentations on home computers such as Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Amiga and DOS. The collection is rooted in classic text adventure design, with large worlds, puzzle-heavy progression and a style that helped define British interactive fiction in the 1980s.
+
+An important detail is that these games were originally known as Level 9’s Middle-earth trilogy, but the Rainbird compilation removed the direct Middle-earth references and reissued them as Jewels of Darkness.</CustomColDescription>
+
+<CustomColDescription lang="fr">Jewels of Darkness est une compilation de trilogie d’aventure textuelle fantasy de Level 9, publiée par Rainbird en 1986, réunissant Colossal Adventure (1982), Adventure Quest (1982) et Dungeon Adventure (1982) dans des versions illustrées sur micro-ordinateurs comme Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Amiga et DOS. L’ensemble repose sur le design classique du jeu d’aventure textuel, avec de grands mondes, une progression centrée sur les énigmes et un style qui a contribué à définir la fiction interactive britannique des années 1980.
+
+Un détail important est que ces jeux étaient à l’origine connus comme la trilogie Middle-earth de Level 9, mais que la compilation Rainbird a supprimé les références directes à Middle-earth avant de les rééditer sous le nom Jewels of Darkness.</CustomColDescription>
+
+<CustomColDescription lang="es">Jewels of Darkness es la compilación de la trilogía de ficción interactiva fantástica de Level 9, publicada por Rainbird en 1986, que reúne Colossal Adventure (1982), Adventure Quest (1982) y Dungeon Adventure (1982) con presentaciones ilustradas en ordenadores domésticos como Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Amiga y DOS. La colección se basa en el diseño clásico de la aventura conversacional, con mundos amplios, progresión centrada en puzles y un estilo que ayudó a definir la ficción interactiva británica de los años 1980.
+
+Un detalle importante es que estos juegos fueron conocidos originalmente como la trilogía Middle-earth de Level 9, pero la compilación de Rainbird eliminó las referencias directas a Middle-earth y los reeditó como Jewels of Darkness.</CustomColDescription>
+
+<CustomColDescription lang="it">Jewels of Darkness è la raccolta della trilogia fantasy di narrativa interattiva di Level 9, pubblicata da Rainbird nel 1986, che riunisce Colossal Adventure (1982), Adventure Quest (1982) e Dungeon Adventure (1982) in versioni illustrate per home computer come Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Amiga e DOS. La raccolta si basa sul classico design delle avventure testuali, con mondi estesi, progressione ricca di enigmi e uno stile che contribuì a definire la narrativa interattiva britannica degli anni 1980.
+
+Un dettaglio importante è che questi giochi erano originariamente noti come la trilogia Middle-earth di Level 9, ma la raccolta Rainbird rimosse i riferimenti diretti a Middle-earth e li ripubblicò come Jewels of Darkness.</CustomColDescription>
+
+<CustomColDescription lang="pt">Jewels of Darkness é a compilação da trilogia de ficção interativa fantástica da Level 9, publicada pela Rainbird em 1986, reunindo Colossal Adventure (1982), Adventure Quest (1982) e Dungeon Adventure (1982) com apresentações ilustradas em computadores domésticos como Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Amiga e DOS. A coleção está enraizada no design clássico das aventuras em texto, com mundos amplos, progressão baseada em enigmas e um estilo que ajudou a definir a ficção interativa britânica dos anos 1980.
+
+Um detalhe importante é que esses jogos eram originalmente conhecidos como a trilogia Middle-earth da Level 9, mas a compilação da Rainbird removeu as referências diretas a Middle-earth e os relançou como Jewels of Darkness.</CustomColDescription>
+
+<CustomColDescription lang="de">Jewels of Darkness ist die Fantasy-Interactive-Fiction-Trilogie-Kompilation von Level 9, die 1986 von Rainbird veröffentlicht wurde und Colossal Adventure (1982), Adventure Quest (1982) und Dungeon Adventure (1982) in illustrierten Fassungen für Heimcomputer wie Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Amiga und DOS zusammenbringt. Die Sammlung ist im klassischen Textadventure-Design verwurzelt, mit großen Welten, rätsellastigem Fortschritt und einem Stil, der die britische Interactive Fiction der 1980er Jahre mitprägte.
+
+Ein wichtiges Detail ist, dass diese Spiele ursprünglich als Middle-earth-Trilogie von Level 9 bekannt waren, die Rainbird-Kompilation jedoch die direkten Middle-earth-Bezüge entfernte und sie als Jewels of Darkness neu veröffentlichte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Jewels of Darkness - это сборник фэнтезийной трилогии интерактивной прозы от Level 9, изданный Rainbird в 1986 году и объединяющий Colossal Adventure (1982), Adventure Quest (1982) и Dungeon Adventure (1982) в иллюстрированных версиях для домашних компьютеров, таких как Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Amiga и DOS. Эта коллекция основана на классическом дизайне текстовых приключений, с большими мирами, прохождением, насыщенным головоломками, и стилем, который помог сформировать британскую интерактивную прозу 1980-х годов.
+
+Важная деталь состоит в том, что изначально эти игры были известны как трилогия Middle-earth от Level 9, но в сборнике Rainbird прямые отсылки к Middle-earth были убраны, и игры переиздали под названием Jewels of Darkness.</CustomColDescription>
+
+<CustomColDescription lang="pl">Jewels of Darkness to kompilacja fantastycznej trylogii interactive fiction studia Level 9, wydana przez Rainbird w 1986 roku, łącząca Colossal Adventure (1982), Adventure Quest (1982) i Dungeon Adventure (1982) w ilustrowanych wersjach na komputery domowe takie jak Amstrad CPC, Commodore 64, ZX Spectrum, Atari 8-bit, Amiga i DOS. Kolekcja opiera się na klasycznym modelu tekstowych gier przygodowych, z dużymi światami, rozgrywką opartą na zagadkach i stylem, który pomógł zdefiniować brytyjskie interactive fiction lat 1980.
+
+Ważnym szczegółem jest to, że gry te były pierwotnie znane jako trylogia Middle-earth studia Level 9, lecz kompilacja Rainbird usunęła bezpośrednie odniesienia do Middle-earth i wydała je ponownie jako Jewels of Darkness.</CustomColDescription>
+
+<CustomColDescription lang="ja">Jewels of Darkness は、Level 9 によるファンタジー系インタラクティブフィクション三部作のコンピレーションで、Rainbird から 1986 年に発売されました。Colossal Adventure (1982)、Adventure Quest (1982)、Dungeon Adventure (1982) を収録し、Amstrad CPC、Commodore 64、ZX Spectrum、Atari 8-bit、Amiga、DOS などのホームコンピュータ向けにイラスト付きで展開されました。大規模な世界観、謎解き中心の進行、そして 1980 年代の英国インタラクティブフィクションを特徴づけた作風が、このコレクションの核になっています。
+
+重要な点として、これらの作品はもともと Level 9 の Middle-earth trilogy として知られていましたが、Rainbird 版のコンピレーションでは Middle-earth への直接的な言及が削除され、Jewels of Darkness として再発売されました。</CustomColDescription>
+
+</variables>
+</theme>

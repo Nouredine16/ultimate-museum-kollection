@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Galaxian / Galaga</CustomColName>
+
+<CustomColReleaseDate>1979</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Galaxian is Namco's classic fixed shooter series, built around descending alien formations, diving attacks and fast score-driven arcade play. It began with Galaxian (1979), one of the early landmarks of color arcade graphics, then continued with major sequels like Galaga (1981), Gaplus (1984) and Galaga '88 (1987), which became the best-known core of the line.
+
+Small in number but major in arcade history, the series helped define the fixed shooter after Space Invaders and stayed closely tied to Namco arcades, with later extensions such as Galaxian3. In practice, Galaga became even more famous than Galaxian itself, but the whole line traces back to the 1979 original.</CustomColDescription>
+
+<CustomColDescription lang="fr">Galaxian est la série de fixed shooters classique de Namco, construite autour de formations d'aliens descendantes, d'attaques en piqué et d'un gameplay arcade rapide centré sur le score. Elle débute avec Galaxian (1979), l'un des premiers repères de l'arcade couleur, puis continue avec des suites majeures comme Galaga (1981), Gaplus (1984) et Galaga '88 (1987), qui forment le cœur le plus connu de la série.
+
+Peu nombreuse mais majeure dans l'histoire de l'arcade, la série a aidé à définir le fixed shooter après Space Invaders et est restée étroitement liée aux bornes Namco, avec des prolongements plus tardifs comme Galaxian3. En pratique, Galaga est devenu encore plus célèbre que Galaxian lui-même, mais toute la lignée remonte bien à l'original de 1979.</CustomColDescription>
+
+<CustomColDescription lang="es">Galaxian es la clásica serie de fixed shooters de Namco, construida alrededor de formaciones alienígenas descendentes, ataques en picado y una jugabilidad arcade rápida centrada en la puntuación. Comenzó con Galaxian (1979), uno de los primeros hitos de los gráficos arcade en color, y continuó con secuelas importantes como Galaga (1981), Gaplus (1984) y Galaga '88 (1987), que se convirtieron en el núcleo más conocido de la línea.
+
+Pequeña en número pero enorme en la historia del arcade, la serie ayudó a definir el fixed shooter después de Space Invaders y siguió estrechamente ligada a los arcades de Namco, con extensiones posteriores como Galaxian3. En la práctica, Galaga llegó a ser incluso más famosa que la propia Galaxian, pero toda la línea se remonta al original de 1979.</CustomColDescription>
+
+<CustomColDescription lang="it">Galaxian è la classica serie di fixed shooters di Namco, costruita attorno a formazioni aliene in discesa, attacchi in picchiata e un gameplay arcade rapido basato sul punteggio. Iniziò con Galaxian (1979), uno dei primi punti di riferimento della grafica arcade a colori, poi continuò con sequel importanti come Galaga (1981), Gaplus (1984) e Galaga '88 (1987), che rappresentano il nucleo più noto della serie.
+
+Piccola per numero di titoli ma enorme nella storia dell'arcade, la serie contribuì a definire il fixed shooter dopo Space Invaders e rimase strettamente legata agli arcade Namco, con estensioni successive come Galaxian3. In pratica, Galaga divenne ancora più famosa della stessa Galaxian, ma l'intera linea risale all'originale del 1979.</CustomColDescription>
+
+<CustomColDescription lang="pt">Galaxian é a clássica série de fixed shooters da Namco, construída em torno de formações alienígenas descendentes, ataques em mergulho e uma jogabilidade arcade rápida centrada na pontuação. Começou com Galaxian (1979), um dos primeiros marcos dos gráficos arcade a cores, e continuou com sequelas importantes como Galaga (1981), Gaplus (1984) e Galaga '88 (1987), que se tornaram o núcleo mais conhecido da linha.
+
+Pequena em número mas enorme na história dos arcades, a série ajudou a definir o fixed shooter depois de Space Invaders e manteve-se fortemente ligada aos arcades da Namco, com extensões posteriores como Galaxian3. Na prática, Galaga tornou-se ainda mais famosa do que a própria Galaxian, mas toda a linha remonta ao original de 1979.</CustomColDescription>
+
+<CustomColDescription lang="de">Galaxian ist Namcos klassische Fixed-Shooter-Reihe, aufgebaut um herabsteigende Alien-Formationen, Sturzangriffe und schnelles, punktgetriebenes Arcade-Gameplay. Sie begann mit Galaxian (1979), einem der frühen Meilensteine farbiger Arcade-Grafik, und wurde mit wichtigen Fortsetzungen wie Galaga (1981), Gaplus (1984) und Galaga '88 (1987) fortgesetzt, die den bekanntesten Kern der Reihe bilden.
+
+Die Reihe ist klein an Zahl, aber groß in der Arcade-Geschichte: Sie half dabei, den Fixed Shooter nach Space Invaders zu definieren, und blieb eng mit Namco-Arcades verbunden, mit späteren Erweiterungen wie Galaxian3. In der Praxis wurde Galaga sogar bekannter als Galaxian selbst, doch die gesamte Linie geht auf das Original von 1979 zurück.</CustomColDescription>
+
+<CustomColDescription lang="ru">Galaxian - это классическая серия fixed shooter от Namco, построенная на нисходящих построениях пришельцев, атаках в пикировании и быстром аркадном геймплее, завязанном на набор очков. Она началась с Galaxian (1979), одной из ранних вех цветной аркадной графики, а затем продолжилась важными сиквелами вроде Galaga (1981), Gaplus (1984) и Galaga '88 (1987), которые стали самым известным ядром этой линии.
+
+Небольшая по числу игр, но очень важная для истории аркад, серия помогла сформировать жанр fixed shooter после Space Invaders и осталась тесно связана с автоматами Namco, получив поздние ответвления вроде Galaxian3. На практике Galaga стала даже известнее самой Galaxian, но вся линия восходит к оригиналу 1979 года.</CustomColDescription>
+
+<CustomColDescription lang="pl">Galaxian to klasyczna seria fixed shooterów od Namco, zbudowana wokół schodzących formacji obcych, ataków nurkowych i szybkiej, zręcznościowej rozgrywki nastawionej na wynik. Zaczęła się od Galaxian (1979), jednego z wczesnych kamieni milowych kolorowej grafiki arcade, a potem była kontynuowana przez ważne odsłony takie jak Galaga (1981), Gaplus (1984) i Galaga '88 (1987), które stały się najbardziej znanym trzonem tej linii.
+
+Niewielka liczbowo, ale bardzo ważna w historii arcade, seria pomogła zdefiniować fixed shootera po Space Invaders i pozostała mocno związana z automatami Namco, z późniejszymi rozwinięciami takimi jak Galaxian3. W praktyce Galaga stała się nawet bardziej znana niż samo Galaxian, ale cała linia wywodzi się z oryginału z 1979 roku.</CustomColDescription>
+
+<CustomColDescription lang="nl">Galaxian is Namco's klassieke fixed-shooterserie, opgebouwd rond dalende alienformaties, duikaanvallen en snelle arcadegameplay die om score draait. De reeks begon met Galaxian (1979), een van de vroege mijlpalen van kleurrijke arcadegraphics, en ging verder met belangrijke vervolgen zoals Galaga (1981), Gaplus (1984) en Galaga '88 (1987), die de bekendste kern van de lijn vormen.
+
+Klein in aantal maar groot in de arcadegeschiedenis hielp de serie de fixed shooter na Space Invaders mee te definiëren en bleef ze nauw verbonden met Namco-arcades, met latere uitbreidingen zoals Galaxian3. In de praktijk werd Galaga zelfs beroemder dan Galaxian zelf, maar de hele lijn gaat terug op het origineel uit 1979.</CustomColDescription>
+
+<CustomColDescription lang="ja">Galaxianは、降下してくるエイリアン編隊、急降下攻撃、そしてスコア重視の高速アーケード性を軸にしたNamcoのクラシックなfixed shooterシリーズです。1979年のGalaxianから始まり、カラーアーケード表現の初期の代表作のひとつとなったあと、Galaga (1981)、Gaplus (1984)、Galaga '88 (1987) といった主要続編へと発展し、この系譜の中核を形作りました。
+
+作品数は多くないものの、アーケード史では非常に重要なシリーズであり、Space Invaders以後のfixed shooterを定義する一角となりました。その後もGalaxian3のような発展作が登場し、実際にはGalagaの方がGalaxian本編以上に有名になりましたが、シリーズ全体の出発点はやはり1979年の初代です。</CustomColDescription>
+
+</variables>
+</theme>

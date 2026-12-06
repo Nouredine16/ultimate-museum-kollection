@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Street Fighter</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Street Fighter is Capcom’s fighting series, built around one-on-one matches, special-move inputs and a worldwide cast of martial artists. It began with Street Fighter (1987, arcade), then transformed the genre with Street Fighter II: The World Warrior (1991, arcade on CPS-1), followed by Street Fighter II’: Champion Edition (1992, arcade on CPS-1) and Super Street Fighter II (1993, arcade on CPS-2).
+
+The prequel era took shape with Street Fighter Alpha / Street Fighter Zero (1995, arcade on CPS-2), Street Fighter Alpha 2 (1996, arcade on CPS-2) and Street Fighter Alpha 3 (1998, arcade on CPS-2, PS1, Dreamcast). These games pushed the series toward faster custom systems, air blocking, larger rosters and a more stylized presentation tied to the years before Street Fighter II.
+
+The next major shift came with Street Fighter III: New Generation (1997, arcade on CPS-3), then Street Fighter III: 2nd Impact (1997, arcade on CPS-3) and Street Fighter III: 3rd Strike (1999, arcade on CPS-3, Dreamcast, PS2). This branch became known for fluid animation, the parry system and a more technical rhythm centered on precise timing and high-level play.
+
+Capcom later rebuilt the series for a new era with Street Fighter IV (2008, arcade; 2009, PS3, Xbox 360), Super Street Fighter IV (2010, PS3, Xbox 360, 3DS) and Ultra Street Fighter IV (2014, PS3, Xbox 360, PS4). That revival was followed by Street Fighter V (2016, PS4, Windows) and its later updates, which kept the series active through a long competitive lifespan.
+
+The modern line continued with Street Fighter 6 (2023, PS4, PS5, Xbox Series X/S), adding Drive mechanics, World Tour and a broader online structure while keeping the core duel intact. Across all these periods, Street Fighter is defined by Street Fighter II, the Alpha games, Street Fighter III, Street Fighter IV, Street Fighter V and Street Fighter 6, along with Capcom’s constant reworking of the fighting genre across arcade and console generations.</CustomColDescription>
+
+<CustomColDescription lang="fr">Street Fighter est la série de combat de Capcom, construite autour de duels en un contre un, d’inputs de coups spéciaux et d’un casting mondial d’arts martiaux. Elle a commencé avec Street Fighter (1987, arcade), puis a transformé le genre avec Street Fighter II: The World Warrior (1991, arcade sur CPS-1), suivi de Street Fighter II’: Champion Edition (1992, arcade sur CPS-1) et Super Street Fighter II (1993, arcade sur CPS-2).
+
+L’ère préquelle a pris forme avec Street Fighter Alpha / Street Fighter Zero (1995, arcade sur CPS-2), Street Fighter Alpha 2 (1996, arcade sur CPS-2) et Street Fighter Alpha 3 (1998, arcade sur CPS-2, PS1, Dreamcast). Ces jeux ont poussé la série vers des systèmes plus rapides, le air blocking, des rosters plus larges et une présentation plus stylisée liée aux années précédant Street Fighter II.
+
+Le changement majeur suivant est arrivé avec Street Fighter III: New Generation (1997, arcade sur CPS-3), puis Street Fighter III: 2nd Impact (1997, arcade sur CPS-3) et Street Fighter III: 3rd Strike (1999, arcade sur CPS-3, Dreamcast, PS2). Cette branche est devenue connue pour son animation fluide, le système de parry et un rythme plus technique centré sur le timing précis et le haut niveau de jeu.
+
+Capcom a ensuite reconstruit la série pour une nouvelle époque avec Street Fighter IV (2008, arcade ; 2009, PS3, Xbox 360), Super Street Fighter IV (2010, PS3, Xbox 360, 3DS) et Ultra Street Fighter IV (2014, PS3, Xbox 360, PS4). Ce renouveau a été suivi par Street Fighter V (2016, PS4, Windows) et ses mises à jour successives, qui ont maintenu la série active pendant une longue durée compétitive.
+
+La ligne moderne s’est poursuivie avec Street Fighter 6 (2023, PS4, PS5, Xbox Series X/S), ajoutant les mécaniques Drive, World Tour et une structure en ligne plus large tout en conservant le duel au cœur du jeu. À travers toutes ces périodes, Street Fighter se définit par Street Fighter II, les épisodes Alpha, Street Fighter III, Street Fighter IV, Street Fighter V et Street Fighter 6, ainsi que par la manière dont Capcom a sans cesse retravaillé le genre du jeu de combat à travers les générations arcade et console.</CustomColDescription>
+
+<CustomColDescription lang="es">Street Fighter es la serie de lucha de Capcom, construida alrededor de combates uno contra uno, inputs de movimientos especiales y un reparto mundial de artistas marciales. Comenzó con Street Fighter (1987, arcade), y luego transformó el género con Street Fighter II: The World Warrior (1991, arcade en CPS-1), seguido por Street Fighter II’: Champion Edition (1992, arcade en CPS-1) y Super Street Fighter II (1993, arcade en CPS-2).
+
+La era precuela tomó forma con Street Fighter Alpha / Street Fighter Zero (1995, arcade en CPS-2), Street Fighter Alpha 2 (1996, arcade en CPS-2) y Street Fighter Alpha 3 (1998, arcade en CPS-2, PS1, Dreamcast). Estos juegos empujaron la serie hacia sistemas más rápidos, air blocking, planteles más amplios y una presentación más estilizada ligada a los años anteriores a Street Fighter II.
+
+El siguiente gran cambio llegó con Street Fighter III: New Generation (1997, arcade en CPS-3), seguido por Street Fighter III: 2nd Impact (1997, arcade en CPS-3) y Street Fighter III: 3rd Strike (1999, arcade en CPS-3, Dreamcast, PS2). Esta rama se hizo conocida por su animación fluida, el sistema de parry y un ritmo más técnico centrado en la precisión y el juego de alto nivel.
+
+Capcom reconstruyó después la serie para una nueva era con Street Fighter IV (2008, arcade; 2009, PS3, Xbox 360), Super Street Fighter IV (2010, PS3, Xbox 360, 3DS) y Ultra Street Fighter IV (2014, PS3, Xbox 360, PS4). Ese renacimiento fue seguido por Street Fighter V (2016, PS4, Windows) y sus actualizaciones posteriores, que mantuvieron la serie activa durante una larga vida competitiva.
+
+La línea moderna continuó con Street Fighter 6 (2023, PS4, PS5, Xbox Series X/S), añadiendo mecánicas Drive, World Tour y una estructura online más amplia mientras mantenía intacto el duelo central. A través de todos estos periodos, Street Fighter queda definido por Street Fighter II, los juegos Alpha, Street Fighter III, Street Fighter IV, Street Fighter V y Street Fighter 6, junto con la constante reinvención del género de lucha por parte de Capcom a través de generaciones arcade y de consola.</CustomColDescription>
+
+<CustomColDescription lang="it">Street Fighter è la serie di picchiaduro di Capcom, costruita attorno a incontri uno contro uno, input di mosse speciali e a un cast mondiale di artisti marziali. Iniziň con Street Fighter (1987, arcade), poi trasformò il genere con Street Fighter II: The World Warrior (1991, arcade su CPS-1), seguito da Street Fighter II’: Champion Edition (1992, arcade su CPS-1) e Super Street Fighter II (1993, arcade su CPS-2).
+
+L’era prequel prese forma con Street Fighter Alpha / Street Fighter Zero (1995, arcade su CPS-2), Street Fighter Alpha 2 (1996, arcade su CPS-2) e Street Fighter Alpha 3 (1998, arcade su CPS-2, PS1, Dreamcast). Questi giochi spinsero la serie verso sistemi più rapidi, air blocking, roster più ampi e una presentazione più stilizzata legata agli anni precedenti a Street Fighter II.
+
+Il successivo grande cambiamento arrivò con Street Fighter III: New Generation (1997, arcade su CPS-3), poi Street Fighter III: 2nd Impact (1997, arcade su CPS-3) e Street Fighter III: 3rd Strike (1999, arcade su CPS-3, Dreamcast, PS2). Questo ramo divenne noto per l’animazione fluida, il sistema di parry e un ritmo più tecnico centrato su precisione e gioco di alto livello.
+
+Capcom ricostruì poi la serie per una nuova epoca con Street Fighter IV (2008, arcade; 2009, PS3, Xbox 360), Super Street Fighter IV (2010, PS3, Xbox 360, 3DS) e Ultra Street Fighter IV (2014, PS3, Xbox 360, PS4). Quel rilancio fu seguito da Street Fighter V (2016, PS4, Windows) e dai suoi aggiornamenti successivi, che mantennero la serie attiva per una lunga vita competitiva.
+
+La linea moderna è proseguita con Street Fighter 6 (2023, PS4, PS5, Xbox Series X/S), aggiungendo meccaniche Drive, World Tour e una struttura online più ampia pur mantenendo intatto il duello centrale. Attraverso tutti questi periodi, Street Fighter è definito da Street Fighter II, dai giochi Alpha, Street Fighter III, Street Fighter IV, Street Fighter V e Street Fighter 6, insieme al costante rinnovamento del genere dei picchiaduro da parte di Capcom tra generazioni arcade e console.</CustomColDescription>
+
+<CustomColDescription lang="pt">Street Fighter é a série de luta da Capcom, construída em torno de combates um contra um, inputs de golpes especiais e um elenco mundial de artistas marciais. Começou com Street Fighter (1987, arcade), e depois transformou o género com Street Fighter II: The World Warrior (1991, arcade em CPS-1), seguido por Street Fighter II’: Champion Edition (1992, arcade em CPS-1) e Super Street Fighter II (1993, arcade em CPS-2).
+
+A era prequela tomou forma com Street Fighter Alpha / Street Fighter Zero (1995, arcade em CPS-2), Street Fighter Alpha 2 (1996, arcade em CPS-2) e Street Fighter Alpha 3 (1998, arcade em CPS-2, PS1, Dreamcast). Estes jogos empurraram a série para sistemas mais rápidos, air blocking, plantéis maiores e uma apresentação mais estilizada ligada aos anos anteriores a Street Fighter II.
+
+A mudança seguinte mais importante chegou com Street Fighter III: New Generation (1997, arcade em CPS-3), depois Street Fighter III: 2nd Impact (1997, arcade em CPS-3) e Street Fighter III: 3rd Strike (1999, arcade em CPS-3, Dreamcast, PS2). Esta ramificação tornou-se conhecida pela animação fluida, pelo sistema de parry e por um ritmo mais técnico centrado em precisão e jogo de alto nível.
+
+A Capcom reconstruiu depois a série para uma nova era com Street Fighter IV (2008, arcade; 2009, PS3, Xbox 360), Super Street Fighter IV (2010, PS3, Xbox 360, 3DS) e Ultra Street Fighter IV (2014, PS3, Xbox 360, PS4). Esse renascimento foi seguido por Street Fighter V (2016, PS4, Windows) e pelas suas atualizações posteriores, que mantiveram a série ativa ao longo de uma longa vida competitiva.
+
+A linha moderna continuou com Street Fighter 6 (2023, PS4, PS5, Xbox Series X/S), acrescentando mecânicas Drive, World Tour e uma estrutura online mais ampla, mantendo intacto o duelo central. Ao longo de todos estes períodos, Street Fighter é definido por Street Fighter II, pelos jogos Alpha, Street Fighter III, Street Fighter IV, Street Fighter V e Street Fighter 6, juntamente com a constante reformulação do género de luta pela Capcom entre gerações arcade e de consola.</CustomColDescription>
+
+<CustomColDescription lang="de">Street Fighter ist Capcoms Prügelspielreihe, die auf Eins-gegen-eins-Kämpfen, Spezialmove-Eingaben und einer weltweiten Besetzung von Kampfkünstlern basiert. Sie begann mit Street Fighter (1987, Arcade) und veränderte dann das Genre mit Street Fighter II: The World Warrior (1991, Arcade auf CPS-1), gefolgt von Street Fighter II’: Champion Edition (1992, Arcade auf CPS-1) und Super Street Fighter II (1993, Arcade auf CPS-2).
+
+Die Prequel-Ära nahm mit Street Fighter Alpha / Street Fighter Zero (1995, Arcade auf CPS-2), Street Fighter Alpha 2 (1996, Arcade auf CPS-2) und Street Fighter Alpha 3 (1998, Arcade auf CPS-2, PS1, Dreamcast) Gestalt an. Diese Spiele entwickelten die Reihe in Richtung schnellerer Systeme, Air Blocking, größerer Kader und einer stilisierteren Präsentation weiter, die mit den Jahren vor Street Fighter II verbunden war.
+
+Der nächste große Wandel kam mit Street Fighter III: New Generation (1997, Arcade auf CPS-3), dann Street Fighter III: 2nd Impact (1997, Arcade auf CPS-3) und Street Fighter III: 3rd Strike (1999, Arcade auf CPS-3, Dreamcast, PS2). Dieser Zweig wurde für flüssige Animation, das Parry-System und einen technischeren Rhythmus bekannt, der auf präzisem Timing und Hochleistungs-Spiel basiert.
+
+Capcom baute die Reihe später für eine neue Ära mit Street Fighter IV (2008, Arcade; 2009, PS3, Xbox 360), Super Street Fighter IV (2010, PS3, Xbox 360, 3DS) und Ultra Street Fighter IV (2014, PS3, Xbox 360, PS4) neu auf. Auf diese Wiederbelebung folgte Street Fighter V (2016, PS4, Windows) mit seinen späteren Updates, die die Reihe über eine lange kompetitive Lebensdauer aktiv hielten.
+
+Die moderne Linie wurde mit Street Fighter 6 (2023, PS4, PS5, Xbox Series X/S) fortgesetzt, das Drive-Mechaniken, World Tour und eine breitere Online-Struktur hinzufügte, während das zentrale Duell erhalten blieb. Über all diese Phasen hinweg wird Street Fighter durch Street Fighter II, die Alpha-Spiele, Street Fighter III, Street Fighter IV, Street Fighter V und Street Fighter 6 definiert, zusammen mit Capcoms ständiger Neuerfindung des Fighting-Genres über Arcade- und Konsolengenerationen hinweg.</CustomColDescription>
+
+<CustomColDescription lang="ru">Street Fighter - это серия файтингов Capcom, построенная вокруг поединков один на один, ввода специальных приёмов и мирового состава мастеров боевых искусств. Она началась с Street Fighter (1987, arcade), а затем изменила жанр благодаря Street Fighter II: The World Warrior (1991, arcade на CPS-1), после чего последовали Street Fighter II’: Champion Edition (1992, arcade на CPS-1) и Super Street Fighter II (1993, arcade на CPS-2).
+
+Эпоха приквелов оформилась с Street Fighter Alpha / Street Fighter Zero (1995, arcade на CPS-2), Street Fighter Alpha 2 (1996, arcade на CPS-2) и Street Fighter Alpha 3 (1998, arcade на CPS-2, PS1, Dreamcast). Эти игры направили серию в сторону более быстрых систем, air blocking, более широких ростеров и более стилизованной подачи, связанной с годами до Street Fighter II.
+
+Следующий крупный сдвиг пришёл с Street Fighter III: New Generation (1997, arcade на CPS-3), затем Street Fighter III: 2nd Impact (1997, arcade на CPS-3) и Street Fighter III: 3rd Strike (1999, arcade на CPS-3, Dreamcast, PS2). Эта ветка стала известна плавной анимацией, системой parry и более техническим ритмом, основанным на точном тайминге и высокоуровневой игре.
+
+Позже Capcom заново выстроила серию для новой эпохи с Street Fighter IV (2008, arcade; 2009, PS3, Xbox 360), Super Street Fighter IV (2010, PS3, Xbox 360, 3DS) и Ultra Street Fighter IV (2014, PS3, Xbox 360, PS4). За этим возрождением последовали Street Fighter V (2016, PS4, Windows) и его поздние обновления, которые поддерживали серию активной на протяжении долгой соревновательной жизни.
+
+Современная линия продолжилась в Street Fighter 6 (2023, PS4, PS5, Xbox Series X/S), добавив Drive-механики, World Tour и более широкую онлайн-структуру, сохранив при этом центральную дуэльную основу. Через все эти периоды Street Fighter определяется Street Fighter II, играми Alpha, Street Fighter III, Street Fighter IV, Street Fighter V и Street Fighter 6, а также постоянным переосмыслением жанра файтингов со стороны Capcom через поколения arcade и домашних консолей.</CustomColDescription>
+
+<CustomColDescription lang="pl">Street Fighter to seria bijatyk Capcom, zbudowana wokół pojedynków jeden na jednego, wykonywania specjalnych ruchów i światowej obsady wojowników sztuk walki. Zaczęła się od Street Fighter (1987, arcade), a następnie odmieniła gatunek dzięki Street Fighter II: The World Warrior (1991, arcade na CPS-1), po którym przyszły Street Fighter II’: Champion Edition (1992, arcade na CPS-1) i Super Street Fighter II (1993, arcade na CPS-2).
+
+Era prequelowa nabrała kształtu wraz z Street Fighter Alpha / Street Fighter Zero (1995, arcade na CPS-2), Street Fighter Alpha 2 (1996, arcade na CPS-2) i Street Fighter Alpha 3 (1998, arcade na CPS-2, PS1, Dreamcast). Gry te popchnęły serię w stronę szybszych systemów, air blockingu, większych rosterów i bardziej stylizowanej oprawy związanej z okresem poprzedzającym Street Fighter II.
+
+Kolejna wielka zmiana nadeszła wraz z Street Fighter III: New Generation (1997, arcade na CPS-3), następnie Street Fighter III: 2nd Impact (1997, arcade na CPS-3) i Street Fighter III: 3rd Strike (1999, arcade na CPS-3, Dreamcast, PS2). Ta gałąź zasłynęła z płynnej animacji, systemu parry i bardziej technicznego rytmu opartego na precyzyjnym timingu oraz grze na wysokim poziomie.
+
+Capcom później przebudowało serię na nową erę dzięki Street Fighter IV (2008, arcade; 2009, PS3, Xbox 360), Super Street Fighter IV (2010, PS3, Xbox 360, 3DS) i Ultra Street Fighter IV (2014, PS3, Xbox 360, PS4). Po tym odrodzeniu przyszło Street Fighter V (2016, PS4, Windows) wraz z późniejszymi aktualizacjami, które utrzymywały serię aktywną przez długie życie turniejowe.
+
+Nowoczesna linia była kontynuowana przez Street Fighter 6 (2023, PS4, PS5, Xbox Series X/S), dodające mechaniki Drive, World Tour i szerszą strukturę online przy zachowaniu centralnego pojedynku. Przez wszystkie te okresy Street Fighter definiują Street Fighter II, gry Alpha, Street Fighter III, Street Fighter IV, Street Fighter V i Street Fighter 6, a także ciągłe przebudowywanie gatunku bijatyk przez Capcom na przestrzeni generacji arcade i konsol.</CustomColDescription>
+
+<CustomColDescription lang="ja">Street Fighterは、1対1の対戦、必殺技コマンド入力、そして世界各地の格闘家たちによる幅広いキャストを軸にしたCapcomの対戦格闘シリーズです。Street Fighter (1987, arcade) から始まり、その後は Street Fighter II: The World Warrior (1991, arcade on CPS-1) によってジャンルそのものを大きく変えました。続いて Street Fighter II’: Champion Edition (1992, arcade on CPS-1) と Super Street Fighter II (1993, arcade on CPS-2) が続きました。
+
+前日譚的な流れは、Street Fighter Alpha / Street Fighter Zero (1995, arcade on CPS-2)、Street Fighter Alpha 2 (1996, arcade on CPS-2)、Street Fighter Alpha 3 (1998, arcade on CPS-2, PS1, Dreamcast) によって形作られました。これらの作品は、より高速なシステム、air blocking、より大きなロスター、そして Street Fighter II 以前の時代に結びついた、よりスタイライズされた演出へとシリーズを押し進めました。
+
+次の大きな転換点は Street Fighter III: New Generation (1997, arcade on CPS-3) で、その後に Street Fighter III: 2nd Impact (1997, arcade on CPS-3) と Street Fighter III: 3rd Strike (1999, arcade on CPS-3, Dreamcast, PS2) が続きました。この系統は、滑らかなアニメーション、parryシステム、そして精密なタイミングと高水準のプレイを中心にした、よりテクニカルなリズムで知られるようになりました。
+
+その後、Capcomは新しい時代に向けて Street Fighter IV (2008, arcade; 2009, PS3, Xbox 360)、Super Street Fighter IV (2010, PS3, Xbox 360, 3DS)、Ultra Street Fighter IV (2014, PS3, Xbox 360, PS4) によってシリーズを再構築しました。この復活の後には Street Fighter V (2016, PS4, Windows) と、その後のアップデート群が続き、シリーズは長い競技寿命を保ちました。
+
+現代の本流は Street Fighter 6 (2023, PS4, PS5, Xbox Series X/S) へ続き、Driveシステム、World Tour、より広いオンライン構造を加えながらも、対戦の中心となるデュエル性は維持されました。こうしたすべての時代を通じて、Street Fighterは Street Fighter II、Alphaシリーズ、Street Fighter III、Street Fighter IV、Street Fighter V、Street Fighter 6、そしてCapcomがアーケードと家庭用機の世代を超えて格闘ゲームというジャンルを繰り返し作り直してきたことによって特徴づけられています。</CustomColDescription>
+
+</variables>
+</theme>

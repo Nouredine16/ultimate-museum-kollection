@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Crusader</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Origin Systems</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Crusader is a small action game series launched by Origin Systems in 1995. It is mainly remembered for its isometric shooting, destructible environments, dystopian science-fiction setting, and the Silencer hero fighting against the WEC regime.
+
+The series began with Crusader: No Remorse on MS-DOS, later also adapted to PlayStation and Sega Saturn, then continued with Crusader: No Regret on MS-DOS. The original remains the key entry, while No Regret is the main follow-up and is often seen as a direct extension of the same formula rather than a major reinvention.</CustomColDescription>
+
+<CustomColDescription lang="pl">Crusader to niewielka seria gier akcji zapoczątkowana przez Origin Systems w 1995 roku. Jest głównie pamiętana za izometryczną strzelaninę, zniszczalne otoczenie, dystopijny świat science-fiction i bohatera Silencera walczącego z reżimem WEC.
+
+Seria zaczęła się od Crusader: No Remorse na MS-DOS, później także przeniesionego na PlayStation i Sega Saturn, a następnie była kontynuowana przez Crusader: No Regret na MS-DOS. Oryginał pozostaje najważniejszą odsłoną, podczas gdy No Regret jest główną kontynuacją i często bywa postrzegane jako bezpośrednie rozwinięcie tej samej formuły, a nie duża przebudowa.</CustomColDescription>
+
+<CustomColDescription lang="ru">Crusader - это небольшая серия экшен-игр, начатая Origin Systems в 1995 году. Она в основном запомнилась изометрической стрельбой, разрушаемым окружением, антиутопическим научно-фантастическим миром и героем Silencer, сражающимся против режима WEC.
+
+Серия началась с Crusader: No Remorse на MS-DOS, позже также портированной на PlayStation и Sega Saturn, а затем продолжилась Crusader: No Regret на MS-DOS. Оригинальная игра остаётся ключевой частью серии, тогда как No Regret является главным продолжением и часто воспринимается как прямое развитие той же формулы, а не как серьёзное переосмысление.</CustomColDescription>
+
+<CustomColDescription lang="es">Crusader es una pequeña serie de juegos de acción lanzada por Origin Systems en 1995. Se recuerda sobre todo por sus disparos isométricos, sus escenarios destructibles, su ambientación distópica de ciencia ficción y el héroe Silencer luchando contra el régimen WEC.
+
+La serie comenzó con Crusader: No Remorse en MS-DOS, más tarde también adaptado a PlayStation y Sega Saturn, y después continuó con Crusader: No Regret en MS-DOS. El original sigue siendo la entrega clave, mientras que No Regret es la continuación principal y suele verse como una extensión directa de la misma fórmula más que como una gran reinvención.</CustomColDescription>
+
+<CustomColDescription lang="de">Crusader ist eine kleine Actionspiel-Reihe, die 1995 von Origin Systems gestartet wurde. Sie wird vor allem für ihr isometrisches Schießen, zerstörbare Umgebungen, ihr dystopisches Science-Fiction-Setting und den Helden Silencer im Kampf gegen das WEC-Regime in Erinnerung behalten.
+
+Die Reihe begann mit Crusader: No Remorse für MS-DOS, später auch umgesetzt für PlayStation und Sega Saturn, und wurde dann mit Crusader: No Regret für MS-DOS fortgesetzt. Das Original bleibt der wichtigste Teil, während No Regret die Hauptfortsetzung ist und oft eher als direkte Erweiterung derselben Formel denn als große Neuerfindung gesehen wird.</CustomColDescription>
+
+<CustomColDescription lang="fr">Crusader est une petite série de jeux d’action lancée par Origin Systems en 1995. Elle est surtout retenue pour son tir en vue isométrique, ses décors destructibles, son univers dystopique de science-fiction et le héros Silencer en lutte contre le régime WEC.
+
+La série débute avec Crusader: No Remorse sur MS-DOS, plus tard aussi adapté sur PlayStation et Sega Saturn, puis continue avec Crusader: No Regret sur MS-DOS. L’original reste l’épisode clé, tandis que No Regret est la suite principale et reste souvent perçu comme un prolongement direct de la même formule plutôt qu’une grande réinvention.</CustomColDescription>
+
+<CustomColDescription lang="it">Crusader è una piccola serie di giochi d’azione lanciata da Origin Systems nel 1995. È ricordata soprattutto per gli scontri a fuoco isometrici, gli ambienti distruttibili, l’ambientazione fantascientifica distopica e l’eroe Silencer in lotta contro il regime WEC.
+
+La serie iniziò con Crusader: No Remorse su MS-DOS, poi adattato anche su PlayStation e Sega Saturn, e proseguì con Crusader: No Regret su MS-DOS. L’originale resta il capitolo chiave, mentre No Regret è il seguito principale ed è spesso visto come un’estensione diretta della stessa formula più che come una grande reinvenzione.</CustomColDescription>
+
+<CustomColDescription lang="pt">Crusader é uma pequena série de jogos de ação lançada pela Origin Systems em 1995. É sobretudo lembrada pelo seu tiroteio isométrico, pelos ambientes destrutíveis, pelo cenário distópico de ficção científica e pelo herói Silencer a lutar contra o regime WEC.
+
+A série começou com Crusader: No Remorse em MS-DOS, mais tarde também adaptado para PlayStation e Sega Saturn, e continuou com Crusader: No Regret em MS-DOS. O original continua a ser a entrada-chave, enquanto No Regret é a principal continuação e é muitas vezes visto como uma extensão direta da mesma fórmula, e não como uma grande reinvenção.</CustomColDescription>
+
+<CustomColDescription lang="nl">Crusader is een kleine actiegamereeks die in 1995 door Origin Systems werd gelanceerd. De reeks wordt vooral herinnerd om isometrisch schieten, vernietigbare omgevingen, een dystopische sciencefictionsetting en de held Silencer die tegen het WEC-regime vecht.
+
+De reeks begon met Crusader: No Remorse op MS-DOS, later ook overgezet naar PlayStation en Sega Saturn, en ging daarna verder met Crusader: No Regret op MS-DOS. Het origineel blijft de belangrijkste titel, terwijl No Regret het hoofdvervolg is en vaak wordt gezien als een directe uitbreiding van dezelfde formule in plaats van een grote heruitvinding.</CustomColDescription>
+
+<CustomColDescription lang="ja">Crusaderは、1995年にOrigin Systemsが始めた小規模なアクションゲームシリーズです。アイソメトリック視点の銃撃戦、破壊可能な環境、ディストピア的なsf世界観、そしてWEC体制に立ち向かうSilencerという主人公で主に知られています。
+
+シリーズはMS-DOSのCrusader: No Remorseから始まり、その後PlayStationとSega Saturnにも移植され、さらにMS-DOSのCrusader: No Regretへと続きました。初代作品はいまもシリーズの中心作であり、No Regretは主要な続編ですが、大きな再発明というよりは同じ基本形を直接拡張した作品として見られることが多いです。</CustomColDescription>
+
+</variables>
+</theme>

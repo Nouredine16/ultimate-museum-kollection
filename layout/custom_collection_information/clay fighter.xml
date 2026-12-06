@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>ClayFighter</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Interplay</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>ClayFighter is a fighting game family launched by Interplay in 1993. It is known for its clay-animated character designs, parody of Street Fighter and Mortal Kombat, and a deliberately comic tone instead of straight martial arts seriousness.
+
+The series began with ClayFighter on Super Nintendo and Mega Drive, followed by ClayFighter 2: Judgment Clay on Super Nintendo and Mega Drive, then ClayFighter 63⅓ on Nintendo 64 and the updated ClayFighter: Sculptor’s Cut in 1998. The original remains the key entry, while Sculptor’s Cut is especially notable for its Blockbuster rental-only release and rarity.</CustomColDescription>
+
+<CustomColDescription lang="pl">ClayFighter to rodzina bijatyk zapoczątkowana przez Interplay w 1993 roku. Jest znana z postaci stylizowanych na gliniane animacje, parodiowania Street Fighter i Mortal Kombat oraz celowo komediowego tonu zamiast poważnego klimatu sztuk walki.
+
+Seria zaczęła się od ClayFighter na Super Nintendo i Mega Drive, po czym pojawiło się ClayFighter 2: Judgment Clay na Super Nintendo i Mega Drive, następnie ClayFighter 63⅓ na Nintendo 64 oraz ulepszone ClayFighter: Sculptor’s Cut w 1998 roku. Oryginał pozostaje najważniejszą odsłoną, a Sculptor’s Cut jest szczególnie znane z dystrybucji wyłącznie przez wypożyczalnie Blockbuster i swojej rzadkości.</CustomColDescription>
+
+<CustomColDescription lang="ru">ClayFighter - это семейство файтингов, начатое Interplay в 1993 году. Серия известна своими персонажами в стиле пластилиновой анимации, пародией на Street Fighter и Mortal Kombat, а также намеренно комедийным тоном вместо серьёзной атмосферы боевых искусств.
+
+Серия началась с ClayFighter на Super Nintendo и Mega Drive, затем вышла ClayFighter 2: Judgment Clay на Super Nintendo и Mega Drive, после чего появились ClayFighter 63⅓ на Nintendo 64 и обновлённая версия ClayFighter: Sculptor’s Cut в 1998 году. Оригинальная игра остаётся ключевой частью серии, а Sculptor’s Cut особенно известна своим прокатным эксклюзивом для Blockbuster и редкостью.</CustomColDescription>
+
+<CustomColDescription lang="es">ClayFighter es una familia de juegos de lucha lanzada por Interplay en 1993. Es conocida por sus personajes con aspecto de animación en plastilina, su parodia de Street Fighter y Mortal Kombat, y un tono deliberadamente cómico en lugar de la seriedad habitual de las artes marciales.
+
+La serie comenzó con ClayFighter en Super Nintendo y Mega Drive, seguida por ClayFighter 2: Judgment Clay en Super Nintendo y Mega Drive, luego ClayFighter 63⅓ en Nintendo 64 y la versión ampliada ClayFighter: Sculptor’s Cut en 1998. El original sigue siendo la entrega clave, mientras que Sculptor’s Cut destaca especialmente por su lanzamiento exclusivo para alquiler en Blockbuster y por su rareza.</CustomColDescription>
+
+<CustomColDescription lang="de">ClayFighter ist eine Kampfspiel-Reihe, die 1993 von Interplay gestartet wurde. Sie ist bekannt für ihre Figuren im Stil von Knetanimationsfilmen, ihre Parodie auf Street Fighter und Mortal Kombat und einen bewusst komischen Ton statt ernster Martial-Arts-Atmosphäre.
+
+Die Reihe begann mit ClayFighter für Super Nintendo und Mega Drive, gefolgt von ClayFighter 2: Judgment Clay für Super Nintendo und Mega Drive, dann ClayFighter 63⅓ für Nintendo 64 und der erweiterten Fassung ClayFighter: Sculptor’s Cut im Jahr 1998. Das Original bleibt der wichtigste Teil, während Sculptor’s Cut besonders für seine exklusive Blockbuster-Verleihveröffentlichung und seine Seltenheit bekannt ist.</CustomColDescription>
+
+<CustomColDescription lang="fr">ClayFighter est une famille de jeux de combat lancée par Interplay en 1993. Elle est connue pour ses personnages en style animation en pâte à modeler, sa parodie de Street Fighter et Mortal Kombat, et son ton volontairement comique plutôt qu’un esprit sérieux d’arts martiaux.
+
+La série débute avec ClayFighter sur Super Nintendo et Mega Drive, suivie de ClayFighter 2: Judgment Clay sur Super Nintendo et Mega Drive, puis de ClayFighter 63⅓ sur Nintendo 64 et de la version enrichie ClayFighter: Sculptor’s Cut en 1998. L’original reste l’épisode clé, tandis que Sculptor’s Cut est surtout connu pour sa sortie uniquement en location chez Blockbuster et pour sa rareté.</CustomColDescription>
+
+<CustomColDescription lang="it">ClayFighter è una famiglia di giochi di combattimento lanciata da Interplay nel 1993. È nota per i suoi personaggi in stile animazione d’argilla, per la parodia di Street Fighter e Mortal Kombat e per un tono volutamente comico invece della solita serietà marziale.
+
+La serie iniziò con ClayFighter su Super Nintendo e Mega Drive, seguita da ClayFighter 2: Judgment Clay su Super Nintendo e Mega Drive, poi da ClayFighter 63⅓ su Nintendo 64 e dalla versione aggiornata ClayFighter: Sculptor’s Cut nel 1998. L’originale resta il capitolo chiave, mentre Sculptor’s Cut è particolarmente nota per la distribuzione esclusiva a noleggio da Blockbuster e per la sua rarità.</CustomColDescription>
+
+<CustomColDescription lang="pt">ClayFighter é uma família de jogos de luta lançada pela Interplay em 1993. É conhecida pelas suas personagens em estilo de animação de barro, pela paródia a Street Fighter e Mortal Kombat, e por um tom deliberadamente cómico em vez de uma abordagem séria às artes marciais.
+
+A série começou com ClayFighter na Super Nintendo e Mega Drive, seguida por ClayFighter 2: Judgment Clay na Super Nintendo e Mega Drive, depois ClayFighter 63⅓ na Nintendo 64 e a versão atualizada ClayFighter: Sculptor’s Cut em 1998. O original continua a ser a entrada-chave, enquanto Sculptor’s Cut é especialmente notável pelo seu lançamento exclusivo para aluguer na Blockbuster e pela sua raridade.</CustomColDescription>
+
+<CustomColDescription lang="nl">ClayFighter is een vechtgamereeks die in 1993 door Interplay werd gelanceerd. De reeks staat bekend om haar personages in kleianimatiestijl, haar parodie op Street Fighter en Mortal Kombat, en een bewust komische toon in plaats van serieuze vechtsportstijl.
+
+De reeks begon met ClayFighter op Super Nintendo en Mega Drive, gevolgd door ClayFighter 2: Judgment Clay op Super Nintendo en Mega Drive, daarna ClayFighter 63⅓ op Nintendo 64 en de bijgewerkte versie ClayFighter: Sculptor’s Cut in 1998. Het origineel blijft de belangrijkste titel, terwijl Sculptor’s Cut vooral bekendstaat om zijn exclusieve Blockbuster-verhuuruitgave en zeldzaamheid.</CustomColDescription>
+
+<CustomColDescription lang="ja">ClayFighterは、1993年にInterplayが始めた対戦格闘ゲームシリーズです。クレイアニメ風のキャラクターデザイン、Street FighterやMortal Kombatのパロディ性、そして武術ものの真面目さよりも意図的にコミカルな作風で知られています。
+
+シリーズはSuper NintendoとMega DriveのClayFighterから始まり、その後Super NintendoとMega DriveのClayFighter 2: Judgment Clay、Nintendo 64のClayFighter 63⅓、そして1998年の改良版ClayFighter: Sculptor’s Cutへと続きました。初代作品はいまもシリーズの中心作であり、Sculptor’s CutはBlockbuster限定レンタル作品だったことと希少性で特に有名です。</CustomColDescription>
+
+</variables>
+</theme>

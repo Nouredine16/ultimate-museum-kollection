@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Board Games</CustomColName>
+
+<CustomColReleaseDate>1978</CustomColReleaseDate>
+
+<CustomColManufacturer>Various</CustomColManufacturer>
+
+<CustomColRegion>wr</CustomColRegion>
+
+<CustomColDescription>Board Games is a broad video game collection based on classic tabletop games rather than a single franchise, spanning home computers, consoles, and portable systems across several decades.
+
+The collection is especially associated with digital adaptations of major licensed titles such as Monopoly, Risk, Clue, Scrabble, and chess compilations, from early computer releases to later multi-game packages like Ultimate Board Game Collection on Wii, PlayStation 2, and PlayStation 3. Rather than following one developer or series, it represents the long history of board game adaptations in video game form.</CustomColDescription>
+
+<CustomColDescription lang="pl">Board Games to szeroka kolekcja gier wideo opartych na klasycznych grach planszowych, a nie na jednej konkretnej serii, obejmująca komputery domowe, konsole i urządzenia przenośne na przestrzeni kilku dekad.
+
+Kolekcja jest szczególnie kojarzona z cyfrowymi adaptacjami znanych tytułów licencyjnych, takich jak Monopoly, Risk, Clue, Scrabble oraz różne kompilacje szachowe, od wczesnych wydań komputerowych po późniejsze zestawy wielogrowe, jak Ultimate Board Game Collection na Wii, PlayStation 2 i PlayStation 3. Zamiast jednej serii lub jednego studia, reprezentuje długą historię adaptacji gier planszowych w formie gier wideo.</CustomColDescription>
+
+<CustomColDescription lang="ru">Board Games - это широкая коллекция видеоигр, основанных на классических настольных играх, а не на одной конкретной франшизе, охватывающая домашние компьютеры, консоли и портативные системы на протяжении нескольких десятилетий.
+
+Коллекция особенно связана с цифровыми адаптациями известных лицензированных игр, таких как Monopoly, Risk, Clue, Scrabble и различные шахматные сборники, от ранних компьютерных версий до более поздних многосборников вроде Ultimate Board Game Collection для Wii, PlayStation 2 и PlayStation 3. Вместо одной серии или одного разработчика она представляет долгую историю переноса настольных игр в видеоигровую форму.</CustomColDescription>
+
+<CustomColDescription lang="es">Board Games es una amplia colección de videojuegos basada en juegos de mesa clásicos más que en una sola franquicia, abarcando ordenadores domésticos, consolas y sistemas portátiles a lo largo de varias décadas.
+
+La colección se asocia especialmente con adaptaciones digitales de grandes títulos con licencia como Monopoly, Risk, Clue, Scrabble y recopilaciones de ajedrez, desde los primeros lanzamientos para ordenador hasta paquetes posteriores como Ultimate Board Game Collection en Wii, PlayStation 2 y PlayStation 3. Más que seguir a un solo desarrollador o serie, representa la larga historia de las adaptaciones de juegos de mesa al formato de videojuego.</CustomColDescription>
+
+<CustomColDescription lang="de">Board Games ist eine breite videospielsammlung auf basis klassischer brettspiele und nicht einer einzelnen franchise, die heimcomputer, konsolen und handheld-systeme über mehrere jahrzehnte hinweg umfasst.
+
+Die sammlung wird besonders mit digitalen umsetzungen bekannter lizenztitel wie Monopoly, Risk, Clue, Scrabble und schachsammlungen verbunden, von frühen computerveröffentlichungen bis zu späteren mehrspielesammlungen wie Ultimate Board Game Collection für Wii, PlayStation 2 und PlayStation 3. Statt einer einzigen reihe oder eines einzelnen entwicklers steht sie für die lange geschichte von brettspiel-adaptionen als videospiele.</CustomColDescription>
+
+<CustomColDescription lang="fr">Board Games est une vaste collection de jeux vidéo basée sur les jeux de société classiques plutôt que sur une seule franchise, couvrant les micro-ordinateurs, les consoles et les systèmes portables sur plusieurs décennies.
+
+La collection est surtout associée aux adaptations numériques de grandes licences comme Monopoly, Risk, Clue, Scrabble et diverses compilations d’échecs, depuis les premières versions sur ordinateur jusqu’aux compilations plus tardives comme Ultimate Board Game Collection sur Wii, PlayStation 2 et PlayStation 3. Plutôt que de suivre une seule série ou un seul développeur, elle représente la longue histoire des adaptations de jeux de société en jeux vidéo.</CustomColDescription>
+
+<CustomColDescription lang="it">Board Games è un'ampia raccolta di videogiochi basata sui classici giochi da tavolo più che su una singola serie, e abbraccia computer domestici, console e sistemi portatili nel corso di diversi decenni.
+
+La raccolta è particolarmente associata agli adattamenti digitali di grandi titoli su licenza come Monopoly, Risk, Clue, Scrabble e varie raccolte di scacchi, dalle prime uscite per computer fino ai pacchetti successivi come Ultimate Board Game Collection su Wii, PlayStation 2 e PlayStation 3. Più che seguire un solo sviluppatore o una sola serie, rappresenta la lunga storia delle conversioni videoludiche dei giochi da tavolo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Board Games é uma ampla coleção de videojogos baseada em jogos de tabuleiro clássicos, e não numa única franquia, abrangendo computadores domésticos, consoles e sistemas portáteis ao longo de várias décadas.
+
+A coleção está especialmente associada a adaptações digitais de grandes títulos licenciados como Monopoly, Risk, Clue, Scrabble e compilações de xadrez, desde os primeiros lançamentos para computador até pacotes posteriores como Ultimate Board Game Collection no Wii, PlayStation 2 e PlayStation 3. Em vez de seguir um único desenvolvedor ou série, representa a longa história das adaptações de jogos de tabuleiro para o formato de videojogo.</CustomColDescription>
+
+<CustomColDescription lang="nl">Board Games is een brede videogamecollectie gebaseerd op klassieke bordspellen in plaats van op één enkele franchise, en omvat homecomputers, consoles en draagbare systemen over meerdere decennia.
+
+De collectie wordt vooral geassocieerd met digitale adaptaties van grote gelicentieerde titels zoals Monopoly, Risk, Clue, Scrabble en schaakcompilaties, van vroege computerreleases tot latere verzamelpakketten zoals Ultimate Board Game Collection op Wii, PlayStation 2 en PlayStation 3. In plaats van één ontwikkelaar of reeks te volgen, vertegenwoordigt ze de lange geschiedenis van bordspeladaptaties in videogamevorm.</CustomColDescription>
+
+<CustomColDescription lang="ja">Board Gamesは、単一のシリーズではなく、古典的なボードゲームをもとにした幅広いゲームコレクションであり、数十年にわたって家庭用パソコン、家庭用ゲーム機、携帯機に展開されてきました。
+
+このコレクションは、Monopoly、Risk、Clue、Scrabble、そしてチェス系コンピレーションのような有名ライセンス作品のデジタル版と特に結びついており、初期のpc作品から、wii、playstation 2、playstation 3のUltimate Board Game Collectionのような後年の複数収録タイトルまで含まれます。ひとつの開発会社やシリーズに属するのではなく、ボードゲームをビデオゲーム化してきた長い歴史そのものを表すコレクションです。</CustomColDescription>
+
+</variables>
+</theme>

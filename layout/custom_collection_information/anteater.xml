@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Anteater</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>Tago Electronics</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Anteater is an arcade game developed by Tago Electronics and released in 1982, with distribution handled by Sega in some regions.
+
+Originally designed for arcades, the game was later ported to systems such as the Atari 2600, where players control an anteater extending its tongue through maze-like tunnels to capture ants while avoiding enemies. It remains a standalone title representative of early 1980s arcade design.</CustomColDescription>
+
+<CustomColDescription lang="pl">Anteater to gra arcade opracowana przez Tago Electronics i wydana w 1982 roku, dystrybuowana w niektórych regionach przez Segę.
+
+Pierwotnie zaprojektowana dla salonów arcade, gra została później przeniesiona na systemy takie jak Atari 2600, gdzie gracz steruje mrówkojadem, który wysuwa język przez labirynty w celu łapania mrówek, unikając przeciwników. Jest to samodzielny tytuł reprezentujący gry arcade z początku lat 80.</CustomColDescription>
+
+<CustomColDescription lang="ru">Anteater — это аркадная игра, разработанная компанией Tago Electronics и выпущенная в 1982 году, с распространением в некоторых регионах компанией Sega.
+
+Изначально созданная для аркадных автоматов, игра позже была портирована на такие системы, как Atari 2600, где игрок управляет муравьедом, вытягивающим язык через лабиринты для ловли муравьёв, избегая врагов. Это самостоятельный проект, представляющий ранний стиль аркадных игр 1980-х годов.</CustomColDescription>
+
+<CustomColDescription lang="es">Anteater es un juego arcade desarrollado por Tago Electronics y lanzado en 1982, con distribución a cargo de Sega en algunas regiones.
+
+Originalmente diseñado para máquinas recreativas, el juego fue posteriormente adaptado a sistemas como Atari 2600, donde el jugador controla a un oso hormiguero que extiende su lengua a través de túneles en forma de laberinto para capturar hormigas evitando enemigos. Es un título independiente representativo del diseño arcade de principios de los años 80.</CustomColDescription>
+
+<CustomColDescription lang="de">Anteater ist ein Arcade-Spiel, das von Tago Electronics entwickelt und 1982 veröffentlicht wurde und in einigen Regionen von Sega vertrieben wurde.
+
+Ursprünglich für Spielhallen entwickelt, wurde das Spiel später auf Systeme wie Atari 2600 portiert, bei dem der Spieler einen Ameisenbären steuert, der seine Zunge durch labyrinthartige Tunnel streckt, um Ameisen zu fangen und Gegnern auszuweichen. Es ist ein eigenständiger Titel, der das frühe Arcade-Design der 1980er Jahre repräsentiert.</CustomColDescription>
+
+<CustomColDescription lang="fr">Anteater est un jeu d’arcade développé par Tago Electronics et sorti en 1982, avec une distribution assurée par Sega dans certaines régions.
+
+Conçu à l’origine pour les salles d’arcade, le jeu a ensuite été adapté sur des systèmes comme l’Atari 2600, où le joueur contrôle un fourmilier qui étend sa langue à travers des tunnels en forme de labyrinthe pour attraper des fourmis tout en évitant les ennemis. Il s’agit d’un titre autonome représentatif des jeux d’arcade du début des années 1980.</CustomColDescription>
+
+<CustomColDescription lang="it">Anteater è un gioco arcade sviluppato da Tago Electronics e pubblicato nel 1982, con distribuzione affidata a Sega in alcune regioni.
+
+Originariamente progettato per le sale giochi, il titolo è stato successivamente convertito su sistemi come Atari 2600, dove il giocatore controlla un formichiere che estende la lingua attraverso tunnel a labirinto per catturare le formiche evitando i nemici. È un titolo standalone rappresentativo dei giochi arcade dei primi anni '80.</CustomColDescription>
+
+<CustomColDescription lang="pt">Anteater é um jogo arcade desenvolvido pela Tago Electronics e lançado em 1982, com distribuição assegurada pela Sega em algumas regiões.
+
+Originalmente concebido para arcades, o jogo foi posteriormente adaptado para sistemas como o Atari 2600, onde o jogador controla um tamanduá que estende a língua através de túneis em forma de labirinto para capturar formigas enquanto evita inimigos. Trata-se de um título independente representativo do design arcade do início dos anos 80.</CustomColDescription>
+
+<CustomColDescription lang="nl">Anteater is een arcadespel ontwikkeld door Tago Electronics en uitgebracht in 1982, met distributie door Sega in sommige regio’s.
+
+Oorspronkelijk ontworpen voor speelhallen, werd het spel later geport naar systemen zoals de Atari 2600, waarbij de speler een miereneter bestuurt die zijn tong door doolhofachtige tunnels steekt om mieren te vangen terwijl vijanden worden vermeden. Het is een standalone titel die het vroege arcade-ontwerp van de jaren 80 vertegenwoordigt.</CustomColDescription>
+
+<CustomColDescription lang="ja">Anteaterは、Tago Electronicsによって開発され、1982年に発売されたアーケードゲームで、一部地域ではSegaが流通を担当しました。
+
+本作はアーケード向けに開発された作品で、その後Atari 2600などに移植されました。プレイヤーはアリクイを操作し、迷路状のトンネルに舌を伸ばしてアリを捕まえながら敵を避けるゲームです。1980年代初期のアーケードゲームを代表する単独タイトルです。</CustomColDescription>
+
+</variables>
+</theme>

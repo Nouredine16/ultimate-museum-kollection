@@ -1,0 +1,445 @@
+<theme>
+<formatVersion>7</formatVersion>
+
+<view name="system">
+
+	<!-- =========== -->
+	<!-- SYSTEL LOGO -->
+	<!-- =========== -->
+	<container name="FrameContainer">
+		<origin>0.5 0.5</origin>
+		<size>0.290104 0.170370</size>
+		<zIndex>3</zIndex>
+
+		<!-- Logo Background -->
+		<image name="LogoBackground">
+			<origin>0.5 0.5</origin>
+			<pos>0.5 0.5</pos>
+			<size>1 1</size>
+			<path>${themePath}/art/ui/element/black.png</path>
+			<padding>0.015444 0.023810 0.015444 0.023810</padding>
+			<roundCorners>0.030</roundCorners>
+			<opacity>${var_LogoBackgroundOpaActivate}</opacity>
+			<zIndex>1</zIndex>
+		</image>
+
+		<!-- Logo Frame -->
+		<ninepatch name="Frame">
+			<path>${themePath}/art/ui/element/frame.png</path>
+			<pos>0 0</pos>
+			<size>1 1</size>
+			<linearSmooth>true</linearSmooth>
+			<zIndex>2</zIndex>
+		</ninepatch>
+	</container>
+
+
+	<carousel name="systemcarousel">
+		<origin>0.5 0.5</origin>
+		<type ifSubset="systemview:system_single_v">vertical</type>
+		<type ifSubset="systemview:system_single_h">horizontal</type>
+		<defaultTransition>fade & slide</defaultTransition>
+		<size>0.27 0.127</size>
+		<logoSize>0.26 0.127</logoSize>
+		<logoScale>1</logoScale>
+		<maxLogoCount>1</maxLogoCount>
+		<logoAlignment>center</logoAlignment>
+		<systemInfoDelay>0</systemInfoDelay>
+		<color>00000000</color>
+		<minLogoOpacity>1</minLogoOpacity>
+		<zIndex>4</zIndex>
+	
+		<itemTemplate>
+			<container>
+				<image name="LogoSystem" pos="0.5 0.5" origin="0.5 0.5" maxSize="1" padding="0 0">
+					<linearSmooth>true</linearSmooth>
+					<path>firstfile(
+									"${themePath}/art/system/logo/"            + {system:theme} + "-${NeoGeoMVS}.svg",
+									"${themePath}/art/system/logo/"            + {system:theme} + "-${region}-w.svg",
+									"${themePath}/art/system/logo/"            + {system:theme} + "-${region}-w.png",
+									"${themePath}/art/system/logo/"            + {system:theme} + "-${region}.svg",
+									"${themePath}/art/system/logo/"            + {system:theme} + "-${region}.png",
+									"${themePath}/art/system/logo/"            + {system:theme} + "-w.svg",
+									"${themePath}/art/system/logo/"            + {system:theme} + "-w.png",
+									"${themePath}/art/system/logo/"            + {system:theme} + ".svg",
+									"${themePath}/art/system/logo/"            + {system:theme} + ".png",
+									"${themePath}/art/auto-collection/logo/"   + {system:theme} + "-w.svg",
+									"${themePath}/art/auto-collection/logo/"   + {system:theme} + "-w.png",
+									"${themePath}/art/auto-collection/logo/"   + {system:theme} + ".svg",
+									"${themePath}/art/auto-collection/logo/"   + {system:theme} + ".png",
+									"${themePath}/art/custom-collection/logo/" + {system:theme} + "-w.svg",
+									"${themePath}/art/custom-collection/logo/" + {system:theme} + "-w.png",
+									"${themePath}/art/custom-collection/logo/" + {system:theme} + ".svg",
+									"${themePath}/art/custom-collection/logo/" + {system:theme} + ".png",
+									"${themePath}/art/system/logo/system.png"
+									)
+					</path>
+					<zIndex>5</zIndex>
+					<storyboard event="activate">
+						<animation property="scale" from="0.85" to="1" duration="550" mode="bump"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="scale" to="1"/>
+					</storyboard>
+					<visible>!contains({system:manufacturer}, "Collections")</visible>
+				</image>
+
+				<image name="LogoAutoCollection" pos="0.5 0.5" origin="0.5 0.5" maxSize="1"  padding="0 0">
+					<linearSmooth>true</linearSmooth>
+					<path>firstfile(
+									"${themePath}/art/auto-collection/logo/"   + {system:theme} + "-w.svg",
+									"${themePath}/art/auto-collection/logo/"   + {system:theme} + "-w.png",
+									"${themePath}/art/auto-collection/logo/"   + {system:theme} + ".svg",
+									"${themePath}/art/auto-collection/logo/"   + {system:theme} + ".png",
+									"${themePath}/art/system/logo/"            + {system:theme} + "-w.svg",
+									"${themePath}/art/system/logo/"            + {system:theme} + "-w.png",
+									"${themePath}/art/system/logo/"            + {system:theme} + ".svg",
+									"${themePath}/art/system/logo/"            + {system:theme} + ".png",
+									"${themePath}/art/custom-collection/logo/" + {system:theme} + "-w.svg",
+									"${themePath}/art/custom-collection/logo/" + {system:theme} + "-w.png",
+									"${themePath}/art/custom-collection/logo/" + {system:theme} + ".svg",
+									"${themePath}/art/custom-collection/logo/" + {system:theme} + ".png",
+									"${themePath}/art/custom-collection/logo/collection.png"
+								)
+					</path>
+					<zIndex>5</zIndex>
+					<storyboard event="activate">
+						<animation property="scale" from="0.85" to="1" duration="550" mode="bump"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="scale" to="1"/>
+					</storyboard>
+					<visible>contains({system:hardwareType}, "auto collection")</visible>
+				</image>
+
+				<image name="LogoCustomCollection" pos="0.5 0.5" origin="0.5 0.5" maxSize="1"  padding="0 0">
+					<linearSmooth>true</linearSmooth>
+					<zIndex>5</zIndex>
+					<path>firstfile(
+									"${themePath}/art/custom-collection/logo/" + ({system:theme}).lower() + "-w.svg",
+									"${themePath}/art/custom-collection/logo/" + ({system:theme}).lower() + "-w.png",
+									"${themePath}/art/custom-collection/logo/" + ({system:theme}).lower() + ".svg",
+									"${themePath}/art/custom-collection/logo/" + ({system:theme}).lower() + ".png",
+									"${themePath}/art/system/logo/"            + ({system:theme}).lower() + "-w.svg",
+									"${themePath}/art/system/logo/"            + ({system:theme}).lower() + "-w.png",
+									"${themePath}/art/system/logo/"            + ({system:theme}).lower() + ".svg",
+									"${themePath}/art/system/logo/"            + ({system:theme}).lower() + ".png",
+									"${themePath}/art/auto-collection/logo/"   + ({system:theme}).lower() + "-w.svg",
+									"${themePath}/art/auto-collection/logo/"   + ({system:theme}).lower() + "-w.png",
+									"${themePath}/art/auto-collection/logo/"   + ({system:theme}).lower() + ".svg",
+									"${themePath}/art/auto-collection/logo/"   + ({system:theme}).lower() + ".png",
+									"${themePath}/art/custom-collection/logo/collection.png"
+								)
+					</path>
+					<storyboard event="activate">
+						<animation property="scale" from="0.85" to="1" duration="550" mode="bump"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="scale" to="1"/>
+					</storyboard>
+					<visible>contains({system:hardwareType}, "custom collection")</visible>
+				</image>
+
+				<text name="DisplayIfLogoNotExist" extra="true">
+					<fontPath>${themePath}/font/Saira_SemiCondensed-Medium.ttf</fontPath>
+					<text>{system:theme}</text>
+					<origin>0.5 0.5</origin>
+					<pos>0.5 0.62</pos>
+					<size>0.9 0.46</size>
+					<alignment>center</alignment>
+					<verticalAlignment>center</verticalAlignment>
+					<forceUppercase>1</forceUppercase>
+					<fontSize>0.020</fontSize>
+					<lineSpacing>1.2</lineSpacing>
+					<color>FFFFFF</color>
+					<glowColor>000000aa</glowColor>
+					<glowSize>2</glowSize>
+					<glowOffset>1.5 1.5</glowOffset>
+					<zIndex>6</zIndex>
+					<!-- <backgroundColor>00000050</backgroundColor> -->
+					<visible>
+						!exists("${themePath}/art/system/logo/"            + ({system:theme}).lower() + "-w.svg")  &amp;&amp;
+						!exists("${themePath}/art/system/logo/"            + ({system:theme}).lower() + "-w.png")  &amp;&amp;
+						!exists("${themePath}/art/system/logo/"            + ({system:theme}).lower() + ".svg")    &amp;&amp;
+						!exists("${themePath}/art/system/logo/"            + ({system:theme}).lower() + ".png")    &amp;&amp;
+						!exists("${themePath}/art/auto-collection/logo/"   + ({system:theme}).lower() + "-w.svg")  &amp;&amp;
+						!exists("${themePath}/art/auto-collection/logo/"   + ({system:theme}).lower() + "-w.png")  &amp;&amp;
+						!exists("${themePath}/art/auto-collection/logo/"   + ({system:theme}).lower() + ".svg")    &amp;&amp;
+						!exists("${themePath}/art/auto-collection/logo/"   + ({system:theme}).lower() + ".png")    &amp;&amp;
+						!exists("${themePath}/art/custom-collection/logo/" + ({system:theme}).lower() + "-w.svg")  &amp;&amp;
+						!exists("${themePath}/art/custom-collection/logo/" + ({system:theme}).lower() + "-w.png")  &amp;&amp;
+						!exists("${themePath}/art/custom-collection/logo/" + ({system:theme}).lower() + ".svg")    &amp;&amp;
+						!exists("${themePath}/art/custom-collection/logo/" + ({system:theme}).lower() + ".png")
+					</visible>
+					<storyboard event="activate">
+						<animation property="scale" from="0.85" to="1" duration="550" mode="bump"/>
+					</storyboard>
+					<storyboard event="deactivate">
+						<animation property="scale" to="1"/>
+					</storyboard>
+				</text>
+			</container>
+		</itemTemplate>
+	</carousel>
+
+
+	<!-- ------------------ -->
+	<!-- SYSTEM STATS PANEL -->
+	<!-- ------------------ -->
+	<container name="Container_SystemStatsPanel">
+		<origin>0.5 0</origin>
+
+		<origin ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes,systemvideo:yes">0.5 0.5</origin>
+		<pos    ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes,systemvideo:yes">0.485938 0.287037</pos>
+		
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes,systemvideo:no" >0.840104 0.015741</pos> 
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no ,systemvideo:yes">0.840104 0.015741</pos>
+		
+		<origin ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no ,systemvideo:no" >0.5 0.5</origin>
+		<pos    ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no ,systemvideo:no" >0.200000 0.330556</pos>
+
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:yes,systemvideo:yes">0.819792 0.015741</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:yes,systemvideo:no" >0.664063 0.015741</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:no ,systemvideo:yes">0.685938 0.015741</pos>
+		
+		<origin ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:no ,systemvideo:no" >0.5 0.5</origin>
+		<pos    ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:no ,systemvideo:no" >0.715017 0.100926</pos>
+
+		<origin ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:yes,systemvideo:yes">0.5 0.5</origin>
+		<pos    ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:yes,systemvideo:yes">0.465104 0.837037</pos>
+
+		<origin ifSubset="DisplayHardware:no,displaydescription:yes,DisplayFigurine:yes,systemvideo:no">0.5 0.5</origin>
+		<pos    ifSubset="DisplayHardware:no,displaydescription:yes,DisplayFigurine:yes,systemvideo:no">0.750000 0.301852</pos>
+
+		<origin ifSubset="DisplayHardware:no,displaydescription:yes,DisplayFigurine:no ,systemvideo:yes">0.5 0.5</origin>
+		<pos    ifSubset="DisplayHardware:no,displaydescription:yes,DisplayFigurine:no ,systemvideo:yes">0.732813 0.139815</pos>
+
+		<origin ifSubset="DisplayHardware:no,displaydescription:no ,DisplayFigurine:yes,systemvideo:yes">0.5 0.5</origin>
+		<pos    ifSubset="DisplayHardware:no,displaydescription:no ,DisplayFigurine:yes,systemvideo:yes">0.750000 0.100926</pos>
+
+		<origin ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:no ,systemvideo:no">0.5 0.5</origin>
+		<pos    ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:no ,systemvideo:no">0.715017 0.143518</pos>
+
+		<origin ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:yes,systemvideo:no" >0.5 0.5</origin>
+		<pos    ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:yes,systemvideo:no" >0.800000 0.650</pos>
+
+		<origin ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:no ,systemvideo:yes">0.5 0.5</origin>
+		<pos    ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:no ,systemvideo:yes">0.715017 0.117593</pos>
+
+		<origin ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:no ,systemvideo:no" >0.5 0.5</origin>
+		<pos    ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:no ,systemvideo:no" >0.715017 0.468518</pos>
+	</container>
+
+
+	<container name="FrameContainer">
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes,systemvideo:yes">0.483854 0.100926</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes,systemvideo:no" >0.530208 0.100926</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no ,systemvideo:yes">0.530208 0.100926</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no ,systemvideo:no" >0.200000 0.123148</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:yes,systemvideo:yes">0.509896 0.100926</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:yes,systemvideo:no" >0.161979 0.100926</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:no ,systemvideo:yes">0.185938 0.800000</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:no ,systemvideo:no" >0.284983 0.100926</pos>
+		
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:yes,systemvideo:yes">0.465104 0.650000</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:yes,systemvideo:no" >0.750000 0.107407</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:no ,systemvideo:yes">0.231771 0.139815</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:no ,systemvideo:no" >0.284983 0.143518</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:yes,systemvideo:yes">0.257813 0.100926</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:yes,systemvideo:no" >0.800000 0.279630</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:no ,systemvideo:yes">0.284896 0.117593</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:no ,systemvideo:no" >0.284983 0.468518</pos>
+	</container>
+
+	<carousel name="systemcarousel">
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes,systemvideo:yes">0.483854 0.100926</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes,systemvideo:no" >0.530208 0.100926</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no ,systemvideo:yes">0.530208 0.100926</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no ,systemvideo:no" >0.200000 0.123148</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:yes,systemvideo:yes">0.509896 0.100926</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:yes,systemvideo:no" >0.161979 0.100926</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:no ,systemvideo:yes">0.185938 0.800000</pos>
+		<pos ifSubset="DisplayHardware:yes,displaydescription:no ,DisplayFigurine:no ,systemvideo:no" >0.284983 0.100926</pos>
+		
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:yes,systemvideo:yes">0.465104 0.650000</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:yes,systemvideo:no" >0.750000 0.107407</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:no ,systemvideo:yes">0.231771 0.139815</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:yes,DisplayFigurine:no ,systemvideo:no" >0.284983 0.143518</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:yes,systemvideo:yes">0.257813 0.100926</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:yes,systemvideo:no" >0.800000 0.279630</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:no ,systemvideo:yes">0.284896 0.117593</pos>
+		<pos ifSubset="DisplayHardware:no ,displaydescription:no ,DisplayFigurine:no ,systemvideo:no" >0.284983 0.468518</pos>
+	</carousel>
+
+
+
+	<!-- ------------------ -->
+	<!-- System Description -->
+	<!-- ------------------ -->
+	<container name="Container_BgSystemDescription">
+		<origin ifSubset="DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.5 0</origin>
+		<pos    ifSubset="DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.818229 0.015741</pos>
+		<size   ifSubset="DisplayHardware:yes,DisplayFigurine:yes,systemvideo:yes">0.338021 0.358333</size>
+
+		<origin ifSubset="DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no">0.5 1</origin>
+		<pos    ifSubset="DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no">0.185938 0.922222</pos>
+		<size   ifSubset="DisplayHardware:yes,DisplayFigurine:yes,systemvideo:no">0.351042 0.354630</size>
+
+		<origin ifSubset="DisplayHardware:yes,DisplayFigurine:no,systemvideo:yes">0.5 1</origin>
+		<pos    ifSubset="DisplayHardware:yes,DisplayFigurine:no,systemvideo:yes">0.185938 0.922222</pos>
+		<size   ifSubset="DisplayHardware:yes,DisplayFigurine:no,systemvideo:yes">0.351042 0.354630</size>
+
+		<origin ifSubset="DisplayHardware:yes,DisplayFigurine:no,systemvideo:no">0.5 1</origin>
+		<pos    ifSubset="DisplayHardware:yes,DisplayFigurine:no,systemvideo:no">0.200000 0.922222</pos>
+		<size   ifSubset="DisplayHardware:yes,DisplayFigurine:no,systemvideo:no">0.381771 0.470370</size>
+
+		<origin ifSubset="DisplayHardware:no,DisplayFigurine:yes,systemvideo:yes">0.5 1</origin>
+		<pos    ifSubset="DisplayHardware:no,DisplayFigurine:yes,systemvideo:yes">0.834896 0.922222</pos>
+		<size   ifSubset="DisplayHardware:no,DisplayFigurine:yes,systemvideo:yes">0.309896 0.684259</size>
+
+		<origin ifSubset="DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.5 1</origin>
+		<pos    ifSubset="DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.750000 0.922222</pos>
+		<size   ifSubset="DisplayHardware:no ,DisplayFigurine:yes,systemvideo:no" >0.450000 0.508333</size>
+
+		<origin ifSubset="DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes" >0.5 1</origin>
+		<pos    ifSubset="DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes" >0.231771 0.922222</pos>
+		<size   ifSubset="DisplayHardware:no ,DisplayFigurine:no ,systemvideo:yes" >0.440104 0.648148</size>
+
+		<origin ifSubset="DisplayHardware:no,DisplayFigurine:no,systemvideo:no">0.5 0.5</origin>
+		<pos    ifSubset="DisplayHardware:no,DisplayFigurine:no,systemvideo:no">0.500000 0.586111</pos>
+		<size   ifSubset="DisplayHardware:no,DisplayFigurine:no,systemvideo:no">0.600000 0.612037</size>
+	</container>
+
+
+
+	<!-- ------------ -->
+	<!-- RANDOM VIDEO -->
+	<!-- ------------ -->
+	<video name="RandomVideo" extra="true" ifSubset="systemvideo:yes">
+		<path>{random}</path>
+
+		<origin  ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes">0.5 0.5</origin>
+		<pos     ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes">0.161979 0.195370</pos>
+		<maxSize ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes,VideoReflection:no|auto">0.290104 0.358333</maxSize>
+		<size    ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:yes,VideoReflection:yes">0.290104 0.358333</size>
+
+		<origin  ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no">0.5 0.5</origin>
+		<pos     ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no">0.185938 0.284259</pos>
+		<maxSize ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no,VideoReflection:no">0.351042 0.534259</maxSize>
+		<size    ifSubset="DisplayHardware:yes,displaydescription:yes,DisplayFigurine:no,VideoReflection:yes|auto">0.351042 0.534259</size>
+
+		<origin  ifSubset="DisplayHardware:yes,displaydescription:no,DisplayFigurine:yes">0.5 0</origin>
+		<pos     ifSubset="DisplayHardware:yes,displaydescription:no,DisplayFigurine:yes">0.161979 0.013889</pos>
+		<maxSize ifSubset="DisplayHardware:yes,displaydescription:no,DisplayFigurine:yes,VideoReflection:no|auto">0.290104 0.351852</maxSize>
+		<size    ifSubset="DisplayHardware:yes,displaydescription:no,DisplayFigurine:yes,VideoReflection:yes">0.290104 0.351852</size>
+
+		<origin  ifSubset="DisplayHardware:yes,displaydescription:no,DisplayFigurine:no">0.5 0.5</origin>
+		<pos     ifSubset="DisplayHardware:yes,displaydescription:no,DisplayFigurine:no">0.185938 0.355556</pos>
+		<maxSize ifSubset="DisplayHardware:yes,displaydescription:no,DisplayFigurine:no,VideoReflection:no">0.351042 0.610185</maxSize>
+		<size    ifSubset="DisplayHardware:yes,displaydescription:no,DisplayFigurine:no,VideoReflection:yes|auto">0.351042 0.610185</size>
+
+		<origin  ifSubset="DisplayHardware:no,displaydescription:yes,DisplayFigurine:yes">0.5 0.5</origin>
+		<pos     ifSubset="DisplayHardware:no,displaydescription:yes,DisplayFigurine:yes">0.465104 0.284259</pos>
+		<maxSize ifSubset="DisplayHardware:no,displaydescription:yes,DisplayFigurine:yes,VideoReflection:no">0.380208 0.524074</maxSize>
+		<size    ifSubset="DisplayHardware:no,displaydescription:yes,DisplayFigurine:yes,VideoReflection:yes|auto">0.380208 0.524074</size>
+
+		<origin  ifSubset="DisplayHardware:no,displaydescription:yes,DisplayFigurine:no">0.5 0.5</origin>
+		<pos     ifSubset="DisplayHardware:no,displaydescription:yes,DisplayFigurine:no">0.732813 0.598148</pos>
+		<maxSize ifSubset="DisplayHardware:no,displaydescription:yes,DisplayFigurine:no,VideoReflection:no">0.509896 0.648148</maxSize>
+		<size    ifSubset="DisplayHardware:no,displaydescription:yes,DisplayFigurine:no,VideoReflection:yes|auto">0.509896 0.648148</size>
+
+		<origin  ifSubset="DisplayHardware:no,displaydescription:no,DisplayFigurine:yes">0.5 0.5</origin>
+		<pos     ifSubset="DisplayHardware:no,displaydescription:no,DisplayFigurine:yes">0.750000 0.560185</pos>
+		<maxSize ifSubset="DisplayHardware:no,displaydescription:no,DisplayFigurine:yes,VideoReflection:no">0.450000 0.600000</maxSize>
+		<size    ifSubset="DisplayHardware:no,displaydescription:no,DisplayFigurine:yes,VideoReflection:yes|auto">0.450000 0.600000</size>
+
+		<origin  ifSubset="DisplayHardware:no,displaydescription:no,DisplayFigurine:no">0.5 0.5</origin>
+		<pos     ifSubset="DisplayHardware:no,displaydescription:no,DisplayFigurine:no">0.500000 0.572222</pos>
+		<maxSize ifSubset="DisplayHardware:no,displaydescription:no,DisplayFigurine:no,VideoReflection:no">0.600000 0.673148</maxSize>
+		<size    ifSubset="DisplayHardware:no,displaydescription:no,DisplayFigurine:no,VideoReflection:yes|auto">0.600000 0.673148</size>
+	</video>
+
+
+
+	<!-- --------------- -->
+	<!-- SYSTEM FIGURINE -->
+	<!-- --------------- -->
+	<image name="FigSystemOrientationR, FigSystemOrientationLFlipX, FigSystemWaifuOrientationR, FigSystemWaifuOrientationLFlipX,
+				 FigAutoColOrientationR, FigAutoColOrientationLFlipX,
+				 FigCustomColOrientationR, FigCustomColOrientationLFlipX,
+				 FigSystemDefaultOrientationR" extra="true">
+		
+		<pos     ifSubset="DisplayHardware:yes,displaydescription:yes,systemvideo:yes">0.161979 0.922222</pos> 
+		<maxSize ifSubset="DisplayHardware:yes,displaydescription:yes,systemvideo:yes">0.300000 0.532407</maxSize>
+
+		<pos     ifSubset="DisplayHardware:yes,displaydescription:yes,systemvideo:no">0.185938 0.550000</pos>
+		<maxSize ifSubset="DisplayHardware:yes,displaydescription:yes,systemvideo:no">0.348958 0.535185</maxSize>
+
+		<pos     ifSubset="DisplayHardware:yes,displaydescription:no,systemvideo:yes">0.161979 0.922222</pos>
+		<maxSize ifSubset="DisplayHardware:yes,displaydescription:no,systemvideo:yes">0.300000 0.532407</maxSize>
+
+		<pos     ifSubset="DisplayHardware:yes,displaydescription:no,systemvideo:no">0.161979 0.922222</pos>
+		<maxSize ifSubset="DisplayHardware:yes,displaydescription:no,systemvideo:no">0.300000 0.710185</maxSize>
+
+		<pos     ifSubset="DisplayHardware:no,displaydescription:yes,systemvideo:yes">0.131771 0.922222</pos>
+		<maxSize ifSubset="DisplayHardware:no,displaydescription:yes,systemvideo:yes">0.240104 0.900000</maxSize>
+
+		<pos     ifSubset="DisplayHardware:no,displaydescription:yes,systemvideo:no">0.257813 0.922222</pos>
+		<maxSize ifSubset="DisplayHardware:no,displaydescription:yes,systemvideo:no">0.469792 0.900000</maxSize>
+
+		<pos     ifSubset="DisplayHardware:no,displaydescription:no,systemvideo:yes">0.257813 0.922222</pos>
+		<maxSize ifSubset="DisplayHardware:no,displaydescription:no,systemvideo:yes">0.469792 0.710185</maxSize>
+
+		<pos     ifSubset="DisplayHardware:no,displaydescription:no,systemvideo:no">0.300000 0.922222</pos>
+		<maxSize ifSubset="DisplayHardware:no,displaydescription:no,systemvideo:no">0.559896 0.900000</maxSize>
+	</image>
+
+
+
+	<!-- ------------ -->
+	<!-- SYSTEM IMAGE -->
+	<!-- ------------ -->
+	<image name="SysImageExtended1, SysImageExtended2,
+				 SysImageAutoCollection, SysImageCustomCollection,
+				 SysDevice2ImagesImage2,
+				 SysDevice3ImagesImage2, SysDevice3ImagesImage3,
+                 SysDevice4ImagesImage2, SysDevice4ImagesImage3, SysDevice4ImagesImage4,
+				 SysDevice5ImagesImage2, SysDevice5ImagesImage3, SysDevice5ImagesImage4, SysDevice5ImagesImage5,
+				 SysDevice6ImagesImage2, SysDevice6ImagesImage3, SysDevice6ImagesImage4, SysDevice6ImagesImage5, SysDevice6ImagesImage6" extra="true">
+		<origin>0.5 1</origin>
+
+		<pos     ifSubset="displaydescription:yes,systemvideo:yes,DisplayFigurine:yes">0.664063 0.922222</pos>
+		<maxSize ifSubset="displaydescription:yes,systemvideo:yes,DisplayFigurine:yes">0.645833 0.520370</maxSize>
+
+		<pos     ifSubset="displaydescription:yes,systemvideo:yes,DisplayFigurine:no">0.685938 0.922222</pos>
+		<maxSize ifSubset="displaydescription:yes,systemvideo:yes,DisplayFigurine:no">0.597917 0.710185</maxSize>
+
+		<pos     ifSubset="displaydescription:yes,systemvideo:no,DisplayFigurine:yes">0.685938 0.922222</pos>
+		<maxSize ifSubset="displaydescription:yes,systemvideo:no,DisplayFigurine:yes">0.597917 0.710185</maxSize>
+
+		<pos     ifSubset="displaydescription:yes,systemvideo:no,DisplayFigurine:no">0.694792 0.922222</pos>
+		<maxSize ifSubset="displaydescription:yes,systemvideo:no,DisplayFigurine:no">0.559896 0.900000</maxSize>
+		
+		<pos     ifSubset="displaydescription:no,systemvideo:yes,DisplayFigurine:yes">0.664063 0.922222</pos>
+		<maxSize ifSubset="displaydescription:no,systemvideo:yes,DisplayFigurine:yes">0.645833 0.710185</maxSize>
+
+		<pos     ifSubset="displaydescription:no,systemvideo:yes,DisplayFigurine:no">0.685938 0.922222</pos>
+		<maxSize ifSubset="displaydescription:no,systemvideo:yes,DisplayFigurine:no">0.597917 0.710185</maxSize>
+
+		<pos     ifSubset="displaydescription:no,systemvideo:no,DisplayFigurine:yes">0.664063 0.922222</pos>
+		<maxSize ifSubset="displaydescription:no,systemvideo:no,DisplayFigurine:yes">0.645833 0.710185</maxSize>
+
+		<pos     ifSubset="displaydescription:no,systemvideo:no,DisplayFigurine:no">0.500000 0.922222</pos>
+		<maxSize ifSubset="displaydescription:no,systemvideo:no,DisplayFigurine:no">0.976042 0.710185</maxSize>
+	</image>
+
+
+	<image name="SysImageExtended1">
+		<visible ifSubset="displaydescription:no">0</visible>
+	</image>
+
+	<image name="SysImageExtended2">
+		<visible ifSubset="displaydescription:yes">0</visible>
+	</image>
+</view>
+</theme>

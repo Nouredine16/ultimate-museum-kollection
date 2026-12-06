@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Parasol Stars</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>TAITO</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Parasol Stars is a bright, home-first platform game linked to the Bubble Bobble line, following Rainbow Islands and starring Bub and Bob in human form with magic parasols instead of bubbles or rainbows. The main game, Parasol Stars: The Story of Bubble Bobble III (1991, PC Engine, TurboGrafx-16), stands out for being a direct sequel that skipped arcades entirely, which makes it unusual within this branch of TAITO’s arcade-born catalog.
+
+The series is essentially centered on that single title and its home conversions, with Ocean Software handling versions for Amiga, Atari ST, NES and Game Boy in 1992. On NES, it was notably renamed Parasol Stars: Rainbow Islands II (1992, NES), reflecting the series’ often confusing regional naming.</CustomColDescription>
+
+<CustomColDescription lang="fr">Parasol Stars est un platformer coloré pensé d’abord pour les consoles et micros, lié à la lignée Bubble Bobble, dans la continuité de Rainbow Islands, avec Bub et Bob sous forme humaine et des parasols magiques à la place des bulles ou des arcs-en-ciel. Le jeu principal, Parasol Stars: The Story of Bubble Bobble III (1991, PC Engine, TurboGrafx-16), se distingue comme une suite directe qui a entièrement contourné l’arcade, ce qui en fait un cas à part dans cette branche du catalogue arcade de TAITO.
+
+La série repose essentiellement sur ce seul épisode et ses conversions domestiques, Ocean Software ayant signé les versions Amiga, Atari ST, NES et Game Boy en 1992. Sur NES, le jeu a notamment été renommé Parasol Stars: Rainbow Islands II (1992, NES), ce qui reflète bien les intitulés régionaux parfois confus de cette série.</CustomColDescription>
+
+<CustomColDescription lang="es">Parasol Stars es un colorido juego de plataformas pensado primero para sistemas domésticos, vinculado a la línea Bubble Bobble, situado después de Rainbow Islands y protagonizado por Bub y Bob en forma humana con parasoles mágicos en lugar de burbujas o arcoíris. El juego principal, Parasol Stars: The Story of Bubble Bobble III (1991, PC Engine, TurboGrafx-16), destaca por ser una secuela directa que omitió por completo los arcades, algo poco habitual dentro de esta rama del catálogo nacido en arcade de TAITO.
+
+La serie se centra esencialmente en ese único título y sus conversiones domésticas, con Ocean Software encargándose de las versiones de Amiga, Atari ST, NES y Game Boy en 1992. En NES, fue renombrado de forma notable como Parasol Stars: Rainbow Islands II (1992, NES), reflejando la nomenclatura regional a menudo confusa de la serie.</CustomColDescription>
+
+<CustomColDescription lang="it">Parasol Stars è un platform colorato pensato prima di tutto per i sistemi domestici, legato alla linea di Bubble Bobble, successivo a Rainbow Islands e con Bub e Bob in forma umana armati di parasoli magici invece di bolle o arcobaleni. Il gioco principale, Parasol Stars: The Story of Bubble Bobble III (1991, PC Engine, TurboGrafx-16), si distingue per essere un seguito diretto che saltò completamente le sale giochi, cosa insolita in questo ramo del catalogo arcade di TAITO.
+
+La serie ruota essenzialmente attorno a quel solo titolo e alle sue conversioni domestiche, con Ocean Software responsabile delle versioni Amiga, Atari ST, NES e Game Boy nel 1992. Su NES fu inoltre rinominato Parasol Stars: Rainbow Islands II (1992, NES), a riflesso della nomenclatura regionale spesso confusa della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Parasol Stars é um jogo de plataformas colorido pensado primeiro para sistemas domésticos, ligado à linha Bubble Bobble, na sequência de Rainbow Islands, com Bub e Bob em forma humana e guarda-sóis mágicos em vez de bolhas ou arco-íris. O jogo principal, Parasol Stars: The Story of Bubble Bobble III (1991, PC Engine, TurboGrafx-16), destaca-se por ser uma continuação direta que saltou totalmente os arcades, algo invulgar neste ramo do catálogo de origem arcade da TAITO.
+
+A série assenta essencialmente nesse único título e nas suas conversões domésticas, com a Ocean Software a tratar das versões Amiga, Atari ST, NES e Game Boy em 1992. Na NES, foi renomeado de forma marcante para Parasol Stars: Rainbow Islands II (1992, NES), refletindo a nomenclatura regional muitas vezes confusa da série.</CustomColDescription>
+
+<CustomColDescription lang="de">Parasol Stars ist ein farbenfrohes Plattformspiel, das zuerst für Heimsysteme gedacht war, zur Bubble-Bobble-Linie gehört, auf Rainbow Islands folgt und Bub und Bob in menschlicher Form mit magischen Sonnenschirmen statt Blasen oder Regenbögen zeigt. Das Hauptspiel, Parasol Stars: The Story of Bubble Bobble III (1991, PC Engine, TurboGrafx-16), fällt dadurch auf, dass es eine direkte Fortsetzung ist, die die Spielhallen komplett übersprang, was es innerhalb dieses arcadegeprägten Zweigs von TAITOs Katalog ungewöhnlich macht.
+
+Die Reihe konzentriert sich im Grunde auf diesen einen Titel und seine Heimversionen, wobei Ocean Software 1992 die Fassungen für Amiga, Atari ST, NES und Game Boy übernahm. Auf dem NES wurde es auffällig in Parasol Stars: Rainbow Islands II (1992, NES) umbenannt, was die oft verwirrende regionale Namensgebung der Reihe gut zeigt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Parasol Stars - это яркая платформенная игра, изначально рассчитанная на домашние системы, связанная с линией Bubble Bobble, продолжающая Rainbow Islands и показывающая Bub и Bob в человеческом облике с волшебными зонтиками вместо пузырей или радуг. Главная игра, Parasol Stars: The Story of Bubble Bobble III (1991, PC Engine, TurboGrafx-16), выделяется тем, что стала прямым продолжением, полностью миновавшим аркадные автоматы, что делает её необычной для этой части аркадного каталога TAITO.
+
+Серия по сути сосредоточена на этой единственной игре и её домашних версиях, а Ocean Software занималась версиями для Amiga, Atari ST, NES и Game Boy в 1992 году. На NES игра примечательно выходила под названием Parasol Stars: Rainbow Islands II (1992, NES), что хорошо отражает часто запутанную региональную систему названий серии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Parasol Stars to barwna gra platformowa tworzona przede wszystkim z myślą o systemach domowych, powiązana z linią Bubble Bobble, następująca po Rainbow Islands i przedstawiająca Buba i Boba w ludzkiej formie, uzbrojonych w magiczne parasole zamiast baniek lub tęcz. Główna gra, Parasol Stars: The Story of Bubble Bobble III (1991, PC Engine, TurboGrafx-16), wyróżnia się tym, że była bezpośrednią kontynuacją, która całkowicie ominęła salony arcade, co czyni ją nietypową w tej części katalogu TAITO wywodzącego się z arcade.
+
+Seria w praktyce koncentruje się na tym jednym tytule i jego domowych konwersjach, a Ocean Software przygotowało wersje na Amigę, Atari ST, NES i Game Boya w 1992 roku. Na NES gra została też wyraźnie przemianowana na Parasol Stars: Rainbow Islands II (1992, NES), co dobrze oddaje często mylące regionalne nazewnictwo tej serii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Parasol Starsは、Bubble Bobble系譜に連なる、家庭用中心の明るいプラットフォームゲームで、Rainbow Islandsに続く作品として、BubとBobが人間の姿で登場し、バブルやレインボーの代わりに魔法のパラソルを使います。中心となる作品のParasol Stars: The Story of Bubble Bobble III (1991, PC Engine, TurboGrafx-16)は、アーケードを完全に経由せずに作られた直接の続編という点で、TAITOのアーケード発祥タイトル群の中でもかなり異色です。
+
+このシリーズは実質的にその1作と家庭用移植版を中心に成り立っており、1992年にはOcean SoftwareがAmiga、Atari ST、NES、Game Boy版を担当しました。NES版ではParasol Stars: Rainbow Islands II (1992, NES)という名称が使われており、このシリーズ特有のやや複雑な地域別タイトル事情をよく表しています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Samurai Warriors / Sengoku Musou</CustomColName>
+
+<CustomColReleaseDate>2004</CustomColReleaseDate>
+
+<CustomColManufacturer>Koei</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Samurai Warriors is Koei's Sengoku-era musou series, developed by Omega Force as the Japanese counterpart to Dynasty Warriors. The main entries are Samurai Warriors / Sengoku Musou (2004, PS2; later Xbox), Samurai Warriors 2 (2006, PS2, Xbox 360), Samurai Warriors 3 (2009, Wii; later PS3, PSP), Samurai Warriors 4 (2014, PS3, PS4, PS Vita; later Switch) and Samurai Warriors 5 (2021, Switch, PS4, Xbox One, Windows).
+
+The early PS2 games established the series through large-scale battles, historical officers and a more character-focused take on Japan's Warring States than Dynasty Warriors. Later entries expanded the formula with spin-offs like Samurai Warriors: Chronicles (2011, 3DS) and Samurai Warriors 4-II, but the numbered games remain the core of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Samurai Warriors est la série musou de Koei consacrée à l'époque Sengoku, développée par Omega Force comme pendant japonais de Dynasty Warriors. Les principaux épisodes sont Samurai Warriors / Sengoku Musou (2004, PS2 ; puis Xbox), Samurai Warriors 2 (2006, PS2, Xbox 360), Samurai Warriors 3 (2009, Wii ; puis PS3, PSP), Samurai Warriors 4 (2014, PS3, PS4, PS Vita ; puis Switch) et Samurai Warriors 5 (2021, Switch, PS4, Xbox One, Windows).
+
+Les premiers jeux sur PS2 ont défini la série avec leurs grandes batailles, leurs officiers historiques et une approche plus centrée sur les personnages du Japon de l'époque des provinces en guerre que Dynasty Warriors. Les épisodes suivants ont élargi la formule avec des spin-offs comme Samurai Warriors: Chronicles (2011, 3DS) et Samurai Warriors 4-II, mais les jeux numérotés restent le cœur de la série.</CustomColDescription>
+
+<CustomColDescription lang="es">Samurai Warriors es la serie musou de Koei ambientada en la era Sengoku, desarrollada por Omega Force como la contraparte japonesa de Dynasty Warriors. Sus entregas principales son Samurai Warriors / Sengoku Musou (2004, PS2; más tarde Xbox), Samurai Warriors 2 (2006, PS2, Xbox 360), Samurai Warriors 3 (2009, Wii; más tarde PS3, PSP), Samurai Warriors 4 (2014, PS3, PS4, PS Vita; más tarde Switch) y Samurai Warriors 5 (2021, Switch, PS4, Xbox One, Windows).
+
+Los primeros juegos de PS2 establecieron la serie mediante grandes batallas, oficiales históricos y un enfoque más centrado en los personajes del Japón de los Estados Combatientes que Dynasty Warriors. Las entregas posteriores ampliaron la fórmula con spin-offs como Samurai Warriors: Chronicles (2011, 3DS) y Samurai Warriors 4-II, pero los juegos numerados siguen siendo el núcleo de la saga.</CustomColDescription>
+
+<CustomColDescription lang="it">Samurai Warriors è la serie musou di Koei ambientata nell'epoca Sengoku, sviluppata da Omega Force come controparte giapponese di Dynasty Warriors. I capitoli principali sono Samurai Warriors / Sengoku Musou (2004, PS2; poi Xbox), Samurai Warriors 2 (2006, PS2, Xbox 360), Samurai Warriors 3 (2009, Wii; poi PS3, PSP), Samurai Warriors 4 (2014, PS3, PS4, PS Vita; poi Switch) e Samurai Warriors 5 (2021, Switch, PS4, Xbox One, Windows).
+
+I primi giochi su PS2 hanno definito la serie con grandi battaglie, ufficiali storici e una visione del Giappone del periodo degli Stati Combattenti più centrata sui personaggi rispetto a Dynasty Warriors. I capitoli successivi hanno ampliato la formula con spin-off come Samurai Warriors: Chronicles (2011, 3DS) e Samurai Warriors 4-II, ma i giochi numerati restano il cuore della serie.</CustomColDescription>
+
+<CustomColDescription lang="pt">Samurai Warriors é a série musou da Koei ambientada na era Sengoku, desenvolvida pela Omega Force como a contraparte japonesa de Dynasty Warriors. As principais entradas são Samurai Warriors / Sengoku Musou (2004, PS2; depois Xbox), Samurai Warriors 2 (2006, PS2, Xbox 360), Samurai Warriors 3 (2009, Wii; depois PS3, PSP), Samurai Warriors 4 (2014, PS3, PS4, PS Vita; depois Switch) e Samurai Warriors 5 (2021, Switch, PS4, Xbox One, Windows).
+
+Os primeiros jogos de PS2 definiram a série através de batalhas em grande escala, oficiais históricos e uma abordagem mais centrada nas personagens do Japão do período dos Estados Combatentes do que Dynasty Warriors. As entradas posteriores expandiram a fórmula com spin-offs como Samurai Warriors: Chronicles (2011, 3DS) e Samurai Warriors 4-II, mas os jogos numerados continuam a ser o núcleo da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Samurai Warriors ist Koeis Musou-Reihe im Sengoku-Zeitalter, entwickelt von Omega Force als japanisches Gegenstück zu Dynasty Warriors. Die Hauptteile sind Samurai Warriors / Sengoku Musou (2004, PS2; später Xbox), Samurai Warriors 2 (2006, PS2, Xbox 360), Samurai Warriors 3 (2009, Wii; später PS3, PSP), Samurai Warriors 4 (2014, PS3, PS4, PS Vita; später Switch) und Samurai Warriors 5 (2021, Switch, PS4, Xbox One, Windows).
+
+Die frühen PS2-Spiele etablierten die Reihe mit groß angelegten Schlachten, historischen Offizieren und einem stärker auf Figuren fokussierten Blick auf Japans Zeit der Streitenden Reiche als Dynasty Warriors. Spätere Teile erweiterten die Formel mit Spin-offs wie Samurai Warriors: Chronicles (2011, 3DS) und Samurai Warriors 4-II, doch die nummerierten Spiele bleiben das Zentrum der Reihe.</CustomColDescription>
+
+<CustomColDescription lang="ru">Samurai Warriors - это musou-серия Koei о периоде Сэнгоку, разработанная Omega Force как японский аналог Dynasty Warriors. Основные части серии - Samurai Warriors / Sengoku Musou (2004, PS2; позже Xbox), Samurai Warriors 2 (2006, PS2, Xbox 360), Samurai Warriors 3 (2009, Wii; позже PS3, PSP), Samurai Warriors 4 (2014, PS3, PS4, PS Vita; позже Switch) и Samurai Warriors 5 (2021, Switch, PS4, Xbox One, Windows).
+
+Ранние игры для PS2 сформировали серию благодаря масштабным сражениям, историческим офицерам и более ориентированному на персонажей взгляду на эпоху воюющих провинций Японии по сравнению с Dynasty Warriors. Более поздние части расширили формулу спин-оффами вроде Samurai Warriors: Chronicles (2011, 3DS) и Samurai Warriors 4-II, но именно номерные игры остаются основой этой линейки.</CustomColDescription>
+
+<CustomColDescription lang="pl">Samurai Warriors to seria musou firmy Koei osadzona w epoce Sengoku, stworzona przez Omega Force jako japoński odpowiednik Dynasty Warriors. Główne odsłony to Samurai Warriors / Sengoku Musou (2004, PS2; później Xbox), Samurai Warriors 2 (2006, PS2, Xbox 360), Samurai Warriors 3 (2009, Wii; później PS3, PSP), Samurai Warriors 4 (2014, PS3, PS4, PS Vita; później Switch) oraz Samurai Warriors 5 (2021, Switch, PS4, Xbox One, Windows).
+
+Wczesne gry na PS2 ukształtowały serię dzięki wielkim bitwom, historycznym oficerom i bardziej skoncentrowanemu na postaciach ujęciu Japonii okresu Sengoku niż w Dynasty Warriors. Późniejsze odsłony rozbudowały formułę poprzez spin-offy takie jak Samurai Warriors: Chronicles (2011, 3DS) i Samurai Warriors 4-II, ale to numerowane części pozostają rdzeniem serii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Samurai Warriors は、Dynasty Warriors の日本版にあたる作品として Omega Force が開発した、Koei の戦国時代 musou シリーズです。主な作品は Samurai Warriors / Sengoku Musou (2004, PS2; のちに Xbox)、Samurai Warriors 2 (2006, PS2, Xbox 360)、Samurai Warriors 3 (2009, Wii; のちに PS3, PSP)、Samurai Warriors 4 (2014, PS3, PS4, PS Vita; のちに Switch)、Samurai Warriors 5 (2021, Switch, PS4, Xbox One, Windows) です。
+
+初期の PS2 作品群は、大規模な戦場、実在の武将たち、そして Dynasty Warriors よりも人物描写に重きを置いた戦国時代の表現によってシリーズの基礎を築きました。その後は Samurai Warriors: Chronicles (2011, 3DS) や Samurai Warriors 4-II のような spin-off で広がりましたが、今も番号付き作品がシリーズの中心です。</CustomColDescription>
+
+</variables>
+</theme>

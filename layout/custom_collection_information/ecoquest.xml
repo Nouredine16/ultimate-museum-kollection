@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>EcoQuest</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Sierra</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>EcoQuest is a small educational adventure series from Sierra, starting with EcoQuest: The Search for Cetus (1991) on DOS, followed by EcoQuest 2: Lost Secret of the Rainforest (1993). Aimed at a younger audience than most Sierra adventures, the series is mainly remembered for its environmental themes, point-and-click design, and its focus on oceans and rainforests.</CustomColDescription>
+
+<CustomColDescription lang="fr">EcoQuest est une petite série d'aventure éducative de Sierra, commencée avec EcoQuest: The Search for Cetus (1991) sur DOS, suivie de EcoQuest 2: Lost Secret of the Rainforest (1993). Destinée à un public plus jeune que la plupart des aventures Sierra, la série est surtout retenue pour ses thèmes écologiques, son gameplay en point-and-click et son intérêt pour les océans et les forêts tropicales.</CustomColDescription>
+
+<CustomColDescription lang="es">EcoQuest es una pequeña serie de aventuras educativas de Sierra, iniciada con EcoQuest: The Search for Cetus (1991) en DOS, seguida por EcoQuest 2: Lost Secret of the Rainforest (1993). Dirigida a un público más joven que la mayoría de las aventuras de Sierra, la serie se recuerda sobre todo por sus temas ecológicos, su diseño point-and-click y su enfoque en los océanos y las selvas tropicales.</CustomColDescription>
+
+<CustomColDescription lang="it">EcoQuest è una piccola serie di avventure educative di Sierra, iniziata con EcoQuest: The Search for Cetus (1991) su DOS, seguita da EcoQuest 2: Lost Secret of the Rainforest (1993). Rivolta a un pubblico più giovane rispetto alla maggior parte delle avventure Sierra, la serie è ricordata soprattutto per i suoi temi ambientali, il gameplay point-and-click e l'attenzione per oceani e foreste pluviali.</CustomColDescription>
+
+<CustomColDescription lang="pt">EcoQuest é uma pequena série de aventuras educativas da Sierra, iniciada com EcoQuest: The Search for Cetus (1991) em DOS, seguida de EcoQuest 2: Lost Secret of the Rainforest (1993). Dirigida a um público mais jovem do que a maioria das aventuras da Sierra, a série é sobretudo lembrada pelos seus temas ambientais, pela jogabilidade point-and-click e pelo foco nos oceanos e nas florestas tropicais.</CustomColDescription>
+
+<CustomColDescription lang="de">EcoQuest ist eine kleine pädagogische Adventure-Reihe von Sierra, die mit EcoQuest: The Search for Cetus (1991) auf DOS begann, gefolgt von EcoQuest 2: Lost Secret of the Rainforest (1993). Die Reihe richtete sich an ein jüngeres Publikum als die meisten Sierra-Adventures und ist vor allem für ihre Umweltthemen, ihr Point-and-Click-Design und ihren Fokus auf Ozeane und Regenwälder bekannt.</CustomColDescription>
+
+<CustomColDescription lang="ru">EcoQuest - это небольшая образовательная приключенческая серия от Sierra, начавшаяся с EcoQuest: The Search for Cetus (1991) на DOS, за которой последовала EcoQuest 2: Lost Secret of the Rainforest (1993). Рассчитанная на более молодую аудиторию, чем большинство приключений Sierra, серия в первую очередь запомнилась своей экологической тематикой, point-and-click-механикой и вниманием к океанам и тропическим лесам.</CustomColDescription>
+
+<CustomColDescription lang="pl">EcoQuest to mała edukacyjna seria przygodowa od Sierra, rozpoczęta przez EcoQuest: The Search for Cetus (1991) na DOS, a następnie rozwinięta w EcoQuest 2: Lost Secret of the Rainforest (1993). Skierowana do młodszych odbiorców niż większość przygodówek Sierra, seria jest pamiętana głównie za tematykę ekologiczną, projekt point-and-click oraz skupienie na oceanach i lasach deszczowych.</CustomColDescription>
+
+<CustomColDescription lang="nl">EcoQuest is een kleine educatieve avonturenreeks van Sierra, begonnen met EcoQuest: The Search for Cetus (1991) op DOS, gevolgd door EcoQuest 2: Lost Secret of the Rainforest (1993). Gericht op een jonger publiek dan de meeste Sierra-avonturen, wordt de reeks vooral herinnerd om haar milieuthema's, point-and-click-ontwerp en focus op oceanen en regenwouden.</CustomColDescription>
+
+<CustomColDescription lang="ja">EcoQuestは、Sierraによる小規模な教育系アドベンチャーシリーズで、DOSのEcoQuest: The Search for Cetus (1991) から始まり、その後にEcoQuest 2: Lost Secret of the Rainforest (1993) が続きました。Sierraの他のアドベンチャーよりも若い層を意識した作品で、環境テーマ、point-and-click型のゲームプレイ、そして海や熱帯雨林を題材にしている点で主に知られています。</CustomColDescription>
+
+</variables>
+</theme>

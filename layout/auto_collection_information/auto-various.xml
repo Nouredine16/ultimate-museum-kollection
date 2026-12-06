@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<!-- English, by default -->
+<AutoColName>Various</AutoColName>
+
+<!-- French -->
+<AutoColName lang="fr">Divers</AutoColName>
+
+<!-- Spanish -->
+<AutoColName lang="es">Varios</AutoColName>
+
+<!-- Italian -->
+<AutoColName lang="it">Vari</AutoColName>
+
+<!-- Portuguese  -->
+<AutoColName lang="pt">Vários</AutoColName>
+
+<!-- Deutsch -->
+<AutoColName lang="de">Verschiedenes</AutoColName>
+
+<!-- Russian -->
+<AutoColName lang="ru">Разное</AutoColName>
+
+<!-- Polish -->
+<AutoColName lang="pl">Różne</AutoColName>
+
+<!-- Japanese  -->
+<AutoColName lang="ja">その他</AutoColName>
+
+<AutoColDescription>Automatic collection grouping all games whose genre has not yet been listed</AutoColDescription>
+
+<AutoColDescription lang="fr">Collection automatique regroupant tous les jeux dont le genre n’a pas encore été renseigné</AutoColDescription>
+
+<AutoColDescription lang="es">Colección automática que agrupa todos los juegos cuyo género aún no ha sido especificado</AutoColDescription>
+
+<AutoColDescription lang="de">Automatische Sammlung, die alle Spiele zusammenfasst, deren Genre noch nicht angegeben wurde</AutoColDescription>
+
+<AutoColDescription lang="it">Raccolta automatica che raggruppa tutti i giochi il cui genere non è ancora stato specificato</AutoColDescription>
+
+<AutoColDescription lang="pt">Coleção automática que agrupa todos os jogos cujo gênero ainda não foi especificado</AutoColDescription>
+
+<AutoColDescription lang="ru">Автоматическая коллекция, объединяющая все игры, жанр которых ещё не указан</AutoColDescription>
+
+<AutoColDescription lang="pl">Automatyczna kolekcja grupująca wszystkie gry, których gatunek nie został jeszcze określony</AutoColDescription>
+
+<AutoColDescription lang="nl">Automatische collectie die alle games groepeert waarvan het genre nog niet is opgegeven</AutoColDescription>
+
+<AutoColDescription lang="ja">ジャンルがまだ設定されていないすべてのゲームをまとめた自動コレクション</AutoColDescription>
+
+</variables>
+</theme>

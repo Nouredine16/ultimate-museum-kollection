@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Stunt Car Racer</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>MicroProse</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Stunt Car Racer is Geoff Crammond’s stunt racing line, built around elevated tracks, jumps, collapses, damage and head-to-head duels rather than traditional circuit driving. It began with Stunt Car Racer (1989, Amiga, Atari ST, Commodore 64), later reaching DOS, ZX Spectrum and Amstrad CPC.
+
+Its identity comes from narrow suspended tracks, risky landings, turbo use and a league structure where crashes and car wear matter as much as speed. More than a broad franchise, Stunt Car Racer is mainly defined by that original MicroProse release and its different home computer versions.</CustomColDescription>
+
+<CustomColDescription lang="fr">Stunt Car Racer est la lignée de course acrobatique de Geoff Crammond, construite autour de pistes surélevées, de sauts, d’effondrements, de dégâts et de duels en face à face plutôt que d’une conduite classique sur circuit. Elle a commencé avec Stunt Car Racer (1989, Amiga, Atari ST, Commodore 64), puis a ensuite atteint DOS, ZX Spectrum et Amstrad CPC.
+
+Son identité vient de pistes étroites suspendues, d’atterrissages risqués, de l’usage du turbo et d’une structure en ligue où les crashes et l’usure de la voiture comptent autant que la vitesse. Plus qu’une grande franchise, Stunt Car Racer reste surtout défini par cette sortie originale de MicroProse et par ses différentes versions sur micro-ordinateurs.</CustomColDescription>
+
+<CustomColDescription lang="es">Stunt Car Racer es la línea de carreras acrobáticas de Geoff Crammond, construida alrededor de pistas elevadas, saltos, derrumbes, daños y duelos directos en lugar de una conducción tradicional en circuito. Comenzó con Stunt Car Racer (1989, Amiga, Atari ST, Commodore 64), y después llegó también a DOS, ZX Spectrum y Amstrad CPC.
+
+Su identidad viene de pistas estrechas suspendidas, aterrizajes arriesgados, uso del turbo y una estructura de liga en la que los choques y el desgaste del coche importan tanto como la velocidad. Más que una gran franquicia, Stunt Car Racer queda definido sobre todo por ese lanzamiento original de MicroProse y por sus distintas versiones para ordenadores domésticos.</CustomColDescription>
+
+<CustomColDescription lang="it">Stunt Car Racer è la linea di corse acrobatiche di Geoff Crammond, costruita attorno a piste sopraelevate, salti, crolli, danni e duelli diretti invece che alla guida tradizionale su circuito. Iniziň con Stunt Car Racer (1989, Amiga, Atari ST, Commodore 64), arrivando poi anche su DOS, ZX Spectrum e Amstrad CPC.
+
+La sua identità deriva da piste strette sospese, atterraggi rischiosi, uso del turbo e una struttura a lega in cui incidenti e usura dell’auto contano quanto la velocità. Più che una grande franchise, Stunt Car Racer resta definito soprattutto da quell’uscita originale MicroProse e dalle sue diverse versioni per computer domestici.</CustomColDescription>
+
+<CustomColDescription lang="pt">Stunt Car Racer é a linha de corridas acrobáticas de Geoff Crammond, construída em torno de pistas elevadas, saltos, colapsos, danos e duelos diretos em vez da condução tradicional em circuito. Começou com Stunt Car Racer (1989, Amiga, Atari ST, Commodore 64), chegando depois também a DOS, ZX Spectrum e Amstrad CPC.
+
+A sua identidade vem de pistas estreitas suspensas, aterragens arriscadas, uso do turbo e uma estrutura de liga em que os acidentes e o desgaste do carro contam tanto como a velocidade. Mais do que uma grande franquia, Stunt Car Racer é sobretudo definido por esse lançamento original da MicroProse e pelas suas diferentes versões para computadores domésticos.</CustomColDescription>
+
+<CustomColDescription lang="de">Stunt Car Racer ist Geoff Crammonds Stunt-Rennspiel-Reihe, die auf erhöhten Strecken, Sprüngen, Einstürzen, Schaden und direkten Duellen statt auf klassischem Rundkursfahren aufbaut. Sie begann mit Stunt Car Racer (1989, Amiga, Atari ST, Commodore 64) und erschien später auch für DOS, ZX Spectrum und Amstrad CPC.
+
+Ihre Identität entsteht durch schmale schwebende Strecken, riskante Landungen, Turboeinsatz und eine Ligastruktur, in der Unfälle und Fahrzeugverschleiß ebenso wichtig sind wie Geschwindigkeit. Mehr als eine große Franchise wird Stunt Car Racer vor allem durch diese ursprüngliche MicroProse-Veröffentlichung und ihre verschiedenen Heimcomputer-Versionen definiert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Stunt Car Racer - это серия трюковых гонок Джеффа Краммонда, построенная вокруг приподнятых трасс, прыжков, обрушений, повреждений и дуэлей один на один вместо традиционной кольцевой езды. Она началась с Stunt Car Racer (1989, Amiga, Atari ST, Commodore 64), а позже вышла и на DOS, ZX Spectrum и Amstrad CPC.
+
+Её суть определяется узкими подвешенными трассами, рискованными приземлениями, использованием турбо и лиговой структурой, где аварии и износ машины значат не меньше, чем скорость. Больше чем крупная франшиза, Stunt Car Racer определяется прежде всего этим оригинальным релизом MicroProse и его разными версиями для домашних компьютеров.</CustomColDescription>
+
+<CustomColDescription lang="pl">Stunt Car Racer to seria wyścigów kaskaderskich Geoffa Crammonda, zbudowana wokół podniesionych torów, skoków, zawaleń, uszkodzeń i pojedynków jeden na jednego zamiast tradycyjnej jazdy po torze. Zaczęła się od Stunt Car Racer (1989, Amiga, Atari ST, Commodore 64), a później trafiła także na DOS, ZX Spectrum i Amstrad CPC.
+
+Jej tożsamość wynika z wąskich zawieszonych tras, ryzykownych lądowań, użycia turbo i struktury ligowej, w której kraksy oraz zużycie samochodu liczą się tak samo jak prędkość. Bardziej niż duża franczyza, Stunt Car Racer definiuje przede wszystkim ten oryginalny tytuł MicroProse i jego różne wersje na komputery domowe.</CustomColDescription>
+
+<CustomColDescription lang="ja">Stunt Car Racerは、通常のサーキット走行ではなく、高架コース、ジャンプ、崩落、ダメージ、そして1対1の直接対決を軸にしたGeoff Crammondのスタントレース作品です。Stunt Car Racer (1989, Amiga, Atari ST, Commodore 64) から始まり、その後はDOS、ZX Spectrum、Amstrad CPCにも展開されました。
+
+この作品の個性は、細く宙に浮いたコース、危険な着地、ターボの使い方、そしてスピードと同じくらい事故や車体の消耗が重要になるリーグ構造にあります。大きなフランチャイズというより、Stunt Car Racerは主にこのオリジナルのMicroProse作品と、その各種ホームコンピュータ版によって特徴づけられます。</CustomColDescription>
+
+</variables>
+</theme>

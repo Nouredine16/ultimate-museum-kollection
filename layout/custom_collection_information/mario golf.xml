@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mario Golf</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Mario Golf is a sports series by Nintendo and Camelot, turning golf into an accessible but technical game built around timing, spin, terrain reading and character-specific abilities. It follows the Mario Golf lineage that began with NES Open Tournament Golf (1991, NES).
+
+Mario Golf (1999, Nintendo 64) established the modern 3D formula, while Mario Golf / Mario Golf GB (1999, Game Boy Color) added RPG-style progression and Transfer Pak connectivity. Mario Golf: Toadstool Tour (2003, GameCube) expanded the console side with richer courses and Mushroom Kingdom hazards.
+
+Mario Golf: Advance Tour (2004, Game Boy Advance) kept the handheld role-playing structure, while Mario Golf: World Tour (2014, 3DS) added online play and downloadable courses. Mario Golf: Super Rush (2021, Switch) introduced Speed Golf, Battle Golf and motion controls.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mario Golf est une série sportive par Nintendo et Camelot, transformant le golf en un jeu accessible mais technique, construit autour du timing, de l’effet, de la lecture du terrain et des capacités propres à chaque personnage. Elle suit la lignée Mario Golf commencée avec NES Open Tournament Golf (1991, NES).
+
+Mario Golf (1999, Nintendo 64) a établi la formule 3D moderne, tandis que Mario Golf / Mario Golf GB (1999, Game Boy Color) a ajouté une progression de type RPG et la connectivité Transfer Pak. Mario Golf: Toadstool Tour (2003, GameCube) a développé la partie console avec des parcours plus riches et des dangers du Mushroom Kingdom.
+
+Mario Golf: Advance Tour (2004, Game Boy Advance) a conservé la structure portable orientée jeu de rôle, tandis que Mario Golf: World Tour (2014, 3DS) a ajouté le jeu en ligne et des parcours téléchargeables. Mario Golf: Super Rush (2021, Switch) a introduit Speed Golf, Battle Golf et les contrôles par mouvement.</CustomColDescription>
+
+<CustomColDescription lang="es">Mario Golf es una serie deportiva de Nintendo y Camelot, que convierte el golf en un juego accesible pero técnico, construido alrededor del timing, el efecto, la lectura del terreno y las habilidades propias de cada personaje. Sigue la línea Mario Golf que comenzó con NES Open Tournament Golf (1991, NES).
+
+Mario Golf (1999, Nintendo 64) estableció la fórmula 3D moderna, mientras que Mario Golf / Mario Golf GB (1999, Game Boy Color) añadió progresión de estilo RPG y conectividad Transfer Pak. Mario Golf: Toadstool Tour (2003, GameCube) amplió la parte de consola con campos más ricos y peligros del Mushroom Kingdom.
+
+Mario Golf: Advance Tour (2004, Game Boy Advance) mantuvo la estructura portátil de rol, mientras que Mario Golf: World Tour (2014, 3DS) añadió juego en línea y campos descargables. Mario Golf: Super Rush (2021, Switch) introdujo Speed Golf, Battle Golf y controles por movimiento.</CustomColDescription>
+
+<CustomColDescription lang="it">Mario Golf è una serie sportiva di Nintendo e Camelot, che trasforma il golf in un gioco accessibile ma tecnico, costruito attorno a tempismo, effetto, lettura del terreno e abilità specifiche dei personaggi. Segue la linea Mario Golf iniziata con NES Open Tournament Golf (1991, NES).
+
+Mario Golf (1999, Nintendo 64) stabilì la formula 3D moderna, mentre Mario Golf / Mario Golf GB (1999, Game Boy Color) aggiunse progressione in stile RPG e connettività Transfer Pak. Mario Golf: Toadstool Tour (2003, GameCube) ampliò il lato console con campi più ricchi e pericoli del Mushroom Kingdom.
+
+Mario Golf: Advance Tour (2004, Game Boy Advance) mantenne la struttura portatile da gioco di ruolo, mentre Mario Golf: World Tour (2014, 3DS) aggiunse gioco online e campi scaricabili. Mario Golf: Super Rush (2021, Switch) introdusse Speed Golf, Battle Golf e controlli di movimento.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mario Golf é uma série esportiva da Nintendo e da Camelot, transformando o golfe em um jogo acessível, mas técnico, construído em torno de timing, efeito, leitura do terreno e habilidades específicas dos personagens. Ela segue a linhagem Mario Golf que começou com NES Open Tournament Golf (1991, NES).
+
+Mario Golf (1999, Nintendo 64) estabeleceu a fórmula 3D moderna, enquanto Mario Golf / Mario Golf GB (1999, Game Boy Color) adicionou progressão em estilo RPG e conectividade Transfer Pak. Mario Golf: Toadstool Tour (2003, GameCube) expandiu o lado de console com campos mais ricos e perigos do Mushroom Kingdom.
+
+Mario Golf: Advance Tour (2004, Game Boy Advance) manteve a estrutura portátil de RPG, enquanto Mario Golf: World Tour (2014, 3DS) adicionou jogo online e campos baixáveis. Mario Golf: Super Rush (2021, Switch) introduziu Speed Golf, Battle Golf e controles por movimento.</CustomColDescription>
+
+<CustomColDescription lang="de">Mario Golf ist eine Sportspielreihe von Nintendo und Camelot, die Golf zu einem zugänglichen, aber technischen Spiel macht, aufgebaut um Timing, Spin, Geländelesen und charakterspezifische Fähigkeiten. Sie folgt der Mario Golf-Linie, die mit NES Open Tournament Golf (1991, NES) begann.
+
+Mario Golf (1999, Nintendo 64) legte die moderne 3D-Formel fest, während Mario Golf / Mario Golf GB (1999, Game Boy Color) RPG-artigen Fortschritt und Transfer Pak-Konnektivität hinzufügte. Mario Golf: Toadstool Tour (2003, GameCube) erweiterte die Konsolenseite mit reicheren Kursen und Gefahren aus dem Mushroom Kingdom.
+
+Mario Golf: Advance Tour (2004, Game Boy Advance) behielt die Handheld-Rollenspielstruktur bei, während Mario Golf: World Tour (2014, 3DS) Online-Spiel und herunterladbare Kurse hinzufügte. Mario Golf: Super Rush (2021, Switch) führte Speed Golf, Battle Golf und Bewegungssteuerung ein.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mario Golf - спортивная серия Nintendo и Camelot, превращающая гольф в доступную, но техническую игру, построенную вокруг тайминга, подкрутки, чтения рельефа и уникальных способностей персонажей. Она продолжает линию Mario Golf, начавшуюся с NES Open Tournament Golf (1991, NES).
+
+Mario Golf (1999, Nintendo 64) заложила современную 3D-формулу, а Mario Golf / Mario Golf GB (1999, Game Boy Color) добавила прогрессию в стиле RPG и поддержку Transfer Pak. Mario Golf: Toadstool Tour (2003, GameCube) расширила консольную часть более насыщенными полями и опасностями Mushroom Kingdom.
+
+Mario Golf: Advance Tour (2004, Game Boy Advance) сохранила портативную ролевую структуру, а Mario Golf: World Tour (2014, 3DS) добавила онлайн-игру и загружаемые поля. Mario Golf: Super Rush (2021, Switch) представила Speed Golf, Battle Golf и управление движением.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mario Golf to sportowa seria Nintendo i Camelot, zmieniająca golf w przystępną, ale techniczną grę opartą na wyczuciu czasu, rotacji, czytaniu terenu i zdolnościach poszczególnych postaci. Kontynuuje linię Mario Golf rozpoczętą przez NES Open Tournament Golf (1991, NES).
+
+Mario Golf (1999, Nintendo 64) ustanowiło nowoczesną formułę 3D, a Mario Golf / Mario Golf GB (1999, Game Boy Color) dodało progresję w stylu RPG i łączność Transfer Pak. Mario Golf: Toadstool Tour (2003, GameCube) rozwinęło stronę konsolową bogatszymi polami i zagrożeniami z Mushroom Kingdom.
+
+Mario Golf: Advance Tour (2004, Game Boy Advance) zachowało przenośną strukturę RPG, a Mario Golf: World Tour (2014, 3DS) dodało grę online i pola do pobrania. Mario Golf: Super Rush (2021, Switch) wprowadziło Speed Golf, Battle Golf i sterowanie ruchem.</CustomColDescription>
+
+<CustomColDescription lang="ja">Mario Golfは、NintendoとCamelotによるスポーツシリーズで、ゴルフをタイミング、スピン、地形の読み取り、キャラクターごとの能力を軸にした、遊びやすくも技術的なゲームにしている。NES Open Tournament Golf (1991, NES)から始まるMario Golfの流れを受け継いでいる。
+
+Mario Golf (1999, Nintendo 64)は現代的な3D形式を確立し、Mario Golf / Mario Golf GB (1999, Game Boy Color)はRPG風の成長要素とTransfer Pak連携を加えた。Mario Golf: Toadstool Tour (2003, GameCube)は、より豊かなコースとMushroom Kingdomらしい仕掛けでコンソール側を広げた。
+
+Mario Golf: Advance Tour (2004, Game Boy Advance)は携帯機向けのロールプレイング構造を保ち、Mario Golf: World Tour (2014, 3DS)はオンラインプレイとダウンロードコースを追加した。Mario Golf: Super Rush (2021, Switch)はSpeed Golf、Battle Golf、モーション操作を導入した。</CustomColDescription>
+
+</variables>
+</theme>

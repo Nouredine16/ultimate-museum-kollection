@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>WinBack</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Koei</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>WinBack is a third-person tactical action series by Omega Force and Koei, known for its cover-based shooting before the mechanic became common in console action games. The first game, WinBack: Covert Operations (1999, Nintendo 64, PS2), follows a counter-terrorist mission inside a captured weapons facility.
+
+Its sequel, WinBack 2: Project Poseidon (2006, PS2, Xbox), kept the squad-based military setting but shifted toward mission-based structure and multiple operatives. The series remained small, but the original became notable for its lock-on shooting, laser-sight aiming, and early use of cover mechanics.</CustomColDescription>
+
+<CustomColDescription lang="fr">WinBack est une série d’action tactique à la troisième personne par Omega Force et Koei, connue pour ses tirs depuis une couverture avant que cette mécanique ne devienne courante dans les jeux d’action sur console. Le premier jeu, WinBack: Covert Operations (1999, Nintendo 64, PS2), suit une mission antiterroriste dans une installation d’armement capturée.
+
+Sa suite, WinBack 2: Project Poseidon (2006, PS2, Xbox), conserve le cadre militaire en escouade mais s’oriente vers une structure par missions et plusieurs agents jouables. La série est restée limitée, mais l’original s’est distingué par son tir avec verrouillage, sa visée laser et son usage précoce des mécaniques de couverture.</CustomColDescription>
+
+<CustomColDescription lang="es">WinBack es una serie de acción táctica en tercera persona de Omega Force y Koei, conocida por sus tiroteos con cobertura antes de que esta mecánica se volviera común en los juegos de acción para consola. El primer juego, WinBack: Covert Operations (1999, Nintendo 64, PS2), sigue una misión antiterrorista dentro de una instalación de armas capturada.
+
+Su secuela, WinBack 2: Project Poseidon (2006, PS2, Xbox), mantuvo el entorno militar de escuadrón, pero cambió hacia una estructura por misiones y varios agentes. La serie siguió siendo pequeña, pero el original destacó por sus disparos con fijación, la mira láser y el uso temprano de mecánicas de cobertura.</CustomColDescription>
+
+<CustomColDescription lang="it">WinBack è una serie d’azione tattica in terza persona di Omega Force e Koei, nota per gli scontri a fuoco basati sulle coperture prima che questa meccanica diventasse comune nei giochi d’azione su console. Il primo gioco, WinBack: Covert Operations (1999, Nintendo 64, PS2), segue una missione antiterrorismo in un impianto d’armi occupato.
+
+Il seguito, WinBack 2: Project Poseidon (2006, PS2, Xbox), mantenne l’ambientazione militare a squadre ma passò a una struttura a missioni e a più agenti operativi. La serie rimase piccola, ma l’originale divenne noto per il tiro con aggancio, il mirino laser e l’uso precoce delle meccaniche di copertura.</CustomColDescription>
+
+<CustomColDescription lang="pt">WinBack é uma série de ação tática em terceira pessoa da Omega Force e da Koei, conhecida por seus tiroteios com cobertura antes de essa mecânica se tornar comum nos jogos de ação para console. O primeiro jogo, WinBack: Covert Operations (1999, Nintendo 64, PS2), acompanha uma missão antiterrorista dentro de uma instalação de armas capturada.
+
+Sua sequência, WinBack 2: Project Poseidon (2006, PS2, Xbox), manteve o cenário militar em equipe, mas mudou para uma estrutura baseada em missões e vários agentes. A série permaneceu pequena, mas o original ficou conhecido pela mira com travamento, pela mira laser e pelo uso inicial de mecânicas de cobertura.</CustomColDescription>
+
+<CustomColDescription lang="de">WinBack ist eine Third-Person-Taktikactionreihe von Omega Force und Koei, bekannt für deckungsbasierte Schusswechsel, bevor diese Mechanik in Konsolen-Actionspielen üblich wurde. Das erste Spiel, WinBack: Covert Operations (1999, Nintendo 64, PS2), folgt einer Antiterror-Mission in einer besetzten Waffenanlage.
+
+Die Fortsetzung, WinBack 2: Project Poseidon (2006, PS2, Xbox), behielt das militärische Squad-Szenario bei, wechselte aber zu einer missionsbasierten Struktur mit mehreren Einsatzkräften. Die Reihe blieb klein, doch das Original wurde durch Lock-on-Schüsse, Laservisier und den frühen Einsatz von Deckungsmechaniken bemerkenswert.</CustomColDescription>
+
+<CustomColDescription lang="ru">WinBack - серия тактических экшенов от третьего лица от Omega Force и Koei, известная стрельбой из укрытий еще до того, как эта механика стала привычной в консольных экшенах. Первая игра, WinBack: Covert Operations (1999, Nintendo 64, PS2), рассказывает о контртеррористической миссии на захваченном оружейном объекте.
+
+Сиквел, WinBack 2: Project Poseidon (2006, PS2, Xbox), сохранил военную командную основу, но перешел к миссионной структуре и нескольким оперативникам. Серия осталась небольшой, но оригинал стал заметен благодаря стрельбе с захватом цели, лазерному прицелу и раннему использованию механик укрытий.</CustomColDescription>
+
+<CustomColDescription lang="pl">WinBack to seria taktycznych gier akcji z perspektywy trzeciej osoby od Omega Force i Koei, znana ze strzelania zza osłon, zanim ta mechanika stała się powszechna w konsolowych grach akcji. Pierwsza gra, WinBack: Covert Operations (1999, Nintendo 64, PS2), przedstawia misję antyterrorystyczną w przejętym obiekcie z bronią.
+
+Kontynuacja, WinBack 2: Project Poseidon (2006, PS2, Xbox), zachowała wojskowe realia drużynowe, ale przeszła na strukturę misyjną i kilku operatorów. Seria pozostała niewielka, lecz oryginał wyróżnił się strzelaniem z namierzaniem, celownikiem laserowym i wczesnym użyciem mechanik osłon.</CustomColDescription>
+
+<CustomColDescription lang="ja">WinBackは、Omega ForceとKoeiによる三人称視点のタクティカルアクションシリーズで、コンソール向けアクションゲームで一般化する前にカバーを使った射撃を取り入れたことで知られている。第1作WinBack: Covert Operations (1999, Nintendo 64, PS2)は、占拠された兵器施設での対テロ任務を描く。
+
+続編のWinBack 2: Project Poseidon (2006, PS2, Xbox)は、部隊ベースの軍事設定を保ちながら、ミッション制と複数の工作員へと構成を変えた。シリーズの規模は小さいが、初代はロックオン射撃、レーザーサイト照準、カバー mechanics の早期採用で注目された。</CustomColDescription>
+
+</variables>
+</theme>

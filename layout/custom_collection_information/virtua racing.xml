@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Virtua Racing</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Virtua Racing is a SEGA arcade racing series developed by AM2, notable for its early real-time 3D polygon graphics and influence on SEGA's later Model-based arcade racers. It began with Virtua Racing (1992, SEGA Model 1), then came to Mega Drive, 32X and Saturn.
+
+Home versions included different technical adaptations, from the SVP chip in the Mega Drive cartridge to Virtua Racing Deluxe (1994, 32X). Virtua Racing: FlatOut (2004, PS2) later expanded the original with extra cars and circuits in the SEGA Ages 2500 line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Virtua Racing est une série de course arcade de SEGA développée par AM2, connue pour ses premiers graphismes 3D polygonaux en temps réel et son influence sur les futurs jeux de course arcade SEGA basés sur les cartes Model. Elle débute avec Virtua Racing (1992, SEGA Model 1), puis arrive sur Mega Drive, 32X et Saturn.
+
+Les versions domestiques proposent différentes adaptations techniques, du chip SVP intégré à la cartouche Mega Drive à Virtua Racing Deluxe (1994, 32X). Virtua Racing: FlatOut (2004, PS2) élargit plus tard l'original avec des voitures et circuits supplémentaires dans la gamme SEGA Ages 2500.</CustomColDescription>
+
+<CustomColDescription lang="es">Virtua Racing es una serie de carreras arcade de SEGA desarrollada por AM2, destacada por sus primeros gráficos poligonales 3D en tiempo real y su influencia en los posteriores juegos de carreras arcade de SEGA basados en placas Model. Comenzó con Virtua Racing (1992, SEGA Model 1), y luego llegó a Mega Drive, 32X y Saturn.
+
+Las versiones domésticas incluyeron distintas adaptaciones técnicas, desde el chip SVP del cartucho de Mega Drive hasta Virtua Racing Deluxe (1994, 32X). Virtua Racing: FlatOut (2004, PS2) amplió más tarde el original con coches y circuitos adicionales dentro de la línea SEGA Ages 2500.</CustomColDescription>
+
+<CustomColDescription lang="it">Virtua Racing è una serie di corse arcade di SEGA sviluppata da AM2, nota per i primi grafici 3D poligonali in tempo reale e per l'influenza sui successivi giochi di guida arcade SEGA basati sulle schede Model. Inizia con Virtua Racing (1992, SEGA Model 1), poi arriva su Mega Drive, 32X e Saturn.
+
+Le versioni domestiche inclusero diverse adattamenti tecnici, dal chip SVP nella cartuccia Mega Drive a Virtua Racing Deluxe (1994, 32X). Virtua Racing: FlatOut (2004, PS2) ampliò in seguito l'originale con auto e circuiti aggiuntivi nella linea SEGA Ages 2500.</CustomColDescription>
+
+<CustomColDescription lang="pt">Virtua Racing é uma série de corridas arcade da SEGA desenvolvida pela AM2, notável pelos seus primeiros gráficos 3D poligonais em tempo real e pela influência nos posteriores jogos de corrida arcade da SEGA baseados nas placas Model. Começou com Virtua Racing (1992, SEGA Model 1), chegando depois à Mega Drive, 32X e Saturn.
+
+As versões domésticas incluíram diferentes adaptações técnicas, desde o chip SVP no cartucho de Mega Drive até Virtua Racing Deluxe (1994, 32X). Virtua Racing: FlatOut (2004, PS2) expandiu mais tarde o original com carros e circuitos adicionais na linha SEGA Ages 2500.</CustomColDescription>
+
+<CustomColDescription lang="de">Virtua Racing ist eine Arcade-Rennspielserie von SEGA, entwickelt von AM2, bekannt für frühe Echtzeit-3D-Polygongrafik und ihren Einfluss auf SEGAs spätere Model-basierte Arcade-Rennspiele. Sie begann mit Virtua Racing (1992, SEGA Model 1) und erschien danach für Mega Drive, 32X und Saturn.
+
+Die Heimversionen boten unterschiedliche technische Anpassungen, vom SVP-Chip im Mega-Drive-Modul bis zu Virtua Racing Deluxe (1994, 32X). Virtua Racing: FlatOut (2004, PS2) erweiterte das Original später mit zusätzlichen Fahrzeugen und Strecken in der Reihe SEGA Ages 2500.</CustomColDescription>
+
+<CustomColDescription lang="ru">Virtua Racing - это серия аркадных гонок SEGA, разработанная AM2, известная ранней 3D-полигональной графикой в реальном времени и влиянием на последующие аркадные гонки SEGA на платах Model. Она началась с Virtua Racing (1992, SEGA Model 1), а затем вышла на Mega Drive, 32X и Saturn.
+
+Домашние версии включали разные технические адаптации, от чипа SVP в картридже Mega Drive до Virtua Racing Deluxe (1994, 32X). Virtua Racing: FlatOut (2004, PS2) позже расширила оригинал дополнительными машинами и трассами в линейке SEGA Ages 2500.</CustomColDescription>
+
+<CustomColDescription lang="pl">Virtua Racing to seria wyścigów arcade od SEGA, opracowana przez AM2, znana z wczesnej poligonalnej grafiki 3D w czasie rzeczywistym i wpływu na późniejsze wyścigi arcade SEGA oparte na płytach Model. Rozpoczęła się od Virtua Racing (1992, SEGA Model 1), a później trafiła na Mega Drive, 32X i Saturn.
+
+Wersje domowe obejmowały różne adaptacje techniczne, od chipa SVP w kartridżu Mega Drive po Virtua Racing Deluxe (1994, 32X). Virtua Racing: FlatOut (2004, PS2) później rozszerzyło oryginał o dodatkowe samochody i tory w linii SEGA Ages 2500.</CustomColDescription>
+
+<CustomColDescription lang="ja">Virtua Racingは、AM2が開発したSEGAのアーケードレースシリーズで、初期のリアルタイム3Dポリゴン表現と、後のSEGA製Model基板レースゲームへの影響で知られる。Virtua Racing (1992, SEGA Model 1)から始まり、その後Mega Drive、32X、Saturnに移植された。
+
+家庭用版では、Mega DriveカートリッジのSVPチップからVirtua Racing Deluxe (1994, 32X)まで、異なる技術的適応が行われた。Virtua Racing: FlatOut (2004, PS2)は後にSEGA Ages 2500ラインで、原作に追加車種とコースを加えた。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Shadowrun</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>FASA</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Shadowrun is a cyberpunk fantasy game line based on the tabletop RPG created by FASA, mixing hackers, megacorporations, magic and urban dystopia across several very different video game interpretations. The best-known early titles are Shadowrun (1993, SNES), a more action-RPG take, and Shadowrun (1994, Mega Drive), which pushed the setting further into detective work, Matrix exploration and open-ended progression.
+
+Later entries include Shadowrun (2007, Windows, Xbox 360), a multiplayer-focused FPS built around class abilities and team play, Shadowrun Returns (2013, Windows; later macOS, iOS, Android, Switch, PS4, PS5, Xbox One, Xbox Series X/S), Shadowrun: Dragonfall (2014, Windows; later in Shadowrun Trilogy on consoles) and Shadowrun: Hong Kong (2015, Windows; later in Shadowrun Trilogy on consoles). More than most licensed lines, Shadowrun is defined by the strength of its setting rather than one single formula, with the SNES, Mega Drive and Harebrained Schemes era remaining the core of its video game identity.</CustomColDescription>
+
+<CustomColDescription lang="fr">Shadowrun est une ligne de jeux cyberpunk fantasy basée sur le jeu de rôle sur table créé par FASA, mêlant hackers, mégacorporations, magie et dystopie urbaine à travers plusieurs interprétations vidéoludiques très différentes. Les titres anciens les plus connus sont Shadowrun (1993, SNES), dans une approche plus action-RPG, et Shadowrun (1994, Mega Drive), qui pousse davantage l'univers vers l'enquête, l'exploration de la Matrix et une progression plus ouverte.
+
+Les épisodes suivants incluent Shadowrun (2007, Windows, Xbox 360), un FPS multijoueur centré sur les capacités de classe et le jeu en équipe, Shadowrun Returns (2013, Windows ; puis macOS, iOS, Android, Switch, PS4, PS5, Xbox One, Xbox Series X/S), Shadowrun: Dragonfall (2014, Windows ; puis dans Shadowrun Trilogy sur consoles) et Shadowrun: Hong Kong (2015, Windows ; puis dans Shadowrun Trilogy sur consoles). Plus que la plupart des licences, Shadowrun se définit par la force de son univers plutôt que par une formule unique, l'époque SNES, Mega Drive et Harebrained Schemes restant le cœur de son identité vidéoludique.</CustomColDescription>
+
+<CustomColDescription lang="es">Shadowrun es una línea de juegos cyberpunk fantasy basada en el juego de rol de mesa creado por FASA, que mezcla hackers, megacorporaciones, magia y distopía urbana a través de varias interpretaciones muy diferentes en videojuegos. Los títulos clásicos más conocidos son Shadowrun (1993, SNES), con un enfoque más action-RPG, y Shadowrun (1994, Mega Drive), que llevó el universo más hacia la investigación, la exploración de la Matrix y una progresión abierta.
+
+Las entregas posteriores incluyen Shadowrun (2007, Windows, Xbox 360), un FPS multijugador centrado en habilidades de clase y juego en equipo, Shadowrun Returns (2013, Windows; más tarde macOS, iOS, Android, Switch, PS4, PS5, Xbox One, Xbox Series X/S), Shadowrun: Dragonfall (2014, Windows; más tarde en Shadowrun Trilogy en consolas) y Shadowrun: Hong Kong (2015, Windows; más tarde en Shadowrun Trilogy en consolas). Más que la mayoría de las líneas con licencia, Shadowrun se define por la fuerza de su universo más que por una sola fórmula, y la era de SNES, Mega Drive y Harebrained Schemes sigue siendo el núcleo de su identidad en videojuegos.</CustomColDescription>
+
+<CustomColDescription lang="it">Shadowrun è una linea di giochi cyberpunk fantasy basata sul gioco di ruolo da tavolo creato da FASA, che mescola hacker, megacorporazioni, magia e distopia urbana attraverso interpretazioni videoludiche molto diverse tra loro. I titoli classici più noti sono Shadowrun (1993, SNES), in una forma più action-RPG, e Shadowrun (1994, Mega Drive), che ha spinto l'ambientazione verso indagini, esplorazione della Matrix e progressione aperta.
+
+Tra i capitoli successivi ci sono Shadowrun (2007, Windows, Xbox 360), un FPS multigiocatore basato su abilità di classe e gioco di squadra, Shadowrun Returns (2013, Windows; poi macOS, iOS, Android, Switch, PS4, PS5, Xbox One, Xbox Series X/S), Shadowrun: Dragonfall (2014, Windows; poi in Shadowrun Trilogy su console) e Shadowrun: Hong Kong (2015, Windows; poi in Shadowrun Trilogy su console). Più di molte altre linee su licenza, Shadowrun si definisce per la forza della sua ambientazione più che per una sola formula, con l'epoca SNES, Mega Drive e Harebrained Schemes che resta il cuore della sua identità videoludica.</CustomColDescription>
+
+<CustomColDescription lang="pt">Shadowrun é uma linha de jogos cyberpunk fantasy baseada no RPG de mesa criado pela FASA, misturando hackers, megacorporações, magia e distopia urbana através de várias interpretações muito diferentes em videojogos. Os títulos clássicos mais conhecidos são Shadowrun (1993, SNES), numa abordagem mais action-RPG, e Shadowrun (1994, Mega Drive), que levou o universo mais para o lado da investigação, da exploração da Matrix e de uma progressão aberta.
+
+As entradas posteriores incluem Shadowrun (2007, Windows, Xbox 360), um FPS multijogador centrado em habilidades de classe e jogo em equipa, Shadowrun Returns (2013, Windows; depois macOS, iOS, Android, Switch, PS4, PS5, Xbox One, Xbox Series X/S), Shadowrun: Dragonfall (2014, Windows; depois em Shadowrun Trilogy nas consolas) e Shadowrun: Hong Kong (2015, Windows; depois em Shadowrun Trilogy nas consolas). Mais do que a maioria das linhas licenciadas, Shadowrun define-se pela força do seu universo mais do que por uma única fórmula, com a era SNES, Mega Drive e Harebrained Schemes a permanecer como o núcleo da sua identidade nos videojogos.</CustomColDescription>
+
+<CustomColDescription lang="de">Shadowrun ist eine Cyberpunk-Fantasy-Spielereihe auf Basis des von FASA erschaffenen Pen-&amp;-Paper-RPGs und verbindet Hacker, Megakonzerne, Magie und urbane Dystopie in mehreren sehr unterschiedlichen Videospiel-Interpretationen. Die bekanntesten frühen Titel sind Shadowrun (1993, SNES) als eher action-RPG-hafte Umsetzung und Shadowrun (1994, Mega Drive), das das Setting stärker in Richtung Ermittlungsarbeit, Matrix-Erkundung und offene Progression verschob.
+
+Zu den späteren Teilen gehören Shadowrun (2007, Windows, Xbox 360), ein auf Klassenfähigkeiten und Teamspiel ausgelegter Multiplayer-FPS, Shadowrun Returns (2013, Windows; später macOS, iOS, Android, Switch, PS4, PS5, Xbox One, Xbox Series X/S), Shadowrun: Dragonfall (2014, Windows; später in Shadowrun Trilogy auf Konsolen) und Shadowrun: Hong Kong (2015, Windows; später in Shadowrun Trilogy auf Konsolen). Mehr als viele andere lizenzierte Reihen wird Shadowrun durch die Stärke seines Settings statt durch eine einzelne Formel definiert, wobei die SNES-, Mega-Drive- und Harebrained-Schemes-Ära den Kern seiner Videospiel-Identität bildet.</CustomColDescription>
+
+<CustomColDescription lang="ru">Shadowrun - это игровая линия в жанре cyberpunk fantasy, основанная на настольной RPG, созданной FASA, и сочетающая хакеров, мегакорпорации, магию и городскую дистопию в нескольких очень разных видеоигровых интерпретациях. Самые известные ранние игры - Shadowrun (1993, SNES), более action-RPG-версия, и Shadowrun (1994, Mega Drive), которая сильнее уводила вселенную в сторону расследований, исследования Matrix и открытой прогрессии.
+
+К более поздним частям относятся Shadowrun (2007, Windows, Xbox 360), многопользовательский FPS, построенный вокруг классовых способностей и командной игры, Shadowrun Returns (2013, Windows; позже macOS, iOS, Android, Switch, PS4, PS5, Xbox One, Xbox Series X/S), Shadowrun: Dragonfall (2014, Windows; позже в составе Shadowrun Trilogy на консолях) и Shadowrun: Hong Kong (2015, Windows; позже в составе Shadowrun Trilogy на консолях). Больше, чем большинство лицензированных игровых линий, Shadowrun определяется силой своего мира, а не одной формулой, и именно эпоха SNES, Mega Drive и Harebrained Schemes остаётся ядром его игровой идентичности.</CustomColDescription>
+
+<CustomColDescription lang="pl">Shadowrun to linia gier cyberpunk fantasy oparta na papierowym RPG stworzonym przez FASA, łącząca hakerów, megakorporacje, magię i miejską dystopię w kilku bardzo różnych interpretacjach growych. Najbardziej znane wczesne tytuły to Shadowrun (1993, SNES), bardziej action-RPG-owe ujęcie, oraz Shadowrun (1994, Mega Drive), które mocniej przesunęło to uniwersum w stronę śledztwa, eksploracji Matrix i otwartej progresji.
+
+Późniejsze odsłony obejmują Shadowrun (2007, Windows, Xbox 360), multiplayerowy FPS oparty na umiejętnościach klas i grze zespołowej, Shadowrun Returns (2013, Windows; później macOS, iOS, Android, Switch, PS4, PS5, Xbox One, Xbox Series X/S), Shadowrun: Dragonfall (2014, Windows; później w Shadowrun Trilogy na konsolach) oraz Shadowrun: Hong Kong (2015, Windows; później w Shadowrun Trilogy na konsolach). Bardziej niż większość licencjonowanych linii, Shadowrun definiuje siła jego świata, a nie jedna formuła, a era SNES, Mega Drive i Harebrained Schemes pozostaje rdzeniem jego growej tożsamości.</CustomColDescription>
+
+<CustomColDescription lang="ja">Shadowrun は、FASA が生み出した tabletop RPG を原作とする cyberpunk fantasy game line で、hacker、megacorporation、magic、urban dystopia を組み合わせた複数のまったく異なる videogame interpretation を持っています。初期の代表作は、より action-RPG 的な Shadowrun (1993, SNES) と、investigation、Matrix exploration、open-ended progression を強めた Shadowrun (1994, Mega Drive) です。
+
+後年の作品には、class ability と team play を軸にした multiplayer FPS の Shadowrun (2007, Windows, Xbox 360)、Shadowrun Returns (2013, Windows; のちに macOS, iOS, Android, Switch, PS4, PS5, Xbox One, Xbox Series X/S)、Shadowrun: Dragonfall (2014, Windows; のちに console 向け Shadowrun Trilogy に収録)、Shadowrun: Hong Kong (2015, Windows; のちに console 向け Shadowrun Trilogy に収録) があります。多くの licensed line 以上に、Shadowrun は単一の formula よりも setting の強さで定義されており、SNES、Mega Drive、そして Harebrained Schemes の時代が videogame identity の中心になっています。</CustomColDescription>
+
+</variables>
+</theme>

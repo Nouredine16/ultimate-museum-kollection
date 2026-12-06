@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+
+<!-- English, by default -->
+<SystemDescription>Developed by Taito and Toshiba Personal Computer Systems, the TAITO Type X entered Japanese arcades in 2004. It ran Windows XP Embedded on a PC-based platform. Taito could configure its processor and graphics hardware to suit each game, so the Type X had different hardware configurations rather than several separately named models.
+
+Technical specifications:
+&#160;&#160;&#160;&#160; - Processor: Intel Celeron 2.5 GHz as standard, with faster Celeron and Pentium 4 configurations
+&#160;&#160;&#160;&#160; - Graphics: AGP ATI Radeon cards, from Radeon 9200 SE to Radeon X800 XT
+&#160;&#160;&#160;&#160; - Memory: 256 MB DDR266 RAM, expandable to 2 GB DDR400
+&#160;&#160;&#160;&#160; - Storage: IDE or SATA hard drive
+&#160;&#160;&#160;&#160; - Game media: Hard drive
+&#160;&#160;&#160;&#160; - Video output: VGA, commonly 640 × 480
+&#160;&#160;&#160;&#160; - Audio: AC’97 six-channel audio
+&#160;&#160;&#160;&#160; - Arcade I/O: JVS
+
+Notable games for the TAITO Type X:
+&#160;&#160;&#160;&#160; - The King of Fighters ’98: Ultimate Match (2008)
+&#160;&#160;&#160;&#160; - Giga Wing Generations (2004)
+&#160;&#160;&#160;&#160; - Raiden III (2005)
+&#160;&#160;&#160;&#160; - Homura (2005)
+&#160;&#160;&#160;&#160; - Tetris: The Grand Master 3 – Terror-Instinct (2005)
+&#160;&#160;&#160;&#160; - Raiden IV (2007)
+
+The Type X was followed by the Type X+ (2005), Type X² (2007), Type X Zero (2011), Type X³ (2012) and Type X4 (2016). Taito joined the Square Enix group in 2005. Competitors included Sammy’s Atomiswave and Sega’s Lindbergh.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Développé par Taito et Toshiba Personal Computer Systems, le TAITO Type X fait son apparition dans les salles d’arcade japonaises en 2004. Il fonctionne sous Windows XP Embedded et repose sur une architecture de PC. Taito pouvait adapter le processeur et la carte graphique aux besoins de chaque jeu : le Type X existait donc en différentes configurations matérielles, et non sous plusieurs noms de modèle.
+
+Caractéristiques techniques :
+&#160;&#160;&#160;&#160; - Processeur : Intel Celeron à 2,5 GHz en configuration standard, avec des configurations Celeron et Pentium 4 plus rapides
+&#160;&#160;&#160;&#160; - Graphismes : cartes ATI Radeon AGP, de la Radeon 9200 SE à la Radeon X800 XT
+&#160;&#160;&#160;&#160; - Mémoire : 256 Mo de RAM DDR266, extensible à 2 Go de DDR400
+&#160;&#160;&#160;&#160; - Stockage : disque dur IDE ou SATA
+&#160;&#160;&#160;&#160; - Support des jeux : disque dur
+&#160;&#160;&#160;&#160; - Sortie vidéo : VGA, généralement en 640 × 480
+&#160;&#160;&#160;&#160; - Audio : son AC’97 six canaux
+&#160;&#160;&#160;&#160; - Entrées-sorties arcade : JVS
+
+Jeux marquants du TAITO Type X :
+&#160;&#160;&#160;&#160; - The King of Fighters ’98: Ultimate Match (2008)
+&#160;&#160;&#160;&#160; - Giga Wing Generations (2004)
+&#160;&#160;&#160;&#160; - Raiden III (2005)
+&#160;&#160;&#160;&#160; - Homura (2005)
+&#160;&#160;&#160;&#160; - Tetris: The Grand Master 3 – Terror-Instinct (2005)
+&#160;&#160;&#160;&#160; - Raiden IV (2007)
+
+Le Type X a ensuite été suivi par le Type X+ (2005), le Type X² (2007), le Type X Zero (2011), le Type X³ (2012) et le Type X4 (2016). Taito a rejoint le groupe Square Enix en 2005. Ses concurrents comprenaient l’Atomiswave de Sammy et le Lindbergh de Sega.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Das TAITO Type X wurde von Taito und Toshiba Personal Computer Systems entwickelt und kam 2004 in japanische Spielhallen. Es nutzte Windows XP Embedded und eine PC-basierte Architektur. Taito konnte Prozessor und Grafik je nach Spiel anpassen. Das Type X hatte daher unterschiedliche Hardwarekonfigurationen, aber keine mehreren separat benannten Modelle.
+
+Technische Daten:
+&#160;&#160;&#160;&#160; - Prozessor: Intel Celeron mit 2,5 GHz in der Standardkonfiguration; auch schnellere Celeron- und Pentium-4-Konfigurationen
+&#160;&#160;&#160;&#160; - Grafik: ATI-Radeon-AGP-Karten von der Radeon 9200 SE bis zur Radeon X800 XT
+&#160;&#160;&#160;&#160; - Arbeitsspeicher: 256 MB DDR266-RAM, erweiterbar auf 2 GB DDR400
+&#160;&#160;&#160;&#160; - Speicher: IDE- oder SATA-Festplatte
+&#160;&#160;&#160;&#160; - Spielmedium: Festplatte
+&#160;&#160;&#160;&#160; - Videoausgang: VGA, üblicherweise mit 640 × 480
+&#160;&#160;&#160;&#160; - Audio: Sechskanal-Audio mit AC’97
+&#160;&#160;&#160;&#160; - Arcade-Ein-/Ausgänge: JVS
+
+Bekannte Spiele für TAITO Type X:
+&#160;&#160;&#160;&#160; - The King of Fighters ’98: Ultimate Match (2008)
+&#160;&#160;&#160;&#160; - Giga Wing Generations (2004)
+&#160;&#160;&#160;&#160; - Raiden III (2005)
+&#160;&#160;&#160;&#160; - Homura (2005)
+&#160;&#160;&#160;&#160; - Tetris: The Grand Master 3 – Terror-Instinct (2005)
+&#160;&#160;&#160;&#160; - Raiden IV (2007)
+
+Auf das Type X folgten Type X+ (2005), Type X² (2007), Type X Zero (2011), Type X³ (2012) und Type X4 (2016). Taito wurde 2005 Teil der Square-Enix-Gruppe. Zu den Konkurrenten gehörten Sammys Atomiswave und Segas Lindbergh.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Desarrollado por Taito y Toshiba Personal Computer Systems, el TAITO Type X llegó a los salones recreativos japoneses en 2004. Funcionaba con Windows XP Embedded y utilizaba una arquitectura basada en PC. Taito podía adaptar el procesador y los gráficos a cada juego, por lo que el Type X ofrecía distintas configuraciones de hardware, no varios modelos con nombres independientes.
+
+Características técnicas:
+&#160;&#160;&#160;&#160; - Procesador: Intel Celeron a 2,5 GHz en la configuración estándar, con configuraciones Celeron y Pentium 4 más rápidas
+&#160;&#160;&#160;&#160; - Gráficos: tarjetas ATI Radeon AGP, desde la Radeon 9200 SE hasta la Radeon X800 XT
+&#160;&#160;&#160;&#160; - Memoria: 256 MB de RAM DDR266, ampliables hasta 2 GB DDR400
+&#160;&#160;&#160;&#160; - Almacenamiento: disco duro IDE o SATA
+&#160;&#160;&#160;&#160; - Medio de juego: disco duro
+&#160;&#160;&#160;&#160; - Salida de vídeo: VGA, normalmente a 640 × 480
+&#160;&#160;&#160;&#160; - Audio: sonido AC’97 de seis canales
+&#160;&#160;&#160;&#160; - Entradas y salidas arcade: JVS
+
+Juegos destacados para TAITO Type X:
+&#160;&#160;&#160;&#160; - The King of Fighters ’98: Ultimate Match (2008)
+&#160;&#160;&#160;&#160; - Giga Wing Generations (2004)
+&#160;&#160;&#160;&#160; - Raiden III (2005)
+&#160;&#160;&#160;&#160; - Homura (2005)
+&#160;&#160;&#160;&#160; - Tetris: The Grand Master 3 – Terror-Instinct (2005)
+&#160;&#160;&#160;&#160; - Raiden IV (2007)
+
+Al Type X le sucedieron el Type X+ (2005), el Type X² (2007), el Type X Zero (2011), el Type X³ (2012) y el Type X4 (2016). Taito se incorporó al grupo Square Enix en 2005. Entre sus competidores estaban Atomiswave de Sammy y Lindbergh de Sega.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Sviluppato da Taito e Toshiba Personal Computer Systems, il TAITO Type X arrivò nelle sale giochi giapponesi nel 2004. Utilizzava Windows XP Embedded e un’architettura basata su PC. Taito poteva adattare processore e grafica alle esigenze di ciascun gioco: il Type X aveva quindi diverse configurazioni hardware, non più modelli con nomi distinti.
+
+Caratteristiche tecniche:
+&#160;&#160;&#160;&#160; - Processore: Intel Celeron a 2,5 GHz nella configurazione standard, con configurazioni Celeron e Pentium 4 più veloci
+&#160;&#160;&#160;&#160; - Grafica: schede ATI Radeon AGP, dalla Radeon 9200 SE alla Radeon X800 XT
+&#160;&#160;&#160;&#160; - Memoria: 256 MB di RAM DDR266, espandibile fino a 2 GB DDR400
+&#160;&#160;&#160;&#160; - Archiviazione: disco rigido IDE o SATA
+&#160;&#160;&#160;&#160; - Supporto dei giochi: disco rigido
+&#160;&#160;&#160;&#160; - Uscita video: VGA, generalmente a 640 × 480
+&#160;&#160;&#160;&#160; - Audio: audio AC’97 a sei canali
+&#160;&#160;&#160;&#160; - Ingressi e uscite arcade: JVS
+
+Giochi di rilievo per TAITO Type X:
+&#160;&#160;&#160;&#160; - The King of Fighters ’98: Ultimate Match (2008)
+&#160;&#160;&#160;&#160; - Giga Wing Generations (2004)
+&#160;&#160;&#160;&#160; - Raiden III (2005)
+&#160;&#160;&#160;&#160; - Homura (2005)
+&#160;&#160;&#160;&#160; - Tetris: The Grand Master 3 – Terror-Instinct (2005)
+&#160;&#160;&#160;&#160; - Raiden IV (2007)
+
+Al Type X succedettero il Type X+ (2005), il Type X² (2007), il Type X Zero (2011), il Type X³ (2012) e il Type X4 (2016). Taito entrò nel gruppo Square Enix nel 2005. Tra i concorrenti figuravano Atomiswave di Sammy e Lindbergh di Sega.</SystemDescription>
+
+<!-- Portuguese  -->
+<SystemDescription lang="pt">Desenvolvido pela Taito e pela Toshiba Personal Computer Systems, o TAITO Type X chegou aos salões de jogos japoneses em 2004. Funcionava com Windows XP Embedded e utilizava uma arquitetura baseada em PC. A Taito podia adaptar o processador e os gráficos a cada jogo; por isso, o Type X tinha diferentes configurações de hardware, e não vários modelos com nomes distintos.
+
+Características técnicas:
+&#160;&#160;&#160;&#160; - Processador: Intel Celeron a 2,5 GHz na configuração padrão, com configurações Celeron e Pentium 4 mais rápidas
+&#160;&#160;&#160;&#160; - Gráficos: placas ATI Radeon AGP, da Radeon 9200 SE à Radeon X800 XT
+&#160;&#160;&#160;&#160; - Memória: 256 MB de RAM DDR266, expansível até 2 GB DDR400
+&#160;&#160;&#160;&#160; - Armazenamento: disco rígido IDE ou SATA
+&#160;&#160;&#160;&#160; - Suporte dos jogos: disco rígido
+&#160;&#160;&#160;&#160; - Saída de vídeo: VGA, geralmente a 640 × 480
+&#160;&#160;&#160;&#160; - Áudio: som AC’97 de seis canais
+&#160;&#160;&#160;&#160; - Entradas e saídas arcade: JVS
+
+Jogos marcantes para TAITO Type X:
+&#160;&#160;&#160;&#160; - The King of Fighters ’98: Ultimate Match (2008)
+&#160;&#160;&#160;&#160; - Giga Wing Generations (2004)
+&#160;&#160;&#160;&#160; - Raiden III (2005)
+&#160;&#160;&#160;&#160; - Homura (2005)
+&#160;&#160;&#160;&#160; - Tetris: The Grand Master 3 – Terror-Instinct (2005)
+&#160;&#160;&#160;&#160; - Raiden IV (2007)
+
+Ao Type X sucederam o Type X+ (2005), o Type X² (2007), o Type X Zero (2011), o Type X³ (2012) e o Type X4 (2016). A Taito passou a integrar o grupo Square Enix em 2005. Entre os concorrentes estavam o Atomiswave, da Sammy, e o Lindbergh, da Sega.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Аркадная система TAITO Type X, разработанная Taito совместно с Toshiba Personal Computer Systems, поступила в японские игровые залы в 2004 году. Она работала под управлением Windows XP Embedded и использовала архитектуру на базе ПК. Taito могла подбирать процессор и графику под требования каждой игры, поэтому Type X имела разные аппаратные конфигурации, а не несколько моделей с отдельными названиями.
+
+Технические характеристики:
+&#160;&#160;&#160;&#160; - Процессор: Intel Celeron 2,5 ГГц в стандартной конфигурации; также поддерживались более быстрые конфигурации Celeron и Pentium 4
+&#160;&#160;&#160;&#160; - Графика: видеокарты ATI Radeon с интерфейсом AGP, от Radeon 9200 SE до Radeon X800 XT
+&#160;&#160;&#160;&#160; - Память: 256 МБ DDR266, с возможностью расширения до 2 ГБ DDR400
+&#160;&#160;&#160;&#160; - Хранилище: жёсткий диск IDE или SATA
+&#160;&#160;&#160;&#160; - Носитель игр: жёсткий диск
+&#160;&#160;&#160;&#160; - Видеовыход: VGA, обычно с разрешением 640 × 480
+&#160;&#160;&#160;&#160; - Звук: шестиканальный аудиокодек AC’97
+&#160;&#160;&#160;&#160; - Аркадные интерфейсы ввода-вывода: JVS
+
+Заметные игры для TAITO Type X:
+&#160;&#160;&#160;&#160; - The King of Fighters ’98: Ultimate Match (2008)
+&#160;&#160;&#160;&#160; - Giga Wing Generations (2004)
+&#160;&#160;&#160;&#160; - Raiden III (2005)
+&#160;&#160;&#160;&#160; - Homura (2005)
+&#160;&#160;&#160;&#160; - Tetris: The Grand Master 3 – Terror-Instinct (2005)
+&#160;&#160;&#160;&#160; - Raiden IV (2007)
+
+Преемниками Type X стали Type X+ (2005), Type X² (2007), Type X Zero (2011), Type X³ (2012) и Type X4 (2016). В 2005 году Taito вошла в группу Square Enix. Среди конкурентов были Atomiswave от Sammy и Lindbergh от Sega.</SystemDescription>
+
+
+</variables>
+</theme>

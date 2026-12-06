@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Puzzle Bobble / Bust-A-Move</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Taito</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Puzzle Bobble is Taito’s long-running bubble-matching puzzle series, spun off from Bubble Bobble and built around angled shots, chained color clears and fast competitive play. Launched in 1994, it became one of arcade gaming’s most recognizable puzzle brands through its simple rules, bright presentation and strong multiplayer appeal.
+
+Across the collection, the best-known titles are Puzzle Bobble / Bust-A-Move (1994, Arcade - Taito B System / Neo-Geo, SNES, 3DO, Game Gear, Neo-Geo CD), Puzzle Bobble 2 / Bust-A-Move 2 (1995-1996, Arcade - Neo-Geo, PlayStation, Saturn, Nintendo 64, Game Boy) and Puzzle Bobble 3 / Bust-A-Move 3 (1996-1997, Arcade - Taito B System, PlayStation, Saturn, Nintendo 64).
+
+Later entries include Puzzle Bobble 4 / Bust-A-Move 4 (1997-1998, Arcade - Taito F3, PlayStation, Saturn, Nintendo 64, Dreamcast, Game Boy Color) and Puzzle Bobble Everybubble! (2023, Switch). The original game remains the classic reference point of the collection, while the series as a whole is especially remembered for helping establish a puzzle formula that stayed popular in arcades, on consoles and through countless imitators.</CustomColDescription>
+
+<CustomColDescription lang="fr">Puzzle Bobble est la longue série de puzzle à bulles de Taito, dérivée de Bubble Bobble et construite autour de tirs en angle, d’enchaînements de couleurs et d’un rythme compétitif nerveux. Lancée en 1994, elle est devenue l’une des marques de puzzle les plus reconnaissables de l’arcade grâce à ses règles simples, sa présentation colorée et son fort attrait multijoueur.
+
+À l’échelle de la collection, les titres les plus connus sont Puzzle Bobble / Bust-A-Move (1994, Arcade - Taito B System / Neo-Geo, SNES, 3DO, Game Gear, Neo-Geo CD), Puzzle Bobble 2 / Bust-A-Move 2 (1995-1996, Arcade - Neo-Geo, PlayStation, Saturn, Nintendo 64, Game Boy) et Puzzle Bobble 3 / Bust-A-Move 3 (1996-1997, Arcade - Taito B System, PlayStation, Saturn, Nintendo 64).
+
+Les épisodes suivants incluent Puzzle Bobble 4 / Bust-A-Move 4 (1997-1998, Arcade - Taito F3, PlayStation, Saturn, Nintendo 64, Dreamcast, Game Boy Color) et Puzzle Bobble Everybubble! (2023, Switch). Le jeu original reste la référence classique de la collection, tandis que la série dans son ensemble est surtout retenue pour avoir contribué à installer une formule de puzzle restée populaire en arcade, sur consoles et à travers d’innombrables imitateurs.</CustomColDescription>
+
+<CustomColDescription lang="es">Puzzle Bobble es la longeva serie de puzles de burbujas de Taito, derivada de Bubble Bobble y construida en torno a disparos en ángulo, cadenas de colores y un rápido juego competitivo. Lanzada en 1994, se convirtió en una de las marcas de puzles más reconocibles del arcade gracias a sus reglas sencillas, su presentación vistosa y su fuerte atractivo multijugador.
+
+A lo largo de la colección, los títulos más conocidos son Puzzle Bobble / Bust-A-Move (1994, Arcade - Taito B System / Neo-Geo, SNES, 3DO, Game Gear, Neo-Geo CD), Puzzle Bobble 2 / Bust-A-Move 2 (1995-1996, Arcade - Neo-Geo, PlayStation, Saturn, Nintendo 64, Game Boy) y Puzzle Bobble 3 / Bust-A-Move 3 (1996-1997, Arcade - Taito B System, PlayStation, Saturn, Nintendo 64).
+
+Las entregas posteriores incluyen Puzzle Bobble 4 / Bust-A-Move 4 (1997-1998, Arcade - Taito F3, PlayStation, Saturn, Nintendo 64, Dreamcast, Game Boy Color) y Puzzle Bobble Everybubble! (2023, Switch). El juego original sigue siendo el punto de referencia clásico de la colección, mientras que la serie en conjunto es especialmente recordada por ayudar a establecer una fórmula de puzle que siguió siendo popular en arcades, en consolas y a través de innumerables imitadores.</CustomColDescription>
+
+<CustomColDescription lang="it">Puzzle Bobble è la longeva serie puzzle con bolle di Taito, nata come spin-off di Bubble Bobble e costruita attorno a tiri angolati, eliminazioni a catena di colori e gioco competitivo veloce. Lanciata nel 1994, è diventata uno dei marchi puzzle più riconoscibili dell’arcade grazie alle sue regole semplici, alla presentazione vivace e al forte richiamo multigiocatore.
+
+All’interno della collection, i titoli più noti sono Puzzle Bobble / Bust-A-Move (1994, Arcade - Taito B System / Neo-Geo, SNES, 3DO, Game Gear, Neo-Geo CD), Puzzle Bobble 2 / Bust-A-Move 2 (1995-1996, Arcade - Neo-Geo, PlayStation, Saturn, Nintendo 64, Game Boy) e Puzzle Bobble 3 / Bust-A-Move 3 (1996-1997, Arcade - Taito B System, PlayStation, Saturn, Nintendo 64).
+
+Le uscite successive includono Puzzle Bobble 4 / Bust-A-Move 4 (1997-1998, Arcade - Taito F3, PlayStation, Saturn, Nintendo 64, Dreamcast, Game Boy Color) e Puzzle Bobble Everybubble! (2023, Switch). Il gioco originale resta il riferimento classico della collection, mentre la serie nel suo insieme è ricordata soprattutto per aver contribuito a stabilire una formula puzzle rimasta popolare nelle sale giochi, su console e attraverso innumerevoli imitazioni.</CustomColDescription>
+
+<CustomColDescription lang="pt">Puzzle Bobble é a longa série de puzzles com bolhas da Taito, derivada de Bubble Bobble e construída em torno de disparos em ângulo, cadeias de cores e jogo competitivo rápido. Lançada em 1994, tornou-se uma das marcas de puzzle mais reconhecíveis dos arcades graças às suas regras simples, à sua apresentação colorida e ao forte apelo multijogador.
+
+Ao longo da coleção, os títulos mais conhecidos são Puzzle Bobble / Bust-A-Move (1994, Arcade - Taito B System / Neo-Geo, SNES, 3DO, Game Gear, Neo-Geo CD), Puzzle Bobble 2 / Bust-A-Move 2 (1995-1996, Arcade - Neo-Geo, PlayStation, Saturn, Nintendo 64, Game Boy) e Puzzle Bobble 3 / Bust-A-Move 3 (1996-1997, Arcade - Taito B System, PlayStation, Saturn, Nintendo 64).
+
+As entradas posteriores incluem Puzzle Bobble 4 / Bust-A-Move 4 (1997-1998, Arcade - Taito F3, PlayStation, Saturn, Nintendo 64, Dreamcast, Game Boy Color) e Puzzle Bobble Everybubble! (2023, Switch). O jogo original continua a ser o ponto de referência clássico da coleção, enquanto a série como um todo é especialmente lembrada por ajudar a estabelecer uma fórmula de puzzle que se manteve popular nos arcades, nas consolas e através de inúmeros imitadores.</CustomColDescription>
+
+<CustomColDescription lang="de">Puzzle Bobble ist Taitos langlebige Bubble-Matching-Puzzle-Reihe, ein Spin-off von Bubble Bobble, das auf Winkelschüsse, verkettete Farbtreffer und schnelles kompetitives Spiel setzt. Seit ihrem Start 1994 wurde sie dank einfacher Regeln, farbenfroher Präsentation und starkem Mehrspielerreiz zu einer der bekanntesten Puzzle-Marken des Arcade-Bereichs.
+
+Im Verlauf der Sammlung gehören zu den bekanntesten Titeln Puzzle Bobble / Bust-A-Move (1994, Arcade - Taito B System / Neo-Geo, SNES, 3DO, Game Gear, Neo-Geo CD), Puzzle Bobble 2 / Bust-A-Move 2 (1995-1996, Arcade - Neo-Geo, PlayStation, Saturn, Nintendo 64, Game Boy) und Puzzle Bobble 3 / Bust-A-Move 3 (1996-1997, Arcade - Taito B System, PlayStation, Saturn, Nintendo 64).
+
+Spätere Teile umfassen Puzzle Bobble 4 / Bust-A-Move 4 (1997-1998, Arcade - Taito F3, PlayStation, Saturn, Nintendo 64, Dreamcast, Game Boy Color) sowie Puzzle Bobble Everybubble! (2023, Switch). Das Originalspiel bleibt der klassische Bezugspunkt der Sammlung, während die Reihe insgesamt besonders dafür in Erinnerung geblieben ist, eine Puzzle-Formel mitgeprägt zu haben, die in Arcades, auf Konsolen und durch zahllose Nachahmer lange populär blieb.</CustomColDescription>
+
+<CustomColDescription lang="ru">Puzzle Bobble - это долгоживущая серия головоломок с пузырями от Taito, выросшая из Bubble Bobble и построенная вокруг стрельбы под углом, цепных очисток по цвету и быстрого соревновательного ритма. Запущенная в 1994 году, она стала одним из самых узнаваемых аркадных puzzle-брендов благодаря простым правилам, яркой подаче и сильной многопользовательской привлекательности.
+
+В рамках коллекции самыми известными играми являются Puzzle Bobble / Bust-A-Move (1994, Arcade - Taito B System / Neo-Geo, SNES, 3DO, Game Gear, Neo-Geo CD), Puzzle Bobble 2 / Bust-A-Move 2 (1995-1996, Arcade - Neo-Geo, PlayStation, Saturn, Nintendo 64, Game Boy) и Puzzle Bobble 3 / Bust-A-Move 3 (1996-1997, Arcade - Taito B System, PlayStation, Saturn, Nintendo 64).
+
+Поздние части включают Puzzle Bobble 4 / Bust-A-Move 4 (1997-1998, Arcade - Taito F3, PlayStation, Saturn, Nintendo 64, Dreamcast, Game Boy Color) и Puzzle Bobble Everybubble! (2023, Switch). Оригинальная игра остаётся классической точкой отсчёта этой коллекции, а вся серия особенно запомнилась тем, что помогла сформировать puzzle-формулу, которая долго оставалась популярной в аркадах, на консолях и через бесчисленные подражания.</CustomColDescription>
+
+<CustomColDescription lang="pl">Puzzle Bobble to długoletnia seria gier puzzle z bańkami od Taito, wywodząca się z Bubble Bobble i zbudowana wokół strzałów pod kątem, łańcuchowego czyszczenia kolorów oraz szybkiej rywalizacji. Zapoczątkowana w 1994 roku, stała się jedną z najbardziej rozpoznawalnych marek puzzle w arcade dzięki prostym zasadom, barwnej prezentacji i silnemu trybowi wieloosobowemu.
+
+W obrębie tej kolekcji najbardziej znane tytuły to Puzzle Bobble / Bust-A-Move (1994, Arcade - Taito B System / Neo-Geo, SNES, 3DO, Game Gear, Neo-Geo CD), Puzzle Bobble 2 / Bust-A-Move 2 (1995-1996, Arcade - Neo-Geo, PlayStation, Saturn, Nintendo 64, Game Boy) oraz Puzzle Bobble 3 / Bust-A-Move 3 (1996-1997, Arcade - Taito B System, PlayStation, Saturn, Nintendo 64).
+
+Późniejsze odsłony obejmują Puzzle Bobble 4 / Bust-A-Move 4 (1997-1998, Arcade - Taito F3, PlayStation, Saturn, Nintendo 64, Dreamcast, Game Boy Color) oraz Puzzle Bobble Everybubble! (2023, Switch). Oryginalna gra pozostaje klasycznym punktem odniesienia tej kolekcji, a cała seria jest szczególnie pamiętana za pomoc w ukształtowaniu formuły puzzle, która pozostała popularna w salonach arcade, na konsolach i poprzez niezliczone naśladownictwa.</CustomColDescription>
+
+<CustomColDescription lang="ja">Puzzle Bobbleは、Bubble Bobbleから派生したTaitoの長寿バブルマッチ型puzzleシリーズで、角度を付けたショット、色の連鎖消去、そしてスピーディーな対戦性を軸にしています。1994年に始まり、シンプルなルール、明るい演出、そして強いマルチプレイ性によって、アーケードを代表するpuzzleブランドのひとつになりました。
+
+このコレクションの中でもっともよく知られた作品には、Puzzle Bobble / Bust-A-Move (1994, Arcade - Taito B System / Neo-Geo, SNES, 3DO, Game Gear, Neo-Geo CD)、Puzzle Bobble 2 / Bust-A-Move 2 (1995-1996, Arcade - Neo-Geo, PlayStation, Saturn, Nintendo 64, Game Boy)、Puzzle Bobble 3 / Bust-A-Move 3 (1996-1997, Arcade - Taito B System, PlayStation, Saturn, Nintendo 64) があります。
+
+その後の作品としては、Puzzle Bobble 4 / Bust-A-Move 4 (1997-1998, Arcade - Taito F3, PlayStation, Saturn, Nintendo 64, Dreamcast, Game Boy Color) や Puzzle Bobble Everybubble! (2023, Switch) があります。オリジナル作品は今もこのコレクションの古典的な基準作であり、シリーズ全体としても、アーケード、家庭用ゲーム機、そして無数のフォロワー作品に広がっていくことになるpuzzle形式の確立に貢献したことで特に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

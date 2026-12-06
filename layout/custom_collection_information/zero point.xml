@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Zero Point</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Unico</CustomColManufacturer>
+
+<CustomColRegion>kr</CustomColRegion>
+
+<CustomColDescription>Zero Point is a Unico light gun arcade series built around shooting galleries, timed stages and quick reflex challenges. It began with Zero Point (1998, arcade), using gun controllers for target shooting, enemy waves and bonus scenes.
+
+The series continued with Zero Point 2 (1999, arcade), adding new stages, faster pacing and more varied targets while keeping the same accessible arcade shooting structure. Its identity stays close to late 1990s light gun games, with short rounds, scoring pressure and direct two-player play.</CustomColDescription>
+
+<CustomColDescription lang="fr">Zero Point est une série arcade de tir au pistolet optique de Unico construite autour de stands de tir, de stages chronométrés et de défis de réflexes rapides. Elle débute avec Zero Point (1998, arcade), utilisant des contrôleurs en forme de pistolet pour le tir sur cibles, les vagues d'ennemis et les scènes bonus.
+
+La série continue avec Zero Point 2 (1999, arcade), ajoutant de nouveaux stages, un rythme plus rapide et des cibles plus variées tout en gardant la même structure de tir arcade accessible. Son identité reste proche des jeux au pistolet optique de la fin des années 1990, avec manches courtes, pression du score et jeu direct à deux joueurs.</CustomColDescription>
+
+<CustomColDescription lang="es">Zero Point es una serie arcade de pistola de luz de Unico construida alrededor de galerías de tiro, fases cronometradas y desafíos de reflejos rápidos. Comenzó con Zero Point (1998, arcade), usando controladores de pistola para disparar a objetivos, oleadas de enemigos y escenas bonus.
+
+La serie continuó con Zero Point 2 (1999, arcade), añadiendo nuevas fases, ritmo más rápido y objetivos más variados mientras mantenía la misma estructura de disparos arcade accesible. Su identidad se mantiene cercana a los juegos de pistola de luz de finales de los años 1990, con rondas cortas, presión de puntuación y juego directo para dos jugadores.</CustomColDescription>
+
+<CustomColDescription lang="it">Zero Point è una serie arcade con light gun di Unico costruita su gallerie di tiro, livelli a tempo e sfide di riflessi rapidi. Inizia con Zero Point (1998, arcade), usando controller a pistola per tiro ai bersagli, ondate di nemici e scene bonus.
+
+La serie continua con Zero Point 2 (1999, arcade), aggiungendo nuovi livelli, ritmo più rapido e bersagli più vari mantenendo la stessa struttura di tiro arcade accessibile. La sua identità resta vicina ai giochi light gun di fine anni 1990, con round brevi, pressione sul punteggio e gioco diretto per due giocatori.</CustomColDescription>
+
+<CustomColDescription lang="pt">Zero Point é uma série arcade de light gun da Unico construída em torno de galerias de tiro, fases cronometradas e desafios de reflexos rápidos. Começou com Zero Point (1998, arcade), usando controladores de pistola para tiro ao alvo, vagas de inimigos e cenas bonus.
+
+A série continuou com Zero Point 2 (1999, arcade), adicionando novas fases, ritmo mais rápido e alvos mais variados enquanto mantinha a mesma estrutura de tiro arcade acessível. A sua identidade mantém-se próxima dos jogos light gun do fim dos anos 1990, com rondas curtas, pressão de pontuação e jogo direto para dois jogadores.</CustomColDescription>
+
+<CustomColDescription lang="de">Zero Point ist eine Light-Gun-Arcade-Serie von Unico, aufgebaut auf Schießbuden, zeitbegrenzten Stages und schnellen Reflexherausforderungen. Sie begann mit Zero Point (1998, Arcade), das Pistolencontroller für Zielschießen, Gegnerwellen und Bonusszenen nutzte.
+
+Die Serie wurde mit Zero Point 2 (1999, Arcade) fortgesetzt, mit neuen Stages, höherem Tempo und abwechslungsreicheren Zielen, während die zugängliche Arcade-Schießstruktur erhalten blieb. Ihre Identität bleibt nah an Light-Gun-Spielen der späten 1990er Jahre, mit kurzen Runden, Punktedruck und direktem Zwei-Spieler-Spiel.</CustomColDescription>
+
+<CustomColDescription lang="ru">Zero Point - это arcade light gun серия Unico, построенная вокруг shooting galleries, timed stages и быстрых reflex challenges. Она началась с Zero Point (1998, arcade), используя gun controllers для target shooting, волн врагов и bonus scenes.
+
+Серия продолжилась Zero Point 2 (1999, arcade), добавив новые stages, более быстрый темп и более разнообразные targets, сохранив ту же доступную arcade shooting structure. Ее идентичность остается близкой к light gun games конца 1990-х, с короткими раундами, scoring pressure и прямой игрой для двух игроков.</CustomColDescription>
+
+<CustomColDescription lang="pl">Zero Point to arcade'owa seria light gun od Unico, zbudowana wokół shooting galleries, timed stages i szybkich reflex challenges. Rozpoczęła się od Zero Point (1998, arcade), używając gun controllers do target shooting, fal wrogów i bonus scenes.
+
+Seria była kontynuowana przez Zero Point 2 (1999, arcade), dodając nowe stages, szybsze tempo i bardziej zróżnicowane targets, zachowując tę samą przystępną arcade shooting structure. Jej tożsamość pozostaje bliska light gun games z końca lat 1990., z krótkimi rundami, scoring pressure i bezpośrednią grą dla dwóch graczy.</CustomColDescription>
+
+<CustomColDescription lang="ja">Zero Pointは、Unicoによるlight gun arcadeシリーズで、shooting galleries、timed stages、素早いreflex challengesを軸にしている。Zero Point (1998, arcade)から始まり、gun controllersを使ってtarget shooting、敵の波、bonus scenesを行う。
+
+シリーズはZero Point 2 (1999, arcade)へ続き、新しいstages、より速いテンポ、より多様なtargetsを加えながら、同じ遊びやすいarcade shooting structureを保った。その個性は、短いラウンド、scoring pressure、直接的な2人プレイを備えた1990年代後半のlight gun gamesに近い。</CustomColDescription>
+
+</variables>
+</theme>

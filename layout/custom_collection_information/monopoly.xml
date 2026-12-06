@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Monopoly</CustomColName>
+
+<CustomColReleaseDate>1935</CustomColReleaseDate>
+
+<CustomColManufacturer>Parker Brothers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Monopoly is a licensed digital board game line built around property trading, rent collection, negotiation, and multiplayer rivalry rather than a single original video game formula. Adapted across computers, consoles, and later online and party-focused versions, it became one of the most recurrent board game licenses in video games through its mix of classic rules, local multiplayer, and increasingly animated presentations.
+
+Key titles include Monopoly (1985, BBC Micro / Amstrad CPC / ZX Spectrum / MSX), Monopoly (1991, NES / SNES / Game Boy / Genesis), Monopoly Deluxe (1992, DOS / Windows), Monopoly (1997, PlayStation), Monopoly Plus (2014, PS4 / Xbox One / Windows), and Monopoly Madness (2021, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). The series is especially associated with repeated reinterpretations of the same board game structure, from straightforward digital conversions to faster and more party-oriented modern versions.</CustomColDescription>
+
+<CustomColDescription lang="fr">Monopoly est une lignée de jeux de plateau numériques sous licence fondée sur le commerce immobilier, la perception des loyers, la négociation et la rivalité multijoueur plutôt que sur une formule vidéoludique originale unique. Adaptée sur ordinateurs, consoles, puis en versions en ligne et plus orientées party game, elle est devenue l'une des licences de jeux de société les plus récurrentes du jeu vidéo grâce à son mélange de règles classiques, de multijoueur local, et de présentations de plus en plus animées.
+
+Parmi les titres marquants figurent Monopoly (1985, BBC Micro / Amstrad CPC / ZX Spectrum / MSX), Monopoly (1991, NES / SNES / Game Boy / Genesis), Monopoly Deluxe (1992, DOS / Windows), Monopoly (1997, PlayStation), Monopoly Plus (2014, PS4 / Xbox One / Windows), et Monopoly Madness (2021, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). La série reste particulièrement associée aux réinterprétations répétées d'une même structure de jeu de plateau, depuis les adaptations numériques les plus directes jusqu'aux versions modernes plus rapides et plus orientées party game.</CustomColDescription>
+
+<CustomColDescription lang="es">Monopoly es una línea licenciada de juegos de mesa digitales construida alrededor del comercio de propiedades, el cobro de alquileres, la negociación y la rivalidad multijugador más que de una única fórmula original de videojuego. Adaptada a ordenadores, consolas y más tarde a versiones en línea y más orientadas al party game, se convirtió en una de las licencias de juegos de mesa más recurrentes en los videojuegos gracias a su mezcla de reglas clásicas, multijugador local y presentaciones cada vez más animadas.
+
+Entre los títulos clave están Monopoly (1985, BBC Micro / Amstrad CPC / ZX Spectrum / MSX), Monopoly (1991, NES / SNES / Game Boy / Genesis), Monopoly Deluxe (1992, DOS / Windows), Monopoly (1997, PlayStation), Monopoly Plus (2014, PS4 / Xbox One / Windows), y Monopoly Madness (2021, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). La serie está especialmente asociada a reinterpretaciones repetidas de la misma estructura de juego de mesa, desde conversiones digitales directas hasta versiones modernas más rápidas y orientadas al party game.</CustomColDescription>
+
+<CustomColDescription lang="it">Monopoly è una linea di giochi da tavolo digitali su licenza costruita attorno allo scambio di proprietà, alla riscossione degli affitti, alla negoziazione e alla rivalità multigiocatore più che a una singola formula videoludica originale. Adattata su computer, console e poi in versioni online e più orientate al party game, è diventata una delle licenze da tavolo più ricorrenti nei videogiochi grazie al suo mix di regole classiche, multigiocatore locale e presentazioni sempre più animate.
+
+Tra i titoli principali ci sono Monopoly (1985, BBC Micro / Amstrad CPC / ZX Spectrum / MSX), Monopoly (1991, NES / SNES / Game Boy / Genesis), Monopoly Deluxe (1992, DOS / Windows), Monopoly (1997, PlayStation), Monopoly Plus (2014, PS4 / Xbox One / Windows), e Monopoly Madness (2021, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). La serie è particolarmente associata alle continue reinterpretazioni della stessa struttura da gioco da tavolo, dalle conversioni digitali più dirette fino alle versioni moderne più rapide e orientate al party game.</CustomColDescription>
+
+<CustomColDescription lang="pt">Monopoly é uma linha licenciada de jogos de tabuleiro digitais construída em torno de compra e troca de propriedades, cobrança de rendas, negociação e rivalidade multijogador, mais do que de uma fórmula original única de videojogo. Adaptada para computadores, consolas e mais tarde para versões online e mais orientadas para party game, tornou-se uma das licenças de jogos de tabuleiro mais recorrentes nos videojogos graças à mistura de regras clássicas, multijogador local e apresentações cada vez mais animadas.
+
+Os títulos principais incluem Monopoly (1985, BBC Micro / Amstrad CPC / ZX Spectrum / MSX), Monopoly (1991, NES / SNES / Game Boy / Genesis), Monopoly Deluxe (1992, DOS / Windows), Monopoly (1997, PlayStation), Monopoly Plus (2014, PS4 / Xbox One / Windows), e Monopoly Madness (2021, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). A série está especialmente associada a reinterpretações repetidas da mesma estrutura de jogo de tabuleiro, desde conversões digitais diretas até versões modernas mais rápidas e mais voltadas para party game.</CustomColDescription>
+
+<CustomColDescription lang="de">Monopoly ist eine lizenzierte digitale Brettspielreihe, die auf Grundstückshandel, Mieteneinnahmen, Verhandlungen und Mehrspieler-Rivalität statt auf einer einzelnen originären Videospiel-Formel aufbaut. Über Computer, Konsolen und später Online- sowie stärker partyorientierte Versionen hinweg wurde sie durch ihre Mischung aus klassischen Regeln, lokalem Mehrspieler und zunehmend animierter Präsentation zu einer der wiederkehrendsten Brettspiel-Lizenzen in Videospielen.
+
+Zu den wichtigsten Titeln zählen Monopoly (1985, BBC Micro / Amstrad CPC / ZX Spectrum / MSX), Monopoly (1991, NES / SNES / Game Boy / Genesis), Monopoly Deluxe (1992, DOS / Windows), Monopoly (1997, PlayStation), Monopoly Plus (2014, PS4 / Xbox One / Windows) und Monopoly Madness (2021, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). Die Reihe wird besonders mit wiederholten Neuinterpretationen derselben Brettspielstruktur verbunden, von direkten digitalen Umsetzungen bis hin zu schnelleren und stärker partyorientierten modernen Versionen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Monopoly - это лицензированная линейка цифровых настольных игр, построенная вокруг торговли недвижимостью, сбора ренты, переговоров и многопользовательского соперничества, а не одной оригинальной видеоигровой формулы. Адаптированная для компьютеров, консолей, а позже и для онлайн- и более party-oriented версий, она стала одной из самых регулярно переиздаваемых настольных лицензий в видеоиграх благодаря сочетанию классических правил, локального мультиплеера и всё более анимированной подачи.
+
+К ключевым играм относятся Monopoly (1985, BBC Micro / Amstrad CPC / ZX Spectrum / MSX), Monopoly (1991, NES / SNES / Game Boy / Genesis), Monopoly Deluxe (1992, DOS / Windows), Monopoly (1997, PlayStation), Monopoly Plus (2014, PS4 / Xbox One / Windows), и Monopoly Madness (2021, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). Серия особенно ассоциируется с многократными переосмыслениями одной и той же структуры настольной игры - от прямых цифровых адаптаций до более быстрых и ориентированных на party game современных версий.</CustomColDescription>
+
+<CustomColDescription lang="pl">Monopoly to licencjonowana linia cyfrowych gier planszowych oparta na handlu nieruchomościami, pobieraniu czynszu, negocjacjach i rywalizacji wieloosobowej, a nie na jednej oryginalnej formule gry wideo. Adaptowana na komputery, konsole, a później także w wersjach online i bardziej nastawionych na party game, stała się jedną z najczęściej powracających licencji planszowych w grach wideo dzięki połączeniu klasycznych zasad, lokalnego multiplayera i coraz bardziej animowanej prezentacji.
+
+Do kluczowych tytułów należą Monopoly (1985, BBC Micro / Amstrad CPC / ZX Spectrum / MSX), Monopoly (1991, NES / SNES / Game Boy / Genesis), Monopoly Deluxe (1992, DOS / Windows), Monopoly (1997, PlayStation), Monopoly Plus (2014, PS4 / Xbox One / Windows), oraz Monopoly Madness (2021, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). Seria jest szczególnie kojarzona z wielokrotnymi reinterpretacjami tej samej struktury gry planszowej - od prostych cyfrowych adaptacji po szybsze i bardziej imprezowe współczesne wersje.</CustomColDescription>
+
+<CustomColDescription lang="ja">Monopolyは、不動産取引、家賃徴収、交渉、そしてマルチプレイヤーの対立を軸にした、ライセンス型のデジタルボードゲームラインであり、ひとつの独自なビデオゲーム公式に基づくものではありません。コンピュータ、コンソール、さらに後年のオンライン版やparty game寄りの作品へと展開され、クラシックなルール、ローカル対戦、そしてよりアニメーション性を高めた演出によって、ゲーム化されたボードゲーム系ライセンスの中でも特に繰り返し使われる存在になりました。
+
+主な作品には、Monopoly (1985, BBC Micro / Amstrad CPC / ZX Spectrum / MSX)、Monopoly (1991, NES / SNES / Game Boy / Genesis)、Monopoly Deluxe (1992, DOS / Windows)、Monopoly (1997, PlayStation)、Monopoly Plus (2014, PS4 / Xbox One / Windows)、そしてMonopoly Madness (2021, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows) があります。シリーズは特に、同じボードゲーム構造を何度も再解釈してきた点で知られており、単純なデジタル移植から、よりテンポが速くparty game色の強い現代版まで幅広く展開されています。</CustomColDescription>
+
+</variables>
+</theme>

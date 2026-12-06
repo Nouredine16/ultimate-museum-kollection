@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pete Sampras Tennis</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>Codemasters</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Pete Sampras Tennis is a small Codemasters tennis series from the 16-bit and early 32-bit era, built around fast arcade-accessible play rather than full simulation. It began with Pete Sampras Tennis (1994, Mega Drive, Game Gear), a Codemasters release notable for its J-Cart support on Mega Drive, which added extra controller ports directly on the cartridge for multiplayer play.
+
+The series continued with Sampras Tennis 96 (1995, Mega Drive) and Pete Sampras Tennis '97 / Sampras Extreme Tennis (1996, PlayStation; 1997, Windows, DOS). It never became a major long-running sports line, but it remains a recognizable part of Codemasters’ 1990s sports catalog and one of the clearer tennis series tied to Pete Sampras’s peak years.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pete Sampras Tennis est une petite série de jeux de tennis signée Codemasters, issue de l’ère 16-bit et du début de la 32-bit, construite autour d’un gameplay rapide et accessible façon arcade plutôt que d’une simulation complète. Elle débute avec Pete Sampras Tennis (1994, Mega Drive, Game Gear), un jeu Codemasters surtout connu pour son support du J-Cart sur Mega Drive, ajoutant directement des ports manette supplémentaires sur la cartouche pour le multijoueur.
+
+La série se poursuit avec Sampras Tennis 96 (1995, Mega Drive) puis Pete Sampras Tennis '97 / Sampras Extreme Tennis (1996, PlayStation; 1997, Windows, DOS). Elle n’est jamais devenue une grande licence sportive sur la durée, mais elle reste une partie identifiable du catalogue sport de Codemasters dans les années 1990 et l’une des séries de tennis les plus directement associées aux grandes années de Pete Sampras.</CustomColDescription>
+
+<CustomColDescription lang="es">Pete Sampras Tennis es una pequeña serie de tenis de Codemasters de la era de los 16-bit y los inicios de los 32-bit, construida alrededor de una jugabilidad rápida y accesible de estilo arcade más que de una simulación completa. Comenzó con Pete Sampras Tennis (1994, Mega Drive, Game Gear), un lanzamiento de Codemasters especialmente recordado por su compatibilidad con J-Cart en Mega Drive, que añadía puertos extra de mando directamente en el cartucho para el multijugador.
+
+La serie continuó con Sampras Tennis 96 (1995, Mega Drive) y Pete Sampras Tennis '97 / Sampras Extreme Tennis (1996, PlayStation; 1997, Windows, DOS). Nunca se convirtió en una gran línea deportiva de larga duración, pero sigue siendo una parte reconocible del catálogo deportivo de Codemasters en los años 1990 y una de las series de tenis más ligadas a los mejores años de Pete Sampras.</CustomColDescription>
+
+<CustomColDescription lang="it">Pete Sampras Tennis è una piccola serie tennistica di Codemasters dell’era 16-bit e dell’inizio dei 32-bit, costruita attorno a un gameplay rapido e accessibile in stile arcade più che a una simulazione completa. Debuttò con Pete Sampras Tennis (1994, Mega Drive, Game Gear), un’uscita Codemasters nota soprattutto per il supporto al J-Cart su Mega Drive, che aggiungeva porte controller extra direttamente sulla cartuccia per il multiplayer.
+
+La serie proseguì con Sampras Tennis 96 (1995, Mega Drive) e Pete Sampras Tennis '97 / Sampras Extreme Tennis (1996, PlayStation; 1997, Windows, DOS). Non diventò mai una grande linea sportiva di lunga durata, ma resta una parte riconoscibile del catalogo sportivo di Codemasters negli anni 1990 e una delle serie tennistiche più legate agli anni di punta di Pete Sampras.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pete Sampras Tennis é uma pequena série de ténis da Codemasters da era 16-bit e do início da 32-bit, construída em torno de uma jogabilidade rápida e acessível ao estilo arcade, mais do que de uma simulação completa. Começou com Pete Sampras Tennis (1994, Mega Drive, Game Gear), um lançamento da Codemasters especialmente conhecido pelo suporte ao J-Cart na Mega Drive, que adicionava portas extra de comando diretamente no cartucho para o multijogador.
+
+A série continuou com Sampras Tennis 96 (1995, Mega Drive) e Pete Sampras Tennis '97 / Sampras Extreme Tennis (1996, PlayStation; 1997, Windows, DOS). Nunca se tornou uma grande linha desportiva de longa duração, mas continua a ser uma parte reconhecível do catálogo desportivo da Codemasters nos anos 1990 e uma das séries de ténis mais associadas aos anos de auge de Pete Sampras.</CustomColDescription>
+
+<CustomColDescription lang="de">Pete Sampras Tennis ist eine kleine Tennis-Reihe von Codemasters aus der 16-Bit-Ära und dem frühen 32-Bit-Zeitalter, die auf schnelles, arcade-nahes Spiel statt auf eine vollständige Simulation setzt. Sie begann mit Pete Sampras Tennis (1994, Mega Drive, Game Gear), einer Codemasters-Veröffentlichung, die vor allem durch ihre J-Cart-Unterstützung auf dem Mega Drive auffiel, wodurch zusätzliche Controller-Anschlüsse direkt an der Cartridge für Mehrspielerpartien vorhanden waren.
+
+Die Reihe wurde mit Sampras Tennis 96 (1995, Mega Drive) und Pete Sampras Tennis '97 / Sampras Extreme Tennis (1996, PlayStation; 1997, Windows, DOS) fortgesetzt. Sie wurde nie zu einer großen langlebigen Sportreihe, bleibt aber ein gut wiedererkennbarer Teil von Codemasters’ Sportkatalog der 1990er Jahre und eine der deutlicher mit Pete Sampras’ besten Jahren verbundenen Tennis-Serien.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pete Sampras Tennis - это небольшая теннисная серия Codemasters эпохи 16-bit и ранней 32-bit, построенная вокруг быстрого и доступного arcade-геймплея, а не полноценной симуляции. Она началась с Pete Sampras Tennis (1994, Mega Drive, Game Gear), релиза Codemasters, особенно заметного поддержкой J-Cart на Mega Drive, где дополнительные порты для контроллеров были встроены прямо в картридж для мультиплеера.
+
+Серия продолжилась в Sampras Tennis 96 (1995, Mega Drive) и Pete Sampras Tennis '97 / Sampras Extreme Tennis (1996, PlayStation; 1997, Windows, DOS). Она так и не стала крупной долгоживущей спортивной линейкой, но остаётся узнаваемой частью спортивного каталога Codemasters 1990-х и одной из самых явных теннисных серий, связанных с лучшими годами Pete Sampras.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pete Sampras Tennis to niewielka seria tenisowa Codemasters z ery 16-bit i wczesnej 32-bit, oparta na szybkim, przystępnym gameplayu w stylu arcade zamiast pełnej symulacji. Zaczęła się od Pete Sampras Tennis (1994, Mega Drive, Game Gear), gry Codemasters szczególnie znanej z obsługi J-Cart na Mega Drive, która dodawała dodatkowe porty kontrolerów bezpośrednio w kartridżu do rozgrywki wieloosobowej.
+
+Seria była kontynuowana przez Sampras Tennis 96 (1995, Mega Drive) oraz Pete Sampras Tennis '97 / Sampras Extreme Tennis (1996, PlayStation; 1997, Windows, DOS). Nigdy nie stała się dużą, długowieczną marką sportową, ale pozostaje rozpoznawalną częścią sportowego katalogu Codemasters z lat 1990 i jedną z wyraźniejszych serii tenisowych kojarzonych ze szczytowymi latami Pete’a Samprasa.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pete Sampras Tennisは、16-bit時代から初期32-bit期にかけてのCodemastersによる小規模なテニスシリーズで、本格的なシミュレーションよりも、テンポの速い遊びやすいarcade寄りの作りを特徴としています。シリーズはPete Sampras Tennis (1994, Mega Drive, Game Gear)から始まり、Mega Drive版ではマルチプレイ用にカートリッジ本体へ追加コントローラーポートを備えたJ-Cart対応作として知られています。
+
+その後はSampras Tennis 96 (1995, Mega Drive)、そしてPete Sampras Tennis '97 / Sampras Extreme Tennis (1996, PlayStation; 1997, Windows, DOS)へと続きました。大きな長期スポーツシリーズにはなりませんでしたが、Codemastersの1990年代スポーツ作品群の中では分かりやすい存在であり、Pete Samprasの全盛期と結びついたテニスシリーズのひとつとして残っています。</CustomColDescription>
+
+</variables>
+</theme>

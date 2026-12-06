@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Savage Reign / Fu'un</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>SNK</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Savage Reign is SNK's short futuristic fighting line on Neo-Geo, later tied to the Fu'un name in Japan. Its two core entries are Savage Reign (1995, arcade, Neo-Geo; later Neo-Geo CD) and Kizuna Encounter: Super Tag Battle / Fu'un Super Tag Battle (1996, arcade, Neo-Geo), which turned the formula into a 2-on-2 system.
+
+The first game is remembered for its multi-level arenas and weapon-based clashes, while Kizuna Encounter is the better-known sequel thanks to its tag structure and stronger cult reputation among Neo-Geo fans. The series stayed small, but it remains one of SNK's more distinctive mid-1990s fighting offshoots outside Fatal Fury, Samurai Shodown and The King of Fighters.</CustomColDescription>
+
+<CustomColDescription lang="fr">Savage Reign est la courte série de jeux de combat futuristes de SNK sur Neo-Geo, plus tard rattachée au nom Fu'un au Japon. Ses deux épisodes centraux sont Savage Reign (1995, arcade, Neo-Geo ; puis Neo-Geo CD) et Kizuna Encounter: Super Tag Battle / Fu'un Super Tag Battle (1996, arcade, Neo-Geo), qui a fait évoluer la formule vers un système en 2 contre 2.
+
+Le premier jeu est surtout retenu pour ses arènes à plusieurs niveaux et ses affrontements avec armes, tandis que Kizuna Encounter est la suite la plus connue grâce à sa structure en tag et à sa réputation culte plus marquée chez les fans de Neo-Geo. La série est restée modeste, mais elle demeure l'une des branches de jeux de combat les plus singulières de SNK au milieu des années 1990, en dehors de Fatal Fury, Samurai Shodown et The King of Fighters.</CustomColDescription>
+
+<CustomColDescription lang="es">Savage Reign es la breve línea de juegos de lucha futuristas de SNK en Neo-Geo, más tarde vinculada al nombre Fu'un en Japón. Sus dos entregas centrales son Savage Reign (1995, arcade, Neo-Geo; más tarde Neo-Geo CD) y Kizuna Encounter: Super Tag Battle / Fu'un Super Tag Battle (1996, arcade, Neo-Geo), que llevó la fórmula hacia un sistema de 2 contra 2.
+
+El primer juego es recordado sobre todo por sus escenarios multinivel y sus enfrentamientos con armas, mientras que Kizuna Encounter es la secuela más conocida gracias a su estructura por equipos y a su reputación de culto más fuerte entre los aficionados de Neo-Geo. La serie siguió siendo pequeña, pero continúa siendo una de las ramas de lucha más singulares de SNK de mediados de los años 1990, fuera de Fatal Fury, Samurai Shodown y The King of Fighters.</CustomColDescription>
+
+<CustomColDescription lang="it">Savage Reign è la breve linea di picchiaduro futuristici di SNK su Neo-Geo, in seguito collegata al nome Fu'un in Giappone. I suoi due capitoli centrali sono Savage Reign (1995, arcade, Neo-Geo; poi Neo-Geo CD) e Kizuna Encounter: Super Tag Battle / Fu'un Super Tag Battle (1996, arcade, Neo-Geo), che ha trasformato la formula in un sistema 2 contro 2.
+
+Il primo gioco è ricordato soprattutto per le sue arene su più livelli e per gli scontri con armi, mentre Kizuna Encounter è il seguito più noto grazie alla sua struttura tag e alla sua reputazione cult più marcata tra i fan del Neo-Geo. La serie è rimasta piccola, ma resta una delle diramazioni di combattimento più particolari di SNK della metà degli anni 1990, al di fuori di Fatal Fury, Samurai Shodown e The King of Fighters.</CustomColDescription>
+
+<CustomColDescription lang="pt">Savage Reign é a curta linha de jogos de luta futuristas da SNK no Neo-Geo, mais tarde ligada ao nome Fu'un no Japão. As suas duas entradas centrais são Savage Reign (1995, arcade, Neo-Geo; depois Neo-Geo CD) e Kizuna Encounter: Super Tag Battle / Fu'un Super Tag Battle (1996, arcade, Neo-Geo), que transformou a fórmula num sistema de 2 contra 2.
+
+O primeiro jogo é sobretudo lembrado pelas suas arenas em vários níveis e pelos confrontos com armas, enquanto Kizuna Encounter é a sequela mais conhecida graças à sua estrutura tag e à sua reputação cult mais forte entre os fãs de Neo-Geo. A série manteve-se pequena, mas continua a ser uma das ramificações de luta mais singulares da SNK em meados dos anos 1990, fora de Fatal Fury, Samurai Shodown e The King of Fighters.</CustomColDescription>
+
+<CustomColDescription lang="de">Savage Reign ist SNKs kurze futuristische Fighting-Reihe auf Neo-Geo, die in Japan später mit dem Namen Fu'un verbunden wurde. Ihre beiden zentralen Teile sind Savage Reign (1995, Arcade, Neo-Geo; später Neo-Geo CD) und Kizuna Encounter: Super Tag Battle / Fu'un Super Tag Battle (1996, Arcade, Neo-Geo), das die Formel zu einem 2-gegen-2-System weiterentwickelte.
+
+Das erste Spiel ist vor allem für seine mehrstöckigen Arenen und waffenbasierten Kämpfe bekannt, während Kizuna Encounter dank seiner Tag-Struktur und seines stärkeren Kultstatus unter Neo-Geo-Fans die bekanntere Fortsetzung ist. Die Reihe blieb klein, gehört aber bis heute zu SNKs markanteren Fighting-Ablegern der Mitte der 1990er Jahre, neben Fatal Fury, Samurai Shodown und The King of Fighters.</CustomColDescription>
+
+<CustomColDescription lang="ru">Savage Reign - это короткая футуристическая линейка файтингов SNK на Neo-Geo, позднее связанная в Японии с именем Fu'un. Её две основные игры - Savage Reign (1995, arcade, Neo-Geo; позже Neo-Geo CD) и Kizuna Encounter: Super Tag Battle / Fu'un Super Tag Battle (1996, arcade, Neo-Geo), которая перевела формулу в формат 2 на 2.
+
+Первая игра в основном запомнилась своими многоуровневыми аренами и сражениями с оружием, тогда как Kizuna Encounter стала более известным продолжением благодаря tag-структуре и более сильной культовой репутации среди поклонников Neo-Geo. Серия осталась небольшой, но до сих пор считается одним из самых необычных ответвлений файтингов SNK середины 1990-х годов, помимо Fatal Fury, Samurai Shodown и The King of Fighters.</CustomColDescription>
+
+<CustomColDescription lang="pl">Savage Reign to krótka futurystyczna linia bijatyk SNK na Neo-Geo, później powiązana w Japonii z nazwą Fu'un. Jej dwa główne tytuły to Savage Reign (1995, arcade, Neo-Geo; później Neo-Geo CD) oraz Kizuna Encounter: Super Tag Battle / Fu'un Super Tag Battle (1996, arcade, Neo-Geo), które przekształciło formułę w system 2 na 2.
+
+Pierwsza gra jest pamiętana głównie dzięki wielopoziomowym arenom i starciom z użyciem broni, podczas gdy Kizuna Encounter to lepiej znana kontynuacja dzięki strukturze tag i silniejszej kultowej reputacji wśród fanów Neo-Geo. Seria pozostała niewielka, ale nadal uchodzi za jedną z bardziej charakterystycznych odnóg bijatyk SNK z połowy lat 1990, obok Fatal Fury, Samurai Shodown i The King of Fighters.</CustomColDescription>
+
+<CustomColDescription lang="ja">Savage Reign は、Neo-Geo で展開された SNK の短命な近未来 fighting シリーズで、日本ではのちに Fu'un の名とも結び付けられました。中心となる2作は Savage Reign (1995, arcade, Neo-Geo; のちに Neo-Geo CD) と Kizuna Encounter: Super Tag Battle / Fu'un Super Tag Battle (1996, arcade, Neo-Geo) で、後者はシリーズを 2対2 の形式へ発展させました。
+
+初代は多層構造の arena と武器を使った戦いで知られていますが、Kizuna Encounter は tag 方式と Neo-Geo ファンの間でのより強い cult 的評価によって、より有名な続編になりました。シリーズ自体は小規模なままでしたが、Fatal Fury、Samurai Shodown、The King of Fighters 以外では、1990年代半ばの SNK を代表する個性的な fighting 派生作のひとつとして今も記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

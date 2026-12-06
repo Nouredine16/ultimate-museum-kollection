@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>vn</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>3dSen is an emulator developed by Geod Studio and released in 2020, designed to convert classic 2D games for the Nintendo Entertainment System (NES) into 3D in real time.
+
+The emulator makes it possible to change camera angles and zoom in or out while playing, offering a fresh perspective on classic games such as Super Mario Bros., The Legend of Zelda, Metroid, and Castlevania. It supports both keyboard and controller inputs, and includes features such as save states and dynamic skyboxes.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">3dSen est un émulateur développé par Geod Studio et sorti en 2020, conçu pour convertir en temps réel les jeux 2D classiques de la Nintendo Entertainment System (NES) en 3D.
+
+L’émulateur permet de modifier les angles de caméra et de zoomer ou dézoomer pendant le jeu, offrant une nouvelle perspective sur des classiques comme Super Mario Bros., The Legend of Zelda, Metroid et Castlevania. Il prend en charge le clavier et les manettes, et inclut des fonctions comme les sauvegardes d’état et les skyboxes dynamiques.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">3dSen ist ein von Geod Studio entwickelter und 2020 veröffentlichter Emulator, der klassische 2D-Spiele für das Nintendo Entertainment System (NES) in Echtzeit in 3D umwandelt.
+
+Der Emulator ermöglicht es, während des Spielens die Kamerawinkel zu ändern und hinein- oder herauszuzoomen, wodurch Klassiker wie Super Mario Bros., The Legend of Zelda, Metroid und Castlevania aus einer neuen Perspektive erlebt werden können. Er unterstützt Tastatur- und Controller-Eingaben und bietet Funktionen wie Speicherstände und dynamische Skyboxes.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">3dSen es un emulador desarrollado por Geod Studio y lanzado en 2020, diseñado para convertir en tiempo real los juegos clásicos en 2D de Nintendo Entertainment System (NES) a 3D.
+
+El emulador permite cambiar los ángulos de cámara y acercar o alejar la imagen mientras se juega, ofreciendo una nueva perspectiva de clásicos como Super Mario Bros., The Legend of Zelda, Metroid y Castlevania. Es compatible con teclado y mandos, e incluye funciones como estados de guardado y skyboxes dinámicos.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">3dSen è un emulatore sviluppato da Geod Studio e pubblicato nel 2020, progettato per convertire in tempo reale i classici giochi 2D del Nintendo Entertainment System (NES) in 3D.
+
+L’emulatore permette di cambiare gli angoli della telecamera e di aumentare o ridurre lo zoom durante il gioco, offrendo una nuova prospettiva su classici come Super Mario Bros., The Legend of Zelda, Metroid e Castlevania. Supporta sia tastiera sia controller, e include funzioni come i salvataggi di stato e gli skybox dinamici.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">3dSen é um emulador desenvolvido pela Geod Studio e lançado em 2020, criado para converter em tempo real jogos clássicos em 2D do Nintendo Entertainment System (NES) para 3D.
+
+O emulador permite alterar os ângulos da câmera e aproximar ou afastar a imagem durante o jogo, oferecendo uma nova perspectiva sobre clássicos como Super Mario Bros., The Legend of Zelda, Metroid e Castlevania. Ele oferece suporte a teclado e controle, além de incluir recursos como estados de salvamento e skyboxes dinâmicos.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">3dSen — это эмулятор, разработанный Geod Studio и выпущенный в 2020 году, предназначенный для преобразования классических 2D-игр Nintendo Entertainment System (NES) в 3D в реальном времени.
+
+Эмулятор позволяет менять углы камеры и приближать или отдалять изображение во время игры, предлагая новый взгляд на такие классические игры, как Super Mario Bros., The Legend of Zelda, Metroid и Castlevania. Он поддерживает управление с клавиатуры и контроллера, а также включает такие функции, как сохранения состояния и динамические скайбоксы.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">3dSen to emulator opracowany przez Geod Studio i wydany w 2020 roku, zaprojektowany do przekształcania klasycznych gier 2D z Nintendo Entertainment System (NES) w 3D w czasie rzeczywistym.
+
+Emulator pozwala zmieniać kąty kamery oraz przybliżać lub oddalać obraz podczas gry, oferując nowe spojrzenie na klasyki takie jak Super Mario Bros., The Legend of Zelda, Metroid i Castlevania. Obsługuje klawiaturę i kontrolery, a także zawiera funkcje takie jak stany zapisu i dynamiczne skyboxy.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">3dSen is een emulator ontwikkeld door Geod Studio en uitgebracht in 2020, ontworpen om klassieke 2D-games voor het Nintendo Entertainment System (NES) in real time om te zetten naar 3D.
+
+De emulator maakt het mogelijk om tijdens het spelen camerahoeken te wijzigen en in of uit te zoomen, wat een nieuw perspectief biedt op klassiekers zoals Super Mario Bros., The Legend of Zelda, Metroid en Castlevania. Hij ondersteunt zowel toetsenbord- als controllerinvoer en bevat functies zoals save states en dynamische skyboxes.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">3dSenはGeod Studioが開発し、2020年にリリースされたエミュレーターで、Nintendo Entertainment System（NES）のクラシックな2Dゲームをリアルタイムで3D化するために設計されています。
+
+このエミュレーターでは、プレイ中にカメラアングルを変更したり、ズームインやズームアウトを行ったりでき、Super Mario Bros.、The Legend of Zelda、Metroid、Castlevaniaなどの名作に新しい視点をもたらします。キーボードとコントローラー入力に対応し、セーブステートやダイナミックなスカイボックスなどの機能も備えています。</SystemDescription>
+
+</variables>
+</theme>

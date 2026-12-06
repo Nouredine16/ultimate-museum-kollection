@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Who Dares Wins</CustomColName>
+
+<CustomColReleaseDate>1985</CustomColReleaseDate>
+
+<CustomColManufacturer>Alligata</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Who Dares Wins is a Commando-style run-and-gun series by Alligata, built around military raids, scrolling battlefields and direct arcade-inspired shooting. It began with Who Dares Wins (1985, Commodore 64), followed by Who Dares Wins II (1985, Commodore 64, Amstrad CPC, ZX Spectrum).
+
+The series is mostly remembered for its close resemblance to Capcom's Commando, which led to the first game being withdrawn after legal pressure. The sequel kept the same top-down combat style while becoming the better-known release across European home computers.</CustomColDescription>
+
+<CustomColDescription lang="fr">Who Dares Wins est une série run-and-gun de style Commando par Alligata, construite autour de raids militaires, de champs de bataille en scrolling et de tir direct inspiré de l'arcade. Elle débute avec Who Dares Wins (1985, Commodore 64), suivi de Who Dares Wins II (1985, Commodore 64, Amstrad CPC, ZX Spectrum).
+
+La série est surtout connue pour sa forte ressemblance avec Commando de Capcom, qui a entraîné le retrait du premier jeu après une pression juridique. La suite garde le même style de combat en vue de dessus tout en devenant la version la plus connue sur ordinateurs domestiques européens.</CustomColDescription>
+
+<CustomColDescription lang="es">Who Dares Wins es una serie run-and-gun de estilo Commando de Alligata, construida alrededor de incursiones militares, campos de batalla con scroll y disparos directos inspirados en el arcade. Comenzó con Who Dares Wins (1985, Commodore 64), seguido de Who Dares Wins II (1985, Commodore 64, Amstrad CPC, ZX Spectrum).
+
+La serie se recuerda sobre todo por su gran parecido con Commando de Capcom, que llevó a la retirada del primer juego tras presión legal. La secuela mantuvo el mismo estilo de combate con vista cenital y se convirtió en la entrega más conocida en ordenadores domésticos europeos.</CustomColDescription>
+
+<CustomColDescription lang="it">Who Dares Wins è una serie run-and-gun in stile Commando di Alligata, costruita su incursioni militari, campi di battaglia a scorrimento e sparatorie dirette ispirate all'arcade. Inizia con Who Dares Wins (1985, Commodore 64), seguito da Who Dares Wins II (1985, Commodore 64, Amstrad CPC, ZX Spectrum).
+
+La serie è ricordata soprattutto per la forte somiglianza con Commando di Capcom, che portò al ritiro del primo gioco dopo pressioni legali. Il seguito mantenne lo stesso stile di combattimento dall'alto e divenne l'uscita più conosciuta sugli home computer europei.</CustomColDescription>
+
+<CustomColDescription lang="pt">Who Dares Wins é uma série run-and-gun ao estilo Commando da Alligata, construída em torno de ataques militares, campos de batalha com scrolling e tiros diretos inspirados no arcade. Começou com Who Dares Wins (1985, Commodore 64), seguido por Who Dares Wins II (1985, Commodore 64, Amstrad CPC, ZX Spectrum).
+
+A série é sobretudo lembrada pela forte semelhança com Commando da Capcom, que levou à retirada do primeiro jogo após pressão legal. A sequela manteve o mesmo estilo de combate visto de cima e tornou-se o lançamento mais conhecido nos computadores domésticos europeus.</CustomColDescription>
+
+<CustomColDescription lang="de">Who Dares Wins ist eine Commando-artige Run-and-Gun-Serie von Alligata, aufgebaut auf Militäreinsätzen, scrollenden Schlachtfeldern und direktem, arcade-inspiriertem Schießen. Sie begann mit Who Dares Wins (1985, Commodore 64), gefolgt von Who Dares Wins II (1985, Commodore 64, Amstrad CPC, ZX Spectrum).
+
+Die Serie ist vor allem für ihre starke Ähnlichkeit mit Capcoms Commando bekannt, was dazu führte, dass das erste Spiel nach rechtlichem Druck zurückgezogen wurde. Die Fortsetzung behielt denselben Top-down-Kampfstil bei und wurde zur bekannteren Veröffentlichung auf europäischen Heimcomputern.</CustomColDescription>
+
+<CustomColDescription lang="ru">Who Dares Wins - это серия run-and-gun в стиле Commando от Alligata, построенная вокруг военных рейдов, прокручивающихся полей боя и прямой стрельбы, вдохновленной arcade. Она началась с Who Dares Wins (1985, Commodore 64), за которой последовала Who Dares Wins II (1985, Commodore 64, Amstrad CPC, ZX Spectrum).
+
+Серия в основном запомнилась сильным сходством с Commando от Capcom, из-за чего первая игра была снята с продажи после юридического давления. Продолжение сохранило тот же боевой стиль с видом сверху и стало более известным релизом на европейских домашних компьютерах.</CustomColDescription>
+
+<CustomColDescription lang="pl">Who Dares Wins to seria run-and-gun w stylu Commando od Alligata, zbudowana wokół wojskowych rajdów, przewijanych pól bitew i bezpośredniego strzelania inspirowanego arcade. Rozpoczęła się od Who Dares Wins (1985, Commodore 64), po którym ukazało się Who Dares Wins II (1985, Commodore 64, Amstrad CPC, ZX Spectrum).
+
+Seria jest pamiętana głównie za silne podobieństwo do Commando od Capcom, co doprowadziło do wycofania pierwszej gry po presji prawnej. Kontynuacja zachowała ten sam styl walki z widokiem z góry i stała się bardziej znanym wydaniem na europejskich komputerach domowych.</CustomColDescription>
+
+<CustomColDescription lang="ja">Who Dares Winsは、AlligataによるCommando風のrun-and-gunシリーズで、軍事襲撃、スクロールする戦場、arcadeに着想を得た直接的な射撃を軸にしている。Who Dares Wins (1985, Commodore 64)から始まり、Who Dares Wins II (1985, Commodore 64, Amstrad CPC, ZX Spectrum)へ続いた。
+
+このシリーズは、CapcomのCommandoに非常によく似ていたことで特に知られ、法的圧力によって最初のゲームは販売停止となった。続編は同じ見下ろし型の戦闘スタイルを保ち、ヨーロッパの家庭用コンピューターでより知られる作品となった。</CustomColDescription>
+
+</variables>
+</theme>

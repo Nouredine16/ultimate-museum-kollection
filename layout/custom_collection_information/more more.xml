@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>More More</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Semicom</CustomColManufacturer>
+
+<CustomColRegion>kr</CustomColRegion>
+
+<CustomColDescription>More More is a small arcade puzzle line associated with Semicom, built around falling-block play, quick pattern matching, and versus-oriented action rather than a large long-running franchise. Released in 1999, it is mainly remembered as part of the late-1990s Korean arcade puzzle wave, alongside an expanded follow-up that kept the same fast competitive style.
+
+Key titles include More More (1999, arcade) and More More Plus: Puzzle Express (1999, arcade). Rather than a broad series with many sequels, the collection is mostly identified with these closely linked Semicom arcade releases.</CustomColDescription>
+
+<CustomColDescription lang="fr">More More est une petite lignée de puzzle games arcade associée à Semicom, fondée sur du falling-block, de l'association rapide de motifs, et une action orientée versus plutôt qu'une grande franchise de longue durée. Sortie en 1999, elle est surtout retenue comme faisant partie de la vague de puzzle games arcade coréens de la fin des années 1990, avec un épisode enrichi qui a conservé le même style compétitif rapide.
+
+Les titres principaux incluent More More (1999, arcade) et More More Plus: Puzzle Express (1999, arcade). Plutôt qu'une série large avec de nombreuses suites, la collection reste surtout identifiée à ces sorties arcade Semicom étroitement liées.</CustomColDescription>
+
+<CustomColDescription lang="es">More More es una pequeña línea de puzles arcade asociada a Semicom, construida alrededor de mecánicas de falling-block, combinación rápida de patrones y acción orientada al versus más que a una gran franquicia duradera. Lanzada en 1999, se recuerda sobre todo como parte de la ola coreana de puzles arcade de finales de los años 1990, junto a una continuación ampliada que mantuvo el mismo estilo competitivo rápido.
+
+Los títulos principales incluyen More More (1999, arcade) y More More Plus: Puzzle Express (1999, arcade). Más que una serie amplia con muchas secuelas, la colección se identifica sobre todo con estos lanzamientos arcade de Semicom estrechamente relacionados.</CustomColDescription>
+
+<CustomColDescription lang="it">More More è una piccola linea di puzzle game arcade associata a Semicom, costruita attorno a meccaniche falling-block, combinazioni rapide di schemi e azione orientata al versus più che a una grande franchise di lunga durata. Uscita nel 1999, è ricordata soprattutto come parte dell'ondata coreana di puzzle arcade della fine degli anni 1990, insieme a un seguito ampliato che mantenne lo stesso stile competitivo veloce.
+
+I titoli principali includono More More (1999, arcade) e More More Plus: Puzzle Express (1999, arcade). Più che una serie ampia con molte seguiti, la raccolta è soprattutto identificata con queste uscite arcade Semicom strettamente collegate.</CustomColDescription>
+
+<CustomColDescription lang="pt">More More é uma pequena linha de puzzle games arcade associada à Semicom, construída em torno de mecânicas de falling-block, combinação rápida de padrões e ação orientada para versus, mais do que para uma grande franquia de longa duração. Lançada em 1999, é sobretudo lembrada como parte da vaga coreana de puzzle games arcade do final dos anos 1990, juntamente com uma continuação expandida que manteve o mesmo estilo competitivo rápido.
+
+Os títulos principais incluem More More (1999, arcade) e More More Plus: Puzzle Express (1999, arcade). Mais do que uma série ampla com muitas sequelas, a coleção é sobretudo identificada com estes lançamentos arcade da Semicom intimamente ligados.</CustomColDescription>
+
+<CustomColDescription lang="de">More More ist eine kleine Arcade-Puzzle-Reihe von Semicom, die auf Falling-Block-Spiel, schnelles Mustererkennen und versusorientierte Action statt auf eine große langlebige Franchise setzt. 1999 veröffentlicht, wird sie vor allem als Teil der südkoreanischen Arcade-Puzzle-Welle der späten 1990er Jahre erinnert, zusammen mit einem erweiterten Nachfolger, der denselben schnellen kompetitiven Stil beibehielt.
+
+Zu den wichtigsten Titeln zählen More More (1999, arcade) und More More Plus: Puzzle Express (1999, arcade). Statt eine breite Reihe mit vielen Fortsetzungen zu sein, wird die Sammlung vor allem mit diesen eng verbundenen Arcade-Veröffentlichungen von Semicom identifiziert.</CustomColDescription>
+
+<CustomColDescription lang="ru">More More - это небольшая линейка arcade puzzle-игр, связанная с Semicom, построенная вокруг falling-block механик, быстрого сопоставления узоров и versus-ориентированного экшена, а не большой долгоживущей франшизы. Выпущенная в 1999 году, она в основном запомнилась как часть корейской волны arcade puzzle-игр конца 1990-х вместе с расширенным продолжением, сохранившим тот же быстрый соревновательный стиль.
+
+К основным играм относятся More More (1999, arcade) и More More Plus: Puzzle Express (1999, arcade). Это не широкая серия с множеством продолжений, а прежде всего пара тесно связанных аркадных релизов Semicom.</CustomColDescription>
+
+<CustomColDescription lang="pl">More More to niewielka seria gier logicznych arcade związana z Semicom, oparta na mechanice falling-block, szybkim dopasowywaniu wzorów i akcji nastawionej na versus zamiast na dużą, długowieczną franczyzę. Wydana w 1999 roku, zapisała się głównie jako część koreańskiej fali arcade puzzle z końca lat 1990, wraz z rozbudowaną kontynuacją utrzymującą ten sam szybki rywalizacyjny styl.
+
+Do głównych tytułów należą More More (1999, arcade) oraz More More Plus: Puzzle Express (1999, arcade). Zamiast szerokiej serii z wieloma sequelami, kolekcja jest przede wszystkim utożsamiana z tymi blisko powiązanymi wydaniami arcade od Semicom.</CustomColDescription>
+
+<CustomColDescription lang="ja">More Moreは、Semicomに関連する小規模なアーケードパズル系統で、長く続く大規模フランチャイズではなく、falling-block型の遊び、素早いパターン合わせ、そしてversus寄りのアクションを軸にしています。1999年に登場し、同じ高速対戦スタイルを保った拡張版とともに、1990年代後半の韓国アーケードパズル作品群の一部として主に記憶されています。
+
+主な作品には、More More (1999, arcade) とMore More Plus: Puzzle Express (1999, arcade) があります。多くの続編を持つ大きなシリーズというよりは、これらの近い関係にあるSemicomのアーケード作品群として認識されています。</CustomColDescription>
+
+</variables>
+</theme>

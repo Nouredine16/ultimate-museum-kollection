@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mario &amp; Luigi</CustomColName>
+
+<CustomColReleaseDate>2003</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Mario &amp; Luigi is Nintendo’s action-RPG series built around turn-based battles with timed commands, overworld puzzles and the brothers’ teamwork. The key titles are Mario &amp; Luigi: Superstar Saga (2003) on Game Boy Advance, Partners in Time (2005) and Bowser’s Inside Story (2009) on Nintendo DS, Dream Team (2013) and Paper Jam (2015) on Nintendo 3DS, and Brothership (2024) on Switch.
+
+The series is especially known for its humor, expressive animation and battle system that mixes RPG structure with action timing. Superstar Saga (2003), Bowser’s Inside Story (2009) and Brothership (2024) are the main pillars of the collection.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mario &amp; Luigi est la série d’action-RPG de Nintendo construite autour de combats au tour par tour avec commandes en timing, d’énigmes d’exploration et du travail d’équipe entre les deux frères. Les titres principaux sont Mario &amp; Luigi: Superstar Saga (2003) sur Game Boy Advance, Partners in Time (2005) et Bowser’s Inside Story (2009) sur Nintendo DS, Dream Team (2013) et Paper Jam (2015) sur Nintendo 3DS, et Brothership (2024) sur Switch.
+
+La série est surtout connue pour son humour, son animation expressive et son système de combat qui mêle structure RPG et timing d’action. Superstar Saga (2003), Bowser’s Inside Story (2009) et Brothership (2024) en sont les principaux piliers.</CustomColDescription>
+
+<CustomColDescription lang="es">Mario &amp; Luigi es la serie de action-RPG de Nintendo construida en torno a combates por turnos con comandos en timing, puzles de exploración y el trabajo en equipo entre los dos hermanos. Los títulos principales son Mario &amp; Luigi: Superstar Saga (2003) en Game Boy Advance, Partners in Time (2005) y Bowser’s Inside Story (2009) en Nintendo DS, Dream Team (2013) y Paper Jam (2015) en Nintendo 3DS, y Brothership (2024) en Switch.
+
+La serie es especialmente conocida por su humor, su animación expresiva y su sistema de combate, que mezcla estructura RPG con timing de acción. Superstar Saga (2003), Bowser’s Inside Story (2009) y Brothership (2024) son sus pilares principales.</CustomColDescription>
+
+<CustomColDescription lang="it">Mario &amp; Luigi è la serie action-RPG di Nintendo costruita attorno a combattimenti a turni con comandi a tempo, enigmi nell’esplorazione e lavoro di squadra tra i due fratelli. I titoli principali sono Mario &amp; Luigi: Superstar Saga (2003) su Game Boy Advance, Partners in Time (2005) e Bowser’s Inside Story (2009) su Nintendo DS, Dream Team (2013) e Paper Jam (2015) su Nintendo 3DS, e Brothership (2024) su Switch.
+
+La serie è nota soprattutto per il suo umorismo, l’animazione espressiva e il sistema di combattimento che mescola struttura RPG e timing d’azione. Superstar Saga (2003), Bowser’s Inside Story (2009) e Brothership (2024) sono i suoi principali pilastri.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mario &amp; Luigi é a série de action-RPG da Nintendo construída em torno de batalhas por turnos com comandos em timing, puzzles de exploração e o trabalho de equipa entre os dois irmãos. Os títulos principais são Mario &amp; Luigi: Superstar Saga (2003) na Game Boy Advance, Partners in Time (2005) e Bowser’s Inside Story (2009) na Nintendo DS, Dream Team (2013) e Paper Jam (2015) na Nintendo 3DS, e Brothership (2024) na Switch.
+
+A série é especialmente conhecida pelo seu humor, animação expressiva e sistema de combate que mistura estrutura RPG com timing de ação. Superstar Saga (2003), Bowser’s Inside Story (2009) e Brothership (2024) são os seus principais pilares.</CustomColDescription>
+
+<CustomColDescription lang="de">Mario &amp; Luigi ist Nintendos Action-RPG-Reihe, die auf rundenbasierten Kämpfen mit Timing-Eingaben, Overworld-Rätseln und der Zusammenarbeit der beiden Brüder basiert. Die wichtigsten Titel sind Mario &amp; Luigi: Superstar Saga (2003) für Game Boy Advance, Partners in Time (2005) und Bowser’s Inside Story (2009) für Nintendo DS, Dream Team (2013) und Paper Jam (2015) für Nintendo 3DS sowie Brothership (2024) für Switch.
+
+Die Reihe ist besonders für ihren Humor, ihre ausdrucksstarken Animationen und ihr Kampfsystem bekannt, das RPG-Struktur mit Action-Timing verbindet. Superstar Saga (2003), Bowser’s Inside Story (2009) und Brothership (2024) sind die wichtigsten Pfeiler der Sammlung.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mario &amp; Luigi - это серия action-RPG от Nintendo, построенная на пошаговых боях с командами на тайминг, головоломках в исследовании мира и командной работе двух братьев. Основные игры серии - Mario &amp; Luigi: Superstar Saga (2003) на Game Boy Advance, Partners in Time (2005) и Bowser’s Inside Story (2009) на Nintendo DS, Dream Team (2013) и Paper Jam (2015) на Nintendo 3DS, а также Brothership (2024) на Switch.
+
+Серия особенно известна своим юмором, выразительной анимацией и боевой системой, которая сочетает структуру RPG с action-таймингом. Superstar Saga (2003), Bowser’s Inside Story (2009) и Brothership (2024) остаются ее главными опорами.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mario &amp; Luigi to seria action-RPG od Nintendo, oparta na turowych walkach z komendami na wyczucie czasu, zagadkach w eksploracji świata i współpracy dwóch braci. Najważniejsze tytuły to Mario &amp; Luigi: Superstar Saga (2003) na Game Boy Advance, Partners in Time (2005) i Bowser’s Inside Story (2009) na Nintendo DS, Dream Team (2013) i Paper Jam (2015) na Nintendo 3DS oraz Brothership (2024) na Switch.
+
+Seria jest szczególnie znana z humoru, ekspresyjnej animacji i systemu walki, który łączy strukturę RPG z action timingiem. Superstar Saga (2003), Bowser’s Inside Story (2009) i Brothership (2024) pozostają jej głównymi filarami.</CustomColDescription>
+
+<CustomColDescription lang="ja">Mario &amp; Luigiは、ターン制バトルにタイミング入力を組み合わせ、フィールド上のパズルと兄弟の連携を軸にしたNintendoのaction-RPGシリーズです。主要作品は、Game Boy AdvanceのMario &amp; Luigi: Superstar Saga (2003)、Nintendo DSのPartners in Time (2005) と Bowser’s Inside Story (2009)、Nintendo 3DSのDream Team (2013) と Paper Jam (2015)、そしてSwitchのBrothership (2024) です。
+
+このシリーズは、ユーモア、表情豊かなアニメーション、そしてRPG構造にアクションのタイミング要素を組み合わせたバトルシステムで特に知られています。中心となるのは、Superstar Saga (2003)、Bowser’s Inside Story (2009)、Brothership (2024) です。</CustomColDescription>
+
+</variables>
+</theme>

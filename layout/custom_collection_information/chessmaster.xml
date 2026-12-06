@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Chessmaster</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>The Software Toolworks</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Chessmaster is a chess game family launched by The Software Toolworks in 1986. It became one of the best-known computer chess brands through its accessible tutorials, adjustable skill levels, and long-running presence on home computers and consoles.
+
+The series began with The Chessmaster 2000 on systems such as Amiga, Apple II, Atari ST, Commodore 64, Macintosh, and MS-DOS, then continued with major entries like Chessmaster 3000, Chessmaster 4000 Turbo, Chessmaster 5000, and later Ubisoft-era releases including Chessmaster 9000, 10th Edition, and Chessmaster: The Art of Learning. The original game established the formula, while later versions became especially known for their teaching features and stronger engines.</CustomColDescription>
+
+<CustomColDescription lang="pl">Chessmaster to rodzina gier szachowych zapoczątkowana przez The Software Toolworks w 1986 roku. Stała się jedną z najbardziej rozpoznawalnych marek komputerowych szachów dzięki przystępnym samouczkom, regulowanym poziomom trudności i długiej obecności na komputerach domowych oraz konsolach.
+
+Seria zaczęła się od The Chessmaster 2000 na takich systemach jak Amiga, Apple II, Atari ST, Commodore 64, Macintosh i MS-DOS, a następnie była rozwijana przez ważne odsłony, takie jak Chessmaster 3000, Chessmaster 4000 Turbo, Chessmaster 5000 oraz późniejsze wydania z ery Ubisoftu, w tym Chessmaster 9000, 10th Edition i Chessmaster: The Art of Learning. Oryginalna gra ustaliła formułę serii, a późniejsze wersje zasłynęły szczególnie z funkcji edukacyjnych i mocniejszych silników.</CustomColDescription>
+
+<CustomColDescription lang="ru">Chessmaster - это семейство шахматных игр, начатое The Software Toolworks в 1986 году. Серия стала одним из самых известных брендов компьютерных шахмат благодаря доступным обучающим материалам, настраиваемым уровням сложности и долгому присутствию на домашних компьютерах и консолях.
+
+Серия началась с The Chessmaster 2000 на таких системах, как Amiga, Apple II, Atari ST, Commodore 64, Macintosh и MS-DOS, а затем продолжилась крупными частями вроде Chessmaster 3000, Chessmaster 4000 Turbo, Chessmaster 5000, а позже и релизами эпохи Ubisoft, включая Chessmaster 9000, 10th Edition и Chessmaster: The Art of Learning. Оригинальная игра заложила основу серии, а более поздние версии особенно прославились своими обучающими возможностями и более сильными движками.</CustomColDescription>
+
+<CustomColDescription lang="es">Chessmaster es una familia de juegos de ajedrez lanzada por The Software Toolworks en 1986. Se convirtió en una de las marcas de ajedrez por ordenador más conocidas gracias a sus tutoriales accesibles, sus niveles de dificultad ajustables y su larga presencia en ordenadores domésticos y consolas.
+
+La serie comenzó con The Chessmaster 2000 en sistemas como Amiga, Apple II, Atari ST, Commodore 64, Macintosh y MS-DOS, y luego continuó con entregas importantes como Chessmaster 3000, Chessmaster 4000 Turbo, Chessmaster 5000 y, más tarde, lanzamientos de la era Ubisoft como Chessmaster 9000, 10th Edition y Chessmaster: The Art of Learning. El juego original estableció la fórmula, mientras que las versiones posteriores fueron especialmente conocidas por sus funciones didácticas y motores más potentes.</CustomColDescription>
+
+<CustomColDescription lang="de">Chessmaster ist eine Schachspielreihe, die 1986 von The Software Toolworks gestartet wurde. Sie wurde zu einer der bekanntesten Computerschach-Marken dank zugänglicher Lernhilfen, anpassbarer Schwierigkeitsgrade und ihrer langen Präsenz auf Heimcomputern und Konsolen.
+
+Die Reihe begann mit The Chessmaster 2000 auf Systemen wie Amiga, Apple II, Atari ST, Commodore 64, Macintosh und MS-DOS und wurde danach mit wichtigen Teilen wie Chessmaster 3000, Chessmaster 4000 Turbo, Chessmaster 5000 sowie späteren Veröffentlichungen aus der Ubisoft-Ära wie Chessmaster 9000, 10th Edition und Chessmaster: The Art of Learning fortgesetzt. Das Originalspiel legte die Formel fest, während spätere Versionen besonders für ihre Lehrfunktionen und stärkeren Engines bekannt wurden.</CustomColDescription>
+
+<CustomColDescription lang="fr">Chessmaster est une famille de jeux d’échecs lancée par The Software Toolworks en 1986. Elle est devenue l’une des marques les plus connues du jeu d’échecs sur ordinateur grâce à ses tutoriels accessibles, ses niveaux de difficulté réglables et sa longue présence sur ordinateurs personnels et consoles.
+
+La série débute avec The Chessmaster 2000 sur des systèmes comme l’Amiga, l’Apple II, l’Atari ST, le Commodore 64, le Macintosh et le MS-DOS, avant de se poursuivre avec des épisodes majeurs comme Chessmaster 3000, Chessmaster 4000 Turbo, Chessmaster 5000, puis des versions de l’ère Ubisoft comme Chessmaster 9000, 10th Edition et Chessmaster: The Art of Learning. Le jeu original a posé la formule, tandis que les versions suivantes se sont surtout distinguées par leurs fonctions pédagogiques et leurs moteurs plus puissants.</CustomColDescription>
+
+<CustomColDescription lang="it">Chessmaster è una famiglia di giochi di scacchi lanciata da The Software Toolworks nel 1986. È diventata uno dei marchi di scacchi per computer più noti grazie ai suoi tutorial accessibili, ai livelli di difficoltà regolabili e alla lunga presenza su computer domestici e console.
+
+La serie iniziò con The Chessmaster 2000 su sistemi come Amiga, Apple II, Atari ST, Commodore 64, Macintosh e MS-DOS, per poi continuare con capitoli importanti come Chessmaster 3000, Chessmaster 4000 Turbo, Chessmaster 5000 e, più tardi, uscite dell’era Ubisoft come Chessmaster 9000, 10th Edition e Chessmaster: The Art of Learning. Il gioco originale definì la formula, mentre le versioni successive divennero note soprattutto per le loro funzioni didattiche e per motori più potenti.</CustomColDescription>
+
+<CustomColDescription lang="pt">Chessmaster é uma família de jogos de xadrez lançada pela The Software Toolworks em 1986. Tornou-se uma das marcas de xadrez para computador mais conhecidas graças aos seus tutoriais acessíveis, níveis de dificuldade ajustáveis e longa presença em computadores domésticos e consolas.
+
+A série começou com The Chessmaster 2000 em sistemas como Amiga, Apple II, Atari ST, Commodore 64, Macintosh e MS-DOS, e depois continuou com entradas importantes como Chessmaster 3000, Chessmaster 4000 Turbo, Chessmaster 5000 e, mais tarde, lançamentos da era Ubisoft como Chessmaster 9000, 10th Edition e Chessmaster: The Art of Learning. O jogo original estabeleceu a fórmula, enquanto as versões posteriores ficaram especialmente conhecidas pelas suas funções de ensino e motores mais fortes.</CustomColDescription>
+
+<CustomColDescription lang="nl">Chessmaster is een schaakgamereeks die in 1986 door The Software Toolworks werd gelanceerd. De reeks groeide uit tot een van de bekendste computerschaakmerken dankzij toegankelijke tutorials, instelbare moeilijkheidsgraden en een lange aanwezigheid op homecomputers en consoles.
+
+De reeks begon met The Chessmaster 2000 op systemen zoals Amiga, Apple II, Atari ST, Commodore 64, Macintosh en MS-DOS, en werd daarna voortgezet met belangrijke delen zoals Chessmaster 3000, Chessmaster 4000 Turbo, Chessmaster 5000 en latere uitgaven uit het Ubisoft-tijdperk, waaronder Chessmaster 9000, 10th Edition en Chessmaster: The Art of Learning. Het origineel legde de formule vast, terwijl latere versies vooral bekend werden om hun lesfuncties en sterkere engines.</CustomColDescription>
+
+<CustomColDescription lang="ja">Chessmasterは、1986年にThe Software Toolworksが始めたチェスゲームシリーズです。わかりやすいチュートリアル、調整可能な難易度、そして家庭用コンピュータやコンソールで長く展開されたことにより、もっともよく知られたコンピュータチェスブランドのひとつになりました。
+
+シリーズはAmiga、Apple II、Atari ST、Commodore 64、Macintosh、MS-DOS向けのThe Chessmaster 2000から始まり、その後Chessmaster 3000、Chessmaster 4000 Turbo、Chessmaster 5000、さらにUbisoft時代のChessmaster 9000、10th Edition、Chessmaster: The Art of Learningへと続きました。初代作品が基本形を築き、後の作品はとくに学習機能とより強力なエンジンで知られるようになりました。</CustomColDescription>
+
+</variables>
+</theme>

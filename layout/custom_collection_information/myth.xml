@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Myth</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>Bungie</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Myth is a real-time tactics series built around squad-based battles, terrain use, morale, and careful positioning rather than base building or resource gathering. Created by Bungie, it became one of the defining tactical strategy series of the late 1990s through its dark fantasy setting, physics-driven combat, and large battles where losses mattered more than unit production.
+
+The series' main releases are Myth: The Fallen Lords (1997, Windows / Mac OS), Myth II: Soulblighter (1998, Windows / Mac OS / later Linux), and Myth III: The Wolf Age (2001, Windows / Mac OS). It is especially associated with its move from Bungie's first two games to the later prequel by MumboJumbo, while keeping the same focus on tactical formations, grim atmosphere, and story-driven warfare.</CustomColDescription>
+
+<CustomColDescription lang="fr">Myth est une série de real-time tactics fondée sur des batailles en escouade, l'usage du terrain, le moral, et un placement soigneux plutôt que sur la construction de bases ou la récolte de ressources. Créée par Bungie, elle est devenue l'une des grandes séries de stratégie tactique de la fin des années 1990 grâce à son univers de dark fantasy, à ses combats basés sur la physique, et à ses grandes batailles où les pertes comptaient davantage que la production d'unités.
+
+Les principaux épisodes sont Myth: The Fallen Lords (1997, Windows / Mac OS), Myth II: Soulblighter (1998, Windows / Mac OS / plus tard Linux), et Myth III: The Wolf Age (2001, Windows / Mac OS). La série reste particulièrement associée au passage des deux premiers jeux de Bungie vers le préquel plus tardif de MumboJumbo, tout en conservant le même accent sur les formations tactiques, l'atmosphère sombre, et une guerre portée par le récit.</CustomColDescription>
+
+<CustomColDescription lang="es">Myth es una serie de real-time tactics construida alrededor de batallas por escuadras, uso del terreno, moral y colocación cuidadosa más que de construcción de bases o recolección de recursos. Creada por Bungie, se convirtió en una de las grandes series de estrategia táctica de finales de los años 1990 gracias a su ambientación de dark fantasy, su combate guiado por físicas y sus grandes batallas donde las pérdidas importaban más que la producción de unidades.
+
+Las entregas principales son Myth: The Fallen Lords (1997, Windows / Mac OS), Myth II: Soulblighter (1998, Windows / Mac OS / más tarde Linux), y Myth III: The Wolf Age (2001, Windows / Mac OS). La serie está especialmente asociada al paso de los dos primeros juegos de Bungie al posterior prólogo desarrollado por MumboJumbo, manteniendo el mismo enfoque en formaciones tácticas, atmósfera sombría y guerra guiada por la historia.</CustomColDescription>
+
+<CustomColDescription lang="it">Myth è una serie di real-time tactics costruita attorno a battaglie a squadre, uso del terreno, morale e posizionamento accurato più che a costruzione di basi o raccolta di risorse. Creata da Bungie, divenne una delle serie di strategia tattica più importanti della fine degli anni 1990 grazie alla sua ambientazione dark fantasy, al combattimento basato sulla fisica e alle grandi battaglie in cui le perdite contavano più della produzione di unità.
+
+Le uscite principali sono Myth: The Fallen Lords (1997, Windows / Mac OS), Myth II: Soulblighter (1998, Windows / Mac OS / poi Linux), e Myth III: The Wolf Age (2001, Windows / Mac OS). La serie è particolarmente associata al passaggio dai primi due giochi di Bungie al prequel successivo sviluppato da MumboJumbo, pur mantenendo lo stesso focus su formazioni tattiche, atmosfera cupa e guerra guidata dalla narrazione.</CustomColDescription>
+
+<CustomColDescription lang="pt">Myth é uma série de real-time tactics construída em torno de batalhas por esquadras, uso do terreno, moral e posicionamento cuidadoso em vez de construção de bases ou recolha de recursos. Criada pela Bungie, tornou-se uma das grandes séries de estratégia tática do final dos anos 1990 graças ao seu cenário de dark fantasy, ao combate guiado pela física e às grandes batalhas em que as perdas importavam mais do que a produção de unidades.
+
+Os principais lançamentos são Myth: The Fallen Lords (1997, Windows / Mac OS), Myth II: Soulblighter (1998, Windows / Mac OS / mais tarde Linux), e Myth III: The Wolf Age (2001, Windows / Mac OS). A série está especialmente associada à passagem dos dois primeiros jogos da Bungie para a prequela posterior desenvolvida pela MumboJumbo, mantendo o mesmo foco em formações táticas, atmosfera sombria e guerra conduzida pela narrativa.</CustomColDescription>
+
+<CustomColDescription lang="de">Myth ist eine Echtzeit-Taktik-Reihe, die auf truppbasierte Schlachten, Geländenutzung, Moral und sorgfältige Positionierung statt auf Basenbau oder Ressourcensammeln setzt. Erschaffen von Bungie, wurde sie durch ihr Dark-Fantasy-Szenario, physikbasierten Kampf und große Schlachten, in denen Verluste wichtiger als Einheitenproduktion waren, zu einer der prägenden taktischen Strategieserien der späten 1990er Jahre.
+
+Die Hauptveröffentlichungen sind Myth: The Fallen Lords (1997, Windows / Mac OS), Myth II: Soulblighter (1998, Windows / Mac OS / später Linux) und Myth III: The Wolf Age (2001, Windows / Mac OS). Die Reihe wird besonders mit dem Übergang von Bungies ersten beiden Spielen zum späteren Prequel von MumboJumbo verbunden, wobei derselbe Fokus auf taktischen Formationen, düsterer Atmosphäre und erzählerisch geprägter Kriegsführung erhalten blieb.</CustomColDescription>
+
+<CustomColDescription lang="ru">Myth - это серия real-time tactics, построенная вокруг сражений отрядами, использования рельефа, морали и точного позиционирования, а не строительства баз или сбора ресурсов. Созданная Bungie, она стала одной из определяющих тактических стратегических серий конца 1990-х благодаря своему dark fantasy-миру, физически ориентированным боям и крупным сражениям, где потери значили больше, чем производство новых юнитов.
+
+Основные выпуски - это Myth: The Fallen Lords (1997, Windows / Mac OS), Myth II: Soulblighter (1998, Windows / Mac OS / позже Linux), и Myth III: The Wolf Age (2001, Windows / Mac OS). Серия особенно ассоциируется с переходом от первых двух игр Bungie к более позднему приквелу от MumboJumbo, при этом сохранив тот же акцент на тактических построениях, мрачной атмосфере и сюжетно направленной войне.</CustomColDescription>
+
+<CustomColDescription lang="pl">Myth to seria real-time tactics oparta na bitwach drużynowych, wykorzystaniu terenu, morale i starannym ustawianiu jednostek zamiast budowy baz czy zbierania surowców. Stworzona przez Bungie, stała się jedną z najważniejszych taktycznych serii strategicznych końca lat 1990 dzięki scenerii dark fantasy, walce opartej na fizyce oraz dużym bitwom, w których straty miały większe znaczenie niż produkcja nowych jednostek.
+
+Główne odsłony to Myth: The Fallen Lords (1997, Windows / Mac OS), Myth II: Soulblighter (1998, Windows / Mac OS / później Linux), oraz Myth III: The Wolf Age (2001, Windows / Mac OS). Seria jest szczególnie kojarzona z przejściem od dwóch pierwszych gier Bungie do późniejszego prequela autorstwa MumboJumbo, przy zachowaniu tego samego nacisku na formacje taktyczne, ponury klimat i wojnę prowadzoną przez narrację.</CustomColDescription>
+
+<CustomColDescription lang="ja">Mythは、基地建設や資源採集ではなく、部隊単位の戦闘、地形利用、士気、そして慎重な配置を軸にしたreal-time tacticsシリーズです。Bungieが手がけ、dark fantasy世界観、物理演算を活かした戦闘、そしてユニット生産より損耗が重要になる大規模戦によって、1990年代後半を代表する戦術戦略シリーズのひとつになりました。
+
+主な作品には、Myth: The Fallen Lords (1997, Windows / Mac OS)、Myth II: Soulblighter (1998, Windows / Mac OS / later Linux)、そしてMyth III: The Wolf Age (2001, Windows / Mac OS) があります。シリーズは特に、Bungieによる最初の2作から、後にMumboJumboが手がけた前日譚へ移行しつつも、戦術的な隊形、重い雰囲気、そして物語主導の戦争描写を保った点で知られています。</CustomColDescription>
+
+</variables>
+</theme>

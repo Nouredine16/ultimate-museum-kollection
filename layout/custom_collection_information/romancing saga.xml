@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Romancing SaGa</CustomColName>
+
+<CustomColReleaseDate>1992</CustomColReleaseDate>
+
+<CustomColManufacturer>Square</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Romancing SaGa is Square's non-linear RPG sub-series within SaGa, created by Akitoshi Kawazu and first released on Super Famicom. Its core games are Romancing SaGa (1992, Super Famicom; later WonderSwan Color, PS2 as Romancing SaGa: Minstrel Song, and modern remasters), Romancing SaGa 2 (1993, Super Famicom; later remaster and the full remake Revenge of the Seven) and Romancing SaGa 3 (1995, Super Famicom; later remaster on modern platforms). The line is known for multiple protagonists, free-form progression and systems-driven design rather than a fixed story path.
+
+Among the most important later versions are Romancing SaGa: Minstrel Song / Romancing SaGa (2005, PS2), Romancing SaGa -Minstrel Song- Remastered (2022, Switch, PS4, PS5, Windows, iOS, Android) and Romancing SaGa 2: Revenge of the Seven (2024, PS4, PS5, Switch, Windows). Together, these releases kept the sub-series active well beyond its original Super Famicom era and made its best-known entries accessible to newer audiences.</CustomColDescription>
+
+<CustomColDescription lang="fr">Romancing SaGa est la sous-série de RPG non linéaires de Square au sein de SaGa, créée par Akitoshi Kawazu et d'abord sortie sur Super Famicom. Ses jeux centraux sont Romancing SaGa (1992, Super Famicom ; puis WonderSwan Color, PS2 sous le nom Romancing SaGa: Minstrel Song, puis remasters modernes), Romancing SaGa 2 (1993, Super Famicom ; puis remaster et remake complet Revenge of the Seven) et Romancing SaGa 3 (1995, Super Famicom ; puis remaster sur plateformes modernes). La série est connue pour ses multiples protagonistes, sa progression libre et son approche très axée sur les systèmes plutôt que sur un scénario figé.
+
+Parmi les versions ultérieures les plus importantes figurent Romancing SaGa: Minstrel Song / Romancing SaGa (2005, PS2), Romancing SaGa -Minstrel Song- Remastered (2022, Switch, PS4, PS5, Windows, iOS, Android) et Romancing SaGa 2: Revenge of the Seven (2024, PS4, PS5, Switch, Windows). Ces sorties ont permis à la sous-série de rester active bien au-delà de son époque Super Famicom d'origine et de rendre ses épisodes les plus connus accessibles à un nouveau public.</CustomColDescription>
+
+<CustomColDescription lang="es">Romancing SaGa es la subsaga de RPG no lineales de Square dentro de SaGa, creada por Akitoshi Kawazu y lanzada por primera vez en Super Famicom. Sus juegos principales son Romancing SaGa (1992, Super Famicom; más tarde WonderSwan Color, PS2 como Romancing SaGa: Minstrel Song y remasterizaciones modernas), Romancing SaGa 2 (1993, Super Famicom; más tarde remaster y el remake completo Revenge of the Seven) y Romancing SaGa 3 (1995, Super Famicom; más tarde remaster en plataformas modernas). La serie es conocida por sus múltiples protagonistas, su progreso libre y su diseño centrado en sistemas en lugar de una ruta narrativa fija.
+
+Entre las versiones posteriores más importantes están Romancing SaGa: Minstrel Song / Romancing SaGa (2005, PS2), Romancing SaGa -Minstrel Song- Remastered (2022, Switch, PS4, PS5, Windows, iOS, Android) y Romancing SaGa 2: Revenge of the Seven (2024, PS4, PS5, Switch, Windows). Estos lanzamientos mantuvieron activa la subsaga mucho después de su etapa original en Super Famicom y pusieron sus entregas más conocidas al alcance de nuevas audiencias.</CustomColDescription>
+
+<CustomColDescription lang="it">Romancing SaGa è la sotto-serie di RPG non lineari di Square all'interno di SaGa, creata da Akitoshi Kawazu e pubblicata per la prima volta su Super Famicom. I suoi giochi principali sono Romancing SaGa (1992, Super Famicom; poi WonderSwan Color, PS2 come Romancing SaGa: Minstrel Song e remaster moderni), Romancing SaGa 2 (1993, Super Famicom; poi remaster e il remake completo Revenge of the Seven) e Romancing SaGa 3 (1995, Super Famicom; poi remaster su piattaforme moderne). La serie è nota per i protagonisti multipli, la progressione libera e un design basato sui sistemi più che su un percorso narrativo fisso.
+
+Tra le versioni successive più importanti ci sono Romancing SaGa: Minstrel Song / Romancing SaGa (2005, PS2), Romancing SaGa -Minstrel Song- Remastered (2022, Switch, PS4, PS5, Windows, iOS, Android) e Romancing SaGa 2: Revenge of the Seven (2024, PS4, PS5, Switch, Windows). Queste uscite hanno mantenuto attiva la sotto-serie ben oltre la sua epoca originaria su Super Famicom e hanno reso accessibili a un nuovo pubblico i suoi capitoli più noti.</CustomColDescription>
+
+<CustomColDescription lang="pt">Romancing SaGa é a sub-série de RPG não lineares da Square dentro de SaGa, criada por Akitoshi Kawazu e lançada pela primeira vez na Super Famicom. Os seus jogos centrais são Romancing SaGa (1992, Super Famicom; depois WonderSwan Color, PS2 como Romancing SaGa: Minstrel Song e remasters modernos), Romancing SaGa 2 (1993, Super Famicom; depois remaster e o remake completo Revenge of the Seven) e Romancing SaGa 3 (1995, Super Famicom; depois remaster em plataformas modernas). A linha é conhecida por múltiplos protagonistas, progressão livre e um design centrado em sistemas em vez de um caminho narrativo fixo.
+
+Entre as versões posteriores mais importantes estão Romancing SaGa: Minstrel Song / Romancing SaGa (2005, PS2), Romancing SaGa -Minstrel Song- Remastered (2022, Switch, PS4, PS5, Windows, iOS, Android) e Romancing SaGa 2: Revenge of the Seven (2024, PS4, PS5, Switch, Windows). Estes lançamentos mantiveram a sub-série ativa muito para além da sua era original na Super Famicom e tornaram os seus capítulos mais conhecidos acessíveis a novos públicos.</CustomColDescription>
+
+<CustomColDescription lang="de">Romancing SaGa ist Squares nichtlineare RPG-Unterreihe innerhalb von SaGa, geschaffen von Akitoshi Kawazu und zuerst für Super Famicom veröffentlicht. Zu den zentralen Spielen gehören Romancing SaGa (1992, Super Famicom; später WonderSwan Color, PS2 als Romancing SaGa: Minstrel Song und moderne Remaster), Romancing SaGa 2 (1993, Super Famicom; später Remaster und das vollständige Remake Revenge of the Seven) sowie Romancing SaGa 3 (1995, Super Famicom; später Remaster für moderne Plattformen). Die Reihe ist für mehrere Hauptfiguren, freien Fortschritt und systemorientiertes Design statt eines festen Handlungswegs bekannt.
+
+Zu den wichtigsten späteren Versionen zählen Romancing SaGa: Minstrel Song / Romancing SaGa (2005, PS2), Romancing SaGa -Minstrel Song- Remastered (2022, Switch, PS4, PS5, Windows, iOS, Android) und Romancing SaGa 2: Revenge of the Seven (2024, PS4, PS5, Switch, Windows). Diese Veröffentlichungen hielten die Unterreihe weit über ihre ursprüngliche Super-Famicom-Ära hinaus aktiv und machten ihre bekanntesten Teile für ein neues Publikum zugänglich.</CustomColDescription>
+
+<CustomColDescription lang="ru">Romancing SaGa - это нелинейная подсерия RPG от Square внутри SaGa, созданная Акитоси Кавадзу и впервые выпущенная на Super Famicom. Её ключевые игры - Romancing SaGa (1992, Super Famicom; позже WonderSwan Color, PS2 как Romancing SaGa: Minstrel Song и современные ремастеры), Romancing SaGa 2 (1993, Super Famicom; позже ремастер и полноценный ремейк Revenge of the Seven) и Romancing SaGa 3 (1995, Super Famicom; позже ремастер на современных платформах). Эта линия известна несколькими главными героями, свободной прогрессией и системным дизайном вместо жёстко заданного сюжетного пути.
+
+Среди наиболее важных поздних версий - Romancing SaGa: Minstrel Song / Romancing SaGa (2005, PS2), Romancing SaGa -Minstrel Song- Remastered (2022, Switch, PS4, PS5, Windows, iOS, Android) и Romancing SaGa 2: Revenge of the Seven (2024, PS4, PS5, Switch, Windows). Эти релизы сохранили активность подсерии далеко за пределами её оригинальной эпохи Super Famicom и сделали её самые известные части доступными для новой аудитории.</CustomColDescription>
+
+<CustomColDescription lang="pl">Romancing SaGa to nieliniowa podseria RPG firmy Square w ramach SaGa, stworzona przez Akitoshiego Kawazu i wydana po raz pierwszy na Super Famicom. Jej główne gry to Romancing SaGa (1992, Super Famicom; później WonderSwan Color, PS2 jako Romancing SaGa: Minstrel Song oraz współczesne remastery), Romancing SaGa 2 (1993, Super Famicom; później remaster i pełny remake Revenge of the Seven) oraz Romancing SaGa 3 (1995, Super Famicom; później remaster na współczesnych platformach). Seria znana jest z wielu protagonistów, swobodnej progresji i projektowania opartego na systemach zamiast sztywnej ścieżki fabularnej.
+
+Wśród najważniejszych późniejszych wersji znajdują się Romancing SaGa: Minstrel Song / Romancing SaGa (2005, PS2), Romancing SaGa -Minstrel Song- Remastered (2022, Switch, PS4, PS5, Windows, iOS, Android) oraz Romancing SaGa 2: Revenge of the Seven (2024, PS4, PS5, Switch, Windows). Te wydania utrzymały aktywność podserii długo po jej pierwotnej erze Super Famicom i udostępniły jej najbardziej znane odsłony nowym odbiorcom.</CustomColDescription>
+
+<CustomColDescription lang="ja">Romancing SaGa は、Akitoshi Kawazu が手がけ、SaGa の中で展開された Square の非線形 RPG サブシリーズで、最初は Super Famicom で発売されました。中心となる作品は Romancing SaGa (1992, Super Famicom; のちに WonderSwan Color、PS2 では Romancing SaGa: Minstrel Song、さらに現代向けリマスター)、Romancing SaGa 2 (1993, Super Famicom; のちにリマスターとフルリメイク Revenge of the Seven)、Romancing SaGa 3 (1995, Super Famicom; のちに現代向けリマスター) です。固定された物語進行よりも、複数主人公、自由度の高い進行、そしてシステム重視の設計で知られています。
+
+後年の重要な版としては、Romancing SaGa: Minstrel Song / Romancing SaGa (2005, PS2)、Romancing SaGa -Minstrel Song- Remastered (2022, Switch, PS4, PS5, Windows, iOS, Android)、Romancing SaGa 2: Revenge of the Seven (2024, PS4, PS5, Switch, Windows) があります。これらの作品によって、このサブシリーズは本来の Super Famicom 時代を大きく越えて存続し、代表作が新しい世代にも届くようになりました。</CustomColDescription>
+
+</variables>
+</theme>

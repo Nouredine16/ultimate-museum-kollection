@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Famicom Tantei Club / Famicom Detective Club</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Famicom Tantei Club is a Nintendo detective adventure series that began on Famicom Disk System with The Missing Heir (1988) and The Girl Who Stands Behind (1989). Both games are command-based murder mysteries set in rural Japan, and the series later returned with Switch remakes in 2021 and a new entry, Emio - The Smiling Man: Famicom Detective Club (2024).
+
+The series is mainly remembered for its early story-driven investigation format, its suspense-heavy writing, and its role as one of Nintendo's formative adventure lines.</CustomColDescription>
+
+<CustomColDescription lang="fr">Famicom Tantei Club est une série d'aventure policière de Nintendo commencée sur Famicom Disk System avec The Missing Heir (1988) et The Girl Who Stands Behind (1989). Ces deux jeux sont des enquêtes criminelles à commandes situées dans le Japon rural, et la série est revenue plus tard avec des remakes sur Switch en 2021 puis un nouvel épisode, Emio - The Smiling Man: Famicom Detective Club (2024).
+
+La série est surtout retenue pour son format d'enquête narratif très précoce, son écriture chargée en suspense, et sa place parmi les premières grandes lignées d'aventure de Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="es">Famicom Tantei Club es una serie de aventuras detectivescas de Nintendo iniciada en Famicom Disk System con The Missing Heir (1988) y The Girl Who Stands Behind (1989). Ambos juegos son misterios de asesinato basados en comandos ambientados en el Japón rural, y la serie regresó más tarde con remakes para Switch en 2021 y una nueva entrega, Emio - The Smiling Man: Famicom Detective Club (2024).
+
+La serie se recuerda sobre todo por su temprano formato de investigación guiada por la historia, su escritura cargada de suspense y su papel como una de las líneas formativas de aventura de Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="it">Famicom Tantei Club è una serie di avventure investigative di Nintendo iniziata su Famicom Disk System con The Missing Heir (1988) e The Girl Who Stands Behind (1989). Entrambi i giochi sono misteri di omicidio basati su comandi e ambientati nel Giappone rurale, e la serie è poi tornata con remake su Switch nel 2021 e un nuovo capitolo, Emio - The Smiling Man: Famicom Detective Club (2024).
+
+La serie è ricordata soprattutto per il suo precoce formato investigativo guidato dalla narrazione, la scrittura ricca di suspense e il suo ruolo come una delle prime grandi linee adventure di Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Famicom Tantei Club é uma série de aventura detectivesca da Nintendo iniciada no Famicom Disk System com The Missing Heir (1988) e The Girl Who Stands Behind (1989). Ambos os jogos são mistérios de assassinato baseados em comandos e passados no Japão rural, e a série regressou mais tarde com remakes para Switch em 2021 e uma nova entrada, Emio - The Smiling Man: Famicom Detective Club (2024).
+
+A série é sobretudo lembrada pelo seu formato inicial de investigação orientada pela narrativa, pela escrita carregada de suspense e pelo seu papel como uma das linhas de aventura formativas da Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="de">Famicom Tantei Club ist eine Detektiv-Adventure-Reihe von Nintendo, die auf dem Famicom Disk System mit The Missing Heir (1988) und The Girl Who Stands Behind (1989) begann. Beide Spiele sind kommandobasierte Mordrätsel im ländlichen Japan, und die Reihe kehrte später mit Switch-Remakes im Jahr 2021 und einem neuen Teil, Emio - The Smiling Man: Famicom Detective Club (2024), zurück.
+
+Die Reihe ist vor allem für ihr frühes, storygetriebenes Ermittlungsformat, ihre spannungsreiche Schreibe und ihre Rolle als eine der prägenden Adventure-Linien von Nintendo bekannt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Famicom Tantei Club - это детективная приключенческая серия Nintendo, начавшаяся на Famicom Disk System с The Missing Heir (1988) и The Girl Who Stands Behind (1989). Обе игры представляют собой командные расследования убийств, происходящие в сельской Японии, а позже серия вернулась с ремейками для Switch в 2021 году и новой игрой, Emio - The Smiling Man: Famicom Detective Club (2024).
+
+Серия прежде всего запомнилась своим ранним сюжетно-ориентированным форматом расследования, насыщенным саспенсом сценарием и своей ролью как одной из основополагающих приключенческих линеек Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="pl">Famicom Tantei Club to detektywistyczna seria przygodowa Nintendo, zapoczątkowana na Famicom Disk System przez The Missing Heir (1988) i The Girl Who Stands Behind (1989). Obie gry są opartymi na komendach zagadkami kryminalnymi osadzonymi na japońskiej prowincji, a seria później powróciła dzięki remake'om na Switcha w 2021 roku i nowej odsłonie, Emio - The Smiling Man: Famicom Detective Club (2024).
+
+Seria jest przede wszystkim pamiętana za wczesny, fabularnie prowadzony format śledztwa, pisanie pełne napięcia i swoją rolę jako jednej z formacyjnych linii przygodowych Nintendo.</CustomColDescription>
+
+<CustomColDescription lang="nl">Famicom Tantei Club is een detective-avonturenreeks van Nintendo die op het Famicom Disk System begon met The Missing Heir (1988) en The Girl Who Stands Behind (1989). Beide games zijn commandogestuurde moordmysteries in landelijk Japan, en de reeks keerde later terug met Switch-remakes in 2021 en een nieuw deel, Emio - The Smiling Man: Famicom Detective Club (2024).
+
+De reeks wordt vooral herinnerd om haar vroege verhaalgedreven onderzoeksopzet, haar suspensevolle schrijfwerk en haar rol als een van Nintendo's vormende avonturenlijnen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Famicom Tantei Clubは、Famicom Disk SystemのThe Missing Heir (1988) とThe Girl Who Stands Behind (1989) から始まったNintendoの探偵アドベンチャーシリーズです。どちらも日本の地方を舞台にしたコマンド選択式の殺人ミステリーで、シリーズはその後2021年のSwitchリメイク、さらに新作Emio - The Smiling Man: Famicom Detective Club (2024) で復活しました。
+
+このシリーズは、早い時期の物語重視の捜査形式、サスペンスの強い文章表現、そしてNintendo初期のアドベンチャー系統のひとつとして主に知られています。</CustomColDescription>
+
+</variables>
+</theme>

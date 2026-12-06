@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Riot Games</CustomColName>
+
+<CustomColReleaseDate>2006</CustomColReleaseDate>
+
+<CustomColManufacturer>Riot Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Riot Games was founded in 2006 by Brandon Beck and Marc Merrill, then built its identity around competitive online games with League of Legends (2009, Windows), which became one of the defining PC esports titles of the 2010s.
+
+Tencent acquired a majority stake in 2011, then full ownership in 2015, while Riot expanded the same universe through Teamfight Tactics (2019, Windows, mobile), Legends of Runeterra (2020, Windows, mobile) and League of Legends: Wild Rift (2020, mobile).
+
+The company later broadened beyond League of Legends with Valorant (2020, Windows), developed esports leagues for both League of Legends and Valorant, and continued with 2XKO (2026, Windows, PS5, Xbox Series X|S), its tag-team fighting game.</CustomColDescription>
+
+<CustomColDescription lang="fr">Riot Games a été fondé en 2006 par Brandon Beck et Marc Merrill, puis a construit son identité autour des jeux en ligne compétitifs avec League of Legends (2009, Windows), devenu l'un des titres esport PC majeurs des années 2010.
+
+Tencent a acquis une participation majoritaire en 2011, puis la pleine propriété en 2015, tandis que Riot a étendu le même univers avec Teamfight Tactics (2019, Windows, mobile), Legends of Runeterra (2020, Windows, mobile) et League of Legends: Wild Rift (2020, mobile).
+
+La société s'est ensuite élargie au-delà de League of Legends avec Valorant (2020, Windows), a développé des ligues esport pour League of Legends et Valorant, et a continué avec 2XKO (2026, Windows, PS5, Xbox Series X|S), son jeu de combat en équipe.</CustomColDescription>
+
+<CustomColDescription lang="es">Riot Games fue fundada en 2006 por Brandon Beck y Marc Merrill, y luego construyó su identidad alrededor de los juegos competitivos en línea con League of Legends (2009, Windows), que se convirtió en uno de los títulos de esports de PC más importantes de los años 2010.
+
+Tencent adquirió una participación mayoritaria en 2011, y luego la propiedad completa en 2015, mientras Riot amplió el mismo universo con Teamfight Tactics (2019, Windows, mobile), Legends of Runeterra (2020, Windows, mobile) y League of Legends: Wild Rift (2020, mobile).
+
+La compañía se expandió después más allá de League of Legends con Valorant (2020, Windows), desarrolló ligas de esports para League of Legends y Valorant, y continuó con 2XKO (2026, Windows, PS5, Xbox Series X|S), su juego de lucha por equipos.</CustomColDescription>
+
+<CustomColDescription lang="it">Riot Games fu fondata nel 2006 da Brandon Beck e Marc Merrill, poi costruì la propria identità intorno ai giochi online competitivi con League of Legends (2009, Windows), diventato uno dei titoli esport PC più importanti degli anni 2010.
+
+Tencent acquisì una partecipazione di maggioranza nel 2011, poi la piena proprietà nel 2015, mentre Riot espanse lo stesso universo con Teamfight Tactics (2019, Windows, mobile), Legends of Runeterra (2020, Windows, mobile) e League of Legends: Wild Rift (2020, mobile).
+
+La compagnia si allargò poi oltre League of Legends con Valorant (2020, Windows), sviluppò leghe esport per League of Legends e Valorant, e continuò con 2XKO (2026, Windows, PS5, Xbox Series X|S), il suo picchiaduro a squadre.</CustomColDescription>
+
+<CustomColDescription lang="pt">A Riot Games foi fundada em 2006 por Brandon Beck e Marc Merrill, e depois construiu a sua identidade em torno de jogos online competitivos com League of Legends (2009, Windows), que se tornou um dos títulos de esports de PC mais importantes dos anos 2010.
+
+A Tencent adquiriu uma participação maioritária em 2011, e depois a propriedade total em 2015, enquanto a Riot expandiu o mesmo universo com Teamfight Tactics (2019, Windows, mobile), Legends of Runeterra (2020, Windows, mobile) e League of Legends: Wild Rift (2020, mobile).
+
+A empresa expandiu-se depois para além de League of Legends com Valorant (2020, Windows), desenvolveu ligas de esports para League of Legends e Valorant, e continuou com 2XKO (2026, Windows, PS5, Xbox Series X|S), o seu jogo de luta em equipa.</CustomColDescription>
+
+<CustomColDescription lang="de">Riot Games wurde 2006 von Brandon Beck und Marc Merrill gegründet und baute seine Identität danach rund um kompetitive Online-Spiele mit League of Legends (2009, Windows) auf, das zu einem der prägenden PC-Esport-Titel der 2010er wurde.
+
+Tencent erwarb 2011 eine Mehrheitsbeteiligung und 2015 die vollständige Eigentümerschaft, während Riot dasselbe Universum mit Teamfight Tactics (2019, Windows, mobile), Legends of Runeterra (2020, Windows, mobile) und League of Legends: Wild Rift (2020, mobile) erweiterte.
+
+Das Unternehmen ging später mit Valorant (2020, Windows) über League of Legends hinaus, entwickelte Esport-Ligen für League of Legends und Valorant, und setzte mit 2XKO (2026, Windows, PS5, Xbox Series X|S), seinem Tag-Team-Kampfspiel, fort.</CustomColDescription>
+
+<CustomColDescription lang="ru">Riot Games была основана в 2006 году Брэндоном Беком и Марком Мерриллом, а затем построила свою идентичность вокруг соревновательных онлайн-игр с League of Legends (2009, Windows), ставшей одним из определяющих PC-esports проектов 2010-х.
+
+Tencent приобрела контрольный пакет в 2011 году, а затем полное владение в 2015 году, пока Riot расширяла ту же вселенную через Teamfight Tactics (2019, Windows, mobile), Legends of Runeterra (2020, Windows, mobile) и League of Legends: Wild Rift (2020, mobile).
+
+Позже компания вышла за пределы League of Legends с Valorant (2020, Windows), развила esports-лиги для League of Legends и Valorant, и продолжила с 2XKO (2026, Windows, PS5, Xbox Series X|S), своим командным файтингом.</CustomColDescription>
+
+<CustomColDescription lang="pl">Riot Games zostało założone w 2006 roku przez Brandona Becka i Marca Merrilla, a następnie zbudowało swoją tożsamość wokół rywalizacyjnych gier online dzięki League of Legends (2009, Windows), które stało się jednym z kluczowych PC-esports tytułów lat 2010.
+
+Tencent przejął większościowy pakiet w 2011 roku, a potem pełną własność w 2015 roku, podczas gdy Riot rozszerzało to samo uniwersum przez Teamfight Tactics (2019, Windows, mobile), Legends of Runeterra (2020, Windows, mobile) i League of Legends: Wild Rift (2020, mobile).
+
+Firma później wyszła poza League of Legends z Valorant (2020, Windows), rozwinęła ligi esports dla League of Legends i Valorant, i kontynuowała z 2XKO (2026, Windows, PS5, Xbox Series X|S), swoją drużynową bijatyką.</CustomColDescription>
+
+<CustomColDescription lang="ja">Riot Gamesは2006年にBrandon BeckとMarc Merrillによって設立され、その後 League of Legends (2009, Windows) を通じて競技性の高いオンラインゲームを軸にした会社となった。同作は2010年代を代表するPC esportsタイトルの一つになった。
+
+Tencentは2011年に過半数株を取得し、2015年に完全所有へ移行した。その間、Riotは同じ世界観を Teamfight Tactics (2019, Windows, mobile)、Legends of Runeterra (2020, Windows, mobile)、League of Legends: Wild Rift (2020, mobile) で広げた。
+
+同社はその後 Valorant (2020, Windows) で League of Legends 以外にも展開し、League of Legends と Valorant のesportsリーグを発展させた。さらにタッグチーム格闘ゲームの 2XKO (2026, Windows, PS5, Xbox Series X|S) へ続いた。</CustomColDescription>
+
+</variables>
+</theme>

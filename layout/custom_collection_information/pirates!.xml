@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pirates!</CustomColName>
+
+<CustomColReleaseDate>1987</CustomColReleaseDate>
+
+<CustomColManufacturer>MicroProse</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Pirates! is Sid Meier’s classic pirate action-strategy line, built around open-ended sailing, naval battles, treasure hunting, duels and shifting loyalties between colonial powers in the Caribbean. It began with Sid Meier’s Pirates! (1987, Commodore 64), then spread across many systems including Apple II, DOS, Amiga, Atari ST, NES and Master System, becoming one of the clearest defining pirate games of its era.
+
+The line remained small but important, continuing with Pirates! Gold (1993, Mega Drive, Amiga CD32, DOS, Mac) and the major remake Sid Meier’s Pirates! (2004, Windows, Xbox, PSP, Wii, Mac OS X). More than a huge long-running franchise, Pirates! is remembered for turning the fantasy of pirate life into a landmark open-ended design, and for remaining closely tied to Sid Meier’s name across its main versions.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pirates! est la lignée classique d’action-stratégie pirate de Sid Meier, construite autour de la navigation libre, des batailles navales, de la chasse au trésor, des duels et des alliances changeantes entre puissances coloniales dans les Caraïbes. Elle débute avec Sid Meier’s Pirates! (1987, Commodore 64), puis s’étend à de nombreux supports comme Apple II, DOS, Amiga, Atari ST, NES et Master System, devenant l’un des jeux de pirates les plus définitoires de son époque.
+
+La lignée est restée petite mais importante, avec ensuite Pirates! Gold (1993, Mega Drive, Amiga CD32, DOS, Mac) puis le remake majeur Sid Meier’s Pirates! (2004, Windows, Xbox, PSP, Wii, Mac OS X). Plus qu’une immense franchise sur la durée, Pirates! reste marquant pour avoir transformé le fantasme de la vie de pirate en un grand design ouvert, tout en restant étroitement lié au nom de Sid Meier dans ses versions principales.</CustomColDescription>
+
+<CustomColDescription lang="es">Pirates! es la clásica línea pirata de acción y estrategia de Sid Meier, construida alrededor de la navegación abierta, las batallas navales, la búsqueda de tesoros, los duelos y las lealtades cambiantes entre potencias coloniales en el Caribe. Comenzó con Sid Meier’s Pirates! (1987, Commodore 64), y luego se extendió a muchos sistemas como Apple II, DOS, Amiga, Atari ST, NES y Master System, convirtiéndose en uno de los juegos de piratas más definitorios de su época.
+
+La línea siguió siendo pequeña pero importante, continuando con Pirates! Gold (1993, Mega Drive, Amiga CD32, DOS, Mac) y el gran remake Sid Meier’s Pirates! (2004, Windows, Xbox, PSP, Wii, Mac OS X). Más que una enorme franquicia de larga duración, Pirates! es recordado por convertir la fantasía de la vida pirata en un gran diseño abierto, y por seguir ligado muy de cerca al nombre de Sid Meier en sus versiones principales.</CustomColDescription>
+
+<CustomColDescription lang="it">Pirates! è la classica linea piratesca action-strategy di Sid Meier, costruita attorno alla navigazione libera, alle battaglie navali, alla caccia al tesoro, ai duelli e alle alleanze mutevoli tra potenze coloniali nei Caraibi. Debuttò con Sid Meier’s Pirates! (1987, Commodore 64), per poi espandersi su molti sistemi come Apple II, DOS, Amiga, Atari ST, NES e Master System, diventando uno dei giochi di pirati più rappresentativi del suo tempo.
+
+La linea è rimasta piccola ma importante, proseguendo con Pirates! Gold (1993, Mega Drive, Amiga CD32, DOS, Mac) e con il grande remake Sid Meier’s Pirates! (2004, Windows, Xbox, PSP, Wii, Mac OS X). Più che una grande franchise di lunga durata, Pirates! è ricordato per aver trasformato la fantasia della vita da pirata in un importante design aperto, restando anche strettamente legato al nome di Sid Meier nelle sue versioni principali.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pirates! é a clássica linha pirata de ação e estratégia de Sid Meier, construída em torno de navegação aberta, batalhas navais, caça ao tesouro, duelos e lealdades em mudança entre potências coloniais nas Caraíbas. Começou com Sid Meier’s Pirates! (1987, Commodore 64), depois expandiu-se para muitos sistemas como Apple II, DOS, Amiga, Atari ST, NES e Master System, tornando-se um dos jogos de piratas mais definidores do seu tempo.
+
+A linha manteve-se pequena mas importante, continuando com Pirates! Gold (1993, Mega Drive, Amiga CD32, DOS, Mac) e com o grande remake Sid Meier’s Pirates! (2004, Windows, Xbox, PSP, Wii, Mac OS X). Mais do que uma enorme franquia de longa duração, Pirates! é lembrado por transformar a fantasia da vida pirata num marco de design aberto, e por continuar fortemente ligado ao nome de Sid Meier nas suas versões principais.</CustomColDescription>
+
+<CustomColDescription lang="de">Pirates! ist Sid Meiers klassische Piraten-Action-Strategie-Reihe, aufgebaut um offenes Segeln, Seeschlachten, Schatzsuche, Duelle und wechselnde Loyalitäten zwischen Kolonialmächten in der Karibik. Sie begann mit Sid Meier’s Pirates! (1987, Commodore 64) und verbreitete sich danach auf viele Systeme wie Apple II, DOS, Amiga, Atari ST, NES und Master System, wodurch es zu einem der prägendsten Piratenspiele seiner Zeit wurde.
+
+Die Reihe blieb klein, aber wichtig, mit Pirates! Gold (1993, Mega Drive, Amiga CD32, DOS, Mac) und dem großen Remake Sid Meier’s Pirates! (2004, Windows, Xbox, PSP, Wii, Mac OS X). Mehr als eine riesige langlebige Franchise wird Pirates! dafür erinnert, die Fantasie des Piratenlebens in ein bedeutendes offenes Design verwandelt zu haben und in seinen Hauptversionen eng mit Sid Meiers Namen verbunden geblieben zu sein.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pirates! - это классическая пиратская action-strategy линия Sid Meier, построенная вокруг свободного мореплавания, морских сражений, охоты за сокровищами, дуэлей и меняющихся союзов между колониальными державами в Карибском регионе. Она началась с Sid Meier’s Pirates! (1987, Commodore 64), а затем распространилась на многие системы, включая Apple II, DOS, Amiga, Atari ST, NES и Master System, став одной из самых определяющих пиратских игр своей эпохи.
+
+Линия осталась небольшой, но важной, продолжившись в Pirates! Gold (1993, Mega Drive, Amiga CD32, DOS, Mac) и в крупном ремейке Sid Meier’s Pirates! (2004, Windows, Xbox, PSP, Wii, Mac OS X). Больше чем огромная долгоживущая франшиза, Pirates! запомнилась тем, что превратила фантазию о пиратской жизни в знаковый открытый дизайн, и тем, что в основных версиях оставалась тесно связанной с именем Sid Meier.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pirates! to klasyczna piracka linia action-strategy Sida Meiera, zbudowana wokół otwartej żeglugi, bitew morskich, poszukiwania skarbów, pojedynków i zmiennych lojalności między mocarstwami kolonialnymi na Karaibach. Zaczęła się od Sid Meier’s Pirates! (1987, Commodore 64), a potem rozprzestrzeniła się na wiele systemów, w tym Apple II, DOS, Amiga, Atari ST, NES i Master System, stając się jedną z najbardziej definiujących gier o piratach swojej epoki.
+
+Linia pozostała niewielka, ale ważna, doczekując się Pirates! Gold (1993, Mega Drive, Amiga CD32, DOS, Mac) oraz dużego remake’u Sid Meier’s Pirates! (2004, Windows, Xbox, PSP, Wii, Mac OS X). Bardziej niż ogromną długowieczną franczyzą, Pirates! pamięta się za przekształcenie fantazji o pirackim życiu w ważny otwarty projekt i za to, że w głównych wersjach pozostawało silnie związane z nazwiskiem Sida Meiera.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pirates!は、Sid Meierによるクラシックなpirate action-strategy系統で、自由な航海、海戦、財宝探し、決闘、そしてカリブ海での植民地勢力間の移り変わる忠誠関係を軸にしています。始まりはSid Meier’s Pirates! (1987, Commodore 64)で、その後Apple II、DOS、Amiga、Atari ST、NES、Master Systemなど多くの機種へ広がり、この時代を代表するpirate gameのひとつになりました。
+
+この系統は小規模なままでしたが重要性は高く、その後Pirates! Gold (1993, Mega Drive, Amiga CD32, DOS, Mac)、さらに大きなremakeであるSid Meier’s Pirates! (2004, Windows, Xbox, PSP, Wii, Mac OS X)へと続きました。巨大で長寿なfranchiseというより、Pirates!はpirate lifeの幻想を象徴的なopen-ended designへと変えた作品として、そして主要な版のすべてでSid Meierの名と強く結びついた作品として記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

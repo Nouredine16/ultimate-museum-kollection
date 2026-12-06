@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Cybernoid</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Hewson Consultants</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Cybernoid is a shoot ’em up series launched by Hewson Consultants in 1988. It is mainly remembered for its difficult side-scrolling space action, heavy weapon use, and strong identity on late-1980s European home computers.
+
+The series began with Cybernoid: The Fighting Machine on ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST, Amiga, and later NES, then continued with Cybernoid II: The Revenge on ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST, and Amiga. The original remains the key entry, while the sequel is the other main title most closely associated with the name.</CustomColDescription>
+
+<CustomColDescription lang="pl">Cybernoid to seria shoot ’em up zapoczątkowana przez Hewson Consultants w 1988 roku. Jest głównie pamiętana za trudną, bocznie przewijaną akcję kosmiczną, szeroki arsenał broni i silną tożsamość na europejskich komputerach domowych końca lat 80.
+
+Seria zaczęła się od Cybernoid: The Fighting Machine na ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST, Amidze i później NES, a następnie była kontynuowana przez Cybernoid II: The Revenge na ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST i Amidze. Oryginał pozostaje najważniejszą odsłoną, podczas gdy sequel jest drugim głównym tytułem najmocniej kojarzonym z tą nazwą.</CustomColDescription>
+
+<CustomColDescription lang="ru">Cybernoid - это серия shoot ’em up, начатая Hewson Consultants в 1988 году. Она в основном запомнилась своей сложной сайд-скроллинговой космической экшен-формулой, тяжёлым использованием оружия и сильной идентичностью на европейских домашних компьютерах конца 1980-х годов.
+
+Серия началась с Cybernoid: The Fighting Machine на ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST, Amiga и позже NES, а затем продолжилась Cybernoid II: The Revenge на ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST и Amiga. Оригинальная игра остаётся ключевой частью серии, тогда как продолжение является другим главным тайтлом, наиболее тесно связанным с этим названием.</CustomColDescription>
+
+<CustomColDescription lang="es">Cybernoid es una serie de shoot ’em up lanzada por Hewson Consultants en 1988. Se recuerda sobre todo por su difícil acción espacial de desplazamiento lateral, su fuerte uso de armamento y su marcada identidad en los ordenadores domésticos europeos de finales de los años 80.
+
+La serie comenzó con Cybernoid: The Fighting Machine en ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST, Amiga y más tarde NES, y continuó con Cybernoid II: The Revenge en ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST y Amiga. El original sigue siendo la entrega clave, mientras que la secuela es el otro título principal más estrechamente asociado con el nombre.</CustomColDescription>
+
+<CustomColDescription lang="de">Cybernoid ist eine Shoot-’em-up-Reihe, die 1988 von Hewson Consultants gestartet wurde. Sie wird vor allem für ihre schwierige seitlich scrollende Weltraum-Action, ihren intensiven Waffeneinsatz und ihre starke Identität auf europäischen Heimcomputern der späten 1980er-Jahre in Erinnerung behalten.
+
+Die Reihe begann mit Cybernoid: The Fighting Machine auf ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST, Amiga und später NES und wurde dann mit Cybernoid II: The Revenge auf ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST und Amiga fortgesetzt. Das Original bleibt der wichtigste Teil, während die Fortsetzung der andere Haupttitel ist, der am stärksten mit dem Namen verbunden wird.</CustomColDescription>
+
+<CustomColDescription lang="fr">Cybernoid est une série de shoot ’em up lancée par Hewson Consultants en 1988. Elle est surtout retenue pour son action spatiale difficile à défilement horizontal, son usage massif d’armes et sa forte identité sur les micro-ordinateurs européens de la fin des années 1980.
+
+La série débute avec Cybernoid: The Fighting Machine sur ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST, Amiga et plus tard NES, puis continue avec Cybernoid II: The Revenge sur ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST et Amiga. L’original reste l’épisode clé, tandis que la suite est l’autre titre principal le plus étroitement associé à ce nom.</CustomColDescription>
+
+<CustomColDescription lang="it">Cybernoid è una serie di shoot ’em up lanciata da Hewson Consultants nel 1988. È ricordata soprattutto per la sua difficile azione spaziale a scorrimento laterale, per il forte uso di armi e per la sua marcata identità sui computer domestici europei della fine degli anni 80.
+
+La serie iniziò con Cybernoid: The Fighting Machine su ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST, Amiga e più tardi NES, per poi continuare con Cybernoid II: The Revenge su ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST e Amiga. L’originale resta il capitolo chiave, mentre il seguito è l’altro titolo principale più strettamente associato al nome.</CustomColDescription>
+
+<CustomColDescription lang="pt">Cybernoid é uma série de shoot ’em up lançada pela Hewson Consultants em 1988. É sobretudo lembrada pela sua difícil ação espacial de deslocação lateral, pelo uso intenso de armas e pela sua forte identidade nos computadores domésticos europeus do final dos anos 80.
+
+A série começou com Cybernoid: The Fighting Machine em ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST, Amiga e mais tarde NES, e continuou com Cybernoid II: The Revenge em ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST e Amiga. O original continua a ser a entrada-chave, enquanto a sequela é o outro título principal mais fortemente associado ao nome.</CustomColDescription>
+
+<CustomColDescription lang="nl">Cybernoid is een shoot ’em up-reeks die in 1988 door Hewson Consultants werd gelanceerd. De reeks wordt vooral herinnerd om haar moeilijke side-scrolling ruimteactie, zware wapeninzet en sterke identiteit op Europese homecomputers van het einde van de jaren 80.
+
+De reeks begon met Cybernoid: The Fighting Machine op ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST, Amiga en later NES, en ging daarna verder met Cybernoid II: The Revenge op ZX Spectrum, Amstrad CPC, Commodore 64, Atari ST en Amiga. Het origineel blijft de belangrijkste titel, terwijl het vervolg de andere hoofdgame is die het sterkst met de naam wordt geassocieerd.</CustomColDescription>
+
+<CustomColDescription lang="ja">Cybernoidは、1988年にHewson Consultantsが始めたshoot ’em upシリーズです。難度の高い横スクロール宇宙アクション、大量の武器使用、そして1980年代末のヨーロッパ製ホームコンピュータ市場での強い個性によって主に知られています。
+
+シリーズはZX Spectrum、Amstrad CPC、Commodore 64、Atari ST、Amiga、そして後にはNESのCybernoid: The Fighting Machineから始まり、その後ZX Spectrum、Amstrad CPC、Commodore 64、Atari ST、AmigaでCybernoid II: The Revengeへと続きました。初代作品はいまもシリーズの中心作であり、続編もまたこの名前と強く結び付くもうひとつの主要作品です。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rick Dangerous</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Core Design</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Rick Dangerous is a small but cult platform series from Core Design, released before Tomb Raider and clearly modeled on Indiana Jones-style adventure serials, with trap-heavy trial-and-error level design, cartoon visuals and a hero armed with a pistol and dynamite. The main games are Rick Dangerous (1989, Amiga, Amstrad CPC, Atari ST, Acorn Archimedes, C64, ZX Spectrum, SAM Coupé, DOS) and Rick Dangerous 2 (1990, Amiga, Atari ST, Amstrad CPC, C64, ZX Spectrum, DOS), the sequel notably shifting from jungle-temple pulp toward a more sci-fi alien-invasion tone.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rick Dangerous est une petite série de plates-formes devenue culte, signée Core Design avant Tomb Raider, et clairement inspirée des serials d’aventure à la Indiana Jones, avec des pièges omniprésents, un gameplay fondé sur l’essai-erreur, un style cartoon et un héros équipé d’un pistolet et de dynamite. Les principaux jeux sont Rick Dangerous (1989, Amiga, Amstrad CPC, Atari ST, Acorn Archimedes, C64, ZX Spectrum, SAM Coupé, DOS) et Rick Dangerous 2 (1990, Amiga, Atari ST, Amstrad CPC, C64, ZX Spectrum, DOS), ce dernier déplaçant l’ambiance du pulp jungle-temple vers une invasion alien plus science-fiction.</CustomColDescription>
+
+<CustomColDescription lang="es">Rick Dangerous es una pequeña pero de culto serie de plataformas de Core Design, lanzada antes de Tomb Raider y claramente inspirada en los seriales de aventuras al estilo Indiana Jones, con niveles llenos de trampas, progreso basado en prueba y error, gráficos caricaturescos y un héroe armado con pistola y dinamita. Los juegos principales son Rick Dangerous (1989, Amiga, Amstrad CPC, Atari ST, Acorn Archimedes, C64, ZX Spectrum, SAM Coupé, DOS) y Rick Dangerous 2 (1990, Amiga, Atari ST, Amstrad CPC, C64, ZX Spectrum, DOS), cuya secuela cambia de un pulp de jungla y templos hacia un tono más de invasión alienígena y ciencia ficción.</CustomColDescription>
+
+<CustomColDescription lang="it">Rick Dangerous è una piccola ma cult serie platform di Core Design, uscita prima di Tomb Raider e chiaramente modellata sui serial d’avventura in stile Indiana Jones, con livelli pieni di trappole, una struttura basata su tentativi ed errori, grafica cartoon e un eroe armato di pistola e dinamite. I giochi principali sono Rick Dangerous (1989, Amiga, Amstrad CPC, Atari ST, Acorn Archimedes, C64, ZX Spectrum, SAM Coupé, DOS) e Rick Dangerous 2 (1990, Amiga, Atari ST, Amstrad CPC, C64, ZX Spectrum, DOS), con il seguito che sposta il tono dal pulp nella giungla e nei templi verso un’invasione aliena più fantascientifica.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rick Dangerous é uma pequena mas cult série de plataformas da Core Design, lançada antes de Tomb Raider e claramente inspirada nos seriados de aventura ao estilo Indiana Jones, com níveis cheios de armadilhas, progressão baseada em tentativa e erro, visuais cartoon e um herói armado com pistola e dinamite. Os principais jogos são Rick Dangerous (1989, Amiga, Amstrad CPC, Atari ST, Acorn Archimedes, C64, ZX Spectrum, SAM Coupé, DOS) e Rick Dangerous 2 (1990, Amiga, Atari ST, Amstrad CPC, C64, ZX Spectrum, DOS), com a sequela a mudar do pulp de selva e templos para um tom mais de invasão alienígena e ficção científica.</CustomColDescription>
+
+<CustomColDescription lang="de">Rick Dangerous ist eine kleine, aber kultige Jump-and-Run-Reihe von Core Design, erschienen vor Tomb Raider und klar an Abenteuer-Serien im Stil von Indiana Jones orientiert, mit fallenreichen Trial-and-Error-Leveln, cartoonhaften Grafiken und einem Helden mit Pistole und Dynamit. Die Hauptspiele sind Rick Dangerous (1989, Amiga, Amstrad CPC, Atari ST, Acorn Archimedes, C64, ZX Spectrum, SAM Coupé, DOS) und Rick Dangerous 2 (1990, Amiga, Atari ST, Amstrad CPC, C64, ZX Spectrum, DOS), wobei der Nachfolger den Ton deutlich vom Dschungel- und Tempel-Pulp hin zu einer stärker science-fictionhaften Alien-Invasion verschiebt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rick Dangerous - небольшая, но культовая платформенная серия от Core Design, вышедшая до Tomb Raider и явно вдохновлённая приключенческими сериалами в духе Indiana Jones, с ловушками, прохождением методом проб и ошибок, мультяшной графикой и героем, вооружённым пистолетом и динамитом. Основные игры - Rick Dangerous (1989, Amiga, Amstrad CPC, Atari ST, Acorn Archimedes, C64, ZX Spectrum, SAM Coupé, DOS) и Rick Dangerous 2 (1990, Amiga, Atari ST, Amstrad CPC, C64, ZX Spectrum, DOS), причём сиквел заметно смещает тон от джунглей и храмового pulp к более научно-фантастической теме инопланетного вторжения.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rick Dangerous to niewielka, ale kultowa seria platformowa od Core Design, wydana przed Tomb Raider i wyraźnie wzorowana na serialach przygodowych w stylu Indiana Jones, z poziomami pełnymi pułapek, rozgrywką opartą na próbach i błędach, kreskówkową oprawą oraz bohaterem uzbrojonym w pistolet i dynamit. Główne gry to Rick Dangerous (1989, Amiga, Amstrad CPC, Atari ST, Acorn Archimedes, C64, ZX Spectrum, SAM Coupé, DOS) i Rick Dangerous 2 (1990, Amiga, Atari ST, Amstrad CPC, C64, ZX Spectrum, DOS), przy czym sequel wyraźnie przesuwa klimat z dżunglowo-świątynnego pulpu w stronę bardziej science-fictionowej inwazji obcych.</CustomColDescription>
+
+<CustomColDescription lang="ja">Rick Dangerousは、Core Designによる小規模ながらカルト的人気を持つプラットフォームシリーズで、Tomb Raider以前に登場し、Indiana Jones風の冒険活劇に明確に影響を受けている。トラップだらけの試行錯誤型レベルデザイン、カートゥーン調のビジュアル、そしてピストルとダイナマイトを持つ主人公が特徴である。主な作品は、Rick Dangerous (1989, Amiga, Amstrad CPC, Atari ST, Acorn Archimedes, C64, ZX Spectrum, SAM Coupé, DOS) と Rick Dangerous 2 (1990, Amiga, Atari ST, Amstrad CPC, C64, ZX Spectrum, DOS) で、続編ではジャングルと神殿のパルプ調から、よりsf寄りのエイリアン侵略ものへと雰囲気が移っている。</CustomColDescription>
+
+</variables>
+</theme>

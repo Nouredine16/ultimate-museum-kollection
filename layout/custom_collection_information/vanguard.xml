@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Vanguard</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>SNK</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Vanguard is a scrolling arcade shooter by TOSE and SNK, known for multi-directional firing, changing scroll directions and stage sections with different movement rules. Vanguard (1981, arcade, SNK hardware, Atari 2600, Atari 5200) combined horizontal, vertical and diagonal shooting across tunnels, enemy waves and boss encounters.
+
+The game became one of SNK's early arcade references, standing out before the company's later fighting and Neo-Geo era. Its structure influenced later shooters by combining varied scrolling sections, power-ups and continuous stage progression in a single arcade run.</CustomColDescription>
+
+<CustomColDescription lang="fr">Vanguard est un shooter arcade à défilement de TOSE et SNK, connu pour son tir multidirectionnel, ses changements de sens de scrolling et ses sections de stages aux règles de déplacement différentes. Vanguard (1981, arcade, SNK hardware, Atari 2600, Atari 5200) combinait tir horizontal, vertical et diagonal à travers tunnels, vagues ennemies et rencontres de boss.
+
+Le jeu est devenu l'une des premières références arcade de SNK, avant l'ère des jeux de combat et de la Neo-Geo de la société. Sa structure a influencé les shooters suivants en combinant sections de scrolling variées, power-ups et progression continue dans une seule partie arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">Vanguard es un shooter arcade con desplazamiento de TOSE y SNK, conocido por disparo multidireccional, cambios de dirección del scrolling y secciones de fase con reglas de movimiento distintas. Vanguard (1981, arcade, SNK hardware, Atari 2600, Atari 5200) combinaba disparos horizontales, verticales y diagonales a través de túneles, oleadas enemigas y encuentros con jefes.
+
+El juego se convirtió en una de las primeras referencias arcade de SNK, destacando antes de la posterior era de lucha y Neo-Geo de la compañía. Su estructura influyó en shooters posteriores al combinar secciones de scrolling variadas, power-ups y progresión continua en una sola partida arcade.</CustomColDescription>
+
+<CustomColDescription lang="it">Vanguard è uno shooter arcade a scorrimento di TOSE e SNK, noto per tiro multidirezionale, cambi di direzione dello scrolling e sezioni di stage con regole di movimento diverse. Vanguard (1981, arcade, SNK hardware, Atari 2600, Atari 5200) combinava shooting orizzontale, verticale e diagonale attraverso tunnel, ondate nemiche e incontri con boss.
+
+Il gioco divenne uno dei primi riferimenti arcade di SNK, distinguendosi prima della successiva era fighting e Neo-Geo dell'azienda. La sua struttura influenzò shooter successivi combinando sezioni di scrolling varie, power-ups e progressione continua in una singola partita arcade.</CustomColDescription>
+
+<CustomColDescription lang="pt">Vanguard é um shooter arcade com deslocamento da TOSE e da SNK, conhecido por disparo multidirecional, mudanças de direção do scrolling e secções de fases com regras de movimento diferentes. Vanguard (1981, arcade, SNK hardware, Atari 2600, Atari 5200) combinava tiro horizontal, vertical e diagonal através de túneis, vagas inimigas e encontros com bosses.
+
+O jogo tornou-se uma das primeiras referências arcade da SNK, destacando-se antes da era posterior de luta e Neo-Geo da empresa. A sua estrutura influenciou shooters posteriores ao combinar secções de scrolling variadas, power-ups e progressão contínua numa única partida arcade.</CustomColDescription>
+
+<CustomColDescription lang="de">Vanguard ist ein scrollender Arcade-Shooter von TOSE und SNK, bekannt für multidirektionales Feuern, wechselnde Scrollrichtungen und Stufenabschnitte mit unterschiedlichen Bewegungsregeln. Vanguard (1981, arcade, SNK hardware, Atari 2600, Atari 5200) kombinierte horizontales, vertikales und diagonales Schießen durch Tunnel, Gegnerwellen und Bossbegegnungen.
+
+Das Spiel wurde zu einem von SNKs frühen Arcade-Bezugspunkten, bevor das Unternehmen später durch Fighting Games und die Neo-Geo-Ära geprägt wurde. Seine Struktur beeinflusste spätere Shooter, indem sie abwechslungsreiche Scrollabschnitte, Power-ups und kontinuierlichen Stufenfortschritt in einem einzelnen Arcade-Durchlauf verband.</CustomColDescription>
+
+<CustomColDescription lang="ru">Vanguard - scrolling arcade shooter от TOSE и SNK, известный multi-directional firing, changing scroll directions и stage sections с разными правилами движения. Vanguard (1981, arcade, SNK hardware, Atari 2600, Atari 5200) сочетала horizontal, vertical и diagonal shooting через туннели, волны врагов и boss encounters.
+
+Игра стала одной из ранних arcade references SNK, выделяясь до более поздней fighting и Neo-Geo era компании. Ее структура повлияла на поздние shooters, объединяя varied scrolling sections, power-ups и continuous stage progression в одном arcade run.</CustomColDescription>
+
+<CustomColDescription lang="pl">Vanguard to scrolling arcade shooter od TOSE i SNK, znany z multi-directional firing, changing scroll directions i stage sections z różnymi zasadami ruchu. Vanguard (1981, arcade, SNK hardware, Atari 2600, Atari 5200) łączyło horizontal, vertical i diagonal shooting przez tunele, fale wrogów i boss encounters.
+
+Gra stała się jedną z wczesnych arcade references SNK, wyróżniając się przed późniejszą fighting i Neo-Geo era firmy. Jej struktura wpłynęła na późniejsze shooters, łącząc varied scrolling sections, power-ups i continuous stage progression w jednym arcade run.</CustomColDescription>
+
+<CustomColDescription lang="ja">VanguardはTOSEとSNKによるscrolling arcade shooterで、multi-directional firing、changing scroll directions、異なる移動ルールを持つstage sectionsで知られている。Vanguard (1981, arcade, SNK hardware, Atari 2600, Atari 5200)は、トンネル、敵の波、boss encountersを通じてhorizontal、vertical、diagonal shootingを組み合わせていた。
+
+このゲームは、後のfightingやNeo-Geo era以前のSNKにおける初期arcade referencesの一つとなった。その構造は、varied scrolling sections、power-ups、continuous stage progressionを一つのarcade runに組み合わせることで、後のshootersに影響を与えた。</CustomColDescription>
+
+</variables>
+</theme>

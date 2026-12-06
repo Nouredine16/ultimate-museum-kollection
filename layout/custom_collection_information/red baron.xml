@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Red Baron</CustomColName>
+
+<CustomColReleaseDate>1981</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Red Baron brings together two separate World War I air combat lines sharing the same name rather than one continuous series from a single publisher: Atari’s Red Baron (1981, arcade), notable for its first-person vector graphics on hardware related to Battlezone, and Dynamix’s later PC flight sims for Sierra, including Red Baron (1990, MS-DOS; 1992, Amiga, Mac) and Red Baron II (1997, Windows), which became some of the best-known World War I flight simulations on computer.</CustomColDescription>
+
+<CustomColDescription lang="fr">Red Baron réunit deux lignées distinctes de jeux de combat aérien sur la première guerre mondiale partageant le même nom, plutôt qu’une série continue issue d’un seul éditeur : Red Baron d’Atari (1981, arcade), notable pour sa vue à la première personne en graphismes vectoriels sur un hardware lié à Battlezone, et les simulations de vol PC plus tardives de Dynamix pour Sierra, avec Red Baron (1990, MS-DOS ; 1992, Amiga, Mac) et Red Baron II (1997, Windows), devenues parmi les simulations aériennes de la première guerre mondiale les plus connues sur ordinateur.</CustomColDescription>
+
+<CustomColDescription lang="es">Red Baron reúne dos líneas distintas de combate aéreo de la primera guerra mundial que comparten el mismo nombre, y no una serie continua de un solo editor: Red Baron de Atari (1981, arcade), notable por su vista en primera persona con gráficos vectoriales sobre hardware relacionado con Battlezone, y los simuladores de vuelo para PC posteriores de Dynamix para Sierra, con Red Baron (1990, MS-DOS; 1992, Amiga, Mac) y Red Baron II (1997, Windows), que se convirtieron en algunos de los simuladores de vuelo de la primera guerra mundial más conocidos en ordenador.</CustomColDescription>
+
+<CustomColDescription lang="it">Red Baron riunisce due linee distinte di combattimento aereo della prima guerra mondiale che condividono lo stesso nome, più che una serie continua di un solo editore: Red Baron di Atari (1981, arcade), notevole per la visuale in prima persona con grafica vettoriale su hardware legato a Battlezone, e i successivi simulatori di volo per PC di Dynamix per Sierra, con Red Baron (1990, MS-DOS; 1992, Amiga, Mac) e Red Baron II (1997, Windows), divenuti tra i simulatori di volo della prima guerra mondiale più noti su computer.</CustomColDescription>
+
+<CustomColDescription lang="pt">Red Baron reúne duas linhas distintas de combate aéreo da primeira guerra mundial com o mesmo nome, em vez de uma série contínua de uma só editora: Red Baron da Atari (1981, arcade), notável pela sua perspetiva na primeira pessoa com gráficos vetoriais em hardware relacionado com Battlezone, e os simuladores de voo para PC posteriores da Dynamix para a Sierra, incluindo Red Baron (1990, MS-DOS; 1992, Amiga, Mac) e Red Baron II (1997, Windows), que se tornaram alguns dos simuladores de voo da primeira guerra mundial mais conhecidos no computador.</CustomColDescription>
+
+<CustomColDescription lang="de">Red Baron vereint zwei getrennte Weltkriegsflugkampf-Reihen mit demselben Namen, statt eine durchgehende Serie eines einzelnen Publishers zu sein: Ataris Red Baron (1981, Arcade), bekannt für seine Ego-Perspektive mit Vektorgrafik auf Battlezone-verwandter Hardware, und Dynamix’ spätere PC-Flugsimulationen für Sierra, darunter Red Baron (1990, MS-DOS; 1992, Amiga, Mac) und Red Baron II (1997, Windows), die zu den bekanntesten Flugsimulationen des ersten weltkriegs auf dem Computer wurden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Red Baron объединяет две разные линии воздушных боёв времён первой мировой войны с одним и тем же названием, а не одну непрерывную серию от одного издателя: Red Baron от Atari (1981, arcade), примечательную видом от первого лица и векторной графикой на hardware, связанном с Battlezone, и более поздние pc-авиасимуляторы Dynamix для Sierra, включая Red Baron (1990, MS-DOS; 1992, Amiga, Mac) и Red Baron II (1997, Windows), ставшие одними из самых известных симуляторов воздушных боёв первой мировой на компьютере.</CustomColDescription>
+
+<CustomColDescription lang="pl">Red Baron łączy dwie odrębne linie gier o walkach powietrznych z pierwszej wojny światowej, które dzielą tę samą nazwę, zamiast stanowić jedną ciągłą serię jednego wydawcy: Red Baron od Atari (1981, arcade), wyróżniające się perspektywą pierwszoosobową i grafiką wektorową na sprzęcie powiązanym z Battlezone, oraz późniejsze pecetowe symulatory lotu Dynamix dla Sierry, w tym Red Baron (1990, MS-DOS; 1992, Amiga, Mac) i Red Baron II (1997, Windows), które stały się jednymi z najbardziej znanych symulatorów lotniczych pierwszej wojny światowej na komputerach.</CustomColDescription>
+
+<CustomColDescription lang="ja">Red Baronは、ひとつの出版社による連続したシリーズではなく、同じ名前を持つふたつの第一次世界大戦航空戦ゲーム系統をまとめたものに近い。ひとつはAtariのRed Baron (1981, arcade) で、Battlezoneに近いhardware上で一人称視点のベクターグラフィックを採用した作品として知られ、もうひとつはDynamixがSierra向けに展開したpcフライトシムであるRed Baron (1990, MS-DOS; 1992, Amiga, Mac) とRed Baron II (1997, Windows) で、第一次世界大戦を題材にした代表的なコンピュータ向けフライトシミュレーションのひとつとなった。</CustomColDescription>
+
+</variables>
+</theme>

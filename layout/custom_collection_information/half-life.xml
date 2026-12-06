@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Half-Life</CustomColName>
+
+<CustomColReleaseDate>1998</CustomColReleaseDate>
+
+<CustomColManufacturer>Valve</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Half-Life is a first-person shooter series created by Valve, known for blending action, physics, puzzles, and story without relying much on traditional cutscenes. It began with Half-Life (1998) on PC, later reached PS2, then expanded with Half-Life 2 (2004) on PC, followed by Episode One (2006), Episode Two (2007), and the VR prequel Half-Life: Alyx (2020).
+
+The key titles are Half-Life and Half-Life 2, with the first shaping modern scripted FPS design and the second pushing physics-based gameplay and the Combine setting. The series is closely tied to Gordon Freeman, Black Mesa, City 17, and Alyx Vance, and remains one of Valve's defining franchises.</CustomColDescription>
+
+<CustomColDescription lang="fr">Half-Life est une série de jeux de tir à la première personne créée par Valve, connue pour mêler action, physique, énigmes et narration sans trop s'appuyer sur les cinématiques traditionnelles. Elle débute avec Half-Life (1998) sur PC, arrive ensuite sur PS2, puis s'étend avec Half-Life 2 (2004) sur PC, suivi par Episode One (2006), Episode Two (2007) et le préquel VR Half-Life: Alyx (2020).
+
+Les titres clés sont Half-Life et Half-Life 2, le premier ayant marqué le FPS scénarisé moderne et le second ayant poussé plus loin le gameplay basé sur la physique et l'univers du Combine. La série est étroitement liée à Gordon Freeman, Black Mesa, City 17 et Alyx Vance, et reste l'une des franchises majeures de Valve.</CustomColDescription>
+
+<CustomColDescription lang="es">Half-Life es una serie de juegos de disparos en primera persona creada por Valve, conocida por mezclar acción, física, puzles e historia sin depender demasiado de las escenas cinemáticas tradicionales. Comenzó con Half-Life (1998) en PC, luego llegó a PS2, y más tarde se amplió con Half-Life 2 (2004) en PC, seguido por Episode One (2006), Episode Two (2007) y la precuela en VR Half-Life: Alyx (2020).
+
+Los títulos clave son Half-Life y Half-Life 2, con el primero marcando el diseño moderno de FPS guiado por secuencias y el segundo impulsando el gameplay basado en físicas y el universo de la Combine. La serie está estrechamente ligada a Gordon Freeman, Black Mesa, City 17 y Alyx Vance, y sigue siendo una de las franquicias más importantes de Valve.</CustomColDescription>
+
+<CustomColDescription lang="it">Half-Life è una serie di sparatutto in prima persona creata da Valve, nota per unire azione, fisica, enigmi e narrazione senza fare troppo affidamento sulle classiche scene d'intermezzo. Iniziò con Half-Life (1998) su PC, arrivò poi su PS2, e si espanse con Half-Life 2 (2004) su PC, seguito da Episode One (2006), Episode Two (2007) e dal prequel VR Half-Life: Alyx (2020).
+
+I titoli chiave sono Half-Life e Half-Life 2, con il primo che ha definito il moderno design degli FPS scriptati e il secondo che ha spinto il gameplay basato sulla fisica e l'ambientazione della Combine. La serie è strettamente legata a Gordon Freeman, Black Mesa, City 17 e Alyx Vance, e resta una delle franchise principali di Valve.</CustomColDescription>
+
+<CustomColDescription lang="pt">Half-Life é uma série de jogos de tiro em primeira pessoa criada pela Valve, conhecida por misturar ação, física, quebra-cabeças e narrativa sem depender muito de cutscenes tradicionais. Começou com Half-Life (1998) no PC, depois chegou ao PS2, e mais tarde se expandiu com Half-Life 2 (2004) no PC, seguido por Episode One (2006), Episode Two (2007) e a prequela em VR Half-Life: Alyx (2020).
+
+Os títulos centrais são Half-Life e Half-Life 2, com o primeiro moldando o design moderno de FPS roteirizado e o segundo ampliando o gameplay baseado em física e o universo da Combine. A série está fortemente ligada a Gordon Freeman, Black Mesa, City 17 e Alyx Vance, e continua sendo uma das franquias mais marcantes da Valve.</CustomColDescription>
+
+<CustomColDescription lang="de">Half-Life ist eine Ego-Shooter-Reihe von Valve, bekannt für die Verbindung von Action, Physik, Rätseln und Handlung, ohne sich stark auf klassische Zwischensequenzen zu stützen. Sie begann mit Half-Life (1998) auf PC, erschien später auch für PS2 und wurde mit Half-Life 2 (2004) auf PC fortgesetzt, gefolgt von Episode One (2006), Episode Two (2007) und dem VR-Prequel Half-Life: Alyx (2020).
+
+Die wichtigsten Titel sind Half-Life und Half-Life 2, wobei der erste das moderne geskriptete FPS-Design prägte und der zweite physikbasiertes Gameplay und das Combine-Setting weiter vorantrieb. Die Reihe ist eng mit Gordon Freeman, Black Mesa, City 17 und Alyx Vance verbunden und bleibt eine der prägenden Marken von Valve.</CustomColDescription>
+
+<CustomColDescription lang="ru">Half-Life - это серия шутеров от первого лица, созданная Valve, известная сочетанием экшена, физики, головоломок и сюжета без сильной опоры на традиционные кат-сцены. Серия началась с Half-Life (1998) на PC, позже вышла на PS2, а затем продолжилась Half-Life 2 (2004) на PC, за которой последовали Episode One (2006), Episode Two (2007) и VR-приквел Half-Life: Alyx (2020).
+
+Ключевыми играми остаются Half-Life и Half-Life 2: первая во многом сформировала современный сценарный FPS-дизайн, а вторая продвинула игровой процесс, основанный на физике, и вселенную Combine. Серия тесно связана с Gordon Freeman, Black Mesa, City 17 и Alyx Vance и остается одной из главных франшиз Valve.</CustomColDescription>
+
+<CustomColDescription lang="pl">Half-Life to seria strzelanek pierwszoosobowych stworzona przez Valve, znana z łączenia akcji, fizyki, zagadek i fabuły bez silnego opierania się na tradycyjnych przerywnikach filmowych. Zaczęła się od Half-Life (1998) na PC, później trafiła na PS2, a następnie rozwinęła się przez Half-Life 2 (2004) na PC, po którym pojawiły się Episode One (2006), Episode Two (2007) oraz prequel VR Half-Life: Alyx (2020).
+
+Kluczowymi tytułami są Half-Life i Half-Life 2, przy czym pierwsza gra ukształtowała nowoczesny projekt skryptowanych FPS-ów, a druga rozwinęła rozgrywkę opartą na fizyce i realia Combine. Seria jest silnie związana z Gordonem Freemanem, Black Mesa, City 17 i Alyx Vance i pozostaje jedną z najważniejszych marek Valve.</CustomColDescription>
+
+<CustomColDescription lang="ja">Half-Life は、Action、Physics、Puzzle、Story を組み合わせながら、従来型の Cutscene にあまり頼らないことで知られる Valve の First-Person Shooter シリーズである。始まりは PC の Half-Life (1998) で、その後 PS2 にも展開され、さらに PC の Half-Life 2 (2004)、Episode One (2006)、Episode Two (2007)、そして VR 前日譚の Half-Life: Alyx (2020) へと続いた。
+
+中心となる作品は Half-Life と Half-Life 2 で、前者は現代的な Scripted FPS Design を形作り、後者は Physics-Based Gameplay と Combine の世界観をさらに押し進めた。シリーズは Gordon Freeman、Black Mesa、City 17、Alyx Vance と強く結びついており、Valve を代表するフランチャイズのひとつであり続けている。</CustomColDescription>
+
+</variables>
+</theme>

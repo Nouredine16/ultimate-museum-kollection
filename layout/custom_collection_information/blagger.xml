@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Blagger</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Alligata</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Blagger is a platform game series published by Alligata, first released in 1983 on Commodore 64 and BBC Micro, before expanding to other home computer platforms including Acorn Electron, Amstrad CPC, MSX, and Commodore 16/Plus/4.
+
+The series includes Blagger (1983), Son of Blagger (1984), and Blagger Goes to Hollywood (1985). These games are built around single-screen platforming, item collection, and hazard avoidance, and they are representative of the British home computer scene of the 1980s rather than a console-focused franchise.</CustomColDescription>
+
+<CustomColDescription lang="pl">Blagger to seria gier platformowych wydawana przez Alligata, zapoczątkowana w 1983 roku na Commodore 64 i BBC Micro, a następnie przeniesiona na inne komputery domowe, takie jak Acorn Electron, Amstrad CPC, MSX i Commodore 16/Plus/4.
+
+Seria obejmuje Blagger (1983), Son of Blagger (1984) oraz Blagger Goes to Hollywood (1985). Gry te opierają się na jednoekranowej platformowej rozgrywce, zbieraniu przedmiotów i unikaniu zagrożeń, będąc typowym przykładem brytyjskiej sceny komputerów domowych lat 80.</CustomColDescription>
+
+<CustomColDescription lang="ru">Blagger - это серия платформеров, издававшаяся Alligata и впервые выпущенная в 1983 году на Commodore 64 и BBC Micro, а затем появившаяся на других домашних компьютерах, включая Acorn Electron, Amstrad CPC, MSX и Commodore 16/Plus/4.
+
+В серию входят Blagger (1983), Son of Blagger (1984) и Blagger Goes to Hollywood (1985). Эти игры построены на одноэкранном платформенном геймплее, сборе предметов и избегании препятствий и хорошо отражают британскую сцену домашних компьютеров 1980-х годов.</CustomColDescription>
+
+<CustomColDescription lang="es">Blagger es una serie de juegos de plataformas publicada por Alligata, lanzada por primera vez en 1983 para Commodore 64 y BBC Micro, antes de expandirse a otros ordenadores domésticos como Acorn Electron, Amstrad CPC, MSX y Commodore 16/Plus/4.
+
+La serie incluye Blagger (1983), Son of Blagger (1984) y Blagger Goes to Hollywood (1985). Estos juegos se basan en plataformas de una sola pantalla, recolección de objetos y evasión de peligros, y representan bien la escena británica de ordenadores domésticos de los años 80.</CustomColDescription>
+
+<CustomColDescription lang="de">Blagger ist eine von Alligata veröffentlichte Plattformspielreihe, die 1983 zunächst für Commodore 64 und BBC Micro erschien und später auf weitere Heimcomputer wie Acorn Electron, Amstrad CPC, MSX und Commodore 16/Plus/4 umgesetzt wurde.
+
+Zur Serie gehören Blagger (1983), Son of Blagger (1984) und Blagger Goes to Hollywood (1985). Die Spiele basieren auf Einzelbildschirm-Plattform-Gameplay, dem Sammeln von Gegenständen und dem Ausweichen von Gefahren und stehen exemplarisch für die britische Heimcomputerszene der 1980er Jahre.</CustomColDescription>
+
+<CustomColDescription lang="fr">Blagger est une série de jeux de plateforme publiée par Alligata, sortie pour la première fois en 1983 sur Commodore 64 et BBC Micro, avant d’être portée sur d’autres micro-ordinateurs comme l’Acorn Electron, l’Amstrad CPC, le MSX et le Commodore 16/Plus/4.
+
+La série comprend Blagger (1983), Son of Blagger (1984) et Blagger Goes to Hollywood (1985). Ces jeux reposent sur une structure de plateforme en écran fixe, la collecte d’objets et l’évitement des dangers, et ils représentent bien la scène britannique du micro-ordinateur des années 1980.</CustomColDescription>
+
+<CustomColDescription lang="it">Blagger è una serie di giochi platform pubblicata da Alligata, uscita per la prima volta nel 1983 su Commodore 64 e BBC Micro, prima di arrivare anche su altri computer domestici come Acorn Electron, Amstrad CPC, MSX e Commodore 16/Plus/4.
+
+La serie include Blagger (1983), Son of Blagger (1984) e Blagger Goes to Hollywood (1985). Questi giochi sono basati su livelli platform a schermata singola, raccolta di oggetti ed evitamento dei pericoli, e rappresentano bene la scena britannica dei computer domestici degli anni 80.</CustomColDescription>
+
+<CustomColDescription lang="pt">Blagger é uma série de jogos de plataformas publicada pela Alligata, lançada pela primeira vez em 1983 para Commodore 64 e BBC Micro, antes de chegar a outros computadores domésticos como Acorn Electron, Amstrad CPC, MSX e Commodore 16/Plus/4.
+
+A série inclui Blagger (1983), Son of Blagger (1984) e Blagger Goes to Hollywood (1985). Esses jogos são baseados em plataformas de tela única, coleta de itens e desvio de perigos, representando bem a cena britânica dos computadores domésticos dos anos 80.</CustomColDescription>
+
+<CustomColDescription lang="nl">Blagger is een platformspelreeks uitgegeven door Alligata, voor het eerst uitgebracht in 1983 op Commodore 64 en BBC Micro, voordat het ook verscheen op andere homecomputers zoals Acorn Electron, Amstrad CPC, MSX en Commodore 16/Plus/4.
+
+De serie omvat Blagger (1983), Son of Blagger (1984) en Blagger Goes to Hollywood (1985). Deze games draaien om single-screen platformactie, het verzamelen van voorwerpen en het ontwijken van gevaren, en zijn kenmerkend voor de Britse homecomputerscene van de jaren 80.</CustomColDescription>
+
+<CustomColDescription lang="ja">blaggerは、alligataから発売されたプラットフォームゲームシリーズで、1983年にcommodore 64とbbc microで最初に登場し、その後acorn electron、amstrad cpc、msx、commodore 16/plus/4などの家庭用コンピュータにも展開されました。
+
+シリーズにはblagger（1983年）、son of blagger（1984年）、blagger goes to hollywood（1985年）が含まれます。これらの作品は、固定画面型のプラットフォームアクション、アイテム収集、障害回避を中心としており、1980年代のイギリスのホームコンピュータ文化をよく表しています。</CustomColDescription>
+
+</variables>
+</theme>

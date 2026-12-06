@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Explora / Chrono Quest</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Infogrames</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Explora is a small French adventure series that began with Explora: Time Run (1988) on Amiga and Atari ST, released outside France as Chrono Quest. It continued with Explora II (1989) and Explora III: Sous le signe du serpent (1990), all built around point-and-click investigation, time travel and historical settings.
+
+Rather than a broad franchise, Explora is best remembered as a late-1980s French graphic adventure line, with the first game remaining the key entry and the Chrono Quest name becoming the better-known title in English-speaking markets.</CustomColDescription>
+
+<CustomColDescription lang="fr">Explora est une petite série française d'aventure commencée avec Explora: Time Run (1988) sur Amiga et Atari ST, sorti hors de France sous le nom Chrono Quest. Elle s'est poursuivie avec Explora II (1989) et Explora III: Sous le signe du serpent (1990), tous construits autour d'enquêtes en point-and-click, de voyage dans le temps et de cadres historiques.
+
+Plutôt qu'une vaste franchise, Explora reste surtout connue comme une lignée française de jeux d'aventure graphique de la fin des années 1980, le premier jeu demeurant l'épisode central et le nom Chrono Quest étant devenu le plus connu dans les marchés anglophones.</CustomColDescription>
+
+<CustomColDescription lang="es">Explora es una pequeña serie francesa de aventuras iniciada con Explora: Time Run (1988) en Amiga y Atari ST, publicada fuera de Francia como Chrono Quest. Continuó con Explora II (1989) y Explora III: Sous le signe du serpent (1990), todos construidos alrededor de investigación point-and-click, viajes en el tiempo y ambientaciones históricas.
+
+Más que una gran franquicia, Explora se recuerda sobre todo como una línea francesa de aventuras gráficas de finales de los años 1980, con el primer juego como entrada clave y el nombre Chrono Quest convertido en el título más conocido en los mercados anglófonos.</CustomColDescription>
+
+<CustomColDescription lang="it">Explora è una piccola serie francese di avventure iniziata con Explora: Time Run (1988) su Amiga e Atari ST, pubblicato fuori dalla Francia come Chrono Quest. Proseguì con Explora II (1989) ed Explora III: Sous le signe du serpent (1990), tutti costruiti attorno a indagini point-and-click, viaggi nel tempo e ambientazioni storiche.
+
+Più che una grande franchise, Explora è ricordata soprattutto come una linea francese di avventure grafiche della fine degli anni 1980, con il primo gioco rimasto il capitolo chiave e il nome Chrono Quest diventato il titolo più noto nei mercati anglofoni.</CustomColDescription>
+
+<CustomColDescription lang="pt">Explora é uma pequena série francesa de aventura iniciada com Explora: Time Run (1988) no Amiga e Atari ST, lançada fora de França como Chrono Quest. Continuou com Explora II (1989) e Explora III: Sous le signe du serpent (1990), todos construídos em torno de investigação point-and-click, viagens no tempo e cenários históricos.
+
+Mais do que uma grande franquia, Explora é sobretudo lembrada como uma linha francesa de aventuras gráficas do final dos anos 1980, com o primeiro jogo a permanecer a entrada principal e o nome Chrono Quest a tornar-se o título mais conhecido nos mercados anglófonos.</CustomColDescription>
+
+<CustomColDescription lang="de">Explora ist eine kleine französische Adventure-Reihe, die mit Explora: Time Run (1988) für Amiga und Atari ST begann und außerhalb Frankreichs als Chrono Quest erschien. Sie wurde mit Explora II (1989) und Explora III: Sous le signe du serpent (1990) fortgesetzt, die alle auf Point-and-Click-Ermittlungen, Zeitreisen und historischen Schauplätzen aufbauen.
+
+Statt einer großen Franchise bleibt Explora vor allem als französische Graphic-Adventure-Reihe der späten 1980er in Erinnerung, wobei das erste Spiel der wichtigste Teil blieb und der Name Chrono Quest in englischsprachigen Märkten bekannter wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Explora - это небольшая французская приключенческая серия, начавшаяся с Explora: Time Run (1988) на Amiga и Atari ST, выпущенной за пределами Франции под названием Chrono Quest. Она продолжилась играми Explora II (1989) и Explora III: Sous le signe du serpent (1990), построенными вокруг point-and-click-расследований, путешествий во времени и исторических декораций.
+
+Скорее чем крупная франшиза, Explora запомнилась как французская линия графических приключений конца 1980-х, где первая игра осталась ключевой, а название Chrono Quest стало более известным на англоязычных рынках.</CustomColDescription>
+
+<CustomColDescription lang="pl">Explora to mała francuska seria przygodowa zapoczątkowana przez Explora: Time Run (1988) na Amiga i Atari ST, wydaną poza Francją jako Chrono Quest. Była kontynuowana przez Explora II (1989) oraz Explora III: Sous le signe du serpent (1990), wszystkie oparte na śledztwach point-and-click, podróżach w czasie i historycznych realiach.
+
+Zamiast rozbudowanej franczyzy Explora jest dziś pamiętana głównie jako francuska linia przygodówek graficznych z końca lat 1980, z pierwszą grą jako najważniejszą odsłoną i nazwą Chrono Quest lepiej rozpoznawalną na rynkach anglojęzycznych.</CustomColDescription>
+
+<CustomColDescription lang="nl">Explora is een kleine Franse avonturenreeks die begon met Explora: Time Run (1988) op Amiga en Atari ST, buiten Frankrijk uitgebracht als Chrono Quest. De reeks ging verder met Explora II (1989) en Explora III: Sous le signe du serpent (1990), allemaal opgebouwd rond point-and-click-onderzoek, tijdreizen en historische settings.
+
+In plaats van een brede franchise wordt Explora vooral herinnerd als een Franse graphic-adventurelijn uit de late jaren 1980, waarbij de eerste game de belangrijkste bleef en de naam Chrono Quest bekender werd in Engelstalige markten.</CustomColDescription>
+
+<CustomColDescription lang="ja">Exploraは、AmigaとAtari STで発売されたExplora: Time Run (1988) から始まったフランスの小規模なアドベンチャーシリーズで、フランス国外ではChrono Questの名で発売されました。その後、Explora II (1989) とExplora III: Sous le signe du serpent (1990) へと続き、いずれもポイントアンドクリックの調査、時間旅行、歴史的な舞台設定を軸にしていました。
+
+大きなフランチャイズというより、Exploraは1980年代後半のフランス製グラフィックアドベンチャー系統として主に記憶されており、中心作はやはり第1作で、英語圏ではChrono Questの名の方がより知られるようになりました。</CustomColDescription>
+
+</variables>
+</theme>

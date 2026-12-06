@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>tw</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Super A'Can is a home video game console released exclusively in Taiwan in 1995 by Funtech/Dunhuang Technology.
+It is based around the Motorola 68000 microchip, which is also used in the Sega Genesis and Neo Geo. Twelve games have been confirmed to exist for the system.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Super A'Can to domowa konsola do gier wideo wydana wyłącznie na Tajwanie w 1995 roku przez firmę Funtech/Dunhuang Technology. Opiera się na mikroprocesorze Motorola 68000, który jest również używany w konsolach Sega Genesis i Neo Geo. Potwierdzono istnienie dwunastu gier na ten system.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Домашняя игровая приставка, выпущенная исключительно на Тайване в 1995 году компанией Funtech/Dunhuang Technology. Она основана на микрочипе Motorola 68000, который также используется в Sega Genesis и Neo Geo. Было подтверждено существование двенадцати игр для системы.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">La Super A'Can es una videoconsola doméstica lanzada exclusivamente en Taiwán en 1995 por Funtech/Dunhuang Technology.
+Está basada en el microchip Motorola 68000, que también se utiliza en la Sega Genesis y la Neo Geo. Se ha confirmado la existencia de doce juegos para este sistema.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Die Super A'Can ist eine Videospielkonsole für den Heimgebrauch, die 1995 von Funtech/Dunhuang Technology exklusiv in Taiwan veröffentlicht wurde.
+Sie basiert auf dem Motorola 68000 Mikrochip, der auch im Sega Genesis und Neo Geo verwendet wird. Zwölf Spiele wurden für das System bestätigt.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">La Super A'Can est une console de jeu vidéo de salon commercialisée exclusivement à Taiwan en 1995 par Funtech/Dunhuang Technology.
+Elle est basée sur la puce Motorola 68000, également utilisée dans la Sega Genesis et la Neo Geo. Douze jeux ont été confirmés pour ce système.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Super A'Can è una console per videogiochi domestica rilasciata esclusivamente a Taiwan nel 1995 da Funtech/Dunhuang Technology.
+È basata sul microchip Motorola 68000, utilizzato anche nel Sega Genesis e nel Neo Geo. È stata confermata l'esistenza di dodici giochi per il sistema.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Super A'Can é um console doméstico de videogame lançado exclusivamente em Taiwan em 1995 pela Funtech/Dunhuang Technology. É baseado no microprocessador Motorola 68000, que também é usado nos consoles Sega Genesis e Neo Geo. A existência de doze jogos para este sistema foi confirmada.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Super A'Can is een uitsluitend in Taiwan uitgebrachte spelcomputer. Hoewel de Super A'Can op het eerste gezicht een kloon lijkt van de Amerikaanse versie van de Super Nintendo, is hij uitgerust met een Motorola 68000-processor zoals de Mega Drive en de Neo-Geo. Er zijn slechts 12 spellen compatibel met de console.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">Super A'Canは、台湾で独占的に発売されたビデオゲーム機である。一見するとアメリカ版スーパーファミコンのクローンのように見えるが、メガドライブやネオジオのようにモトローラ68000プロセッサを搭載したスーパーアカンである。このゲーム機と互換性のあるゲームは12本しかない。</SystemDescription>
+
+</variables>
+</theme>

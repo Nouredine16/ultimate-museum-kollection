@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Bleach</CustomColName>
+
+<CustomColReleaseDate>2005</CustomColReleaseDate>
+
+<CustomColManufacturer>Shueisha</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Bleach is a video game series based on Tite Kubo's manga and anime franchise, first released in 2005 with Bleach: Heat the Soul on PlayStation Portable.
+
+The series is especially known for the long-running Bleach: Heat the Soul games on PSP, as well as notable titles such as Bleach: The Blade of Fate and Bleach: Dark Souls on Nintendo DS, Bleach: Shattered Blade on Wii, Bleach: Soul Resurrección on PlayStation 3, and Bleach: Rebirth of Souls on modern consoles and PC. The games span fighting, action, and tactical RPG styles, with the PSP and DS entries remaining the most representative of the franchise's history in video games.</CustomColDescription>
+
+<CustomColDescription lang="pl">Bleach to seria gier wideo oparta na mandze i anime Tite Kubo, zapoczątkowana w 2005 roku grą Bleach: Heat the Soul na PlayStation Portable.
+
+Seria jest szczególnie znana z długiej linii Bleach: Heat the Soul na PSP, a także z ważnych tytułów takich jak Bleach: The Blade of Fate i Bleach: Dark Souls na Nintendo DS, Bleach: Shattered Blade na Wii, Bleach: Soul Resurrección na PlayStation 3 oraz Bleach: Rebirth of Souls na współczesnych konsolach i PC. Gry obejmują bijatyki, gry akcji i taktyczne RPG.</CustomColDescription>
+
+<CustomColDescription lang="ru">Bleach - это серия видеоигр, основанная на манге и аниме Тайто Кубо, начавшаяся в 2005 году с Bleach: Heat the Soul на PlayStation Portable.
+
+Серия особенно известна длинной линейкой Bleach: Heat the Soul на PSP, а также такими заметными играми, как Bleach: The Blade of Fate и Bleach: Dark Souls на Nintendo DS, Bleach: Shattered Blade на Wii, Bleach: Soul Resurrección на PlayStation 3 и Bleach: Rebirth of Souls на современных консолях и PC. Игры охватывают жанры файтинга, экшена и тактической RPG.</CustomColDescription>
+
+<CustomColDescription lang="es">Bleach es una serie de videojuegos basada en la franquicia de manga y anime de Tite Kubo, iniciada en 2005 con Bleach: Heat the Soul en PlayStation Portable.
+
+La serie es especialmente conocida por la larga línea Bleach: Heat the Soul en PSP, así como por títulos destacados como Bleach: The Blade of Fate y Bleach: Dark Souls en Nintendo DS, Bleach: Shattered Blade en Wii, Bleach: Soul Resurrección en PlayStation 3 y Bleach: Rebirth of Souls en consolas modernas y PC. Los juegos abarcan estilos de lucha, acción y RPG táctico.</CustomColDescription>
+
+<CustomColDescription lang="de">Bleach ist eine Videospielreihe basierend auf der Manga- und Anime-Franchise von Tite Kubo, die 2005 mit Bleach: Heat the Soul auf der PlayStation Portable begann.
+
+Die Reihe ist vor allem für die lange Bleach: Heat the Soul-Serie auf PSP bekannt, ebenso wie für wichtige Titel wie Bleach: The Blade of Fate und Bleach: Dark Souls auf Nintendo DS, Bleach: Shattered Blade auf Wii, Bleach: Soul Resurrección auf PlayStation 3 und Bleach: Rebirth of Souls auf modernen Konsolen und PC. Die Spiele decken Prügelspiel-, Action- und Taktik-RPG-Stile ab.</CustomColDescription>
+
+<CustomColDescription lang="fr">Bleach est une série de jeux vidéo basée sur la franchise manga et anime de Tite Kubo, lancée en 2005 avec Bleach: Heat the Soul sur PlayStation Portable.
+
+La série est surtout connue pour la longue lignée des Bleach: Heat the Soul sur PSP, ainsi que pour des titres marquants comme Bleach: The Blade of Fate et Bleach: Dark Souls sur Nintendo DS, Bleach: Shattered Blade sur Wii, Bleach: Soul Resurrección sur PlayStation 3, et Bleach: Rebirth of Souls sur consoles modernes et PC. Les jeux couvrent les genres du jeu de combat, de l'action et du tactical RPG.</CustomColDescription>
+
+<CustomColDescription lang="it">Bleach è una serie di videogiochi basata sulla franchise manga e anime di Tite Kubo, iniziata nel 2005 con Bleach: Heat the Soul su PlayStation Portable.
+
+La serie è particolarmente nota per la lunga linea Bleach: Heat the Soul su PSP, oltre che per titoli importanti come Bleach: The Blade of Fate e Bleach: Dark Souls su Nintendo DS, Bleach: Shattered Blade su Wii, Bleach: Soul Resurrección su PlayStation 3 e Bleach: Rebirth of Souls su console moderne e PC. I giochi spaziano tra picchiaduro, azione e RPG tattici.</CustomColDescription>
+
+<CustomColDescription lang="pt">Bleach é uma série de videojogos baseada na franquia de manga e anime de Tite Kubo, iniciada em 2005 com Bleach: Heat the Soul para PlayStation Portable.
+
+A série é especialmente conhecida pela longa linha Bleach: Heat the Soul no PSP, assim como por títulos marcantes como Bleach: The Blade of Fate e Bleach: Dark Souls no Nintendo DS, Bleach: Shattered Blade no Wii, Bleach: Soul Resurrección no PlayStation 3 e Bleach: Rebirth of Souls em consoles modernos e PC. Os jogos abrangem luta, ação e RPG tático.</CustomColDescription>
+
+<CustomColDescription lang="nl">Bleach is een videogamereeks gebaseerd op de manga- en animefranchise van Tite Kubo, begonnen in 2005 met Bleach: Heat the Soul op PlayStation Portable.
+
+De reeks staat vooral bekend om de langlopende Bleach: Heat the Soul-games op PSP, evenals om opvallende titels zoals Bleach: The Blade of Fate en Bleach: Dark Souls op Nintendo DS, Bleach: Shattered Blade op Wii, Bleach: Soul Resurrección op PlayStation 3 en Bleach: Rebirth of Souls op moderne consoles en pc. De games bestrijken vecht-, actie- en tactische RPG-stijlen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Bleachは、久保帯人の漫画・アニメ作品を原作としたゲームシリーズで、2005年にPlayStation Portableで発売されたBleach: Heat the Soulから始まりました。
+
+シリーズは、pspの長期展開となったBleach: Heat the Soul作品群を中心に、nintendo dsのBleach: The Blade of FateとBleach: Dark Souls、wiiのBleach: Shattered Blade、playstation 3のBleach: Soul Resurrección、そして現行機とpcのBleach: Rebirth of Soulsなどで知られています。格闘、アクション、戦術rpgといったジャンルにまたがるシリーズです。</CustomColDescription>
+
+</variables>
+</theme>

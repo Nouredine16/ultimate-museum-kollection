@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pilotwings</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Pilotwings is Nintendo’s flight simulation series built around light aircraft, skydiving, jetpacks and other aerial tests, focusing more on precision, scoring and free-form flying than on combat. It began with Pilotwings (1990, SNES), one of the system’s early showcase titles thanks to its use of Mode 7 scaling, then returned with Pilotwings 64 (1996, Nintendo 64), which expanded the formula with fully 3D environments and a more open sense of flight.
+
+The series stayed small but distinctive, later reappearing with Pilotwings Resort (2011, Nintendo 3DS), set over Wuhu Island from Wii Sports Resort. More than a long-running franchise, Pilotwings is remembered as one of Nintendo’s clearest examples of skill-based flying design, balancing technical challenges with a relaxed, playful tone.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pilotwings est la série de simulation aérienne de Nintendo, construite autour d’avions légers, de parachutisme, de jetpacks et d’autres épreuves de vol, avec un accent davantage mis sur la précision, le score et le pilotage libre que sur le combat. Elle débute avec Pilotwings (1990, SNES), l’un des premiers jeux vitrine de la machine grâce à son usage du Mode 7, puis revient avec Pilotwings 64 (1996, Nintendo 64), qui élargit la formule avec des environnements entièrement en 3D et une sensation de vol plus ouverte.
+
+La série est restée courte mais marquante, avant de réapparaître avec Pilotwings Resort (2011, Nintendo 3DS), situé au-dessus de Wuhu Island de Wii Sports Resort. Plus qu’une franchise installée sur la durée, Pilotwings reste l’un des exemples les plus nets du game design aérien fondé sur la maîtrise chez Nintendo, mêlant défis techniques et ton détendu.</CustomColDescription>
+
+<CustomColDescription lang="es">Pilotwings es la serie de simulación aérea de Nintendo, construida alrededor de avionetas, paracaidismo, jetpacks y otras pruebas de vuelo, centrada más en la precisión, la puntuación y el vuelo libre que en el combate. Comenzó con Pilotwings (1990, SNES), uno de los primeros títulos escaparate de la consola gracias a su uso del Mode 7, y regresó con Pilotwings 64 (1996, Nintendo 64), que amplió la fórmula con entornos totalmente en 3D y una sensación de vuelo más abierta.
+
+La serie siguió siendo pequeña pero distintiva, y más tarde reapareció con Pilotwings Resort (2011, Nintendo 3DS), ambientado sobre Wuhu Island de Wii Sports Resort. Más que una franquicia de larga duración, Pilotwings es recordado como uno de los ejemplos más claros de diseño de vuelo basado en habilidad dentro de Nintendo, equilibrando desafíos técnicos con un tono relajado y juguetón.</CustomColDescription>
+
+<CustomColDescription lang="it">Pilotwings è la serie di simulazione aerea di Nintendo, costruita attorno a velivoli leggeri, paracadutismo, jetpack e altre prove di volo, con un’enfasi maggiore su precisione, punteggio e libertà di volo rispetto al combattimento. Debuttò con Pilotwings (1990, SNES), uno dei primi titoli vetrina della console grazie all’uso del Mode 7, e tornò con Pilotwings 64 (1996, Nintendo 64), che ampliò la formula con ambienti interamente in 3D e una sensazione di volo più aperta.
+
+La serie è rimasta piccola ma distintiva, per poi riapparire con Pilotwings Resort (2011, Nintendo 3DS), ambientato sopra Wuhu Island di Wii Sports Resort. Più che una lunga franchise, Pilotwings è ricordata come uno degli esempi più chiari del design di volo basato sull’abilità in casa Nintendo, bilanciando sfide tecniche con un tono rilassato e giocoso.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pilotwings é a série de simulação aérea da Nintendo, construída em torno de aviões leves, paraquedismo, jetpacks e outros testes de voo, focando-se mais na precisão, na pontuação e no voo livre do que no combate. Começou com Pilotwings (1990, SNES), um dos primeiros títulos de demonstração da consola graças ao uso do Mode 7, e regressou com Pilotwings 64 (1996, Nintendo 64), que expandiu a fórmula com ambientes totalmente em 3D e uma sensação de voo mais aberta.
+
+A série manteve-se pequena mas distinta, reaparecendo mais tarde com Pilotwings Resort (2011, Nintendo 3DS), passado sobre Wuhu Island de Wii Sports Resort. Mais do que uma franquia de longa duração, Pilotwings é lembrado como um dos exemplos mais claros do design de voo baseado em habilidade da Nintendo, equilibrando desafios técnicos com um tom descontraído e divertido.</CustomColDescription>
+
+<CustomColDescription lang="de">Pilotwings ist Nintendos Flugsimulationsreihe rund um Leichtflugzeuge, Fallschirmspringen, Jetpacks und andere Flugprüfungen, wobei der Schwerpunkt stärker auf Präzision, Punktesystem und freiem Fliegen als auf Kampf liegt. Sie begann mit Pilotwings (1990, SNES), einem der frühen Vorzeigetitel des Systems dank seines Einsatzes von Mode 7, und kehrte mit Pilotwings 64 (1996, Nintendo 64) zurück, das die Formel mit vollständig 3D-Umgebungen und einem offeneren Fluggefühl erweiterte.
+
+Die Reihe blieb klein, aber unverwechselbar, und erschien später erneut mit Pilotwings Resort (2011, Nintendo 3DS), das über Wuhu Island aus Wii Sports Resort angesiedelt ist. Mehr als eine langlebige Franchise wird Pilotwings als eines der klarsten Beispiele für fähigkeitsbasiertes Flugdesign bei Nintendo erinnert, das technische Herausforderungen mit einem entspannten, spielerischen Ton verbindet.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pilotwings - это серия авиационных симуляторов Nintendo, построенная вокруг лёгких самолётов, прыжков с парашютом, джетпаков и других воздушных испытаний, где упор сделан скорее на точность, набор очков и свободный полёт, чем на бой. Она началась с Pilotwings (1990, SNES), одной из ранних демонстрационных игр системы благодаря использованию Mode 7, а затем вернулась в Pilotwings 64 (1996, Nintendo 64), расширив формулу за счёт полностью трёхмерных окружений и более открытого ощущения полёта.
+
+Серия осталась небольшой, но самобытной, а позже вернулась с Pilotwings Resort (2011, Nintendo 3DS), действие которой разворачивается над Wuhu Island из Wii Sports Resort. Больше чем долгоживущая франшиза, Pilotwings помнят как один из самых ясных примеров игрового дизайна Nintendo, основанного на навыке пилотирования, где технические испытания сочетаются с расслабленным и игровым тоном.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pilotwings to seria symulatorów lotu od Nintendo, zbudowana wokół lekkich samolotów, skoków spadochronowych, jetpacków i innych prób powietrznych, kładąca większy nacisk na precyzję, zdobywanie punktów i swobodne latanie niż na walkę. Zaczęła się od Pilotwings (1990, SNES), jednej z wczesnych gier pokazowych systemu dzięki wykorzystaniu Mode 7, a później wróciła w Pilotwings 64 (1996, Nintendo 64), rozwijając formułę o w pełni trójwymiarowe środowiska i bardziej otwarte poczucie lotu.
+
+Seria pozostała niewielka, ale charakterystyczna, i później powróciła jako Pilotwings Resort (2011, Nintendo 3DS), osadzone nad Wuhu Island z Wii Sports Resort. Bardziej niż długowieczną franczyzę, Pilotwings pamięta się jako jeden z najczytelniejszych przykładów projektowania rozgrywki lotniczej opartej na umiejętnościach w katalogu Nintendo, łączący techniczne wyzwania z lekkim, swobodnym tonem.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pilotwingsは、軽飛行機、スカイダイビング、ジェットパックなどの飛行課題を中心にしたNintendoのフライトシミュレーションシリーズで、戦闘よりも精密な操作、スコア、自由な飛行感覚に重きを置いています。シリーズはPilotwings (1990, SNES)から始まり、Mode 7を活かした初期の代表作のひとつとなりました。その後、Pilotwings 64 (1996, Nintendo 64)で再登場し、完全な3D空間とより開放的な飛行感覚でシリーズを広げました。
+
+シリーズは大きくは広がりませんでしたが個性は強く、その後Pilotwings Resort (2011, Nintendo 3DS)として再登場しました。舞台はWii Sports ResortのWuhu Islandです。長期シリーズというより、PilotwingsはNintendo作品の中でも操縦技術そのものを遊びにした代表例として記憶されており、技術的な課題とリラックスした軽やかな雰囲気を両立しています。</CustomColDescription>
+
+</variables>
+</theme>

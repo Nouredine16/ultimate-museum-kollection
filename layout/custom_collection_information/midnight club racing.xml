@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Midnight Club</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Rockstar Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Midnight Club is an arcade street-racing series built around open-city courses, high-speed checkpoints, aggressive traffic dodging, and a strong customization culture rather than realistic simulation. Developed by Rockstar San Diego, it became one of Rockstar's defining racing brands through its focus on urban night racing, licensed cars, and fast open-map competition.
+
+Key titles include Midnight Club: Street Racing (2000, PS2 / Game Boy Advance), Midnight Club II (2003, PS2 / Xbox / Windows), Midnight Club 3: DUB Edition (2005, PS2 / Xbox / PSP), and Midnight Club: Los Angeles (2008, PS3 / Xbox 360 / PSP as L.A. Remix). The series is especially associated with its open-world race design and its shift toward licensed vehicles and deeper customization in Midnight Club 3 and Midnight Club: Los Angeles.</CustomColDescription>
+
+<CustomColDescription lang="fr">Midnight Club est une série de course urbaine arcade construite autour de circuits en ville ouverts, de checkpoints à haute vitesse, d'esquives agressives dans la circulation, et d'une forte culture de la personnalisation plutôt que d'une simulation réaliste. Développée par Rockstar San Diego, elle est devenue l'une des grandes marques de course de Rockstar grâce à son accent sur les courses nocturnes urbaines, les voitures sous licence et la compétition rapide sur cartes ouvertes.
+
+Parmi les titres marquants figurent Midnight Club: Street Racing (2000, PS2 / Game Boy Advance), Midnight Club II (2003, PS2 / Xbox / Windows), Midnight Club 3: DUB Edition (2005, PS2 / Xbox / PSP), et Midnight Club: Los Angeles (2008, PS3 / Xbox 360 / PSP en tant que L.A. Remix). La série reste particulièrement associée à son design de course en monde ouvert et à son évolution vers des véhicules sous licence et une personnalisation plus poussée dans Midnight Club 3 et Midnight Club: Los Angeles.</CustomColDescription>
+
+<CustomColDescription lang="es">Midnight Club es una serie de carreras callejeras arcade construida alrededor de circuitos urbanos abiertos, checkpoints a gran velocidad, esquivas agresivas entre el tráfico y una fuerte cultura de personalización más que de simulación realista. Desarrollada por Rockstar San Diego, se convirtió en una de las marcas de conducción más importantes de Rockstar gracias a su enfoque en las carreras nocturnas urbanas, los coches con licencia y la competición rápida en mapas abiertos.
+
+Entre los títulos clave están Midnight Club: Street Racing (2000, PS2 / Game Boy Advance), Midnight Club II (2003, PS2 / Xbox / Windows), Midnight Club 3: DUB Edition (2005, PS2 / Xbox / PSP), y Midnight Club: Los Angeles (2008, PS3 / Xbox 360 / PSP como L.A. Remix). La serie está especialmente asociada a su diseño de carreras en mundo abierto y a su paso hacia vehículos con licencia y una personalización más profunda en Midnight Club 3 y Midnight Club: Los Angeles.</CustomColDescription>
+
+<CustomColDescription lang="it">Midnight Club è una serie arcade di corse su strada costruita attorno a percorsi cittadini aperti, checkpoint ad alta velocità, schivate aggressive nel traffico e una forte cultura della personalizzazione più che della simulazione realistica. Sviluppata da Rockstar San Diego, è diventata uno dei marchi di guida più importanti di Rockstar grazie alla sua attenzione alle corse urbane notturne, alle auto con licenza e alla competizione veloce su mappe aperte.
+
+Tra i titoli principali ci sono Midnight Club: Street Racing (2000, PS2 / Game Boy Advance), Midnight Club II (2003, PS2 / Xbox / Windows), Midnight Club 3: DUB Edition (2005, PS2 / Xbox / PSP), e Midnight Club: Los Angeles (2008, PS3 / Xbox 360 / PSP come L.A. Remix). La serie è particolarmente associata al suo design di gara open-world e al passaggio verso veicoli con licenza e una personalizzazione più profonda in Midnight Club 3 e Midnight Club: Los Angeles.</CustomColDescription>
+
+<CustomColDescription lang="pt">Midnight Club é uma série arcade de corridas de rua construída em torno de percursos urbanos abertos, checkpoints a alta velocidade, desvios agressivos no trânsito e uma forte cultura de personalização em vez de simulação realista. Desenvolvida pela Rockstar San Diego, tornou-se uma das marcas de corridas mais importantes da Rockstar graças ao seu foco em corridas urbanas noturnas, carros licenciados e competição rápida em mapas abertos.
+
+Os títulos principais incluem Midnight Club: Street Racing (2000, PS2 / Game Boy Advance), Midnight Club II (2003, PS2 / Xbox / Windows), Midnight Club 3: DUB Edition (2005, PS2 / Xbox / PSP), e Midnight Club: Los Angeles (2008, PS3 / Xbox 360 / PSP como L.A. Remix). A série está especialmente associada ao seu design de corridas em mundo aberto e à sua mudança para veículos licenciados e personalização mais profunda em Midnight Club 3 e Midnight Club: Los Angeles.</CustomColDescription>
+
+<CustomColDescription lang="de">Midnight Club ist eine Arcade-Street-Racing-Reihe, die auf offene Stadtkurse, Hochgeschwindigkeits-Checkpoints, aggressives Ausweichen im Verkehr und eine starke Tuning-Kultur statt auf realistische Simulation setzt. Entwickelt von Rockstar San Diego, wurde sie durch ihren Fokus auf urbane Nachtrennen, lizenzierte Fahrzeuge und schnelle Konkurrenz auf offenen Karten zu einer der prägenden Rennspielmarken von Rockstar.
+
+Zu den wichtigsten Titeln zählen Midnight Club: Street Racing (2000, PS2 / Game Boy Advance), Midnight Club II (2003, PS2 / Xbox / Windows), Midnight Club 3: DUB Edition (2005, PS2 / Xbox / PSP) und Midnight Club: Los Angeles (2008, PS3 / Xbox 360 / PSP als L.A. Remix). Die Reihe wird besonders mit ihrem Open-World-Renndesign sowie dem Wandel hin zu lizenzierten Fahrzeugen und tiefergehender Anpassung in Midnight Club 3 und Midnight Club: Los Angeles verbunden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Midnight Club - это аркадная серия уличных гонок, построенная вокруг открытых городских трасс, скоростных checkpoint'ов, агрессивного маневрирования в потоке и сильной культуры кастомизации, а не реалистичной симуляции. Разработанная Rockstar San Diego, она стала одной из ключевых гоночных марок Rockstar благодаря своему акценту на ночные городские заезды, лицензированные автомобили и быструю конкуренцию на открытых картах.
+
+К ключевым играм относятся Midnight Club: Street Racing (2000, PS2 / Game Boy Advance), Midnight Club II (2003, PS2 / Xbox / Windows), Midnight Club 3: DUB Edition (2005, PS2 / Xbox / PSP), и Midnight Club: Los Angeles (2008, PS3 / Xbox 360 / PSP в версии L.A. Remix). Серия особенно известна своим open-world дизайном гонок и переходом к лицензированным автомобилям и более глубокой кастомизации в Midnight Club 3 и Midnight Club: Los Angeles.</CustomColDescription>
+
+<CustomColDescription lang="pl">Midnight Club to arcade'owa seria wyścigów ulicznych oparta na otwartych miejskich trasach, szybkich checkpointach, agresywnym omijaniu ruchu i silnej kulturze personalizacji zamiast realistycznej symulacji. Stworzona przez Rockstar San Diego, stała się jedną z najważniejszych marek wyścigowych Rockstar dzięki naciskowi na nocne miejskie wyścigi, licencjonowane samochody i szybką rywalizację na otwartych mapach.
+
+Do kluczowych tytułów należą Midnight Club: Street Racing (2000, PS2 / Game Boy Advance), Midnight Club II (2003, PS2 / Xbox / Windows), Midnight Club 3: DUB Edition (2005, PS2 / Xbox / PSP), oraz Midnight Club: Los Angeles (2008, PS3 / Xbox 360 / PSP jako L.A. Remix). Seria jest szczególnie kojarzona ze swoim otwartym projektem wyścigów oraz zwrotem w stronę licencjonowanych pojazdów i głębszej personalizacji w Midnight Club 3 i Midnight Club: Los Angeles.</CustomColDescription>
+
+<CustomColDescription lang="ja">Midnight Clubは、リアル志向のシミュレーションではなく、開かれた都市コース、高速チェックポイント、激しい交通回避、そして強いカスタマイズ文化を軸にしたアーケード系ストリートレースシリーズです。Rockstar San Diegoが開発し、都市の夜間レース、ライセンス車両、そしてオープンマップでの高速競争によって、Rockstarを代表するレースブランドのひとつになりました。
+
+主な作品には、Midnight Club: Street Racing (2000, PS2 / Game Boy Advance)、Midnight Club II (2003, PS2 / Xbox / Windows)、Midnight Club 3: DUB Edition (2005, PS2 / Xbox / PSP)、そしてMidnight Club: Los Angeles (2008, PS3 / Xbox 360 / PSP as L.A. Remix) があります。シリーズは特に、オープンワールド型のレース設計と、Midnight Club 3およびMidnight Club: Los Angelesで進んだライセンス車両とより深いカスタマイズで知られています。</CustomColDescription>
+
+</variables>
+</theme>

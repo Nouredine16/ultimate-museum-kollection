@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Outlaws</CustomColName>
+
+<CustomColReleaseDate>1997</CustomColReleaseDate>
+
+<CustomColManufacturer>LucasArts</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Outlaws is a western first-person shooter line built around gunfights, cinematic storytelling, and old west atmosphere rather than a broad multi-game franchise. Created by LucasArts, it became especially known for its stylized cutscenes, orchestral soundtrack, and cult status, with the original game standing far above any later revival or add-on material in importance.
+
+Its core releases are Outlaws (1997, Windows), Outlaws: Handful of Missions (1998, Windows), and the later Outlaws + Handful of Missions remaster (2025, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). The 1997 original remains the clear landmark of the name, while Handful of Missions is better understood as an expansion than as the base of a larger continuing series.</CustomColDescription>
+
+<CustomColDescription lang="fr">Outlaws est une série de western à la première personne construite autour des fusillades, d’une mise en scène cinématographique, et d’une ambiance de far west plutôt qu’autour d’une large franchise à plusieurs jeux. Créée par LucasArts, elle reste surtout connue pour ses cinématiques stylisées, sa bande-son orchestrale, et son statut culte, le jeu d’origine dominant très nettement toute relance ou contenu additionnel ultérieur en importance.
+
+Ses sorties centrales sont Outlaws (1997, Windows), Outlaws: Handful of Missions (1998, Windows), et le remaster plus tardif Outlaws + Handful of Missions (2025, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). L’épisode original de 1997 reste le repère central du nom, tandis que Handful of Missions se comprend mieux comme une extension que comme la base d’une série plus large et continue.</CustomColDescription>
+
+<CustomColDescription lang="es">Outlaws es una serie de shooter western en primera persona construida en torno a tiroteos, narrativa cinematográfica y atmósfera del viejo oeste más que a una amplia franquicia de varios juegos. Creada por LucasArts, se hizo especialmente conocida por sus escenas estilizadas, su banda sonora orquestal y su condición de juego de culto, con el original muy por encima de cualquier regreso o material adicional posterior en importancia.
+
+Sus lanzamientos centrales son Outlaws (1997, Windows), Outlaws: Handful of Missions (1998, Windows), y el remaster posterior Outlaws + Handful of Missions (2025, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). El original de 1997 sigue siendo el gran punto de referencia del nombre, mientras que Handful of Missions se entiende mejor como una expansión que como la base de una serie más amplia y continuada.</CustomColDescription>
+
+<CustomColDescription lang="it">Outlaws è una serie western sparatutto in prima persona costruita attorno a sparatorie, narrazione cinematografica e atmosfera da vecchio west più che a una grande franchise composta da molti giochi. Creata da LucasArts, è rimasta soprattutto nota per le sue sequenze stilizzate, la colonna sonora orchestrale e il suo status di cult, con il gioco originale nettamente più importante di qualsiasi ritorno o contenuto aggiuntivo successivo.
+
+Le sue uscite centrali sono Outlaws (1997, Windows), Outlaws: Handful of Missions (1998, Windows), e il remaster successivo Outlaws + Handful of Missions (2025, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). L’originale del 1997 resta il punto di riferimento centrale del nome, mentre Handful of Missions va inteso meglio come un’espansione che come la base di una serie più ampia e continuativa.</CustomColDescription>
+
+<CustomColDescription lang="pt">Outlaws é uma série western de tiro na primeira pessoa construída em torno de tiroteios, narrativa cinematográfica e atmosfera de velho oeste, mais do que de uma grande franquia com vários jogos. Criada pela LucasArts, ficou especialmente conhecida pelas suas cenas estilizadas, pela banda sonora orquestral e pelo seu estatuto de culto, com o jogo original muito acima de qualquer regresso posterior ou conteúdo adicional em importância.
+
+Os seus lançamentos centrais são Outlaws (1997, Windows), Outlaws: Handful of Missions (1998, Windows), e o remaster posterior Outlaws + Handful of Missions (2025, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). O original de 1997 continua a ser a grande referência do nome, enquanto Handful of Missions é melhor entendido como uma expansão do que como a base de uma série maior e contínua.</CustomColDescription>
+
+<CustomColDescription lang="de">Outlaws ist eine Western-Ego-Shooter-Reihe, die auf Schießereien, filmisches Erzählen und Old-West-Atmosphäre statt auf eine breite Mehrspiel-Franchise setzt. Entwickelt von LucasArts, wurde sie besonders für ihre stilisierten Zwischensequenzen, ihren orchestralen Soundtrack und ihren Kultstatus bekannt, wobei das Originalspiel in seiner Bedeutung klar über allen späteren Wiederbelebungen oder Zusatzinhalten steht.
+
+Zu ihren zentralen Veröffentlichungen gehören Outlaws (1997, Windows), Outlaws: Handful of Missions (1998, Windows) und das spätere Remaster Outlaws + Handful of Missions (2025, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). Das Original von 1997 bleibt der klare Bezugspunkt des Namens, während Handful of Missions besser als Erweiterung denn als Grundlage einer größeren fortlaufenden Reihe zu verstehen ist.</CustomColDescription>
+
+<CustomColDescription lang="ru">Outlaws - это вестерн-шутер от первого лица, построенный вокруг перестрелок, кинематографичного повествования и атмосферы дикого запада, а не вокруг широкой многосерийной франшизы. Созданная LucasArts, игра особенно запомнилась своими стилизованными роликами, оркестровым саундтреком и культовым статусом, причём оригинал по значимости заметно превосходит любые более поздние возвращения или дополнительные материалы.
+
+Её основные выпуски - Outlaws (1997, Windows), Outlaws: Handful of Missions (1998, Windows), и более поздний ремастер Outlaws + Handful of Missions (2025, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). Оригинал 1997 года остаётся главным ориентиром для этого названия, тогда как Handful of Missions правильнее понимать как дополнение, а не как основу более крупной продолжающейся серии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Outlaws to westernowy shooter pierwszoosobowy oparty na strzelaninach, filmowej narracji i atmosferze dzikiego zachodu zamiast na szerokiej wielogrowej franczyzie. Stworzona przez LucasArts, seria jest szczególnie pamiętana za stylizowane przerywniki, orkiestrową ścieżkę dźwiękową i status gry kultowej, przy czym oryginał zdecydowanie przewyższa znaczeniem wszelkie późniejsze powroty czy dodatkowe materiały.
+
+Jej główne wydania to Outlaws (1997, Windows), Outlaws: Handful of Missions (1998, Windows), oraz późniejszy remaster Outlaws + Handful of Missions (2025, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows). Oryginał z 1997 roku pozostaje głównym punktem odniesienia dla tej nazwy, podczas gdy Handful of Missions lepiej rozumieć jako rozszerzenie niż jako podstawę większej, kontynuowanej serii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Outlawsは、幅広いマルチゲームフランチャイズというより、銃撃戦、シネマティックな物語演出、そして西部劇らしい空気を軸にしたウエスタン系一人称シューティング作品群です。LucasArtsによって生み出され、スタイリッシュなカットシーン、オーケストラ音楽、そしてカルト的人気で特に知られるようになりましたが、その中心はあくまでオリジナル作品であり、後年の復活作や追加要素よりもはるかに重要な存在です。
+
+中心となる作品は、Outlaws (1997, Windows)、Outlaws: Handful of Missions (1998, Windows)、そして後年のリマスター版である Outlaws + Handful of Missions (2025, PS4 / PS5 / Xbox One / Xbox Series X|S / Switch / Windows) です。1997年のオリジナルがこの名前の決定的な代表作であり、Handful of Missionsは大きな継続シリーズの土台というより、拡張作として理解するのが適切です。</CustomColDescription>
+
+</variables>
+</theme>

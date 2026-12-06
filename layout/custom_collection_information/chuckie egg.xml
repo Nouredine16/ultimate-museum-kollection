@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Chuckie Egg</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>A&amp;F Software</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Chuckie Egg is a platform game family launched by A&amp;F Software in 1983. It became one of the best-known British microcomputer platform games of its time through its fast single-screen action, ladders, platforms, and egg-collecting gameplay.
+
+The series began with Chuckie Egg on systems such as ZX Spectrum, Commodore 64, Amstrad CPC, BBC Micro, Dragon 32, and TRS-80 Color Computer, then continued with Chuckie Egg 2 in 1985 on ZX Spectrum, Commodore 64, and Amstrad CPC, later also Amiga and Atari ST. The original remains the key entry, while Chuckie Egg 2 expanded the formula into a much larger multi-screen adventure.</CustomColDescription>
+
+<CustomColDescription lang="pl">Chuckie Egg to rodzina gier platformowych zapoczątkowana przez A&amp;F Software w 1983 roku. Stała się jedną z najbardziej znanych brytyjskich platformówek na mikrokomputery swoich czasów dzięki szybkiej akcji na pojedynczych ekranach, drabinom, platformom i zbieraniu jajek.
+
+Seria zaczęła się od Chuckie Egg na takich systemach jak ZX Spectrum, Commodore 64, Amstrad CPC, BBC Micro, Dragon 32 i TRS-80 Color Computer, a następnie była kontynuowana przez Chuckie Egg 2 w 1985 roku na ZX Spectrum, Commodore 64 i Amstrad CPC, później także na Amidze i Atari ST. Oryginał pozostaje najważniejszą odsłoną, podczas gdy Chuckie Egg 2 rozwinęło formułę w znacznie większą przygodę na wielu ekranach.</CustomColDescription>
+
+<CustomColDescription lang="ru">Chuckie Egg - это семейство платформенных игр, начатое A&amp;F Software в 1983 году. Оно стало одной из самых известных британских платформенных серий для микрокомпьютеров своего времени благодаря быстрому действию на отдельных экранах, лестницам, платформам и сбору яиц.
+
+Серия началась с Chuckie Egg на таких системах, как ZX Spectrum, Commodore 64, Amstrad CPC, BBC Micro, Dragon 32 и TRS-80 Color Computer, а затем продолжилась Chuckie Egg 2 в 1985 году на ZX Spectrum, Commodore 64 и Amstrad CPC, позже также на Amiga и Atari ST. Оригинальная игра остаётся ключевой частью серии, тогда как Chuckie Egg 2 расширила формулу до гораздо более крупного многоэкранного приключения.</CustomColDescription>
+
+<CustomColDescription lang="es">Chuckie Egg es una familia de juegos de plataformas lanzada por A&amp;F Software en 1983. Se convirtió en uno de los juegos de plataformas para microordenadores británicos más conocidos de su época gracias a su rápida acción de pantalla fija, sus escaleras, plataformas y mecánicas de recoger huevos.
+
+La serie comenzó con Chuckie Egg en sistemas como ZX Spectrum, Commodore 64, Amstrad CPC, BBC Micro, Dragon 32 y TRS-80 Color Computer, y continuó con Chuckie Egg 2 en 1985 en ZX Spectrum, Commodore 64 y Amstrad CPC, más tarde también en Amiga y Atari ST. El original sigue siendo la entrega clave, mientras que Chuckie Egg 2 amplió la fórmula hacia una aventura mucho mayor y de múltiples pantallas.</CustomColDescription>
+
+<CustomColDescription lang="de">Chuckie Egg ist eine Plattformspiel-Reihe, die 1983 von A&amp;F Software gestartet wurde. Sie wurde durch ihre schnelle Einzelbildschirm-Action, Leitern, Plattformen und das Einsammeln von Eiern zu einem der bekanntesten britischen Mikrocomputer-Plattformspiele ihrer Zeit.
+
+Die Reihe begann mit Chuckie Egg auf Systemen wie ZX Spectrum, Commodore 64, Amstrad CPC, BBC Micro, Dragon 32 und TRS-80 Color Computer und wurde dann 1985 mit Chuckie Egg 2 auf ZX Spectrum, Commodore 64 und Amstrad CPC fortgesetzt, später auch auf Amiga und Atari ST. Das Original bleibt der wichtigste Teil, während Chuckie Egg 2 die Formel zu einem deutlich größeren Mehrbildschirm-Abenteuer ausbaute.</CustomColDescription>
+
+<CustomColDescription lang="fr">Chuckie Egg est une famille de jeux de plateforme lancée par A&amp;F Software en 1983. Elle est devenue l’un des jeux de plateforme britanniques pour micro-ordinateurs les plus connus de son époque grâce à son action rapide sur écran fixe, ses échelles, ses plateformes et son gameplay de collecte d’œufs.
+
+La série débute avec Chuckie Egg sur des systèmes comme le ZX Spectrum, le Commodore 64, l’Amstrad CPC, le BBC Micro, le Dragon 32 et le TRS-80 Color Computer, puis continue avec Chuckie Egg 2 en 1985 sur ZX Spectrum, Commodore 64 et Amstrad CPC, puis plus tard sur Amiga et Atari ST. L’original reste l’épisode clé, tandis que Chuckie Egg 2 élargit la formule en une aventure multi-écrans beaucoup plus vaste.</CustomColDescription>
+
+<CustomColDescription lang="it">Chuckie Egg è una famiglia di giochi platform lanciata da A&amp;F Software nel 1983. Divenne una delle piattaforme britanniche per microcomputer più note del suo tempo grazie alla sua veloce azione a schermata singola, alle scale, alle piattaforme e al gameplay basato sulla raccolta di uova.
+
+La serie iniziò con Chuckie Egg su sistemi come ZX Spectrum, Commodore 64, Amstrad CPC, BBC Micro, Dragon 32 e TRS-80 Color Computer, per poi continuare con Chuckie Egg 2 nel 1985 su ZX Spectrum, Commodore 64 e Amstrad CPC, più tardi anche su Amiga e Atari ST. L’originale resta il capitolo chiave, mentre Chuckie Egg 2 ampliò la formula in un’avventura multi-schermo molto più vasta.</CustomColDescription>
+
+<CustomColDescription lang="pt">Chuckie Egg é uma família de jogos de plataformas lançada pela A&amp;F Software em 1983. Tornou-se um dos jogos de plataformas britânicos para microcomputadores mais conhecidos da sua época graças à sua ação rápida em ecrã fixo, escadas, plataformas e mecânicas de recolha de ovos.
+
+A série começou com Chuckie Egg em sistemas como ZX Spectrum, Commodore 64, Amstrad CPC, BBC Micro, Dragon 32 e TRS-80 Color Computer, e continuou com Chuckie Egg 2 em 1985 no ZX Spectrum, Commodore 64 e Amstrad CPC, mais tarde também em Amiga e Atari ST. O original continua a ser a entrada-chave, enquanto Chuckie Egg 2 expandiu a fórmula para uma aventura multi-ecrã muito maior.</CustomColDescription>
+
+<CustomColDescription lang="nl">Chuckie Egg is een platformgamereeks die in 1983 door A&amp;F Software werd gelanceerd. De reeks groeide uit tot een van de bekendste Britse microcomputerplatformspellen van haar tijd dankzij snelle actie op één scherm, ladders, platformen en gameplay rond het verzamelen van eieren.
+
+De reeks begon met Chuckie Egg op systemen zoals ZX Spectrum, Commodore 64, Amstrad CPC, BBC Micro, Dragon 32 en TRS-80 Color Computer, en ging daarna verder met Chuckie Egg 2 in 1985 op ZX Spectrum, Commodore 64 en Amstrad CPC, later ook op Amiga en Atari ST. Het origineel blijft de belangrijkste titel, terwijl Chuckie Egg 2 de formule uitbreidde tot een veel groter avontuur over meerdere schermen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Chuckie Eggは、1983年にA&amp;F Softwareが始めたプラットフォームゲームシリーズです。固定画面の素早いアクション、はしご、足場、そして卵を集めるゲーム性によって、当時を代表するイギリス製マイクロコンピュータ向けプラットフォーム作品のひとつになりました。
+
+シリーズはZX Spectrum、Commodore 64、Amstrad CPC、BBC Micro、Dragon 32、TRS-80 Color ComputerのChuckie Eggから始まり、その後1985年にZX Spectrum、Commodore 64、Amstrad CPC向けのChuckie Egg 2へと続き、のちにはAmigaとAtari STにも展開されました。初代作品はいまもシリーズの中心作であり、Chuckie Egg 2はその内容をはるかに大きなマルチスクリーン型アドベンチャーへ広げました。</CustomColDescription>
+
+</variables>
+</theme>

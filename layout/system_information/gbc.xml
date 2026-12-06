@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The Game Boy Color (commonly abbreviated as GBC) is a handheld game console, manufactured by Nintendo, which was released in Japan on October 21, 1998 and to international markets that November. It is the successor to the original Game Boy and is part of the Game Boy family.
+
+The GBC features a color screen rather than monochrome, but it is not backlit. It is slightly thicker and taller and features a slightly smaller screen than the Game Boy Pocket, its immediate predecessor in the Game Boy line. As with the original Game Boy, it has a custom 8-bit processor made by Sharp that is considered a hybrid between the Intel 8080 and the Zilog Z80. The American English spelling of the system's name, Game Boy Color, remains consistent throughout the world.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Game Boy Color (jap. ゲームボーイカラー Gēmu Bōi Karā, w skrócie GBC) – przenośna konsola gier wideo wyprodukowana i wydana w 1998 roku przez Nintendo, będąca następcą konsoli Game Boy. Nowością w stosunku do poprzednika było wprowadzenie kolorowego wyświetlacza oraz portu podczerwieni. Najlepiej sprzedającą się grą na konsolę była Pokémon Gold i Silver.
+
+Dane techniczne:
+Game Boy Color z podłączonym Pikachu Link Cable
+procesor 8-bitowy Z80, działający w trybie prędkości pojedynczej (4 MHz) i podwójnej (8 MHz), RAM 32 KB + 96 KB VRAM + 256 KB WRAM, dźwięk 4 kanałowy FM stereo, wyświetlacz ciekłokrystaliczny, 160 × 144 pikseli, produkowany przez Sharp Corporation, paletę 32768 kolorów (w tym do 56 kolorów jednocześnie na ekranie). Waży 138 gramów i jest zasilany przez 2 baterie AA o żywotności do 10 godzin.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Портативная игровая система, наследница Game Boy, выпущенная компанией Nintendo 21 октября 1998 года в Японии, в ноябре 1998 года в Северной Америке и в 1999 году в Европе.
+
+Игровая консоль оснащалась ЖК-дисплеем с цветовой гаммой, сравнимой с NES. Для системы вышло более 700 игр в различных жанрах (аркады, RPG, стратегии, симуляторы, спортивные игры), большую долю игр составляли игры про вселенную покемонов (Pokemon). Также выходили игры в самых неожиданных для портативной консоли жанрах, например, в жанре Survival Horror (Alone in the Dark: The New Nightmare и Resident Evil Gaiden).
+
+Спад продаж Game Boy Color наступил в начале 2001 года, когда Nintendo выпустила новую версию Game Boy — Game Boy Advance.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">La Game Boy Color (comúnmente abreviada como GBC) es una videoconsola portátil, fabricada por Nintendo, que salió a la venta en Japón el 21 de octubre de 1998 y en los mercados internacionales en noviembre. Es la sucesora de la Game Boy original y forma parte de la familia Game Boy.
+
+La GBC tiene una pantalla en color en lugar de monocroma, pero no está retroiluminada. Es ligeramente más gruesa y alta, y tiene una pantalla algo más pequeña que la Game Boy Pocket, su predecesora inmediata en la línea Game Boy. Al igual que la Game Boy original, tiene un procesador de 8 bits personalizado fabricado por Sharp que se considera un híbrido entre el 8080 de Intel y el Z80 de Zilog. La grafía en inglés americano del nombre del sistema, Game Boy Color, se mantiene en todo el mundo.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der Game Boy Color (üblicherweise als GBC abgekürzt) ist eine von Nintendo hergestellte Handheld-Spielkonsole, die am 21. Oktober 1998 in Japan und im November 1998 auf internationalen Märkten veröffentlicht wurde. Er ist der Nachfolger des ursprünglichen Game Boy und gehört zur Game Boy Familie.
+
+Der GBC verfügt über einen Farbbildschirm anstelle eines Monochrombildschirms, der jedoch nicht hintergrundbeleuchtet ist. Er ist etwas dicker und höher und hat einen etwas kleineren Bildschirm als der Game Boy Pocket, sein unmittelbarer Vorgänger in der Game Boy-Reihe. Wie der ursprüngliche Game Boy verfügt er über einen speziellen 8-Bit-Prozessor von Sharp, der als eine Mischung aus dem Intel 8080 und dem Zilog Z80 angesehen wird. Die amerikanisch-englische Schreibweise des Systemnamens, Game Boy Color, wird weltweit beibehalten.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">La Game Boy Color (communément abrégée en GBC) est une console de jeu portable, fabriquée par Nintendo, qui a été lancée au Japon le 21 octobre 1998 et sur les marchés internationaux en novembre de la même année. Elle succède à la Game Boy originale et fait partie de la famille Game Boy.
+
+La GBC est dotée d'un écran couleur plutôt que monochrome, mais il n'est pas rétroéclairé. Elle est légèrement plus épaisse et plus grande, et son écran est légèrement plus petit que celui de la Game Boy Pocket, son prédécesseur immédiat dans la gamme Game Boy. Comme la Game Boy originale, elle est équipée d'un processeur 8 bits personnalisé fabriqué par Sharp, considéré comme un hybride entre l'Intel 8080 et le Zilog Z80. L'orthographe américaine du nom du système, Game Boy Color, reste inchangée dans le monde entier.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il Game Boy Color (comunemente abbreviato in GBC) è una console portatile per videogiochi, prodotta da Nintendo, uscita in Giappone il 21 ottobre 1998 e sui mercati internazionali nel novembre dello stesso anno. È il successore del Game Boy originale e fa parte della famiglia Game Boy.
+
+Il GBC ha uno schermo a colori anziché monocromatico, ma non è retroilluminato. È leggermente più spesso e più alto e ha uno schermo leggermente più piccolo del Game Boy Pocket, il suo immediato predecessore nella linea Game Boy. Come il Game Boy originale, è dotato di un processore personalizzato a 8 bit prodotto da Sharp, considerato un ibrido tra l'Intel 8080 e lo Zilog Z80. L'ortografia americana del nome del sistema, Game Boy Color, rimane costante in tutto il mondo.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">Game Boy Color (jap. ゲームボーイカラー Gēmu Bōi Karā, abreviado como GBC) - um console portátil de videogame produzido e lançado em 1998 pela Nintendo, sendo o sucessor do console Game Boy. Uma novidade em relação ao seu antecessor foi a introdução de um display colorido e uma porta de infravermelho. O jogo mais vendido para o console foi Pokémon Gold e Silver.
+
+Especificações:
+Game Boy Color com cabo de link Pikachu conectado
+processador Z80 de 8 bits, operando em modo de velocidade única (4 MHz) e dupla (8 MHz), RAM 32 KB + 96 KB VRAM + 256 KB WRAM, som estéreo FM de 4 canais, display de cristal líquido, 160 × 144 pixels, fabricado pela Sharp Corporation, paleta de 32768 cores (incluindo até 56 cores simultaneamente na tela). Pesa 138 gramas e é alimentado por 2 pilhas AA com duração de até 10 horas.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De Game Boy Color (ゲームボーイカラー), afgekort GBC, is de opvolger van de Game Boy. Het heeft een kleurenscherm dat slechts iets groter is dan dat van de GB. De processor is echter twee keer zo snel en het geheugen twee keer zo groot. Hij is compatibel met alle GB-spellen van de eerste generatie.</SystemDescription>
+
+<!-- ca -->
+<SystemDescription lang="ca">La Game Boy Color va ser llançada per Nintendo el 1998 com una actualització de la Game Boy original. La consola presentava una pantalla en color. També incloïa una major potència de processament que permetia una millor qualitat sonora en els jocs. 
+
+A més, era compatible amb els jocs de la Game Boy originals, el que la va convertir en una opció molt atractiva. La Game Boy Color va tenir una àmplia biblioteca de jocs, que incloïa títols de franquícies populars com Super Mario, Pokémon i The Legend of Zelda.</SystemDescription>
+
+<!-- eu -->
+<SystemDescription lang="eu">Game Boy Color Nintendo-k 1998an bikoitza, Game Boy originalaren bertsio berritzailea, bultzatu zen. Konsoleak kolorezko pantaila du, prozesamendu boteretsuagoa ere bai, jokoetan audio kalitate hobea eskaintzeko. 
+
+Gainera, Game Boy originalen jokoekin ere bateragarria zen, horregatik aukera erakargarri bihurtu zen. Game Boy Colorek joko zabala izan zuen, Super Mario, Pokémon eta The Legend of Zeldaren franquizia ezagunetako tituluak barne.</SystemDescription>
+
+<!-- Chinese -->
+<SystemDescription lang="zh">Game Boy Color于1998年由任天堂推出，是Game Boy的升级版本。该游戏机具有彩色屏幕，以及更强的处理能力，可以在游戏中提供更好的音质。此外，它还兼容原版Game Boy的游戏，使其成为一种非常有吸引力的选择。Game Boy Color有一个广泛的游戏库，包括Super Mario、精灵宝可梦和塞尔达传说等热门系列。</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">ニンテンドーは1998年にGame Boy ColorをGame Boyのアップグレードとして発売しました。このコンソールはカラーディスプレイを備えていました。また、より強力な処理能力を備え、ゲームの音質を向上させることができました。さらに、Game Boyのゲームと互換性があったため、非常に魅力的なオプションになりました。Game Boy Colorには、Super Mario、ポケモン、The Legend of Zeldaなどの人気のあるフランチャイズのタイトルを含む、広範なゲームライブラリがありました。</SystemDescription>
+
+</variables>
+</theme>

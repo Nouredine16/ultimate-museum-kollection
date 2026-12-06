@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Le Mans</CustomColName>
+
+<CustomColReleaseDate>1923</CustomColReleaseDate>
+
+<CustomColManufacturer>ACO</CustomColManufacturer>
+
+<CustomColRegion>fr</CustomColRegion>
+
+<CustomColDescription>Le Mans games were mostly separate adaptations of the 24-hour race rather than a long-running unified series, with the best-known titles being SEGA’s Le Mans 24 (1997) in arcades on Sega Model 3 and Le Mans 24 Hours / Test Drive Le Mans (1999) on PlayStation, Dreamcast, PC and later PS2. The license is mainly known in games for endurance racing, day-night transitions, licensed cars and the Circuit de la Sarthe.</CustomColDescription>
+
+<CustomColDescription lang="fr">Les jeux Le Mans furent surtout des adaptations séparées des 24 Heures plutôt qu’une série unifiée de longue durée, les titres les plus connus étant Le Mans 24 (1997) de SEGA en arcade sur Sega Model 3 et Le Mans 24 Hours / Test Drive Le Mans (1999) sur PlayStation, Dreamcast, PC puis PS2. La licence est surtout connue en jeu vidéo pour la course d’endurance, les transitions jour-nuit, les voitures sous licence et le Circuit de la Sarthe.</CustomColDescription>
+
+<CustomColDescription lang="es">Los juegos de Le Mans fueron sobre todo adaptaciones separadas de la carrera de 24 horas más que una serie unificada de larga duración, siendo los títulos más conocidos Le Mans 24 (1997) de SEGA en arcades sobre Sega Model 3 y Le Mans 24 Hours / Test Drive Le Mans (1999) en PlayStation, Dreamcast, PC y más tarde PS2. La licencia es conocida principalmente en videojuegos por las carreras de resistencia, las transiciones día-noche, los coches con licencia y el Circuit de la Sarthe.</CustomColDescription>
+
+<CustomColDescription lang="it">I giochi di Le Mans furono soprattutto adattamenti separati della corsa di 24 ore piuttosto che una serie unificata di lunga durata, con i titoli più noti rappresentati da Le Mans 24 (1997) di SEGA in arcade su Sega Model 3 e Le Mans 24 Hours / Test Drive Le Mans (1999) su PlayStation, Dreamcast, PC e poi PS2. La licenza è nota soprattutto nei videogiochi per le corse endurance, le transizioni giorno-notte, le auto con licenza e il Circuit de la Sarthe.</CustomColDescription>
+
+<CustomColDescription lang="pt">Os jogos de Le Mans foram principalmente adaptações separadas da corrida de 24 horas, e não uma série unificada de longa duração, com os títulos mais conhecidos sendo Le Mans 24 (1997) da SEGA nos arcades em Sega Model 3 e Le Mans 24 Hours / Test Drive Le Mans (1999) no PlayStation, Dreamcast, PC e mais tarde PS2. A licença é mais conhecida nos videogames por corridas de endurance, transições entre dia e noite, carros licenciados e o Circuit de la Sarthe.</CustomColDescription>
+
+<CustomColDescription lang="de">Die Le-Mans-Spiele waren meist eigenständige Umsetzungen des 24-Stunden-Rennens statt einer langfristig einheitlichen Reihe, wobei SEGAs Le Mans 24 (1997) in der Spielhalle auf Sega Model 3 und Le Mans 24 Hours / Test Drive Le Mans (1999) für PlayStation, Dreamcast, PC und später PS2 die bekanntesten Titel sind. Die Marke ist in Spielen vor allem für Langstreckenrennen, Tag-Nacht-Wechsel, lizenzierte Fahrzeuge und den Circuit de la Sarthe bekannt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Игры Le Mans в основном были отдельными адаптациями 24-часовой гонки, а не единой долгой серией, и самыми известными из них остаются аркадная Le Mans 24 (1997) от SEGA на Sega Model 3 и Le Mans 24 Hours / Test Drive Le Mans (1999) на PlayStation, Dreamcast, PC и позже PS2. Лицензия в играх прежде всего известна гонками на выносливость, сменой дня и ночи, лицензированными машинами и трассой Circuit de la Sarthe.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gry Le Mans były głównie oddzielnymi adaptacjami 24-godzinnego wyścigu, a nie jedną długą, spójną serią, przy czym najbardziej znane pozostają Le Mans 24 (1997) firmy SEGA w salonach arcade na Sega Model 3 oraz Le Mans 24 Hours / Test Drive Le Mans (1999) na PlayStation, Dreamcasta, PC i później PS2. Marka jest najbardziej znana w grach z wyścigów długodystansowych, przejść między dniem i nocą, licencjonowanych samochodów oraz toru Circuit de la Sarthe.</CustomColDescription>
+
+<CustomColDescription lang="ja">Le Mans のゲームは、長く続く統一シリーズというより、24 時間レースを題材にした個別作品として展開されており、代表作は Sega Model 3 のアーケード作品 Le Mans 24 (1997) と、PlayStation、Dreamcast、PC、のちに PS2 でも発売された Le Mans 24 Hours / Test Drive Le Mans (1999) です。このライセンスは、耐久レース、昼夜の変化、ライセンス車両、そして Circuit de la Sarthe を描く作品として主に知られています。</CustomColDescription>
+
+</variables>
+</theme>

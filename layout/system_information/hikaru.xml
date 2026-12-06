@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>jp</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>SEGA Hikaru is a high-end arcade system board developed by SEGA and used from 1999 to 2002. Built as a powerful successor to SEGA's late 1990s arcade hardware, it uses two Hitachi SH-4 CPUs, a SEGA custom 3D graphics engine and dual Yamaha AICA sound processors. The system was especially designed for advanced lighting effects, including Phong shading, which made it well suited to games with fire, water, reflections and large 3D environments.
+
+The Hikaru powered a small but impressive library, mostly made for dedicated arcade cabinets, including Brave Firefighters (1999), NASCAR Arcade (2000), Star Wars: Racer Arcade (2000), Air Trix (2001), Planet Harriers (2001), Cyber Troopers Virtual-On Force (2001) and Cyber Troopers Virtual-On Force Ver.7.7 (2002). Despite its visual strength, the board was expensive and short-lived, and SEGA moved toward more cost-effective platforms such as NAOMI 2 for its later arcade releases.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">SEGA Hikaru to wysokiej klasy płyta systemowa arcade opracowana przez SEGA i używana w latach 1999-2002. Stworzona jako potężny następca sprzętu arcade SEGA z końca lat 90., wykorzystuje dwa procesory Hitachi SH-4, niestandardowy silnik graficzny 3D SEGA oraz dwa procesory dźwiękowe Yamaha AICA. System został zaprojektowany szczególnie z myślą o zaawansowanych efektach oświetlenia, w tym cieniowaniu Phonga, dzięki czemu dobrze nadawał się do gier z ogniem, wodą, odbiciami i dużymi środowiskami 3D.
+
+Hikaru obsłużył małą, ale imponującą bibliotekę, tworzoną głównie dla dedykowanych automatów arcade, obejmującą Brave Firefighters (1999), NASCAR Arcade (2000), Star Wars: Racer Arcade (2000), Air Trix (2001), Planet Harriers (2001), Cyber Troopers Virtual-On Force (2001) i Cyber Troopers Virtual-On Force Ver.7.7 (2002). Pomimo siły wizualnej płyta była droga i krótkowieczna, a SEGA skierowała późniejsze wydania arcade ku bardziej opłacalnym platformom, takim jak NAOMI 2.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">SEGA Hikaru - высококлассная аркадная системная плата, разработанная SEGA и использовавшаяся с 1999 по 2002 год. Созданная как мощный преемник аркадного оборудования SEGA конца 1990-х, она использует два процессора Hitachi SH-4, собственный 3D-графический движок SEGA и два звуковых процессора Yamaha AICA. Система была специально рассчитана на продвинутые эффекты освещения, включая затенение Фонга, что хорошо подходило для игр с огнем, водой, отражениями и большими 3D-окружениями.
+
+Hikaru получила небольшую, но впечатляющую библиотеку, в основном созданную для специализированных аркадных кабинетов, включая Brave Firefighters (1999), NASCAR Arcade (2000), Star Wars: Racer Arcade (2000), Air Trix (2001), Planet Harriers (2001), Cyber Troopers Virtual-On Force (2001) и Cyber Troopers Virtual-On Force Ver.7.7 (2002). Несмотря на сильные визуальные возможности, плата была дорогой и недолговечной, а SEGA перешла к более экономичным платформам, таким как NAOMI 2, для своих последующих аркадных релизов.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">SEGA Hikaru es una placa de sistema arcade de gama alta desarrollada por SEGA y utilizada entre 1999 y 2002. Diseñada como una potente sucesora del hardware arcade de SEGA de finales de los años 90, usa dos CPU Hitachi SH-4, un motor gráfico 3D personalizado de SEGA y dos procesadores de sonido Yamaha AICA. El sistema fue especialmente diseñado para efectos de iluminación avanzados, incluido el sombreado Phong, lo que lo hacía adecuado para juegos con fuego, agua, reflejos y grandes entornos 3D.
+
+Hikaru impulsó una biblioteca pequeña pero impresionante, creada principalmente para cabinas arcade dedicadas, incluyendo Brave Firefighters (1999), NASCAR Arcade (2000), Star Wars: Racer Arcade (2000), Air Trix (2001), Planet Harriers (2001), Cyber Troopers Virtual-On Force (2001) y Cyber Troopers Virtual-On Force Ver.7.7 (2002). A pesar de su potencia visual, la placa era cara y tuvo una vida corta, y SEGA pasó a plataformas más rentables como NAOMI 2 para sus lanzamientos arcade posteriores.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">SEGA Hikaru ist eine High-End-Arcade-Systemplatine, die von SEGA entwickelt und von 1999 bis 2002 verwendet wurde. Als leistungsstarker Nachfolger der späten 1990er-Arcade-Hardware von SEGA gebaut, nutzt sie zwei Hitachi SH-4 CPUs, eine eigene 3D-Grafikengine von SEGA und zwei Yamaha AICA Soundprozessoren. Das System wurde besonders für fortschrittliche Lichteffekte entwickelt, darunter Phong-Shading, wodurch es sich gut für Spiele mit Feuer, Wasser, Reflexionen und großen 3D-Umgebungen eignete.
+
+Hikaru betrieb eine kleine, aber beeindruckende Bibliothek, die meist für dedizierte Arcade-Automaten entwickelt wurde, darunter Brave Firefighters (1999), NASCAR Arcade (2000), Star Wars: Racer Arcade (2000), Air Trix (2001), Planet Harriers (2001), Cyber Troopers Virtual-On Force (2001) und Cyber Troopers Virtual-On Force Ver.7.7 (2002). Trotz seiner visuellen Stärke war die Platine teuer und kurzlebig, und SEGA wechselte für spätere Arcade-Veröffentlichungen zu kostengünstigeren Plattformen wie NAOMI 2.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">SEGA Hikaru est une carte système arcade haut de gamme développée par SEGA et utilisée de 1999 à 2002. Conçue comme une puissante évolution du hardware arcade de SEGA de la fin des années 1990, elle utilise deux processeurs Hitachi SH-4, un moteur graphique 3D personnalisé par SEGA et deux processeurs audio Yamaha AICA. Le système a été spécialement conçu pour les effets d'éclairage avancés, dont le shading de Phong, ce qui le rendait adapté aux jeux avec feu, eau, reflets et grands environnements 3D.
+
+Hikaru a accueilli une petite ludothèque impressionnante, principalement conçue pour des bornes arcade dédiées, comprenant Brave Firefighters (1999), NASCAR Arcade (2000), Star Wars: Racer Arcade (2000), Air Trix (2001), Planet Harriers (2001), Cyber Troopers Virtual-On Force (2001) et Cyber Troopers Virtual-On Force Ver.7.7 (2002). Malgré sa puissance visuelle, la carte était coûteuse et de courte durée, et SEGA s'est orientée vers des plateformes plus économiques comme NAOMI 2 pour ses sorties arcade suivantes.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">SEGA Hikaru è una scheda di sistema arcade di fascia alta sviluppata da SEGA e utilizzata dal 1999 al 2002. Costruita come potente successore dell'hardware arcade SEGA della fine degli anni 90, usa due CPU Hitachi SH-4, un motore grafico 3D personalizzato SEGA e due processori sonori Yamaha AICA. Il sistema fu progettato soprattutto per effetti di illuminazione avanzati, incluso lo shading Phong, rendendolo adatto a giochi con fuoco, acqua, riflessi e grandi ambienti 3D.
+
+Hikaru supportò una libreria piccola ma impressionante, realizzata principalmente per cabinet arcade dedicati, che include Brave Firefighters (1999), NASCAR Arcade (2000), Star Wars: Racer Arcade (2000), Air Trix (2001), Planet Harriers (2001), Cyber Troopers Virtual-On Force (2001) e Cyber Troopers Virtual-On Force Ver.7.7 (2002). Nonostante la sua forza visiva, la scheda era costosa e di breve durata, e SEGA passò a piattaforme più convenienti come NAOMI 2 per le successive uscite arcade.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">SEGA Hikaru é uma placa de sistema arcade de alto desempenho desenvolvida pela SEGA e usada de 1999 a 2002. Criada como uma poderosa sucessora do hardware arcade da SEGA do final dos anos 1990, usa duas CPUs Hitachi SH-4, um motor gráfico 3D personalizado da SEGA e dois processadores de som Yamaha AICA. O sistema foi especialmente projetado para efeitos avançados de iluminação, incluindo sombreamento Phong, o que o tornava adequado para jogos com fogo, água, reflexos e grandes ambientes 3D.
+
+Hikaru teve uma biblioteca pequena, mas impressionante, feita principalmente para gabinetes arcade dedicados, incluindo Brave Firefighters (1999), NASCAR Arcade (2000), Star Wars: Racer Arcade (2000), Air Trix (2001), Planet Harriers (2001), Cyber Troopers Virtual-On Force (2001) e Cyber Troopers Virtual-On Force Ver.7.7 (2002). Apesar de sua força visual, a placa era cara e teve vida curta, e a SEGA passou a usar plataformas mais econômicas como NAOMI 2 em seus lançamentos arcade posteriores.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">SEGA Hikaru is een high-end arcade-systeembord ontwikkeld door SEGA en gebruikt van 1999 tot 2002. Het werd gebouwd als een krachtige opvolger van SEGA's arcadehardware uit de late jaren 90 en gebruikt twee Hitachi SH-4 CPU's, een eigen 3D-grafische engine van SEGA en twee Yamaha AICA geluidsprocessors. Het systeem was speciaal ontworpen voor geavanceerde lichteffecten, waaronder Phong-shading, waardoor het goed geschikt was voor games met vuur, water, reflecties en grote 3D-omgevingen.
+
+Hikaru ondersteunde een kleine maar indrukwekkende bibliotheek, vooral gemaakt voor dedicated arcade-cabinets, waaronder Brave Firefighters (1999), NASCAR Arcade (2000), Star Wars: Racer Arcade (2000), Air Trix (2001), Planet Harriers (2001), Cyber Troopers Virtual-On Force (2001) en Cyber Troopers Virtual-On Force Ver.7.7 (2002). Ondanks zijn visuele kracht was het bord duur en kortstondig, en SEGA stapte voor latere arcade-uitgaven over op kostenefficiëntere platforms zoals NAOMI 2.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">SEGA Hikaruは、SEGAが開発し、1999年から2002年まで使用されたハイエンドのアーケードシステム基板です。1990年代後半のSEGAアーケードハードウェアを発展させた強力な後継機として作られ、2基のHitachi SH-4 CPU、SEGA独自の3Dグラフィックエンジン、2基のYamaha AICAサウンドプロセッサを搭載しています。このシステムは、Phongシェーディングを含む高度なライティング効果のために特に設計され、炎、水、反射、大規模な3D環境を持つゲームに適していました。
+
+Hikaruは、主に専用アーケード筐体向けに作られた小規模ながら印象的なライブラリを動作させ、Brave Firefighters (1999)、NASCAR Arcade (2000)、Star Wars: Racer Arcade (2000)、Air Trix (2001)、Planet Harriers (2001)、Cyber Troopers Virtual-On Force (2001)、Cyber Troopers Virtual-On Force Ver.7.7 (2002)などが含まれます。高い映像表現力を持ちながら、基板は高価で短命に終わり、SEGAは後のアーケード作品でNAOMI 2のようなより費用対効果の高いプラットフォームへ移行しました。</SystemDescription>
+
+</variables>
+</theme>

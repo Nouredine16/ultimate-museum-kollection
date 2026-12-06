@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Kingdom Hearts</CustomColName>
+
+<CustomColReleaseDate>2002</CustomColReleaseDate>
+
+<CustomColManufacturer>Square Enix</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Kingdom Hearts began on PS2 with Kingdom Hearts (2002), then expanded through major entries such as Chain of Memories (2004) on Game Boy Advance, Kingdom Hearts II (2005) on PS2, 358/2 Days (2009) on Nintendo DS, Birth by Sleep (2010) on PSP, Dream Drop Distance (2012) on Nintendo 3DS, Kingdom Hearts III (2019) on PS4 and Xbox One, and Melody of Memory (2020) on PS4, Xbox One, Switch and later Windows. The series is Square Enix’s Disney crossover action-RPG, built around Sora, Donald and Goofy, mixing real-time combat, original characters and worlds drawn from Disney and Pixar.
+
+More than a simple trilogy, Kingdom Hearts is known for its long connected timeline, with side games carrying major story importance alongside the numbered episodes. The most important titles are the original Kingdom Hearts, Kingdom Hearts II, Birth by Sleep and Kingdom Hearts III, while later HD remixes and modern PC releases helped keep the full saga accessible on newer systems.</CustomColDescription>
+
+<CustomColDescription lang="fr">Kingdom Hearts débute sur PS2 avec Kingdom Hearts (2002), puis s’étend à travers des épisodes majeurs comme Chain of Memories (2004) sur Game Boy Advance, Kingdom Hearts II (2005) sur PS2, 358/2 Days (2009) sur Nintendo DS, Birth by Sleep (2010) sur PSP, Dream Drop Distance (2012) sur Nintendo 3DS, Kingdom Hearts III (2019) sur PS4 et Xbox One, ainsi que Melody of Memory (2020) sur PS4, Xbox One, Switch et plus tard Windows. La série est l’action-RPG crossover Disney de Square Enix, construit autour de Sora, Donald et Dingo, mêlant combats en temps réel, personnages originaux et mondes tirés de Disney et Pixar.
+
+Plus qu’une simple trilogie, Kingdom Hearts est connu pour sa chronologie longue et connectée, où les épisodes parallèles ont une vraie importance scénaristique aux côtés des opus numérotés. Les titres les plus importants sont le Kingdom Hearts original, Kingdom Hearts II, Birth by Sleep et Kingdom Hearts III, tandis que les compilations HD et les sorties récentes sur PC ont permis de garder la saga complète accessible sur les systèmes plus modernes.</CustomColDescription>
+
+<CustomColDescription lang="es">Kingdom Hearts comenzó en PS2 con Kingdom Hearts (2002), y luego se amplió con entregas importantes como Chain of Memories (2004) en Game Boy Advance, Kingdom Hearts II (2005) en PS2, 358/2 Days (2009) en Nintendo DS, Birth by Sleep (2010) en PSP, Dream Drop Distance (2012) en Nintendo 3DS, Kingdom Hearts III (2019) en PS4 y Xbox One, y Melody of Memory (2020) en PS4, Xbox One, Switch y más tarde Windows. La serie es el action-RPG crossover de Disney de Square Enix, construido alrededor de Sora, Donald y Goofy, mezclando combate en tiempo real, personajes originales y mundos tomados de Disney y Pixar.
+
+Más que una simple trilogía, Kingdom Hearts es conocida por su larga cronología conectada, con juegos paralelos que tienen una gran importancia argumental junto a los episodios numerados. Los títulos más importantes son el Kingdom Hearts original, Kingdom Hearts II, Birth by Sleep y Kingdom Hearts III, mientras que las recopilaciones HD y los lanzamientos modernos en PC ayudaron a mantener accesible toda la saga en sistemas más recientes.</CustomColDescription>
+
+<CustomColDescription lang="it">Kingdom Hearts iniziò su PS2 con Kingdom Hearts (2002), poi si espanse attraverso episodi importanti come Chain of Memories (2004) su Game Boy Advance, Kingdom Hearts II (2005) su PS2, 358/2 Days (2009) su Nintendo DS, Birth by Sleep (2010) su PSP, Dream Drop Distance (2012) su Nintendo 3DS, Kingdom Hearts III (2019) su PS4 e Xbox One, e Melody of Memory (2020) su PS4, Xbox One, Switch e più tardi Windows. La serie è l’action-RPG crossover Disney di Square Enix, costruito attorno a Sora, Donald e Goofy, mescolando combattimento in tempo reale, personaggi originali e mondi tratti da Disney e Pixar.
+
+Più che una semplice trilogia, Kingdom Hearts è nota per la sua lunga linea temporale collegata, con giochi secondari che hanno un’importanza narrativa reale accanto agli episodi numerati. I titoli più importanti sono il primo Kingdom Hearts, Kingdom Hearts II, Birth by Sleep e Kingdom Hearts III, mentre le raccolte HD e le uscite moderne su PC hanno contribuito a mantenere accessibile l’intera saga sui sistemi più recenti.</CustomColDescription>
+
+<CustomColDescription lang="pt">Kingdom Hearts começou no PS2 com Kingdom Hearts (2002), depois se expandiu por títulos importantes como Chain of Memories (2004) no Game Boy Advance, Kingdom Hearts II (2005) no PS2, 358/2 Days (2009) no Nintendo DS, Birth by Sleep (2010) no PSP, Dream Drop Distance (2012) no Nintendo 3DS, Kingdom Hearts III (2019) no PS4 e Xbox One, e Melody of Memory (2020) no PS4, Xbox One, Switch e mais tarde Windows. A série é o action-RPG crossover da Disney da Square Enix, construído em torno de Sora, Donald e Goofy, misturando combate em tempo real, personagens originais e mundos vindos de Disney e Pixar.
+
+Mais do que uma simples trilogia, Kingdom Hearts é conhecida por sua longa cronologia conectada, com jogos paralelos tendo grande importância na história ao lado dos episódios numerados. Os títulos mais importantes são o Kingdom Hearts original, Kingdom Hearts II, Birth by Sleep e Kingdom Hearts III, enquanto as coletâneas HD e os lançamentos modernos para PC ajudaram a manter toda a saga acessível em sistemas mais novos.</CustomColDescription>
+
+<CustomColDescription lang="de">Kingdom Hearts begann auf PS2 mit Kingdom Hearts (2002) und wurde dann durch wichtige Teile wie Chain of Memories (2004) für Game Boy Advance, Kingdom Hearts II (2005) für PS2, 358/2 Days (2009) für Nintendo DS, Birth by Sleep (2010) für PSP, Dream Drop Distance (2012) für Nintendo 3DS, Kingdom Hearts III (2019) für PS4 und Xbox One sowie Melody of Memory (2020) für PS4, Xbox One, Switch und später Windows erweitert. Die Reihe ist Square Enix’ Disney-Crossover-Action-RPG rund um Sora, Donald und Goofy und verbindet Echtzeitkämpfe, originale Figuren und Welten aus Disney und Pixar.
+
+Mehr als nur eine einfache Trilogie ist Kingdom Hearts für seine lange zusammenhängende Zeitlinie bekannt, in der Nebenspiele neben den nummerierten Hauptteilen große Story-Bedeutung haben. Die wichtigsten Titel sind das ursprüngliche Kingdom Hearts, Kingdom Hearts II, Birth by Sleep und Kingdom Hearts III, während spätere HD-Sammlungen und moderne PC-Veröffentlichungen dazu beitrugen, die vollständige Saga auf neueren Systemen zugänglich zu halten.</CustomColDescription>
+
+<CustomColDescription lang="ru">Kingdom Hearts началась на PS2 с Kingdom Hearts (2002), а затем расширилась важными играми, такими как Chain of Memories (2004) на Game Boy Advance, Kingdom Hearts II (2005) на PS2, 358/2 Days (2009) на Nintendo DS, Birth by Sleep (2010) на PSP, Dream Drop Distance (2012) на Nintendo 3DS, Kingdom Hearts III (2019) на PS4 и Xbox One, а также Melody of Memory (2020) на PS4, Xbox One, Switch и позже Windows. Серия является Disney-кроссоверным action-RPG от Square Enix, построенным вокруг Sora, Donald и Goofy, с боями в реальном времени, оригинальными персонажами и мирами из Disney и Pixar.
+
+Kingdom Hearts известна не как простая трилогия, а как длинная связанная хронология, в которой побочные игры имеют важное сюжетное значение наряду с номерными частями. Наиболее важными играми остаются оригинальная Kingdom Hearts, Kingdom Hearts II, Birth by Sleep и Kingdom Hearts III, а более поздние HD-сборники и современные PC-релизы помогли сохранить всю сагу доступной на новых системах.</CustomColDescription>
+
+<CustomColDescription lang="pl">Kingdom Hearts rozpoczęło się na PS2 wraz z Kingdom Hearts (2002), a następnie rozwinęło się przez ważne odsłony takie jak Chain of Memories (2004) na Game Boy Advance, Kingdom Hearts II (2005) na PS2, 358/2 Days (2009) na Nintendo DS, Birth by Sleep (2010) na PSP, Dream Drop Distance (2012) na Nintendo 3DS, Kingdom Hearts III (2019) na PS4 i Xbox One oraz Melody of Memory (2020) na PS4, Xbox One, Switch i później Windows. Seria jest disneyowskim crossoverowym action RPG od Square Enix, zbudowanym wokół Sory, Donalda i Goofy’ego, łącząc walkę w czasie rzeczywistym, oryginalne postacie i światy z Disney oraz Pixar.
+
+Kingdom Hearts to coś więcej niż zwykła trylogia, ponieważ seria jest znana z długiej, połączonej osi fabularnej, w której gry poboczne mają duże znaczenie dla historii obok numerowanych odsłon. Najważniejsze tytuły to pierwsze Kingdom Hearts, Kingdom Hearts II, Birth by Sleep i Kingdom Hearts III, a późniejsze kolekcje HD i nowoczesne wydania PC pomogły utrzymać całą sagę dostępną na nowszych systemach.</CustomColDescription>
+
+<CustomColDescription lang="ja">Kingdom Hearts は、PS2 の Kingdom Hearts (2002) から始まり、その後 Game Boy Advance の Chain of Memories (2004)、PS2 の Kingdom Hearts II (2005)、Nintendo DS の 358/2 Days (2009)、PSP の Birth by Sleep (2010)、Nintendo 3DS の Dream Drop Distance (2012)、PS4 と Xbox One の Kingdom Hearts III (2019)、さらに PS4、Xbox One、Switch、のちに Windows で発売された Melody of Memory (2020) へと広がっていきました。シリーズは Square Enix による Disney のクロスオーバー action-rpg であり、Sora、Donald、Goofy を中心に、リアルタイム戦闘、オリジナルキャラクター、そして Disney と Pixar の世界を組み合わせています。
+
+Kingdom Hearts は単なる三部作ではなく、ナンバリング作品だけでなく外伝的な作品にも大きな物語上の意味がある、長くつながった時系列で知られています。もっとも重要な作品は初代 Kingdom Hearts、Kingdom Hearts II、Birth by Sleep、Kingdom Hearts III であり、その後の HD リミックスや現代の PC 版によって、シリーズ全体が新しいハードでも遊びやすくなりました。</CustomColDescription>
+
+</variables>
+</theme>

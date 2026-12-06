@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>xx</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>Library is a collection of magazines, advertising banners, catalogs, posters and all other documents related to retro gaming. It has a built-in file browser, so you can use the controller to browse your collection.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">Biblioteka to zbiór czasopism, banerów reklamowych, katalogów, plakatów i wszystkich innych dokumentów związanych z retro graniem. Posiada wbudowaną przeglądarke plików, dzięki której za pomocą kontrolera możesz przeglądać swoją kolekcję.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">Библиотека - это коллекция журналов, рекламных баннеров, каталогов, плакатов и всех других документов, связанных с ретро-играми. В неё встроен файловый браузер, так что вы можете использовать контроллер для просмотра коллекции.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">Library es una colección de revistas, banners publicitarios, catálogos, carteles y todos los demás documentos relacionados con los juegos retro. Tiene un explorador de archivos integrado, así que puedes usar el mando para explorar tu colección.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Library ist eine Sammlung von Magazinen, Werbebannern, Katalogen, Postern und allen anderen Dokumenten, die mit Retro-Gaming zu tun haben. Es hat einen eingebauten Dateibrowser, so dass Sie den Controller verwenden können, um Ihre Sammlung zu durchsuchen.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Library est une collection de magazines, de bannières publicitaires, de catalogues, d'affiches et de tous les autres documents liés au jeu rétro. Elle dispose d'un navigateur de fichiers intégré, ce qui vous permet d'utiliser la manette pour parcourir votre collection.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Library è una raccolta di riviste, banner pubblicitari, cataloghi, poster e tutti gli altri documenti relativi al gioco retro. Dispone di un browser di file integrato, per cui è possibile utilizzare il controller per sfogliare la propria collezione.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">A biblioteca é um conjunto de revistas, banners de publicidade, catálogos, pôsteres e todos os outros documentos relacionados a jogos retrô. Possui um navegador de arquivos integrado, que permite navegar pela sua coleção usando o controle.</SystemDescription>
+
+<!-- ca -->
+<SystemDescription lang="ca">Col·loca en el directori "library" els elements que conformaran la teva pròpia biblioteca de mitjans; com ara revistes, catàlegs, vídeos, imatges, etc. 
+
+Extensions acceptades: .jpg, .jpeg, .png, .bmp, .psd, .tga, .gif, .hdr, .pic, .ppm, .pgm, .mkv, .pdf, .mp4, .avi, .cbz.</SystemDescription>
+
+<!-- eu -->
+<SystemDescription lang="eu">Jarri "library" direktorioan zure multimedia liburutegiak osatuko dituzun elementuak; hala nola aldizkariak, katalogoak, bideoak, irudiak, etab. 
+
+Onartutako luzapenak: .jpg, .jpeg, .png, .bmp, .psd, .tga, .gif, .hdr, .pic, .ppm, .pgm, .mkv, .pdf, .mp4, .avi, .cbz.</SystemDescription>
+
+<!-- Chinese -->
+<SystemDescription lang="zh">将组成您自己的媒体库的元素放置在目录“library”中，例如杂志、目录、视频、图像等。
+
+接受的扩展名：.jpg、.jpeg、.png、.bmp、.psd、.tga、.gif、.hdr、.pic、.ppm、.pgm、.mkv、.pdf、.mp4、.avi、.cbz。</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">雑誌、カタログ、動画、画像など、自分自身のメディアライブラリを構成する要素をディレクトリ「library」に配置します。
+
+受け入れられる拡張子：.jpg、.jpeg、.png、.bmp、.psd、.tga、.gif、.hdr、.pic、.ppm、.pgm、.mkv、.pdf、.mp4、.avi、.cbz。</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">Plaats uw tijdschriften en video's in de map bibliotheek. Aanvaardbare extensies: jpg, jpeg, png, bmp, psd, tga, gif, hdr, pic, ppm, pgm, mkv, pdf, mp4, avi, cbz.</SystemDescription>
+
+</variables>
+</theme>

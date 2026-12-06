@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mappy</CustomColName>
+
+<CustomColReleaseDate>1983</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Mappy is a Namco platform series built around the police mouse Mappy, trampoline movement and treasure recovery inside the Meowkies’ mansion. The key titles are Mappy (1983) in arcade, later adapted to systems such as Famicom, MSX and Game Gear, followed by Hopping Mappy (1986) in arcade, Mappy-Land (1986) on Famicom/NES, and Mappy Kids (1989) on Famicom.</CustomColDescription>
+
+<CustomColDescription lang="fr">Mappy est une série de plateforme de Namco construite autour de la souris policière Mappy, des déplacements sur trampolines et de la récupération de trésors dans le manoir des Meowkies. Les titres principaux sont Mappy (1983) en arcade, ensuite adapté sur des systèmes comme Famicom, MSX et Game Gear, puis Hopping Mappy (1986) en arcade, Mappy-Land (1986) sur Famicom/NES, et Mappy Kids (1989) sur Famicom.</CustomColDescription>
+
+<CustomColDescription lang="es">Mappy es una serie de plataformas de Namco construida en torno al ratón policía Mappy, el movimiento con trampolines y la recuperación de tesoros dentro de la mansión de los Meowkies. Los títulos principales son Mappy (1983) en arcade, más tarde adaptado a sistemas como Famicom, MSX y Game Gear, seguido por Hopping Mappy (1986) en arcade, Mappy-Land (1986) en Famicom/NES, y Mappy Kids (1989) en Famicom.</CustomColDescription>
+
+<CustomColDescription lang="it">Mappy è una serie platform di Namco costruita attorno al topo poliziotto Mappy, ai movimenti sui trampolini e al recupero dei tesori nella villa dei Meowkies. I titoli principali sono Mappy (1983) in arcade, poi adattato su sistemi come Famicom, MSX e Game Gear, seguito da Hopping Mappy (1986) in arcade, Mappy-Land (1986) su Famicom/NES, e Mappy Kids (1989) su Famicom.</CustomColDescription>
+
+<CustomColDescription lang="pt">Mappy é uma série de plataformas da Namco construída em torno do rato polícia Mappy, do movimento com trampolins e da recuperação de tesouros dentro da mansão dos Meowkies. Os títulos principais são Mappy (1983) em arcade, mais tarde adaptado para sistemas como Famicom, MSX e Game Gear, seguido por Hopping Mappy (1986) em arcade, Mappy-Land (1986) na Famicom/NES, e Mappy Kids (1989) na Famicom.</CustomColDescription>
+
+<CustomColDescription lang="de">Mappy ist eine Plattform-Reihe von Namco rund um die Polizeimaus Mappy, Trampolin-Bewegung und das Einsammeln von Schätzen im Anwesen der Meowkies. Die wichtigsten Titel sind Mappy (1983) in der Spielhalle, später auch für Systeme wie Famicom, MSX und Game Gear, gefolgt von Hopping Mappy (1986) in der Spielhalle, Mappy-Land (1986) für Famicom/NES und Mappy Kids (1989) für Famicom.</CustomColDescription>
+
+<CustomColDescription lang="ru">Mappy - это платформенная серия Namco, построенная вокруг мыши-полицейского Mappy, передвижения по батутам и сбора сокровищ в особняке Meowkies. Основные игры серии - Mappy (1983) в arcade, позже адаптированная для таких систем, как Famicom, MSX и Game Gear, затем Hopping Mappy (1986) в arcade, Mappy-Land (1986) на Famicom/NES и Mappy Kids (1989) на Famicom.</CustomColDescription>
+
+<CustomColDescription lang="pl">Mappy to platformowa seria Namco oparta na policyjnej myszy Mappy, poruszaniu się po trampolinach i odzyskiwaniu skarbów w posiadłości Meowkies. Najważniejsze tytuły to Mappy (1983) w arcade, później adaptowane na systemy takie jak Famicom, MSX i Game Gear, następnie Hopping Mappy (1986) w arcade, Mappy-Land (1986) na Famicom/NES oraz Mappy Kids (1989) na Famicom.</CustomColDescription>
+
+<CustomColDescription lang="ja">Mappyは、警察ネズミのMappy、トランポリンを使った移動、そしてMeowkiesの屋敷で宝を回収することを軸にしたNamcoのプラットフォームシリーズです。主要作品は、アーケードのMappy (1983)、その後Famicom、MSX、Game Gearなどに移植された同作、続いてアーケードのHopping Mappy (1986)、Famicom/NESのMappy-Land (1986)、そしてFamicomのMappy Kids (1989) です。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mario Strikers</CustomColName>
+
+<CustomColReleaseDate>2005</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<!-- English, by default -->
+<CustomColDescription>Mario Strikers is Nintendo's arcade-style football series starring Mario characters, developed by Next Level Games. It debuted with Super Mario Strikers (2005, GameCube), replacing realistic rules with fast-paced matches, power-ups, and physical gameplay.
+
+The series expanded with Mario Strikers Charged (2007, Wii), introducing online play and character-specific special moves, followed by Mario Strikers: Battle League (2022, Switch), which added Gear customization, team tactics, and post-launch content updates.
+
+Known for its aggressive style, electrified arenas, and exaggerated tackles, Mario Strikers stands apart from traditional football games while remaining one of Nintendo's most distinctive multiplayer sports series.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Mario Strikers est la série de football arcade de Nintendo mettant en scène les personnages de l'univers Mario, développée par Next Level Games. Elle débute avec Super Mario Strikers (2005, GameCube), remplaçant les règles réalistes par des matchs rapides, des bonus et un gameplay très physique.
+
+La série se poursuit avec Mario Strikers Charged (2007, Wii), qui introduit le jeu en ligne et des super frappes propres à chaque personnage, puis avec Mario Strikers: Battle League (2022, Switch), ajoutant la personnalisation de l'équipement, des tactiques d'équipe et des mises à jour après sa sortie.
+
+Réputée pour son style agressif, ses arènes électrifiées et ses tacles exagérés, Mario Strikers se distingue des jeux de football traditionnels tout en restant l'une des séries sportives multijoueurs les plus originales de Nintendo.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Mario Strikers es la serie de fútbol arcade de Nintendo protagonizada por los personajes del universo Mario y desarrollada por Next Level Games. Debutó con Super Mario Strikers (2005, GameCube), sustituyendo las reglas tradicionales por partidos rápidos, potenciadores y un estilo de juego muy físico.
+
+La serie continuó con Mario Strikers Charged (2007, Wii), que introdujo el juego en línea y movimientos especiales para cada personaje, seguido de Mario Strikers: Battle League (2022, Switch), que añadió personalización del equipamiento, tácticas de equipo y actualizaciones tras su lanzamiento.
+
+Conocida por su estilo agresivo, sus estadios electrificados y sus entradas exageradas, Mario Strikers se diferencia de los juegos de fútbol tradicionales y sigue siendo una de las series deportivas multijugador más originales de Nintendo.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Mario Strikers è la serie calcistica arcade di Nintendo con i personaggi dell'universo di Mario, sviluppata da Next Level Games. Ha debuttato con Super Mario Strikers (2005, GameCube), sostituendo le regole tradizionali con partite veloci, potenziamenti e un gameplay molto fisico.
+
+La serie è proseguita con Mario Strikers Charged (2007, Wii), che ha introdotto il gioco online e le mosse speciali dedicate a ogni personaggio, seguita da Mario Strikers: Battle League (2022, Switch), con personalizzazione dell'equipaggiamento, tattiche di squadra e aggiornamenti post-lancio.
+
+Famosa per il suo stile aggressivo, le arene elettrificate e i contrasti esagerati, Mario Strikers si distingue dai tradizionali giochi di calcio ed è una delle serie sportive multigiocatore più originali di Nintendo.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Mario Strikers é a série de futebol arcade da Nintendo protagonizada pelas personagens do universo Mario e desenvolvida pela Next Level Games. Estreou com Super Mario Strikers (2005, GameCube), substituindo as regras tradicionais por partidas rápidas, itens especiais e um estilo de jogo muito físico.
+
+A série continuou com Mario Strikers Charged (2007, Wii), introduzindo jogo online e movimentos especiais exclusivos de cada personagem, seguida por Mario Strikers: Battle League (2022, Switch), que adicionou personalização de equipamento, táticas de equipa e atualizações após o lançamento.
+
+Conhecida pelo seu estilo agressivo, arenas eletrificadas e carrinhos exagerados, Mario Strikers distingue-se dos jogos de futebol tradicionais e continua a ser uma das séries desportivas multijogador mais originais da Nintendo.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Mario Strikers ist Nintendos Arcade-Fußballreihe mit den Figuren aus dem Mario-Universum, entwickelt von Next Level Games. Sie begann mit Super Mario Strikers (2005, GameCube), das klassische Fußballregeln durch schnelle Matches, Power-ups und körperbetontes Gameplay ersetzte.
+
+Die Reihe wurde mit Mario Strikers Charged (2007, Wii) fortgesetzt, das Online-Spiel und charaktereigene Spezialschüsse einführte, gefolgt von Mario Strikers: Battle League (2022, Switch) mit Ausrüstungsanpassungen, Teamtaktiken und Inhaltsupdates nach der Veröffentlichung.
+
+Mario Strikers ist für seinen aggressiven Stil, elektrifizierte Arenen und übertriebene Tacklings bekannt und zählt zu Nintendos markantesten Mehrspieler-Sportreihen.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Mario Strikers — аркадная футбольная серия Nintendo с персонажами вселенной Mario, разработанная Next Level Games. Она дебютировала с Super Mario Strikers (2005, GameCube), заменив традиционные футбольные правила быстрыми матчами, бонусами и жёстким игровым процессом.
+
+Серия получила продолжение в Mario Strikers Charged (2007, Wii), представившей сетевую игру и уникальные суперудары для каждого персонажа, а затем в Mario Strikers: Battle League (2022, Switch), добавившей настройку экипировки, командную тактику и обновления после выхода.
+
+Благодаря агрессивному стилю, электрическим аренам и зрелищным подкатам Mario Strikers заметно отличается от традиционных футбольных игр и остаётся одной из самых необычных многопользовательских спортивных серий Nintendo.</CustomColDescription>
+
+</variables>
+</theme>
+

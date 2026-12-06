@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Carnival Games</CustomColName>
+
+<CustomColReleaseDate>2007</CustomColReleaseDate>
+
+<CustomColManufacturer>2K</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<!-- English, by default -->
+<CustomColDescription>Carnival Games is a party game series created by Cat Daddy Games and published primarily by 2K. It debuted with Carnival Games (2007, Wii), featuring a collection of carnival-inspired minigames designed around accessible motion controls, and later expanded to Nintendo DS and other platforms.
+
+The series continued with Carnival Games: Mini-Golf (2008, Wii), New Carnival Games (2010, Wii), and Carnival Games (2018, PS4, Xbox One, Switch). Its simple multiplayer gameplay and family-friendly attractions made it one of the Wii's most commercially successful casual franchises.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Carnival Games est une série de jeux de fête créée par Cat Daddy Games et principalement éditée par 2K. Elle débute avec Carnival Games (2007, Wii), qui propose une collection de mini-jeux inspirés des fêtes foraines et conçus autour de commandes à détection de mouvement accessibles, avant de s'étendre à la Nintendo DS et à d'autres plateformes.
+
+La série se poursuit avec Carnival Games: Mini-Golf (2008, Wii), New Carnival Games (2010, Wii) et Carnival Games (2018, PS4, Xbox One, Switch). Son gameplay multijoueur simple et ses attractions familiales en ont fait l'une des franchises casual les plus populaires de la Wii.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Carnival Games es una serie de juegos de fiesta creada por Cat Daddy Games y publicada principalmente por 2K. Debutó con Carnival Games (2007, Wii), con una colección de minijuegos inspirados en ferias y diseñados alrededor de controles de movimiento accesibles, antes de expandirse a Nintendo DS y otras plataformas.
+
+La serie continuó con Carnival Games: Mini-Golf (2008, Wii), New Carnival Games (2010, Wii) y Carnival Games (2018, PS4, Xbox One, Switch). Su jugabilidad multijugador sencilla y sus atracciones familiares la convirtieron en una de las franquicias casual más exitosas de Wii.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Carnival Games è una serie di party game creata da Cat Daddy Games e pubblicata principalmente da 2K. Ha debuttato con Carnival Games (2007, Wii), con una raccolta di minigiochi ispirati ai luna park e progettati attorno a controlli di movimento accessibili, per poi arrivare su Nintendo DS e altre piattaforme.
+
+La serie è proseguita con Carnival Games: Mini-Golf (2008, Wii), New Carnival Games (2010, Wii) e Carnival Games (2018, PS4, Xbox One, Switch). Il suo gameplay multigiocatore semplice e le attrazioni per tutta la famiglia l'hanno resa una delle serie casual di maggior successo su Wii.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Carnival Games é uma série de jogos de festa criada pela Cat Daddy Games e publicada principalmente pela 2K. Estreou com Carnival Games (2007, Wii), com uma coleção de minijogos inspirados em feiras de diversão e criados em torno de controles por movimento acessíveis, chegando depois à Nintendo DS e outras plataformas.
+
+A série continuou com Carnival Games: Mini-Golf (2008, Wii), New Carnival Games (2010, Wii) e Carnival Games (2018, PS4, Xbox One, Switch). A jogabilidade multijogador simples e as atrações voltadas para toda a família fizeram dela uma das franquias casuais de maior sucesso da Wii.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Carnival Games ist eine Partyspiel-Reihe von Cat Daddy Games, die hauptsächlich von 2K veröffentlicht wurde. Sie begann mit Carnival Games (2007, Wii), einer Sammlung von Jahrmarkt-Minispielen, die für leicht zugängliche Bewegungssteuerung entwickelt wurde, und erschien später auch für Nintendo DS und weitere Plattformen.
+
+Die Reihe wurde mit Carnival Games: Mini-Golf (2008, Wii), New Carnival Games (2010, Wii) und Carnival Games (2018, PS4, Xbox One, Switch) fortgesetzt. Das einfache Mehrspieler-Gameplay und die familienfreundlichen Attraktionen machten sie zu einer der erfolgreichsten Casual-Reihen der Wii.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Carnival Games — серия игр для вечеринок, созданная Cat Daddy Games и в основном издаваемая 2K. Она дебютировала с Carnival Games (2007, Wii), предлагая набор мини-игр в стиле ярмарочных аттракционов, построенных вокруг простого управления движением, а затем вышла на Nintendo DS и других платформах.
+
+Серия продолжилась играми Carnival Games: Mini-Golf (2008, Wii), New Carnival Games (2010, Wii) и Carnival Games (2018, PS4, Xbox One, Switch). Простой многопользовательский игровой процесс и семейная направленность сделали её одной из самых успешных казуальных серий для Wii.</CustomColDescription>
+
+</variables>
+</theme>

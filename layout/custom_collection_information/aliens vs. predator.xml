@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Aliens vs. Predator / AVP</CustomColName>
+
+<CustomColReleaseDate>1994</CustomColReleaseDate>
+
+<CustomColManufacturer>20th Century Fox</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Aliens vs. Predator / AVP is a science-fiction action game series based on the crossover franchise between Alien and Predator, licensed by 20th Century Fox, with games released across multiple platforms since the early 1990s.
+
+Notable entries include Aliens vs. Predator (1994) on Atari Jaguar, Aliens versus Predator (1999) on PC developed by Rebellion Developments, and Aliens vs. Predator (2010) on PC, PlayStation 3, and Xbox 360. The series is known for allowing players to control different factions such as marines, aliens, and predators, each with distinct gameplay styles.</CustomColDescription>
+
+<CustomColDescription lang="pl">Aliens vs. Predator / AVP to seria gier akcji science fiction oparta na crossoverze serii Alien i Predator, licencjonowana przez 20th Century Fox, wydawana na wielu platformach od początku lat 90.
+
+Do najważniejszych tytułów należą Aliens vs. Predator (1994) na Atari Jaguar, Aliens versus Predator (1999) na PC opracowane przez Rebellion Developments oraz Aliens vs. Predator (2010) na PC, PlayStation 3 i Xbox 360. Seria znana jest z możliwości grania różnymi frakcjami, takimi jak marines, obcy i predatorzy, z odmiennymi stylami rozgrywki.</CustomColDescription>
+
+<CustomColDescription lang="ru">Aliens vs. Predator / AVP — это серия научно-фантастических экшенов, основанная на кроссовере франшиз Alien и Predator, лицензированная 20th Century Fox и выпускаемая на различных платформах с начала 1990-х годов.
+
+Среди известных игр — Aliens vs. Predator (1994) для Atari Jaguar, Aliens versus Predator (1999) для PC, разработанная Rebellion Developments, и Aliens vs. Predator (2010) для PC, PlayStation 3 и Xbox 360. Серия известна возможностью играть за разные стороны - морпехов, ксеноморфов и хищников, каждая со своим стилем игры.</CustomColDescription>
+
+<CustomColDescription lang="es">Aliens vs. Predator / AVP es una serie de juegos de acción de ciencia ficción basada en el crossover entre Alien y Predator, con licencia de 20th Century Fox y lanzada en múltiples plataformas desde principios de los años 90.
+
+Entre los títulos más destacados se encuentran Aliens vs. Predator (1994) en Atari Jaguar, Aliens versus Predator (1999) en PC desarrollado por Rebellion Developments, y Aliens vs. Predator (2010) en PC, PlayStation 3 y Xbox 360. La serie permite controlar diferentes facciones como marines, alienígenas y depredadores, cada una con su propio estilo de juego.</CustomColDescription>
+
+<CustomColDescription lang="de">Aliens vs. Predator / AVP ist eine Science-Fiction-Actionspielreihe basierend auf dem Crossover der Alien- und Predator-Franchises, lizenziert von 20th Century Fox und seit den frühen 1990er Jahren auf mehreren Plattformen erschienen.
+
+Zu den bekanntesten Titeln gehören Aliens vs. Predator (1994) für Atari Jaguar, Aliens versus Predator (1999) für PC, entwickelt von Rebellion Developments, sowie Aliens vs. Predator (2010) für PC, PlayStation 3 und Xbox 360. Die Reihe ist dafür bekannt, dass Spieler verschiedene Fraktionen wie Marines, Aliens und Predators steuern können.</CustomColDescription>
+
+<CustomColDescription lang="fr">Aliens vs. Predator / AVP est une série de jeux d’action de science-fiction basée sur le crossover entre les franchises Alien et Predator, sous licence 20th Century Fox, avec des sorties sur de nombreuses plateformes depuis le début des années 1990.
+
+Parmi les titres notables figurent Aliens vs. Predator (1994) sur Atari Jaguar, Aliens versus Predator (1999) sur PC développé par Rebellion Developments, et Aliens vs. Predator (2010) sur PC, PlayStation 3 et Xbox 360. La série se distingue par la possibilité de jouer différentes factions comme les marines, les aliens et les predators, chacune avec un style de jeu distinct.</CustomColDescription>
+
+<CustomColDescription lang="it">Aliens vs. Predator / AVP è una serie di giochi d’azione fantascientifici basata sul crossover tra le saghe Alien e Predator, su licenza 20th Century Fox, pubblicata su diverse piattaforme fin dai primi anni '90.
+
+Tra i titoli più noti ci sono Aliens vs. Predator (1994) per Atari Jaguar, Aliens versus Predator (1999) per PC sviluppato da Rebellion Developments e Aliens vs. Predator (2010) per PC, PlayStation 3 e Xbox 360. La serie è nota per permettere di controllare diverse fazioni come marines, alieni e predator, ognuna con uno stile di gioco distinto.</CustomColDescription>
+
+<CustomColDescription lang="pt">Aliens vs. Predator / AVP é uma série de jogos de ação de ficção científica baseada no crossover entre Alien e Predator, licenciada pela 20th Century Fox, com lançamentos em várias plataformas desde o início dos anos 90.
+
+Entre os títulos mais conhecidos estão Aliens vs. Predator (1994) para Atari Jaguar, Aliens versus Predator (1999) para PC desenvolvido pela Rebellion Developments, e Aliens vs. Predator (2010) para PC, PlayStation 3 e Xbox 360. A série é conhecida por permitir jogar com diferentes facções como marines, aliens e predators, cada uma com um estilo de jogo distinto.</CustomColDescription>
+
+<CustomColDescription lang="nl">Aliens vs. Predator / AVP is een sciencefiction-actiegame-serie gebaseerd op de crossover tussen de Alien- en Predator-franchises, gelicentieerd door 20th Century Fox en uitgebracht op meerdere platforms sinds het begin van de jaren 90.
+
+Bekende titels zijn Aliens vs. Predator (1994) voor Atari Jaguar, Aliens versus Predator (1999) voor pc ontwikkeld door Rebellion Developments, en Aliens vs. Predator (2010) voor pc, PlayStation 3 en Xbox 360. De serie staat bekend om het spelen met verschillende facties zoals mariniers, aliens en predators, elk met een eigen speelstijl.</CustomColDescription>
+
+<CustomColDescription lang="ja">Aliens vs. Predator / AVPは、AlienとPredatorのクロスオーバー作品を原作としたSFアクションゲームシリーズで、20th Century Foxのライセンスのもと、1990年代初頭から複数のプラットフォームで展開されています。
+
+代表的な作品には、Atari Jaguar向けのAliens vs. Predator（1994年）、Rebellion Developmentsが開発したPC向けAliens versus Predator（1999年）、そしてPC、PlayStation 3、Xbox 360向けのAliens vs. Predator（2010年）があります。プレイヤーは海兵隊、エイリアン、プレデターといった異なる勢力を操作でき、それぞれ異なるゲームプレイが特徴です。</CustomColDescription>
+
+</variables>
+</theme>

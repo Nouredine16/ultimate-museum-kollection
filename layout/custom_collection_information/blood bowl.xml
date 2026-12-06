@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Blood Bowl</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>Games Workshop</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Blood Bowl is a fantasy sports video game series based on Games Workshop's tabletop universe, first adapted to video games in 1995 on MS-DOS, before becoming more widely known through later PC and console releases.
+
+The series is especially associated with Blood Bowl (1995) on MS-DOS, Blood Bowl (2009) on Windows, Xbox 360, Nintendo DS, and PlayStation Portable, Blood Bowl 2 (2015) on Windows, PlayStation 4, and Xbox One, and Blood Bowl 3 (2023) on Windows and modern consoles. The games combine turn-based tactical play, violent fantasy american football, and the Warhammer setting.</CustomColDescription>
+
+<CustomColDescription lang="pl">Blood Bowl to seria fantasy sports oparta na uniwersum stołowym Games Workshop, po raz pierwszy przeniesiona do gier wideo w 1995 roku na MS-DOS, a później szerzej znana dzięki późniejszym wydaniom na PC i konsole.
+
+Seria jest szczególnie kojarzona z Blood Bowl (1995) na MS-DOS, Blood Bowl (2009) na Windows, Xbox 360, Nintendo DS i PlayStation Portable, Blood Bowl 2 (2015) na Windows, PlayStation 4 i Xbox One oraz Blood Bowl 3 (2023) na Windows i współczesnych konsolach. Gry łączą turową taktykę, brutalny fantasy futbol amerykański i realia Warhammera.</CustomColDescription>
+
+<CustomColDescription lang="ru">Blood Bowl - это серия fantasy sports игр по настольной вселенной Games Workshop, впервые адаптированная в видеоигру в 1995 году на MS-DOS, а позднее ставшая более известной благодаря следующим релизам на PC и консолях.
+
+Серия особенно связана с Blood Bowl (1995) для MS-DOS, Blood Bowl (2009) для Windows, Xbox 360, Nintendo DS и PlayStation Portable, Blood Bowl 2 (2015) для Windows, PlayStation 4 и Xbox One, а также Blood Bowl 3 (2023) для Windows и современных консолей. Игры сочетают пошаговую тактику, жестокий фэнтезийный американский футбол и вселенную Warhammer.</CustomColDescription>
+
+<CustomColDescription lang="es">Blood Bowl es una serie de fantasy sports basada en el universo de tablero de Games Workshop, adaptada por primera vez al videojuego en 1995 para MS-DOS, antes de hacerse más conocida con lanzamientos posteriores en PC y consolas.
+
+La serie se asocia especialmente con Blood Bowl (1995) en MS-DOS, Blood Bowl (2009) en Windows, Xbox 360, Nintendo DS y PlayStation Portable, Blood Bowl 2 (2015) en Windows, PlayStation 4 y Xbox One, y Blood Bowl 3 (2023) en Windows y consolas modernas. Los juegos combinan táctica por turnos, violento fútbol americano de fantasía y el universo de Warhammer.</CustomColDescription>
+
+<CustomColDescription lang="de">Blood Bowl ist eine Fantasy-Sport-Spielreihe basierend auf dem Tabletop-Universum von Games Workshop, die 1995 erstmals für MS-DOS als Videospiel umgesetzt wurde und später durch weitere PC- und Konsolenveröffentlichungen bekannter wurde.
+
+Besonders verbunden ist die Reihe mit Blood Bowl (1995) für MS-DOS, Blood Bowl (2009) für Windows, Xbox 360, Nintendo DS und PlayStation Portable, Blood Bowl 2 (2015) für Windows, PlayStation 4 und Xbox One sowie Blood Bowl 3 (2023) für Windows und moderne Konsolen. Die Spiele verbinden rundenbasierte Taktik, brutalen Fantasy-American-Football und das Warhammer-Universum.</CustomColDescription>
+
+<CustomColDescription lang="fr">Blood Bowl est une série de fantasy sports basée sur l'univers de plateau de Games Workshop, adaptée pour la première fois en jeu vidéo en 1995 sur MS-DOS, avant de devenir plus connue grâce à des sorties ultérieures sur PC et consoles.
+
+La série est surtout associée à Blood Bowl (1995) sur MS-DOS, Blood Bowl (2009) sur Windows, Xbox 360, Nintendo DS et PlayStation Portable, Blood Bowl 2 (2015) sur Windows, PlayStation 4 et Xbox One, ainsi que Blood Bowl 3 (2023) sur Windows et consoles modernes. Les jeux combinent tactique au tour par tour, football américain fantasy brutal et univers Warhammer.</CustomColDescription>
+
+<CustomColDescription lang="it">Blood Bowl è una serie fantasy sports basata sull'universo da tavolo di Games Workshop, adattata per la prima volta ai videogiochi nel 1995 su MS-DOS, prima di diventare più nota grazie a successive uscite su PC e console.
+
+La serie è particolarmente associata a Blood Bowl (1995) su MS-DOS, Blood Bowl (2009) su Windows, Xbox 360, Nintendo DS e PlayStation Portable, Blood Bowl 2 (2015) su Windows, PlayStation 4 e Xbox One, e Blood Bowl 3 (2023) su Windows e console moderne. I giochi combinano tattica a turni, violento football americano fantasy e ambientazione Warhammer.</CustomColDescription>
+
+<CustomColDescription lang="pt">Blood Bowl é uma série de fantasy sports baseada no universo de mesa da Games Workshop, adaptada pela primeira vez para videojogos em 1995 no MS-DOS, antes de se tornar mais conhecida com lançamentos posteriores para PC e consoles.
+
+A série é especialmente associada a Blood Bowl (1995) no MS-DOS, Blood Bowl (2009) no Windows, Xbox 360, Nintendo DS e PlayStation Portable, Blood Bowl 2 (2015) no Windows, PlayStation 4 e Xbox One, e Blood Bowl 3 (2023) no Windows e consoles modernos. Os jogos combinam tática por turnos, violento futebol americano de fantasia e o universo Warhammer.</CustomColDescription>
+
+<CustomColDescription lang="nl">Blood Bowl is een fantasy-sportreeks gebaseerd op het tabletop-universum van Games Workshop, voor het eerst als videogame uitgebracht in 1995 op MS-DOS, en later bekender geworden via latere pc- en consolereleases.
+
+De serie wordt vooral geassocieerd met Blood Bowl (1995) op MS-DOS, Blood Bowl (2009) op Windows, Xbox 360, Nintendo DS en PlayStation Portable, Blood Bowl 2 (2015) op Windows, PlayStation 4 en Xbox One, en Blood Bowl 3 (2023) op Windows en moderne consoles. De games combineren turn-based tactiek, gewelddadig fantasy-american football en de Warhammer-setting.</CustomColDescription>
+
+<CustomColDescription lang="ja">Blood Bowlは、Games Workshopのテーブルトップ世界観をもとにしたファンタジースポーツゲームシリーズで、1995年にMS-DOSで初めてビデオゲーム化され、その後pcや家庭用ゲーム機での展開によって広く知られるようになりました。
+
+シリーズの代表作には、MS-DOSのBlood Bowl（1995年）、Windows、Xbox 360、Nintendo DS、PlayStation PortableのBlood Bowl（2009年）、Windows、PlayStation 4、Xbox OneのBlood Bowl 2（2015年）、そしてWindowsと現行機向けのBlood Bowl 3（2023年）があります。作品は、ターン制戦術、暴力的なファンタジー版アメリカンフットボール、そしてWarhammerの世界観を組み合わせています。</CustomColDescription>
+
+</variables>
+</theme>

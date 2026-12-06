@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>P.T.O. / Pacific Theater of Operations</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Koei</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>P.T.O. is a World War II naval strategy line built around fleet command, logistics, diplomacy, and Pacific theater campaign planning rather than direct action. Created by Koei, it became one of the company’s notable historical strategy series through its focus on large-scale U.S. and Japanese naval warfare, with a style closer to long-form operational management than fast battlefield spectacle.
+
+Its main titles are P.T.O.: Pacific Theater of Operations (1989, Japanese PCs, later Mega Drive / SNES and other systems), P.T.O. II: Pacific Theater of Operations (1993, PC-98, later SNES / Saturn / PlayStation / Windows and others), and P.T.O. IV: Pacific Theater of Operations (2003, PS2). The first two games are the main pillars of the line, while P.T.O. IV stands as the later major follow-up.</CustomColDescription>
+
+<CustomColDescription lang="fr">P.T.O. est une série de stratégie navale sur la Seconde Guerre mondiale construite autour du commandement de flotte, de la logistique, de la diplomatie, et de la planification des campagnes du théâtre pacifique plutôt que d’une action directe. Créée par Koei, elle est devenue l’une des séries de stratégie historique marquantes de l’éditeur grâce à son accent sur la guerre navale à grande échelle entre les États-Unis et le Japon, avec un style plus proche de la gestion opérationnelle de longue durée que du spectacle rapide du champ de bataille.
+
+Ses principaux titres sont P.T.O.: Pacific Theater of Operations (1989, PC japonais, puis Mega Drive / SNES et autres systèmes), P.T.O. II: Pacific Theater of Operations (1993, PC-98, puis SNES / Saturn / PlayStation / Windows et autres), et P.T.O. IV: Pacific Theater of Operations (2003, PS2). Les deux premiers jeux constituent les principaux piliers de la série, tandis que P.T.O. IV représente le grand prolongement plus tardif.</CustomColDescription>
+
+<CustomColDescription lang="es">P.T.O. es una serie de estrategia naval de la Segunda Guerra Mundial construida en torno al mando de flotas, la logística, la diplomacia y la planificación de campañas del teatro del Pacífico, más que a la acción directa. Creada por Koei, se convirtió en una de las series históricas de estrategia más destacadas de la compañía gracias a su enfoque en la guerra naval a gran escala entre Estados Unidos y Japón, con un estilo más cercano a la gestión operativa de largo plazo que al espectáculo rápido del campo de batalla.
+
+Sus títulos principales son P.T.O.: Pacific Theater of Operations (1989, PC japoneses, más tarde Mega Drive / SNES y otros sistemas), P.T.O. II: Pacific Theater of Operations (1993, PC-98, más tarde SNES / Saturn / PlayStation / Windows y otros), y P.T.O. IV: Pacific Theater of Operations (2003, PS2). Los dos primeros juegos son los principales pilares de la serie, mientras que P.T.O. IV representa la gran continuación posterior.</CustomColDescription>
+
+<CustomColDescription lang="it">P.T.O. è una serie di strategia navale ambientata nella Seconda Guerra Mondiale costruita attorno al comando delle flotte, alla logistica, alla diplomazia e alla pianificazione delle campagne del teatro del Pacifico più che all’azione diretta. Creata da Koei, è diventata una delle serie storiche di strategia più note della compagnia grazie alla sua attenzione per la guerra navale su larga scala tra Stati Uniti e Giappone, con uno stile più vicino alla gestione operativa di lungo periodo che al rapido spettacolo del campo di battaglia.
+
+I suoi titoli principali sono P.T.O.: Pacific Theater of Operations (1989, PC giapponesi, poi Mega Drive / SNES e altri sistemi), P.T.O. II: Pacific Theater of Operations (1993, PC-98, poi SNES / Saturn / PlayStation / Windows e altri), e P.T.O. IV: Pacific Theater of Operations (2003, PS2). I primi due giochi costituiscono i principali pilastri della serie, mentre P.T.O. IV rappresenta il grande seguito successivo.</CustomColDescription>
+
+<CustomColDescription lang="pt">P.T.O. é uma série de estratégia naval da Segunda Guerra Mundial construída em torno do comando de frotas, da logística, da diplomacia e do planeamento das campanhas do teatro do Pacífico, mais do que da ação direta. Criada pela Koei, tornou-se uma das séries históricas de estratégia mais marcantes da companhia graças ao seu foco na guerra naval em grande escala entre os Estados Unidos e o Japão, com um estilo mais próximo da gestão operacional de longa duração do que do espetáculo rápido do campo de batalha.
+
+Os seus títulos principais são P.T.O.: Pacific Theater of Operations (1989, PCs japoneses, mais tarde Mega Drive / SNES e outros sistemas), P.T.O. II: Pacific Theater of Operations (1993, PC-98, mais tarde SNES / Saturn / PlayStation / Windows e outros), e P.T.O. IV: Pacific Theater of Operations (2003, PS2). Os dois primeiros jogos são os principais pilares da série, enquanto P.T.O. IV representa o grande seguimento posterior.</CustomColDescription>
+
+<CustomColDescription lang="de">P.T.O. ist eine Marine-Strategieserie zum Zweiten Weltkrieg, die auf Flottenkommando, Logistik, Diplomatie und Kampagnenplanung im Pazifikkrieg statt auf direkte Action setzt. Entwickelt von Koei, wurde sie durch ihren Fokus auf groß angelegte Seekriegsführung zwischen den USA und Japan zu einer der bemerkenswerten historischen Strategieserien des Unternehmens, mit einem Stil, der eher an langfristiges operatives Management als an schnelles Schlachtfeldspektakel erinnert.
+
+Zu den Haupttiteln gehören P.T.O.: Pacific Theater of Operations (1989, japanische PCs, später Mega Drive / SNES und weitere Systeme), P.T.O. II: Pacific Theater of Operations (1993, PC-98, später SNES / Saturn / PlayStation / Windows und weitere), und P.T.O. IV: Pacific Theater of Operations (2003, PS2). Die ersten beiden Spiele bilden die wichtigsten Säulen der Reihe, während P.T.O. IV die große spätere Fortsetzung darstellt.</CustomColDescription>
+
+<CustomColDescription lang="ru">P.T.O. - это серия военно-морских стратегий о Второй мировой войне, построенная вокруг командования флотом, логистики, дипломатии и планирования кампаний на Тихоокеанском театре, а не вокруг прямого экшена. Созданная Koei, она стала одной из заметных исторических стратегических серий компании благодаря своему вниманию к крупномасштабной морской войне между США и Японией, со стилем, который ближе к долгому оперативному управлению, чем к быстрому зрелищу поля боя.
+
+Её основные игры - P.T.O.: Pacific Theater of Operations (1989, японские PC, позже Mega Drive / SNES и другие системы), P.T.O. II: Pacific Theater of Operations (1993, PC-98, позже SNES / Saturn / PlayStation / Windows и другие), и P.T.O. IV: Pacific Theater of Operations (2003, PS2). Первые две игры являются главными опорами серии, тогда как P.T.O. IV представляет собой крупное более позднее продолжение.</CustomColDescription>
+
+<CustomColDescription lang="pl">P.T.O. to seria morskich gier strategicznych o II wojnie światowej oparta na dowodzeniu flotą, logistyce, dyplomacji i planowaniu kampanii na Pacyfiku zamiast na bezpośredniej akcji. Stworzona przez Koei, stała się jedną z bardziej charakterystycznych historycznych serii strategicznych firmy dzięki skupieniu na wielkoskalowej wojnie morskiej między Stanami Zjednoczonymi a Japonią, ze stylem bliższym długofalowemu zarządzaniu operacyjnemu niż szybkiemu widowisku pola bitwy.
+
+Do jej głównych tytułów należą P.T.O.: Pacific Theater of Operations (1989, japońskie PC, później Mega Drive / SNES i inne systemy), P.T.O. II: Pacific Theater of Operations (1993, PC-98, później SNES / Saturn / PlayStation / Windows i inne), oraz P.T.O. IV: Pacific Theater of Operations (2003, PS2). Pierwsze dwie gry są głównymi filarami serii, podczas gdy P.T.O. IV stanowi jej duże późniejsze rozwinięcie.</CustomColDescription>
+
+<CustomColDescription lang="ja">P.T.O.は、直接的なアクションではなく、艦隊指揮、兵站、外交、そして太平洋戦線の作戦計画を軸にした第二次世界大戦海戦ストラテジーシリーズです。Koeiによって生み出され、アメリカと日本の大規模な海軍戦を中心に据えたことで、同社を代表する歴史戦略シリーズのひとつとなりました。その作風は、素早い戦場の見せ場よりも、長期的な作戦運営に近いものです。
+
+主な作品は、P.T.O.: Pacific Theater of Operations (1989, Japanese PCs, 後に Mega Drive / SNES ほか)、P.T.O. II: Pacific Theater of Operations (1993, PC-98, 後に SNES / Saturn / PlayStation / Windows ほか)、そして P.T.O. IV: Pacific Theater of Operations (2003, PS2) です。シリーズの中心となるのは最初の2作品であり、P.T.O. IVはその後の大きな続編にあたります。</CustomColDescription>
+
+</variables>
+</theme>

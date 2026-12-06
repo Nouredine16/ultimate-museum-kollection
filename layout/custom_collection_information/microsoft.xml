@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Microsoft</CustomColName>
+
+<CustomColReleaseDate>1975</CustomColReleaseDate>
+
+<CustomColManufacturer>Microsoft</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Microsoft is an American technology company founded in 1975 by Bill Gates and Paul Allen, first built around software before becoming a major force in PC gaming, consoles and digital services. Its gaming history includes MS-DOS and Windows as key PC platforms, with early publishing and development tied to titles such as Microsoft Flight Simulator (1982, PC), Age of Empires (1997, PC) and Midtown Madness (1999, PC).
+
+The company entered the console market with Xbox (2001), led by Halo: Combat Evolved (2001, Xbox), then expanded through Xbox 360, Xbox One and Xbox Series. Major releases include Forza Motorsport (2005, Xbox), Gears of War (2006, Xbox 360), Fable II (2008, Xbox 360), Minecraft after its acquisition of Mojang in 2014, Forza Horizon (2012, Xbox 360) and Halo Infinite (2021, Xbox One, Xbox Series, PC).
+
+Microsoft's gaming division grew through studio acquisitions and publishing labels, including Bungie during the first Xbox era, Rare in 2002, Mojang in 2014, ZeniMax Media / Bethesda in 2021 and Activision Blizzard in 2023. These brought franchises such as Minecraft, The Elder Scrolls, Fallout, DOOM, Wolfenstein, Quake, Call of Duty, Diablo, Warcraft, StarCraft, Crash Bandicoot and Tony Hawk under Microsoft's gaming umbrella.
+
+The company is also defined by Xbox Live, backward compatibility, Game Pass, cloud gaming and PC integration through Windows. Its gaming identity mixes hardware, subscription services, online infrastructure and large first-party franchises across console and PC.</CustomColDescription>
+
+<CustomColDescription lang="fr">Microsoft est une entreprise technologique américaine fondée en 1975 par Bill Gates et Paul Allen, d'abord construite autour du software avant de devenir une force majeure du jeu PC, des consoles et des services numériques. Son histoire vidéoludique inclut MS-DOS et Windows comme plateformes PC clés, avec des activités d'édition et de développement liées à des titres comme Microsoft Flight Simulator (1982, PC), Age of Empires (1997, PC) et Midtown Madness (1999, PC).
+
+L'entreprise entre sur le marché des consoles avec Xbox (2001), portée par Halo: Combat Evolved (2001, Xbox), puis s'étend avec Xbox 360, Xbox One et Xbox Series. Les sorties majeures incluent Forza Motorsport (2005, Xbox), Gears of War (2006, Xbox 360), Fable II (2008, Xbox 360), Minecraft après l'acquisition de Mojang en 2014, Forza Horizon (2012, Xbox 360) et Halo Infinite (2021, Xbox One, Xbox Series, PC).
+
+La division gaming de Microsoft grandit grâce à des acquisitions de studios et des labels d'édition, incluant Bungie durant la première ère Xbox, Rare en 2002, Mojang en 2014, ZeniMax Media / Bethesda en 2021 et Activision Blizzard en 2023. Ces rachats apportent des franchises comme Minecraft, The Elder Scrolls, Fallout, DOOM, Wolfenstein, Quake, Call of Duty, Diablo, Warcraft, StarCraft, Crash Bandicoot et Tony Hawk sous l'ombrelle gaming de Microsoft.
+
+L'entreprise se définit aussi par Xbox Live, la rétrocompatibilité, Game Pass, le cloud gaming et l'intégration PC via Windows. Son identité gaming mélange hardware, services par abonnement, infrastructure en ligne et grandes franchises first-party sur console et PC.</CustomColDescription>
+
+<CustomColDescription lang="es">Microsoft es una empresa tecnológica estadounidense fundada en 1975 por Bill Gates y Paul Allen, construida primero alrededor del software antes de convertirse en una fuerza importante en PC gaming, consolas y servicios digitales. Su historia en videojuegos incluye MS-DOS y Windows como plataformas PC clave, con publicación y desarrollo tempranos ligados a títulos como Microsoft Flight Simulator (1982, PC), Age of Empires (1997, PC) y Midtown Madness (1999, PC).
+
+La compañía entró en el mercado de consolas con Xbox (2001), liderada por Halo: Combat Evolved (2001, Xbox), y luego se expandió con Xbox 360, Xbox One y Xbox Series. Los lanzamientos importantes incluyen Forza Motorsport (2005, Xbox), Gears of War (2006, Xbox 360), Fable II (2008, Xbox 360), Minecraft tras la adquisición de Mojang en 2014, Forza Horizon (2012, Xbox 360) y Halo Infinite (2021, Xbox One, Xbox Series, PC).
+
+La división de gaming de Microsoft creció mediante adquisiciones de estudios y sellos de publicación, incluyendo Bungie durante la primera era Xbox, Rare en 2002, Mojang en 2014, ZeniMax Media / Bethesda en 2021 y Activision Blizzard en 2023. Esto llevó franquicias como Minecraft, The Elder Scrolls, Fallout, DOOM, Wolfenstein, Quake, Call of Duty, Diablo, Warcraft, StarCraft, Crash Bandicoot y Tony Hawk bajo el paraguas gaming de Microsoft.
+
+La compañía también se define por Xbox Live, retrocompatibilidad, Game Pass, cloud gaming e integración de PC mediante Windows. Su identidad gaming mezcla hardware, servicios de suscripción, infraestructura online y grandes franquicias first-party en consola y PC.</CustomColDescription>
+
+<CustomColDescription lang="it">Microsoft è un'azienda tecnologica americana fondata nel 1975 da Bill Gates e Paul Allen, inizialmente costruita attorno al software prima di diventare una forza importante nel PC gaming, nelle console e nei servizi digitali. La sua storia videoludica include MS-DOS e Windows come piattaforme PC chiave, con prime attività di pubblicazione e sviluppo legate a titoli come Microsoft Flight Simulator (1982, PC), Age of Empires (1997, PC) e Midtown Madness (1999, PC).
+
+L'azienda entra nel mercato console con Xbox (2001), guidata da Halo: Combat Evolved (2001, Xbox), poi si espande con Xbox 360, Xbox One e Xbox Series. Le uscite principali includono Forza Motorsport (2005, Xbox), Gears of War (2006, Xbox 360), Fable II (2008, Xbox 360), Minecraft dopo l'acquisizione di Mojang nel 2014, Forza Horizon (2012, Xbox 360) e Halo Infinite (2021, Xbox One, Xbox Series, PC).
+
+La divisione gaming di Microsoft cresce attraverso acquisizioni di studi e label di pubblicazione, includendo Bungie durante la prima era Xbox, Rare nel 2002, Mojang nel 2014, ZeniMax Media / Bethesda nel 2021 e Activision Blizzard nel 2023. Queste operazioni portano franchise come Minecraft, The Elder Scrolls, Fallout, DOOM, Wolfenstein, Quake, Call of Duty, Diablo, Warcraft, StarCraft, Crash Bandicoot e Tony Hawk sotto l'ombrello gaming di Microsoft.
+
+L'azienda è definita anche da Xbox Live, retrocompatibilità, Game Pass, cloud gaming e integrazione PC tramite Windows. La sua identità gaming mescola hardware, servizi in abbonamento, infrastruttura online e grandi franchise first-party tra console e PC.</CustomColDescription>
+
+<CustomColDescription lang="pt">Microsoft é uma empresa tecnológica americana fundada em 1975 por Bill Gates e Paul Allen, primeiro construída em torno de software antes de se tornar uma grande força no PC gaming, consolas e serviços digitais. A sua história nos videojogos inclui MS-DOS e Windows como plataformas PC essenciais, com publicação e desenvolvimento iniciais ligados a títulos como Microsoft Flight Simulator (1982, PC), Age of Empires (1997, PC) e Midtown Madness (1999, PC).
+
+A empresa entrou no mercado das consolas com Xbox (2001), liderada por Halo: Combat Evolved (2001, Xbox), depois expandindo-se através de Xbox 360, Xbox One e Xbox Series. Os principais lançamentos incluem Forza Motorsport (2005, Xbox), Gears of War (2006, Xbox 360), Fable II (2008, Xbox 360), Minecraft após a aquisição da Mojang em 2014, Forza Horizon (2012, Xbox 360) e Halo Infinite (2021, Xbox One, Xbox Series, PC).
+
+A divisão gaming da Microsoft cresceu através de aquisições de estúdios e selos de publicação, incluindo Bungie durante a primeira era Xbox, Rare em 2002, Mojang em 2014, ZeniMax Media / Bethesda em 2021 e Activision Blizzard em 2023. Estas aquisições trouxeram franchises como Minecraft, The Elder Scrolls, Fallout, DOOM, Wolfenstein, Quake, Call of Duty, Diablo, Warcraft, StarCraft, Crash Bandicoot e Tony Hawk para o universo gaming da Microsoft.
+
+A empresa também é definida por Xbox Live, retrocompatibilidade, Game Pass, cloud gaming e integração PC através de Windows. A sua identidade gaming mistura hardware, serviços de subscrição, infraestrutura online e grandes franchises first-party entre consola e PC.</CustomColDescription>
+
+<CustomColDescription lang="de">Microsoft ist ein amerikanisches Technologieunternehmen, gegründet 1975 von Bill Gates und Paul Allen, zunächst auf Software aufgebaut, bevor es zu einer großen Kraft im PC-Gaming, bei Konsolen und digitalen Diensten wurde. Seine Spielegeschichte umfasst MS-DOS und Windows als zentrale PC-Plattformen, mit frühem Publishing und Entwicklung rund um Titel wie Microsoft Flight Simulator (1982, PC), Age of Empires (1997, PC) und Midtown Madness (1999, PC).
+
+Das Unternehmen trat mit Xbox (2001) in den Konsolenmarkt ein, angeführt von Halo: Combat Evolved (2001, Xbox), und expandierte danach über Xbox 360, Xbox One und Xbox Series. Wichtige Veröffentlichungen umfassen Forza Motorsport (2005, Xbox), Gears of War (2006, Xbox 360), Fable II (2008, Xbox 360), Minecraft nach der Übernahme von Mojang 2014, Forza Horizon (2012, Xbox 360) und Halo Infinite (2021, Xbox One, Xbox Series, PC).
+
+Microsofts Gaming-Sparte wuchs durch Studioübernahmen und Publishing-Labels, darunter Bungie während der ersten Xbox-Ära, Rare 2002, Mojang 2014, ZeniMax Media / Bethesda 2021 und Activision Blizzard 2023. Dadurch kamen Franchises wie Minecraft, The Elder Scrolls, Fallout, DOOM, Wolfenstein, Quake, Call of Duty, Diablo, Warcraft, StarCraft, Crash Bandicoot und Tony Hawk unter Microsofts Gaming-Dach.
+
+Das Unternehmen wird außerdem durch Xbox Live, Abwärtskompatibilität, Game Pass, Cloud-Gaming und PC-Integration über Windows geprägt. Seine Gaming-Identität verbindet Hardware, Abonnementdienste, Online-Infrastruktur und große First-Party-Franchises auf Konsole und PC.</CustomColDescription>
+
+<CustomColDescription lang="ru">Microsoft - это американская технологическая компания, основанная в 1975 году Bill Gates и Paul Allen, сначала построенная вокруг software, а затем ставшая крупной силой в PC gaming, консолях и цифровых сервисах. Ее игровая история включает MS-DOS и Windows как ключевые PC-платформы, с ранним publishing и development, связанными с такими играми, как Microsoft Flight Simulator (1982, PC), Age of Empires (1997, PC) и Midtown Madness (1999, PC).
+
+Компания вышла на консольный рынок с Xbox (2001), во главе с Halo: Combat Evolved (2001, Xbox), затем расширилась через Xbox 360, Xbox One и Xbox Series. Крупные релизы включают Forza Motorsport (2005, Xbox), Gears of War (2006, Xbox 360), Fable II (2008, Xbox 360), Minecraft после приобретения Mojang в 2014 году, Forza Horizon (2012, Xbox 360) и Halo Infinite (2021, Xbox One, Xbox Series, PC).
+
+Игровое подразделение Microsoft выросло через studio acquisitions и publishing labels, включая Bungie во время первой эпохи Xbox, Rare в 2002 году, Mojang в 2014 году, ZeniMax Media / Bethesda в 2021 году и Activision Blizzard в 2023 году. Это привело под игровую зону Microsoft такие франшизы, как Minecraft, The Elder Scrolls, Fallout, DOOM, Wolfenstein, Quake, Call of Duty, Diablo, Warcraft, StarCraft, Crash Bandicoot и Tony Hawk.
+
+Компания также определяется Xbox Live, backward compatibility, Game Pass, cloud gaming и интеграцией PC через Windows. Ее игровая идентичность смешивает hardware, subscription services, online infrastructure и крупные first-party franchises на консолях и PC.</CustomColDescription>
+
+<CustomColDescription lang="pl">Microsoft to amerykańska firma technologiczna założona w 1975 roku przez Billa Gatesa i Paula Allena, najpierw zbudowana wokół software, zanim stała się dużą siłą w PC gaming, konsolach i usługach cyfrowych. Jej historia gier obejmuje MS-DOS i Windows jako kluczowe platformy PC, z wczesnym publishing i development związanymi z tytułami takimi jak Microsoft Flight Simulator (1982, PC), Age of Empires (1997, PC) i Midtown Madness (1999, PC).
+
+Firma weszła na rynek konsol z Xbox (2001), prowadzonym przez Halo: Combat Evolved (2001, Xbox), a następnie rozwinęła się przez Xbox 360, Xbox One i Xbox Series. Ważne wydania obejmują Forza Motorsport (2005, Xbox), Gears of War (2006, Xbox 360), Fable II (2008, Xbox 360), Minecraft po przejęciu Mojang w 2014 roku, Forza Horizon (2012, Xbox 360) i Halo Infinite (2021, Xbox One, Xbox Series, PC).
+
+Dział gaming Microsoftu rozwijał się przez studio acquisitions i publishing labels, w tym Bungie w pierwszej erze Xbox, Rare w 2002 roku, Mojang w 2014 roku, ZeniMax Media / Bethesda w 2021 roku i Activision Blizzard w 2023 roku. To wprowadziło pod gamingowy parasol Microsoftu franczyzy takie jak Minecraft, The Elder Scrolls, Fallout, DOOM, Wolfenstein, Quake, Call of Duty, Diablo, Warcraft, StarCraft, Crash Bandicoot i Tony Hawk.
+
+Firmę definiują także Xbox Live, backward compatibility, Game Pass, cloud gaming i integracja PC przez Windows. Jej gamingowa tożsamość łączy hardware, subscription services, online infrastructure i duże first-party franchises na konsolach oraz PC.</CustomColDescription>
+
+<CustomColDescription lang="ja">Microsoftは、Bill GatesとPaul Allenによって1975年に設立されたアメリカのテクノロジー企業で、最初はsoftwareを中心に成長し、その後PC gaming、コンソール、デジタルサービスの大きな存在となった。ゲーム史ではMS-DOSとWindowsが主要なPCプラットフォームとなり、初期のpublishingとdevelopmentはMicrosoft Flight Simulator (1982, PC)、Age of Empires (1997, PC)、Midtown Madness (1999, PC)などと結びついている。
+
+同社はXbox (2001)でコンソール市場へ参入し、Halo: Combat Evolved (2001, Xbox)を軸に、その後Xbox 360、Xbox One、Xbox Seriesへ拡大した。主要作にはForza Motorsport (2005, Xbox)、Gears of War (2006, Xbox 360)、Fable II (2008, Xbox 360)、2014年のMojang買収後のMinecraft、Forza Horizon (2012, Xbox 360)、Halo Infinite (2021, Xbox One, Xbox Series, PC)が含まれる。
+
+Microsoftのgaming部門はstudio acquisitionsとpublishing labelsによって成長し、初代Xbox時代のBungie、2002年のRare、2014年のMojang、2021年のZeniMax Media / Bethesda、2023年のActivision Blizzardを含むようになった。これによりMinecraft、The Elder Scrolls、Fallout、DOOM、Wolfenstein、Quake、Call of Duty、Diablo、Warcraft、StarCraft、Crash Bandicoot、Tony HawkなどのフランチャイズがMicrosoftのgaming umbrellaに入った。
+
+同社はXbox Live、backward compatibility、Game Pass、cloud gaming、Windowsを通じたPC integrationでも定義される。そのgaming identityは、hardware、subscription services、online infrastructure、コンソールとPCにまたがる大規模なfirst-party franchisesを組み合わせている。</CustomColDescription>
+
+</variables>
+</theme>

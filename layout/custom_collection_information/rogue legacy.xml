@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rogue Legacy</CustomColName>
+
+<CustomColReleaseDate>2013</CustomColReleaseDate>
+
+<CustomColManufacturer>Cellar Door Games</CustomColManufacturer>
+
+<CustomColRegion>ca</CustomColRegion>
+
+<CustomColDescription>Rogue Legacy is Cellar Door Games’ genealogical roguelite platform series, launched with Rogue Legacy (2013, Windows, PS3, PS4, PS Vita, Xbox One, Switch, iOS) and built around procedural castle runs, permanent manor upgrades and heirs who inherit both traits and bizarre conditions from the previous generation. Its identity comes from blending fast 2D action with metroidvania structure and a light comedic tone around a family line repeatedly throwing itself into the same cursed castle.
+
+The main follow-up is Rogue Legacy 2 (2022, Windows, Xbox One, Xbox Series, Switch, PS4, PS5), which expands the formula with more classes, larger biomes and a broader progression system while keeping the dynasty concept at the center. A useful anecdote is that Cellar Door Games coined the label “genealogical roguelite” around the series, and that Rogue Legacy became one of the key early games in defining the modern roguelite boom.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rogue Legacy est la série de plates-formes roguelite généalogique de Cellar Door Games, lancée avec Rogue Legacy (2013, Windows, PS3, PS4, PS Vita, Xbox One, Switch, iOS) et construite autour d’explorations procédurales de château, d’améliorations permanentes du manoir et d’héritiers qui récupèrent à la fois les traits et les conditions étranges de la génération précédente. Son identité vient du mélange entre action 2D rapide, structure metroidvania et ton légèrement comique autour d’une lignée familiale se jetant sans cesse dans le même château maudit.
+
+La principale suite est Rogue Legacy 2 (2022, Windows, Xbox One, Xbox Series, Switch, PS4, PS5), qui élargit la formule avec plus de classes, des biomes plus vastes et une progression plus large tout en gardant le concept dynastique au centre. Une anecdote utile est que Cellar Door Games a popularisé autour de la série l’expression “genealogical roguelite”, et que Rogue Legacy est devenu l’un des jeux importants des débuts du boom moderne du roguelite.</CustomColDescription>
+
+<CustomColDescription lang="es">Rogue Legacy es la serie de plataformas roguelite genealógica de Cellar Door Games, iniciada con Rogue Legacy (2013, Windows, PS3, PS4, PS Vita, Xbox One, Switch, iOS) y construida alrededor de recorridos procedurales por castillos, mejoras permanentes de la mansión y herederos que reciben tanto rasgos como extrañas condiciones de la generación anterior. Su identidad nace de mezclar acción 2D rápida con estructura metroidvania y un tono ligeramente cómico en torno a una familia que se lanza una y otra vez al mismo castillo maldito.
+
+La principal secuela es Rogue Legacy 2 (2022, Windows, Xbox One, Xbox Series, Switch, PS4, PS5), que amplía la fórmula con más clases, biomas más grandes y un sistema de progresión más amplio, manteniendo el concepto de dinastía en el centro. Una anécdota útil es que Cellar Door Games acuñó alrededor de la serie la etiqueta “genealogical roguelite”, y que Rogue Legacy se convirtió en uno de los primeros juegos clave para definir el boom moderno del roguelite.</CustomColDescription>
+
+<CustomColDescription lang="it">Rogue Legacy è la serie platform roguelite genealogica di Cellar Door Games, avviata con Rogue Legacy (2013, Windows, PS3, PS4, PS Vita, Xbox One, Switch, iOS) e costruita attorno a esplorazioni procedurali del castello, potenziamenti permanenti della magione ed eredi che ricevono sia tratti sia bizzarre condizioni dalla generazione precedente. La sua identità nasce dalla fusione tra azione 2D veloce, struttura metroidvania e un tono leggermente comico attorno a una stirpe familiare che continua a gettarsi nello stesso castello maledetto.
+
+Il seguito principale è Rogue Legacy 2 (2022, Windows, Xbox One, Xbox Series, Switch, PS4, PS5), che amplia la formula con più classi, biomi più grandi e una progressione più estesa, mantenendo il concetto dinastico al centro. Un aneddoto utile è che Cellar Door Games ha coniato attorno alla serie l’etichetta “genealogical roguelite”, e che Rogue Legacy è diventato uno dei giochi iniziali più importanti nel definire il boom moderno dei roguelite.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rogue Legacy é a série de plataformas roguelite genealógica da Cellar Door Games, lançada com Rogue Legacy (2013, Windows, PS3, PS4, PS Vita, Xbox One, Switch, iOS) e construída em torno de explorações procedurais de castelos, melhoramentos permanentes da mansão e herdeiros que recebem tanto traços como condições bizarras da geração anterior. A sua identidade vem da mistura entre ação 2D rápida, estrutura metroidvania e um tom ligeiramente cómico em torno de uma linhagem familiar que continua a atirar-se para o mesmo castelo amaldiçoado.
+
+A principal continuação é Rogue Legacy 2 (2022, Windows, Xbox One, Xbox Series, Switch, PS4, PS5), que expande a fórmula com mais classes, biomas maiores e um sistema de progressão mais amplo, mantendo o conceito dinástico no centro. Uma curiosidade útil é que a Cellar Door Games cunhou em torno da série a expressão “genealogical roguelite”, e que Rogue Legacy se tornou um dos primeiros jogos-chave na definição do boom moderno do roguelite.</CustomColDescription>
+
+<CustomColDescription lang="de">Rogue Legacy ist Cellar Door Games’ genealogische Roguelite-Platformreihe, gestartet mit Rogue Legacy (2013, Windows, PS3, PS4, PS Vita, Xbox One, Switch, iOS) und aufgebaut um prozedurale Burgdurchläufe, permanente Herrenhaus-Upgrades und Erben, die sowohl Eigenschaften als auch bizarre Zustände von der vorherigen Generation übernehmen. Ihre Identität entsteht aus der Verbindung von schneller 2D-Action, Metroidvania-Struktur und einem leicht humorvollen Ton rund um eine Familienlinie, die sich immer wieder in dasselbe verfluchte Schloss stürzt.
+
+Der wichtigste Nachfolger ist Rogue Legacy 2 (2022, Windows, Xbox One, Xbox Series, Switch, PS4, PS5), das die Formel mit mehr Klassen, größeren Biomen und einem breiteren Fortschrittssystem erweitert, während das Dynastiekonzept im Mittelpunkt bleibt. Eine nützliche Anekdote ist, dass Cellar Door Games rund um die Reihe die Bezeichnung “genealogical roguelite” prägte und Rogue Legacy zu einem der frühen Schlüsselspiele beim modernen Roguelite-Boom wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rogue Legacy - это генеалогическая платформенная roguelite-серия от Cellar Door Games, начавшаяся с Rogue Legacy (2013, Windows, PS3, PS4, PS Vita, Xbox One, Switch, iOS) и построенная вокруг процедурных забегов по замку, постоянных улучшений поместья и наследников, которые получают как черты, так и странные состояния от предыдущего поколения. Её идентичность строится на сочетании быстрой 2D-экшен-механики, metroidvania-структуры и лёгкого комедийного тона вокруг семейной линии, которая снова и снова бросается в один и тот же проклятый замок.
+
+Главным продолжением стала Rogue Legacy 2 (2022, Windows, Xbox One, Xbox Series, Switch, PS4, PS5), которая расширяет формулу за счёт большего числа классов, более крупных биомов и более широкой системы прогресса, сохраняя династическую идею в центре. Полезный факт в том, что Cellar Door Games ввела вокруг серии определение “genealogical roguelite”, а Rogue Legacy стала одной из ранних ключевых игр в формировании современного бума roguelite.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rogue Legacy to genealogiczna platformowa seria roguelite od Cellar Door Games, zapoczątkowana przez Rogue Legacy (2013, Windows, PS3, PS4, PS Vita, Xbox One, Switch, iOS) i oparta na proceduralnych wyprawach przez zamek, stałych ulepszeniach posiadłości oraz spadkobiercach dziedziczących zarówno cechy, jak i dziwaczne przypadłości poprzedniego pokolenia. Jej tożsamość wynika z połączenia szybkiej akcji 2D, struktury metroidvanii i lekko komediowego tonu wokół rodu, który raz po raz rzuca się do tego samego przeklętego zamku.
+
+Główną kontynuacją jest Rogue Legacy 2 (2022, Windows, Xbox One, Xbox Series, Switch, PS4, PS5), które rozwija formułę o więcej klas, większe biomy i szerszy system progresji, zachowując przy tym koncepcję dynastii w centrum. Przydatną ciekawostką jest to, że Cellar Door Games ukuło wokół tej serii określenie “genealogical roguelite”, a Rogue Legacy stało się jedną z ważnych wczesnych gier definiujących współczesny boom na roguelite.</CustomColDescription>
+
+<CustomColDescription lang="ja">Rogue Legacyは、Cellar Door Gamesによるgenealogical roguelite platformシリーズで、Rogue Legacy (2013, Windows, PS3, PS4, PS Vita, Xbox One, Switch, iOS) から始まった。proceduralなcastle探索、permanentなmanor upgrade、そして前の世代からtraitsや奇妙なconditionsを受け継ぐheirたちを軸にしており、速い2D action、metroidvania構造、同じ呪われたcastleに何度も挑むfamily lineをめぐる軽いcomedic toneがこのシリーズの個性になっている。
+
+主な続編は Rogue Legacy 2 (2022, Windows, Xbox One, Xbox Series, Switch, PS4, PS5) で、より多くのclass、広いbiome、より大きなprogression systemへと発展しつつ、dynasty conceptを中心に保っている。役立つ逸話として、Cellar Door Gamesはこのシリーズの周辺で“genealogical roguelite”という呼び方を打ち出しており、Rogue Legacyはmodern roguelite boomを形作った初期の重要作のひとつになった。</CustomColDescription>
+
+</variables>
+</theme>

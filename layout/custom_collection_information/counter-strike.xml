@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Counter-Strike</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Valve</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Counter-Strike is a tactical first-person shooter series that began as a Half-Life mod before becoming a Valve franchise in 2000. It became one of the most important competitive PC action series through its team-based Terrorist versus Counter-Terrorist matches, round-based economy, and emphasis on precision, map control, and skill.
+
+The series includes Counter-Strike, Counter-Strike: Condition Zero, Counter-Strike: Source, Counter-Strike: Global Offensive, and Counter-Strike 2. It has been primarily tied to Windows and later also appeared on platforms such as Xbox, Xbox 360, PlayStation 3, macOS, and Linux, but its core identity has always remained centered on PC.
+
+More recently, Counter-Strike 2 replaced Global Offensive in 2023 and became the current main entry, making the original Counter-Strike the foundation of the series and Counter-Strike 2 its modern competitive continuation.</CustomColDescription>
+
+<CustomColDescription lang="pl">Counter-Strike to taktyczna seria first-person shooter, która zaczęła się jako mod do Half-Life, zanim w 2000 roku stała się marką Valve. Stała się jedną z najważniejszych konkurencyjnych serii akcji na PC dzięki drużynowym starciom Terrorists kontra Counter-Terrorists, ekonomii opartej na rundach oraz naciskowi na precyzję, kontrolę mapy i umiejętności.
+
+Seria obejmuje Counter-Strike, Counter-Strike: Condition Zero, Counter-Strike: Source, Counter-Strike: Global Offensive i Counter-Strike 2. Była przede wszystkim związana z Windows, a później pojawiła się także na platformach takich jak Xbox, Xbox 360, PlayStation 3, macOS i Linux, ale jej główna tożsamość zawsze pozostawała mocno skupiona na PC.
+
+Nowszym etapem serii stało się Counter-Strike 2, które zastąpiło Global Offensive w 2023 roku i zostało nową główną odsłoną. Oryginalny Counter-Strike pozostaje więc fundamentem całej serii, a Counter-Strike 2 jej współczesną kontynuacją w świecie rywalizacji.</CustomColDescription>
+
+<CustomColDescription lang="ru">Counter-Strike - это тактическая серия first-person shooter, начавшаяся как мод для Half-Life, прежде чем в 2000 году стать франшизой Valve. Она стала одной из самых важных соревновательных PC-серий благодаря командным матчам Terrorist против Counter-Terrorist, экономике по раундам и акценту на точность, контроль карты и мастерство.
+
+Серия включает Counter-Strike, Counter-Strike: Condition Zero, Counter-Strike: Source, Counter-Strike: Global Offensive и Counter-Strike 2. Она в первую очередь была связана с Windows, а позже также появилась на таких платформах, как Xbox, Xbox 360, PlayStation 3, macOS и Linux, но её основная идентичность всегда оставалась сосредоточенной на PC.
+
+Позднее Counter-Strike 2 заменил Global Offensive в 2023 году и стал текущей основной частью серии. Поэтому оригинальный Counter-Strike остаётся фундаментом всей серии, а Counter-Strike 2 - её современным соревновательным продолжением.</CustomColDescription>
+
+<CustomColDescription lang="es">Counter-Strike es una serie de first-person shooters tácticos que comenzó como un mod de Half-Life antes de convertirse en una franquicia de Valve en 2000. Se convirtió en una de las series competitivas de acción para PC más importantes gracias a sus enfrentamientos por equipos entre Terrorists y Counter-Terrorists, su economía por rondas y su énfasis en la precisión, el control del mapa y la habilidad.
+
+La serie incluye Counter-Strike, Counter-Strike: Condition Zero, Counter-Strike: Source, Counter-Strike: Global Offensive y Counter-Strike 2. Ha estado ligada principalmente a Windows y más tarde también apareció en plataformas como Xbox, Xbox 360, PlayStation 3, macOS y Linux, pero su identidad central siempre ha permanecido centrada en PC.
+
+Más recientemente, Counter-Strike 2 sustituyó a Global Offensive en 2023 y se convirtió en la entrega principal actual, haciendo del Counter-Strike original la base de la serie y de Counter-Strike 2 su continuación competitiva moderna.</CustomColDescription>
+
+<CustomColDescription lang="de">Counter-Strike ist eine taktische First-Person-Shooter-Reihe, die als Half-Life-Mod begann, bevor sie im Jahr 2000 zu einer Valve-Franchise wurde. Sie wurde durch ihre teambasierten Terrorist-gegen-Counter-Terrorist-Matches, ihre rundenbasierte Ökonomie und ihren Fokus auf Präzision, Kartenkontrolle und Können zu einer der wichtigsten kompetitiven PC-Actionreihen.
+
+Zur Reihe gehören Counter-Strike, Counter-Strike: Condition Zero, Counter-Strike: Source, Counter-Strike: Global Offensive und Counter-Strike 2. Sie war in erster Linie mit Windows verbunden und erschien später auch auf Plattformen wie Xbox, Xbox 360, PlayStation 3, macOS und Linux, doch ihre Kernidentität blieb immer auf den PC ausgerichtet.
+
+Später ersetzte Counter-Strike 2 im Jahr 2023 Global Offensive und wurde zum aktuellen Haupteintrag der Reihe. Damit bleibt das ursprüngliche Counter-Strike das Fundament der Serie, während Counter-Strike 2 ihre moderne kompetitive Fortsetzung ist.</CustomColDescription>
+
+<CustomColDescription lang="fr">Counter-Strike est une série de jeux de tir tactiques à la première personne qui a commencé comme un mod de Half-Life avant de devenir une franchise Valve en 2000. Elle est devenue l’une des séries d’action compétitive sur PC les plus importantes grâce à ses affrontements en équipes Terrorists contre Counter-Terrorists, à son économie par manches et à son accent sur la précision, le contrôle de la carte et le talent.
+
+La série comprend Counter-Strike, Counter-Strike: Condition Zero, Counter-Strike: Source, Counter-Strike: Global Offensive et Counter-Strike 2. Elle a été principalement liée à Windows et est ensuite apparue aussi sur des plateformes comme Xbox, Xbox 360, PlayStation 3, macOS et Linux, mais son identité centrale est toujours restée avant tout liée au PC.
+
+Plus récemment, Counter-Strike 2 a remplacé Global Offensive en 2023 et est devenu l’épisode principal actuel, faisant du Counter-Strike original la base fondatrice de la série et de Counter-Strike 2 sa continuation compétitive moderne.</CustomColDescription>
+
+<CustomColDescription lang="it">Counter-Strike è una serie di first-person shooter tattici che iniziò come mod di Half-Life prima di diventare una franchise di Valve nel 2000. È diventata una delle serie action competitive per PC più importanti grazie alle sue partite a squadre tra Terrorists e Counter-Terrorists, all’economia a round e all’enfasi su precisione, controllo della mappa e abilità.
+
+La serie comprende Counter-Strike, Counter-Strike: Condition Zero, Counter-Strike: Source, Counter-Strike: Global Offensive e Counter-Strike 2. È stata legata soprattutto a Windows e in seguito è arrivata anche su piattaforme come Xbox, Xbox 360, PlayStation 3, macOS e Linux, ma la sua identità centrale è sempre rimasta fortemente legata al PC.
+
+Più recentemente, Counter-Strike 2 ha sostituito Global Offensive nel 2023 ed è diventato il capitolo principale attuale, rendendo l’originale Counter-Strike il fondamento della serie e Counter-Strike 2 la sua moderna continuazione competitiva.</CustomColDescription>
+
+<CustomColDescription lang="pt">Counter-Strike é uma série de first-person shooters táticos que começou como um mod de Half-Life antes de se tornar uma franquia da Valve em 2000. Tornou-se uma das séries de ação competitiva para PC mais importantes graças aos seus confrontos em equipa entre Terrorists e Counter-Terrorists, à economia por rondas e à ênfase na precisão, no controlo do mapa e na habilidade.
+
+A série inclui Counter-Strike, Counter-Strike: Condition Zero, Counter-Strike: Source, Counter-Strike: Global Offensive e Counter-Strike 2. Esteve ligada sobretudo ao Windows e mais tarde também apareceu em plataformas como Xbox, Xbox 360, PlayStation 3, macOS e Linux, mas a sua identidade central sempre permaneceu centrada no PC.
+
+Mais recentemente, Counter-Strike 2 substituiu Global Offensive em 2023 e tornou-se a entrada principal atual, fazendo do Counter-Strike original a base da série e de Counter-Strike 2 a sua continuação competitiva moderna.</CustomColDescription>
+
+<CustomColDescription lang="nl">Counter-Strike is een tactische first-person shooterreeks die begon als een Half-Life-mod voordat ze in 2000 een Valve-franchise werd. De reeks groeide uit tot een van de belangrijkste competitieve pc-actieseries dankzij teamgevechten tussen Terrorists en Counter-Terrorists, een economie per ronde en een sterke nadruk op precisie, mapcontrole en vaardigheid.
+
+De reeks omvat Counter-Strike, Counter-Strike: Condition Zero, Counter-Strike: Source, Counter-Strike: Global Offensive en Counter-Strike 2. Ze was vooral verbonden met Windows en verscheen later ook op platforms zoals Xbox, Xbox 360, PlayStation 3, macOS en Linux, maar haar kernidentiteit is altijd op pc gericht gebleven.
+
+Meer recent verving Counter-Strike 2 in 2023 Global Offensive en werd het de huidige hoofdgame, waardoor het oorspronkelijke Counter-Strike de basis van de reeks blijft en Counter-Strike 2 de moderne competitieve voortzetting ervan is.</CustomColDescription>
+
+<CustomColDescription lang="ja">Counter-Strikeは、Half-Lifeのmodとして始まり、2000年にValveのシリーズとなったタクティカルfirst-person shooterです。Terrorists対Counter-Terroristsのチーム戦、ラウンド制の経済システム、そして精度、マップ支配、技量を重視する作りによって、PC競技アクションを代表する最重要シリーズのひとつになりました。
+
+シリーズにはCounter-Strike、Counter-Strike: Condition Zero、Counter-Strike: Source、Counter-Strike: Global Offensive、そしてCounter-Strike 2があります。主にWindowsと強く結び付いて発展し、その後Xbox、Xbox 360、PlayStation 3、macOS、Linuxにも展開されましたが、シリーズの中心的な個性は一貫してPCにあります。
+
+さらに近年では、Counter-Strike 2が2023年にGlobal Offensiveを置き換え、現在の主力作品となりました。こうしてオリジナルのCounter-Strikeはシリーズの土台であり続け、Counter-Strike 2はその現代的な競技シーンを担う継続作となっています。</CustomColDescription>
+
+</variables>
+</theme>

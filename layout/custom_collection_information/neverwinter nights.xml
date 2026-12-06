@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Neverwinter Nights</CustomColName>
+
+<CustomColReleaseDate>2002</CustomColReleaseDate>
+
+<CustomColManufacturer>Multiple Publishers</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Neverwinter Nights is a Dungeons &amp; Dragons RPG line built around Forgotten Realms adventuring, party-based questing, and player-made campaigns. More than a standard fantasy series, it became especially known for its toolsets, persistent worlds, and long life in the PC RPG scene beyond its main stories.
+
+The key titles are Neverwinter Nights (2002, Windows / Mac / Linux), Neverwinter Nights 2 (2006, Windows / Mac), and major expansions such as Shadows of Undrentide (2003), Hordes of the Underdark (2003), and Mask of the Betrayer (2007). The series is mainly remembered for the first game’s custom module scene and for Neverwinter Nights 2 as the other main pillar of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Neverwinter Nights est une série de RPG Dungeons &amp; Dragons construite autour de l’aventure dans les Forgotten Realms, des quêtes en groupe et des campagnes créées par les joueurs. Plus qu’une simple série de fantasy, elle s’est surtout fait connaître pour ses outils de création, ses mondes persistants et sa longue présence dans la scène du RPG PC au-delà de ses histoires principales.
+
+Les titres clés sont Neverwinter Nights (2002, Windows / Mac / Linux), Neverwinter Nights 2 (2006, Windows / Mac), ainsi que des extensions majeures comme Shadows of Undrentide (2003), Hordes of the Underdark (2003) et Mask of the Betrayer (2007). La série est surtout retenue pour la scène des modules personnalisés du premier jeu et pour Neverwinter Nights 2 comme l’autre grand pilier de la gamme.</CustomColDescription>
+
+<CustomColDescription lang="es">Neverwinter Nights es una serie de RPG de Dungeons &amp; Dragons construida en torno a la aventura en Forgotten Realms, las misiones en grupo y las campañas creadas por los jugadores. Más que una serie de fantasía estándar, destacó especialmente por sus herramientas de creación, sus mundos persistentes y su larga vida dentro de la escena del RPG para PC más allá de sus historias principales.
+
+Los títulos clave son Neverwinter Nights (2002, Windows / Mac / Linux), Neverwinter Nights 2 (2006, Windows / Mac), y expansiones importantes como Shadows of Undrentide (2003), Hordes of the Underdark (2003) y Mask of the Betrayer (2007). La serie se recuerda sobre todo por la escena de módulos personalizados del primer juego y por Neverwinter Nights 2 como el otro gran pilar de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">Neverwinter Nights è una serie di RPG di Dungeons &amp; Dragons costruita attorno all’avventura nei Forgotten Realms, alle missioni di gruppo e alle campagne create dai giocatori. Più che una normale serie fantasy, si è distinta soprattutto per i suoi toolset, i mondi persistenti e la sua lunga vita nella scena dei RPG su PC oltre le storie principali.
+
+I titoli chiave sono Neverwinter Nights (2002, Windows / Mac / Linux), Neverwinter Nights 2 (2006, Windows / Mac), e grandi espansioni come Shadows of Undrentide (2003), Hordes of the Underdark (2003) e Mask of the Betrayer (2007). La serie è ricordata soprattutto per la scena dei moduli personalizzati del primo gioco e per Neverwinter Nights 2 come l’altro grande pilastro della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Neverwinter Nights é uma série de RPG de Dungeons &amp; Dragons construída em torno da aventura em Forgotten Realms, de missões em grupo e de campanhas criadas pelos jogadores. Mais do que uma série de fantasia comum, destacou-se sobretudo pelos seus toolsets, pelos mundos persistentes e pela sua longa presença na cena dos RPG para PC para além das histórias principais.
+
+Os títulos-chave são Neverwinter Nights (2002, Windows / Mac / Linux), Neverwinter Nights 2 (2006, Windows / Mac), e expansões importantes como Shadows of Undrentide (2003), Hordes of the Underdark (2003) e Mask of the Betrayer (2007). A série é lembrada principalmente pela cena de módulos personalizados do primeiro jogo e por Neverwinter Nights 2 como o outro grande pilar da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Neverwinter Nights ist eine Dungeons &amp; Dragons-RPG-Reihe, die auf Abenteuer in den Forgotten Realms, gruppenbasierte Quests und von Spielern erstellte Kampagnen setzt. Mehr als eine gewöhnliche Fantasy-Serie wurde sie besonders für ihre Toolsets, persistenten Welten und ihre lange Präsenz in der PC-RPG-Szene über die Hauptgeschichten hinaus bekannt.
+
+Die wichtigsten Titel sind Neverwinter Nights (2002, Windows / Mac / Linux), Neverwinter Nights 2 (2006, Windows / Mac) sowie große Erweiterungen wie Shadows of Undrentide (2003), Hordes of the Underdark (2003) und Mask of the Betrayer (2007). Die Reihe wird vor allem wegen der benutzerdefinierten Modulszene des ersten Spiels und wegen Neverwinter Nights 2 als dem anderen großen Pfeiler der Reihe erinnert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Neverwinter Nights - это серия RPG по Dungeons &amp; Dragons, построенная вокруг приключений в Forgotten Realms, групповых заданий и кампаний, созданных самими игроками. Больше чем обычная фэнтезийная серия, она особенно известна своими инструментами создания, постоянными мирами и долгой жизнью в PC RPG-среде за пределами основных сюжетов.
+
+Ключевые игры - Neverwinter Nights (2002, Windows / Mac / Linux), Neverwinter Nights 2 (2006, Windows / Mac), а также крупные дополнения Shadows of Undrentide (2003), Hordes of the Underdark (2003) и Mask of the Betrayer (2007). Серия в основном запомнилась сценой пользовательских модулей первой игры и Neverwinter Nights 2 как другим главным столпом этой линейки.</CustomColDescription>
+
+<CustomColDescription lang="pl">Neverwinter Nights to seria RPG osadzona w Dungeons &amp; Dragons, zbudowana wokół przygód w Forgotten Realms, zadań drużynowych i kampanii tworzonych przez graczy. Bardziej niż zwykła seria fantasy zasłynęła przede wszystkim dzięki swoim narzędziom edycyjnym, persistent worlds i długiej obecności na scenie pecetowych RPG poza głównymi historiami.
+
+Kluczowe tytuły to Neverwinter Nights (2002, Windows / Mac / Linux), Neverwinter Nights 2 (2006, Windows / Mac), a także duże dodatki takie jak Shadows of Undrentide (2003), Hordes of the Underdark (2003) i Mask of the Betrayer (2007). Seria jest pamiętana głównie za scenę własnych modułów pierwszej gry oraz za Neverwinter Nights 2 jako drugi główny filar tej linii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Neverwinter Nightsは、Forgotten Realmsでの冒険、パーティ制のクエスト、そしてプレイヤー制作キャンペーンを軸にしたDungeons &amp; DragonsのRPGシリーズです。一般的なファンタジーシリーズ以上に、ツールセット、持続的に遊ばれたワールド、そして本編以外でも長く続いたPC RPGシーンで特によく知られています。
+
+中心となる作品はNeverwinter Nights (2002, Windows / Mac / Linux) と Neverwinter Nights 2 (2006, Windows / Mac)で、主要拡張としてShadows of Undrentide (2003)、Hordes of the Underdark (2003)、Mask of the Betrayer (2007)があります。シリーズは主に初代作のカスタムモジュール文化と、もうひとつの大きな柱であるNeverwinter Nights 2でよく記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Pro Wrestling</CustomColName>
+
+<CustomColReleaseDate>1986</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Pro Wrestling is Nintendo’s small wrestling game line, first released in 1986 on Famicom Disk System and later adapted to NES and PlayChoice-10 arcade hardware. Rather than a long-running franchise, it is mostly remembered as an early Nintendo sports title with a distinctive cast, simple grappling mechanics and a lasting cult reputation.
+
+The key versions are Pro Wrestling (1986, Famicom Disk System), Pro Wrestling (1987, NES) and Pro Wrestling (1986, Arcade - PlayChoice-10). The game is especially remembered for the “A winner is you” line, which became one of the best-known translation oddities of the NES era.</CustomColDescription>
+
+<CustomColDescription lang="fr">Pro Wrestling est la petite gamme de jeux de catch de Nintendo, sortie d’abord en 1986 sur Famicom Disk System puis adaptée sur NES et sur le hardware arcade PlayChoice-10. Plutôt qu’une franchise de longue durée, elle reste surtout connue comme un titre sportif précoce de Nintendo, avec un casting distinctif, des mécaniques de prise simples et une réputation culte durable.
+
+Les versions clés sont Pro Wrestling (1986, Famicom Disk System), Pro Wrestling (1987, NES) et Pro Wrestling (1986, Arcade - PlayChoice-10). Le jeu est surtout resté célèbre pour la phrase “A winner is you”, devenue l’une des étrangetés de traduction les plus connues de l’ère NES.</CustomColDescription>
+
+<CustomColDescription lang="es">Pro Wrestling es la pequeña línea de juegos de lucha libre de Nintendo, lanzada por primera vez en 1986 en Famicom Disk System y más tarde adaptada a NES y al hardware arcade PlayChoice-10. Más que una franquicia duradera, se recuerda sobre todo como uno de los primeros títulos deportivos de Nintendo, con un reparto distintivo, mecánicas de agarre simples y una duradera reputación de culto.
+
+Las versiones clave son Pro Wrestling (1986, Famicom Disk System), Pro Wrestling (1987, NES) y Pro Wrestling (1986, Arcade - PlayChoice-10). El juego es especialmente recordado por la frase “A winner is you”, que se convirtió en una de las rarezas de traducción más conocidas de la era NES.</CustomColDescription>
+
+<CustomColDescription lang="it">Pro Wrestling è la piccola linea di giochi di wrestling di Nintendo, pubblicata per la prima volta nel 1986 su Famicom Disk System e poi adattata a NES e all’hardware arcade PlayChoice-10. Più che una franchise di lunga durata, è ricordata soprattutto come uno dei primi titoli sportivi di Nintendo, con un cast distintivo, meccaniche di presa semplici e una duratura reputazione cult.
+
+Le versioni chiave sono Pro Wrestling (1986, Famicom Disk System), Pro Wrestling (1987, NES) e Pro Wrestling (1986, Arcade - PlayChoice-10). Il gioco è ricordato soprattutto per la frase “A winner is you”, diventata una delle stranezze di traduzione più note dell’era NES.</CustomColDescription>
+
+<CustomColDescription lang="pt">Pro Wrestling é a pequena linha de jogos de wrestling da Nintendo, lançada pela primeira vez em 1986 na Famicom Disk System e mais tarde adaptada para NES e para o hardware arcade PlayChoice-10. Em vez de uma franquia duradoura, é lembrada sobretudo como um dos primeiros títulos desportivos da Nintendo, com um elenco distintivo, mecânicas de agarrar simples e uma reputação cult duradoura.
+
+As versões principais são Pro Wrestling (1986, Famicom Disk System), Pro Wrestling (1987, NES) e Pro Wrestling (1986, Arcade - PlayChoice-10). O jogo é especialmente lembrado pela frase “A winner is you”, que se tornou uma das mais conhecidas curiosidades de tradução da era NES.</CustomColDescription>
+
+<CustomColDescription lang="de">Pro Wrestling ist Nintendos kleine Wrestling-Spielreihe, die zuerst 1986 für das Famicom Disk System erschien und später für NES sowie die PlayChoice-10-Arcade-Hardware umgesetzt wurde. Statt einer langlebigen Franchise ist sie vor allem als früher Nintendo-Sporttitel mit markanter Besetzung, einfachen Griffmechaniken und anhaltendem Kultstatus in Erinnerung geblieben.
+
+Die zentralen Versionen sind Pro Wrestling (1986, Famicom Disk System), Pro Wrestling (1987, NES) und Pro Wrestling (1986, Arcade - PlayChoice-10). Das Spiel ist besonders für die Zeile “A winner is you” bekannt, die zu einer der berühmtesten Übersetzungsmerkwürdigkeiten der NES-Ära wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Pro Wrestling - это небольшая линейка рестлинг-игр Nintendo, впервые вышедшая в 1986 году на Famicom Disk System, а позже адаптированная для NES и аркадного железа PlayChoice-10. Это не большая долгоживущая франшиза, а скорее ранний спортивный проект Nintendo, запомнившийся своим необычным составом бойцов, простыми приёмами и устойчивой культовой репутацией.
+
+Ключевые версии - Pro Wrestling (1986, Famicom Disk System), Pro Wrestling (1987, NES) и Pro Wrestling (1986, Arcade - PlayChoice-10). Игра особенно известна фразой “A winner is you”, ставшей одной из самых известных странностей перевода эпохи NES.</CustomColDescription>
+
+<CustomColDescription lang="pl">Pro Wrestling to niewielka linia gier wrestlingowych Nintendo, po raz pierwszy wydana w 1986 roku na Famicom Disk System, a później przeniesiona na NES oraz arcade hardware PlayChoice-10. Zamiast dużej, długowiecznej franczyzy, jest pamiętana głównie jako wczesny sportowy tytuł Nintendo z charakterystyczną obsadą, prostymi mechanikami chwytów i trwałą reputacją kultową.
+
+Kluczowe wersje to Pro Wrestling (1986, Famicom Disk System), Pro Wrestling (1987, NES) oraz Pro Wrestling (1986, Arcade - PlayChoice-10). Gra jest szczególnie pamiętana za frazę “A winner is you”, która stała się jedną z najbardziej znanych osobliwości tłumaczeniowych epoki NES.</CustomColDescription>
+
+<CustomColDescription lang="ja">Pro Wrestlingは、1986年にfamicom disk systemで最初に発売され、その後nesとplaychoice-10のアーケードハードにも移植された、nintendoの小規模なプロレスゲーム作品群です。長く続いた大きなフランチャイズというより、個性的なキャラクター、シンプルな組み技、そして根強いカルト的人気を持つnintendo初期のスポーツ作品として主に記憶されています。
+
+中心となるバージョンは、Pro Wrestling (1986, Famicom Disk System)、Pro Wrestling (1987, NES)、Pro Wrestling (1986, Arcade - PlayChoice-10) です。この作品は特に “A winner is you” という一文で知られ、nes時代を代表する有名な翻訳の珍例のひとつになりました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Sprint</CustomColName>
+
+<CustomColReleaseDate>1976</CustomColReleaseDate>
+
+<CustomColManufacturer>Atari</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>Sprint is Atari’s top-down racing series, built around full-screen track layouts, tight cornering and local multiplayer competition. It began with Sprint 2 (1976, arcade), then expanded with Sprint 4 (1977, arcade), Sprint 8 (1977, arcade) and Sprint 1 (1978, arcade), where the number usually reflected how many players could race at once.
+
+The series returned in a more modern arcade form with Super Sprint (1986, arcade) and Championship Sprint (1986, arcade), which added sharper handling, obstacles, upgrades and more elaborate track design while keeping the same overhead formula. Later related entries such as Badlands (1989, arcade) pushed the concept in a rougher post-apocalyptic direction, but Sprint is mainly defined by Atari’s early multiplayer racers and the Super Sprint revival.</CustomColDescription>
+
+<CustomColDescription lang="fr">Sprint est la série de course en vue de dessus d’Atari, construite autour de circuits en plein écran, de virages serrés et de compétition multijoueur locale. Elle a commencé avec Sprint 2 (1976, arcade), puis s’est étendue avec Sprint 4 (1977, arcade), Sprint 8 (1977, arcade) et Sprint 1 (1978, arcade), le chiffre indiquant généralement le nombre de joueurs pouvant courir en même temps.
+
+La série est revenue sous une forme arcade plus moderne avec Super Sprint (1986, arcade) et Championship Sprint (1986, arcade), qui ont ajouté une conduite plus nerveuse, des obstacles, des améliorations et des circuits plus travaillés tout en conservant la même formule en vue aérienne. Des jeux liés plus tardifs comme Badlands (1989, arcade) ont poussé le concept vers un cadre post-apocalyptique plus rude, mais Sprint reste surtout défini par les premiers racers multijoueurs d’Atari et par la relance Super Sprint.</CustomColDescription>
+
+<CustomColDescription lang="es">Sprint es la serie de carreras con vista cenital de Atari, construida alrededor de circuitos en pantalla completa, curvas cerradas y competición multijugador local. Comenzó con Sprint 2 (1976, arcade), y luego se amplió con Sprint 4 (1977, arcade), Sprint 8 (1977, arcade) y Sprint 1 (1978, arcade), donde el número solía reflejar cuántos jugadores podían correr al mismo tiempo.
+
+La serie regresó en una forma arcade más moderna con Super Sprint (1986, arcade) y Championship Sprint (1986, arcade), que añadieron un control más preciso, obstáculos, mejoras y un diseño de pistas más elaborado manteniendo la misma fórmula de vista superior. Entradas relacionadas posteriores como Badlands (1989, arcade) llevaron el concepto hacia una dirección postapocalíptica más áspera, pero Sprint queda definido sobre todo por los primeros racers multijugador de Atari y por el renacimiento de Super Sprint.</CustomColDescription>
+
+<CustomColDescription lang="it">Sprint è la serie di corse dall’alto di Atari, costruita attorno a tracciati a schermo intero, curve strette e competizione multigiocatore locale. Iniziň con Sprint 2 (1976, arcade), poi si ampliò con Sprint 4 (1977, arcade), Sprint 8 (1977, arcade) e Sprint 1 (1978, arcade), dove il numero indicava di solito quanti giocatori potevano gareggiare contemporaneamente.
+
+La serie tornò in una forma arcade più moderna con Super Sprint (1986, arcade) e Championship Sprint (1986, arcade), che aggiunsero una guida più precisa, ostacoli, potenziamenti e un design dei circuiti più elaborato mantenendo la stessa formula dall’alto. Episodi collegati successivi come Badlands (1989, arcade) spinsero il concetto verso una direzione post-apocalittica più ruvida, ma Sprint resta definito soprattutto dai primi racer multigiocatore di Atari e dal rilancio di Super Sprint.</CustomColDescription>
+
+<CustomColDescription lang="pt">Sprint é a série de corridas em vista de cima da Atari, construída em torno de pistas em ecrã inteiro, curvas apertadas e competição multijogador local. Começou com Sprint 2 (1976, arcade), e depois expandiu-se com Sprint 4 (1977, arcade), Sprint 8 (1977, arcade) e Sprint 1 (1978, arcade), onde o número normalmente refletia quantos jogadores podiam correr ao mesmo tempo.
+
+A série regressou numa forma arcade mais moderna com Super Sprint (1986, arcade) e Championship Sprint (1986, arcade), que acrescentaram condução mais precisa, obstáculos, melhorias e um desenho de pistas mais elaborado, mantendo a mesma fórmula de vista aérea. Entradas relacionadas posteriores como Badlands (1989, arcade) levaram o conceito numa direção pós-apocalíptica mais agreste, mas Sprint é sobretudo definido pelos primeiros racers multijogador da Atari e pelo renascimento de Super Sprint.</CustomColDescription>
+
+<CustomColDescription lang="de">Sprint ist Ataris Top-Down-Rennspielreihe, die auf Vollbild-Streckenlayouts, enge Kurven und lokalen Mehrspieler-Wettbewerb setzt. Sie begann mit Sprint 2 (1976, Arcade) und wurde dann mit Sprint 4 (1977, Arcade), Sprint 8 (1977, Arcade) und Sprint 1 (1978, Arcade) erweitert, wobei die Zahl meist angab, wie viele Spieler gleichzeitig fahren konnten.
+
+Die Reihe kehrte in modernerer Arcade-Form mit Super Sprint (1986, Arcade) und Championship Sprint (1986, Arcade) zurück, die direkteres Fahrverhalten, Hindernisse, Upgrades und ausgefeiltere Streckengestaltung hinzufügten, während die gleiche Draufsicht-Formel erhalten blieb. Spätere verwandte Titel wie Badlands (1989, Arcade) führten das Konzept in eine rauere postapokalyptische Richtung, doch Sprint wird hauptsächlich durch Ataris frühe Mehrspieler-Racer und die Super-Sprint-Rückkehr geprägt.</CustomColDescription>
+
+<CustomColDescription lang="ru">Sprint - это серия гоночных игр Atari с видом сверху, построенная вокруг трасс на весь экран, резких поворотов и локального многопользовательского соревнования. Она началась с Sprint 2 (1976, arcade), а затем расширилась играми Sprint 4 (1977, arcade), Sprint 8 (1977, arcade) и Sprint 1 (1978, arcade), где число обычно отражало, сколько игроков могли участвовать одновременно.
+
+Позже серия вернулась в более современной аркадной форме с Super Sprint (1986, arcade) и Championship Sprint (1986, arcade), которые добавили более точное управление, препятствия, улучшения и более сложный дизайн трасс, сохранив ту же формулу с видом сверху. Более поздние родственные игры вроде Badlands (1989, arcade) увели идею в более грубое постапокалиптическое направление, но Sprint в основном определяется ранними многопользовательскими гоночными играми Atari и возрождением Super Sprint.</CustomColDescription>
+
+<CustomColDescription lang="pl">Sprint to seria wyścigów z widokiem z góry od Atari, zbudowana wokół pełnoekranowych torów, ciasnych zakrętów i lokalnej rywalizacji wieloosobowej. Zaczęła się od Sprint 2 (1976, arcade), a potem rozszerzyła się o Sprint 4 (1977, arcade), Sprint 8 (1977, arcade) i Sprint 1 (1978, arcade), gdzie liczba zwykle oznaczała, ilu graczy mogło ścigać się jednocześnie.
+
+Seria wróciła w nowocześniejszej formie arcade wraz z Super Sprint (1986, arcade) i Championship Sprint (1986, arcade), które dodały precyzyjniejsze prowadzenie, przeszkody, ulepszenia i bardziej rozbudowany projekt tras, zachowując tę samą formułę z góry. Późniejsze powiązane tytuły, takie jak Badlands (1989, arcade), skierowały ten pomysł w bardziej surową postapokaliptyczną stronę, ale Sprint definiują przede wszystkim wczesne wieloosobowe wyścigi Atari i odrodzenie w Super Sprint.</CustomColDescription>
+
+<CustomColDescription lang="ja">Sprintは、フルスクリーンのコースレイアウト、タイトなコーナリング、そしてローカル対戦を軸にしたAtariのトップダウン型レースシリーズです。Sprint 2 (1976, arcade) から始まり、その後にSprint 4 (1977, arcade)、Sprint 8 (1977, arcade)、Sprint 1 (1978, arcade) へ広がっていきました。タイトルの数字は通常、同時にレースへ参加できる人数を示していました。
+
+シリーズはその後、Super Sprint (1986, arcade) と Championship Sprint (1986, arcade) によって、より現代的なアーケード作品として復活し、より鋭い操作感、障害物、アップグレード要素、そしてより凝ったコース設計を加えながらも、同じ俯瞰視点の基本形式を保ちました。さらに後の関連作であるBadlands (1989, arcade) は、より荒々しいポストアポカリプス方向へ発展させましたが、Sprintを代表するのは主にAtari初期の多人数レース作品群とSuper Sprintでの再興です。</CustomColDescription>
+
+</variables>
+</theme>

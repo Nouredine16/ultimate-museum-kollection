@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Enix</CustomColName>
+
+<CustomColReleaseDate>1982</CustomColReleaseDate>
+
+<CustomColManufacturer>Enix</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Enix is a Japanese game publisher founded in 1982, best known for RPG publishing before merging with Square in 2003. Its early catalog included Door Door (1983, PC-8801), The Portopia Serial Murder Case (1983, PC-8801) and Wingman (1984, PC-8801), showing a strong link to Japanese computer games, adventure design and manga-based licenses.
+
+The company became a defining RPG publisher with Dragon Quest (1986, NES), followed by Dragon Quest II (1987, NES), Dragon Quest III (1988, NES), Dragon Quest IV (1990, NES), Dragon Quest V (1992, SNES) and Dragon Quest VI (1995, SNES). The series shaped Japanese console RPG structure through turn-based combat, party progression, Akira Toriyama's art and Koichi Sugiyama's music.
+
+Enix also published important RPG and adventure lines such as ActRaiser (1990, SNES), Soul Blazer (1992, SNES), Illusion of Gaia (1993, SNES), The 7th Saga (1993, SNES), Star Ocean (1996, Super Famicom), Bust a Groove (1998, PS1), Valkyrie Profile (1999, PS1) and Grandia II (2000, Dreamcast, PS2). Before the Square merger, Enix's identity mixed Dragon Quest's cultural weight, external studio partnerships, manga ties and selective publishing rather than large internal development.</CustomColDescription>
+
+<CustomColDescription lang="fr">Enix est un éditeur japonais de jeux vidéo fondé en 1982, surtout connu pour ses RPG avant sa fusion avec Square en 2003. Son premier catalogue inclut Door Door (1983, PC-8801), The Portopia Serial Murder Case (1983, PC-8801) et Wingman (1984, PC-8801), montrant un lien fort avec les jeux informatiques japonais, le design d'aventure et les licences issues du manga.
+
+L'entreprise devient un éditeur RPG majeur avec Dragon Quest (1986, NES), suivi de Dragon Quest II (1987, NES), Dragon Quest III (1988, NES), Dragon Quest IV (1990, NES), Dragon Quest V (1992, SNES) et Dragon Quest VI (1995, SNES). La série façonne la structure du RPG console japonais grâce au combat au tour par tour, à la progression d'équipe, aux dessins d'Akira Toriyama et à la musique de Koichi Sugiyama.
+
+Enix publie aussi des lignes RPG et aventure importantes comme ActRaiser (1990, SNES), Soul Blazer (1992, SNES), Illusion of Gaia (1993, SNES), The 7th Saga (1993, SNES), Star Ocean (1996, Super Famicom), Bust a Groove (1998, PS1), Valkyrie Profile (1999, PS1) et Grandia II (2000, Dreamcast, PS2). Avant la fusion avec Square, l'identité d'Enix mélange le poids culturel de Dragon Quest, des partenariats avec des studios externes, des liens manga et une édition sélective plutôt qu'un grand développement interne.</CustomColDescription>
+
+<CustomColDescription lang="es">Enix es una editora japonesa de videojuegos fundada en 1982, conocida sobre todo por publicar RPGs antes de fusionarse con Square en 2003. Su primer catálogo incluyó Door Door (1983, PC-8801), The Portopia Serial Murder Case (1983, PC-8801) y Wingman (1984, PC-8801), mostrando un fuerte vínculo con los juegos de ordenador japoneses, el diseño de aventuras y las licencias basadas en manga.
+
+La compañía se convirtió en una editora RPG definitoria con Dragon Quest (1986, NES), seguido de Dragon Quest II (1987, NES), Dragon Quest III (1988, NES), Dragon Quest IV (1990, NES), Dragon Quest V (1992, SNES) y Dragon Quest VI (1995, SNES). La serie moldeó la estructura del RPG de consola japonés mediante combate por turnos, progresión de grupo, el arte de Akira Toriyama y la música de Koichi Sugiyama.
+
+Enix también publicó importantes líneas RPG y de aventura como ActRaiser (1990, SNES), Soul Blazer (1992, SNES), Illusion of Gaia (1993, SNES), The 7th Saga (1993, SNES), Star Ocean (1996, Super Famicom), Bust a Groove (1998, PS1), Valkyrie Profile (1999, PS1) y Grandia II (2000, Dreamcast, PS2). Antes de la fusión con Square, la identidad de Enix mezclaba el peso cultural de Dragon Quest, asociaciones con estudios externos, vínculos con manga y publicación selectiva más que gran desarrollo interno.</CustomColDescription>
+
+<CustomColDescription lang="it">Enix è un editore giapponese di videogiochi fondato nel 1982, noto soprattutto per la pubblicazione di RPG prima della fusione con Square nel 2003. Il suo primo catalogo include Door Door (1983, PC-8801), The Portopia Serial Murder Case (1983, PC-8801) e Wingman (1984, PC-8801), mostrando un forte legame con i giochi per computer giapponesi, il design adventure e le licenze basate sui manga.
+
+L'azienda diventa un editore RPG fondamentale con Dragon Quest (1986, NES), seguito da Dragon Quest II (1987, NES), Dragon Quest III (1988, NES), Dragon Quest IV (1990, NES), Dragon Quest V (1992, SNES) e Dragon Quest VI (1995, SNES). La serie plasma la struttura dei RPG console giapponesi attraverso combattimento a turni, progressione del party, l'arte di Akira Toriyama e la musica di Koichi Sugiyama.
+
+Enix pubblica anche importanti linee RPG e adventure come ActRaiser (1990, SNES), Soul Blazer (1992, SNES), Illusion of Gaia (1993, SNES), The 7th Saga (1993, SNES), Star Ocean (1996, Super Famicom), Bust a Groove (1998, PS1), Valkyrie Profile (1999, PS1) e Grandia II (2000, Dreamcast, PS2). Prima della fusione con Square, l'identità di Enix mescolava il peso culturale di Dragon Quest, collaborazioni con studi esterni, legami manga e pubblicazione selettiva più che grande sviluppo interno.</CustomColDescription>
+
+<CustomColDescription lang="pt">Enix é uma editora japonesa de videojogos fundada em 1982, mais conhecida pela publicação de RPGs antes da fusão com a Square em 2003. O seu primeiro catálogo incluiu Door Door (1983, PC-8801), The Portopia Serial Murder Case (1983, PC-8801) e Wingman (1984, PC-8801), mostrando uma forte ligação aos jogos de computador japoneses, design de aventura e licenças baseadas em manga.
+
+A empresa tornou-se uma editora RPG definidora com Dragon Quest (1986, NES), seguido por Dragon Quest II (1987, NES), Dragon Quest III (1988, NES), Dragon Quest IV (1990, NES), Dragon Quest V (1992, SNES) e Dragon Quest VI (1995, SNES). A série moldou a estrutura do RPG japonês de consola através de combate por turnos, progressão de grupo, arte de Akira Toriyama e música de Koichi Sugiyama.
+
+A Enix também publicou linhas RPG e aventura importantes como ActRaiser (1990, SNES), Soul Blazer (1992, SNES), Illusion of Gaia (1993, SNES), The 7th Saga (1993, SNES), Star Ocean (1996, Super Famicom), Bust a Groove (1998, PS1), Valkyrie Profile (1999, PS1) e Grandia II (2000, Dreamcast, PS2). Antes da fusão com a Square, a identidade da Enix misturava o peso cultural de Dragon Quest, parcerias com estúdios externos, ligações a manga e publicação seletiva em vez de grande desenvolvimento interno.</CustomColDescription>
+
+<CustomColDescription lang="de">Enix ist ein japanischer Videospielpublisher, gegründet 1982, vor allem bekannt für RPG-Publishing vor der Fusion mit Square im Jahr 2003. Der frühe Katalog umfasste Door Door (1983, PC-8801), The Portopia Serial Murder Case (1983, PC-8801) und Wingman (1984, PC-8801), was eine starke Verbindung zu japanischen Computerspielen, Adventure-Design und Manga-Lizenzen zeigt.
+
+Das Unternehmen wurde mit Dragon Quest (1986, NES) zu einem prägenden RPG-Publisher, gefolgt von Dragon Quest II (1987, NES), Dragon Quest III (1988, NES), Dragon Quest IV (1990, NES), Dragon Quest V (1992, SNES) und Dragon Quest VI (1995, SNES). Die Serie prägte die Struktur japanischer Konsolen-RPGs durch rundenbasierte Kämpfe, Gruppenfortschritt, Akira Toriyamas Grafik und Koichi Sugiyamas Musik.
+
+Enix veröffentlichte außerdem wichtige RPG- und Adventure-Reihen wie ActRaiser (1990, SNES), Soul Blazer (1992, SNES), Illusion of Gaia (1993, SNES), The 7th Saga (1993, SNES), Star Ocean (1996, Super Famicom), Bust a Groove (1998, PS1), Valkyrie Profile (1999, PS1) und Grandia II (2000, Dreamcast, PS2). Vor der Square-Fusion verband Enix' Identität das kulturelle Gewicht von Dragon Quest, Partnerschaften mit externen Studios, Manga-Bezüge und selektives Publishing statt großer interner Entwicklung.</CustomColDescription>
+
+<CustomColDescription lang="ru">Enix - это японский издатель видеоигр, основанный в 1982 году, наиболее известный RPG publishing до слияния со Square в 2003 году. Его ранний каталог включал Door Door (1983, PC-8801), The Portopia Serial Murder Case (1983, PC-8801) и Wingman (1984, PC-8801), показывая сильную связь с японскими computer games, adventure design и manga-based licenses.
+
+Компания стала определяющим RPG publisher благодаря Dragon Quest (1986, NES), за которой последовали Dragon Quest II (1987, NES), Dragon Quest III (1988, NES), Dragon Quest IV (1990, NES), Dragon Quest V (1992, SNES) и Dragon Quest VI (1995, SNES). Серия сформировала структуру японских console RPG через turn-based combat, party progression, рисунок Akira Toriyama и музыку Koichi Sugiyama.
+
+Enix также издавала важные RPG и adventure lines, такие как ActRaiser (1990, SNES), Soul Blazer (1992, SNES), Illusion of Gaia (1993, SNES), The 7th Saga (1993, SNES), Star Ocean (1996, Super Famicom), Bust a Groove (1998, PS1), Valkyrie Profile (1999, PS1) и Grandia II (2000, Dreamcast, PS2). До слияния со Square идентичность Enix смешивала культурный вес Dragon Quest, external studio partnerships, manga ties и selective publishing, а не крупную internal development.</CustomColDescription>
+
+<CustomColDescription lang="pl">Enix to japoński wydawca gier wideo założony w 1982 roku, najbardziej znany z RPG publishing przed fuzją ze Square w 2003 roku. Jego wczesny katalog obejmował Door Door (1983, PC-8801), The Portopia Serial Murder Case (1983, PC-8801) i Wingman (1984, PC-8801), pokazując silny związek z japońskimi computer games, adventure design i manga-based licenses.
+
+Firma stała się definiującym RPG publisher dzięki Dragon Quest (1986, NES), po którym ukazały się Dragon Quest II (1987, NES), Dragon Quest III (1988, NES), Dragon Quest IV (1990, NES), Dragon Quest V (1992, SNES) i Dragon Quest VI (1995, SNES). Seria ukształtowała strukturę japońskich console RPG przez turn-based combat, party progression, grafikę Akiry Toriyamy i muzykę Koichiego Sugiyamy.
+
+Enix publikował także ważne RPG i adventure lines, takie jak ActRaiser (1990, SNES), Soul Blazer (1992, SNES), Illusion of Gaia (1993, SNES), The 7th Saga (1993, SNES), Star Ocean (1996, Super Famicom), Bust a Groove (1998, PS1), Valkyrie Profile (1999, PS1) i Grandia II (2000, Dreamcast, PS2). Przed fuzją ze Square tożsamość Enix łączyła kulturową wagę Dragon Quest, external studio partnerships, manga ties i selective publishing zamiast dużego internal development.</CustomColDescription>
+
+<CustomColDescription lang="ja">Enixは、1982年に設立された日本のゲームpublisherで、2003年にSquareと合併する前はRPG publishingで最も知られていた。初期のカタログにはDoor Door (1983, PC-8801)、The Portopia Serial Murder Case (1983, PC-8801)、Wingman (1984, PC-8801)があり、日本のcomputer games、adventure design、manga-based licensesとの強い結びつきを示していた。
+
+同社はDragon Quest (1986, NES)によって代表的なRPG publisherとなり、Dragon Quest II (1987, NES)、Dragon Quest III (1988, NES)、Dragon Quest IV (1990, NES)、Dragon Quest V (1992, SNES)、Dragon Quest VI (1995, SNES)へ続いた。このシリーズはturn-based combat、party progression、Akira Toriyamaのアート、Koichi Sugiyamaの音楽を通じて、日本のconsole RPG構造を形作った。
+
+EnixはActRaiser (1990, SNES)、Soul Blazer (1992, SNES)、Illusion of Gaia (1993, SNES)、The 7th Saga (1993, SNES)、Star Ocean (1996, Super Famicom)、Bust a Groove (1998, PS1)、Valkyrie Profile (1999, PS1)、Grandia II (2000, Dreamcast, PS2)などの重要なRPGとadventure linesも発売した。Squareとの合併前、Enixの個性はDragon Questの文化的な重み、external studio partnerships、manga ties、大規模なinternal developmentではなくselective publishingを組み合わせていた。</CustomColDescription>
+
+</variables>
+</theme>

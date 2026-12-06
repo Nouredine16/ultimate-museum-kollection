@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Mahjong Doukyuusei</CustomColName>
+
+<CustomColReleaseDate>1995</CustomColReleaseDate>
+
+<CustomColManufacturer>ELF</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Mahjong Doukyuusei is a Japanese mahjong spin-off series based on ELF's Doukyuusei adventure and dating games. Mahjong Doukyuusei (1995, Arcade – Metro VG330-B), developed by Make Software and published by ELF, features characters from the original series in two-player riichi mahjong matches with animated character sequences.
+
+Mahjong Doukyuusei Special (1995, Arcade – Metro VG340-A) continued the concept with improved animation and a larger selection of opponents, and was later released on Saturn in 1996. Doukyuusei Mahjong (1997, PS1) adapted the original arcade game with additional modes, a CG gallery and a new animated introduction.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Mahjong Doukyuusei est une série japonaise dérivée de jeux de mahjong basée sur les jeux d'aventure et de rencontres Doukyuusei d'ELF. Mahjong Doukyuusei (1995, Arcade – Metro VG330-B), développé par Make Software et édité par ELF, met en scène des personnages de la série originale dans des parties de mahjong riichi à deux joueurs accompagnées de séquences animées.
+
+Mahjong Doukyuusei Special (1995, Arcade – Metro VG340-A) a poursuivi le concept avec des animations améliorées et un plus grand choix d'adversaires, avant de sortir sur Saturn en 1996. Doukyuusei Mahjong (1997, PS1) a adapté le jeu d'arcade original avec des modes supplémentaires, une galerie CG et une nouvelle introduction animée.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Mahjong Doukyuusei es una serie japonesa derivada de juegos de mahjong basada en los juegos de aventura y citas Doukyuusei de ELF. Mahjong Doukyuusei (1995, Arcade – Metro VG330-B), desarrollado por Make Software y publicado por ELF, presenta a personajes de la serie original en partidas de mahjong riichi para dos jugadores con secuencias animadas.
+
+Mahjong Doukyuusei Special (1995, Arcade – Metro VG340-A) continuó el concepto con animaciones mejoradas y una mayor selección de oponentes, y posteriormente fue publicado para Saturn en 1996. Doukyuusei Mahjong (1997, PS1) adaptó el juego arcade original con modos adicionales, una galería CG y una nueva introducción animada.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Mahjong Doukyuusei è una serie giapponese spin-off di giochi di mahjong basata sui giochi d'avventura e di incontri Doukyuusei di ELF. Mahjong Doukyuusei (1995, Arcade – Metro VG330-B), sviluppato da Make Software e pubblicato da ELF, presenta i personaggi della serie originale in partite di mahjong riichi per due giocatori con sequenze animate.
+
+Mahjong Doukyuusei Special (1995, Arcade – Metro VG340-A) continuò il concetto con animazioni migliorate e una più ampia selezione di avversari, e fu successivamente pubblicato su Saturn nel 1996. Doukyuusei Mahjong (1997, PS1) adattò il gioco arcade originale con modalità aggiuntive, una galleria CG e una nuova introduzione animata.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Mahjong Doukyuusei é uma série japonesa derivada de jogos de mahjong baseada nos jogos de aventura e encontros Doukyuusei da ELF. Mahjong Doukyuusei (1995, Arcade – Metro VG330-B), desenvolvido pela Make Software e publicado pela ELF, apresenta personagens da série original em partidas de mahjong riichi para dois jogadores com sequências animadas.
+
+Mahjong Doukyuusei Special (1995, Arcade – Metro VG340-A) deu continuidade ao conceito com animações melhoradas e uma maior seleção de adversários, sendo posteriormente lançado para Saturn em 1996. Doukyuusei Mahjong (1997, PS1) adaptou o jogo de arcade original com modos adicionais, uma galeria CG e uma nova introdução animada.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Mahjong Doukyuusei ist eine japanische Mahjong-Ablegerserie, die auf ELFs Doukyuusei-Adventure- und Dating-Spielen basiert. Mahjong Doukyuusei (1995, Arcade – Metro VG330-B), entwickelt von Make Software und veröffentlicht von ELF, präsentiert Charaktere aus der Originalserie in Riichi-Mahjong-Partien für zwei Spieler mit animierten Charaktersequenzen.
+
+Mahjong Doukyuusei Special (1995, Arcade – Metro VG340-A) führte das Konzept mit verbesserten Animationen und einer größeren Auswahl an Gegnern fort und erschien später 1996 für Saturn. Doukyuusei Mahjong (1997, PS1) adaptierte das ursprüngliche Arcade-Spiel mit zusätzlichen Modi, einer CG-Galerie und einer neuen animierten Einleitung.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Mahjong Doukyuusei — японская серия игр в маджонг, являющаяся ответвлением приключенческих игр и симуляторов свиданий Doukyuusei от ELF. Mahjong Doukyuusei (1995, Arcade – Metro VG330-B), разработанная Make Software и изданная ELF, использует персонажей оригинальной серии в матчах риичи-маджонга для двух игроков с анимированными сценами.
+
+Mahjong Doukyuusei Special (1995, Arcade – Metro VG340-A) продолжила концепцию, добавив улучшенную анимацию и более широкий выбор соперников, а позднее вышла на Saturn в 1996 году. Doukyuusei Mahjong (1997, PS1) адаптировала оригинальную аркадную игру, добавив дополнительные режимы, CG-галерею и новую анимированную заставку.</CustomColDescription>
+
+
+</variables>
+</theme>

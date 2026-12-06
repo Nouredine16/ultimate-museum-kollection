@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>hu</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The TV-Computer, or TVC, is an 8-bit home computer manufactured by Videoton, a Hungarian state-owned company headquartered in Székesfehérvár, Hungary. Development began around 1983, with mass production starting in 1986. It was one of the very few domestically designed and manufactured home computers in the Eastern Bloc, and holds an important place in Hungarian computing history.
+
+The TVC features a Zilog Z80A CPU running at 3.125 MHz, a Motorola MC6845 CRTC video controller, and a built-in BASIC interpreter. Its QWERTZ keyboard also includes a built-in joystick.
+
+Models produced:
+
+&#160;&#160;&#160;• TVC 32K (1986) - 32 KB RAM, around 3,000 units produced
+&#160;&#160;&#160;• TVC 64K - 64 KB RAM, around 9,000 units produced
+&#160;&#160;&#160;• TVC 64K+ - 64 KB RAM, improved BASIC v2.2, 64 KB VRAM (4×16 KB)
+
+The TVC represented Hungary's effort to provide affordable home computing within the Eastern Bloc without relying on Western imports restricted by COCOM export controls. Despite modest production numbers compared to Western machines, around 100 commercial games and 40-50 application programs were published for the platform. A small but active homebrew scene continues to produce new titles today.</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le TV-Computer, ou TVC, est un ordinateur domestique 8 bits fabriqué par Videoton, une entreprise publique hongroise basée à Székesfehérvár, en Hongrie. Son développement commença vers 1983, avec une production de masse lancée en 1986. Il fut l’un des très rares ordinateurs domestiques conçus et fabriqués localement dans le bloc de l’Est, et occupe une place importante dans l’histoire informatique hongroise.
+
+Le TVC possède un processeur Zilog Z80A cadencé à 3,125 MHz, un contrôleur vidéo CRTC Motorola MC6845 et un interpréteur BASIC intégré. Son clavier QWERTZ comprend aussi un joystick intégré.
+
+Modèles produits :
+
+&#160;&#160;&#160;• TVC 32K (1986) - 32 Ko de RAM, environ 3 000 unités produites
+&#160;&#160;&#160;• TVC 64K - 64 Ko de RAM, environ 9 000 unités produites
+&#160;&#160;&#160;• TVC 64K+ - 64 Ko de RAM, BASIC v2.2 amélioré, 64 Ko de VRAM (4×16 Ko)
+
+Le TVC représentait l’effort de la Hongrie pour proposer un ordinateur domestique abordable au sein du bloc de l’Est, sans dépendre des importations occidentales limitées par les contrôles à l’exportation du COCOM. Malgré des chiffres de production modestes face aux machines occidentales, environ 100 jeux commerciaux et 40-50 programmes applicatifs furent publiés pour la plateforme. Une petite scène homebrew active continue encore aujourd’hui à produire de nouveaux titres.</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der TV-Computer, oder TVC, ist ein 8-Bit-Heimcomputer, der von Videoton hergestellt wurde, einem ungarischen Staatsunternehmen mit Sitz in Székesfehérvár, Ungarn. Die Entwicklung begann um 1983, die Massenproduktion startete 1986. Er war einer der wenigen im Ostblock entwickelten und gefertigten Heimcomputer und nimmt einen wichtigen Platz in der ungarischen Computergeschichte ein.
+
+Der TVC besitzt eine Zilog Z80A CPU mit 3,125 MHz, einen Motorola MC6845 CRTC-Videocontroller und einen integrierten BASIC-Interpreter. Seine QWERTZ-Tastatur enthält außerdem einen eingebauten Joystick.
+
+Produzierte Modelle:
+
+&#160;&#160;&#160;• TVC 32K (1986) - 32 KB RAM, etwa 3.000 produzierte Einheiten
+&#160;&#160;&#160;• TVC 64K - 64 KB RAM, etwa 9.000 produzierte Einheiten
+&#160;&#160;&#160;• TVC 64K+ - 64 KB RAM, verbessertes BASIC v2.2, 64 KB VRAM (4×16 KB)
+
+Der TVC stand für Ungarns Versuch, im Ostblock erschwingliches Home Computing anzubieten, ohne auf westliche Importe angewiesen zu sein, die durch COCOM-Exportkontrollen eingeschränkt waren. Trotz bescheidener Produktionszahlen im Vergleich zu westlichen Computern erschienen etwa 100 kommerzielle Spiele und 40-50 Anwendungsprogramme für die Plattform. Eine kleine, aber aktive Homebrew-Szene entwickelt bis heute neue Titel.</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El TV-Computer, o TVC, es un ordenador doméstico de 8 bits fabricado por Videoton, una empresa estatal húngara con sede en Székesfehérvár, Hungría. Su desarrollo comenzó hacia 1983, y la producción en masa empezó en 1986. Fue uno de los muy pocos ordenadores domésticos diseñados y fabricados localmente en el bloque del Este, y ocupa un lugar importante en la historia de la informática húngara.
+
+El TVC cuenta con una CPU Zilog Z80A a 3,125 MHz, un controlador de vídeo CRTC Motorola MC6845 y un intérprete BASIC integrado. Su teclado QWERTZ también incluye un joystick integrado.
+
+Modelos producidos:
+
+&#160;&#160;&#160;• TVC 32K (1986) - 32 KB de RAM, unas 3.000 unidades producidas
+&#160;&#160;&#160;• TVC 64K - 64 KB de RAM, unas 9.000 unidades producidas
+&#160;&#160;&#160;• TVC 64K+ - 64 KB de RAM, BASIC v2.2 mejorado, 64 KB de VRAM (4×16 KB)
+
+El TVC representó el esfuerzo de Hungría por ofrecer informática doméstica asequible dentro del bloque del Este sin depender de importaciones occidentales restringidas por los controles de exportación COCOM. A pesar de unas cifras de producción modestas frente a las máquinas occidentales, se publicaron alrededor de 100 juegos comerciales y 40-50 programas de aplicación para la plataforma. Una pequeña pero activa escena homebrew sigue produciendo nuevos títulos en la actualidad.</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il TV-Computer, o TVC, è un home computer a 8 bit prodotto da Videoton, un’azienda statale ungherese con sede a Székesfehérvár, in Ungheria. Lo sviluppo iniziò intorno al 1983, con la produzione di massa avviata nel 1986. Fu uno dei pochissimi home computer progettati e costruiti localmente nel blocco orientale, e occupa un posto importante nella storia dell’informatica ungherese.
+
+Il TVC monta una CPU Zilog Z80A a 3,125 MHz, un controller video CRTC Motorola MC6845 e un interprete BASIC integrato. La sua tastiera QWERTZ include anche un joystick integrato.
+
+Modelli prodotti:
+
+&#160;&#160;&#160;• TVC 32K (1986) - 32 KB di RAM, circa 3.000 unità prodotte
+&#160;&#160;&#160;• TVC 64K - 64 KB di RAM, circa 9.000 unità prodotte
+&#160;&#160;&#160;• TVC 64K+ - 64 KB di RAM, BASIC v2.2 migliorato, 64 KB di VRAM (4×16 KB)
+
+Il TVC rappresentò il tentativo dell’Ungheria di offrire un home computing accessibile all’interno del blocco orientale senza dipendere dalle importazioni occidentali limitate dai controlli all’esportazione COCOM. Nonostante numeri di produzione modesti rispetto alle macchine occidentali, furono pubblicati circa 100 giochi commerciali e 40-50 programmi applicativi per la piattaforma. Una piccola ma attiva scena homebrew continua ancora oggi a produrre nuovi titoli.</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O TV-Computer, ou TVC, é um computador doméstico de 8 bits fabricado pela Videoton, uma empresa estatal húngara sediada em Székesfehérvár, Hungria. O desenvolvimento começou por volta de 1983, com a produção em massa iniciada em 1986. Foi um dos pouquíssimos computadores domésticos projetados e fabricados localmente no bloco do Leste, e ocupa um lugar importante na história da computação húngara.
+
+O TVC possui uma CPU Zilog Z80A a 3,125 MHz, um controlador de vídeo CRTC Motorola MC6845 e um interpretador BASIC integrado. Seu teclado QWERTZ também inclui um joystick embutido.
+
+Modelos produzidos:
+
+&#160;&#160;&#160;• TVC 32K (1986) - 32 KB de RAM, cerca de 3.000 unidades produzidas
+&#160;&#160;&#160;• TVC 64K - 64 KB de RAM, cerca de 9.000 unidades produzidas
+&#160;&#160;&#160;• TVC 64K+ - 64 KB de RAM, BASIC v2.2 aprimorado, 64 KB de VRAM (4×16 KB)
+
+O TVC representou o esforço da Hungria para oferecer computação doméstica acessível dentro do bloco do Leste sem depender de importações ocidentais restringidas pelos controles de exportação COCOM. Apesar de números de produção modestos em comparação com máquinas ocidentais, cerca de 100 jogos comerciais e 40-50 programas de aplicação foram publicados para a plataforma. Uma pequena, mas ativa cena homebrew continua produzindo novos títulos até hoje.</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">TV-Computer, или TVC, - 8-битный домашний компьютер, произведенный компанией Videoton, венгерским государственным предприятием со штаб-квартирой в Секешфехерваре, Венгрия. Разработка началась примерно в 1983 году, а массовое производство стартовало в 1986 году. Это был один из немногих домашних компьютеров, разработанных и произведенных внутри Восточного блока, и он занимает важное место в истории венгерской вычислительной техники.
+
+TVC оснащен процессором Zilog Z80A с частотой 3,125 МГц, видеоконтроллером Motorola MC6845 CRTC и встроенным интерпретатором BASIC. Его клавиатура QWERTZ также включает встроенный джойстик.
+
+Выпущенные модели:
+
+&#160;&#160;&#160;• TVC 32K (1986) - 32 КБ ОЗУ, около 3 000 произведенных единиц
+&#160;&#160;&#160;• TVC 64K - 64 КБ ОЗУ, около 9 000 произведенных единиц
+&#160;&#160;&#160;• TVC 64K+ - 64 КБ ОЗУ, улучшенный BASIC v2.2, 64 КБ VRAM (4×16 КБ)
+
+TVC представлял собой попытку Венгрии обеспечить доступные домашние компьютеры внутри Восточного блока без зависимости от западного импорта, ограниченного экспортным контролем COCOM. Несмотря на скромные объемы производства по сравнению с западными машинами, для платформы было выпущено около 100 коммерческих игр и 40-50 прикладных программ. Небольшая, но активная homebrew-сцена продолжает выпускать новые игры и сегодня.</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">TV-Computer, czyli TVC, to 8-bitowy komputer domowy wyprodukowany przez Videoton, węgierskie przedsiębiorstwo państwowe z siedzibą w Székesfehérvár na Węgrzech. Prace rozwojowe rozpoczęły się około 1983 roku, a produkcja masowa ruszyła w 1986 roku. Był to jeden z bardzo nielicznych komputerów domowych zaprojektowanych i wyprodukowanych lokalnie w bloku wschodnim, zajmujący ważne miejsce w historii węgierskiej informatyki.
+
+TVC ma procesor Zilog Z80A taktowany zegarem 3,125 MHz, kontroler wideo Motorola MC6845 CRTC oraz wbudowany interpreter BASIC. Klawiatura QWERTZ zawiera także wbudowany joystick.
+
+Wyprodukowane modele:
+
+&#160;&#160;&#160;• TVC 32K (1986) - 32 KB RAM, około 3 000 wyprodukowanych sztuk
+&#160;&#160;&#160;• TVC 64K - 64 KB RAM, około 9 000 wyprodukowanych sztuk
+&#160;&#160;&#160;• TVC 64K+ - 64 KB RAM, ulepszony BASIC v2.2, 64 KB VRAM (4×16 KB)
+
+TVC reprezentował wysiłek Węgier, aby zapewnić niedrogą informatykę domową w bloku wschodnim bez polegania na zachodnim imporcie ograniczanym przez kontrole eksportowe COCOM. Pomimo skromnej produkcji w porównaniu z zachodnimi komputerami, na platformę wydano około 100 komercyjnych gier i 40-50 programów użytkowych. Niewielka, ale aktywna scena homebrew nadal tworzy nowe tytuły.</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De TV-Computer, of TVC, is een 8-bit homecomputer die werd geproduceerd door Videoton, een Hongaars staatsbedrijf met hoofdzetel in Székesfehérvár, Hongarije. De ontwikkeling begon rond 1983, waarna de massaproductie in 1986 startte. Het was een van de weinige homecomputers die binnen het Oostblok lokaal werden ontworpen en geproduceerd, en hij neemt een belangrijke plaats in de Hongaarse computergeschiedenis in.
+
+De TVC heeft een Zilog Z80A CPU op 3,125 MHz, een Motorola MC6845 CRTC-videocontroller en een ingebouwde BASIC-interpreter. Het QWERTZ-toetsenbord bevat ook een ingebouwde joystick.
+
+Geproduceerde modellen:
+
+&#160;&#160;&#160;• TVC 32K (1986) - 32 KB RAM, ongeveer 3.000 geproduceerde exemplaren
+&#160;&#160;&#160;• TVC 64K - 64 KB RAM, ongeveer 9.000 geproduceerde exemplaren
+&#160;&#160;&#160;• TVC 64K+ - 64 KB RAM, verbeterde BASIC v2.2, 64 KB VRAM (4×16 KB)
+
+De TVC vertegenwoordigde Hongarije’s poging om betaalbare homecomputing binnen het Oostblok aan te bieden zonder afhankelijk te zijn van westerse import die door COCOM-exportcontroles werd beperkt. Ondanks bescheiden productieaantallen vergeleken met westerse machines verschenen er ongeveer 100 commerciële spellen en 40-50 toepassingsprogramma’s voor het platform. Een kleine maar actieve homebrew-scene blijft tot vandaag nieuwe titels maken.</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">TV-Computer、通称TVCは、ハンガリーのセーケシュフェヘールヴァールに本社を置く国営企業Videotonが製造した8ビット家庭用コンピューターです。開発は1983年頃に始まり、1986年に量産が開始されました。東側諸国内で国内設計、国内製造された非常に数少ない家庭用コンピューターの一つであり、ハンガリーのコンピューター史において重要な位置を占めています。
+
+TVCは、3.125 MHzで動作するZilog Z80A CPU、Motorola MC6845 CRTCビデオコントローラー、内蔵BASICインタープリターを搭載しています。QWERTZキーボードにはジョイスティックも内蔵されています。
+
+製造されたモデル：
+
+&#160;&#160;&#160;• TVC 32K (1986) - 32 KB RAM、約3,000台生産
+&#160;&#160;&#160;• TVC 64K - 64 KB RAM、約9,000台生産
+&#160;&#160;&#160;• TVC 64K+ - 64 KB RAM、改良版BASIC v2.2、64 KB VRAM (4×16 KB)
+
+TVCは、COCOMの輸出規制によって制限された西側からの輸入に頼らず、東側諸国内で手頃な家庭用コンピューティングを提供しようとしたハンガリーの取り組みを象徴していました。西側の同時代機と比べると生産台数は控えめでしたが、約100本の商用ゲームと40-50本のアプリケーションソフトがこのプラットフォーム向けに発売されました。現在も小規模ながら活発なhomebrewシーンが新作を制作し続けています。</SystemDescription>
+
+</variables>
+</theme>

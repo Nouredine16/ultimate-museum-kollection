@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Trivial Pursuit</CustomColName>
+
+<CustomColReleaseDate>1979</CustomColReleaseDate>
+
+<CustomColManufacturer>Horn Abbot</CustomColManufacturer>
+
+<CustomColRegion>ca</CustomColRegion>
+
+<CustomColDescription>Trivial Pursuit games adapt the board game created by Scott Abbott and Chris Haney, built around question categories, wedges and competitive quiz play. Early releases include Trivial Pursuit: Genus Edition (1986, Commodore 64, ZX Spectrum, Amstrad CPC, PC) and Trivial Pursuit: A New Beginning (1988, Amiga, Atari ST, Commodore 64, PC).
+
+The license continued with Trivial Pursuit (2009, PS2, PS3, Xbox 360, Wii) and Trivial Pursuit Live! (2015, PS3, PS4, Xbox 360, Xbox One), moving the format toward faster TV-style rounds, multiplayer modes and updated question sets.</CustomColDescription>
+
+<CustomColDescription lang="fr">Les jeux Trivial Pursuit adaptent le jeu de société créé par Scott Abbott et Chris Haney, construit autour de catégories de questions, de camemberts et de quiz compétitifs. Les premières sorties incluent Trivial Pursuit: Genus Edition (1986, Commodore 64, ZX Spectrum, Amstrad CPC, PC) et Trivial Pursuit: A New Beginning (1988, Amiga, Atari ST, Commodore 64, PC).
+
+La licence a continué avec Trivial Pursuit (2009, PS2, PS3, Xbox 360, Wii) et Trivial Pursuit Live! (2015, PS3, PS4, Xbox 360, Xbox One), orientant le format vers des manches plus rapides façon émission TV, des modes multijoueur et des séries de questions mises à jour.</CustomColDescription>
+
+<CustomColDescription lang="es">Los juegos de Trivial Pursuit adaptan el juego de mesa creado por Scott Abbott y Chris Haney, construido alrededor de categorías de preguntas, quesitos y juego de preguntas competitivo. Los primeros lanzamientos incluyen Trivial Pursuit: Genus Edition (1986, Commodore 64, ZX Spectrum, Amstrad CPC, PC) y Trivial Pursuit: A New Beginning (1988, Amiga, Atari ST, Commodore 64, PC).
+
+La licencia continuó con Trivial Pursuit (2009, PS2, PS3, Xbox 360, Wii) y Trivial Pursuit Live! (2015, PS3, PS4, Xbox 360, Xbox One), llevando el formato hacia rondas más rápidas estilo concurso de TV, modos multijugador y conjuntos de preguntas actualizados.</CustomColDescription>
+
+<CustomColDescription lang="it">I giochi Trivial Pursuit adattano il gioco da tavolo creato da Scott Abbott e Chris Haney, costruito attorno a categorie di domande, spicchi e quiz competitivi. Le prime uscite includono Trivial Pursuit: Genus Edition (1986, Commodore 64, ZX Spectrum, Amstrad CPC, PC) e Trivial Pursuit: A New Beginning (1988, Amiga, Atari ST, Commodore 64, PC).
+
+La licenza continuò con Trivial Pursuit (2009, PS2, PS3, Xbox 360, Wii) e Trivial Pursuit Live! (2015, PS3, PS4, Xbox 360, Xbox One), spostando il formato verso round più rapidi in stile quiz TV, modalità multiplayer e set di domande aggiornati.</CustomColDescription>
+
+<CustomColDescription lang="pt">Os jogos Trivial Pursuit adaptam o jogo de tabuleiro criado por Scott Abbott e Chris Haney, construído em torno de categorias de perguntas, cunhas e quiz competitivo. Os primeiros lançamentos incluem Trivial Pursuit: Genus Edition (1986, Commodore 64, ZX Spectrum, Amstrad CPC, PC) e Trivial Pursuit: A New Beginning (1988, Amiga, Atari ST, Commodore 64, PC).
+
+A licença continuou com Trivial Pursuit (2009, PS2, PS3, Xbox 360, Wii) e Trivial Pursuit Live! (2015, PS3, PS4, Xbox 360, Xbox One), levando o formato para rondas mais rápidas em estilo programa de TV, modos multijogador e conjuntos de perguntas atualizados.</CustomColDescription>
+
+<CustomColDescription lang="de">Die Trivial Pursuit-Spiele adaptieren das von Scott Abbott und Chris Haney entwickelte Brettspiel, aufgebaut rund um Fragenkategorien, Wissensecken und kompetitives Quizspiel. Frühe Veröffentlichungen sind Trivial Pursuit: Genus Edition (1986, Commodore 64, ZX Spectrum, Amstrad CPC, PC) und Trivial Pursuit: A New Beginning (1988, Amiga, Atari ST, Commodore 64, PC).
+
+Die Lizenz wurde mit Trivial Pursuit (2009, PS2, PS3, Xbox 360, Wii) und Trivial Pursuit Live! (2015, PS3, PS4, Xbox 360, Xbox One) fortgesetzt und verlagerte das Format zu schnelleren TV-Show-artigen Runden, Mehrspieler-Modi und aktualisierten Fragensätzen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Игры Trivial Pursuit адаптируют настольную игру, созданную Scott Abbott и Chris Haney, построенную вокруг категорий вопросов, wedges и соревновательной quiz play. Среди ранних выпусков - Trivial Pursuit: Genus Edition (1986, Commodore 64, ZX Spectrum, Amstrad CPC, PC) и Trivial Pursuit: A New Beginning (1988, Amiga, Atari ST, Commodore 64, PC).
+
+Лицензия продолжилась Trivial Pursuit (2009, PS2, PS3, Xbox 360, Wii) и Trivial Pursuit Live! (2015, PS3, PS4, Xbox 360, Xbox One), сместив формат к более быстрым TV-style rounds, multiplayer modes и обновленным наборам вопросов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Gry Trivial Pursuit adaptują grę planszową stworzoną przez Scott Abbott i Chris Haney, zbudowaną wokół kategorii pytań, wedges i rywalizacyjnego quiz play. Wczesne wydania obejmują Trivial Pursuit: Genus Edition (1986, Commodore 64, ZX Spectrum, Amstrad CPC, PC) i Trivial Pursuit: A New Beginning (1988, Amiga, Atari ST, Commodore 64, PC).
+
+Licencja była kontynuowana przez Trivial Pursuit (2009, PS2, PS3, Xbox 360, Wii) i Trivial Pursuit Live! (2015, PS3, PS4, Xbox 360, Xbox One), przesuwając format ku szybszym TV-style rounds, trybom multiplayer i zaktualizowanym zestawom pytań.</CustomColDescription>
+
+<CustomColDescription lang="ja">Trivial PursuitのゲームはScott AbbottとChris Haneyが作ったボードゲームを原作とし、質問カテゴリ、wedges、競争型quiz playを中心にしている。初期作品にはTrivial Pursuit: Genus Edition (1986, Commodore 64, ZX Spectrum, Amstrad CPC, PC)とTrivial Pursuit: A New Beginning (1988, Amiga, Atari ST, Commodore 64, PC)がある。
+
+ライセンスはTrivial Pursuit (2009, PS2, PS3, Xbox 360, Wii)とTrivial Pursuit Live! (2015, PS3, PS4, Xbox 360, Xbox One)へ続き、より速いTV-style rounds、multiplayer modes、更新された問題セットへ形式を移した。</CustomColDescription>
+
+</variables>
+</theme>

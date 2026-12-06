@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Othello</CustomColName>
+
+<CustomColReleaseDate>1973</CustomColReleaseDate>
+
+<CustomColManufacturer>Tsukuda Original</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Othello is best understood as a broad board-game adaptation collection rather than a single game series, built around the classic disc-flipping strategy game and released across many platforms by many publishers. More than a standalone gaming franchise, it has appeared repeatedly as a digital version of the official Othello license or of closely related Reversi-style play, making it a long-running but highly fragmented strategy name in video games.
+
+Its more visible releases include early computer versions from the 1980s, Othello on SG-1000 (1985), Othello on NES and Game Boy (1986), Othello World (1992, SNES), Othello Derby (1995, Arcade), and later PC versions such as Othello Windows. The collection is mainly remembered less for one defining flagship title than for its constant presence as a straightforward digital board game across many generations.</CustomColDescription>
+
+<CustomColDescription lang="fr">Othello doit surtout être compris comme une large collection d’adaptations de jeu de société plutôt que comme une seule série de jeux, construite autour du classique jeu de stratégie à pions retournés et publiée sur de nombreuses plateformes par de multiples éditeurs. Plus qu’une franchise vidéoludique autonome, il est revenu à plusieurs reprises comme version numérique de la licence officielle Othello ou d’un gameplay très proche du Reversi, ce qui en fait un nom stratégique ancien mais très fragmenté dans le jeu vidéo.
+
+Ses sorties les plus visibles incluent des versions micro du début des années 1980, Othello sur SG-1000 (1985), Othello sur NES et Game Boy (1986), Othello World (1992, SNES), Othello Derby (1995, Arcade), ainsi que des versions PC plus tardives comme Othello Windows. La collection reste moins connue pour un épisode phare unique que pour sa présence continue comme jeu de plateau numérique simple à travers de nombreuses générations.</CustomColDescription>
+
+<CustomColDescription lang="es">Othello debe entenderse sobre todo como una amplia colección de adaptaciones de juego de mesa más que como una sola serie de videojuegos, construida en torno al clásico juego de estrategia de fichas reversibles y publicada en muchas plataformas por numerosos editores. Más que una franquicia propia del videojuego, ha aparecido repetidamente como versión digital de la licencia oficial Othello o de un estilo de juego muy cercano a Reversi, lo que lo convierte en un nombre estratégico duradero pero muy fragmentado dentro del medio.
+
+Sus lanzamientos más visibles incluyen versiones informáticas tempranas de los años 1980, Othello en SG-1000 (1985), Othello en NES y Game Boy (1986), Othello World (1992, SNES), Othello Derby (1995, Arcade), y versiones posteriores para PC como Othello Windows. La colección se recuerda menos por un gran título emblemático que por su presencia constante como juego de mesa digital sencillo a través de muchas generaciones.</CustomColDescription>
+
+<CustomColDescription lang="it">Othello va inteso soprattutto come un’ampia raccolta di adattamenti di gioco da tavolo più che come una singola serie videoludica, costruita attorno al classico gioco strategico delle pedine capovolte e pubblicata su molte piattaforme da numerosi editori. Più che una vera franchise del videogioco, è riapparso più volte come versione digitale della licenza ufficiale Othello o di un gameplay molto vicino al Reversi, diventando così un nome strategico longevo ma molto frammentato nel panorama videoludico.
+
+Le sue uscite più visibili includono prime versioni per computer degli anni 1980, Othello su SG-1000 (1985), Othello su NES e Game Boy (1986), Othello World (1992, SNES), Othello Derby (1995, Arcade), e versioni PC successive come Othello Windows. La raccolta è ricordata meno per un unico titolo simbolo che per la sua presenza costante come semplice gioco da tavolo digitale attraverso molte generazioni.</CustomColDescription>
+
+<CustomColDescription lang="pt">Othello deve ser entendido sobretudo como uma ampla coleção de adaptações de jogo de tabuleiro e não como uma única série de videojogos, construída em torno do clássico jogo estratégico de peças viradas e lançada em muitas plataformas por vários editores. Mais do que uma franquia autónoma dos videojogos, surgiu repetidamente como versão digital da licença oficial Othello ou de uma jogabilidade muito próxima do Reversi, tornando-se assim um nome estratégico duradouro mas muito fragmentado no meio.
+
+Os seus lançamentos mais visíveis incluem versões informáticas iniciais dos anos 1980, Othello na SG-1000 (1985), Othello na NES e Game Boy (1986), Othello World (1992, SNES), Othello Derby (1995, Arcade), e versões posteriores para PC como Othello Windows. A coleção é menos lembrada por um único grande título emblemático do que pela sua presença constante como jogo de tabuleiro digital simples ao longo de muitas gerações.</CustomColDescription>
+
+<CustomColDescription lang="de">Othello ist am besten als breite Sammlung von Brettspiel-Adaptionen zu verstehen und nicht als einzelne Spieleserie, aufgebaut rund um das klassische Strategiespiel mit umgedrehten Steinen und veröffentlicht auf vielen Plattformen von vielen Publishern. Mehr als eine eigenständige Gaming-Franchise erschien es immer wieder als digitale Version der offiziellen Othello-Lizenz oder eines sehr nah verwandten Reversi-Spielprinzips und wurde so zu einem langlebigen, aber stark zersplitterten Strategienamen in Videospielen.
+
+Zu den sichtbareren Veröffentlichungen gehören frühe Computerversionen der 1980er-Jahre, Othello auf dem SG-1000 (1985), Othello auf NES und Game Boy (1986), Othello World (1992, SNES), Othello Derby (1995, Arcade) und spätere PC-Versionen wie Othello Windows. Die Sammlung wird weniger wegen eines einzelnen prägenden Haupttitels erinnert als wegen ihrer ständigen Präsenz als schlichtes digitales Brettspiel über viele Generationen hinweg.</CustomColDescription>
+
+<CustomColDescription lang="ru">Othello лучше всего понимать как широкую коллекцию адаптаций настольной игры, а не как одну игровую серию, построенную вокруг классической стратегической игры с переворачиванием фишек и выпускавшуюся на множестве платформ разными издателями. Это не столько самостоятельная видеоигровая франшиза, сколько многократно повторяющаяся цифровая версия официальной лицензии Othello или очень близкого к ней стиля Reversi, что делает это имя долгоживущим, но сильно раздробленным в истории видеоигр.
+
+К наиболее заметным выпускам относятся ранние компьютерные версии 1980-х годов, Othello на SG-1000 (1985), Othello на NES и Game Boy (1986), Othello World (1992, SNES), Othello Derby (1995, Arcade), а также более поздние PC-версии вроде Othello Windows. Эта коллекция запомнилась не столько одним определяющим флагманским релизом, сколько своим постоянным присутствием как простой цифровой настольной игры на протяжении многих поколений.</CustomColDescription>
+
+<CustomColDescription lang="pl">Othello najlepiej rozumieć jako szeroką kolekcję adaptacji gry planszowej, a nie jedną serię gier, zbudowaną wokół klasycznej strategicznej gry z odwracaniem pionków i wydawaną na wielu platformach przez różnych wydawców. Bardziej niż samodzielna franczyza growa, wielokrotnie pojawiała się jako cyfrowa wersja oficjalnej licencji Othello albo bardzo bliskiej jej rozgrywki w stylu Reversi, co czyni ją długowieczną, ale mocno rozproszoną nazwą strategiczną w grach wideo.
+
+Do bardziej widocznych wydań należą wczesne wersje komputerowe z lat 1980., Othello na SG-1000 (1985), Othello na NES i Game Boya (1986), Othello World (1992, SNES), Othello Derby (1995, Arcade), a także późniejsze wersje PC, takie jak Othello Windows. Kolekcja jest pamiętana mniej za jeden przełomowy flagowy tytuł, a bardziej za stałą obecność jako prosta cyfrowa gra planszowa przez wiele generacji.</CustomColDescription>
+
+<CustomColDescription lang="ja">Othelloは、ひとつのゲームシリーズというより、石を裏返していく古典的な戦略ボードゲームをもとに、多くのメーカーが多くの機種で展開してきた幅広いデジタル移植群として理解するのが適切です。独立した大きなゲームフランチャイズというより、公式Othelloライセンス、あるいはそれに非常に近いReversi型ゲームとして繰り返し登場してきた存在であり、ゲーム史の中では長く続きながらも非常に分散した戦略名義になっています。
+
+代表的な作品には、1980年代の初期コンピュータ版、SG-1000版 Othello (1985)、NES版とGame Boy版の Othello (1986)、Othello World (1992, SNES)、Othello Derby (1995, Arcade)、そして後年のPC版である Othello Windows などがあります。コレクション全体では、ひとつの決定的代表作よりも、シンプルなデジタルボードゲームとして多くの世代にわたって継続的に存在してきた点で主に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

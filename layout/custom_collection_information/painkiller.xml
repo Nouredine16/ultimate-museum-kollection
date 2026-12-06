@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Painkiller</CustomColName>
+
+<CustomColReleaseDate>2004</CustomColReleaseDate>
+
+<CustomColManufacturer>People Can Fly</CustomColManufacturer>
+
+<CustomColRegion>pl</CustomColRegion>
+
+<CustomColDescription>Painkiller is a first-person shooter line built around arena combat, gothic horror, and relentless demon-slaying rather than military realism or cover-based pacing. First defined by People Can Fly’s 2004 game, it became a cult FPS name through its fast movement, heavy metal tone, and Purgatory setting, then later continued through expansions, remakes, and a reboot rather than as one uninterrupted main series.
+
+Its main titles include Painkiller (2004, Windows / later Xbox), Painkiller: Battle out of Hell (2004, Windows), Painkiller: Overdose (2007, Windows), Painkiller: Hell & Damnation (2012, Windows / PS3 / Xbox 360), and Painkiller (2025, PS5 / Xbox Series X|S / Windows). The original game remains the clear landmark of the series, while Hell & Damnation and the 2025 reboot represent its two biggest later revivals.</CustomColDescription>
+
+<CustomColDescription lang="fr">Painkiller est une série de FPS construite autour de combats en arène, d’horreur gothique, et d’un massacre démoniaque incessant plutôt que d’un réalisme militaire ou d’un rythme basé sur les couvertures. Définie d’abord par le jeu de People Can Fly en 2004, elle est devenue un nom culte du FPS grâce à son déplacement rapide, à son ton heavy metal, et à son cadre en Purgatoire, avant de se prolonger plus tard à travers extensions, remakes, et reboot plutôt que comme une seule série principale ininterrompue.
+
+Ses principaux titres incluent Painkiller (2004, Windows / puis Xbox), Painkiller: Battle out of Hell (2004, Windows), Painkiller: Overdose (2007, Windows), Painkiller: Hell & Damnation (2012, Windows / PS3 / Xbox 360), et Painkiller (2025, PS5 / Xbox Series X|S / Windows). Le jeu original reste la référence la plus claire du nom, tandis que Hell & Damnation et le reboot de 2025 représentent ses deux plus grandes relances ultérieures.</CustomColDescription>
+
+<CustomColDescription lang="es">Painkiller es una serie de FPS construida en torno a combates en arena, horror gótico y una matanza demoníaca implacable más que al realismo militar o a un ritmo basado en coberturas. Definida primero por el juego de People Can Fly de 2004, se convirtió en un nombre de culto del FPS gracias a su movimiento rápido, su tono heavy metal y su ambientación en el Purgatorio, y más tarde continuó mediante expansiones, remakes y un reboot en lugar de una sola serie principal ininterrumpida.
+
+Sus títulos principales incluyen Painkiller (2004, Windows / más tarde Xbox), Painkiller: Battle out of Hell (2004, Windows), Painkiller: Overdose (2007, Windows), Painkiller: Hell & Damnation (2012, Windows / PS3 / Xbox 360), y Painkiller (2025, PS5 / Xbox Series X|S / Windows). El juego original sigue siendo la referencia más clara del nombre, mientras que Hell & Damnation y el reboot de 2025 representan sus dos mayores revivals posteriores.</CustomColDescription>
+
+<CustomColDescription lang="it">Painkiller è una serie di FPS costruita attorno a combattimenti in arena, horror gotico e un massacro demoniaco incessante più che al realismo militare o a un ritmo basato sulle coperture. Definita inizialmente dal gioco di People Can Fly del 2004, è diventata un nome cult del FPS grazie al suo movimento veloce, al tono heavy metal e all’ambientazione nel Purgatorio, per poi continuare più tardi attraverso espansioni, remake e un reboot invece che come un’unica serie principale ininterrotta.
+
+I suoi titoli principali includono Painkiller (2004, Windows / poi Xbox), Painkiller: Battle out of Hell (2004, Windows), Painkiller: Overdose (2007, Windows), Painkiller: Hell & Damnation (2012, Windows / PS3 / Xbox 360), e Painkiller (2025, PS5 / Xbox Series X|S / Windows). Il gioco originale resta il punto di riferimento più chiaro del nome, mentre Hell & Damnation e il reboot del 2025 rappresentano i suoi due più grandi revival successivi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Painkiller é uma série de FPS construída em torno de combate em arena, horror gótico e massacre demoníaco implacável em vez de realismo militar ou de um ritmo baseado em coberturas. Definida primeiro pelo jogo da People Can Fly de 2004, tornou-se um nome cult do FPS graças ao seu movimento rápido, ao seu tom heavy metal e ao cenário no Purgatório, continuando depois através de expansões, remakes e um reboot em vez de uma única série principal ininterrupta.
+
+Os seus títulos principais incluem Painkiller (2004, Windows / mais tarde Xbox), Painkiller: Battle out of Hell (2004, Windows), Painkiller: Overdose (2007, Windows), Painkiller: Hell & Damnation (2012, Windows / PS3 / Xbox 360), e Painkiller (2025, PS5 / Xbox Series X|S / Windows). O jogo original continua a ser a referência mais clara do nome, enquanto Hell & Damnation e o reboot de 2025 representam os seus dois maiores revivals posteriores.</CustomColDescription>
+
+<CustomColDescription lang="de">Painkiller ist eine Ego-Shooter-Reihe, die auf Arena-Kämpfe, Gothic-Horror und unerbittliches Dämonenschlachten statt auf Militärrealismus oder Deckungs-Tempo setzt. Zuerst geprägt durch People Can Flys Spiel von 2004, wurde sie durch ihre schnelle Bewegung, ihren Heavy-Metal-Ton und ihr Purgatorium-Setting zu einem Kultnamen im FPS-Bereich und setzte sich später durch Erweiterungen, Remakes und einen Reboot fort statt als eine ununterbrochene Hauptreihe.
+
+Zu den wichtigsten Titeln gehören Painkiller (2004, Windows / später Xbox), Painkiller: Battle out of Hell (2004, Windows), Painkiller: Overdose (2007, Windows), Painkiller: Hell & Damnation (2012, Windows / PS3 / Xbox 360) und Painkiller (2025, PS5 / Xbox Series X|S / Windows). Das Originalspiel bleibt der klarste Bezugspunkt des Namens, während Hell & Damnation und der Reboot von 2025 seine zwei größten späteren Wiederbelebungen darstellen.</CustomColDescription>
+
+<CustomColDescription lang="ru">Painkiller - это серия FPS, построенная вокруг аренных боёв, готического хоррора и безжалостного истребления демонов, а не военного реализма или темпа, основанного на укрытиях. Впервые оформившись с игрой People Can Fly 2004 года, она стала культовым именем в жанре FPS благодаря быстрому движению, heavy metal-настрою и сеттингу Чистилища, а позже продолжилась через дополнения, ремейки и перезапуск, а не как одна непрерывная основная серия.
+
+К её главным играм относятся Painkiller (2004, Windows / позже Xbox), Painkiller: Battle out of Hell (2004, Windows), Painkiller: Overdose (2007, Windows), Painkiller: Hell & Damnation (2012, Windows / PS3 / Xbox 360) и Painkiller (2025, PS5 / Xbox Series X|S / Windows). Оригинальная игра остаётся самым ясным ориентиром для этого названия, тогда как Hell & Damnation и перезапуск 2025 года представляют два её крупнейших более поздних возрождения.</CustomColDescription>
+
+<CustomColDescription lang="pl">Painkiller to seria FPS oparta na walce na arenach, gotyckim horrorze i bezwzględnym zabijaniu demonów zamiast na realizmie militarnym czy tempie opartym na osłonach. Ukształtowana po raz pierwszy przez grę People Can Fly z 2004 roku, stała się kultową nazwą wśród FPS-ów dzięki szybkiemu poruszaniu się, heavy metalowemu tonowi i scenerii Czyśćca, a później była kontynuowana przez rozszerzenia, remaki i reboot zamiast jako jedna nieprzerwana główna seria.
+
+Do jej głównych tytułów należą Painkiller (2004, Windows / później Xbox), Painkiller: Battle out of Hell (2004, Windows), Painkiller: Overdose (2007, Windows), Painkiller: Hell & Damnation (2012, Windows / PS3 / Xbox 360) oraz Painkiller (2025, PS5 / Xbox Series X|S / Windows). Oryginalna gra pozostaje najczytelniejszym punktem odniesienia dla tej nazwy, podczas gdy Hell & Damnation i reboot z 2025 roku reprezentują dwa jej największe późniejsze odrodzenia.</CustomColDescription>
+
+<CustomColDescription lang="ja">Painkillerは、ミリタリー的な現実感やカバー重視の進行ではなく、アリーナ戦闘、ゴシックホラー、そして容赦のない悪魔殺しを軸にした一人称シューティングシリーズです。2004年のPeople Can Fly作品によって形作られ、高速移動、ヘヴィメタル調の空気、そして煉獄を舞台にした作風によってカルト的人気を得ました。その後は、ひとつの本流が途切れず続くというより、拡張、リメイク、そしてリブートによって展開されていきました。
+
+主な作品は、Painkiller (2004, Windows / 後に Xbox)、Painkiller: Battle out of Hell (2004, Windows)、Painkiller: Overdose (2007, Windows)、Painkiller: Hell & Damnation (2012, Windows / PS3 / Xbox 360)、そして Painkiller (2025, PS5 / Xbox Series X|S / Windows) です。初代作がこの名前のもっとも明確な代表作であり、Hell & Damnation と 2025年版のリブートは、その後の二大復活作として位置付けられます。</CustomColDescription>
+
+</variables>
+</theme>

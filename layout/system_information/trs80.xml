@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<SystemRegion>us</SystemRegion>
+
+<!-- English, by default -->
+<SystemDescription>The TRS-80, also known as the Tandy/Radio Shack Z-80, is a home computer released in August 1977 by Tandy Corporation through its Radio Shack retail stores. It was one of the “1977 Trinity” of personal computers alongside the Apple II and Commodore PET, and was the best-selling personal computer from 1977 to roughly 1981.
+
+The original Model I features a Zilog Z80 CPU at 1.774 MHz, 4 KB of RAM expandable to 48 KB, and a 64×16 character monochrome display with 128×48 block graphics. It came with a modified RCA black-and-white TV as a monitor, an integrated 53-key keyboard, and a cassette interface. The price started at a competitive $599.95. Despite being widely nicknamed the “Trash-80”, Tandy sold over 100,000 units in the first year, far exceeding its initial estimate of 3,000, thanks to unmatched retail distribution through more than 3,000 Radio Shack stores across the US.
+
+Available models:
+
+&#160;&#160;&#160;• Model I (1977) - original two-piece design with keyboard and separate monitor, Level I/II BASIC
+&#160;&#160;&#160;• Model III (1980) - all-in-one design integrating keyboard, monitor and dual disk drives, Z80 at 2.03 MHz
+&#160;&#160;&#160;• Model 4 (1983) - enhanced Model III with 80×24 display, 64-128 KB RAM and CP/M support
+&#160;&#160;&#160;• Model 4P (1983) - portable version of the Model 4</SystemDescription>
+
+<!-- French -->
+<SystemDescription lang="fr">Le TRS-80, également connu sous le nom de Tandy/Radio Shack Z-80, est un ordinateur domestique sorti en août 1977 chez Tandy Corporation par l’intermédiaire de ses magasins Radio Shack. Il faisait partie de la “1977 Trinity” des ordinateurs personnels aux côtés de l’Apple II et du Commodore PET, et fut l’ordinateur personnel le plus vendu de 1977 à environ 1981.
+
+Le Model I original possède un processeur Zilog Z80 à 1,774 MHz, 4 Ko de RAM extensibles à 48 Ko, et un affichage monochrome de 64×16 caractères avec des graphismes en blocs de 128×48. Il était fourni avec un téléviseur RCA noir et blanc modifié comme moniteur, un clavier intégré de 53 touches et une interface cassette. Le prix commençait à 599,95 dollars, un tarif compétitif. Malgré son surnom répandu de “Trash-80”, Tandy vendit plus de 100 000 unités la première année, dépassant largement son estimation initiale de 3 000, grâce à une distribution commerciale inégalée dans plus de 3 000 magasins Radio Shack aux États-Unis.
+
+Modèles disponibles :
+
+&#160;&#160;&#160;• Model I (1977) - conception originale en deux éléments avec clavier et moniteur séparé, Level I/II BASIC
+&#160;&#160;&#160;• Model III (1980) - conception tout-en-un intégrant clavier, moniteur et deux lecteurs de disquette, Z80 à 2,03 MHz
+&#160;&#160;&#160;• Model 4 (1983) - version améliorée du Model III avec affichage 80×24, 64-128 Ko de RAM et prise en charge de CP/M
+&#160;&#160;&#160;• Model 4P (1983) - version portable du Model 4</SystemDescription>
+
+<!-- Deutsch -->
+<SystemDescription lang="de">Der TRS-80, auch bekannt als Tandy/Radio Shack Z-80, ist ein Heimcomputer, der im August 1977 von der Tandy Corporation über ihre Radio-Shack-Filialen veröffentlicht wurde. Er gehörte neben dem Apple II und dem Commodore PET zur “1977 Trinity” der Personal Computer und war von 1977 bis etwa 1981 der meistverkaufte Personal Computer.
+
+Das ursprüngliche Model I besitzt eine Zilog Z80 CPU mit 1,774 MHz, 4 KB RAM, erweiterbar auf 48 KB, und eine monochrome 64×16-Zeichenanzeige mit 128×48 Blockgrafik. Es wurde mit einem modifizierten Schwarzweißfernseher von RCA als Monitor, einer integrierten Tastatur mit 53 Tasten und einer Kassetten-Schnittstelle ausgeliefert. Der Einstiegspreis lag bei wettbewerbsfähigen 599,95 US-Dollar. Trotz des weit verbreiteten Spitznamens “Trash-80” verkaufte Tandy im ersten Jahr über 100.000 Einheiten und übertraf damit die ursprüngliche Schätzung von 3.000 deutlich, vor allem dank des beispiellosen Vertriebs über mehr als 3.000 Radio-Shack-Filialen in den USA.
+
+Verfügbare Modelle:
+
+&#160;&#160;&#160;• Model I (1977) - ursprüngliches zweiteiliges Design mit Tastatur und separatem Monitor, Level I/II BASIC
+&#160;&#160;&#160;• Model III (1980) - All-in-one-Design mit integrierter Tastatur, Monitor und zwei Diskettenlaufwerken, Z80 mit 2,03 MHz
+&#160;&#160;&#160;• Model 4 (1983) - erweitertes Model III mit 80×24-Anzeige, 64-128 KB RAM und CP/M-Unterstützung
+&#160;&#160;&#160;• Model 4P (1983) - tragbare Version des Model 4</SystemDescription>
+
+<!-- Spanish -->
+<SystemDescription lang="es">El TRS-80, también conocido como Tandy/Radio Shack Z-80, es un ordenador doméstico lanzado en agosto de 1977 por Tandy Corporation a través de sus tiendas Radio Shack. Fue uno de los miembros de la “1977 Trinity” de ordenadores personales junto al Apple II y el Commodore PET, y fue el ordenador personal más vendido desde 1977 hasta aproximadamente 1981.
+
+El Model I original cuenta con una CPU Zilog Z80 a 1,774 MHz, 4 KB de RAM ampliables a 48 KB, y una pantalla monocroma de 64×16 caracteres con gráficos de bloques de 128×48. Venía con un televisor RCA en blanco y negro modificado como monitor, un teclado integrado de 53 teclas y una interfaz de casete. El precio empezaba en unos competitivos 599,95 dólares. A pesar de su extendido apodo “Trash-80”, Tandy vendió más de 100.000 unidades durante el primer año, superando ampliamente su estimación inicial de 3.000, gracias a una distribución minorista sin igual a través de más de 3.000 tiendas Radio Shack en Estados Unidos.
+
+Modelos disponibles:
+
+&#160;&#160;&#160;• Model I (1977) - diseño original de dos piezas con teclado y monitor separado, Level I/II BASIC
+&#160;&#160;&#160;• Model III (1980) - diseño todo en uno que integra teclado, monitor y dos unidades de disquete, Z80 a 2,03 MHz
+&#160;&#160;&#160;• Model 4 (1983) - Model III mejorado con pantalla 80×24, 64-128 KB de RAM y soporte CP/M
+&#160;&#160;&#160;• Model 4P (1983) - versión portátil del Model 4</SystemDescription>
+
+<!-- Italian -->
+<SystemDescription lang="it">Il TRS-80, noto anche come Tandy/Radio Shack Z-80, è un home computer pubblicato nell’agosto 1977 da Tandy Corporation attraverso i negozi Radio Shack. Fu uno dei membri della “1977 Trinity” dei personal computer insieme ad Apple II e Commodore PET, e fu il personal computer più venduto dal 1977 fino circa al 1981.
+
+Il Model I originale monta una CPU Zilog Z80 a 1,774 MHz, 4 KB di RAM espandibili a 48 KB, e un display monocromatico da 64×16 caratteri con grafica a blocchi 128×48. Era fornito con un televisore RCA in bianco e nero modificato come monitor, una tastiera integrata da 53 tasti e un’interfaccia per cassette. Il prezzo partiva da un competitivo 599,95 dollari. Nonostante il diffuso soprannome “Trash-80”, Tandy vendette oltre 100.000 unità nel primo anno, superando di gran lunga la stima iniziale di 3.000, grazie a una distribuzione senza pari tramite più di 3.000 negozi Radio Shack negli Stati Uniti.
+
+Modelli disponibili:
+
+&#160;&#160;&#160;• Model I (1977) - design originale in due parti con tastiera e monitor separato, Level I/II BASIC
+&#160;&#160;&#160;• Model III (1980) - design all-in-one con tastiera, monitor e due unità floppy integrate, Z80 a 2,03 MHz
+&#160;&#160;&#160;• Model 4 (1983) - Model III migliorato con display 80×24, 64-128 KB di RAM e supporto CP/M
+&#160;&#160;&#160;• Model 4P (1983) - versione portatile del Model 4</SystemDescription>
+
+<!-- Portuguese   -->
+<SystemDescription lang="pt">O TRS-80, também conhecido como Tandy/Radio Shack Z-80, é um computador doméstico lançado em agosto de 1977 pela Tandy Corporation através de suas lojas Radio Shack. Foi um dos integrantes da “1977 Trinity” dos computadores pessoais ao lado do Apple II e do Commodore PET, e foi o computador pessoal mais vendido de 1977 até aproximadamente 1981.
+
+O Model I original possui uma CPU Zilog Z80 a 1,774 MHz, 4 KB de RAM expansíveis para 48 KB, e uma tela monocromática de 64×16 caracteres com gráficos em blocos de 128×48. Ele vinha com uma TV RCA preto e branco modificada como monitor, um teclado integrado de 53 teclas e uma interface de cassete. O preço começava em competitivos 599,95 dólares. Apesar do apelido amplamente usado “Trash-80”, a Tandy vendeu mais de 100.000 unidades no primeiro ano, superando em muito sua estimativa inicial de 3.000, graças a uma distribuição varejista incomparável por mais de 3.000 lojas Radio Shack nos Estados Unidos.
+
+Modelos disponíveis:
+
+&#160;&#160;&#160;• Model I (1977) - design original em duas peças com teclado e monitor separado, Level I/II BASIC
+&#160;&#160;&#160;• Model III (1980) - design tudo-em-um integrando teclado, monitor e dois drives de disquete, Z80 a 2,03 MHz
+&#160;&#160;&#160;• Model 4 (1983) - Model III aprimorado com tela 80×24, 64-128 KB de RAM e suporte a CP/M
+&#160;&#160;&#160;• Model 4P (1983) - versão portátil do Model 4</SystemDescription>
+
+<!-- Russian -->
+<SystemDescription lang="ru">TRS-80, также известный как Tandy/Radio Shack Z-80, - домашний компьютер, выпущенный в августе 1977 года компанией Tandy Corporation через сеть магазинов Radio Shack. Он входил в “1977 Trinity” персональных компьютеров вместе с Apple II и Commodore PET и был самым продаваемым персональным компьютером с 1977 примерно по 1981 год.
+
+Оригинальный Model I оснащен процессором Zilog Z80 с частотой 1,774 МГц, 4 КБ ОЗУ с возможностью расширения до 48 КБ и монохромным дисплеем 64×16 символов с блочной графикой 128×48. В комплект входил модифицированный черно-белый телевизор RCA в качестве монитора, встроенная клавиатура на 53 клавиши и кассетный интерфейс. Цена начиналась с конкурентных 599,95 долларов. Несмотря на широко распространенное прозвище “Trash-80”, Tandy продала более 100 000 устройств за первый год, значительно превысив первоначальную оценку в 3 000, благодаря беспрецедентной розничной сети из более чем 3 000 магазинов Radio Shack по всей территории США.
+
+Доступные модели:
+
+&#160;&#160;&#160;• Model I (1977) - оригинальная двухкомпонентная конструкция с клавиатурой и отдельным монитором, Level I/II BASIC
+&#160;&#160;&#160;• Model III (1980) - моноблочная конструкция с клавиатурой, монитором и двумя дисководами, Z80 с частотой 2,03 МГц
+&#160;&#160;&#160;• Model 4 (1983) - улучшенный Model III с дисплеем 80×24, 64-128 КБ ОЗУ и поддержкой CP/M
+&#160;&#160;&#160;• Model 4P (1983) - портативная версия Model 4</SystemDescription>
+
+<!-- Polish -->
+<SystemDescription lang="pl">TRS-80, znany także jako Tandy/Radio Shack Z-80, to komputer domowy wydany w sierpniu 1977 roku przez Tandy Corporation za pośrednictwem sklepów Radio Shack. Był jednym z komputerów z grupy “1977 Trinity” obok Apple II i Commodore PET, a od 1977 do około 1981 roku był najlepiej sprzedającym się komputerem osobistym.
+
+Oryginalny Model I ma procesor Zilog Z80 taktowany zegarem 1,774 MHz, 4 KB RAM z możliwością rozszerzenia do 48 KB oraz monochromatyczny ekran 64×16 znaków z grafiką blokową 128×48. W zestawie znajdował się zmodyfikowany czarno-biały telewizor RCA jako monitor, zintegrowana klawiatura z 53 klawiszami oraz interfejs kasetowy. Cena zaczynała się od konkurencyjnych 599,95 dolarów. Pomimo powszechnego przezwiska “Trash-80”, Tandy sprzedało ponad 100 000 sztuk w pierwszym roku, znacznie przekraczając początkową prognozę 3 000, dzięki bezkonkurencyjnej dystrybucji przez ponad 3 000 sklepów Radio Shack w USA.
+
+Dostępne modele:
+
+&#160;&#160;&#160;• Model I (1977) - oryginalna dwuczęściowa konstrukcja z klawiaturą i oddzielnym monitorem, Level I/II BASIC
+&#160;&#160;&#160;• Model III (1980) - konstrukcja all-in-one łącząca klawiaturę, monitor i dwa napędy dyskietek, Z80 2,03 MHz
+&#160;&#160;&#160;• Model 4 (1983) - ulepszony Model III z wyświetlaczem 80×24, 64-128 KB RAM i obsługą CP/M
+&#160;&#160;&#160;• Model 4P (1983) - przenośna wersja Model 4</SystemDescription>
+
+<!-- Dutch   -->
+<SystemDescription lang="nl">De TRS-80, ook bekend als de Tandy/Radio Shack Z-80, is een homecomputer die in augustus 1977 door Tandy Corporation via de Radio Shack-winkels werd uitgebracht. Hij maakte deel uit van de “1977 Trinity” van personal computers, naast de Apple II en Commodore PET, en was van 1977 tot ongeveer 1981 de bestverkochte personal computer.
+
+Het oorspronkelijke Model I heeft een Zilog Z80 CPU op 1,774 MHz, 4 KB RAM uitbreidbaar tot 48 KB, en een monochroom 64×16-tekenscherm met 128×48 blokgraphics. Het systeem werd geleverd met een aangepaste zwart-wittelevisie van RCA als monitor, een geïntegreerd toetsenbord met 53 toetsen en een cassette-interface. De prijs begon bij een concurrerende 599,95 dollar. Ondanks de wijdverspreide bijnaam “Trash-80” verkocht Tandy in het eerste jaar meer dan 100.000 exemplaren, veel meer dan de oorspronkelijke schatting van 3.000, dankzij een ongeëvenaarde verkoopdistributie via meer dan 3.000 Radio Shack-winkels in de VS.
+
+Beschikbare modellen:
+
+&#160;&#160;&#160;• Model I (1977) - oorspronkelijk tweedelig ontwerp met toetsenbord en aparte monitor, Level I/II BASIC
+&#160;&#160;&#160;• Model III (1980) - alles-in-één-ontwerp met geïntegreerd toetsenbord, monitor en dubbele diskdrives, Z80 op 2,03 MHz
+&#160;&#160;&#160;• Model 4 (1983) - verbeterd Model III met 80×24-display, 64-128 KB RAM en CP/M-ondersteuning
+&#160;&#160;&#160;• Model 4P (1983) - draagbare versie van de Model 4</SystemDescription>
+
+<!-- Japanese   -->
+<SystemDescription lang="ja">TRS-80は、Tandy/Radio Shack Z-80としても知られる家庭用コンピューターで、1977年8月にTandy CorporationがRadio Shack店舗を通じて発売しました。Apple IIやCommodore PETと並ぶ“1977 Trinity”の一つであり、1977年からおよそ1981年まで最も売れたパーソナルコンピューターでした。
+
+初代Model Iは、1.774 MHzで動作するZilog Z80 CPU、48 KBまで拡張可能な4 KBのRAM、128×48のブロックグラフィックに対応した64×16文字のモノクロ表示を備えています。改造されたRCA製白黒テレビをモニターとして使用し、53キーの一体型キーボードとカセットインターフェースを搭載していました。価格は競争力のある599.95ドルからでした。広く“Trash-80”というあだ名で呼ばれたにもかかわらず、Tandyは初年度に100,000台以上を販売し、当初見込んでいた3,000台を大きく上回りました。これは米国全土に3,000店以上あったRadio Shack店舗による圧倒的な販売網のおかげでした。
+
+利用可能なモデル：
+
+&#160;&#160;&#160;• Model I (1977) - キーボードと独立したモニターによる初期の2ピース構成、Level I/II BASIC
+&#160;&#160;&#160;• Model III (1980) - キーボード、モニター、2基のディスクドライブを統合した一体型モデル、2.03 MHzのZ80
+&#160;&#160;&#160;• Model 4 (1983) - 80×24表示、64-128 KB RAM、CP/M対応を備えた強化版Model III
+&#160;&#160;&#160;• Model 4P (1983) - Model 4のポータブル版</SystemDescription>
+
+</variables>
+</theme>

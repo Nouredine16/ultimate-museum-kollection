@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Power Stone</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Power Stone is Capcom’s short-lived but highly distinctive 3D arena fighting series, launched in 1999 on Sega Naomi and Dreamcast. It stood out from other fighting games of its era through its fully interactive stages, free movement, weapon pickups and the Power Stone system, which lets fighters transform after collecting three gems.
+
+The main releases are Power Stone (1999, Arcade - Naomi, Dreamcast) and Power Stone 2 (2000, Arcade - Naomi, Dreamcast), later reunited in Power Stone Collection (2006, PSP). The first game remains the best-known entry, while Power Stone 2 is especially remembered for expanding the formula to four-player battles, making the series one of Capcom’s most original arcade experiments of the period.</CustomColDescription>
+
+<CustomColDescription lang="fr">Power Stone est la série de combat en arène 3D de Capcom, courte mais très distinctive, lancée en 1999 sur Sega Naomi et Dreamcast. Elle s’est démarquée des autres jeux de combat de son époque par ses stages entièrement interactifs, ses déplacements libres, ses armes à ramasser et son système de Power Stone, qui permet aux combattants de se transformer après avoir réuni trois gemmes.
+
+Les principaux épisodes sont Power Stone (1999, Arcade - Naomi, Dreamcast) et Power Stone 2 (2000, Arcade - Naomi, Dreamcast), réunis plus tard dans Power Stone Collection (2006, PSP). Le premier jeu reste l’épisode le plus connu, tandis que Power Stone 2 est surtout retenu pour avoir élargi la formule à des combats à quatre joueurs, faisant de la série l’une des expériences arcade les plus originales de Capcom durant cette période.</CustomColDescription>
+
+<CustomColDescription lang="es">Power Stone es la breve pero muy distintiva serie de lucha en arena 3D de Capcom, lanzada en 1999 en Sega Naomi y Dreamcast. Se distinguió de otros juegos de lucha de su época por sus escenarios totalmente interactivos, el movimiento libre, las armas que se podían recoger y el sistema Power Stone, que permite a los luchadores transformarse tras reunir tres gemas.
+
+Los principales lanzamientos son Power Stone (1999, Arcade - Naomi, Dreamcast) y Power Stone 2 (2000, Arcade - Naomi, Dreamcast), reunidos más tarde en Power Stone Collection (2006, PSP). El primer juego sigue siendo la entrega más conocida, mientras que Power Stone 2 es especialmente recordado por ampliar la fórmula a combates para cuatro jugadores, convirtiendo la serie en uno de los experimentos arcade más originales de Capcom de su época.</CustomColDescription>
+
+<CustomColDescription lang="it">Power Stone è la breve ma molto distintiva serie di combattimento in arena 3D di Capcom, lanciata nel 1999 su Sega Naomi e Dreamcast. Si distinse dagli altri picchiaduro del suo periodo grazie ai suoi scenari completamente interattivi, al movimento libero, alle armi raccoglibili e al sistema Power Stone, che permette ai combattenti di trasformarsi dopo aver raccolto tre gemme.
+
+Le uscite principali sono Power Stone (1999, Arcade - Naomi, Dreamcast) e Power Stone 2 (2000, Arcade - Naomi, Dreamcast), riunite più tardi in Power Stone Collection (2006, PSP). Il primo gioco resta l’episodio più noto, mentre Power Stone 2 è ricordato soprattutto per aver esteso la formula a battaglie per quattro giocatori, rendendo la serie uno degli esperimenti arcade più originali di Capcom di quel periodo.</CustomColDescription>
+
+<CustomColDescription lang="pt">Power Stone é a curta mas muito distinta série de luta em arena 3D da Capcom, lançada em 1999 na Sega Naomi e na Dreamcast. Destacou-se de outros jogos de luta da sua época pelos seus cenários totalmente interativos, movimento livre, armas apanháveis e pelo sistema Power Stone, que permite aos lutadores transformarem-se após recolherem três gemas.
+
+Os principais lançamentos são Power Stone (1999, Arcade - Naomi, Dreamcast) e Power Stone 2 (2000, Arcade - Naomi, Dreamcast), reunidos mais tarde em Power Stone Collection (2006, PSP). O primeiro jogo continua a ser a entrada mais conhecida, enquanto Power Stone 2 é especialmente lembrado por expandir a fórmula para batalhas de quatro jogadores, tornando a série uma das experiências arcade mais originais da Capcom nesse período.</CustomColDescription>
+
+<CustomColDescription lang="de">Power Stone ist Capcoms kurzlebige, aber sehr markante 3D-Arena-Fighting-Reihe, die 1999 für Sega Naomi und Dreamcast gestartet wurde. Sie hob sich von anderen Prügelspielen ihrer Zeit durch vollständig interaktive Arenen, freie Bewegung, aufhebbare Waffen und das Power-Stone-System ab, mit dem sich Kämpfer nach dem Sammeln von drei Edelsteinen verwandeln können.
+
+Die wichtigsten Veröffentlichungen sind Power Stone (1999, Arcade - Naomi, Dreamcast) und Power Stone 2 (2000, Arcade - Naomi, Dreamcast), die später in Power Stone Collection (2006, PSP) zusammengeführt wurden. Das erste Spiel bleibt der bekannteste Teil, während Power Stone 2 besonders dafür in Erinnerung bleibt, die Formel auf Vier-Spieler-Kämpfe erweitert zu haben, wodurch die Reihe zu einem der originellsten Arcade-Experimente Capcoms jener Zeit wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Power Stone - это недолгая, но очень самобытная серия трёхмерных аренных файтингов Capcom, запущенная в 1999 году на Sega Naomi и Dreamcast. Она выделялась среди других файтингов своего времени полностью интерактивными аренами, свободным перемещением, подбираемым оружием и системой Power Stone, позволяющей бойцам трансформироваться после сбора трёх камней.
+
+Основные релизы серии - Power Stone (1999, Arcade - Naomi, Dreamcast) и Power Stone 2 (2000, Arcade - Naomi, Dreamcast), позднее объединённые в Power Stone Collection (2006, PSP). Первая игра остаётся самой известной частью, а Power Stone 2 особенно запомнилась тем, что расширила формулу до боёв на четырёх игроков, сделав серию одним из самых оригинальных аркадных экспериментов Capcom того времени.</CustomColDescription>
+
+<CustomColDescription lang="pl">Power Stone to krótka, ale bardzo charakterystyczna seria trójwymiarowych bijatyk arenowych Capcomu, uruchomiona w 1999 roku na Sega Naomi i Dreamcast. Wyróżniała się na tle innych gier walki swojej epoki w pełni interaktywnymi arenami, swobodnym ruchem, broniami do podnoszenia oraz systemem Power Stone, który pozwala wojownikom transformować się po zebraniu trzech klejnotów.
+
+Główne odsłony to Power Stone (1999, Arcade - Naomi, Dreamcast) i Power Stone 2 (2000, Arcade - Naomi, Dreamcast), później połączone w Power Stone Collection (2006, PSP). Pierwsza gra pozostaje najbardziej znaną częścią serii, natomiast Power Stone 2 jest szczególnie pamiętane za rozwinięcie formuły do walk dla czterech graczy, co uczyniło serię jednym z najbardziej oryginalnych eksperymentów arcade Capcomu z tamtego okresu.</CustomColDescription>
+
+<CustomColDescription lang="ja">Power Stoneは、1999年にSega NaomiとDreamcastで始まった、Capcomの短命ながら非常に個性的な3Dアリーナ格闘シリーズです。完全にインタラクティブなステージ、自由な移動、拾える武器、そして3つの宝石を集めることでファイターが変身できるPower Stoneシステムによって、同時代の他の格闘ゲームとは異なる存在感を放ちました。
+
+主な作品は、Power Stone (1999, Arcade - Naomi, Dreamcast) とPower Stone 2 (2000, Arcade - Naomi, Dreamcast) で、のちにPower Stone Collection (2006, PSP) にまとめられました。初代がもっともよく知られた作品であり、Power Stone 2は4人対戦へと発展させた点で特に記憶されており、このシリーズを当時のCapcomでもっとも独創的なアーケード実験のひとつにしました。</CustomColDescription>
+
+</variables>
+</theme>

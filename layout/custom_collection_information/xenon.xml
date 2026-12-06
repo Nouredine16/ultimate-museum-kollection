@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Xenon</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>The Bitmap Brothers</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Xenon is a Bitmap Brothers vertical shooter series known for metallic visuals, vehicle transformation and early European computer arcade design. It began with Xenon (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, PC), where the player switches between ground tank and flying craft.
+
+The series continued with Xenon 2: Megablast (1989, Amiga, Atari ST, PC, Mega Drive, Master System, Game Boy), famous for its detailed visuals and Bomb the Bass soundtrack. Its identity stayed close to late 1980s European shooters, with upgrade shops, dense enemy waves and technical presentation.</CustomColDescription>
+
+<CustomColDescription lang="fr">Xenon est une série de shoot 'em up verticaux de The Bitmap Brothers connue pour ses visuels métalliques, sa transformation de véhicule et le design arcade des premiers ordinateurs européens. Elle débute avec Xenon (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, PC), où le joueur alterne entre tank terrestre et vaisseau volant.
+
+La série continue avec Xenon 2: Megablast (1989, Amiga, Atari ST, PC, Mega Drive, Master System, Game Boy), célèbre pour ses visuels détaillés et sa bande-son de Bomb the Bass. Son identité reste proche des shooters européens de la fin des années 1980, avec boutiques d'améliorations, vagues d'ennemis denses et présentation technique.</CustomColDescription>
+
+<CustomColDescription lang="es">Xenon es una serie de shooters verticales de The Bitmap Brothers conocida por sus visuales metálicos, transformación de vehículo y diseño arcade de los primeros ordenadores europeos. Comenzó con Xenon (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, PC), donde el jugador alterna entre tanque terrestre y nave voladora.
+
+La serie continuó con Xenon 2: Megablast (1989, Amiga, Atari ST, PC, Mega Drive, Master System, Game Boy), famoso por sus visuales detallados y la banda sonora de Bomb the Bass. Su identidad se mantuvo cercana a los shooters europeos de finales de los años 1980, con tiendas de mejoras, oleadas densas de enemigos y presentación técnica.</CustomColDescription>
+
+<CustomColDescription lang="it">Xenon è una serie di shooter verticali di The Bitmap Brothers nota per visuali metalliche, trasformazione del veicolo e design arcade dei primi computer europei. Inizia con Xenon (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, PC), dove il giocatore alterna carro armato terrestre e navicella volante.
+
+La serie continua con Xenon 2: Megablast (1989, Amiga, Atari ST, PC, Mega Drive, Master System, Game Boy), famoso per le visuali dettagliate e la colonna sonora di Bomb the Bass. La sua identità resta vicina agli shooter europei di fine anni 1980, con negozi di potenziamenti, fitte ondate nemiche e presentazione tecnica.</CustomColDescription>
+
+<CustomColDescription lang="pt">Xenon é uma série de shooters verticais da The Bitmap Brothers conhecida pelos visuais metálicos, transformação de veículo e design arcade dos primeiros computadores europeus. Começou com Xenon (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, PC), onde o jogador alterna entre tanque terrestre e nave voadora.
+
+A série continuou com Xenon 2: Megablast (1989, Amiga, Atari ST, PC, Mega Drive, Master System, Game Boy), famoso pelos visuais detalhados e pela banda sonora de Bomb the Bass. A sua identidade manteve-se próxima dos shooters europeus do fim dos anos 1980, com lojas de upgrades, ondas densas de inimigos e apresentação técnica.</CustomColDescription>
+
+<CustomColDescription lang="de">Xenon ist eine vertikale Shooter-Serie von The Bitmap Brothers, bekannt für metallische Grafik, Fahrzeugverwandlung und frühes europäisches Computer-Arcade-Design. Sie begann mit Xenon (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, PC), in dem der Spieler zwischen Bodentank und Fluggerät wechselt.
+
+Die Serie wurde mit Xenon 2: Megablast (1989, Amiga, Atari ST, PC, Mega Drive, Master System, Game Boy) fortgesetzt, bekannt für detaillierte Grafik und den Soundtrack von Bomb the Bass. Ihre Identität blieb nah an europäischen Shootern der späten 1980er Jahre, mit Upgrade-Shops, dichten Gegnerwellen und technischer Präsentation.</CustomColDescription>
+
+<CustomColDescription lang="ru">Xenon - это серия вертикальных shooters от The Bitmap Brothers, известная металлической графикой, трансформацией машины и ранним европейским компьютерным arcade-дизайном. Она началась с Xenon (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, PC), где игрок переключается между наземным танком и летающим кораблем.
+
+Серия продолжилась Xenon 2: Megablast (1989, Amiga, Atari ST, PC, Mega Drive, Master System, Game Boy), известной детализированной графикой и саундтреком Bomb the Bass. Ее идентичность осталась близкой к европейским shooters конца 1980-х, с upgrade shops, плотными волнами врагов и технической подачей.</CustomColDescription>
+
+<CustomColDescription lang="pl">Xenon to seria pionowych shooterów od The Bitmap Brothers, znana z metalicznej oprawy, transformacji pojazdu i wczesnego europejskiego komputerowego designu arcade. Rozpoczęła się od Xenon (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, PC), gdzie gracz przełącza się między naziemnym czołgiem i latającym statkiem.
+
+Seria była kontynuowana przez Xenon 2: Megablast (1989, Amiga, Atari ST, PC, Mega Drive, Master System, Game Boy), słynące z detalicznej oprawy i ścieżki dźwiękowej Bomb the Bass. Jej tożsamość pozostała bliska europejskim shooterom końca lat 1980., z upgrade shops, gęstymi falami wrogów i techniczną prezentacją.</CustomColDescription>
+
+<CustomColDescription lang="ja">Xenonは、The Bitmap Brothersによる縦スクロールshooterシリーズで、金属的なビジュアル、車両変形、初期ヨーロッパ製コンピューターのarcade designで知られる。Xenon (1988, Amiga, Atari ST, Commodore 64, ZX Spectrum, Amstrad CPC, PC)から始まり、プレイヤーは地上戦車と飛行機体を切り替える。
+
+シリーズはXenon 2: Megablast (1989, Amiga, Atari ST, PC, Mega Drive, Master System, Game Boy)へ続き、詳細なビジュアルとBomb the Bassのサウンドトラックで知られる。その個性は、upgrade shops、密集した敵の波、技術的な演出を備えた1980年代後半のヨーロッパ製shootersに近いものだった。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Psyvariar</CustomColName>
+
+<CustomColReleaseDate>2000</CustomColReleaseDate>
+
+<CustomColManufacturer>Success</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Psyvariar is Success’s cult shoot’em up series, known for its grazing-based “Buzz” system, abstract visuals and boss fights built around aggressive bullet patterns. Launched in 2000, it stood out from other shooters by turning near-misses into the core scoring and leveling mechanic, giving the series a very distinctive risk-reward identity.
+
+Among its key titles are Psyvariar Medium Unit (2000, Arcade - Naomi, Dreamcast, PS2, PC), Psyvariar Revision (2000, Arcade - Naomi, Dreamcast, PS2), Psyvariar 2: The Will to Fabricate (2003, Arcade - Taito Type X, Xbox, PC) and Psyvariar Delta (2019, Switch, PS4, PC). Medium Unit remains the defining entry, while the collection is especially remembered for making bullet grazing the center of its design rather than just a scoring bonus.</CustomColDescription>
+
+<CustomColDescription lang="fr">Psyvariar est la série culte de shoot’em up de Success, connue pour son système de “Buzz” fondé sur le grazing, ses visuels abstraits et ses affrontements de boss construits autour de patterns de tirs agressifs. Lancée en 2000, elle s’est distinguée des autres shooters en faisant des frôlements de balles le cœur de son système de score et de progression, donnant à la série une identité risque-récompense très marquée.
+
+Parmi ses titres majeurs figurent Psyvariar Medium Unit (2000, Arcade - Naomi, Dreamcast, PS2, PC), Psyvariar Revision (2000, Arcade - Naomi, Dreamcast, PS2), Psyvariar 2: The Will to Fabricate (2003, Arcade - Taito Type X, Xbox, PC) et Psyvariar Delta (2019, Switch, PS4, PC). Medium Unit reste l’épisode de référence, tandis que la collection est surtout retenue pour avoir fait du grazing de projectiles le centre de son design plutôt qu’un simple bonus de score.</CustomColDescription>
+
+<CustomColDescription lang="es">Psyvariar es la serie de shoot’em up de culto de Success, conocida por su sistema “Buzz” basado en el grazing, sus visuales abstractos y sus combates contra jefes construidos en torno a patrones de disparo agresivos. Lanzada en 2000, se distinguió de otros shooters al convertir los casi impactos en la mecánica central de puntuación y subida de nivel, dando a la serie una identidad de riesgo y recompensa muy marcada.
+
+Entre sus títulos clave se encuentran Psyvariar Medium Unit (2000, Arcade - Naomi, Dreamcast, PS2, PC), Psyvariar Revision (2000, Arcade - Naomi, Dreamcast, PS2), Psyvariar 2: The Will to Fabricate (2003, Arcade - Taito Type X, Xbox, PC) y Psyvariar Delta (2019, Switch, PS4, PC). Medium Unit sigue siendo la entrega definitoria, mientras que la colección es especialmente recordada por convertir el roce con las balas en el centro de su diseño en lugar de un simple bonus de puntuación.</CustomColDescription>
+
+<CustomColDescription lang="it">Psyvariar è la serie cult di shoot’em up di Success, nota per il suo sistema “Buzz” basato sul grazing, per i suoi visual astratti e per i boss fight costruiti attorno a pattern di proiettili aggressivi. Lanciata nel 2000, si distinse dagli altri shooter trasformando i mancati impatti ravvicinati nella meccanica centrale di punteggio e crescita, dando alla serie un’identità rischio-ricompensa molto marcata.
+
+Tra i suoi titoli principali ci sono Psyvariar Medium Unit (2000, Arcade - Naomi, Dreamcast, PS2, PC), Psyvariar Revision (2000, Arcade - Naomi, Dreamcast, PS2), Psyvariar 2: The Will to Fabricate (2003, Arcade - Taito Type X, Xbox, PC) e Psyvariar Delta (2019, Switch, PS4, PC). Medium Unit resta l’episodio di riferimento, mentre la collection è ricordata soprattutto per aver reso il grazing dei proiettili il centro del suo design invece che un semplice bonus di punteggio.</CustomColDescription>
+
+<CustomColDescription lang="pt">Psyvariar é a série cult de shoot’em up da Success, conhecida pelo seu sistema “Buzz” baseado em grazing, pelos seus visuais abstratos e pelos combates contra bosses construídos em torno de padrões de balas agressivos. Lançada em 2000, destacou-se de outros shooters ao transformar os quase impactos na mecânica central de pontuação e progressão, dando à série uma identidade de risco e recompensa muito própria.
+
+Entre os seus títulos principais estão Psyvariar Medium Unit (2000, Arcade - Naomi, Dreamcast, PS2, PC), Psyvariar Revision (2000, Arcade - Naomi, Dreamcast, PS2), Psyvariar 2: The Will to Fabricate (2003, Arcade - Taito Type X, Xbox, PC) e Psyvariar Delta (2019, Switch, PS4, PC). Medium Unit continua a ser a entrada definidora, enquanto a coleção é especialmente lembrada por fazer do grazing de balas o centro do seu design em vez de apenas um bónus de pontuação.</CustomColDescription>
+
+<CustomColDescription lang="de">Psyvariar ist Success’ Kult-shoot’em up-Reihe, bekannt für ihr auf Grazing basierendes “Buzz”-System, ihre abstrakte Optik und Bosskämpfe mit aggressiven Kugelmustern. Seit ihrem Start im Jahr 2000 hob sie sich von anderen Shootern dadurch ab, dass Beinahe-Treffer zum Kern ihrer Punkte- und Levelmechanik wurden, was der Reihe eine sehr markante Risiko-Belohnungs-Identität verlieh.
+
+Zu ihren wichtigsten Titeln gehören Psyvariar Medium Unit (2000, Arcade - Naomi, Dreamcast, PS2, PC), Psyvariar Revision (2000, Arcade - Naomi, Dreamcast, PS2), Psyvariar 2: The Will to Fabricate (2003, Arcade - Taito Type X, Xbox, PC) und Psyvariar Delta (2019, Switch, PS4, PC). Medium Unit bleibt der prägende Teil, während die Sammlung besonders dafür in Erinnerung geblieben ist, das Streifen von Kugeln zum Zentrum ihres Designs gemacht zu haben statt nur zu einem Punktbonus.</CustomColDescription>
+
+<CustomColDescription lang="ru">Psyvariar - это культовая серия shoot’em up от Success, известная своей системой “Buzz”, построенной на grazing, абстрактной визуальной стилистикой и битвами с боссами, основанными на агрессивных паттернах пуль. Запущенная в 2000 году, она выделялась среди других шутеров тем, что сделала почти столкновения основой системы набора очков и прокачки, придав серии очень ярко выраженную идентичность риска и награды.
+
+Среди её ключевых частей - Psyvariar Medium Unit (2000, Arcade - Naomi, Dreamcast, PS2, PC), Psyvariar Revision (2000, Arcade - Naomi, Dreamcast, PS2), Psyvariar 2: The Will to Fabricate (2003, Arcade - Taito Type X, Xbox, PC) и Psyvariar Delta (2019, Switch, PS4, PC). Medium Unit остаётся определяющей частью серии, а сама коллекция особенно запомнилась тем, что сделала grazing пуль центральным элементом дизайна, а не просто бонусом к счёту.</CustomColDescription>
+
+<CustomColDescription lang="pl">Psyvariar to kultowa seria shoot’em up od Success, znana z opartego na grazing systemu “Buzz”, abstrakcyjnej oprawy wizualnej i walk z bossami zbudowanych wokół agresywnych wzorów pocisków. Uruchomiona w 2000 roku, wyróżniała się na tle innych shooterów tym, że zamieniała bliskie minięcia w główną mechanikę punktacji i rozwoju, nadając serii bardzo wyraźną tożsamość ryzyka i nagrody.
+
+Wśród jej kluczowych tytułów znajdują się Psyvariar Medium Unit (2000, Arcade - Naomi, Dreamcast, PS2, PC), Psyvariar Revision (2000, Arcade - Naomi, Dreamcast, PS2), Psyvariar 2: The Will to Fabricate (2003, Arcade - Taito Type X, Xbox, PC) oraz Psyvariar Delta (2019, Switch, PS4, PC). Medium Unit pozostaje częścią definiującą serię, a sama kolekcja jest szczególnie pamiętana za uczynienie z grazing pocisków centralnego elementu swojego projektu zamiast zwykłego bonusu punktowego.</CustomColDescription>
+
+<CustomColDescription lang="ja">Psyvariarは、grazingを軸にした“Buzz”システム、抽象的なビジュアル、そして攻撃的な弾幕パターンで構成されたボス戦で知られるSuccessのカルト的人気を持つshoot’em upシリーズです。2000年に始まり、かすめ避けをスコアとレベルアップの中心的な仕組みにしたことで、ほかのシューティングとは異なる、非常に強いリスクとリターンの個性を打ち出しました。
+
+代表的な作品には、Psyvariar Medium Unit (2000, Arcade - Naomi, Dreamcast, PS2, PC)、Psyvariar Revision (2000, Arcade - Naomi, Dreamcast, PS2)、Psyvariar 2: The Will to Fabricate (2003, Arcade - Taito Type X, Xbox, PC)、Psyvariar Delta (2019, Switch, PS4, PC) があります。Medium Unitがシリーズを代表する作品であり、このコレクションは、弾のかすりを単なるスコアボーナスではなくゲームデザインの中心に置いたことで特に記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

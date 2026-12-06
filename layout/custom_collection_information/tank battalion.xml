@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Tank Battalion / Battle City</CustomColName>
+
+<CustomColReleaseDate>1980</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Tank Battalion is Namco’s early tank-action line, built around maze-like arenas, destructible walls and base defense. Its foundation is Tank Battalion (1980, arcade), the game that established the core format later expanded by Battle City (1985, Famicom) and Tank Force (1991, arcade).
+
+As a collection, it is small but influential rather than a long standalone franchise. These games helped define Namco’s top-down tank formula through simple controls, co-op play and increasingly richer battlefield variation, with Battle City becoming the best-known branch of the line.</CustomColDescription>
+
+<CustomColDescription lang="fr">Tank Battalion est la première série d’action de chars de Namco, construite autour d’arènes en forme de labyrinthe, de murs destructibles et de la défense d’une base. Sa base repose sur Tank Battalion (1980, arcade), le jeu qui a établi la formule ensuite développée par Battle City (1985, Famicom) et Tank Force (1991, arcade).
+
+Comme collection, elle reste petite mais influente plutôt qu’une longue franchise autonome. Ces jeux ont aidé à définir la formule du char vu de dessus chez Namco grâce à des contrôles simples, du jeu coopératif et des champs de bataille de plus en plus variés, Battle City devenant la branche la plus connue de cette lignée.</CustomColDescription>
+
+<CustomColDescription lang="es">Tank Battalion es la primera línea de acción con tanques de Namco, construida alrededor de arenas laberínticas, muros destructibles y defensa de base. Su base es Tank Battalion (1980, arcade), el juego que estableció la fórmula central desarrollada más tarde por Battle City (1985, Famicom) y Tank Force (1991, arcade).
+
+Como colección, es pequeña pero influyente en lugar de una larga franquicia independiente. Estos juegos ayudaron a definir la fórmula de tanques con vista cenital de Namco mediante controles simples, juego cooperativo y una variación de campos de batalla cada vez más rica, con Battle City como la rama más conocida de la línea.</CustomColDescription>
+
+<CustomColDescription lang="it">Tank Battalion è la prima linea action con carri armati di Namco, costruita attorno ad arene a labirinto, muri distruttibili e difesa della base. La sua base è Tank Battalion (1980, arcade), il gioco che ha stabilito la formula poi ampliata da Battle City (1985, Famicom) e Tank Force (1991, arcade).
+
+Come raccolta, resta piccola ma influente invece di diventare una lunga franchise autonoma. Questi giochi hanno aiutato a definire la formula dei carri armati con visuale dall’alto di Namco grazie a controlli semplici, gioco cooperativo e campi di battaglia sempre più ricchi, con Battle City che è diventato il ramo più noto della linea.</CustomColDescription>
+
+<CustomColDescription lang="pt">Tank Battalion é a primeira linha de ação com tanques da Namco, construída em torno de arenas em labirinto, paredes destrutíveis e defesa de base. A sua base é Tank Battalion (1980, arcade), o jogo que estabeleceu a fórmula depois ampliada por Battle City (1985, Famicom) e Tank Force (1991, arcade).
+
+Como coleção, continua pequena mas influente em vez de uma longa franquia autónoma. Estes jogos ajudaram a definir a fórmula de tanques em vista superior da Namco através de controlos simples, jogo cooperativo e campos de batalha progressivamente mais ricos, com Battle City a tornar-se o ramo mais conhecido da linha.</CustomColDescription>
+
+<CustomColDescription lang="de">Tank Battalion ist Namcos frühe Tank-Action-Reihe, aufgebaut auf labyrinthartigen Arenen, zerstörbaren Wänden und Basisverteidigung. Ihr Fundament ist Tank Battalion (1980, Arcade), das Spiel, das die Kernformel etablierte, die später durch Battle City (1985, Famicom) und Tank Force (1991, Arcade) erweitert wurde.
+
+Als Sammlung bleibt sie klein, aber einflussreich, statt zu einer langen eigenständigen Franchise zu werden. Diese Spiele halfen dabei, Namcos Top-down-Tank-Formel durch einfache Steuerung, Koop-Spiel und immer abwechslungsreichere Schlachtfelder zu definieren, wobei Battle City zum bekanntesten Zweig der Linie wurde.</CustomColDescription>
+
+<CustomColDescription lang="ru">Tank Battalion - это ранняя танковая action-линия Namco, построенная вокруг лабиринтных арен, разрушаемых стен и защиты базы. Её основа - Tank Battalion (1980, arcade), игра, заложившая основную формулу, которую позже развили Battle City (1985, Famicom) и Tank Force (1991, arcade).
+
+Как коллекция, она небольшая, но влиятельная, а не длинная самостоятельная франшиза. Эти игры помогли определить формулу танкового экшена Namco с видом сверху благодаря простому управлению, кооперативной игре и всё более разнообразным полям боя, а Battle City стала самой известной ветвью этой линии.</CustomColDescription>
+
+<CustomColDescription lang="pl">Tank Battalion to wczesna seria czołgowego action od Namco, oparta na labiryntowych arenach, zniszczalnych ścianach i obronie bazy. Jej fundament stanowi Tank Battalion (1980, arcade), gra, która ustanowiła podstawową formułę rozwiniętą później przez Battle City (1985, Famicom) i Tank Force (1991, arcade).
+
+Jako kolekcja pozostaje niewielka, ale wpływowa, zamiast stać się długą samodzielną franczyzą. Te gry pomogły zdefiniować czołgową formułę Namco z widokiem z góry dzięki prostemu sterowaniu, grze kooperacyjnej i coraz bogatszemu zróżnicowaniu pola walki, a Battle City stało się najbardziej znaną gałęzią tej linii.</CustomColDescription>
+
+<CustomColDescription lang="ja">Tank Battalionは、迷路のようなarena、壊せるwall、そしてbase defenseを軸にしたNamco初期のtank-actionシリーズです。その基盤となるのはTank Battalion (1980, arcade) で、この作品が後にBattle City (1985, Famicom) と Tank Force (1991, arcade) へ発展する中核のformulaを作りました。
+
+コレクションとしては長い独立franchiseではなく、小規模ながら大きな影響を持つ存在です。これらの作品は、simple control、co-op play、そして次第に豊かになるbattlefield variationを通して、Namcoのtop-down tank formulaを形作り、その中でもBattle Cityがもっともよく知られた系統になりました。</CustomColDescription>
+
+</variables>
+</theme>

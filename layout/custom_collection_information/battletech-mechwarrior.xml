@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>BattleTech</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>FASA Corporation</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>BattleTech is a series of strategy and role-playing video games based on the tabletop universe created by FASA Corporation, debuting in 1988 on home computers.
+
+The series includes BattleTech: The Crescent Hawk’s Inception (1988), BattleTech: The Crescent Hawk’s Revenge (1990), and later titles such as BattleTech (2018) developed by Harebrained Schemes. Released primarily on PC, the games focus on tactical, turn-based combat involving giant mechanized units known as BattleMechs, with an emphasis on strategy, resource management, and narrative-driven campaigns within a sci-fi setting.</CustomColDescription>
+
+<CustomColDescription lang="pl">BattleTech to seria gier strategicznych i RPG oparta na uniwersum stworzonym przez FASA Corporation, która zadebiutowała w 1988 roku na komputerach domowych.
+
+Seria obejmuje BattleTech: The Crescent Hawk’s Inception (1988), BattleTech: The Crescent Hawk’s Revenge (1990) oraz późniejsze gry jak BattleTech (2018). Gry skupiają się na taktycznych walkach mechów.</CustomColDescription>
+
+<CustomColDescription lang="ru">BattleTech — это серия стратегических и ролевых игр, основанная на вселенной FASA Corporation, дебютировавшая в 1988 году.
+
+В серию входят BattleTech: The Crescent Hawk’s Inception (1988), BattleTech: The Crescent Hawk’s Revenge (1990) и более поздняя игра BattleTech (2018). Игры посвящены тактическим боям мехов.</CustomColDescription>
+
+<CustomColDescription lang="es">BattleTech es una serie de juegos de estrategia y rol basada en el universo creado por FASA Corporation, que debutó en 1988.
+
+La serie incluye BattleTech: The Crescent Hawk’s Inception (1988), BattleTech: The Crescent Hawk’s Revenge (1990) y títulos posteriores como BattleTech (2018). Los juegos se centran en combates tácticos con mechas.</CustomColDescription>
+
+<CustomColDescription lang="de">BattleTech ist eine Strategie- und Rollenspielreihe, die auf dem von FASA Corporation geschaffenen Universum basiert und 1988 debütierte.
+
+Zur Serie gehören BattleTech: The Crescent Hawk’s Inception (1988), BattleTech: The Crescent Hawk’s Revenge (1990) sowie spätere Titel wie BattleTech (2018). Die Spiele konzentrieren sich auf taktische Mech-Kämpfe.</CustomColDescription>
+
+<CustomColDescription lang="fr">BattleTech est une série de jeux de stratégie et de rôle basée sur l’univers créé par FASA Corporation, lancée en 1988.
+
+La série comprend BattleTech: The Crescent Hawk’s Inception (1988), BattleTech: The Crescent Hawk’s Revenge (1990) ainsi que des titres plus récents comme BattleTech (2018). Les jeux mettent l’accent sur des combats tactiques de mechs.</CustomColDescription>
+
+<CustomColDescription lang="it">BattleTech è una serie di giochi di strategia e ruolo basata sull’universo creato da FASA Corporation, che ha debuttato nel 1988.
+
+La serie include BattleTech: The Crescent Hawk’s Inception (1988), BattleTech: The Crescent Hawk’s Revenge (1990) e titoli successivi come BattleTech (2018). I giochi si concentrano su combattimenti tattici tra mech.</CustomColDescription>
+
+<CustomColDescription lang="pt">BattleTech é uma série de jogos de estratégia e RPG baseada no universo criado pela FASA Corporation, que estreou em 1988.
+
+A série inclui BattleTech: The Crescent Hawk’s Inception (1988), BattleTech: The Crescent Hawk’s Revenge (1990) e títulos posteriores como BattleTech (2018). Os jogos focam-se em combates táticos com mechs.</CustomColDescription>
+
+<CustomColDescription lang="nl">BattleTech is een strategie- en rollenspelreeks gebaseerd op het universum van FASA Corporation, die in 1988 debuteerde.
+
+De serie omvat BattleTech: The Crescent Hawk’s Inception (1988), BattleTech: The Crescent Hawk’s Revenge (1990) en latere titels zoals BattleTech (2018). De games draaien om tactische mech-gevechten.</CustomColDescription>
+
+<CustomColDescription lang="ja">バトルテックは、FASA Corporationによって作られた世界観を基にした戦略およびRPGシリーズで、1988年に登場しました。
+
+シリーズにはBattleTech: The Crescent Hawk’s Inception（1988年）、BattleTech: The Crescent Hawk’s Revenge（1990年）、そしてBattleTech（2018年）などがあります。メックによる戦術戦闘が特徴です。</CustomColDescription>
+
+</variables>
+</theme>

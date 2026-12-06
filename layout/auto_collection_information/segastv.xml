@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<AutoColName>SEGA ST-V (Arcade)</AutoColName>
+
+<AutoColReleaseDate>1994</AutoColReleaseDate>
+
+<AutoColManufacturer>SEGA Enterprises, Ltd.</AutoColManufacturer>
+
+<AutoColRegion>jp</AutoColRegion>
+
+<AutoColDescription>SEGA ST-V (Arcade), short for SEGA Titan Video, was SEGA’s cartridge-based arcade system introduced in 1994 and derived from Saturn hardware. Its library includes around 30 official games, starting with Virtua Fighter Remix (1995), Golden Axe: The Duel (1995), Cotton 2 (1997), Guardian Force (1998) and Winter Heat (1997).
+
+The system covered fighting games, puzzle games, shooters and sports titles, with releases such as Die Hard Arcade / Dynamite Deka (1996), DecAthlete / Athlete Kings (1996), Steep Slope Sliders (1997), Radiant Silvergun (1998), Astra SuperStars (1998) and Final Fight Revenge (1999).
+
+Technically, ST-V used Saturn-derived dual Hitachi SH-2 CPUs, VDP1 and VDP2 graphics processors, SCSP sound hardware and interchangeable ROM cartridges. It was designed as a lower-cost arcade platform, allowing operators to swap games more easily than with dedicated boards.
+
+ST-V sat between SEGA’s Model 2 / Model 3 3D platforms and later Naomi hardware. Its legacy is tied to Saturn-era arcade development, cartridge flexibility and a compact catalogue with several cult titles, especially Radiant Silvergun and Die Hard Arcade.</AutoColDescription>
+
+<AutoColDescription lang="fr">SEGA ST-V (Arcade), acronyme de SEGA Titan Video, était un système arcade à cartouches de SEGA introduit en 1994 et dérivé du hardware Saturn. Sa ludothèque comprend environ 30 jeux officiels, avec Virtua Fighter Remix (1995), Golden Axe: The Duel (1995), Cotton 2 (1997), Guardian Force (1998) et Winter Heat (1997).
+
+Le système couvrait jeux de combat, puzzles, shooters et titres de sport, avec des sorties comme Die Hard Arcade / Dynamite Deka (1996), DecAthlete / Athlete Kings (1996), Steep Slope Sliders (1997), Radiant Silvergun (1998), Astra SuperStars (1998) et Final Fight Revenge (1999).
+
+Techniquement, ST-V utilisait deux CPU Hitachi SH-2 dérivés de la Saturn, les processeurs graphiques VDP1 et VDP2, le hardware sonore SCSP et des cartouches ROM interchangeables. Il fut conçu comme une plateforme arcade moins coûteuse, permettant aux exploitants de changer les jeux plus facilement qu’avec des cartes dédiées.
+
+ST-V se plaçait entre les plateformes 3D Model 2 / Model 3 de SEGA et le hardware Naomi plus tardif. Son héritage reste lié au développement arcade de l’ère Saturn, à la flexibilité des cartouches et à un catalogue compact comprenant plusieurs titres cultes, surtout Radiant Silvergun et Die Hard Arcade.</AutoColDescription>
+
+<AutoColDescription lang="es">SEGA ST-V (Arcade), abreviatura de SEGA Titan Video, fue un sistema arcade basado en cartuchos de SEGA introducido en 1994 y derivado del hardware Saturn. Su biblioteca incluye alrededor de 30 juegos oficiales, empezando por Virtua Fighter Remix (1995), Golden Axe: The Duel (1995), Cotton 2 (1997), Guardian Force (1998) y Winter Heat (1997).
+
+El sistema cubrió juegos de lucha, puzzles, shooters y títulos deportivos, con lanzamientos como Die Hard Arcade / Dynamite Deka (1996), DecAthlete / Athlete Kings (1996), Steep Slope Sliders (1997), Radiant Silvergun (1998), Astra SuperStars (1998) y Final Fight Revenge (1999).
+
+Técnicamente, ST-V usaba dos CPU Hitachi SH-2 derivadas de Saturn, procesadores gráficos VDP1 y VDP2, hardware de sonido SCSP y cartuchos ROM intercambiables. Fue diseñado como una plataforma arcade de menor coste, permitiendo a los operadores cambiar juegos más fácilmente que con placas dedicadas.
+
+ST-V quedó entre las plataformas 3D Model 2 / Model 3 de SEGA y el hardware Naomi posterior. Su legado está ligado al desarrollo arcade de la era Saturn, la flexibilidad de los cartuchos y un catálogo compacto con varios títulos de culto, especialmente Radiant Silvergun y Die Hard Arcade.</AutoColDescription>
+
+<AutoColDescription lang="it">SEGA ST-V (Arcade), abbreviazione di SEGA Titan Video, era un sistema arcade a cartucce di SEGA introdotto nel 1994 e derivato dall’hardware Saturn. La sua libreria include circa 30 giochi ufficiali, a partire da Virtua Fighter Remix (1995), Golden Axe: The Duel (1995), Cotton 2 (1997), Guardian Force (1998) e Winter Heat (1997).
+
+Il sistema copriva giochi di combattimento, puzzle, shooter e titoli sportivi, con uscite come Die Hard Arcade / Dynamite Deka (1996), DecAthlete / Athlete Kings (1996), Steep Slope Sliders (1997), Radiant Silvergun (1998), Astra SuperStars (1998) e Final Fight Revenge (1999).
+
+Tecnicamente, ST-V usava due CPU Hitachi SH-2 derivate dal Saturn, processori grafici VDP1 e VDP2, hardware audio SCSP e cartucce ROM intercambiabili. Fu progettato come piattaforma arcade a costo ridotto, permettendo agli operatori di cambiare giochi più facilmente rispetto alle schede dedicate.
+
+ST-V si collocava tra le piattaforme 3D Model 2 / Model 3 di SEGA e il successivo hardware Naomi. La sua eredità è legata allo sviluppo arcade dell’era Saturn, alla flessibilità delle cartucce e a un catalogo compatto con diversi titoli cult, soprattutto Radiant Silvergun e Die Hard Arcade.</AutoColDescription>
+
+<AutoColDescription lang="pt">SEGA ST-V (Arcade), abreviação de SEGA Titan Video, foi um sistema arcade baseado em cartuchos da SEGA introduzido em 1994 e derivado do hardware Saturn. Sua biblioteca inclui cerca de 30 jogos oficiais, começando com Virtua Fighter Remix (1995), Golden Axe: The Duel (1995), Cotton 2 (1997), Guardian Force (1998) e Winter Heat (1997).
+
+O sistema cobriu jogos de luta, puzzles, shooters e títulos esportivos, com lançamentos como Die Hard Arcade / Dynamite Deka (1996), DecAthlete / Athlete Kings (1996), Steep Slope Sliders (1997), Radiant Silvergun (1998), Astra SuperStars (1998) e Final Fight Revenge (1999).
+
+Tecnicamente, o ST-V usava duas CPUs Hitachi SH-2 derivadas do Saturn, processadores gráficos VDP1 e VDP2, hardware de som SCSP e cartuchos ROM intercambiáveis. Foi projetado como uma plataforma arcade de menor custo, permitindo aos operadores trocar jogos mais facilmente do que com placas dedicadas.
+
+ST-V ficou entre as plataformas 3D Model 2 / Model 3 da SEGA e o hardware Naomi posterior. Seu legado está ligado ao desenvolvimento arcade da era Saturn, à flexibilidade dos cartuchos e a um catálogo compacto com vários títulos cult, especialmente Radiant Silvergun e Die Hard Arcade.</AutoColDescription>
+
+<AutoColDescription lang="de">SEGA ST-V (Arcade), kurz für SEGA Titan Video, war ein cartridge-basiertes Arcade-System von SEGA, das 1994 eingeführt wurde und von Saturn-Hardware abgeleitet war. Die Bibliothek umfasst rund 30 offizielle Spiele, beginnend mit Virtua Fighter Remix (1995), Golden Axe: The Duel (1995), Cotton 2 (1997), Guardian Force (1998) und Winter Heat (1997).
+
+Das System deckte Kampfspiele, Puzzles, Shooter und Sporttitel ab, mit Veröffentlichungen wie Die Hard Arcade / Dynamite Deka (1996), DecAthlete / Athlete Kings (1996), Steep Slope Sliders (1997), Radiant Silvergun (1998), Astra SuperStars (1998) und Final Fight Revenge (1999).
+
+Technisch nutzte ST-V zwei vom Saturn abgeleitete Hitachi SH-2-CPUs, VDP1- und VDP2-Grafikprozessoren, SCSP-Sound-Hardware und austauschbare ROM-Cartridges. Es wurde als kostengünstigere Arcade-Plattform entwickelt, damit Betreiber Spiele leichter wechseln konnten als bei dedizierten Boards.
+
+ST-V lag zwischen SEGA’s 3D-Plattformen Model 2 / Model 3 und der späteren Naomi-Hardware. Sein Erbe ist mit Arcade-Entwicklung der Saturn-Ära, Cartridge-Flexibilität und einem kompakten Katalog mit mehreren Kulttiteln verbunden, besonders Radiant Silvergun und Die Hard Arcade.</AutoColDescription>
+
+<AutoColDescription lang="ru">SEGA ST-V (Arcade), сокращение от SEGA Titan Video, - аркадная система SEGA на картриджах, представленная в 1994 году и основанная на Saturn hardware. Ее библиотека включает около 30 официальных игр, начиная с Virtua Fighter Remix (1995), Golden Axe: The Duel (1995), Cotton 2 (1997), Guardian Force (1998) и Winter Heat (1997).
+
+Система охватывала fighting games, puzzle games, shooters и sports titles, с релизами вроде Die Hard Arcade / Dynamite Deka (1996), DecAthlete / Athlete Kings (1996), Steep Slope Sliders (1997), Radiant Silvergun (1998), Astra SuperStars (1998) и Final Fight Revenge (1999).
+
+Технически ST-V использовала dual Hitachi SH-2 CPUs, derived from Saturn, VDP1 и VDP2 graphics processors, SCSP sound hardware и interchangeable ROM cartridges. Она была разработана как более дешевая arcade platform, позволяя операторам легче менять игры, чем на dedicated boards.
+
+ST-V находилась между 3D-платформами SEGA Model 2 / Model 3 и более поздним Naomi hardware. Ее наследие связано с arcade development эпохи Saturn, гибкостью картриджей и компактным каталогом с несколькими культовыми играми, особенно Radiant Silvergun и Die Hard Arcade.</AutoColDescription>
+
+<AutoColDescription lang="pl">SEGA ST-V (Arcade), skrót od SEGA Titan Video, było kartridżowym systemem arcade SEGA wprowadzonym w 1994 roku i wywodzącym się z hardware Saturn. Biblioteka obejmuje około 30 oficjalnych gier, zaczynając od Virtua Fighter Remix (1995), Golden Axe: The Duel (1995), Cotton 2 (1997), Guardian Force (1998) i Winter Heat (1997).
+
+System obejmował bijatyki, puzzle, shootery i gry sportowe, z wydaniami takimi jak Die Hard Arcade / Dynamite Deka (1996), DecAthlete / Athlete Kings (1996), Steep Slope Sliders (1997), Radiant Silvergun (1998), Astra SuperStars (1998) i Final Fight Revenge (1999).
+
+Technicznie ST-V używał dwóch CPU Hitachi SH-2 wywodzących się z Saturn, procesorów graficznych VDP1 i VDP2, SCSP sound hardware oraz wymiennych ROM cartridges. Został zaprojektowany jako tańsza platforma arcade, pozwalająca operatorom łatwiej zmieniać gry niż przy dedicated boards.
+
+ST-V znajdował się między platformami 3D SEGA Model 2 / Model 3 a późniejszym hardware Naomi. Jego dziedzictwo wiąże się z arcade development ery Saturn, elastycznością kartridży i kompaktowym katalogiem z kilkoma kultowymi tytułami, szczególnie Radiant Silvergun i Die Hard Arcade.</AutoColDescription>
+
+<AutoColDescription lang="ja">SEGA ST-V (Arcade)は、SEGA Titan Videoの略で、1994年に導入されたSEGAのカートリッジ式アーケードシステムで、Saturn hardwareから派生しました。ライブラリは約30本の公式ゲームを含み、Virtua Fighter Remix (1995)、Golden Axe: The Duel (1995)、Cotton 2 (1997)、Guardian Force (1998)、Winter Heat (1997)から始まりました。
+
+このシステムは格闘ゲーム、puzzle games、shooters、スポーツタイトルをカバーし、Die Hard Arcade / Dynamite Deka (1996)、DecAthlete / Athlete Kings (1996)、Steep Slope Sliders (1997)、Radiant Silvergun (1998)、Astra SuperStars (1998)、Final Fight Revenge (1999)などがありました。
+
+技術的には、ST-VはSaturn-derived dual Hitachi SH-2 CPUs、VDP1とVDP2 graphics processors、SCSP sound hardware、交換可能なROM cartridgesを使用しました。専用基板よりも低コストのarcade platformとして設計され、オペレーターがゲームをより簡単に交換できました。
+
+ST-VはSEGAのModel 2 / Model 3 3D platformsと、後のNaomi hardwareの間に位置するシステムでした。その遺産はSaturn-era arcade development、カートリッジの柔軟性、そしてRadiant SilvergunやDie Hard Arcadeを中心とした複数のカルトタイトルを含むコンパクトなカタログに結びついています。</AutoColDescription>
+
+</variables>
+</theme>

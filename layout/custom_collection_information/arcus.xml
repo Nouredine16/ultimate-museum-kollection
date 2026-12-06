@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Arcus</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>Wolf Team</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Arcus is a fantasy action role-playing game series developed by Wolf Team and published by Renovation Products, debuting in 1988 on Japanese home computers such as the PC-8801.
+
+The series includes Arcus (1988), Arcus II: Silent Symphony (1991), and Arcus III (1993), released across platforms like the X68000, PC Engine, and other Japanese systems. The games combine real-time action with RPG elements, featuring party-based gameplay and a fantasy narrative.
+
+While not widely known outside Japan, Arcus is part of Wolf Team’s early catalog, contributing to the evolution of action RPGs in the late 1980s and early 1990s.</CustomColDescription>
+
+<CustomColDescription lang="pl">Arcus to seria fantastycznych gier action RPG opracowana przez Wolf Team i wydana przez Renovation Products, która zadebiutowała w 1988 roku na japońskich komputerach takich jak PC-8801.
+
+Seria obejmuje Arcus (1988), Arcus II: Silent Symphony (1991) oraz Arcus III (1993), wydane na platformach takich jak X68000, PC Engine i inne japońskie systemy. Gry łączą akcję w czasie rzeczywistym z elementami RPG i rozgrywką drużynową.
+
+Choć mało znana poza Japonią, seria Arcus jest częścią wczesnego dorobku Wolf Team i przyczyniła się do rozwoju gatunku action RPG.</CustomColDescription>
+
+<CustomColDescription lang="ru">Arcus — это серия фэнтезийных action RPG, разработанная Wolf Team и изданная Renovation Products, дебютировавшая в 1988 году на японских компьютерах, таких как PC-8801.
+
+В серию входят Arcus (1988), Arcus II: Silent Symphony (1991) и Arcus III (1993), выпущенные на платформах X68000, PC Engine и других японских системах. Игры сочетают экшен в реальном времени с элементами RPG и командным геймплеем.
+
+Хотя серия мало известна за пределами Японии, она является частью ранних работ Wolf Team и внесла вклад в развитие жанра action RPG.</CustomColDescription>
+
+<CustomColDescription lang="es">Arcus es una serie de juegos de rol de acción de fantasía desarrollada por Wolf Team y publicada por Renovation Products, que debutó en 1988 en ordenadores japoneses como PC-8801.
+
+La serie incluye Arcus (1988), Arcus II: Silent Symphony (1991) y Arcus III (1993), lanzados en plataformas como X68000, PC Engine y otros sistemas japoneses. Los juegos combinan acción en tiempo real con elementos RPG y jugabilidad en grupo.
+
+Aunque poco conocida fuera de Japón, Arcus forma parte del catálogo temprano de Wolf Team y contribuyó a la evolución del género action RPG.</CustomColDescription>
+
+<CustomColDescription lang="de">Arcus ist eine Fantasy-Action-Rollenspielreihe, die von Wolf Team entwickelt und von Renovation Products veröffentlicht wurde und 1988 auf japanischen Heimcomputern wie dem PC-8801 debütierte.
+
+Zur Serie gehören Arcus (1988), Arcus II: Silent Symphony (1991) und Arcus III (1993), die auf Plattformen wie dem X68000, PC Engine und anderen japanischen Systemen erschienen sind. Die Spiele kombinieren Echtzeit-Action mit RPG-Elementen und gruppenbasiertem Gameplay.
+
+Obwohl außerhalb Japans wenig bekannt, ist Arcus Teil des frühen Katalogs von Wolf Team und trug zur Entwicklung von Action-RPGs bei.</CustomColDescription>
+
+<CustomColDescription lang="fr">Arcus est une série de jeux de rôle d’action fantasy développée par Wolf Team et éditée par Renovation Products, lancée en 1988 sur des ordinateurs japonais comme le PC-8801.
+
+La série comprend Arcus (1988), Arcus II: Silent Symphony (1991) et Arcus III (1993), sortis sur des plateformes comme le X68000, le PC Engine et d’autres systèmes japonais. Les jeux combinent action en temps réel et éléments de RPG avec une gestion de groupe.
+
+Peu connue en dehors du Japon, Arcus fait partie du catalogue initial de Wolf Team et a contribué à l’évolution du genre action RPG.</CustomColDescription>
+
+<CustomColDescription lang="it">Arcus è una serie di giochi di ruolo d’azione fantasy sviluppata da Wolf Team e pubblicata da Renovation Products, che ha debuttato nel 1988 su computer giapponesi come il PC-8801.
+
+La serie include Arcus (1988), Arcus II: Silent Symphony (1991) e Arcus III (1993), pubblicati su piattaforme come X68000, PC Engine e altri sistemi giapponesi. I giochi combinano azione in tempo reale ed elementi RPG con gameplay di gruppo.
+
+Sebbene poco conosciuta fuori dal Giappone, Arcus fa parte dei primi lavori di Wolf Team e ha contribuito allo sviluppo del genere action RPG.</CustomColDescription>
+
+<CustomColDescription lang="pt">Arcus é uma série de jogos de RPG de ação de fantasia desenvolvida pela Wolf Team e publicada pela Renovation Products, que estreou em 1988 em computadores japoneses como o PC-8801.
+
+A série inclui Arcus (1988), Arcus II: Silent Symphony (1991) e Arcus III (1993), lançados em plataformas como X68000, PC Engine e outros sistemas japoneses. Os jogos combinam ação em tempo real com elementos de RPG e jogabilidade em grupo.
+
+Embora pouco conhecida fora do Japão, Arcus faz parte do catálogo inicial da Wolf Team e contribuiu para a evolução do género action RPG.</CustomColDescription>
+
+<CustomColDescription lang="nl">Arcus is een fantasy actie-RPG-serie ontwikkeld door Wolf Team en uitgegeven door Renovation Products, die in 1988 debuteerde op Japanse computers zoals de PC-8801.
+
+De serie omvat Arcus (1988), Arcus II: Silent Symphony (1991) en Arcus III (1993), uitgebracht op platforms zoals X68000, PC Engine en andere Japanse systemen. De spellen combineren realtime actie met RPG-elementen en groepsgebaseerde gameplay.
+
+Hoewel weinig bekend buiten Japan, maakt Arcus deel uit van de vroege catalogus van Wolf Team en droeg het bij aan de ontwikkeling van het action RPG-genre.</CustomColDescription>
+
+<CustomColDescription lang="ja">Arcusは、ウルフチームによって開発され、Renovation Productsから発売されたファンタジー系アクションRPGシリーズで、1988年にPC-8801などの日本製パソコン向けに登場しました。
+
+シリーズにはArcus（1988年）、Arcus II（1991年）、Arcus III（1993年）などがあり、X68000やPCエンジンなどにも展開されました。リアルタイムのアクションとRPG要素、パーティ制のゲームプレイが特徴です。
+
+海外ではあまり知られていませんが、Arcusはウルフチーム初期の作品群の一つであり、アクションRPGの発展に貢献しました。</CustomColDescription>
+
+</variables>
+</theme>

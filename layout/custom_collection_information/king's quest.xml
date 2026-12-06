@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>King's Quest</CustomColName>
+
+<CustomColReleaseDate>1984</CustomColReleaseDate>
+
+<CustomColManufacturer>Sierra On-Line</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>King's Quest began with King's Quest: Quest for the Crown (1984) on IBM PCjr, then grew into one of Sierra's defining adventure series through King's Quest II (1985), III (1986), IV (1988), V (1990), VI (1992), VII (1994) and Mask of Eternity (1998). Created by Roberta Williams, it followed the Daventry royal family across fairy-tale fantasy adventures and became one of the landmark names of the graphic adventure genre.
+
+The series is especially known for its evolution across Sierra's classic technology and design eras, from the early AGI games to the later SCI entries, while King's Quest IV marked the arrival of a female lead with Rosella and King's Quest V became one of the best-known mouse-driven fantasy adventures of its time. After the original run, the series returned with King's Quest (2015-2016), an episodic reimagining that revisited Graham's story for modern consoles and PC.</CustomColDescription>
+
+<CustomColDescription lang="fr">King's Quest débute avec King's Quest: Quest for the Crown (1984) sur IBM PCjr, puis devient l'une des séries d'aventure majeures de Sierra avec King's Quest II (1985), III (1986), IV (1988), V (1990), VI (1992), VII (1994) et Mask of Eternity (1998). Créée par Roberta Williams, elle suit la famille royale de Daventry à travers des aventures fantasy inspirées des contes et devient l'un des grands noms du jeu d'aventure graphique.
+
+La série est surtout connue pour son évolution à travers les grandes périodes technologiques et créatives de Sierra, des premiers jeux AGI aux épisodes plus tardifs en SCI, tandis que King's Quest IV marque l'arrivée d'une héroïne avec Rosella et que King's Quest V devient l'un des jeux d'aventure fantasy à la souris les plus connus de son époque. Après sa première période, la série revient avec King's Quest (2015-2016), une réinvention épisodique qui revisite l'histoire de Graham sur consoles modernes et PC.</CustomColDescription>
+
+<CustomColDescription lang="es">King's Quest comenzó con King's Quest: Quest for the Crown (1984) en IBM PCjr, y luego se convirtió en una de las series de aventura más emblemáticas de Sierra con King's Quest II (1985), III (1986), IV (1988), V (1990), VI (1992), VII (1994) y Mask of Eternity (1998). Creada por Roberta Williams, seguía a la familia real de Daventry a través de aventuras fantásticas inspiradas en cuentos y se convirtió en uno de los nombres históricos del género de la aventura gráfica.
+
+La serie es especialmente conocida por su evolución a través de las etapas clásicas de tecnología y diseño de Sierra, desde los primeros juegos con AGI hasta las entregas posteriores con SCI, mientras que King's Quest IV marcó la llegada de una protagonista femenina con Rosella y King's Quest V se convirtió en una de las aventuras fantásticas con control por ratón más conocidas de su tiempo. Tras la etapa original, la serie regresó con King's Quest (2015-2016), una reinterpretación episódica que revisitó la historia de Graham para consolas modernas y PC.</CustomColDescription>
+
+<CustomColDescription lang="it">King's Quest iniziò con King's Quest: Quest for the Crown (1984) su IBM PCjr, poi divenne una delle serie avventurose più rappresentative di Sierra con King's Quest II (1985), III (1986), IV (1988), V (1990), VI (1992), VII (1994) e Mask of Eternity (1998). Creata da Roberta Williams, seguiva la famiglia reale di Daventry attraverso avventure fantasy fiabesche e divenne uno dei nomi storici del genere dell'avventura grafica.
+
+La serie è particolarmente nota per la sua evoluzione attraverso le classiche ere tecnologiche e di design di Sierra, dai primi giochi AGI fino agli episodi successivi in SCI, mentre King's Quest IV segnò l'arrivo di una protagonista femminile con Rosella e King's Quest V divenne una delle avventure fantasy con controllo via mouse più note del suo periodo. Dopo la corsa originale, la serie tornò con King's Quest (2015-2016), una reinterpretazione episodica che ripropose la storia di Graham per console moderne e PC.</CustomColDescription>
+
+<CustomColDescription lang="pt">King's Quest começou com King's Quest: Quest for the Crown (1984) no IBM PCjr, depois se tornou uma das séries de aventura mais marcantes da Sierra com King's Quest II (1985), III (1986), IV (1988), V (1990), VI (1992), VII (1994) e Mask of Eternity (1998). Criada por Roberta Williams, a série acompanhava a família real de Daventry em aventuras de fantasia inspiradas em contos e se tornou um dos nomes históricos do gênero de aventura gráfica.
+
+A série é especialmente conhecida por sua evolução através das fases clássicas de tecnologia e design da Sierra, dos primeiros jogos em AGI até os episódios posteriores em SCI, enquanto King's Quest IV marcou a chegada de uma protagonista feminina com Rosella e King's Quest V se tornou uma das aventuras de fantasia com controle por mouse mais conhecidas de sua época. Depois da fase original, a série retornou com King's Quest (2015-2016), uma releitura episódica que revisitava a história de Graham para consoles modernos e PC.</CustomColDescription>
+
+<CustomColDescription lang="de">King's Quest begann mit King's Quest: Quest for the Crown (1984) auf IBM PCjr und entwickelte sich dann mit King's Quest II (1985), III (1986), IV (1988), V (1990), VI (1992), VII (1994) und Mask of Eternity (1998) zu einer der prägenden Adventure-Reihen von Sierra. Die von Roberta Williams geschaffene Serie folgte der königlichen Familie von Daventry durch märchenhafte Fantasy-Abenteuer und wurde zu einem der bedeutenden Namen des Grafikadventure-Genres.
+
+Die Reihe ist besonders für ihre Entwicklung durch Sierras klassische Technik- und Designphasen bekannt, von den frühen AGI-Spielen bis zu den späteren SCI-Episoden. King's Quest IV markierte dabei das Auftreten einer weiblichen Hauptfigur mit Rosella, und King's Quest V wurde zu einem der bekanntesten Fantasy-Adventures mit Maussteuerung seiner Zeit. Nach dem ursprünglichen Lauf kehrte die Reihe mit King's Quest (2015-2016) zurück, einer episodischen Neuinterpretation, die Grahams Geschichte für moderne Konsolen und PC neu aufgriff.</CustomColDescription>
+
+<CustomColDescription lang="ru">King's Quest началась с King's Quest: Quest for the Crown (1984) на IBM PCjr, а затем стала одной из определяющих приключенческих серий Sierra благодаря King's Quest II (1985), III (1986), IV (1988), V (1990), VI (1992), VII (1994) и Mask of Eternity (1998). Созданная Робертой Уильямс, серия рассказывала о королевской семье Давентри в сказочно-фэнтезийных приключениях и стала одним из знаковых имен жанра графических приключений.
+
+Серия особенно известна своей эволюцией через классические технологические и дизайнерские эпохи Sierra, от ранних игр на AGI до более поздних выпусков на SCI, при этом King's Quest IV отметилась появлением женской главной героини Розеллы, а King's Quest V стала одной из самых известных фэнтезийных приключенческих игр с управлением мышью своего времени. После оригинального периода серия вернулась с King's Quest (2015-2016), эпизодическим переосмыслением, вновь рассказывающим историю Грэма для современных консолей и PC.</CustomColDescription>
+
+<CustomColDescription lang="pl">King's Quest rozpoczęło się od King's Quest: Quest for the Crown (1984) na IBM PCjr, a następnie stało się jedną z najważniejszych serii przygodowych Sierra dzięki King's Quest II (1985), III (1986), IV (1988), V (1990), VI (1992), VII (1994) i Mask of Eternity (1998). Stworzona przez Robertę Williams seria śledziła losy rodziny królewskiej z Daventry w baśniowo-fantastycznych przygodach i stała się jedną z najważniejszych marek gatunku przygodówek graficznych.
+
+Seria jest szczególnie znana z rozwoju przez klasyczne epoki technologiczne i projektowe Sierra, od wczesnych gier AGI po późniejsze odsłony SCI, przy czym King's Quest IV wprowadziło kobiecą bohaterkę Rosellę, a King's Quest V stało się jedną z najbardziej znanych fantasy-przygodówek sterowanych myszą swoich czasów. Po oryginalnym okresie seria wróciła jako King's Quest (2015-2016), epizodyczne nowe ujęcie historii Grahama na współczesnych konsolach i PC.</CustomColDescription>
+
+<CustomColDescription lang="ja">King's Quest は、IBM PCjr の King's Quest: Quest for the Crown (1984) から始まり、その後 King's Quest II (1985)、III (1986)、IV (1988)、V (1990)、VI (1992)、VII (1994)、Mask of Eternity (1998) を通じて、Sierra を代表するアドベンチャーシリーズのひとつになりました。Roberta Williams によって生み出され、Daventry の王家を中心に、おとぎ話風のファンタジー世界で物語が展開し、グラフィックアドベンチャーというジャンルを代表する名前のひとつになりました。
+
+このシリーズは、初期の AGI 作品から後期の SCI 作品まで、Sierra の技術とデザインの時代ごとの進化を体現している点でも特に知られています。King's Quest IV では Rosella が女性主人公として登場し、King's Quest V は当時を代表するマウス操作のファンタジーアドベンチャーのひとつになりました。オリジナル展開の後、シリーズは King's Quest (2015-2016) として復活し、Graham の物語を現代のコンソールと PC 向けにエピソード形式で再構成しました。</CustomColDescription>
+
+</variables>
+</theme>

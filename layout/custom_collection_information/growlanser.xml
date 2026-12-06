@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Growlanser</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Career Soft</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Growlanser is Career Soft's tactical JRPG series, known for real-time battles, branching story routes and character-driven political fantasy. It began with Growlanser (1999) on PlayStation, then continued with Growlanser II: The Sense of Justice (2001) and Growlanser III: The Dual Darkness (2001) on PS2, Growlanser IV: Wayfarer of Time (2003) on PS2, Growlanser V: Generations / Growlanser: Heritage of War (2006) on PS2, and Growlanser VI: Precarious World (2007) on PS2.
+
+The series is especially known for its Satoshi Urushihara character art, its mix of tactical combat and relationship-driven storytelling, and its close link to Career Soft as a spiritual successor to Langrisser. Later remakes and enhanced versions, including the PSP remake of the first game and Growlanser: Wayfarer of Time on PSP, kept the line active beyond the original PS1 and PS2 run.</CustomColDescription>
+
+<CustomColDescription lang="fr">Growlanser est la série de tactical JRPG de Career Soft, connue pour ses combats en temps réel, ses routes scénaristiques à embranchements et sa fantasy politique centrée sur les personnages. Elle débute avec Growlanser (1999) sur PlayStation, puis continue avec Growlanser II: The Sense of Justice (2001) et Growlanser III: The Dual Darkness (2001) sur PS2, Growlanser IV: Wayfarer of Time (2003) sur PS2, Growlanser V: Generations / Growlanser: Heritage of War (2006) sur PS2, et Growlanser VI: Precarious World (2007) sur PS2.
+
+La série est surtout connue pour le character design de Satoshi Urushihara, son mélange de combat tactique et de narration fondée sur les relations, ainsi que son lien étroit avec Career Soft comme successeur spirituel de Langrisser. Des remakes et versions enrichies plus tardifs, dont le remake PSP du premier jeu et Growlanser: Wayfarer of Time sur PSP, ont prolongé la lignée au-delà de sa période d'origine sur PS1 et PS2.</CustomColDescription>
+
+<CustomColDescription lang="es">Growlanser es la serie de tactical JRPG de Career Soft, conocida por sus batallas en tiempo real, sus rutas narrativas ramificadas y su fantasía política centrada en los personajes. Comenzó con Growlanser (1999) en PlayStation, y luego continuó con Growlanser II: The Sense of Justice (2001) y Growlanser III: The Dual Darkness (2001) en PS2, Growlanser IV: Wayfarer of Time (2003) en PS2, Growlanser V: Generations / Growlanser: Heritage of War (2006) en PS2, y Growlanser VI: Precarious World (2007) en PS2.
+
+La serie es especialmente conocida por el arte de personajes de Satoshi Urushihara, su mezcla de combate táctico y narrativa centrada en las relaciones, y su estrecho vínculo con Career Soft como sucesora espiritual de Langrisser. Remakes y versiones mejoradas posteriores, incluido el remake para PSP del primer juego y Growlanser: Wayfarer of Time en PSP, mantuvieron viva la línea más allá de su etapa original de PS1 y PS2.</CustomColDescription>
+
+<CustomColDescription lang="it">Growlanser è la serie di tactical JRPG di Career Soft, nota per le battaglie in tempo reale, i percorsi narrativi ramificati e la fantasy politica centrata sui personaggi. Iniziò con Growlanser (1999) su PlayStation, poi continuò con Growlanser II: The Sense of Justice (2001) e Growlanser III: The Dual Darkness (2001) su PS2, Growlanser IV: Wayfarer of Time (2003) su PS2, Growlanser V: Generations / Growlanser: Heritage of War (2006) su PS2, e Growlanser VI: Precarious World (2007) su PS2.
+
+La serie è ricordata soprattutto per il character design di Satoshi Urushihara, per il suo mix di combattimento tattico e narrazione guidata dalle relazioni, e per il suo stretto legame con Career Soft come successore spirituale di Langrisser. Remake e versioni migliorate successive, incluso il remake PSP del primo gioco e Growlanser: Wayfarer of Time su PSP, hanno mantenuto viva la linea oltre il suo periodo originario su PS1 e PS2.</CustomColDescription>
+
+<CustomColDescription lang="pt">Growlanser é a série de tactical JRPG da Career Soft, conhecida pelas batalhas em tempo real, pelas rotas narrativas ramificadas e pela fantasia política centrada nas personagens. Começou com Growlanser (1999) na PlayStation, e depois continuou com Growlanser II: The Sense of Justice (2001) e Growlanser III: The Dual Darkness (2001) na PS2, Growlanser IV: Wayfarer of Time (2003) na PS2, Growlanser V: Generations / Growlanser: Heritage of War (2006) na PS2, e Growlanser VI: Precarious World (2007) na PS2.
+
+A série é especialmente conhecida pelo character design de Satoshi Urushihara, pela sua mistura de combate tático e narrativa centrada nas relações, e pela sua ligação próxima à Career Soft como sucessora espiritual de Langrisser. Remakes e versões melhoradas posteriores, incluindo o remake PSP do primeiro jogo e Growlanser: Wayfarer of Time na PSP, mantiveram a linha ativa para além da sua fase original de PS1 e PS2.</CustomColDescription>
+
+<CustomColDescription lang="de">Growlanser ist die Tactical-JRPG-Reihe von Career Soft und bekannt für Echtzeitkämpfe, verzweigte Handlungswege und charaktergetriebene politische Fantasy. Sie begann mit Growlanser (1999) auf PlayStation und wurde dann mit Growlanser II: The Sense of Justice (2001) und Growlanser III: The Dual Darkness (2001) auf PS2, Growlanser IV: Wayfarer of Time (2003) auf PS2, Growlanser V: Generations / Growlanser: Heritage of War (2006) auf PS2 und Growlanser VI: Precarious World (2007) auf PS2 fortgesetzt.
+
+Die Reihe ist besonders für Satoshi Urushiharas Charakterdesign, ihre Mischung aus taktischem Kampf und beziehungsgetriebener Erzählweise sowie ihre enge Verbindung zu Career Soft als spiritueller Nachfolger von Langrisser bekannt. Spätere Remakes und erweiterte Versionen, darunter das PSP-Remake des ersten Spiels und Growlanser: Wayfarer of Time auf PSP, hielten die Reihe über ihre ursprüngliche PS1- und PS2-Ära hinaus aktiv.</CustomColDescription>
+
+<CustomColDescription lang="ru">Growlanser - это серия tactical JRPG от Career Soft, известная боями в реальном времени, разветвлёнными сюжетными маршрутами и политическим фэнтези, построенным вокруг персонажей. Она началась с Growlanser (1999) на PlayStation, а затем продолжилась в Growlanser II: The Sense of Justice (2001) и Growlanser III: The Dual Darkness (2001) на PS2, Growlanser IV: Wayfarer of Time (2003) на PS2, Growlanser V: Generations / Growlanser: Heritage of War (2006) на PS2 и Growlanser VI: Precarious World (2007) на PS2.
+
+Серия особенно известна рисунком персонажей от Satoshi Urushihara, сочетанием тактического боя и повествования, построенного на отношениях, а также тесной связью с Career Soft как духовной наследницей Langrisser. Более поздние ремейки и расширенные версии, включая PSP-ремейк первой игры и Growlanser: Wayfarer of Time на PSP, поддерживали эту линию и после её исходной эпохи PS1 и PS2.</CustomColDescription>
+
+<CustomColDescription lang="pl">Growlanser to seria tactical JRPG od Career Soft, znana z walk w czasie rzeczywistym, rozgałęzionych ścieżek fabularnych i politycznego fantasy skupionego na postaciach. Zaczęła się od Growlanser (1999) na PlayStation, a następnie była kontynuowana przez Growlanser II: The Sense of Justice (2001) i Growlanser III: The Dual Darkness (2001) na PS2, Growlanser IV: Wayfarer of Time (2003) na PS2, Growlanser V: Generations / Growlanser: Heritage of War (2006) na PS2 oraz Growlanser VI: Precarious World (2007) na PS2.
+
+Seria jest szczególnie znana z projektów postaci Satoshi Urushihary, połączenia walki taktycznej z narracją opartą na relacjach oraz silnego związku z Career Soft jako duchowym następcą Langrisser. Późniejsze remaki i rozszerzone wersje, w tym remake PSP pierwszej gry oraz Growlanser: Wayfarer of Time na PSP, utrzymały linię przy życiu także po jej pierwotnej erze PS1 i PS2.</CustomColDescription>
+
+<CustomColDescription lang="nl">Growlanser is de tactical-JRPG-reeks van Career Soft, bekend om realtimegevechten, vertakkende verhaalroutes en karaktergedreven politieke fantasy. De reeks begon met Growlanser (1999) op PlayStation en ging daarna verder met Growlanser II: The Sense of Justice (2001) en Growlanser III: The Dual Darkness (2001) op PS2, Growlanser IV: Wayfarer of Time (2003) op PS2, Growlanser V: Generations / Growlanser: Heritage of War (2006) op PS2, en Growlanser VI: Precarious World (2007) op PS2.
+
+De serie staat vooral bekend om het personagewerk van Satoshi Urushihara, de combinatie van tactische gevechten en relatiegedreven verhaallijnen, en de nauwe band met Career Soft als spirituele opvolger van Langrisser. Latere remakes en uitgebreide versies, waaronder de PSP-remake van de eerste game en Growlanser: Wayfarer of Time op PSP, hielden de lijn actief voorbij het oorspronkelijke PS1- en PS2-tijdperk.</CustomColDescription>
+
+<CustomColDescription lang="ja">Growlanserは、リアルタイムバトル、分岐するストーリー、そしてキャラクター重視の政治ファンタジーで知られるCareer Softのtactical JRPGシリーズです。1999年にPlayStationのGrowlanserから始まり、その後はPS2のGrowlanser II: The Sense of Justice (2001)、Growlanser III: The Dual Darkness (2001)、Growlanser IV: Wayfarer of Time (2003)、Growlanser V: Generations / Growlanser: Heritage of War (2006)、そしてGrowlanser VI: Precarious World (2007) へと続きました。
+
+このシリーズは、Satoshi Urushiharaによるキャラクターデザイン、戦術戦闘と人間関係重視の物語の組み合わせ、そしてLangrisserの精神的後継としてのCareer Softとの強い結びつきで特に知られています。初代のPSPリメイクやGrowlanser: Wayfarer of TimeのPSP版など、後年のリメイクや強化版によって、シリーズは元のPS1・PS2時代の後も展開が続きました。</CustomColDescription>
+
+</variables>
+</theme>

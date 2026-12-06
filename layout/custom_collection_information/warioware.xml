@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>WarioWare</CustomColName>
+
+<CustomColReleaseDate>2003</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>WarioWare is a Nintendo microgame series created by Nintendo R&amp;D1, built around extremely short challenges, absurd humor and Wario's fictional game company. It began with WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), then continued with WarioWare, Inc.: Mega Party Game$! (2003, GameCube).
+
+The series expanded through WarioWare: Twisted! (2004, Game Boy Advance), WarioWare: Touched! (2004, DS), WarioWare: Smooth Moves (2006, Wii) and WarioWare: D.I.Y. (2009, DS). Later entries include Game &amp; Wario (2013, Wii U), WarioWare Gold (2018, 3DS), Get It Together! (2021, Switch) and Move It! (2023, Switch).</CustomColDescription>
+
+<CustomColDescription lang="fr">WarioWare est une série de microgames de Nintendo créée par Nintendo R&amp;D1, construite autour de défis très courts, d'un humour absurde et de la société de jeux fictive de Wario. Elle débute avec WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), puis continue avec WarioWare, Inc.: Mega Party Game$! (2003, GameCube).
+
+La série s'étend avec WarioWare: Twisted! (2004, Game Boy Advance), WarioWare: Touched! (2004, DS), WarioWare: Smooth Moves (2006, Wii) et WarioWare: D.I.Y. (2009, DS). Les épisodes plus récents incluent Game &amp; Wario (2013, Wii U), WarioWare Gold (2018, 3DS), Get It Together! (2021, Switch) et Move It! (2023, Switch).</CustomColDescription>
+
+<CustomColDescription lang="es">WarioWare es una serie de microgames de Nintendo creada por Nintendo R&amp;D1, construida alrededor de desafíos extremadamente cortos, humor absurdo y la empresa ficticia de videojuegos de Wario. Comenzó con WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), y continuó con WarioWare, Inc.: Mega Party Game$! (2003, GameCube).
+
+La serie se expandió con WarioWare: Twisted! (2004, Game Boy Advance), WarioWare: Touched! (2004, DS), WarioWare: Smooth Moves (2006, Wii) y WarioWare: D.I.Y. (2009, DS). Las entregas posteriores incluyen Game &amp; Wario (2013, Wii U), WarioWare Gold (2018, 3DS), Get It Together! (2021, Switch) y Move It! (2023, Switch).</CustomColDescription>
+
+<CustomColDescription lang="it">WarioWare è una serie di microgames Nintendo creata da Nintendo R&amp;D1, costruita su sfide brevissime, umorismo assurdo e la società di giochi fittizia di Wario. Inizia con WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), poi continua con WarioWare, Inc.: Mega Party Game$! (2003, GameCube).
+
+La serie si espande con WarioWare: Twisted! (2004, Game Boy Advance), WarioWare: Touched! (2004, DS), WarioWare: Smooth Moves (2006, Wii) e WarioWare: D.I.Y. (2009, DS). Gli episodi più recenti includono Game &amp; Wario (2013, Wii U), WarioWare Gold (2018, 3DS), Get It Together! (2021, Switch) e Move It! (2023, Switch).</CustomColDescription>
+
+<CustomColDescription lang="pt">WarioWare é uma série de microgames da Nintendo criada pela Nintendo R&amp;D1, construída em torno de desafios extremamente curtos, humor absurdo e a empresa de jogos fictícia de Wario. Começou com WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), continuando depois com WarioWare, Inc.: Mega Party Game$! (2003, GameCube).
+
+A série expandiu-se com WarioWare: Twisted! (2004, Game Boy Advance), WarioWare: Touched! (2004, DS), WarioWare: Smooth Moves (2006, Wii) e WarioWare: D.I.Y. (2009, DS). As entradas mais recentes incluem Game &amp; Wario (2013, Wii U), WarioWare Gold (2018, 3DS), Get It Together! (2021, Switch) e Move It! (2023, Switch).</CustomColDescription>
+
+<CustomColDescription lang="de">WarioWare ist eine Microgame-Serie von Nintendo, entwickelt von Nintendo R&amp;D1, aufgebaut auf extrem kurzen Aufgaben, absurdem Humor und Warios fiktiver Spielefirma. Sie begann mit WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), gefolgt von WarioWare, Inc.: Mega Party Game$! (2003, GameCube).
+
+Die Serie wurde mit WarioWare: Twisted! (2004, Game Boy Advance), WarioWare: Touched! (2004, DS), WarioWare: Smooth Moves (2006, Wii) und WarioWare: D.I.Y. (2009, DS) erweitert. Spätere Teile umfassen Game &amp; Wario (2013, Wii U), WarioWare Gold (2018, 3DS), Get It Together! (2021, Switch) und Move It! (2023, Switch).</CustomColDescription>
+
+<CustomColDescription lang="ru">WarioWare - это серия microgames Nintendo, созданная Nintendo R&amp;D1 и построенная вокруг сверхкоротких испытаний, абсурдного юмора и вымышленной игровой компании Wario. Она началась с WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), затем продолжилась WarioWare, Inc.: Mega Party Game$! (2003, GameCube).
+
+Серия расширилась через WarioWare: Twisted! (2004, Game Boy Advance), WarioWare: Touched! (2004, DS), WarioWare: Smooth Moves (2006, Wii) и WarioWare: D.I.Y. (2009, DS). Более поздние части включают Game &amp; Wario (2013, Wii U), WarioWare Gold (2018, 3DS), Get It Together! (2021, Switch) и Move It! (2023, Switch).</CustomColDescription>
+
+<CustomColDescription lang="pl">WarioWare to seria microgames od Nintendo, stworzona przez Nintendo R&amp;D1 i oparta na ekstremalnie krótkich wyzwaniach, absurdalnym humorze oraz fikcyjnej firmie Wario. Rozpoczęła się od WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance), a następnie pojawiło się WarioWare, Inc.: Mega Party Game$! (2003, GameCube).
+
+Seria rozwinęła się przez WarioWare: Twisted! (2004, Game Boy Advance), WarioWare: Touched! (2004, DS), WarioWare: Smooth Moves (2006, Wii) i WarioWare: D.I.Y. (2009, DS). Późniejsze części obejmują Game &amp; Wario (2013, Wii U), WarioWare Gold (2018, 3DS), Get It Together! (2021, Switch) i Move It! (2023, Switch).</CustomColDescription>
+
+<CustomColDescription lang="ja">WarioWareは、Nintendo R&amp;D1が制作したNintendoのmicrogamesシリーズで、非常に短い課題、奇妙なユーモア、Warioの架空ゲーム会社を軸にしている。WarioWare, Inc.: Minigame Mania / Mega Microgame$! (2003, Game Boy Advance)から始まり、WarioWare, Inc.: Mega Party Game$! (2003, GameCube)へ続いた。
+
+シリーズはWarioWare: Twisted! (2004, Game Boy Advance)、WarioWare: Touched! (2004, DS)、WarioWare: Smooth Moves (2006, Wii)、WarioWare: D.I.Y. (2009, DS)で広がった。後の作品にはGame &amp; Wario (2013, Wii U)、WarioWare Gold (2018, 3DS)、Get It Together! (2021, Switch)、Move It! (2023, Switch)が含まれる。</CustomColDescription>
+
+</variables>
+</theme>

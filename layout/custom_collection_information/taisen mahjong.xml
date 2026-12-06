@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Taisen Mahjong</CustomColName>
+
+<CustomColReleaseDate>1988</CustomColReleaseDate>
+
+<CustomColManufacturer>SEGA</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<!-- English, by default -->
+<CustomColDescription>Taisen Mahjong is a Japanese mahjong series developed and published by SEGA, focused on competitive riichi mahjong in arcades and on home consoles. It debuted with Taisen Mahjong (1988, Sega System 24 arcade hardware), bringing head-to-head multiplayer to SEGA's arcade lineup.
+
+The series continued with Taisen Mahjong Hohai (1989, Sega System 24) and Taisen Mahjong HaoPai (1989, Sega System 24), refining the gameplay while introducing new opponents and expanded match options.
+
+Later releases included Taisen Mahjong HaoPai 2 (1990, Sega System 24), Taisen Mahjong HaoPai Special (1991, Mega Drive), and Taisen Mahjong HaoPai 2 Special (1995, Saturn), bringing the arcade experience to home consoles with additional modes and improved presentation.
+
+Although the core riichi mahjong rules remained unchanged, the series steadily evolved through stronger AI, larger character rosters, tournament-style progression, and increasingly polished audiovisual presentation across both arcade and console releases.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Taisen Mahjong est une série japonaise de jeux de mahjong développée et éditée par SEGA, centrée sur le riichi mahjong compétitif en arcade et sur consoles. Elle débute avec Taisen Mahjong (1988, Sega System 24), qui introduit des affrontements en face à face dans la gamme arcade de SEGA.
+
+La série se poursuit avec Taisen Mahjong Hohai (1989, Sega System 24) et Taisen Mahjong HaoPai (1989, Sega System 24), affinant le gameplay tout en ajoutant de nouveaux adversaires et davantage d'options de jeu.
+
+Les épisodes suivants incluent Taisen Mahjong HaoPai 2 (1990, Sega System 24), Taisen Mahjong HaoPai Special (1991, Mega Drive) et Taisen Mahjong HaoPai 2 Special (1995, Saturn), adaptant l'expérience arcade aux consoles avec des modes supplémentaires et une présentation améliorée.
+
+Tout en conservant les règles traditionnelles du riichi mahjong, la série évolue progressivement grâce à une intelligence artificielle plus avancée, davantage de personnages, une progression sous forme de tournois et une réalisation toujours plus soignée.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Taisen Mahjong es una serie japonesa de mahjong desarrollada y publicada por SEGA, centrada en el riichi mahjong competitivo para recreativas y consolas. Debutó con Taisen Mahjong (1988, Sega System 24), llevando el juego cara a cara a las salas recreativas de SEGA.
+
+La serie continuó con Taisen Mahjong Hohai (1989, Sega System 24) y Taisen Mahjong HaoPai (1989, Sega System 24), perfeccionando la jugabilidad e incorporando nuevos rivales y más opciones de juego.
+
+Las siguientes entregas incluyen Taisen Mahjong HaoPai 2 (1990, Sega System 24), Taisen Mahjong HaoPai Special (1991, Mega Drive) y Taisen Mahjong HaoPai 2 Special (1995, Saturn), trasladando la experiencia arcade a las consolas con modos adicionales y una presentación mejorada.
+
+Aunque las reglas del riichi mahjong permanecieron intactas, la serie evolucionó con una inteligencia artificial más avanzada, más personajes, progresión por torneos y un apartado audiovisual cada vez más cuidado.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Taisen Mahjong è una serie giapponese di mahjong sviluppata e pubblicata da SEGA, dedicata al riichi mahjong competitivo nelle sale giochi e sulle console. Ha debuttato con Taisen Mahjong (1988, Sega System 24), introducendo il gioco competitivo nella line-up arcade di SEGA.
+
+La serie è proseguita con Taisen Mahjong Hohai (1989, Sega System 24) e Taisen Mahjong HaoPai (1989, Sega System 24), perfezionando il gameplay e aggiungendo nuovi avversari e ulteriori opzioni.
+
+I capitoli successivi comprendono Taisen Mahjong HaoPai 2 (1990, Sega System 24), Taisen Mahjong HaoPai Special (1991, Mega Drive) e Taisen Mahjong HaoPai 2 Special (1995, Saturn), che hanno portato l'esperienza arcade su console con modalità aggiuntive e una presentazione migliorata.
+
+Pur mantenendo invariate le regole del riichi mahjong, la serie si è evoluta con un'intelligenza artificiale più avanzata, un maggior numero di personaggi, tornei e una realizzazione tecnica sempre più curata.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Taisen Mahjong é uma série japonesa de mahjong desenvolvida e publicada pela SEGA, centrada no riichi mahjong competitivo em arcades e consolas. Estreou com Taisen Mahjong (1988, Sega System 24), introduzindo partidas frente a frente na linha arcade da SEGA.
+
+A série continuou com Taisen Mahjong Hohai (1989, Sega System 24) e Taisen Mahjong HaoPai (1989, Sega System 24), refinando a jogabilidade e adicionando novos adversários e mais opções de jogo.
+
+Os títulos seguintes incluem Taisen Mahjong HaoPai 2 (1990, Sega System 24), Taisen Mahjong HaoPai Special (1991, Mega Drive) e Taisen Mahjong HaoPai 2 Special (1995, Saturn), levando a experiência arcade para as consolas com modos adicionais e uma apresentação melhorada.
+
+Embora as regras do riichi mahjong tenham permanecido as mesmas, a série evoluiu com inteligência artificial mais avançada, mais personagens, progressão por torneios e uma apresentação audiovisual cada vez mais refinada.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Taisen Mahjong ist eine japanische Mahjong-Reihe von SEGA, die sich auf kompetitives Riichi-Mahjong in Spielhallen und auf Konsolen konzentriert. Sie begann mit Taisen Mahjong (1988, Sega System 24) und brachte direkte Mehrspielerduelle in SEGAs Arcade-Angebot.
+
+Die Reihe wurde mit Taisen Mahjong Hohai (1989, Sega System 24) und Taisen Mahjong HaoPai (1989, Sega System 24) fortgesetzt, die das Spielprinzip verfeinerten und neue Gegner sowie zusätzliche Optionen einführten.
+
+Spätere Titel waren Taisen Mahjong HaoPai 2 (1990, Sega System 24), Taisen Mahjong HaoPai Special (1991, Mega Drive) und Taisen Mahjong HaoPai 2 Special (1995, Saturn), welche das Arcade-Erlebnis auf Heimkonsolen erweiterten.
+
+Während die klassischen Riichi-Mahjong-Regeln erhalten blieben, entwickelte sich die Reihe mit stärkerer KI, mehr Charakteren, Turniermodi und einer immer hochwertigeren Präsentation weiter.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Taisen Mahjong — японская серия игр в риичи-маджонг, разработанная и изданная SEGA для аркадных автоматов и домашних консолей. Она дебютировала с Taisen Mahjong (1988, Sega System 24), предложив соревновательные матчи один на один.
+
+Серия получила продолжение в Taisen Mahjong Hohai (1989, Sega System 24) и Taisen Mahjong HaoPai (1989, Sega System 24), которые развили игровой процесс, добавив новых соперников и дополнительные возможности.
+
+Позднее вышли Taisen Mahjong HaoPai 2 (1990, Sega System 24), Taisen Mahjong HaoPai Special (1991, Mega Drive) и Taisen Mahjong HaoPai 2 Special (1995, Saturn), перенёсшие аркадный опыт на домашние системы с новыми режимами и улучшенной графикой.
+
+Сохранив классические правила риичи-маджонга, серия постепенно развивалась благодаря более сильному искусственному интеллекту, расширенному составу соперников, турнирной структуре и всё более качественной аудиовизуальной составляющей.</CustomColDescription>
+
+</variables>
+</theme>
+

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Lander</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Psygnosis</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Lander is essentially a very small Psygnosis line built around Lander (1999) on Windows rather than a long-running series. Inspired by Thrust and Lunar Lander, it focused on realistic inertia, thrust-based ship control, combat and upgradeable craft in a 3D environment, giving it a harder and more technical feel than a simple arcade landing game.</CustomColDescription>
+
+<CustomColDescription lang="fr">Lander est essentiellement une toute petite ligne de Psygnosis construite autour de Lander (1999) sur Windows plutôt qu'une longue série. Inspiré par Thrust et Lunar Lander, le jeu met l'accent sur l'inertie réaliste, le pilotage à poussée, le combat et des appareils améliorables dans un environnement en 3D, ce qui lui donne une approche plus exigeante et plus technique qu'un simple jeu d'atterrissage arcade.</CustomColDescription>
+
+<CustomColDescription lang="es">Lander es esencialmente una línea muy pequeña de Psygnosis construida alrededor de Lander (1999) en Windows más que una serie de larga duración. Inspirado en Thrust y Lunar Lander, se centraba en la inercia realista, el control de la nave mediante empuje, el combate y las naves mejorables en un entorno 3D, lo que le daba una sensación más dura y técnica que un simple juego arcade de aterrizaje.</CustomColDescription>
+
+<CustomColDescription lang="it">Lander è essenzialmente una piccolissima linea di Psygnosis costruita attorno a Lander (1999) su Windows più che una serie di lunga durata. Ispirato a Thrust e Lunar Lander, si concentrava su inerzia realistica, controllo della nave basato sulla spinta, combattimento e mezzi migliorabili in un ambiente 3D, dando al gioco un tono più impegnativo e tecnico rispetto a un semplice gioco arcade di atterraggio.</CustomColDescription>
+
+<CustomColDescription lang="pt">Lander é essencialmente uma linha muito pequena da Psygnosis construída em torno de Lander (1999) no Windows, e não uma série de longa duração. Inspirado por Thrust e Lunar Lander, o jogo se concentrava em inércia realista, controle da nave por propulsão, combate e naves melhoráveis em um ambiente 3D, o que lhe dava um estilo mais difícil e técnico do que um simples jogo arcade de pouso.</CustomColDescription>
+
+<CustomColDescription lang="de">Lander ist im Grunde eine sehr kleine Reihe von Psygnosis, die sich um Lander (1999) für Windows dreht, statt eine langlebige Serie zu sein. Inspiriert von Thrust und Lunar Lander konzentrierte sich das Spiel auf realistische Trägheit, schubbasiertes Raumschiff-Steuern, Kampf und aufrüstbare Fluggeräte in einer 3D-Umgebung, was ihm ein anspruchsvolleres und technischeres Gefühl gab als ein einfaches Arcade-Landespiel.</CustomColDescription>
+
+<CustomColDescription lang="ru">Lander - это по сути очень небольшая линия Psygnosis, построенная вокруг Lander (1999) на Windows, а не полноценная длинная серия. Вдохновлённая Thrust и Lunar Lander, игра делала упор на реалистичную инерцию, управление кораблём с помощью тяги, сражения и улучшаемые аппараты в 3D-среде, благодаря чему ощущалась более сложной и технической по сравнению с простым аркадным симулятором посадки.</CustomColDescription>
+
+<CustomColDescription lang="pl">Lander to w praktyce bardzo mała linia Psygnosis zbudowana wokół Lander (1999) na Windows, a nie długa seria. Inspirowana przez Thrust i Lunar Lander, skupiała się na realistycznej bezwładności, sterowaniu statkiem za pomocą ciągu, walce oraz ulepszanych maszynach w środowisku 3D, co nadawało jej bardziej wymagający i techniczny charakter niż prostą arcade'ową grę o lądowaniu.</CustomColDescription>
+
+<CustomColDescription lang="ja">Lander は、長く続いたシリーズというより、Windows の Lander (1999) を中心とした Psygnosis のごく小規模な作品ラインです。Thrust や Lunar Lander に影響を受けており、リアルな慣性、推力による機体操作、戦闘、そして 3D 環境での機体強化を重視しているため、単純なアーケード型の着陸ゲームよりも難しく技術的な作風になっています。</CustomColDescription>
+
+</variables>
+</theme>

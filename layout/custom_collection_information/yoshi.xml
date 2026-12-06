@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Yoshi</CustomColName>
+
+<CustomColReleaseDate>1991</CustomColReleaseDate>
+
+<CustomColManufacturer>Nintendo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Yoshi is a Nintendo character-based collection centered on puzzle games, platforming and egg-throwing mechanics. Early releases include Yoshi (1991, NES, Game Boy), Yoshi's Cookie (1992, NES, Game Boy, SNES) and Yoshi's Safari (1993, SNES), before the character gained a major platform identity.
+
+That platform line began with Super Mario World 2: Yoshi's Island (1995, SNES), followed by Yoshi's Story (1997, Nintendo 64), Yoshi's Island DS (2006, DS) and Yoshi's New Island (2014, 3DS). Later entries include Yoshi's Woolly World (2015, Wii U, 3DS) and Yoshi's Crafted World (2019, Switch).</CustomColDescription>
+
+<CustomColDescription lang="fr">Yoshi est une collection Nintendo centrée sur le personnage, autour des jeux de puzzle, de la plateforme et des mécaniques de lancer d'œufs. Les premières sorties incluent Yoshi (1991, NES, Game Boy), Yoshi's Cookie (1992, NES, Game Boy, SNES) et Yoshi's Safari (1993, SNES), avant que le personnage gagne une véritable identité de plateforme.
+
+Cette ligne plateforme commence avec Super Mario World 2: Yoshi's Island (1995, SNES), suivi de Yoshi's Story (1997, Nintendo 64), Yoshi's Island DS (2006, DS) et Yoshi's New Island (2014, 3DS). Les épisodes suivants incluent Yoshi's Woolly World (2015, Wii U, 3DS) et Yoshi's Crafted World (2019, Switch).</CustomColDescription>
+
+<CustomColDescription lang="es">Yoshi es una colección de Nintendo centrada en el personaje, alrededor de juegos de puzzle, plataformas y mecánicas de lanzamiento de huevos. Los primeros lanzamientos incluyen Yoshi (1991, NES, Game Boy), Yoshi's Cookie (1992, NES, Game Boy, SNES) y Yoshi's Safari (1993, SNES), antes de que el personaje ganara una identidad importante de plataformas.
+
+Esa línea de plataformas comenzó con Super Mario World 2: Yoshi's Island (1995, SNES), seguido de Yoshi's Story (1997, Nintendo 64), Yoshi's Island DS (2006, DS) y Yoshi's New Island (2014, 3DS). Las entregas posteriores incluyen Yoshi's Woolly World (2015, Wii U, 3DS) y Yoshi's Crafted World (2019, Switch).</CustomColDescription>
+
+<CustomColDescription lang="it">Yoshi è una raccolta Nintendo incentrata sul personaggio, tra giochi puzzle, platform e meccaniche di lancio delle uova. Le prime uscite includono Yoshi (1991, NES, Game Boy), Yoshi's Cookie (1992, NES, Game Boy, SNES) e Yoshi's Safari (1993, SNES), prima che il personaggio ottenesse una forte identità platform.
+
+Quella linea platform inizia con Super Mario World 2: Yoshi's Island (1995, SNES), seguito da Yoshi's Story (1997, Nintendo 64), Yoshi's Island DS (2006, DS) e Yoshi's New Island (2014, 3DS). Gli episodi successivi includono Yoshi's Woolly World (2015, Wii U, 3DS) e Yoshi's Crafted World (2019, Switch).</CustomColDescription>
+
+<CustomColDescription lang="pt">Yoshi é uma coleção da Nintendo centrada na personagem, em torno de jogos de puzzle, plataforma e mecânicas de lançamento de ovos. Os primeiros lançamentos incluem Yoshi (1991, NES, Game Boy), Yoshi's Cookie (1992, NES, Game Boy, SNES) e Yoshi's Safari (1993, SNES), antes de a personagem ganhar uma forte identidade de plataforma.
+
+Essa linha de plataforma começou com Super Mario World 2: Yoshi's Island (1995, SNES), seguido por Yoshi's Story (1997, Nintendo 64), Yoshi's Island DS (2006, DS) e Yoshi's New Island (2014, 3DS). As entradas posteriores incluem Yoshi's Woolly World (2015, Wii U, 3DS) e Yoshi's Crafted World (2019, Switch).</CustomColDescription>
+
+<CustomColDescription lang="de">Yoshi ist eine Nintendo-Sammlung rund um die Figur, zentriert auf Puzzlespiele, Plattforming und Eierwurf-Mechaniken. Frühe Veröffentlichungen umfassen Yoshi (1991, NES, Game Boy), Yoshi's Cookie (1992, NES, Game Boy, SNES) und Yoshi's Safari (1993, SNES), bevor die Figur eine starke Plattformspiel-Identität erhielt.
+
+Diese Plattformspiel-Linie begann mit Super Mario World 2: Yoshi's Island (1995, SNES), gefolgt von Yoshi's Story (1997, Nintendo 64), Yoshi's Island DS (2006, DS) und Yoshi's New Island (2014, 3DS). Spätere Einträge umfassen Yoshi's Woolly World (2015, Wii U, 3DS) und Yoshi's Crafted World (2019, Switch).</CustomColDescription>
+
+<CustomColDescription lang="ru">Yoshi - это коллекция Nintendo, построенная вокруг персонажа, puzzle games, platforming и механик бросания яиц. Ранние релизы включают Yoshi (1991, NES, Game Boy), Yoshi's Cookie (1992, NES, Game Boy, SNES) и Yoshi's Safari (1993, SNES), прежде чем персонаж получил сильную platform identity.
+
+Эта platform line началась с Super Mario World 2: Yoshi's Island (1995, SNES), за которой последовали Yoshi's Story (1997, Nintendo 64), Yoshi's Island DS (2006, DS) и Yoshi's New Island (2014, 3DS). Более поздние части включают Yoshi's Woolly World (2015, Wii U, 3DS) и Yoshi's Crafted World (2019, Switch).</CustomColDescription>
+
+<CustomColDescription lang="pl">Yoshi to kolekcja Nintendo skupiona na postaci, zbudowana wokół puzzle games, platformingu i mechanik rzucania jajkami. Wczesne wydania obejmują Yoshi (1991, NES, Game Boy), Yoshi's Cookie (1992, NES, Game Boy, SNES) i Yoshi's Safari (1993, SNES), zanim postać zyskała silną platform identity.
+
+Ta platform line rozpoczęła się od Super Mario World 2: Yoshi's Island (1995, SNES), po którym ukazały się Yoshi's Story (1997, Nintendo 64), Yoshi's Island DS (2006, DS) i Yoshi's New Island (2014, 3DS). Późniejsze części obejmują Yoshi's Woolly World (2015, Wii U, 3DS) i Yoshi's Crafted World (2019, Switch).</CustomColDescription>
+
+<CustomColDescription lang="ja">Yoshiは、Nintendoのキャラクターを中心にしたコレクションで、puzzle games、platforming、卵を投げる仕組みを軸にしている。初期のリリースにはYoshi (1991, NES, Game Boy)、Yoshi's Cookie (1992, NES, Game Boy, SNES)、Yoshi's Safari (1993, SNES)があり、その後キャラクターは大きなplatform identityを得た。
+
+そのplatform lineはSuper Mario World 2: Yoshi's Island (1995, SNES)から始まり、Yoshi's Story (1997, Nintendo 64)、Yoshi's Island DS (2006, DS)、Yoshi's New Island (2014, 3DS)へ続いた。後の作品にはYoshi's Woolly World (2015, Wii U, 3DS)とYoshi's Crafted World (2019, Switch)が含まれる。</CustomColDescription>
+
+</variables>
+</theme>

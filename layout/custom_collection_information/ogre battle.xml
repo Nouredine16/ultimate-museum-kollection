@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Ogre Battle</CustomColName>
+
+<CustomColReleaseDate>1993</CustomColReleaseDate>
+
+<CustomColManufacturer>Quest</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+
+<!-- English, by default -->
+<CustomColDescription>Ogre Battle is a fantasy strategy RPG series created by Quest, combining army management, real-time unit movement, political conflict, and branching campaign decisions. The series began with Ogre Battle: The March of the Black Queen (1993, Super Famicom / later SNES, PlayStation and Saturn).
+
+Ogre Battle 64: Person of Lordly Caliber (1999, Nintendo 64) expanded the formula with larger formations and a more elaborate campaign system. Densetsu no Ogre Battle Gaiden: Zenobia no Ōji (2000, Neo Geo Pocket Color), developed and published by SNK, adapted the series’ army-based gameplay to a portable format.</CustomColDescription>
+
+<!-- French -->
+<CustomColDescription lang="fr">Ogre Battle est une série de RPG stratégiques de fantasy créée par Quest, mêlant gestion d’armées, déplacement d’unités en temps réel, conflits politiques et décisions de campagne à embranchements. La série débute avec Ogre Battle: The March of the Black Queen (1993, Super Famicom / puis SNES, PlayStation et Saturn).
+
+Ogre Battle 64: Person of Lordly Caliber (1999, Nintendo 64) développe la formule avec des formations plus importantes et un système de campagne plus élaboré. Densetsu no Ogre Battle Gaiden: Zenobia no Ōji (2000, Neo Geo Pocket Color), développé et édité par SNK, adapte le gameplay de commandement d’armées de la série au format portable.</CustomColDescription>
+
+<!-- Spanish -->
+<CustomColDescription lang="es">Ogre Battle es una serie de RPG estratégicos de fantasía creada por Quest, que combina gestión de ejércitos, movimiento de unidades en tiempo real, conflictos políticos y decisiones de campaña ramificadas. La serie comenzó con Ogre Battle: The March of the Black Queen (1993, Super Famicom / posteriormente SNES, PlayStation y Saturn).
+
+Ogre Battle 64: Person of Lordly Caliber (1999, Nintendo 64) amplió la fórmula con formaciones más grandes y un sistema de campaña más elaborado. Densetsu no Ogre Battle Gaiden: Zenobia no Ōji (2000, Neo Geo Pocket Color), desarrollado y publicado por SNK, adaptó el sistema de juego basado en ejércitos de la serie al formato portátil.</CustomColDescription>
+
+<!-- Italian -->
+<CustomColDescription lang="it">Ogre Battle è una serie di RPG strategici fantasy creata da Quest, che combina gestione degli eserciti, movimento delle unità in tempo reale, conflitti politici e decisioni di campagna ramificate. La serie iniziò con Ogre Battle: The March of the Black Queen (1993, Super Famicom / successivamente SNES, PlayStation e Saturn).
+
+Ogre Battle 64: Person of Lordly Caliber (1999, Nintendo 64) ampliò la formula con formazioni più grandi e un sistema di campagna più elaborato. Densetsu no Ogre Battle Gaiden: Zenobia no Ōji (2000, Neo Geo Pocket Color), sviluppato e pubblicato da SNK, adattò il gameplay basato sugli eserciti della serie al formato portatile.</CustomColDescription>
+
+<!-- Portuguese  -->
+<CustomColDescription lang="pt">Ogre Battle é uma série de RPGs estratégicos de fantasia criada pela Quest, combinando gestão de exércitos, movimento de unidades em tempo real, conflitos políticos e decisões de campanha ramificadas. A série começou com Ogre Battle: The March of the Black Queen (1993, Super Famicom / posteriormente SNES, PlayStation e Saturn).
+
+Ogre Battle 64: Person of Lordly Caliber (1999, Nintendo 64) expandiu a fórmula com formações maiores e um sistema de campanha mais elaborado. Densetsu no Ogre Battle Gaiden: Zenobia no Ōji (2000, Neo Geo Pocket Color), desenvolvido e publicado pela SNK, adaptou a jogabilidade baseada em exércitos da série ao formato portátil.</CustomColDescription>
+
+<!-- Deutsch -->
+<CustomColDescription lang="de">Ogre Battle ist eine von Quest entwickelte Fantasy-Strategie-RPG-Reihe, die Armeeverwaltung, Echtzeitbewegungen von Einheiten, politische Konflikte und verzweigte Kampagnenentscheidungen miteinander verbindet. Die Reihe begann mit Ogre Battle: The March of the Black Queen (1993, Super Famicom / später SNES, PlayStation und Saturn).
+
+Ogre Battle 64: Person of Lordly Caliber (1999, Nintendo 64) erweiterte die Formel um größere Formationen und ein ausgefeilteres Kampagnensystem. Densetsu no Ogre Battle Gaiden: Zenobia no Ōji (2000, Neo Geo Pocket Color), entwickelt und veröffentlicht von SNK, übertrug das auf Armeen basierende Gameplay der Reihe auf ein Handheld-System.</CustomColDescription>
+
+<!-- Russian -->
+<CustomColDescription lang="ru">Ogre Battle — серия фэнтезийных стратегических RPG, созданная Quest и сочетающая управление армиями, перемещение отрядов в реальном времени, политические конфликты и разветвлённые решения в ходе кампании. Серия началась с Ogre Battle: The March of the Black Queen (1993, Super Famicom / позднее SNES, PlayStation и Saturn).
+
+Ogre Battle 64: Person of Lordly Caliber (1999, Nintendo 64) расширила формулу более крупными формированиями и более сложной системой кампании. Densetsu no Ogre Battle Gaiden: Zenobia no Ōji (2000, Neo Geo Pocket Color), разработанная и изданная SNK, адаптировала основанный на управлении армиями игровой процесс серии для портативного формата.</CustomColDescription>
+
+
+</variables>
+</theme>

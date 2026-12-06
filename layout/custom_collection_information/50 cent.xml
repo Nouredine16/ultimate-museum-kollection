@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>50 Cent</CustomColName>
+
+<CustomColReleaseDate>2005</CustomColReleaseDate>
+
+<CustomColManufacturer>Vivendi Universal Games</CustomColManufacturer>
+
+<CustomColRegion>us</CustomColRegion>
+
+<CustomColDescription>50 Cent is a video game series based on the rapper 50 Cent, with its first major title released in 2005. The games combine third-person shooting gameplay with themes inspired by the artist’s music and image.
+
+The series began with 50 Cent: Bulletproof, released on the PlayStation 2 and Xbox. The game featured a mix of action gameplay and an original storyline involving the rapper, along with appearances from members of the G-Unit group.
+
+A second title, 50 Cent: Blood on the Sand, was released in 2009 on the PlayStation 3 and Xbox 360. It introduced improved gameplay mechanics, cooperative multiplayer, and a more arcade-oriented style, gaining a stronger reception compared to the first game.</CustomColDescription>
+
+<CustomColDescription lang="pl">50 Cent to seria gier wideo oparta na raperze 50 Cent, której pierwsza główna część ukazała się w 2005 roku. Gry łączą rozgrywkę typu strzelanka z perspektywy trzeciej osoby z motywami inspirowanymi muzyką i wizerunkiem artysty.
+
+Seria rozpoczęła się od gry 50 Cent: Bulletproof, wydanej na PlayStation 2 i Xbox. Produkcja oferowała mieszankę akcji oraz oryginalną fabułę z udziałem rapera i członków grupy G-Unit.
+
+Druga część, 50 Cent: Blood on the Sand, ukazała się w 2009 roku na PlayStation 3 i Xbox 360. Wprowadziła ulepszoną mechanikę rozgrywki, tryb kooperacji oraz bardziej zręcznościowy styl, zdobywając lepsze opinie niż pierwsza odsłona.</CustomColDescription>
+
+<CustomColDescription lang="ru">50 Cent — это серия видеоигр, основанная на рэпере 50 Cent, первая часть которой вышла в 2005 году. Игры сочетают геймплей от третьего лица с элементами, вдохновлёнными музыкой и образом исполнителя.
+
+Серия началась с игры 50 Cent: Bulletproof, выпущенной на PlayStation 2 и Xbox. В игре сочетались элементы экшена и оригинальный сюжет с участием рэпера и группы G-Unit.
+
+Вторая часть, 50 Cent: Blood on the Sand, вышла в 2009 году на PlayStation 3 и Xbox 360. Она предложила улучшенную механику, кооперативный режим и более аркадный стиль, получив более положительные отзывы по сравнению с первой игрой.</CustomColDescription>
+
+<CustomColDescription lang="es">50 Cent es una serie de videojuegos basada en el rapero 50 Cent, cuyo primer título importante se lanzó en 2005. Los juegos combinan jugabilidad de disparos en tercera persona con temas inspirados en la música y la imagen del artista.
+
+La serie comenzó con 50 Cent: Bulletproof, lanzado en PlayStation 2 y Xbox. El juego ofrecía una mezcla de acción y una historia original protagonizada por el rapero, junto con miembros del grupo G-Unit.
+
+Una segunda entrega, 50 Cent: Blood on the Sand, se lanzó en 2009 para PlayStation 3 y Xbox 360. Introdujo mejoras en la jugabilidad, modo cooperativo y un estilo más arcade, obteniendo una mejor recepción que el primer juego.</CustomColDescription>
+
+<CustomColDescription lang="de">50 Cent ist eine Videospielreihe, die auf dem Rapper 50 Cent basiert und deren erster Titel 2005 erschien. Die Spiele kombinieren Third-Person-Shooter-Gameplay mit Themen, die von der Musik und dem Image des Künstlers inspiriert sind.
+
+Die Reihe begann mit 50 Cent: Bulletproof, das für PlayStation 2 und Xbox veröffentlicht wurde. Das Spiel bot eine Mischung aus Action und einer eigenen Handlung mit Auftritten des Rappers und der G-Unit-Mitglieder.
+
+Ein zweiter Teil, 50 Cent: Blood on the Sand, erschien 2009 für PlayStation 3 und Xbox 360. Er bot verbesserte Spielmechaniken, Koop-Modus und einen stärker arcade-orientierten Stil und wurde besser aufgenommen als der erste Teil.</CustomColDescription>
+
+<CustomColDescription lang="fr">50 Cent est une série de jeux vidéo basée sur le rappeur 50 Cent, dont le premier titre majeur est sorti en 2005. Les jeux combinent un gameplay de tir à la troisième personne avec des thèmes inspirés de la musique et de l’image de l’artiste.
+
+La série débute avec 50 Cent: Bulletproof, sorti sur PlayStation 2 et Xbox. Le jeu propose un mélange d’action et une histoire originale mettant en scène le rappeur ainsi que des membres du groupe G-Unit.
+
+Un second opus, 50 Cent: Blood on the Sand, est sorti en 2009 sur PlayStation 3 et Xbox 360. Il introduit des mécaniques de jeu améliorées, un mode coopératif et un style plus arcade, recevant un accueil plus favorable que le premier jeu.</CustomColDescription>
+
+<CustomColDescription lang="it">50 Cent è una serie di videogiochi basata sul rapper 50 Cent, il cui primo titolo principale è stato pubblicato nel 2005. I giochi combinano uno stile shooter in terza persona con temi ispirati alla musica e all’immagine dell’artista.
+
+La serie è iniziata con 50 Cent: Bulletproof, pubblicato su PlayStation 2 e Xbox. Il gioco proponeva una combinazione di azione e una storia originale con la partecipazione del rapper e dei membri del gruppo G-Unit.
+
+Un secondo titolo, 50 Cent: Blood on the Sand, è stato pubblicato nel 2009 su PlayStation 3 e Xbox 360. Ha introdotto meccaniche migliorate, modalità cooperativa e uno stile più arcade, ottenendo una ricezione migliore rispetto al primo capitolo.</CustomColDescription>
+
+<CustomColDescription lang="pt">50 Cent é uma série de videojogos baseada no rapper 50 Cent, com o primeiro título principal lançado em 2005. Os jogos combinam jogabilidade de tiro em terceira pessoa com temas inspirados na música e imagem do artista.
+
+A série começou com 50 Cent: Bulletproof, lançado para PlayStation 2 e Xbox. O jogo apresentava uma mistura de ação e uma história original com a participação do rapper e dos membros do grupo G-Unit.
+
+Um segundo título, 50 Cent: Blood on the Sand, foi lançado em 2009 para PlayStation 3 e Xbox 360. Introduziu melhorias na jogabilidade, modo cooperativo e um estilo mais arcade, recebendo melhor receção do que o primeiro jogo.</CustomColDescription>
+
+<CustomColDescription lang="nl">50 Cent is een videogamereeks gebaseerd op de rapper 50 Cent, waarvan het eerste belangrijke deel in 2005 verscheen. De games combineren third-person shooter-gameplay met thema’s geïnspireerd door de muziek en het imago van de artiest.
+
+De serie begon met 50 Cent: Bulletproof, uitgebracht op PlayStation 2 en Xbox. De game bood een mix van actie en een origineel verhaal met de rapper en leden van de groep G-Unit.
+
+Een tweede deel, 50 Cent: Blood on the Sand, verscheen in 2009 op PlayStation 3 en Xbox 360. Het introduceerde verbeterde gameplay, een coöperatieve modus en een meer arcadegerichte stijl, en werd beter ontvangen dan het eerste deel.</CustomColDescription>
+
+<CustomColDescription lang="ja">50 Centは、ラッパーの50 Centを題材としたゲームシリーズで、最初の作品は2005年に発売されました。ゲームは三人称視点のシューティングをベースに、アーティストの音楽やイメージを取り入れた内容となっています。
+
+シリーズはPlayStation 2とXboxで発売された50 Cent: Bulletproofから始まり、アクションとオリジナルストーリーを組み合わせ、G-Unitのメンバーも登場します。
+
+続編となる50 Cent: Blood on the Sandは2009年にPlayStation 3とXbox 360で発売され、ゲーム性の向上や協力プレイの追加、よりアーケード寄りのスタイルによって、前作より高い評価を得ました。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Steel Gunner</CustomColName>
+
+<CustomColReleaseDate>1990</CustomColReleaseDate>
+
+<CustomColManufacturer>Namco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Steel Gunner is Namco’s light gun shooter line, built around arcade firefights, mech-suit police action and a direct cinematic style. It began with Steel Gunner (1990, arcade on Namco System 2 Plus), then continued with Steel Gunner 2 (1991, arcade), which kept the same formula while adding new stages and a heavier action-movie tone.
+
+More than a broad franchise, Steel Gunner is mainly defined by these two arcade entries and by their place among Namco’s early light gun games. The series is remembered for its large dedicated cabinets, co-op play and its position just before Namco pushed further into the genre with later shooters.</CustomColDescription>
+
+<CustomColDescription lang="fr">Steel Gunner est la lignée de light gun shooters de Namco, construite autour de fusillades arcade, d’action policière en armure mécanique et d’un style cinématographique direct. Elle a commencé avec Steel Gunner (1990, arcade sur Namco System 2 Plus), puis s’est poursuivie avec Steel Gunner 2 (1991, arcade), qui a conservé la même formule tout en ajoutant de nouveaux stages et un ton plus marqué de film d’action.
+
+Plus qu’une franchise étendue, Steel Gunner reste surtout défini par ces deux épisodes d’arcade et par leur place parmi les premiers jeux de tir au pistolet de Namco. La série est retenue pour ses grandes bornes dédiées, son jeu en coopération et sa position juste avant que Namco ne pousse plus loin le genre avec d’autres shooters.</CustomColDescription>
+
+<CustomColDescription lang="es">Steel Gunner es la línea de light gun shooters de Namco, construida alrededor de tiroteos arcade, acción policial con armaduras mecánicas y un estilo cinematográfico directo. Comenzó con Steel Gunner (1990, arcade en Namco System 2 Plus), y luego continuó con Steel Gunner 2 (1991, arcade), que mantuvo la misma fórmula mientras añadía nuevas fases y un tono más marcado de película de acción.
+
+Más que una franquicia amplia, Steel Gunner queda definido sobre todo por estas dos entregas arcade y por su lugar entre los primeros juegos de disparo con pistola de Namco. La serie se recuerda por sus grandes cabinas dedicadas, su juego cooperativo y su posición justo antes de que Namco llevara el género más lejos con otros shooters posteriores.</CustomColDescription>
+
+<CustomColDescription lang="it">Steel Gunner è la linea di light gun shooter di Namco, costruita attorno a sparatorie arcade, azione poliziesca in armature meccaniche e a uno stile cinematografico diretto. Iniziň con Steel Gunner (1990, arcade su Namco System 2 Plus), poi continuò con Steel Gunner 2 (1991, arcade), che mantenne la stessa formula aggiungendo nuovi stage e un tono più marcato da film d’azione.
+
+Più che una vasta franchise, Steel Gunner resta definito soprattutto da questi due episodi arcade e dal loro posto tra i primi giochi light gun di Namco. La serie è ricordata per i grandi cabinati dedicati, il gioco cooperativo e la sua posizione immediatamente precedente al momento in cui Namco spinse il genere ancora più avanti con altri shooter.</CustomColDescription>
+
+<CustomColDescription lang="pt">Steel Gunner é a linha de light gun shooters da Namco, construída em torno de tiroteios arcade, ação policial com armaduras mecânicas e um estilo cinematográfico direto. Começou com Steel Gunner (1990, arcade em Namco System 2 Plus), e depois continuou com Steel Gunner 2 (1991, arcade), que manteve a mesma fórmula enquanto acrescentava novas fases e um tom mais forte de filme de ação.
+
+Mais do que uma franquia ampla, Steel Gunner é sobretudo definido por estas duas entradas arcade e pelo seu lugar entre os primeiros jogos de tiro com pistola da Namco. A série é lembrada pelos seus grandes cabinets dedicados, pelo jogo cooperativo e pela sua posição imediatamente anterior ao momento em que a Namco levou o género ainda mais longe com shooters posteriores.</CustomColDescription>
+
+<CustomColDescription lang="de">Steel Gunner ist Namcos Lightgun-Shooter-Reihe, die auf Arcade-Schießereien, Polizei-Action in Kampfanzügen und einen direkten filmischen Stil setzt. Sie begann mit Steel Gunner (1990, Arcade auf Namco System 2 Plus) und wurde dann mit Steel Gunner 2 (1991, Arcade) fortgesetzt, das dieselbe Formel beibehielt, aber neue Stages und einen stärkeren Actionfilm-Ton hinzufügte.
+
+Mehr als eine breite Franchise wird Steel Gunner vor allem durch diese beiden Arcade-Titel und ihren Platz unter Namcos frühen Lightgun-Spielen definiert. Die Reihe wird für ihre großen Spezial-Cabinets, ihr Koop-Spiel und ihre Stellung kurz vor Namcos weiterer Ausweitung des Genres mit späteren Shootern erinnert.</CustomColDescription>
+
+<CustomColDescription lang="ru">Steel Gunner - это линейка light gun shooters от Namco, построенная вокруг аркадных перестрелок, полицейского экшена в механизированных костюмах и прямого кинематографического стиля. Она началась с Steel Gunner (1990, arcade на Namco System 2 Plus), а затем продолжилась в Steel Gunner 2 (1991, arcade), которая сохранила ту же формулу, добавив новые этапы и более выраженный тон боевика.
+
+Больше чем широкая франшиза, Steel Gunner определяется прежде всего этими двумя аркадными выпусками и их местом среди ранних light gun игр Namco. Серия запомнилась крупными специализированными cabinet, кооперативной игрой и своим положением как раз перед тем, как Namco продвинула жанр дальше в более поздних shooters.</CustomColDescription>
+
+<CustomColDescription lang="pl">Steel Gunner to linia light gun shooterów od Namco, zbudowana wokół arcade’owych strzelanin, policyjnej akcji w mechanicznych pancerzach i bezpośredniego filmowego stylu. Zaczęła się od Steel Gunner (1990, arcade na Namco System 2 Plus), a następnie była kontynuowana przez Steel Gunner 2 (1991, arcade), które zachowało tę samą formułę, dodając nowe etapy i wyraźniejszy ton kina akcji.
+
+Bardziej niż szeroka franczyza, Steel Gunner definiują przede wszystkim te dwie arcade’owe odsłony i ich miejsce wśród wczesnych gier light gun Namco. Seria jest pamiętana dzięki dużym dedykowanym cabinets, kooperacji i swojej pozycji tuż przed tym, jak Namco rozwinęło ten gatunek dalej w późniejszych shooterach.</CustomColDescription>
+
+<CustomColDescription lang="ja">Steel Gunnerは、アーケード銃撃戦、メカスーツを着た警察アクション、そして直接的で映画的な演出を軸にしたNamcoのライトガンシューティングシリーズです。Steel Gunner (1990, arcade on Namco System 2 Plus) から始まり、その後に Steel Gunner 2 (1991, arcade) が続き、同じ基本路線を保ちながら新しいステージとより強いアクション映画風の雰囲気を加えました。
+
+大きなフランチャイズというより、Steel Gunnerは主にこの2本のアーケード作品と、それらがNamco初期のライトガンゲーム群の中で占める位置によって特徴づけられます。シリーズは大型の専用筐体、協力プレイ、そしてNamcoが後の作品でこのジャンルをさらに押し進める直前の位置にあったことで記憶されています。</CustomColDescription>
+
+</variables>
+</theme>

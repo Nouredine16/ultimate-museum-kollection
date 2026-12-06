@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rock'n Tread / Rock'n</CustomColName>
+
+<CustomColReleaseDate>1999</CustomColReleaseDate>
+
+<CustomColManufacturer>Jaleco</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Rock'n Tread is a small Jaleco rhythm-game line launched with Rock'n Tread (1999, arcade) and built around a guitar-pick style controller, pedal input and licensed songs. It sits in the late-1990s arcade music-game wave, and is usually treated as part of the broader Rock'n line rather than as a major standalone franchise.
+
+The main follow-ups are Rock'n Tread 2 (1999, arcade), Rock'n 3 (1999, arcade), Rock'n MegaSession (1999, arcade), Rock'n 4 (2000, arcade) and Rock'n MegaStage (2000, PS2). A useful anecdote is that Jaleco was sued by Konami over the series’ similarity to beatmania, and the arcade boards were later withdrawn from the market.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rock'n Tread est une petite lignée de jeux de rythme de Jaleco, lancée avec Rock'n Tread (1999, arcade) et construite autour d’un contrôleur de type médiator, d’une pédale et de morceaux sous licence. Elle s’inscrit dans la vague des jeux musicaux d’arcade de la fin des années 1990, et est généralement considérée comme faisant partie de la gamme plus large Rock'n plutôt que comme une grande franchise autonome.
+
+Les principaux épisodes suivants sont Rock'n Tread 2 (1999, arcade), Rock'n 3 (1999, arcade), Rock'n MegaSession (1999, arcade), Rock'n 4 (2000, arcade) et Rock'n MegaStage (2000, PS2). Une anecdote utile est que Jaleco a été poursuivi par Konami à cause de la ressemblance de la série avec beatmania, et que les cartes arcade ont ensuite été retirées du marché.</CustomColDescription>
+
+<CustomColDescription lang="es">Rock'n Tread es una pequeña línea de juegos de ritmo de Jaleco, iniciada con Rock'n Tread (1999, arcade) y construida alrededor de un controlador tipo púa, un pedal y canciones con licencia. Se sitúa dentro de la ola de juegos musicales arcade de finales de los años 1990, y normalmente se considera parte de la línea más amplia Rock'n más que una gran franquicia independiente.
+
+Las principales entregas posteriores son Rock'n Tread 2 (1999, arcade), Rock'n 3 (1999, arcade), Rock'n MegaSession (1999, arcade), Rock'n 4 (2000, arcade) y Rock'n MegaStage (2000, PS2). Una anécdota útil es que Jaleco fue demandada por Konami por la similitud de la serie con beatmania, y las placas arcade terminaron siendo retiradas del mercado.</CustomColDescription>
+
+<CustomColDescription lang="it">Rock'n Tread è una piccola linea di giochi ritmici di Jaleco, avviata con Rock'n Tread (1999, arcade) e costruita attorno a un controller in stile plettro, a un pedale e a brani su licenza. Si inserisce nell’ondata dei giochi musicali arcade della fine degli anni 1990, ed è generalmente considerata parte della linea più ampia Rock'n piuttosto che una grande franchise autonoma.
+
+I principali seguiti sono Rock'n Tread 2 (1999, arcade), Rock'n 3 (1999, arcade), Rock'n MegaSession (1999, arcade), Rock'n 4 (2000, arcade) e Rock'n MegaStage (2000, PS2). Un aneddoto utile è che Jaleco fu citata in giudizio da Konami per la somiglianza della serie con beatmania, e le schede arcade furono poi ritirate dal mercato.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rock'n Tread é uma pequena linha de jogos rítmicos da Jaleco, lançada com Rock'n Tread (1999, arcade) e construída em torno de um comando em estilo de palheta, um pedal e músicas licenciadas. Insere-se na vaga dos jogos musicais arcade do final dos anos 1990, e costuma ser tratada como parte da linha mais ampla Rock'n, e não como uma grande franquia autónoma.
+
+As principais continuações são Rock'n Tread 2 (1999, arcade), Rock'n 3 (1999, arcade), Rock'n MegaSession (1999, arcade), Rock'n 4 (2000, arcade) e Rock'n MegaStage (2000, PS2). Uma curiosidade útil é que a Jaleco foi processada pela Konami pela semelhança da série com beatmania, e as boards arcade acabaram por ser retiradas do mercado.</CustomColDescription>
+
+<CustomColDescription lang="de">Rock'n Tread ist eine kleine Rhythmusspielreihe von Jaleco, gestartet mit Rock'n Tread (1999, Arcade) und aufgebaut um einen Plektrum-artigen Controller, ein Pedal und lizenzierte Songs. Sie gehört zur Welle der Arcade-Musikspiele der späten 1990er Jahre und wird meist eher als Teil der größeren Rock'n-Reihe denn als große eigenständige Franchise gesehen.
+
+Die wichtigsten Nachfolger sind Rock'n Tread 2 (1999, Arcade), Rock'n 3 (1999, Arcade), Rock'n MegaSession (1999, Arcade), Rock'n 4 (2000, Arcade) und Rock'n MegaStage (2000, PS2). Eine nützliche Anekdote ist, dass Jaleco von Konami wegen der Ähnlichkeit der Reihe zu beatmania verklagt wurde und die Arcade-Boards später vom Markt zurückgezogen wurden.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rock'n Tread - это небольшая ритм-игровая линия Jaleco, начавшаяся с Rock'n Tread (1999, arcade) и построенная вокруг контроллера в стиле медиатора, педали и лицензированных песен. Она относится к волне аркадных музыкальных игр конца 1990-х и обычно рассматривается как часть более широкой линии Rock'n, а не как крупная самостоятельная франшиза.
+
+К основным продолжениям относятся Rock'n Tread 2 (1999, arcade), Rock'n 3 (1999, arcade), Rock'n MegaSession (1999, arcade), Rock'n 4 (2000, arcade) и Rock'n MegaStage (2000, PS2). Полезный факт в том, что Jaleco судилась с Konami из-за сходства серии с beatmania, а аркадные платы позже были сняты с рынка.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rock'n Tread to niewielka linia gier rytmicznych od Jaleco, zapoczątkowana przez Rock'n Tread (1999, arcade) i oparta na kontrolerze w stylu kostki gitarowej, pedale oraz licencjonowanych utworach. Należy do fali muzycznych gier arcade z końca lat 1990 i zwykle jest traktowana jako część szerszej linii Rock'n, a nie jako duża samodzielna franczyza.
+
+Do głównych kontynuacji należą Rock'n Tread 2 (1999, arcade), Rock'n 3 (1999, arcade), Rock'n MegaSession (1999, arcade), Rock'n 4 (2000, arcade) oraz Rock'n MegaStage (2000, PS2). Przydatną ciekawostką jest to, że Jaleco zostało pozwane przez Konami za podobieństwo serii do beatmanii, a płyty arcade zostały później wycofane z rynku.</CustomColDescription>
+
+<CustomColDescription lang="ja">Rock'n Treadは、Jalecoによる小規模なrhythm gameラインで、Rock'n Tread (1999, arcade) から始まり、pick型のcontroller、pedal入力、licensed songを軸にしている。1990年代末のarcade music gameの流れに属しており、単独の大きなfranchiseというより、より広いRock'nラインの一部として扱われることが多い。
+
+主な続編は、Rock'n Tread 2 (1999, arcade)、Rock'n 3 (1999, arcade)、Rock'n MegaSession (1999, arcade)、Rock'n 4 (2000, arcade)、Rock'n MegaStage (2000, PS2) である。役立つ逸話として、シリーズがbeatmaniaに似ているとしてJalecoがKonamiに訴えられ、その後arcade boardが市場から回収されたことが挙げられる。</CustomColDescription>
+
+</variables>
+</theme>

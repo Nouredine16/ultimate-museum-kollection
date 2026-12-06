@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Onimusha</CustomColName>
+
+<CustomColReleaseDate>2001</CustomColReleaseDate>
+
+<CustomColManufacturer>Capcom</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Onimusha is a historical dark-fantasy action line built around samurai combat, demon warfare, and Sengoku-era figures reimagined with supernatural horror rather than pure historical realism. Created by Capcom, it became one of the company’s defining PS2-era action series through its mix of sword combat, fixed-camera exploration in its early entries, and the Oni power system used to fight the Genma.
+
+Its main titles include Onimusha: Warlords (2001, PS2, later Xbox / Windows and modern systems), Onimusha 2: Samurai’s Destiny (2002, PS2), Onimusha 3: Demon Siege (2004, PS2 / Windows), Onimusha: Dawn of Dreams (2006, PS2), and the later remasters led by Onimusha: Warlords (2018) and Onimusha 2: Samurai’s Destiny HD Remaster (2025). The series is mainly remembered for the first three PS2 games as its core era, while Dawn of Dreams marked the main later shift in storyline and style.</CustomColDescription>
+
+<CustomColDescription lang="fr">Onimusha est une série d’action dark fantasy historique construite autour du combat de samouraïs, de la guerre contre les démons, et de figures de l’époque Sengoku réimaginées avec une horreur surnaturelle plutôt qu’un réalisme historique pur. Créée par Capcom, elle est devenue l’une des grandes séries d’action de l’ère PS2 de l’éditeur grâce à son mélange de combats au sabre, d’exploration à caméra fixe dans ses premiers épisodes, et au système de pouvoir Oni utilisé pour affronter les Genma.
+
+Ses principaux titres incluent Onimusha: Warlords (2001, PS2, puis Xbox / Windows et systèmes modernes), Onimusha 2: Samurai’s Destiny (2002, PS2), Onimusha 3: Demon Siege (2004, PS2 / Windows), Onimusha: Dawn of Dreams (2006, PS2), ainsi que les remasters plus tardifs menés par Onimusha: Warlords (2018) et Onimusha 2: Samurai’s Destiny HD Remaster (2025). La série reste surtout associée aux trois premiers jeux PS2 comme à son âge central, tandis que Dawn of Dreams a marqué le principal changement ultérieur de style et de narration.</CustomColDescription>
+
+<CustomColDescription lang="es">Onimusha es una serie de acción de fantasía oscura histórica construida en torno al combate samurái, la guerra contra demonios y figuras de la era Sengoku reinterpretadas con horror sobrenatural en lugar de puro realismo histórico. Creada por Capcom, se convirtió en una de las series de acción más representativas de la era PS2 de la compañía gracias a su mezcla de combate con espada, exploración con cámara fija en sus primeras entregas y el sistema de poder Oni usado para luchar contra los Genma.
+
+Sus títulos principales incluyen Onimusha: Warlords (2001, PS2, más tarde Xbox / Windows y sistemas modernos), Onimusha 2: Samurai’s Destiny (2002, PS2), Onimusha 3: Demon Siege (2004, PS2 / Windows), Onimusha: Dawn of Dreams (2006, PS2), y los remasters posteriores encabezados por Onimusha: Warlords (2018) y Onimusha 2: Samurai’s Destiny HD Remaster (2025). La serie se recuerda sobre todo por los tres primeros juegos de PS2 como su etapa central, mientras que Dawn of Dreams marcó el principal cambio posterior de estilo y de narrativa.</CustomColDescription>
+
+<CustomColDescription lang="it">Onimusha è una serie action dark fantasy storica costruita attorno al combattimento tra samurai, alla guerra contro i demoni e a figure dell’epoca Sengoku reinterpretate con un orrore soprannaturale invece che con puro realismo storico. Creata da Capcom, è diventata una delle serie action più rappresentative dell’era PS2 della compagnia grazie al suo mix di combattimento con la spada, esplorazione a telecamera fissa nei primi capitoli e sistema di potere Oni usato per affrontare i Genma.
+
+I suoi titoli principali includono Onimusha: Warlords (2001, PS2, poi Xbox / Windows e sistemi moderni), Onimusha 2: Samurai’s Destiny (2002, PS2), Onimusha 3: Demon Siege (2004, PS2 / Windows), Onimusha: Dawn of Dreams (2006, PS2), e i remaster successivi guidati da Onimusha: Warlords (2018) e Onimusha 2: Samurai’s Destiny HD Remaster (2025). La serie è ricordata soprattutto per i primi tre giochi PS2 come era centrale, mentre Dawn of Dreams ha segnato il principale cambiamento successivo di stile e di narrazione.</CustomColDescription>
+
+<CustomColDescription lang="pt">Onimusha é uma série de ação dark fantasy histórica construída em torno do combate de samurais, da guerra contra demónios e de figuras da era Sengoku reinterpretadas com horror sobrenatural em vez de puro realismo histórico. Criada pela Capcom, tornou-se uma das séries de ação mais marcantes da era PS2 da empresa graças à sua mistura de combate com espada, exploração com câmara fixa nas entradas iniciais e ao sistema de poder Oni usado para enfrentar os Genma.
+
+Os seus títulos principais incluem Onimusha: Warlords (2001, PS2, mais tarde Xbox / Windows e sistemas modernos), Onimusha 2: Samurai’s Destiny (2002, PS2), Onimusha 3: Demon Siege (2004, PS2 / Windows), Onimusha: Dawn of Dreams (2006, PS2), e os remasters posteriores liderados por Onimusha: Warlords (2018) e Onimusha 2: Samurai’s Destiny HD Remaster (2025). A série é lembrada sobretudo pelos três primeiros jogos de PS2 como a sua era central, enquanto Dawn of Dreams marcou a principal mudança posterior de estilo e de narrativa.</CustomColDescription>
+
+<CustomColDescription lang="de">Onimusha ist eine historische Dark-Fantasy-Actionreihe, die auf Samurai-Kämpfe, Dämonenkrieg und Sengoku-Figuren setzt, die eher mit übernatürlichem Horror als mit reinem historischem Realismus neu interpretiert werden. Entwickelt von Capcom, wurde sie durch ihre Mischung aus Schwertkampf, Erkundung mit fester Kamera in den frühen Teilen und dem Oni-Kraftsystem im Kampf gegen die Genma zu einer der prägenden Actionserien der PS2-Ära des Unternehmens.
+
+Zu den wichtigsten Titeln gehören Onimusha: Warlords (2001, PS2, später Xbox / Windows und moderne Systeme), Onimusha 2: Samurai’s Destiny (2002, PS2), Onimusha 3: Demon Siege (2004, PS2 / Windows), Onimusha: Dawn of Dreams (2006, PS2) sowie die späteren Remaster mit Onimusha: Warlords (2018) und Onimusha 2: Samurai’s Destiny HD Remaster (2025) an der Spitze. Die Reihe wird vor allem wegen der ersten drei PS2-Spiele als ihrer Kernära erinnert, während Dawn of Dreams den wichtigsten späteren Wechsel in Stil und Handlung markierte.</CustomColDescription>
+
+<CustomColDescription lang="ru">Onimusha - это историческая dark fantasy action-серия, построенная вокруг самурайских сражений, войны с демонами и фигур эпохи Sengoku, переосмысленных через сверхъестественный хоррор, а не через чистый исторический реализм. Созданная Capcom, она стала одной из определяющих action-серий эпохи PS2 для компании благодаря сочетанию боёв на мечах, исследования с фиксированной камерой в ранних частях и системы силы Oni, используемой для борьбы с Genma.
+
+К её главным играм относятся Onimusha: Warlords (2001, PS2, позже Xbox / Windows и современные системы), Onimusha 2: Samurai’s Destiny (2002, PS2), Onimusha 3: Demon Siege (2004, PS2 / Windows), Onimusha: Dawn of Dreams (2006, PS2), а также более поздние ремастеры во главе с Onimusha: Warlords (2018) и Onimusha 2: Samurai’s Destiny HD Remaster (2025). Серия прежде всего запомнилась первыми тремя играми на PS2 как своей основной эпохой, тогда как Dawn of Dreams отметила главный более поздний сдвиг в стиле и сюжете.</CustomColDescription>
+
+<CustomColDescription lang="pl">Onimusha to historyczna seria dark fantasy action oparta na walce samurajów, wojnie z demonami i postaciach epoki Sengoku przetworzonych przez nadnaturalny horror zamiast czystego realizmu historycznego. Stworzona przez Capcom, stała się jedną z najważniejszych serii akcji ery PS2 tej firmy dzięki połączeniu walki mieczem, eksploracji z nieruchomą kamerą we wczesnych odsłonach oraz systemu mocy Oni używanego do walki z Genma.
+
+Do jej głównych tytułów należą Onimusha: Warlords (2001, PS2, później Xbox / Windows i nowoczesne systemy), Onimusha 2: Samurai’s Destiny (2002, PS2), Onimusha 3: Demon Siege (2004, PS2 / Windows), Onimusha: Dawn of Dreams (2006, PS2), a także późniejsze remastery prowadzone przez Onimusha: Warlords (2018) i Onimusha 2: Samurai’s Destiny HD Remaster (2025). Seria jest przede wszystkim pamiętana za pierwsze trzy gry na PS2 jako swój główny okres, podczas gdy Dawn of Dreams wyznaczyło najważniejszą późniejszą zmianę stylu i fabuły.</CustomColDescription>
+
+<CustomColDescription lang="ja">Onimushaは、純粋な歴史再現ではなく、侍の戦い、鬼との戦争、そして超自然ホラーとして再構成された戦国時代の人物たちを軸にした歴史系ダークファンタジーアクションシリーズです。Capcomによって生み出され、剣戟、初期作品における固定カメラ探索、そしてGenmaと戦うためのOniの力の仕組みを組み合わせることで、PS2時代のCapcomを代表するアクションシリーズのひとつになりました。
+
+主な作品には、Onimusha: Warlords (2001, PS2, 後に Xbox / Windows / 現行機種)、Onimusha 2: Samurai’s Destiny (2002, PS2)、Onimusha 3: Demon Siege (2004, PS2 / Windows)、Onimusha: Dawn of Dreams (2006, PS2)、そして後年のリマスターである Onimusha: Warlords (2018) と Onimusha 2: Samurai’s Destiny HD Remaster (2025) があります。シリーズは主に最初の3本のPS2作品で強く記憶されており、Dawn of Dreams はその後の作風と物語の大きな転換点になりました。</CustomColDescription>
+
+</variables>
+</theme>

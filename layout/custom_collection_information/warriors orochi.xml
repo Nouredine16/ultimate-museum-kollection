@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Warriors Orochi</CustomColName>
+
+<CustomColReleaseDate>2007</CustomColReleaseDate>
+
+<CustomColManufacturer>Koei Tecmo</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Warriors Orochi is a Koei Tecmo crossover action series mixing Dynasty Warriors and Samurai Warriors characters with an original mythological storyline. It began with Warriors Orochi (2007, PS2, Xbox 360, PSP, PC), followed by Warriors Orochi 2 (2008, PS2, Xbox 360, PSP).
+
+The series expanded with Warriors Orochi 3 (2011, PS3, Xbox 360, PSP), later updated through Hyper and Ultimate versions on Wii U, PS3, PS4, Xbox One, Switch and PC. Warriors Orochi 4 (2018, PS4, Xbox One, Switch, PC) added Greek and Norse gods to the crossover.</CustomColDescription>
+
+<CustomColDescription lang="fr">Warriors Orochi est une série d'action crossover de Koei Tecmo mêlant les personnages de Dynasty Warriors et Samurai Warriors à une histoire mythologique originale. Elle débute avec Warriors Orochi (2007, PS2, Xbox 360, PSP, PC), suivi de Warriors Orochi 2 (2008, PS2, Xbox 360, PSP).
+
+La série s'étend avec Warriors Orochi 3 (2011, PS3, Xbox 360, PSP), ensuite mis à jour par les versions Hyper et Ultimate sur Wii U, PS3, PS4, Xbox One, Switch et PC. Warriors Orochi 4 (2018, PS4, Xbox One, Switch, PC) ajoute des dieux grecs et nordiques au crossover.</CustomColDescription>
+
+<CustomColDescription lang="es">Warriors Orochi es una serie de acción crossover de Koei Tecmo que mezcla personajes de Dynasty Warriors y Samurai Warriors con una historia mitológica original. Comenzó con Warriors Orochi (2007, PS2, Xbox 360, PSP, PC), seguido de Warriors Orochi 2 (2008, PS2, Xbox 360, PSP).
+
+La serie se expandió con Warriors Orochi 3 (2011, PS3, Xbox 360, PSP), actualizado después mediante versiones Hyper y Ultimate en Wii U, PS3, PS4, Xbox One, Switch y PC. Warriors Orochi 4 (2018, PS4, Xbox One, Switch, PC) añadió dioses griegos y nórdicos al crossover.</CustomColDescription>
+
+<CustomColDescription lang="it">Warriors Orochi è una serie d'azione crossover di Koei Tecmo che mescola personaggi di Dynasty Warriors e Samurai Warriors con una storia mitologica originale. Inizia con Warriors Orochi (2007, PS2, Xbox 360, PSP, PC), seguito da Warriors Orochi 2 (2008, PS2, Xbox 360, PSP).
+
+La serie si espande con Warriors Orochi 3 (2011, PS3, Xbox 360, PSP), poi aggiornato attraverso le versioni Hyper e Ultimate su Wii U, PS3, PS4, Xbox One, Switch e PC. Warriors Orochi 4 (2018, PS4, Xbox One, Switch, PC) aggiunge divinità greche e norrene al crossover.</CustomColDescription>
+
+<CustomColDescription lang="pt">Warriors Orochi é uma série de ação crossover da Koei Tecmo que mistura personagens de Dynasty Warriors e Samurai Warriors com uma história mitológica original. Começou com Warriors Orochi (2007, PS2, Xbox 360, PSP, PC), seguido por Warriors Orochi 2 (2008, PS2, Xbox 360, PSP).
+
+A série expandiu-se com Warriors Orochi 3 (2011, PS3, Xbox 360, PSP), depois atualizado através das versões Hyper e Ultimate na Wii U, PS3, PS4, Xbox One, Switch e PC. Warriors Orochi 4 (2018, PS4, Xbox One, Switch, PC) adicionou deuses gregos e nórdicos ao crossover.</CustomColDescription>
+
+<CustomColDescription lang="de">Warriors Orochi ist eine Crossover-Actionserie von Koei Tecmo, die Figuren aus Dynasty Warriors und Samurai Warriors mit einer originalen mythologischen Geschichte verbindet. Sie begann mit Warriors Orochi (2007, PS2, Xbox 360, PSP, PC), gefolgt von Warriors Orochi 2 (2008, PS2, Xbox 360, PSP).
+
+Die Serie wurde mit Warriors Orochi 3 (2011, PS3, Xbox 360, PSP) erweitert, später durch Hyper- und Ultimate-Versionen auf Wii U, PS3, PS4, Xbox One, Switch und PC aktualisiert. Warriors Orochi 4 (2018, PS4, Xbox One, Switch, PC) fügte griechische und nordische Götter zum Crossover hinzu.</CustomColDescription>
+
+<CustomColDescription lang="ru">Warriors Orochi - это crossover-экшен серия Koei Tecmo, смешивающая персонажей Dynasty Warriors и Samurai Warriors с оригинальным мифологическим сюжетом. Она началась с Warriors Orochi (2007, PS2, Xbox 360, PSP, PC), за которой последовала Warriors Orochi 2 (2008, PS2, Xbox 360, PSP).
+
+Серия расширилась Warriors Orochi 3 (2011, PS3, Xbox 360, PSP), позже обновленной версиями Hyper и Ultimate на Wii U, PS3, PS4, Xbox One, Switch и PC. Warriors Orochi 4 (2018, PS4, Xbox One, Switch, PC) добавила в crossover греческих и скандинавских богов.</CustomColDescription>
+
+<CustomColDescription lang="pl">Warriors Orochi to crossoverowa seria akcji od Koei Tecmo, łącząca postacie z Dynasty Warriors i Samurai Warriors z oryginalną historią mitologiczną. Rozpoczęła się od Warriors Orochi (2007, PS2, Xbox 360, PSP, PC), po której ukazało się Warriors Orochi 2 (2008, PS2, Xbox 360, PSP).
+
+Seria rozwinęła się przez Warriors Orochi 3 (2011, PS3, Xbox 360, PSP), później aktualizowane wersjami Hyper i Ultimate na Wii U, PS3, PS4, Xbox One, Switch i PC. Warriors Orochi 4 (2018, PS4, Xbox One, Switch, PC) dodało do crossovera greckich i nordyckich bogów.</CustomColDescription>
+
+<CustomColDescription lang="ja">Warriors Orochiは、Koei Tecmoによるクロスオーバーアクションシリーズで、Dynasty WarriorsとSamurai Warriorsのキャラクターを、独自の神話的ストーリーと組み合わせている。Warriors Orochi (2007, PS2, Xbox 360, PSP, PC)から始まり、Warriors Orochi 2 (2008, PS2, Xbox 360, PSP)へ続いた。
+
+シリーズはWarriors Orochi 3 (2011, PS3, Xbox 360, PSP)で広がり、後にWii U、PS3、PS4、Xbox One、Switch、PC向けのHyper版とUltimate版で更新された。Warriors Orochi 4 (2018, PS4, Xbox One, Switch, PC)では、ギリシャ神と北欧神がクロスオーバーに追加された。</CustomColDescription>
+
+</variables>
+</theme>

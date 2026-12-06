@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Rapala</CustomColName>
+
+<CustomColReleaseDate>1936</CustomColReleaseDate>
+
+<CustomColManufacturer>Rapala</CustomColManufacturer>
+
+<CustomColRegion>fi</CustomColRegion>
+
+<CustomColDescription>Rapala is a fishing line built around the real-world tackle brand rather than a single long-running in-house game universe. Most entries were published by Activision and focused on tournament play, licensed gear and arcade-style sport fishing rather than pure simulation.
+
+Key titles include Rapala Pro Fishing (2004, Game Boy Advance, PS2, Xbox, Windows), Rapala: Tournament Fishing (2006, Wii), Rapala: We Fish (2009, Wii), Rapala Pro Bass Fishing (2010, PS2) and Rapala Fishing: Pro Series (2017, PS4, Xbox One, Switch). The series is mostly known for turning a fishing brand into a recurring sports label, with official Rapala equipment as its main hook.</CustomColDescription>
+
+<CustomColDescription lang="fr">Rapala est une gamme de jeux de pêche construite autour de la marque réelle de matériel de pêche, et non autour d’un univers vidéoludique interne développé sur le long terme. La plupart des épisodes ont été publiés par Activision et misent sur les tournois, le matériel sous licence et une approche plus arcade que purement simulatrice.
+
+Parmi les titres marquants figurent Rapala Pro Fishing (2004, Game Boy Advance, PS2, Xbox, Windows), Rapala: Tournament Fishing (2006, Wii), Rapala: We Fish (2009, Wii), Rapala Pro Bass Fishing (2010, PS2) et Rapala Fishing: Pro Series (2017, PS4, Xbox One, Switch). La série est surtout connue pour avoir transformé une marque de pêche en label sportif récurrent, avec l’équipement officiel Rapala comme principal argument.</CustomColDescription>
+
+<CustomColDescription lang="es">Rapala es una línea de juegos de pesca construida alrededor de la marca real de aparejos de pesca, y no de un universo de videojuegos propio desarrollado a largo plazo. La mayoría de las entregas fueron publicadas por Activision y se centraron en torneos, equipo con licencia y una pesca deportiva de estilo arcade más que en una simulación pura.
+
+Entre los títulos más destacados están Rapala Pro Fishing (2004, Game Boy Advance, PS2, Xbox, Windows), Rapala: Tournament Fishing (2006, Wii), Rapala: We Fish (2009, Wii), Rapala Pro Bass Fishing (2010, PS2) y Rapala Fishing: Pro Series (2017, PS4, Xbox One, Switch). La serie es conocida sobre todo por convertir una marca de pesca en una etiqueta deportiva recurrente, con el equipo oficial de Rapala como su principal atractivo.</CustomColDescription>
+
+<CustomColDescription lang="it">Rapala è una linea di giochi di pesca costruita attorno al marchio reale di attrezzatura da pesca, e non attorno a un universo videoludico interno sviluppato nel tempo. La maggior parte dei titoli fu pubblicata da Activision e puntava su tornei, attrezzatura su licenza e una pesca sportiva in stile arcade più che su una simulazione pura.
+
+Tra i titoli principali ci sono Rapala Pro Fishing (2004, Game Boy Advance, PS2, Xbox, Windows), Rapala: Tournament Fishing (2006, Wii), Rapala: We Fish (2009, Wii), Rapala Pro Bass Fishing (2010, PS2) e Rapala Fishing: Pro Series (2017, PS4, Xbox One, Switch). La serie è nota soprattutto per aver trasformato un marchio di pesca in un’etichetta sportiva ricorrente, con l’attrezzatura ufficiale Rapala come richiamo principale.</CustomColDescription>
+
+<CustomColDescription lang="pt">Rapala é uma linha de jogos de pesca construída em torno da marca real de equipamento de pesca, e não de um universo interno de videojogos desenvolvido ao longo do tempo. A maioria das entradas foi publicada pela Activision e apostou em torneios, equipamento licenciado e pesca desportiva em estilo arcade, mais do que numa simulação pura.
+
+Entre os títulos mais marcantes estão Rapala Pro Fishing (2004, Game Boy Advance, PS2, Xbox, Windows), Rapala: Tournament Fishing (2006, Wii), Rapala: We Fish (2009, Wii), Rapala Pro Bass Fishing (2010, PS2) e Rapala Fishing: Pro Series (2017, PS4, Xbox One, Switch). A série é mais conhecida por transformar uma marca de pesca numa linha desportiva recorrente, com o equipamento oficial da Rapala como principal chamariz.</CustomColDescription>
+
+<CustomColDescription lang="de">Rapala ist eine Angelspielreihe, die auf der realen Angelmarke basiert und nicht auf einem langfristig aufgebauten eigenen Videospieluniversum. Die meisten Teile wurden von Activision veröffentlicht und setzten eher auf Turniere, lizenzierte Ausrüstung und ein arcadiges Sportfischen als auf eine reine Simulation.
+
+Zu den wichtigsten Titeln gehören Rapala Pro Fishing (2004, Game Boy Advance, PS2, Xbox, Windows), Rapala: Tournament Fishing (2006, Wii), Rapala: We Fish (2009, Wii), Rapala Pro Bass Fishing (2010, PS2) und Rapala Fishing: Pro Series (2017, PS4, Xbox One, Switch). Die Reihe ist vor allem dafür bekannt, eine Angelmarke in ein wiederkehrendes Sportlabel verwandelt zu haben, wobei offizielle Rapala-Ausrüstung ihr wichtigster Aufhänger ist.</CustomColDescription>
+
+<CustomColDescription lang="ru">Rapala - это серия рыболовных игр, построенная вокруг реального бренда рыболовных снастей, а не вокруг собственной игровой вселенной, развивавшейся годами. Большинство частей издавались Activision и делали ставку на турниры, лицензированное снаряжение и более аркадный спортивный подход к рыбалке, а не на чистую симуляцию.
+
+Среди ключевых игр - Rapala Pro Fishing (2004, Game Boy Advance, PS2, Xbox, Windows), Rapala: Tournament Fishing (2006, Wii), Rapala: We Fish (2009, Wii), Rapala Pro Bass Fishing (2010, PS2) и Rapala Fishing: Pro Series (2017, PS4, Xbox One, Switch). Серия в основном известна тем, что превратила рыболовный бренд в регулярную спортивную линейку игр, где главным преимуществом стало официальное снаряжение Rapala.</CustomColDescription>
+
+<CustomColDescription lang="pl">Rapala to seria gier wędkarskich zbudowana wokół prawdziwej marki sprzętu wędkarskiego, a nie wokół jednego rozwijanego przez lata własnego uniwersum gier. Większość odsłon wydało Activision, a gry stawiały na turnieje, licencjonowany sprzęt i bardziej zręcznościowe sportowe wędkowanie niż na czystą symulację.
+
+Do najważniejszych tytułów należą Rapala Pro Fishing (2004, Game Boy Advance, PS2, Xbox, Windows), Rapala: Tournament Fishing (2006, Wii), Rapala: We Fish (2009, Wii), Rapala Pro Bass Fishing (2010, PS2) oraz Rapala Fishing: Pro Series (2017, PS4, Xbox One, Switch). Seria jest najbardziej znana z tego, że przekształciła markę wędkarską w powracającą sportową linię gier, z oficjalnym sprzętem Rapala jako głównym atutem.</CustomColDescription>
+
+<CustomColDescription lang="ja">Rapalaは、ひとつの長期的なオリジナルゲーム世界ではなく、実在する釣具ブランドを軸にした釣りゲーム群である。多くの作品はActivisionから発売され、純粋なシミュレーションよりも、トーナメント要素、公式ライセンスの道具、アーケード寄りのスポーツフィッシングを重視していた。
+
+代表的な作品には、Rapala Pro Fishing (2004, Game Boy Advance, PS2, Xbox, Windows)、Rapala: Tournament Fishing (2006, Wii)、Rapala: We Fish (2009, Wii)、Rapala Pro Bass Fishing (2010, PS2)、Rapala Fishing: Pro Series (2017, PS4, Xbox One, Switch) がある。シリーズは、釣具ブランドを継続的なスポーツゲームのラインへと転換し、公式Rapala装備を大きな特徴にした点で知られている。</CustomColDescription>
+
+</variables>
+</theme>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>BlazBlue</CustomColName>
+
+<CustomColReleaseDate>2008</CustomColReleaseDate>
+
+<CustomColManufacturer>Arc System Works</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>BlazBlue is a fighting game series developed by Arc System Works, first released in 2008 with BlazBlue: Calamity Trigger in arcades before arriving on PlayStation 3, Xbox 360, and Windows.
+
+The series includes major entries such as BlazBlue: Calamity Trigger (2008), BlazBlue: Continuum Shift (2009), BlazBlue: Chrono Phantasma (2012), and BlazBlue: Central Fiction (2015), with releases across arcade, PlayStation 3, PlayStation 4, Xbox 360, Windows, and Nintendo Switch. Later, BlazBlue: Cross Tag Battle (2018) expanded the name onto PlayStation 4, Nintendo Switch, and Windows as a crossover fighter.</CustomColDescription>
+
+<CustomColDescription lang="pl">BlazBlue to seria bijatyk stworzona przez Arc System Works, wydana po raz pierwszy w 2008 roku wraz z BlazBlue: Calamity Trigger w salonach arcade, a następnie na PlayStation 3, Xbox 360 i Windows.
+
+Seria obejmuje główne odsłony takie jak BlazBlue: Calamity Trigger (2008), BlazBlue: Continuum Shift (2009), BlazBlue: Chrono Phantasma (2012) i BlazBlue: Central Fiction (2015), wydane na arcade, PlayStation 3, PlayStation 4, Xbox 360, Windows i Nintendo Switch. Później BlazBlue: Cross Tag Battle (2018) rozszerzyło markę jako crossoverowa bijatyka.</CustomColDescription>
+
+<CustomColDescription lang="ru">BlazBlue - это серия файтингов, созданная Arc System Works и впервые выпущенная в 2008 году с BlazBlue: Calamity Trigger в аркадных автоматах, а затем на PlayStation 3, Xbox 360 и Windows.
+
+В серию входят ключевые части BlazBlue: Calamity Trigger (2008), BlazBlue: Continuum Shift (2009), BlazBlue: Chrono Phantasma (2012) и BlazBlue: Central Fiction (2015), выходившие на arcade, PlayStation 3, PlayStation 4, Xbox 360, Windows и Nintendo Switch. Позже BlazBlue: Cross Tag Battle (2018) расширила серию как кроссовер-файтинг.</CustomColDescription>
+
+<CustomColDescription lang="es">BlazBlue es una serie de juegos de lucha desarrollada por Arc System Works, lanzada por primera vez en 2008 con BlazBlue: Calamity Trigger en recreativas antes de llegar a PlayStation 3, Xbox 360 y Windows.
+
+La serie incluye entregas principales como BlazBlue: Calamity Trigger (2008), BlazBlue: Continuum Shift (2009), BlazBlue: Chrono Phantasma (2012) y BlazBlue: Central Fiction (2015), con lanzamientos en arcade, PlayStation 3, PlayStation 4, Xbox 360, Windows y Nintendo Switch. Más tarde, BlazBlue: Cross Tag Battle (2018) amplió la marca como juego de lucha crossover.</CustomColDescription>
+
+<CustomColDescription lang="de">BlazBlue ist eine Kampfspielreihe von Arc System Works, die 2008 mit BlazBlue: Calamity Trigger zunächst in Spielhallen erschien und danach auf PlayStation 3, Xbox 360 und Windows veröffentlicht wurde.
+
+Zur Serie gehören wichtige Teile wie BlazBlue: Calamity Trigger (2008), BlazBlue: Continuum Shift (2009), BlazBlue: Chrono Phantasma (2012) und BlazBlue: Central Fiction (2015), die auf Arcade, PlayStation 3, PlayStation 4, Xbox 360, Windows und Nintendo Switch erschienen. Später erweiterte BlazBlue: Cross Tag Battle (2018) den Namen als Crossover-Prügelspiel.</CustomColDescription>
+
+<CustomColDescription lang="fr">BlazBlue est une série de jeux de combat développée par Arc System Works, sortie pour la première fois en 2008 avec BlazBlue: Calamity Trigger en arcade avant d’arriver sur PlayStation 3, Xbox 360 et Windows.
+
+La série comprend des épisodes majeurs comme BlazBlue: Calamity Trigger (2008), BlazBlue: Continuum Shift (2009), BlazBlue: Chrono Phantasma (2012) et BlazBlue: Central Fiction (2015), sortis sur arcade, PlayStation 3, PlayStation 4, Xbox 360, Windows et Nintendo Switch. Plus tard, BlazBlue: Cross Tag Battle (2018) a étendu le nom sous la forme d’un jeu de combat crossover.</CustomColDescription>
+
+<CustomColDescription lang="it">BlazBlue è una serie di giochi di combattimento sviluppata da Arc System Works, pubblicata per la prima volta nel 2008 con BlazBlue: Calamity Trigger nelle sale arcade prima di arrivare su PlayStation 3, Xbox 360 e Windows.
+
+La serie include capitoli principali come BlazBlue: Calamity Trigger (2008), BlazBlue: Continuum Shift (2009), BlazBlue: Chrono Phantasma (2012) e BlazBlue: Central Fiction (2015), usciti su arcade, PlayStation 3, PlayStation 4, Xbox 360, Windows e Nintendo Switch. In seguito, BlazBlue: Cross Tag Battle (2018) ha ampliato il marchio come picchiaduro crossover.</CustomColDescription>
+
+<CustomColDescription lang="pt">BlazBlue é uma série de jogos de luta desenvolvida pela Arc System Works, lançada pela primeira vez em 2008 com BlazBlue: Calamity Trigger nos arcades antes de chegar ao PlayStation 3, Xbox 360 e Windows.
+
+A série inclui entradas principais como BlazBlue: Calamity Trigger (2008), BlazBlue: Continuum Shift (2009), BlazBlue: Chrono Phantasma (2012) e BlazBlue: Central Fiction (2015), com lançamentos em arcade, PlayStation 3, PlayStation 4, Xbox 360, Windows e Nintendo Switch. Mais tarde, BlazBlue: Cross Tag Battle (2018) expandiu o nome como um jogo de luta crossover.</CustomColDescription>
+
+<CustomColDescription lang="nl">BlazBlue is een vechtspelreeks ontwikkeld door Arc System Works, voor het eerst uitgebracht in 2008 met BlazBlue: Calamity Trigger in arcades voordat het verscheen op PlayStation 3, Xbox 360 en Windows.
+
+De serie omvat belangrijke delen zoals BlazBlue: Calamity Trigger (2008), BlazBlue: Continuum Shift (2009), BlazBlue: Chrono Phantasma (2012) en BlazBlue: Central Fiction (2015), uitgebracht op arcade, PlayStation 3, PlayStation 4, Xbox 360, Windows en Nintendo Switch. Later breidde BlazBlue: Cross Tag Battle (2018) de naam uit als een crossover-vechtspel.</CustomColDescription>
+
+<CustomColDescription lang="ja">BlazBlueは、Arc System Worksが開発した対戦格闘ゲームシリーズで、2008年にBlazBlue: Calamity Triggerがアーケードで初登場し、その後PlayStation 3、Xbox 360、Windowsに展開されました。
+
+シリーズにはBlazBlue: Calamity Trigger（2008年）、BlazBlue: Continuum Shift（2009年）、BlazBlue: Chrono Phantasma（2012年）、BlazBlue: Central Fiction（2015年）などの主要作品があり、アーケード、PlayStation 3、PlayStation 4、Xbox 360、Windows、Nintendo Switchで発売されました。後にはBlazBlue: Cross Tag Battle（2018年）がクロスオーバー格闘ゲームとしてシリーズ名を広げました。</CustomColDescription>
+
+</variables>
+</theme>

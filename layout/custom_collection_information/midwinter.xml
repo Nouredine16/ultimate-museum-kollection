@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Midwinter</CustomColName>
+
+<CustomColReleaseDate>1989</CustomColReleaseDate>
+
+<CustomColManufacturer>Maelstrom Games</CustomColManufacturer>
+
+<CustomColRegion>gb</CustomColRegion>
+
+<CustomColDescription>Midwinter is a post-apocalyptic action-strategy series built around first-person exploration, skiing and vehicle travel across a frozen island, squad recruitment, and a rare mix of real-time action with broader strategic planning. Created by Mike Singleton, it stood out in the late 1980s for its open structure, 3D polygonal world, and the freedom it gave players to approach missions in different ways.
+
+Key titles include Midwinter (1989, Atari ST / MS-DOS / Amiga) and Flames of Freedom, also known as Midwinter II: Flames of Freedom (1991, Amiga / Atari ST / MS-DOS). Together they define the series through their blend of survival, combat, vehicle use, and large-scale tactical objectives rather than a simple linear action format.</CustomColDescription>
+
+<CustomColDescription lang="fr">Midwinter est une série post-apocalyptique d'action-stratégie fondée sur l'exploration à la première personne, le ski et les déplacements en véhicule sur une île gelée, le recrutement d'escouades, et un mélange rare entre action en temps réel et planification stratégique plus large. Créée par Mike Singleton, elle s'est distinguée à la fin des années 1980 par sa structure ouverte, son univers polygonal en 3D, et la liberté laissée au joueur pour aborder les missions de différentes façons.
+
+Parmi les titres marquants figurent Midwinter (1989, Atari ST / MS-DOS / Amiga) et Flames of Freedom, aussi connu sous le nom Midwinter II: Flames of Freedom (1991, Amiga / Atari ST / MS-DOS). Ensemble, ils définissent la série par leur mélange de survie, de combat, d'usage de véhicules et d'objectifs tactiques à grande échelle plutôt que par une simple formule d'action linéaire.</CustomColDescription>
+
+<CustomColDescription lang="es">Midwinter es una serie posapocalíptica de acción y estrategia construida alrededor de la exploración en primera persona, el esquí y los desplazamientos en vehículos a través de una isla helada, el reclutamiento de escuadrones y una rara mezcla de acción en tiempo real con planificación estratégica más amplia. Creada por Mike Singleton, destacó a finales de los años 1980 por su estructura abierta, su mundo poligonal en 3D y la libertad que daba al jugador para afrontar las misiones de distintas maneras.
+
+Entre los títulos clave están Midwinter (1989, Atari ST / MS-DOS / Amiga) y Flames of Freedom, también conocido como Midwinter II: Flames of Freedom (1991, Amiga / Atari ST / MS-DOS). Juntos definen la serie por su mezcla de supervivencia, combate, uso de vehículos y objetivos tácticos a gran escala más que por una simple fórmula de acción lineal.</CustomColDescription>
+
+<CustomColDescription lang="it">Midwinter è una serie post-apocalittica action-strategy costruita attorno all'esplorazione in prima persona, allo sci e agli spostamenti in veicolo su un'isola ghiacciata, al reclutamento della squadra e a una rara miscela tra azione in tempo reale e pianificazione strategica più ampia. Creata da Mike Singleton, si distinse alla fine degli anni 1980 per la sua struttura aperta, il suo mondo poligonale in 3D e la libertà concessa al giocatore nell'affrontare le missioni in modi diversi.
+
+Tra i titoli principali ci sono Midwinter (1989, Atari ST / MS-DOS / Amiga) e Flames of Freedom, noto anche come Midwinter II: Flames of Freedom (1991, Amiga / Atari ST / MS-DOS). Insieme definiscono la serie per la loro miscela di sopravvivenza, combattimento, uso di veicoli e obiettivi tattici su larga scala piuttosto che per una semplice formula d'azione lineare.</CustomColDescription>
+
+<CustomColDescription lang="pt">Midwinter é uma série pós-apocalíptica de ação e estratégia construída em torno da exploração na primeira pessoa, do esqui e da deslocação em veículos através de uma ilha gelada, do recrutamento de esquadras e de uma rara mistura entre ação em tempo real e planeamento estratégico mais amplo. Criada por Mike Singleton, destacou-se no final dos anos 1980 pela sua estrutura aberta, pelo seu mundo poligonal em 3D e pela liberdade que dava ao jogador para abordar as missões de diferentes formas.
+
+Os títulos principais incluem Midwinter (1989, Atari ST / MS-DOS / Amiga) e Flames of Freedom, também conhecido como Midwinter II: Flames of Freedom (1991, Amiga / Atari ST / MS-DOS). Juntos definem a série pela sua mistura de sobrevivência, combate, uso de veículos e objetivos táticos em grande escala, em vez de uma simples fórmula de ação linear.</CustomColDescription>
+
+<CustomColDescription lang="de">Midwinter ist eine postapokalyptische Action-Strategie-Reihe, die auf Ego-Erkundung, Skifahren und Fahrzeugreisen über eine gefrorene Insel, Trupp-Rekrutierung und eine seltene Mischung aus Echtzeit-Action und umfassenderer strategischer Planung setzt. Erschaffen von Mike Singleton, fiel sie Ende der 1980er Jahre durch ihre offene Struktur, ihre polygonale 3D-Welt und die Freiheit auf, Missionen auf unterschiedliche Weise anzugehen.
+
+Zu den wichtigsten Titeln zählen Midwinter (1989, Atari ST / MS-DOS / Amiga) und Flames of Freedom, auch bekannt als Midwinter II: Flames of Freedom (1991, Amiga / Atari ST / MS-DOS). Zusammen definieren sie die Reihe durch ihre Mischung aus Überleben, Kampf, Fahrzeugnutzung und groß angelegten taktischen Zielen statt durch ein einfach lineares Actionformat.</CustomColDescription>
+
+<CustomColDescription lang="ru">Midwinter - это постапокалиптическая серия action-strategy, построенная вокруг исследования от первого лица, передвижения на лыжах и технике по замёрзшему острову, набора отряда и редкого сочетания экшена в реальном времени с более широкой стратегической планировкой. Созданная Mike Singleton, она выделялась в конце 1980-х своей открытой структурой, полигональным 3D-миром и свободой, которую давала игроку в выборе способов прохождения миссий.
+
+К ключевым играм относятся Midwinter (1989, Atari ST / MS-DOS / Amiga) и Flames of Freedom, также известная как Midwinter II: Flames of Freedom (1991, Amiga / Atari ST / MS-DOS). Вместе они определяют серию своим сочетанием выживания, боя, использования техники и крупных тактических задач, а не простой линейной экшен-формулой.</CustomColDescription>
+
+<CustomColDescription lang="pl">Midwinter to postapokaliptyczna seria action-strategy oparta na eksploracji z perspektywy pierwszej osoby, jeździe na nartach i podróżowaniu pojazdami po skutej lodem wyspie, rekrutowaniu oddziału oraz rzadkim połączeniu akcji w czasie rzeczywistym z szerszym planowaniem strategicznym. Stworzona przez Mike'a Singletona, wyróżniała się pod koniec lat 1980 otwartą strukturą, poligonalnym światem 3D i swobodą, jaką dawała graczowi w podejściu do misji na różne sposoby.
+
+Do kluczowych tytułów należą Midwinter (1989, Atari ST / MS-DOS / Amiga) oraz Flames of Freedom, znane także jako Midwinter II: Flames of Freedom (1991, Amiga / Atari ST / MS-DOS). Razem definiują serię poprzez połączenie przetrwania, walki, użycia pojazdów i celów taktycznych na dużą skalę zamiast prostego liniowego formatu akcji.</CustomColDescription>
+
+<CustomColDescription lang="ja">Midwinterは、一人称視点の探索、凍った島を舞台にしたスキーや車両移動、部隊の勧誘、そしてリアルタイムアクションと広い戦略計画を組み合わせた、ポストアポカリプス系のaction-strategyシリーズです。Mike Singletonによって生み出され、1980年代末には、そのオープンな構造、3Dポリゴン世界、そしてミッションへの多様なアプローチを許す自由度で際立っていました。
+
+主な作品には、Midwinter (1989, Atari ST / MS-DOS / Amiga) と、Flames of Freedom、別名Midwinter II: Flames of Freedom (1991, Amiga / Atari ST / MS-DOS) があります。これらの作品は、単純な直線型アクションではなく、サバイバル、戦闘、車両利用、そして大規模な戦術目標を組み合わせた点でシリーズを特徴づけています。</CustomColDescription>
+
+</variables>
+</theme>

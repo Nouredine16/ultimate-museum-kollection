@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+<formatVersion>7</formatVersion>
+
+<variables>
+
+<CustomColName>Doraemon</CustomColName>
+
+<CustomColReleaseDate>1969</CustomColReleaseDate>
+
+<CustomColManufacturer>Shogakukan</CustomColManufacturer>
+
+<CustomColRegion>jp</CustomColRegion>
+
+<CustomColDescription>Doraemon is a Japanese adventure and action name tied to Fujiko F. Fujio’s robotic cat from the future, built around gadgets, exploration, and adaptations of Nobita’s worlds across different genres. It is mainly known for Doraemon (1986) on NES, Doraemon: Nobita to Mittsu no Seireiseki (1997) on N64, Doraemon Wii (2007) on Wii, and Doraemon Story of Seasons (2019) on Switch, PS4, and Windows.
+
+Later releases kept the name active through newer titles such as Doraemon Story of Seasons: Friends of the Great Kingdom (2022) on Switch, PS5, and Windows, while most earlier games remained closely tied to Japan-only console releases.</CustomColDescription>
+
+<CustomColDescription lang="pl">Doraemon to japońska nazwa gier przygodowych i akcji związana z robotycznym kotem z przyszłości stworzonym przez Fujiko F. Fujio, oparta na gadżetach, eksploracji i adaptacjach światów Nobity w różnych gatunkach. Najbardziej znana jest z Doraemon (1986) na NES, Doraemon: Nobita to Mittsu no Seireiseki (1997) na N64, Doraemon Wii (2007) na Wii oraz Doraemon Story of Seasons (2019) na Switch, PS4 i Windows.
+
+Późniejsze odsłony utrzymały tę nazwę przy życiu dzięki nowszym tytułom takim jak Doraemon Story of Seasons: Friends of the Great Kingdom (2022) na Switch, PS5 i Windows, podczas gdy większość wcześniejszych gier pozostała mocno związana z wydaniami konsolowymi tylko w Japonii.</CustomColDescription>
+
+<CustomColDescription lang="ru">Doraemon - это японское имя приключенческих и экшен-игр, связанное с робокотом из будущего, созданным Fujiko F. Fujio, и построенное вокруг гаджетов, исследования и адаптаций миров Нобиты в разных жанрах. Оно прежде всего известно по Doraemon (1986) на NES, Doraemon: Nobita to Mittsu no Seireiseki (1997) на N64, Doraemon Wii (2007) на Wii и Doraemon Story of Seasons (2019) на Switch, PS4 и Windows.
+
+Более поздние релизы поддерживали это имя через новые игры, такие как Doraemon Story of Seasons: Friends of the Great Kingdom (2022) на Switch, PS5 и Windows, тогда как большинство ранних игр оставались тесно связаны с японскими консольными релизами.</CustomColDescription>
+
+<CustomColDescription lang="es">Doraemon es un nombre japonés de aventuras y acción ligado al gato robótico del futuro creado por Fujiko F. Fujio, construido alrededor de gadgets, exploración y adaptaciones de los mundos de Nobita en distintos géneros. Es conocido sobre todo por Doraemon (1986) en NES, Doraemon: Nobita to Mittsu no Seireiseki (1997) en N64, Doraemon Wii (2007) en Wii, y Doraemon Story of Seasons (2019) en Switch, PS4 y Windows.
+
+Los lanzamientos posteriores mantuvieron el nombre activo con títulos más recientes como Doraemon Story of Seasons: Friends of the Great Kingdom (2022) en Switch, PS5 y Windows, mientras que la mayoría de los juegos anteriores siguieron muy ligados a lanzamientos de consola solo en Japón.</CustomColDescription>
+
+<CustomColDescription lang="de">Doraemon ist ein japanischer Abenteuer- und Action-Name, der mit Fujiko F. Fujios Roboterkatze aus der Zukunft verbunden ist und auf Gadgets, Erkundung und Adaptionen von Nobitas Welten in verschiedenen Genres aufbaut. Bekannt ist er vor allem durch Doraemon (1986) für NES, Doraemon: Nobita to Mittsu no Seireiseki (1997) für N64, Doraemon Wii (2007) für Wii und Doraemon Story of Seasons (2019) für Switch, PS4 und Windows.
+
+Spätere Veröffentlichungen hielten den Namen mit neueren Titeln wie Doraemon Story of Seasons: Friends of the Great Kingdom (2022) für Switch, PS5 und Windows aktiv, während die meisten älteren Spiele eng mit Japan-exklusiven Konsolenveröffentlichungen verbunden blieben.</CustomColDescription>
+
+<CustomColDescription lang="fr">Doraemon est un nom japonais d’aventure et d’action lié au chat robot venu du futur créé par Fujiko F. Fujio, fondé sur des gadgets, l’exploration et les adaptations des mondes de Nobita à travers différents genres. Il est surtout connu pour Doraemon (1986) sur NES, Doraemon: Nobita to Mittsu no Seireiseki (1997) sur N64, Doraemon Wii (2007) sur Wii, et Doraemon Story of Seasons (2019) sur Switch, PS4 et Windows.
+
+Les sorties plus récentes ont maintenu le nom actif avec des titres comme Doraemon Story of Seasons: Friends of the Great Kingdom (2022) sur Switch, PS5 et Windows, tandis que la plupart des jeux plus anciens sont restés étroitement liés à des sorties consoles uniquement au Japon.</CustomColDescription>
+
+<CustomColDescription lang="it">Doraemon è un nome giapponese di avventura e azione legato al gatto robotico del futuro creato da Fujiko F. Fujio, costruito attorno a gadget, esplorazione e adattamenti dei mondi di Nobita in generi diversi. È conosciuto soprattutto per Doraemon (1986) su NES, Doraemon: Nobita to Mittsu no Seireiseki (1997) su N64, Doraemon Wii (2007) su Wii e Doraemon Story of Seasons (2019) su Switch, PS4 e Windows.
+
+Le uscite successive hanno mantenuto attivo il nome con titoli più recenti come Doraemon Story of Seasons: Friends of the Great Kingdom (2022) su Switch, PS5 e Windows, mentre la maggior parte dei giochi più vecchi è rimasta strettamente legata a uscite console solo giapponesi.</CustomColDescription>
+
+<CustomColDescription lang="pt">Doraemon é um nome japonês de aventura e ação ligado ao gato robótico do futuro criado por Fujiko F. Fujio, construído em torno de gadgets, exploração e adaptações dos mundos de Nobita em diferentes géneros. É principalmente conhecido por Doraemon (1986) na NES, Doraemon: Nobita to Mittsu no Seireiseki (1997) na N64, Doraemon Wii (2007) na Wii, e Doraemon Story of Seasons (2019) na Switch, PS4 e Windows.
+
+Lançamentos posteriores mantiveram o nome ativo com títulos mais recentes como Doraemon Story of Seasons: Friends of the Great Kingdom (2022) na Switch, PS5 e Windows, enquanto a maioria dos jogos mais antigos continuou fortemente ligada a lançamentos de consola apenas no Japão.</CustomColDescription>
+
+<CustomColDescription lang="nl">Doraemon is een Japanse avonturen- en actienaam die verbonden is met de robotkat uit de toekomst van Fujiko F. Fujio, opgebouwd rond gadgets, verkenning en bewerkingen van Nobita’s werelden in verschillende genres. De naam is vooral bekend van Doraemon (1986) op NES, Doraemon: Nobita to Mittsu no Seireiseki (1997) op N64, Doraemon Wii (2007) op Wii, en Doraemon Story of Seasons (2019) op Switch, PS4 en Windows.
+
+Latere uitgaven hielden de naam actief met nieuwere titels zoals Doraemon Story of Seasons: Friends of the Great Kingdom (2022) op Switch, PS5 en Windows, terwijl de meeste oudere spellen sterk verbonden bleven met console-uitgaven die alleen in Japan verschenen.</CustomColDescription>
+
+<CustomColDescription lang="ja">Doraemonは、Fujiko F. Fujioが生み出した未来のロボット猫に結びついた日本のアドベンチャーとアクションの名義で、ひみつ道具、探索、そしてのび太の世界をさまざまなジャンルで表現した作品群を軸にしています。代表作はNESのDoraemon (1986)、N64のDoraemon: Nobita to Mittsu no Seireiseki (1997)、WiiのDoraemon Wii (2007)、そしてSwitch、PS4、WindowsのDoraemon Story of Seasons (2019)です。
+
+その後もDoraemon Story of Seasons: Friends of the Great Kingdom (2022)がSwitch、PS5、Windowsで展開されて名義は続いていますが、初期の作品の多くは日本のみのコンソール展開と強く結びついています。</CustomColDescription>
+
+</variables>
+</theme>
